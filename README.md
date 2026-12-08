@@ -23,10 +23,13 @@ interactive widgets, paper guides and full mock papers, plus a study roadmap and
 | Biology | Cambridge International 9700 | complete |
 | Computer Science | Cambridge International 9618 | complete |
 | Engineering | Maths and Physics routes (no single syllabus) | planned |
+| Sciences and Technology | Cambridge International 9626, 9693, 9396, 8291 | planned |
 | Business | Cambridge International 9609 | planned |
 | Economics | Cambridge International 9708 | planned |
 | Accounting | Cambridge International 9706 | planned |
 | History | Cambridge International 9489 | complete |
+| English Language and Literature | Cambridge International 9093, 9695 | planned |
+| Italian Language and Literature | Pearson Edexcel 9IN0 | being built |
 | Other subjects | short guides to other A Levels | planned |
 
 Chapter counts per course: `node engine/status.js`. Build queue: [ROADMAP.md](ROADMAP.md).

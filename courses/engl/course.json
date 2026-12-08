@@ -1,0 +1,121 @@
+{
+  "id": "engl",
+  "title": "English Language and Literature",
+  "short": "English",
+  "code": "9093 · 9695",
+  "board": "Cambridge International AS & A Level English Language (9093) and Literature in English (9695)",
+  "syllabus": "",
+  "desc": "Reading, writing and language study, and the close reading of poetry, prose and drama",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "engl.overview",
+      "title": "English: the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "engl.skills",
+      "title": "Close reading and analytical writing",
+      "level": "pre",
+      "group": "Start here"
+    },
+    {
+      "id": "engl.l.analysis",
+      "title": "Analysing texts: form, structure and language",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.directed",
+      "title": "Directed and comparative writing",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.imaginative",
+      "title": "Imaginative, descriptive and discursive writing",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.change",
+      "title": "Language change",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.acquisition",
+      "title": "Child language acquisition",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.world",
+      "title": "English in the world",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.self",
+      "title": "Language and the self",
+      "level": "as",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.l.exam",
+      "title": "English Language: paper guides and mocks",
+      "level": "guide",
+      "group": "English Language (9093)"
+    },
+    {
+      "id": "engl.t.poetry",
+      "title": "Reading poetry",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.prose",
+      "title": "Reading prose",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.drama",
+      "title": "Reading drama",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.unseen",
+      "title": "The unseen: critical commentary",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.shakespeare",
+      "title": "Shakespeare",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.pre1900",
+      "title": "Pre- and post-1900 poetry and prose",
+      "level": "as",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.settexts",
+      "title": "The set texts: a guide to each",
+      "level": "guide",
+      "group": "Literature in English (9695)"
+    },
+    {
+      "id": "engl.t.exam",
+      "title": "Literature in English: paper guides and mocks",
+      "level": "guide",
+      "group": "Literature in English (9695)"
+    }
+  ],
+  "aliases": {}
+}

@@ -5,7 +5,7 @@
   "code": "ALL",
   "board": "Short summaries of other popular A Levels (no single syllabus)",
   "syllabus": "",
-  "desc": "Short guides to every other popular A Level",
+  "desc": "Short guides to the popular A Levels this guide does not teach in full",
   "lead": true,
   "chapters": [
     {
@@ -15,46 +15,16 @@
       "group": "Start here"
     },
     {
-      "id": "other.it",
-      "title": "Information Technology",
-      "level": "sum",
-      "group": "Sciences and technology"
-    },
-    {
-      "id": "other.envm",
-      "title": "Environmental Management and Marine Science",
-      "level": "sum",
-      "group": "Sciences and technology"
-    },
-    {
-      "id": "other.pe",
-      "title": "Physical Education",
-      "level": "sum",
-      "group": "Sciences and technology"
-    },
-    {
-      "id": "other.english",
-      "title": "English Literature",
-      "level": "sum",
-      "group": "English and languages"
-    },
-    {
-      "id": "other.englang",
-      "title": "English Language",
-      "level": "sum",
-      "group": "English and languages"
-    },
-    {
       "id": "other.languages",
-      "title": "Modern languages",
+      "title": "Other modern languages",
       "level": "sum",
-      "group": "English and languages"
+      "group": "Languages and classics"
     },
     {
       "id": "other.classics",
       "title": "Classics and Latin",
       "level": "sum",
-      "group": "English and languages"
+      "group": "Languages and classics"
     },
     {
       "id": "other.psychology",
@@ -132,6 +102,12 @@
   "aliases": {
     "other.cs": "cs.overview",
     "other.furthermaths": "math.fm.overview",
-    "other.history": "hist.overview"
+    "other.history": "hist.overview",
+    "other.it": "sci.it.overview",
+    "other.envm": "sci.env.overview",
+    "other.pe": "sci.pe.overview",
+    "other.english": "engl.overview",
+    "other.englang": "engl.overview",
+    "other.italian": "ita.overview"
   }
 }

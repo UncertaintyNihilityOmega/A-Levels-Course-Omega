@@ -46,6 +46,9 @@
   --c-other: #AE164C; --c2-other: #007783;
   --c-cs: #6B4E16;    --c2-cs: #2456C6;
   --c-hist: #4D5D18; --c2-hist: #A0306E;
+  --c-sci: #0E7350;   --c2-sci: #9A3412;
+  --c-engl: #8E2378;  --c2-engl: #1E6091;
+  --c-ita: #B0231C;   --c2-ita: #0F6E3A;
   --c-tools: #4A5D69; --c2-tools: #AF5100;
   --c-practice: #7F6400; --c2-practice: #3442B4;
   --sc: var(--c-start);
@@ -65,6 +68,7 @@
     --c-econ: #8EBFFF; --c2-econ: #FF9A6E; --c-acc: #63CBEA; --c2-acc: #FFB27A;
     --c-other: #FF90B6; --c2-other: #55D6E4;
     --c-cs: #E2B866; --c2-cs: #8DB4FF; --c-hist: #C4D67A; --c2-hist: #FF9AC8;
+    --c-sci: #5EDBA8; --c2-sci: #FFA77A; --c-engl: #F09ADF; --c2-engl: #7CC4F5; --c-ita: #FF8F86; --c2-ita: #72D99A;
     --c-tools: #B5C8D2; --c2-tools: #FFB061; --c-practice: #EFCE52; --c2-practice: #A6AEFF;
     color-scheme: dark;
   }
@@ -81,6 +85,7 @@
   --c-econ: #8EBFFF; --c2-econ: #FF9A6E; --c-acc: #63CBEA; --c2-acc: #FFB27A;
   --c-other: #FF90B6; --c2-other: #55D6E4;
   --c-cs: #E2B866; --c2-cs: #8DB4FF; --c-hist: #C4D67A; --c2-hist: #FF9AC8;
+  --c-sci: #5EDBA8; --c2-sci: #FFA77A; --c-engl: #F09ADF; --c2-engl: #7CC4F5; --c-ita: #FF8F86; --c2-ita: #72D99A;
   --c-tools: #B5C8D2; --c2-tools: #FFB061; --c-practice: #EFCE52; --c2-practice: #A6AEFF;
   color-scheme: dark;
 }
@@ -100,9 +105,12 @@
 .s-other { --sc: var(--c-other); --sc2: var(--c2-other); }
 .s-cs { --sc: var(--c-cs); --sc2: var(--c2-cs); }
 .s-hist { --sc: var(--c-hist); --sc2: var(--c2-hist); }
+.s-sci { --sc: var(--c-sci); --sc2: var(--c2-sci); }
+.s-engl { --sc: var(--c-engl); --sc2: var(--c2-engl); }
+.s-ita { --sc: var(--c-ita); --sc2: var(--c2-ita); }
 .s-tools { --sc: var(--c-tools); --sc2: var(--c2-tools); }
 .s-practice { --sc: var(--c-practice); --sc2: var(--c2-practice); }
-.s-start, .s-road, .s-math, .s-phys, .s-chem, .s-bio, .s-eng, .s-bus, .s-econ, .s-acc, .s-other, .s-cs, .s-hist, .s-tools, .s-practice, .app {
+.s-start, .s-road, .s-math, .s-phys, .s-chem, .s-bio, .s-eng, .s-bus, .s-econ, .s-acc, .s-other, .s-cs, .s-hist, .s-sci, .s-engl, .s-ita, .s-tools, .s-practice, .app {
   --sc-soft: color-mix(in srgb, var(--sc) 8%, var(--sheet));
   --sc-mid: color-mix(in srgb, var(--sc) 24%, var(--sheet));
   --sc2-soft: color-mix(in srgb, var(--sc2) 10%, var(--sheet));

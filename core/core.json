@@ -9,10 +9,13 @@
     "bio",
     "cs",
     "eng",
+    "sci",
     "bus",
     "econ",
     "acc",
     "hist",
+    "engl",
+    "ita",
     "other",
     "tools",
     "practice"
@@ -87,6 +90,12 @@
           "group": "About this course"
         },
         {
+          "id": "about.sci",
+          "title": "About Sciences and Technology",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
           "id": "about.bus",
           "title": "About Business",
           "level": "start",
@@ -107,6 +116,18 @@
         {
           "id": "about.hist",
           "title": "About History",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.engl",
+          "title": "About English Language and Literature",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.ita",
+          "title": "About Italian Language and Literature",
           "level": "start",
           "group": "About this course"
         },

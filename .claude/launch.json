@@ -120,6 +120,36 @@
         "5111"
       ],
       "port": 5111
+    },
+    {
+      "name": "sci-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/sci/kit/zta.js",
+        "serve",
+        "5112"
+      ],
+      "port": 5112
+    },
+    {
+      "name": "engl-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/engl/kit/zta.js",
+        "serve",
+        "5113"
+      ],
+      "port": 5113
+    },
+    {
+      "name": "ita-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/ita/kit/zta.js",
+        "serve",
+        "5114"
+      ],
+      "port": 5114
     }
   ]
 }

@@ -3,9 +3,10 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Next: queue item 11, Engineering (`eng`, 0/24 chapters): Specialist LEAD first. Waiting for the reset at
-  11:00 UTC Nov 27 (5-hour window 72%, weekly 43%; the gate sum for a LEAD would be 90).
-- Usage gate: weekly limit 95% for every launch (AGENT-RUN.md "Usage gate").
+- Now: queue item 17, Italian (`ita`, 0/48 chapters, Pearson Edexcel 9IN0): Specialist LEAD (the user's Dec 8
+  request: Italian first, before Engineering). Preview server allowed by the user on Dec 8 (`ita-preview`, 5114).
+- Usage gate: AGENT-RUN.md "Usage gate"; weekly limit raised by the user on Dec 8: launches may go on up to the
+  weekly limit (start no agent that could reach 100%), but do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
   (`engine/wordmark.py --shell` writes it into shell.html; colours in style.css `.wm-*`).
 - Site check, Nov 15 (every page opened in the app at phone width, every built file and every external link
@@ -31,18 +32,27 @@
   update passes for the new syllabuses then.
 - User tasks ("For the user") are written as numbered steps: where to go, what to click or type, what should appear.
 - Versions: 0.x snapshots are notes in CHANGELOG.md only (0.7.0 = Computer Science and Engineering; 0.8.0 = Business,
-  Economics, Accounting and Other subjects; 0.9.0, optional = "Sciences and technology" and "English and languages"
-  as full courses). GitHub Releases start at v1 and go up in whole numbers.
+  Economics, Accounting and Other subjects; 0.9.0 = Italian, Sciences and Technology, English Language and
+  Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
+Order of work: 17, 11, 12, 18, 19, 13, 14, 15, 16.
+17. **Italian Language and Literature** (`ita`, Pearson Edexcel 9IN0; user request Dec 8 2026): full course from the
+   foundations, the four themes, set works and films, all three papers.
 11. **Engineering** (`eng`).
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
-13. **Other subjects** (`other`), including the Psychology summary (`other.psychology`).
+13. **Other subjects** (`other`), including the Psychology summary (`other.psychology`). Re-planned Dec 8 2026: IT,
+   Environmental Management, PE, English Literature and English Language moved to full courses (aliases kept);
+   15 summaries.
 14. Final assembly: whole-site check, link check of every `:::links` URL, phone pass.
 15. **Dated facts for 2028 entry** (Organizer, core pages): when UCAS and the test providers publish the 2028-entry
    dates (spring 2027), renew the deadlines and test sittings that `node engine/status.js` lists as past, in
    FACTS.md and the core pages.
+18. **Sciences and Technology** (`sci`, under Engineering): Cambridge IT 9626, Marine Science 9693, PE 9396 and AS
+   Environmental Management 8291, each a full course inside it (like Further Maths in Maths).
+19. **English Language and Literature** (`engl`, under History): Cambridge English Language 9093 and Literature in
+   English 9695.
 16. **Fact-check upgrades** (Organizer, engine; from the Nov 15 look at the system):
    - each course's paper facts (time, marks, number of questions) in `course.json` `papers`, and a check that every
      mock's `@time` and `@total` match them (now compared by hand at REVIEW FINAL);

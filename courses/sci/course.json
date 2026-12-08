@@ -1,0 +1,163 @@
+{
+  "id": "sci",
+  "title": "Sciences and Technology",
+  "short": "Sci & Tech",
+  "code": "9626 · 9693 · 9396 · 8291",
+  "board": "Cambridge International AS & A Level Information Technology (9626), Marine Science (9693), Physical Education (9396) and AS Level Environmental Management (8291)",
+  "syllabus": "",
+  "desc": "Information Technology, Marine Science, Physical Education and Environmental Management as full courses",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "sci.overview",
+      "title": "Sciences and Technology: the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "sci.it.overview",
+      "title": "Information Technology (9626): the course map",
+      "level": "guide",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.data",
+      "title": "Data, information and knowledge",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.hardware",
+      "title": "Hardware, software and networks",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.monitoring",
+      "title": "Monitoring, control and algorithms",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.spreadsheets",
+      "title": "Spreadsheets and databases (practical)",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.media",
+      "title": "Graphics, animation, sound and video (practical)",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.ethics",
+      "title": "IT in society, security and ethics",
+      "level": "as",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.it.exam",
+      "title": "Information Technology: paper guides and mocks",
+      "level": "guide",
+      "group": "Information Technology"
+    },
+    {
+      "id": "sci.ms.overview",
+      "title": "Marine Science (9693): the course map",
+      "level": "guide",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.ms.water",
+      "title": "Water, the oceans and tides",
+      "level": "as",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.ms.ecosystems",
+      "title": "Marine ecosystems and biodiversity",
+      "level": "as",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.ms.energetics",
+      "title": "Energetics, food webs and productivity",
+      "level": "as",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.ms.human",
+      "title": "Fisheries, aquaculture and human impact",
+      "level": "as",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.ms.exam",
+      "title": "Marine Science: paper guides and mocks",
+      "level": "guide",
+      "group": "Marine Science"
+    },
+    {
+      "id": "sci.pe.overview",
+      "title": "Physical Education (9396): the course map",
+      "level": "guide",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.pe.anatomy",
+      "title": "Anatomy and physiology of exercise",
+      "level": "as",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.pe.skill",
+      "title": "Skill acquisition",
+      "level": "as",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.pe.psychology",
+      "title": "Sport psychology",
+      "level": "as",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.pe.society",
+      "title": "Sport in society",
+      "level": "as",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.pe.exam",
+      "title": "Physical Education: coursework, paper guides and mocks",
+      "level": "guide",
+      "group": "Physical Education"
+    },
+    {
+      "id": "sci.env.overview",
+      "title": "Environmental Management (8291): the course map",
+      "level": "guide",
+      "group": "Environmental Management"
+    },
+    {
+      "id": "sci.env.lithosphere",
+      "title": "Lithosphere, atmosphere and hydrosphere",
+      "level": "as",
+      "group": "Environmental Management"
+    },
+    {
+      "id": "sci.env.biosphere",
+      "title": "Biosphere, conservation and resources",
+      "level": "as",
+      "group": "Environmental Management"
+    },
+    {
+      "id": "sci.env.exam",
+      "title": "Environmental Management: paper guides and mocks",
+      "level": "guide",
+      "group": "Environmental Management"
+    }
+  ],
+  "aliases": {}
+}
