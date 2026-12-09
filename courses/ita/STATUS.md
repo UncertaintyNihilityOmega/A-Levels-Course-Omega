@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · WRITE P6 · ita.g.imperative (6,013 words), ita.g.passive (6,592), ita.g.relatives (7,141); checks ok, phone ok; no new widget, ita-verbs imperativo (regular, irregular, reflexive) probed light/dark/phone clean; tables rebuilt by rule and compared with the ita-verbs engine; dated passive facts web-checked; AO3 bands on the three-stage paragraph labelled as my reading; see Writer's notes in packages/P6.md
+Last: 2026-12-09 · WRITE P5 · ita.g.pasttenses (6.7k words), ita.g.subj1 (6.4k), ita.g.subj2 (5.9k); no new widget, 7 ita-verbs attribute strings probed clean (passato, cong-presente, cong-imperfetto); forms rebuilt by rule and compared with the ita-verbs engine; passato remoto taught as receptive (R) with advice (labelled as ours) to use prossimo/imperfetto/trapassato/presente storico; no claims about the tense of set works (not verified); 1922/1940/1943/1945/1946 dates not checked on a primary page; no 9IN0 paper opened, exam facts from FACTS.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,9 +9,9 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: reviewed 2026-12-09
 - P3: reviewed 2026-12-09
 - P4: reviewed 2026-12-09
-- P5: writing 2026-12-09
+- P5: written 2026-12-09
 - P6: written 2026-12-09
-- P7: open
+- P7: writing 2026-12-09
 - P8: open
 - P9: open
 - P10: open

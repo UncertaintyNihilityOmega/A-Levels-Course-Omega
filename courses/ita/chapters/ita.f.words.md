@@ -548,10 +548,10 @@ A: (a) Correct (*argomento* = topic) (1). (b) Wrong: *collegio* is a boarding sc
 :::
 
 :::try Stretch for A*
-Q: [6 marks] ★★★ Translate into English: *Eventualmente, se i giovani avessero un lavoro stabile e non sopportassero più gli affitti troppo alti, andrebbero via di casa prima. Ma attualmente nessuno lo fa.*
+Q: [6 marks] ★★★ Translate into English: *Se trovassero un lavoro stabile, i giovani andrebbero via di casa prima; eventualmente potrebbero dividere l'affitto con un amico. Ma attualmente pochi lo fanno.*
 H: *Eventualmente* is "if need be" or "possibly", not "eventually".
-H: *Sopportare* is "to bear", not "to support".
-A: Six sections: If need be / possibly (1) | if young people had a stable job (1) | and no longer put up with / could no longer bear (1) | rents that are too high, (1) | they would leave home earlier. (1) | But at the moment nobody does so / does it. (1). Reject "eventually", "actually" and "support".
+H: *Attualmente* is "at the moment", not "actually".
+A: Six sections: If they found / were to find a stable job (1) | young people would leave home earlier; (1) | if need be / if necessary (1) | they could share the rent with a friend. (1) | But at the moment / currently (1) | few (people) do (so / it). (1) Reject "eventually" and "actually".
 Q: [6 marks] ★★★ Write a 60-word paragraph in Italian on a theme of your choice, using at least three words in *-zione* or *-tà*, one *-mente* adverb, one word with a prefix from this chapter and one connector from the table.
 H: Choose a theme from the notebook table: for example *il divario tra Nord e Sud*.
 A: Mark one each: three cognates in *-zione / -tà* used correctly (1); a correct *-mente* adverb (1); a prefixed word used in context (1); a connector (1); every article and gender correct (1); the facts you quote are accurate (1). A model: *Il divario tra Nord e Sud è un problema storico. Generalmente la disoccupazione è più alta nel Mezzogiorno, e per questo molti giovani emigrano. Tuttavia, la situazione non è uguale dappertutto: la qualità della vita dipende dalla città.* The paragraph uses *situazione* and *qualità*, *generalmente*, *disoccupazione*, *emigrano* and *tuttavia*.
