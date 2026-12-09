@@ -6,8 +6,8 @@
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
   chapter ita.t1.family). P1–P4 written and reviewed; P5–P8 written (Dec 9; 24 chapters, 0 open fixes).
   Next: REVIEW P5–P8 (Opus), then WRITE P9. Waiting for the reset at 19:10 UTC Dec 9 (5-hour window 68%).
-- Usage gate: AGENT-RUN.md "Usage gate"; weekly limit raised by the user on Dec 8: launches may go on up to the
-  weekly limit (start no agent that could reach 100%), but do not leave the week's usage unused.
+- Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
+  hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
   (`engine/wordmark.py --shell` writes it into shell.html; colours in style.css `.wm-*`).
 - Site check, Nov 15 (every page opened in the app at phone width, every built file and every external link

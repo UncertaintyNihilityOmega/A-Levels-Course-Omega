@@ -42,17 +42,17 @@ awake (Windows: Sleep "Never" when plugged in).
 
 ## Usage gate (before every launch)
 - Read the meter with `get_usage` (`mcp__ccd_session_mgmt__get_usage`) just before each agent launch.
-- Writer (WRITE, FIX + WRITE, resume): only if the 5-hour window is at 70% or less and the weekly limit at 95% or less.
-- Specialist (REVIEW, LEAD), Reader, FIX only: 5-hour at 75% or less, weekly at 95% or less.
-- Room for the agents already running (usage log, Nov 14: an agent costs about 18 points of the 5-hour window; three
-  launched together at 43% ended at 89%): before a launch add 18 points for the new agent and 10 for each agent
-  still running; launch only if the sum is 85 or less.
+- User rule (Dec 9 2026), the same for every agent and every run: keep launching as long as the run does not hit the
+  100% wall. No fixed 70%/75% thresholds.
+- 5-hour window: add 18 points for the new agent and 10 for each agent still running to the meter's %; launch only
+  if the sum is 99 or less (usage log: an agent costs about 16–18 points of the 5-hour window, Dec 9).
+- Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the
   lock and stop. A later scheduled run starts again once the gate allows it.
 - Log every agent in `.run/usage.log`, one line: date, step, model, 5-hour and weekly % at launch and at report, and
-  the other agents running meanwhile. Once 6 agents are logged, set the thresholds here from the numbers (a launch
-  must leave room for that step's typical share of the window).
+  the other agents running meanwhile. If the log shows agents costing more than 18 points, raise the per-agent
+  estimate above (a launch must leave room for that step's typical share of the window).
 
 ## Start (manual run, or the first steps of an automatic run)
 1. `git status` clean; `node courses/<c>/kit/zta.js status`.
