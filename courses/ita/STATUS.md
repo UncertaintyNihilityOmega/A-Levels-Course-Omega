@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · WRITE P7 · ita.g.nonfinite (9,348 words kit count), ita.g.reported (7,502), ita.g.style (7,917); check and phone pass, no notes; no new widgets (ita-transmark used once per chapter). Reviewer: tense-shift table cross-checked against ita-verbs engine and subj2; only dated fact is the 2-3 June 1946 referendum (Il Post, Focus); IRP example uses ISTAT 2024 and Eurostat 2024 figures from FACTS; band placements of the three paragraph versions are labelled as inference; nonfinite is long (kit count 9,348).
+Last: 2026-12-09 · WRITE P8 · ita.t1.education (9.5k words incl. markup) and ita.t1.work (8.9k) written to the gold pattern; checks ok, phone ok; ita-listen and ita-transmark unchanged and re-probed clean (light, dark, phone); figures data/ita.t1.education-figs.py and data/ita.t1.work-figs.py. Reviewer: package notes list the figures read on primary sources (Eurostat API, ISTAT, Consob, Normattiva) and the ones only seen in press coverage (graduate emigration 2024, ISTAT 2022 family-firm shares, AlmaLaurea 2026, INL 2024, MIM enrolments); 5 new links curl-checked.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -12,7 +12,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P5: written 2026-12-09
 - P6: written 2026-12-09
 - P7: written 2026-12-09
-- P8: writing 2026-12-09
+- P8: written 2026-12-09
 - P9: open
 - P10: open
 - P11: open
