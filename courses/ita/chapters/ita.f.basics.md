@@ -102,7 +102,7 @@ Both mean "what is…?" in English, but Italian separates them. **Qual è** (*qu
 | Secondo te, perché…? | In your opinion, why…? |
 | Non trova che…? | Don't you find that…? |
 
-In Task 1 the teacher-examiner may repeat a question but not rephrase it (FACTS, Paper 3). If you need it again, ask politely: *Può ripetere, per favore?*
+In Task 1 the teacher-examiner may repeat a compulsory question but not rephrase it (Pearson's instructions for Paper 3). If you need it again, ask politely: *Può ripetere, per favore?*
 
 ## Negatives
 
@@ -200,7 +200,7 @@ The rule that decides everything: **after the verb, *non* is required; before th
 - *Milione* and *miliardo* are **nouns**: *un milione* (1,000,000), *due milioni*, *un miliardo* (10⁹). Before another noun they need **di**: *un milione di euro*, *due milioni di abitanti*. With a further number there is no *di*: *un milione e settecentomila coppie*.
 :::
 
-Italians usually write a number below a million as one word (*centosettantatremiladuecentosettantadue*), though a very long one may be broken after *mila* to be readable. In your own writing, choose one style and keep it.
+A number below a million is written as one word (*centosettantatremiladuecentosettantadue*), however long it is; on a narrow screen this page may break a long one across two lines after *mila*, but it is still one word. In practice, Italians write long numbers in figures.
 
 ### Writing numbers: the comma and the point
 
@@ -270,7 +270,7 @@ Examiners and listening passages use round, official-sounding figures, so practi
 | 61,3% civili | il sessantuno virgola tre per cento |
 | 34,8 anni (uomini) | trentaquattro virgola otto anni |
 | 2.936 unioni civili | duemilanovecentotrentasei unioni civili |
-| 369.944 nati | trecentosessantanovemila novecentoquarantaquattro nati |
+| 369.944 nati | trecentosessantanovemila­novecentoquarantaquattro nati |
 | 1,18 figli per donna | uno virgola diciotto figli per donna |
 | 43,2% nati fuori dal matrimonio | il quarantatré virgola due per cento |
 | più di 1,7 milioni di coppie | più di un milione e settecentomila coppie |
@@ -462,7 +462,7 @@ The comma is a decimal point: *1,18* is "one point one eight". B reverses the di
 :::eg Rispondi alle domande in italiano (open response)
 (a) Quando erano più alte le nascite? (1)
 
-Model answer: *Nel 2008* (1). A short phrase is enough; the mark scheme does not reward full sentences.
+Model answer: *Nel 2008* (1). A short phrase is enough: answers may be single words or phrases, so a full sentence earns nothing extra.
 
 (b) Perché Elena non ha ancora figli? Da' due particolari. (2)
 
@@ -609,7 +609,7 @@ Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mia nonna è na
 H: In (e) you must infer: the text gives the fact, not the reason.
 A: (a) A Cuneo (1); il 12 aprile 1944 (1). (b) Nel 1962 (1). (c) Nessuno in casa ha guardato altro / guardavano solo la televisione (1); per due anni (1). (d) Da più di sessant'anni (1). (e) Any two reasonable inferences: *la televisione era una novità* (1); *era una cosa nuova e affascinante / non c'era altro da fare* (1); *in famiglia era l'unico divertimento* (1).
 Q: [6 marks] ★★ Write these figures in words, as you would say them: (a) 369.944 (b) 1,18 (c) 31,9 (d) 43,2% (e) 2.936 (f) 2024.
-A: (a) *trecentosessantanovemila novecentoquarantaquattro* (1) (written as one word, or broken after *mila* as here) (b) *uno virgola diciotto* (1) (c) *trentuno virgola nove* (1) (d) *quarantatré virgola due per cento* (1) (e) *duemilanovecentotrentasei* (1) (f) *duemilaventiquattro* (1).
+A: (a) *trecentosessantanovemila­novecentoquarantaquattro* (1) (one word) (b) *uno virgola diciotto* (1) (c) *trentuno virgola nove* (1) (d) *quarantatré virgola due per cento* (1) (e) *duemilanovecentotrentasei* (1) (f) *duemilaventiquattro* (1).
 Q: [5 marks] ★★ Say the time in words, in everyday Italian: (a) 7.15 (b) 9.45 (c) 12.30 (d) 3.20 (e) 1.50.
 A: (a) *le sette e un quarto* (1) (b) *le dieci meno un quarto* (1) (c) *mezzogiorno e mezza* (1) (d) *le tre e venti* (1) (e) *le due meno dieci* (1).
 Q: [4 marks] ★★ Make these negative, using the word in brackets: (a) *Ho visto qualcuno.* (nessuno) (b) *Vado sempre al mare.* (mai) (c) *Ho comprato qualcosa.* (niente) (d) *Ho tempo e soldi.* (né … né)
@@ -623,7 +623,7 @@ H: "For two years" with a situation that continues needs *da*; "almost nobody" i
 A: Six sections: *Né il governo* (1) | *né l'opposizione* (1) | *ha ancora spiegato* (1) (*hanno* is also accepted) | *perché, da due anni,* (1) | *quasi nessuno sotto i trent'anni* (1) | *trova un lavoro stabile.* (1). Reject *Non né il governo…* (no *non* before *né* at the start), *per due anni* (the situation continues), and *trovano* (the subject is *nessuno*, singular).
 Q: [6 marks] ★★★ Explain to a listener, in Italian and in about 60 words, three of the marriage figures for 2024 (173.272 weddings, 5,9% fewer, 61,3% civil, average age 34,8 for men). Say every number in words, use *quasi* or *circa* once, and one negative.
 H: Source and year first; then the figure; then the comparison.
-A: A model: *Secondo l'ISTAT, nel duemilaventiquattro in Italia ci sono stati centosettantatremila duecentosettantadue matrimoni, quasi il sei per cento in meno rispetto all'anno prima. Il sessantuno virgola tre per cento è stato celebrato con rito civile. Gli uomini si sposano in media a trentaquattro virgola otto anni: non si sposano più a vent'anni.* Marks: source and year (1); the number of weddings in words (1); the fall with *quasi* (1); the civil share with the article (1); the age with *virgola* (1); a correct negative (1).
+A: A model: *Secondo l'ISTAT, nel duemilaventiquattro in Italia ci sono stati centosettantatremila­duecentosettantadue matrimoni, quasi il sei per cento in meno rispetto all'anno prima. Il sessantuno virgola tre per cento è stato celebrato con rito civile. Gli uomini si sposano in media a trentaquattro virgola otto anni: non si sposano più a vent'anni.* Marks: source and year (1); the number of weddings in words (1); the fall with *quasi* (1); the civil share with the article (1); the age with *virgola* (1); a correct negative (1).
 :::
 
 :::quiz

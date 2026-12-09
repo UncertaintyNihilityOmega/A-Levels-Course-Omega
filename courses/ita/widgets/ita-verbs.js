@@ -66,6 +66,15 @@
     scegliere: { pres: ['scelgo', 'scegli', 'sceglie', 'scegliamo', 'scegliete', 'scelgono'], part: 'scelto', sub: ['scelg', 'scegl'] },
     salire: { pres: ['salgo', 'sali', 'sale', 'saliamo', 'salite', 'salgono'], aux: 'e', sub: ['salg', 'sal'] }
   };
+  // -durre verbs (tradurre: traduco, tradotto, traducevo, tradurrò) and -porre verbs (porre: pongo, posto, ponevo, porrò)
+  ['tradurre', 'produrre', 'ridurre', 'condurre', 'introdurre'].forEach(function (inf) {
+    var r = inf.slice(0, -4);
+    IRR[inf] = { pres: ['uco', 'uci', 'uce', 'uciamo', 'ucete', 'ucono'].map(function (e) { return r + e; }), part: r + 'otto', impf: r + 'ucev', fut: r + 'urr', sub: [r + 'uc', r + 'uc'], isub: r + 'uce' };
+  });
+  ['porre', 'proporre', 'comporre', 'imporre', 'supporre'].forEach(function (inf) {
+    var r = inf.slice(0, -5);
+    IRR[inf] = { pres: ['pongo', 'poni', 'pone', 'poniamo', 'ponete', 'pongono'].map(function (e) { return r + e; }), part: r + 'posto', impf: r + 'ponev', fut: r + 'porr', sub: [r + 'pong', r + 'pon'], isub: r + 'pone' };
+  });
   // regular verbs that take essere in the passato prossimo
   var ESS_REG = ['arrivare', 'partire', 'entrare', 'tornare', 'restare', 'diventare', 'cadere'];
   var ISC = ['finire', 'capire', 'preferire', 'pulire', 'costruire', 'spedire', 'restituire', 'unire', 'guarire', 'obbedire', 'trasferire'];
@@ -74,7 +83,7 @@
   var SETS = {
     regular: ['parlare', 'mangiare', 'cercare', 'pagare', 'studiare', 'cominciare', 'lavorare', 'abitare', 'ascoltare', 'comprare', 'lasciare', 'viaggiare', 'credere', 'vendere', 'ricevere', 'ripetere', 'dormire', 'sentire', 'partire', 'seguire', 'arrivare', 'tornare'],
     isc: ['finire', 'capire', 'preferire', 'pulire', 'costruire', 'spedire', 'restituire', 'unire', 'guarire', 'obbedire'],
-    irregular: ['essere', 'avere', 'fare', 'andare', 'venire', 'dire', 'stare', 'dare', 'uscire', 'rimanere', 'bere', 'sapere', 'tenere', 'volere', 'potere', 'dovere', 'vedere', 'prendere', 'mettere', 'scrivere', 'leggere', 'aprire', 'chiudere', 'nascere', 'morire', 'scegliere', 'salire', 'vivere', 'decidere', 'rispondere', 'chiedere', 'perdere'],
+    irregular: ['essere', 'avere', 'fare', 'andare', 'venire', 'dire', 'stare', 'dare', 'uscire', 'rimanere', 'bere', 'sapere', 'tenere', 'volere', 'potere', 'dovere', 'vedere', 'prendere', 'mettere', 'scrivere', 'leggere', 'aprire', 'chiudere', 'nascere', 'morire', 'scegliere', 'salire', 'vivere', 'decidere', 'rispondere', 'chiedere', 'perdere', 'tradurre', 'porre'],
     reflexive: ['alzarsi', 'svegliarsi', 'lavarsi', 'vestirsi', 'sposarsi', 'trasferirsi', 'divertirsi', 'sentirsi', 'chiamarsi', 'fermarsi', 'mettersi', 'addormentarsi', 'laurearsi', 'incontrarsi', 'innamorarsi', 'riposarsi', 'prepararsi', 'arrabbiarsi'],
     modal: ['volere', 'potere', 'dovere', 'sapere']
   };

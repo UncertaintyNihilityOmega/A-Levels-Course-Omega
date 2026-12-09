@@ -145,7 +145,7 @@ Writing is where accuracy is trained, because you have time to think about each 
 
 Every month, count the types. You will probably find that two or three categories account for most of your errors (agreement, tense choice and prepositions are common ones). Whatever your own are, they decide your next weeks' grammar practice.
 
-Why does this matter for marks? In Paper 2 Section A, verb endings and adjective endings must be correct, and a slip loses the whole section. In the essays, the accuracy grid distinguishes errors that do not hinder clarity (for example gender or adjective agreement) from errors that hinder (wrong tense formation) and errors that prevent meaning (wrong person of the verb, wrong message, mother-tongue interference). The log tells you which of these you are making, so you can fix the costly ones first.
+Why does this matter for marks? In Paper 2 Section A, verb endings and adjective endings must be correct, and one wrong ending loses that section's mark. In the essays, the accuracy grid distinguishes errors that do not hinder clarity (for example gender or adjective agreement) from errors that hinder (wrong tense formation) and errors that prevent meaning (wrong person of the verb, wrong message, mother-tongue interference). The log tells you which of these you are making, so you can fix the costly ones first.
 
 ## A realistic week
 
@@ -172,7 +172,7 @@ You do not need to give up your weekends. **Seven hours a week**, spread over se
 | | Plan next week; look at your progress | 10 |
 
 :::eg A week in Theme 1 (the family)
-You are in the fortnight on [Theme 1: the changing Italian family](#ita.t1.family). In the first week you do the vocabulary tables on Wednesday and put twelve phrases into Anki (*il tasso di natalità*, *la famiglia allargata*, *ci si sposa*…). On Tuesday you listen to the chapter's interview three times: gist, sentence by sentence, then with the transcript, and you shadow the last four sentences. On Thursday you translate the family passage into Italian from memory of the structures, correct it against the grid, and log three errors. On Saturday you do the timed reading section. On Sunday you record the answer to compulsory question A1 in six minutes and listen to it.
+You are in the fortnight on [Theme 1: the changing Italian family](#ita.t1.family). In the first week, on Tuesday, you listen to the chapter's interview three times: gist, sentence by sentence, then with the transcript, and you shadow the last four sentences. On Wednesday you do the vocabulary tables and put twelve phrases into Anki (*il tasso di natalità*, *la famiglia allargata*, *ci si sposa*…). On Thursday you translate the family passage into Italian from memory of the structures, correct it against the grid, and log three errors. On Saturday you do the timed reading section. On Sunday you record the answer to compulsory question A1 in six minutes and listen to it.
 
 Notice that no single day is long, and that every day touches Italian. At the end of the week you have used all four habits.
 :::

@@ -79,7 +79,7 @@ Many students learn Italian without a teacher in the room. Read [How to learn a 
 
 You prepare for 5 minutes, then speak with a teacher-examiner for 16–18 minutes. The test is recorded and marked by Pearson.
 
-- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes the examiner offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
+- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes the invigilator offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
 - **Task 2, independent research project (10–11 minutes, 42 marks).** A presentation of at most two minutes on at least two written sources you found yourself, then a discussion of your research.
 - The speaking test is taken with your teacher-examiner at a time they choose in a window of five weeks in April and May.
 
@@ -277,7 +277,7 @@ The plan below assumes **about 36 teaching weeks a year**, so 72 in all, and **6
 | Weeks | Stage | What you do |
 |---|---|---|
 | 1–6 | Start here and Foundations | The two guides, then [Sounds, spelling and stress](#ita.f.sounds) and the five other Foundations chapters, one a week. A student with a good GCSE can do them in half the time. |
-| 7–30 | Twelve fortnights | Each fortnight: **one sub-theme chapter and one grammar chapter**, in the order Theme 1, 2, 3, 4. The five skills chapters are spread through these weeks. From week 13 (the second term) start reading your first work in the background, a few pages a week. |
+| 7–30 | Twelve fortnights | Each fortnight: **one sub-theme and one grammar chapter**, in the order Theme 1, 2, 3, 4. Most sub-themes have one chapter; three have two (the North/South divide with organised crime, Fascism in the war, and from dictatorship to democracy), so those fortnights are fuller. The five skills chapters are spread through these weeks. From week 13 (the second term) start reading your first work in the background, a few pages a week. |
 | 31–36 | End of year 1 | The last grammar chapter, [How to study a literary work or a film](#ita.w.study), your first work in full, and the first work on [Speaking: the theme discussion (Task 1)](#ita.sp.card). Read widely over the summer. |
 | 37–48 | Autumn of year 2 | Your second work. **Choose your research project by the autumn of year 2** and start on [Speaking: the independent research project (Task 2)](#ita.sp.irp); the form needs your sources, and it is submitted at least three weeks before the test. |
 | 49–60 | Spring of year 2 | Exam readiness: the three paper guides, mixed practice and the two mock papers in the spring. Do the mock under timed conditions and mark it with the mark scheme. |
@@ -325,7 +325,7 @@ Each chapter ends with an "I can" checklist. Tick them as you go: the box below 
 :::
 
 :::recap
-- A Level Italian (Pearson Edexcel 9IN0) has three papers: **Paper 1** listening, reading, translation into English (2 h, 80 marks, 40%); **Paper 2** translation into Italian and two essays (2 h 40 min, 120 marks, 30%); **Paper 3** speaking (21–23 min, 72 marks, 30%). All papers are linear and no dictionary is allowed.
+- A Level Italian (Pearson Edexcel 9IN0) has three papers: **Paper 1** listening, reading, translation into English (2 h, 80 marks, 40%); **Paper 2** translation into Italian and two essays (2 h 40 min, 120 marks, 30%); **Paper 3** speaking (21–23 min, 72 marks, 30%). The qualification is linear (all three papers at the end) and no dictionary is allowed.
 - Four assessment objectives: AO1 listening and interaction 20%, AO2 reading and responding 30%, AO3 accuracy and range 30%, AO4 culture and society 20%.
 - Four themes, twelve sub-themes; Themes 1, 3 and 4 are about Italy only. The speaking test has one card per sub-theme.
 - Two works: two literary texts, or one literary text and one film, never two films. The research project must not be on a Paper 2 work.

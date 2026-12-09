@@ -155,7 +155,7 @@ for line in tab.splitlines()[2:]:
         got += [(cells[0].strip("*"), cells[1]), (cells[2].strip("*"), cells[3]), (cells[4].strip("*"), cells[5])]
 ok("letter table lists the 21 letters in order", [g[0] for g in got] == list(letters))
 ok("letter names", [g[1] for g in got] == names)
-has("extra letter names", "*i lunga* (*j*), *cappa* (*k*), *doppia vu* (*w*), *ics* (*x*) and *ipsilon* (*y*)")
+has("extra letter names", "*i lunga* (*j*), *cappa* (*k*), *doppia vu* or *vu doppia* (*w*), *ics* (*x*) and *ipsilon* or *i greco* (*y*)")  # names checked on Treccani (vu, ipsilon), 2026-12-09
 # spelling aloud: rebuild the words from the names
 by_name = dict(zip(names, letters))
 def spell(words):

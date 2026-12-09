@@ -64,7 +64,7 @@ pairs = [(21, "ventuno"), (28, "ventotto"), (22, "ventidue"), (23, "ventitré"),
          (14, "quattordici"), (19, "diciannove")]
 for k, w in pairs:
     ok(f"number {k} -> {w}", it(k) == w)
-    ok(f"number {k} in text", w in T or w.replace("mila", "mila ", 1) in T)   # long numbers may be broken after mila
+    ok(f"number {k} in text", w in T.replace("­", ""))   # one word; long ones carry a soft hyphen after mila for the phone view
 ok("31 trentuno", it(31) == "trentuno")
 has("trentuno", "trentuno")
 ok("48 quarantotto", it(48) == "quarantotto")
@@ -271,7 +271,8 @@ ok("open response 1 + 2 + 1", all(s in T for s in ["(a) Quando erano più alte l
 model = re.search(r"A model: \*(.*?)\* Marks:", T).group(1)
 wc = len(model.split())
 ok(f"stretch model about 60 words (got {wc})", 50 <= wc <= 85)
-ok("broken 369.944 in the answer", "trecentosessantanovemila novecentoquarantaquattro" in T)
+ok("369.944 as one word (soft hyphen) in the answer", "*trecentosessantanovemila­novecentoquarantaquattro* (1) (one word)" in T)
+ok("no long number split by a space after mila", not re.search(r"[a-z]mila (uno|due|tre|quattro|cinque|sei|sette|otto|nove|cento|dieci|venti|trenta|quaranta|cinquanta|sessanta|settanta|ottanta|novanta)[a-z]*", T))
 for w in ["uno virgola diciotto", "trentuno virgola nove", "quarantatré virgola due per cento"]:
     has("exam answer words", w)
 

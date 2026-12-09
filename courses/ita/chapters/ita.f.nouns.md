@@ -25,7 +25,7 @@ A: *Gli* sounds like the "lli" of "million"; *gn* like the "ni" of "onion". Both
 The specification's grammar list (Appendix 3 of the Pearson Edexcel A Level Italian specification, Issue 3) says A Level students must control **nouns** (gender, singular and plural), **articles** (definite, indefinite, partitive, and article + preposition: *al, sul, nel, dal, dell'*) and **adjectives** (agreement, position, the short forms *buon, bel, san*, adjectives used as nouns, and the demonstratives *quel, quello, quell', quei, quegli, quelle*). GCSE grammar is assumed, so these are not "extra" points: the examiners expect them to be secure from the start.
 
 :::exam How errors in these structures are marked
-- **Paper 2, Section A (translation into Italian, 20 marks)**: the passage is cut into 20 sections, 1 mark each. Accent slips and spelling slips that are not grammatical are tolerated, but **verb endings and adjective endings must be correct** (Pearson's mark scheme). A wrong article is also a grammar error inside its section.
+- **Paper 2, Section A (translation into Italian, 20 marks)**: the passage is cut into 20 sections, 1 mark each. Accent slips and spelling slips that are not grammatical are tolerated, but **verb endings and adjective endings must be correct** (Pearson's mark scheme). The rule does not name articles, but a wrong article (*il* for *la*) is a grammar error, not a spelling slip, so treat it as an ending you must get right.
 - **Paper 2 essays and Paper 3 speaking**: the AO3 grids separate errors by how much they hurt. Errors that **do not hinder clarity** include gender and adjective agreement; errors that **hinder** include wrong tense formation; errors that **prevent meaning** include the wrong person of the verb. So a stray feminine ending will not wreck an essay, but it keeps you out of the top "accurate throughout" band.
 - **Paper 1**: no marks for the quality of your Italian in Sections A and B, but you must understand agreement to read: *le sue amiche* tells you that *sue* belongs to many feminine things.
 :::
@@ -386,12 +386,12 @@ Two points: **vivere** and **abitare** both mean "to live" (reside) and either i
 
 | Section | Accept | Reject |
 |---|---|---|
-| 1 Le nonne di Chiara | Chiara's grandmothers | the grandmothers of Chiara's (word order lost) |
+| 1 Le nonne di Chiara | Chiara's grandmothers | Chiara's grandmother (singular: the number is wrong) |
 | 2 hanno | have | had |
 | 3 delle belle case, | some lovely / beautiful houses | some beautiful house |
 | 4 ma i nipoti | but the grandchildren / grandsons | but the nephews (wrong in context) |
 | 5 preferiscono i loro | prefer their | prefer the their |
-| 6 piccoli appartamenti in città. | small flats / apartments in the city / town | little apartments in city (missing article is tolerated if meaning is clear) |
+| 6 piccoli appartamenti in città. | small flats / apartments in the city / town | small flat in the city (singular: the number is wrong) |
 
 *Nipoti* is the trap: here it must be grandchildren, because the sentence is about grandmothers; and *delle belle case* shows partitive + feminine plural *bello* in one phrase.
 :::

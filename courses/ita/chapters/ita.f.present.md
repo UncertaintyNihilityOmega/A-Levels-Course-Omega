@@ -26,7 +26,7 @@ The grammar list of the specification (Appendix 3) names, for verbs, the **regul
 
 :::exam Why the endings are worth drilling
 - **Error levels in the AO3 grids** (Paper 2 essays and Paper 3): errors that **do not hinder clarity** are things like gender and adjective agreement; errors that **hinder** include wrong tense formation; errors that **prevent meaning** include the wrong person of the verb, the wrong message and mother-tongue interference. A wrong verb ending is therefore more costly than a wrong article.
-- **Paper 2 Section A**: "verb endings and adjective endings must be correct and are not spelling errors" (Pearson's mark scheme), so *io mangia* loses the section even though the spelling is "nearly right".
+- **Paper 2 Section A**: verb endings and adjective endings must be correct, and a wrong ending is not treated as a spelling slip (Pearson's mark scheme), so *io mangia* loses the section even though the spelling is "nearly right".
 - **Paper 3**: the interaction examples in Pearson's sample material are in the *Lei* form (*Capisce quello che voglio dire? Che cosa pensa di…? È d'accordo con me?*). In the speaking test you speak to the examiner as *Lei*, and you answer questions about yourself with *io*.
 :::
 

@@ -296,7 +296,7 @@ In novels, history books and many essays on the set works, a third past tense ap
 | 3 dai nonni in campagna. | at my grandparents' in the country(side). | from the grandparents in the countryside |
 | 4 La mattina | In the morning | The morning |
 | 5 mi svegliavo presto | I woke up early / I used to wake up early | I woke me up |
-| 6 perché i galli cantavano, | because the roosters / cockerels were crowing / singing, | because the roosters sang (loses the background) |
+| 6 perché i galli cantavano, | because the roosters / cockerels were crowing / singing, | because the roosters have sung |
 | 7 e dopo colazione | and after breakfast | and after the breakfast |
 | 8 aiutavo il nonno nell'orto. | I helped / used to help my grandfather in the vegetable garden. | I help |
 | 9 Un giorno | One day | A day |
@@ -325,13 +325,13 @@ The sections that carry the tense choice: **5, 6 and 8** are habits and backgrou
 | 9 she arrived late | è arrivata tardi | *ha arrivato*, *è arrivato* (the grandmother is feminine) |
 | 10 because it was raining | perché pioveva | *perché ha piovuto*, *perché piove* |
 | 11 and the bus | e l'autobus | *e il autobus* |
-| 12 did not come. | non passava / non arrivava. | *non è passato* (a repeated or continuing situation, not one event), *non veniva* |
+| 12 did not come. | non passava / non arrivava. (also *non è passato / non è arrivato*) | *non è passata* (*l'autobus* is masculine), *non passato* (no helper) |
 
-The pattern of the passage is the pattern of the lesson: sections 1, 2, 6, 7, 10 and 12 are background or habit (imperfetto); section 9 is the single event (passato prossimo with *essere*, agreed with *nonna*).
+The pattern of the passage is the pattern of the lesson: sections 1, 2, 6, 7 and 10 are background or habit (imperfetto); section 9 is the single event (passato prossimo with *essere*, agreed with *nonna*). Section 12 can go either way: *non passava* presents the bus not coming as part of the background, *non è passato* as a second event, and both are correct.
 :::
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: la nonna e l'autobus" data-chunks="When I was a child, ~ Quando ero piccolo / Quando ero piccola ~ Quando ero un bambino / Quando ero una bambina ~ Quando sono stato piccolo | we lived ~ abitavamo ~ vivevamo ~ abbiamo abitato / abitiamo | in a small flat ~ in un piccolo appartamento ~ in un appartamento piccolo ~ in una piccolo appartamento | in Naples. ~ a Napoli. ~ ~ in Napoli | Every Sunday ~ Ogni domenica ~ ~ Tutta la domenica | my grandmother came to lunch ~ mia nonna veniva a pranzo ~ la mia nonna veniva a pranzo ~ mia nonna è venuta a pranzo | and brought a cake. ~ e portava un dolce. ~ e portava una torta ~ e ha portato | One day ~ Un giorno ~ ~ Una giorno | she arrived late ~ è arrivata tardi ~ ~ ha arrivato / è arrivato | because it was raining ~ perché pioveva ~ ~ perché ha piovuto / perché piove | and the bus ~ e l'autobus ~ e il bus ~ e il autobus | did not come. ~ non passava. ~ non arrivava / non veniva ~ non è passato"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: la nonna e l'autobus" data-chunks="When I was a child, ~ Quando ero piccolo / Quando ero piccola ~ Quando ero un bambino / Quando ero una bambina ~ Quando sono stato piccolo | we lived ~ abitavamo ~ vivevamo ~ abbiamo abitato / abitiamo | in a small flat ~ in un piccolo appartamento ~ in un appartamento piccolo ~ in una piccolo appartamento | in Naples. ~ a Napoli. ~ ~ in Napoli | Every Sunday ~ Ogni domenica ~ ~ Tutta la domenica | my grandmother came to lunch ~ mia nonna veniva a pranzo ~ ~ mia nonna è venuta a pranzo / la mia nonna veniva a pranzo | and brought a cake. ~ e portava un dolce. ~ e portava una torta ~ e ha portato | One day ~ Un giorno ~ ~ Una giorno | she arrived late ~ è arrivata tardi ~ ~ ha arrivato / è arrivato | because it was raining ~ perché pioveva ~ ~ perché ha piovuto / perché piove | and the bus ~ e l'autobus ~ e il bus ~ e il autobus | did not come. ~ non passava. ~ non arrivava / non veniva / non è passato / non è arrivato ~ non è passata"></div>
 :::
 
 :::eg Spot the error: a student's translation of "Yesterday my sister woke up late and missed the bus."

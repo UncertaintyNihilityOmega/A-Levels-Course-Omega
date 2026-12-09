@@ -76,6 +76,10 @@ Pearson's site (the `papers` link below).
   Model answers are built band by band (4–6 → 7–9 → 10–12), never only the top answer.
 - Never claim a mark the real scheme would not give, and never invent a Pearson rule: if FACTS.md does not say it,
   leave it out.
+- Put Pearson wording in quotation marks only where FACTS.md itself quotes it; otherwise paraphrase. A conclusion you
+  draw from a FACTS.md rule (e.g. *e* for *è* treated like *a* for *ha*) is labelled as yours ("probably", "expect
+  it to"). Never name FACTS.md, COURSE.md or a package in chapter text: say "Pearson's mark scheme", "the 2025
+  examiners' report" or "Pearson's instructions for Paper 3".
 
 ## Data, facts and sources
 - Theme facts must be **current, dated and sourced**: ISTAT (istat.it), Eurostat, Bank of Italy, government sites

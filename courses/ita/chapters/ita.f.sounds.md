@@ -30,7 +30,7 @@ A: The repeat button.
 | **Every written answer** | Accuracy is marked in the essays (AO3) | Accents and double letters are part of your accuracy |
 
 :::exam One spelling error that is not a slip
-The examiners' report on Paper 2 in June 2025 treated *a* for *ha* as a grammatical spelling error and withheld the mark. The silent *h* is the whole difference between "at" and "he or she has". The same kind of error is *e* for *è* ("and" for "is"). Learn the small words in this chapter early: they decide marks in every paper.
+The examiners' report on Paper 2 in June 2025 treated *a* for *ha* as a grammatical spelling error and withheld the mark. The silent *h* is the whole difference between "at" and "he or she has". The report does not mention *e* for *è* ("and" for "is"), but it is the same kind of error: a missing accent that turns the verb into a different word. Expect it to lose the mark too. Learn the small words in this chapter early: they decide marks in every paper.
 :::
 
 ## The alphabet
@@ -47,7 +47,7 @@ The traditional Italian alphabet has **21 letters**: five vowels (*a, e, i, o, u
 | **r** | erre | **s** | esse | **t** | ti |
 | **u** | u | **v** | vu | **z** | zeta |
 
-The extra letters are called *i lunga* (*j*), *cappa* (*k*), *doppia vu* (*w*), *ics* (*x*) and *ipsilon* (*y*). Say *doppia* (double) before a doubled letter: *doppia enne* is *nn*. An accent is spoken as *accento grave* or *accento acuto*.
+The extra letters are called *i lunga* (*j*), *cappa* (*k*), *doppia vu* or *vu doppia* (*w*), *ics* (*x*) and *ipsilon* or *i greco* (*y*). Say *doppia* (double) before a doubled letter: *doppia enne* is *nn*. An accent is spoken as *accento grave* or *accento acuto*.
 
 :::def L'accento tonico (stress)
 The syllable of a word that is said with more force and length. Every Italian word of more than one syllable has one. The stress is not usually written: you must learn the rules below.
@@ -106,7 +106,7 @@ Most consonants work as in English: *b, d, f, l, m, n, p, t, v*. The differences
 - ***s*** is as in *sit* at the start of a word (*sole*), after another consonant, and when doubled (*cassa*). Between two vowels it is often voiced like *z* (*casa*) in the north and unvoiced in the south, and either is understood. Before *b, d, g, l, m, n, r, v* it is always voiced like *z*: *sbaglio* (mistake), *smettere* (to stop), *svegliarsi* (to wake up).
 - ***q*** is always followed by *u*, and *qu* sounds like *kw*: *quando* (when), *questo* (this), *quattro* (four). In *acqua* (water) the *cq* is a double: hold the *k* before the *kw*.
 - ***h*** is **always silent**. It exists to tell words apart (*ho* "I have" and *o* "or"; *ha* "has" and *a* "to"; *hanno* "they have" and *anno* "year") and, after *c* and *g*, to keep the sound hard (next section).
-- ***z*** has two sounds, *ts* as in *cats* and *dz* as in *adds*, and no firm spelling rule: *zio* (uncle), *grazie* (thanks), *pizza*, *stazione* (station) and *forza* (strength) have *ts*; *zero* (zero), *zona* (zone), *zebra* and *mezzo* (half) have *dz*. Words ending in *-zione* and *-zia* always have *ts*. Learn each word as you meet it; a wrong choice never changes the meaning.
+- ***z*** has two sounds, *ts* as in *cats* and *dz* as in *adds*, and no firm spelling rule: *zio* (uncle), *grazie* (thanks), *pizza*, *stazione* (station) and *forza* (strength) have *ts*; *zero* (zero), *zona* (zone), *zebra* and *mezzo* (half) have *dz*. Words ending in *-zione* and *-zia* always have *ts*. Learn each word as you meet it; a wrong choice almost never changes the meaning, and the pronunciation varies by region.
 - ***j, k, w, x, y*** appear only in loanwords and are said roughly as in the source language.
 
 ## C and G: hard and soft
@@ -300,7 +300,7 @@ Italian avoids two vowels meeting, so a short word drops its final vowel and an 
 :::
 
 :::warn Qual è has no apostrophe
-*Qual è* (which is) is written without an apostrophe, because *quale* loses only its last vowel and does not need one. *Qual'è* is a very common error. Compare *un'amica*, where the apostrophe is needed, with *un amico*, where it is wrong.
+*Qual è* (which is) is written without an apostrophe, because *qual* is a shortened form that also stands before a consonant (*qual buon vento*, what good wind), and a shortened form of that kind takes no apostrophe. *Qual'è* is a very common error. Compare *un'amica*, where the apostrophe is needed, with *un amico*, where it is wrong.
 :::
 
 ## Rhythm, linking and intonation
@@ -320,7 +320,7 @@ Italian avoids two vowels meeting, so a short word drops its final vowel and an 
 <div class="widget" data-w="ita-listen" data-title="Come ti chiami? Come si scrive?" data-text="A: Come ti chiami? | B: Mi chiamo Chiara. | A: Come si scrive? | B: Ci, acca, i, a, erre, a. | A: Sei di Bologna? | B: No, sono di Genova, ma abito a Milano. | A: Ah sì? E perché sei qui? | B: Perché studio all'università. | A: Studi lingue? | B: No, scienze, ma amo la musica e la città vecchia."></div>
 :::
 
-Listen to the dialogue first, then replay it sentence by sentence with the repeat button and copy the pitch of each question. *Ah sì?* and *Studi lingue?* rise; *Come ti chiami?* and *Dove abiti?* fall.
+Listen to the dialogue first, then replay it sentence by sentence with the repeat button and copy the pitch of each question. The yes-no questions *Sei di Bologna?*, *Ah sì?* and *Studi lingue?* rise; the questions with a question word, *Come ti chiami?* and *Perché sei qui?*, usually fall.
 
 :::html
 <div class="widget" data-w="ita-listen" data-title="Consonanti doppie e suoni c, g, sc, gn, gli" data-hide="1" data-rate="0.8" data-text="Oggi ho sete e ho comprato sette bottiglie d'acqua. | Il nonno ha un cappello nuovo e la nonna ha i capelli corti. | Nella scatola ci sono una penna, una pala e una palla. | Voglio mangiare un gelato al cioccolato con la panna. | Ogni giorno la mia famiglia fa colazione con il pane e la marmellata. | Quest'anno vado in montagna a sciare con una sciarpa lunga. | Il pesce è fresco, ma la signora non vuole gli gnocchi. | Che cosa c'è sotto il ghiaccio? C'è l'acqua di un lago."></div>
@@ -378,7 +378,7 @@ Q: [4 marks] ★ Say whether the underlined letters are hard or soft, and give t
 A: (a) hard *g* (*gh* before *i*) (1). (b) soft *cc* (*tch*), because *cci* is a double soft *c* (1). (c) soft *c*, *ch*, with *cie* soft before *e* (1). (d) hard *c*, *k*, because *ch* keeps it hard (1).
 Q: [5 marks] ★★ In a translation into Italian, a student writes five words. For each, say whether the examiners would probably credit the section. (a) *citta* for *città* (b) *sete* for *sette* (seven) (c) *a* for *ha* (d) *perche* for *perché* (e) *e* for *è* (is).
 H: Pearson tolerates non-grammatical accent and spelling slips unless they change the word, are ambiguous, or are in the wrong language.
-A: (a) Credit: a non-grammatical accent slip, the word is clear (1). (b) No credit: *sete* is a different word (thirst), so it is ambiguous (1). (c) No credit: *a* for *ha* is a grammatical spelling error (the 2025 report) (1). (d) Credit: only the accent is missing and the word is clear (1). (e) Likely no credit: *e* is "and", a different word, and the verb is missing: the same kind of error as (c) (1).
+A: (a) Credit: a non-grammatical accent slip, the word is clear (1). (b) No credit: *sete* is a different word (thirst), so it is ambiguous (1). (c) No credit: *a* for *ha* is a grammatical spelling error (the 2025 report) (1). (d) Credit: only the accent is missing and the word is clear (1). (e) Probably no credit: *e* is "and", a different word, and the verb is missing. The 2025 report does not mention this slip, but it is the same kind of error as (c) (1).
 Q: [6 marks] ★★ Give the number of syllables and mark the stressed syllable in capitals: (a) *università* (b) *telefono* (c) *mangiano* (d) *caffè* (e) *famiglia* (f) *capitano* (the captain).
 A: (a) 5: *u-ni-ver-si-TÀ* (1). (b) 4: *te-LE-fo-no* (1). (c) 3: *MAN-gia-no* (1). (d) 2: *caf-FÈ* (1). (e) 3: *fa-MI-glia* (1). (f) 4: *ca-pi-TA-no* (1).
 Q: [5 marks] ★★ Correct the five errors in this message. *Quest'anno vorrei visitare la citta di Venezia perchè e molto bella. Mia sorella dice che ci sono un'infinità di ponti, ma qual'è il piu famoso?*

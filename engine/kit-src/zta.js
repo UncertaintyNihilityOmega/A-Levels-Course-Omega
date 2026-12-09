@@ -161,7 +161,7 @@ function widget(name, attrs, probe) {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Widget test: ${esc(name)}</title>
 <style>${ASSETS.css}</style><style>
 .wt-bar{position:sticky;top:0;z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--rule);font:14px var(--f-body,system-ui)}
-.wt-bar code{font-size:12px;color:var(--ink-2)}.wt-main{padding:16px;margin:0 auto;max-width:760px}.phone .wt-main{max-width:380px;outline:1px dashed var(--rule)}
+.wt-bar code{font-size:12px;color:var(--ink-2);min-width:0;overflow-wrap:anywhere}.wt-main{padding:16px;margin:0 auto;max-width:760px}.phone .wt-main{max-width:380px;outline:1px dashed var(--rule)}
 .wt-err{color:var(--red);white-space:pre-wrap;font:13px monospace}</style></head>
 <body class="app s-${c.id}"><div class="wt-bar"><b>${esc(name)}</b><code>${esc(attrs)}</code>
 <a href="?">light</a> · <a href="?dark">dark</a> · <a href="?phone">phone</a> · <a href="?dark&phone">phone + dark</a></div>

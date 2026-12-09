@@ -48,6 +48,11 @@ const R = {
   scegliere: ['scelgo scegli sceglie scegliamo scegliete scelgono', 'scelto', 'a', 'scegliev', 'sceglier', 'sceglie', 'scelga scelga scelga scegliamo scegliate scelgano', 'scegli scelga scegliamo scegliete scelgano'],
   morire: ['muoio muori muore moriamo morite muoiono', 'morto', 'e', 'moriv', 'morir', 'mori', 'muoia muoia muoia moriamo moriate muoiano', 'muori muoia moriamo morite muoiano'],
   salire: ['salgo sali sale saliamo salite salgono', 'salito', 'e', 'saliv', 'salir', 'sali', 'salga salga salga saliamo saliate salgano', 'sali salga saliamo salite salgano'],
+  tradurre: ['traduco traduci traduce traduciamo traducete traducono', 'tradotto', 'a', 'traducev', 'tradurr', 'traduce', 'traduca traduca traduca traduciamo traduciate traducano', 'traduci traduca traduciamo traducete traducano'],
+  produrre: ['produco produci produce produciamo producete producono', 'prodotto', 'a', 'producev', 'produrr', 'produce', 'produca produca produca produciamo produciate producano', 'produci produca produciamo producete producano'],
+  ridurre: ['riduco riduci riduce riduciamo riducete riducono', 'ridotto', 'a', 'riducev', 'ridurr', 'riduce', 'riduca riduca riduca riduciamo riduciate riducano', 'riduci riduca riduciamo riducete riducano'],
+  porre: ['pongo poni pone poniamo ponete pongono', 'posto', 'a', 'ponev', 'porr', 'pone', 'ponga ponga ponga poniamo poniate pongano', 'poni ponga poniamo ponete pongano'],
+  proporre: ['propongo proponi propone proponiamo proponete propongono', 'proposto', 'a', 'proponev', 'proporr', 'propone', 'proponga proponga proponga proponiamo proponiate propongano', 'proponi proponga proponiamo proponete propongano'],
   // reflexive verbs: present and subjunctive without pronouns; the imperative is written out
   alzarsi: ['alzo alzi alza alziamo alzate alzano', 'alzato', 'e', 'alzav', 'alzer', 'alza', 'alzi alzi alzi alziamo alziate alzino', 'alzati|si alzi|alziamoci|alzatevi|si alzino'],
   sposarsi: ['sposo sposi sposa sposiamo sposate sposano', 'sposato', 'e', 'sposav', 'sposer', 'sposa', 'sposi sposi sposi sposiamo sposiate sposino', 'sposati|si sposi|sposiamoci|sposatevi|si sposino'],
