@@ -1,12 +1,12 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-08 · LEAD · 9IN0 spec Issue 3 + June 2025 papers/MS/reports in FACTS.md; 57 chapters in 22 packages; COURSE.md rules and verified links; gold ita.t1.family (7,600 words) with ita-listen and ita-transmark widgets
+Last: 2026-12-09 · WRITE P1 · ita.overview (4,147 words), ita.howto (3,528), ita.f.sounds (6,057); all pass check and phone; no new widgets (ita-listen used, probed clean); overview figure data/ita.overview-figs.py; reviewer: see Writer's notes in packages/P1.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-08
-- P1: open
-- P2: open
+- P1: written 2026-12-09
+- P2: writing 2026-12-09
 - P3: open
 - P4: open
 - P5: open
