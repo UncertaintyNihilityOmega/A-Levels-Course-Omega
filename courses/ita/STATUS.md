@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · REVIEW P1, P2, P3, P4 · 1 item (ita.f.words: rewrite the unnatural eventualmente stretch sentence). Fixed myself: ita-verbs engine gains -durre/-porre verbs (tradurre, porre and compounds; test 6,673 checks, 46 verbs); e for è labelled as inference; letter names checked on Treccani; qual è reason; overview invigilator, 15 theme chapters vs 12 fortnights; ita.f.past wrong rejects (roosters sang, non è passato) and widget/table mismatch; ita.f.nouns contradictory Reject cells and invented article rule; quoted Pearson paraphrase; FACTS named in student text; long numbers one word with soft hyphen; ita.g.future stem explanation. COURSE.md rule on quoting Pearson and inferences; P5/P6 widget notes; REQUESTS: probe bar wrap. All 12 pass check and phone.
+Last: 2026-12-09 · WRITE P6 · ita.g.imperative (6,013 words), ita.g.passive (6,592), ita.g.relatives (7,141); checks ok, phone ok; no new widget, ita-verbs imperativo (regular, irregular, reflexive) probed light/dark/phone clean; tables rebuilt by rule and compared with the ita-verbs engine; dated passive facts web-checked; AO3 bands on the three-stage paragraph labelled as my reading; see Writer's notes in packages/P6.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,8 +9,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: reviewed 2026-12-09
 - P3: reviewed 2026-12-09
 - P4: reviewed 2026-12-09
-- P5: open
-- P6: open
+- P5: writing 2026-12-09
+- P6: written 2026-12-09
 - P7: open
 - P8: open
 - P9: open
