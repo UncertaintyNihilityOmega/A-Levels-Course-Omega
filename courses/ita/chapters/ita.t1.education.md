@@ -146,7 +146,7 @@ Compulsory schooling and the law behind it are the sort of precise facts that ea
 | 2024–2025 | Law 70 of 2024; law 150 of 2024; law 164 of 2025 | Bullying law; conduct mark counts; the exam is renamed *esame di maturità* and the oral becomes compulsory. |
 
 :::key Dates to quote (and how to say them)
-- *Dal 2007 l'istruzione è obbligatoria per dieci anni, dai sei ai sedici anni.* Since 2007 education is compulsory for ten years, from six to sixteen.
+- *Dal 2007 l'istruzione è obbligatoria per dieci anni, dai sei ai sedici anni.* Since 2007 education has been compulsory for ten years, from six to sixteen.
 - *Fino ai diciotto anni i giovani hanno il diritto-dovere di studiare o di formarsi.* Until eighteen young people have the right and the duty to study or train.
 - *Dal 1969 chi ha un diploma quinquennale può iscriversi a qualsiasi corso universitario.* Since 1969 anyone with a five-year diploma can enrol on any university course.
 :::
@@ -697,7 +697,7 @@ A: A model: *Tra il 2019 e il 2025 il Mezzogiorno ha perso 150mila giovani laure
 - 14
 - 18
 - 19
-> Education is compulsory for ten years, from 6 to 16 (law 296 of 2006). 14 was the limit before 2007; 18 is the age until which the *diritto-dovere* to study or train applies; 19 is the usual end of upper secondary school.
+> Education is compulsory for ten years, from 6 to 16 (law 296 of 2006). 14 was the limit set in 1962 with the *scuola media unica*; 18 is the age until which the *diritto-dovere* to study or train applies; 19 is the usual end of upper secondary school.
 ? In the *esame di maturità* of 2026, what happens to a candidate who refuses to take the oral?
 + The candidate does not pass, whatever the total.
 - The candidate passes if the written papers give 60.

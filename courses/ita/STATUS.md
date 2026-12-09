@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · WRITE P8 · ita.t1.education (9.5k words incl. markup) and ita.t1.work (8.9k) written to the gold pattern; checks ok, phone ok; ita-listen and ita-transmark unchanged and re-probed clean (light, dark, phone); figures data/ita.t1.education-figs.py and data/ita.t1.work-figs.py. Reviewer: package notes list the figures read on primary sources (Eurostat API, ISTAT, Consob, Normattiva) and the ones only seen in press coverage (graduate emigration 2024, ISTAT 2022 family-firm shares, AlmaLaurea 2026, INL 2024, MIM enrolments); 5 new links curl-checked.
+Last: 2026-12-09 · REVIEW P5, P6, P7, P8 · 1 REVIEW item (ita.t1.work: update INL resignations to 2025). Fixed myself: passive (agreement vs accuracy grid, structure count, 1946 dates, mixed tenses, si label), subj1 count, pasttenses figure redrawn + quiz note, subj2 transmark alternatives, imperative card claim, nonfinite unverified examiner claim, work (offra, compagnia, quoted band words, Next), education (tense, quiz note). P8 press figures spot-checked on Eurostat API, ISTAT, INL, AlmaLaurea, MIM, AUB: all correct. nonfinite length judged earned. COURSE.md rule: recount feature counts in checks; no unquoted examiner claims.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,11 +9,11 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: reviewed 2026-12-09
 - P3: reviewed 2026-12-09
 - P4: reviewed 2026-12-09
-- P5: written 2026-12-09
-- P6: written 2026-12-09
-- P7: written 2026-12-09
-- P8: written 2026-12-09
-- P9: open
+- P5: reviewed 2026-12-09
+- P6: reviewed 2026-12-09
+- P7: reviewed 2026-12-09
+- P8: reviewed 2026-12-09
+- P9: writing 2026-12-09
 - P10: open
 - P11: open
 - P12: open

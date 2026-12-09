@@ -100,7 +100,7 @@ A rule that reserves a minimum share of seats (for example on a company board) f
 :::
 
 :::warn False friends in this topic
-*Licenziare* means to dismiss, not to license. *Le dimissioni* is resignation (you give it yourself); a dismissal is *il licenziamento*. *Assumere* means to hire, not to assume. *Il colloquio* is a job interview. *Attuale* means current, not actual. *Il lavoro* is work in general and also a particular job; *l'impiego* is a job; *una ditta* is a firm, while *la compagnia* is rarely a business company. *Il manager* is a manager, but *il capo* is the boss.
+*Licenziare* means to dismiss, not to license. *Le dimissioni* is resignation (you give it yourself); a dismissal is *il licenziamento*. *Assumere* means to hire, not to assume. *Il colloquio* is a job interview. *Attuale* means current, not actual. *Il lavoro* is work in general and also a particular job; *l'impiego* is a job; *una ditta* is a firm, while *la compagnia* is a company only in set phrases (*compagnia aerea, compagnia di assicurazioni*): the firm you work for is *l'azienda*. *Il manager* is a manager, but *il capo* is the boss.
 :::
 
 ## Work and the Republic
@@ -393,7 +393,7 @@ Many opinion expressions about what should happen take the subjunctive, while ex
 - Same subject, no *che*: *bisogna investire nei nidi* (infinitive).
 :::
 
-The subjunctives here are *offra* (*offrire*), *faccia* (*fare*), *siano* (*essere*) and *cresca* (*crescere*): the last is regular, the others are irregular or semi-irregular and have to be learnt. See [The subjunctive (1): present and past](#ita.g.subj1).
+The subjunctives here are *offra* (*offrire*), *faccia* (*fare*), *siano* (*essere*) and *cresca* (*crescere*): *offra* and *cresca* are regular, while *faccia* and *siano* are irregular and have to be learnt. See [The subjunctive (1): present and past](#ita.g.subj1).
 
 ### 5. Cause and means with the gerund
 
@@ -528,7 +528,7 @@ Accent and non-grammatical spelling slips are tolerated, but **verb and adjectiv
 :::tip Choices that make translating into Italian safer
 - *Dal* + year + present for "since … has been": *Dal 2017 una legge permette*, not *ha permesso*.
 - *Purché* and *benché* need the subjunctive: *ci sia*, *si stia diffondendo*; the indicative after them is an error.
-- "Company" is *azienda*, *impresa* or *società*, never *compagnia*.
+- "Company" (an employer) is *azienda*, *impresa* or *società*; *compagnia* is only for airlines, insurers and similar set phrases.
 - "Fewer than one in ten" is *meno di uno su dieci*: *di*, not *che*, before a number.
 :::
 
@@ -576,7 +576,7 @@ Relevant but **straightforward and generalised**: no figure, one reason, an opin
 **A 7–9 answer (AO4 7–9, AO3 7–9).**
 *Secondo Eurostat, nel 2025 lavorava il 58% delle donne italiane tra i 20 e i 64 anni, contro il 71% della media europea. Credo che il motivo principale sia la difficoltà di conciliare lavoro e famiglia, perché ci sono pochi asili nido: poco più di 31 posti ogni 100 bambini. Inoltre, molte madri lasciano il lavoro dopo la nascita di un figlio.*
 
-Now there is a **pertinent fact**, a clear main reason with a second fact, and a subjunctive (*credo che … sia*). It earns "some analysis". What is missing: the facts are listed, not connected, and there is no conclusion.
+Now there is a **pertinent fact**, a clear main reason with a second fact, and a subjunctive (*credo che … sia*). It shows some analysis. What is missing: the facts are listed, not connected, and there is no conclusion.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
 *Il dato nazionale nasconde una frattura: nel 2025 in provincia di Bolzano lavorava il 74% delle donne, ma in Campania, in Calabria e in Sicilia circa il 37%. Questo suggerisce che il problema non sia solo culturale. Nelle regioni del Sud gli asili nido coprono meno di venti bambini su cento, mentre la media nazionale è di 31,6, e non credo che sia una coincidenza. Inoltre quasi il 70% delle dimissioni di genitori convalidate nel 2024 riguardava madri. Benché la legge preveda dal 2022 dieci giorni di congedo di paternità obbligatorio, è un tempo molto breve. Se ci fossero più nidi e un congedo più lungo per i padri, penso che più donne resterebbero al lavoro. Lei è d'accordo che siano soprattutto i servizi a fare la differenza?*
@@ -719,4 +719,4 @@ A: A model: *Tra il 2019 e il 2025 la quota di occupati che lavora da casa, alme
 
 Links checked 8 December 2026.
 :::
-Next: [Theme 2: music](#ita.t2.music) begins Theme 2, the culture of Italy, with Italian music.
+Next: [Theme 2: music](#ita.t2.music) begins Theme 2, political and artistic culture in Italian-speaking countries, with music.

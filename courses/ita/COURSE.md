@@ -137,6 +137,9 @@ write about AQA, OCR or CAIE Italian (none offers A Level Italian now).
 - Checks files (`checks/<id>.py`) recompute every number (statistics, percentages, word counts of model answers and
   translation passages, the `(1)`s against `[n marks]`) and test every conjugation or agreement table against a
   rule; they assert that key strings appear in the chapter so drift is caught.
+- (Review P5–P8) A commentary that counts features of a model ("five subjunctives", "six relative pronouns", "four
+  sentences") is recounted in the checks file: two such counts were wrong. Never say what examiners "do not
+  penalise" or put band words in quotation marks unless FACTS.md has them; give your own reading as yours.
 - Quizzes: wrong options are real misconceptions (false friends, wrong mood, English word order, a fact from the
   wrong year).
 

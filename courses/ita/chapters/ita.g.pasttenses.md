@@ -38,18 +38,18 @@ The tense of an action that was **already finished** before another moment in th
 The idea is a line of time with two points in the past. The **later** point is the one you are talking about (*quando sono arrivato*); the **earlier** one (*il treno era partito*) takes the trapassato. If there is only one past moment in the sentence, there is nothing to be "before" and you do not need the trapassato.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 260" role="img" aria-label="Diagram of narrative tenses. A box labelled Trapassato: the earlier action, example Era già partito (he had already left), has an arrow pointing down to a box labelled Passato remoto or passato prossimo: the event, example Arrivò or È arrivato. A third dashed box below, with no arrow, is labelled Imperfetto: the background, example Pioveva.">
-<rect class="fm s-acc sw2" x="15" y="14" width="310" height="52"/>
-<text class="tl" x="27" y="35">Trapassato: the earlier action</text>
-<text class="tl" x="27" y="55">Era già partito. (He had already left.)</text>
-<line class="ln" x1="170" y1="70" x2="170" y2="100" marker-end="url(#ah)"/>
-<rect class="fm s-acc sw2" x="15" y="112" width="310" height="52"/>
-<text class="tl" x="27" y="133">Passato remoto or prossimo: the event</text>
-<text class="tl" x="27" y="153">Arrivò. / È arrivato. (He arrived.)</text>
-<rect class="fm s-acc sw2 dash" x="15" y="190" width="310" height="52"/>
-<text class="tl" x="27" y="211">Imperfetto: the background</text>
-<text class="tl" x="27" y="231">Pioveva. (It was raining.)</text>
-</svg><figcaption>Three layers of a story. Time runs downwards from the earlier action to the event; the imperfetto (dashed box) is not a step in the sequence but the scene in which the events happen.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 250" role="img" aria-label="Diagram of narrative tenses. A box labelled Trapassato: the earlier action, example Era già partito (he had already left), has an arrow pointing down to a box labelled Passato remoto or passato prossimo: the event, example Arrivò or È arrivato. A dashed frame drawn around both boxes is labelled Imperfetto: the background to the whole scene, example Pioveva.">
+<rect class="s-acc sw2 dash" x="4" y="4" width="332" height="242" fill="none"/>
+<rect class="fm s-acc sw2" x="16" y="16" width="308" height="52"/>
+<text class="tl" x="28" y="37">Trapassato: the earlier action</text>
+<text class="tl" x="28" y="57">Era già partito. (He had already left.)</text>
+<line class="ln" x1="170" y1="72" x2="170" y2="102" marker-end="url(#ah)"/>
+<rect class="fm s-acc sw2" x="16" y="112" width="308" height="52"/>
+<text class="tl" x="28" y="133">Passato remoto or prossimo: the event</text>
+<text class="tl" x="28" y="153">Arrivò. / È arrivato. (He arrived.)</text>
+<text class="tl" x="16" y="204">Imperfetto: the background to it all</text>
+<text class="tl" x="16" y="226">Pioveva. (It was raining.)</text>
+</svg><figcaption>Three layers of a story. Time runs downwards from the earlier action to the event; the imperfetto (the dashed frame around both) is not a step in the sequence but the scene in which the events happen.</figcaption></figure>
 :::
 
 ### Forming the trapassato prossimo
@@ -334,7 +334,7 @@ The sections that catch most candidates:
 
 ## Translation into Italian: the trapassato at work
 
-Because the passato remoto is not a production target, the Paper 2 translation tasks that involve the past use the passato prossimo, the imperfetto and the trapassato. The grid below targets exactly those: the English phrases "had already", "had forgotten" and "had not seen … for" are the clues.
+Because the passato remoto is not a production target, the Paper 2-style translations in this course that involve the past use the passato prossimo, the imperfetto and the trapassato. The grid below targets exactly those: the English phrases "had already", "had forgotten" and "had not seen … for" are the clues.
 
 :::html
 <div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="7" data-title="Traduci in italiano: il treno e il telefono" data-chunks="When Marco arrived at the station, ~ Quando Marco è arrivato alla stazione, ~ Quando Marco arrivò in stazione, ~ Quando Marco arrivato | the train had already left. ~ il treno era già partito. ~ ~ il treno aveva già partito / il treno è già partito | He had forgotten his phone at home, ~ Aveva dimenticato il telefono a casa, ~ Aveva scordato il cellulare a casa, ~ Ha dimenticato / dimenticato il telefono | so he could not call his mother. ~ perciò non poteva telefonare a sua madre. ~ quindi non poteva chiamare sua madre. ~ non potuto / non può | Yesterday he told me ~ Ieri mi ha detto ~ Ieri mi disse ~ Ieri ha detto me | that he had never missed a train ~ che non aveva mai perso un treno ~ che non aveva mai perduto un treno ~ che non ha mai perso | before. ~ prima. ~ ~ prima di"></div>
@@ -447,7 +447,7 @@ A: A model: *Quando Sara è arrivata all'albergo, era già buio e faceva freddo.
 - Quando sono arrivato, il film è già cominciato.
 - Quando arrivavo, il film aveva già cominciato.
 - Quando sono arrivato, il film già cominciava.
-> The earlier action (the film starting) takes the trapassato, and *cominciare* used intransitively takes *essere*. *Aveva cominciato* would be right only with a direct object (*aveva cominciato il film*).
+> The earlier action (the film starting) takes the trapassato, and *cominciare* without an object normally takes *essere* (*avere* is for a direct object: *aveva cominciato il libro*). *Quando arrivavo* is also wrong: the imperfetto describes a habit or a background, not the single arrival.
 ? What does *Ha detto che aveva finito* report?
 + Someone said: "I have finished" / "I finished".
 - Someone said: "I will finish."

@@ -48,7 +48,7 @@ A command always has **someone in front of you**, so the first decision is the r
 | Loro | two or more people, very formal (you will read it, you will rarely say it; most speakers use *voi*) | *Aspettino!* |
 
 :::tip Tu or Lei with the examiner?
-The questions printed on the speaking cards use *tu* (*Secondo te, perché…?*). The examples that Pearson gives of questions you may ask the examiner use *Lei* (*Capisce quello che voglio dire?*). Either is acceptable in a conversation, but **choose one and keep it**: *Scusa, può ripetere?* mixes *tu* (*scusa*) with *Lei* (*può*) in one breath, and the mismatch sounds careless. This chapter uses *Lei* for the examiner, because it is the safer choice with an adult you have just met.
+The teacher-examiner's questions on the practice cards in this course use *tu* (*Secondo te, perché…?*). The examples that Pearson gives of questions you may ask the examiner use *Lei* (*Capisce quello che voglio dire?*). Either is acceptable in a conversation, but **choose one and keep it**: *Scusa, può ripetere?* mixes *tu* (*scusa*) with *Lei* (*può*) in one breath, and the mismatch sounds careless. This chapter uses *Lei* for the examiner, because it is the safer choice with an adult you have just met.
 :::
 
 ## The regular forms

@@ -25,9 +25,9 @@ A: *Ci si sposa più tardi.* *Sposarsi* is reflexive, so *si si* becomes *ci si*
 The grammar list (Appendix 3) names the **passive in all tenses, also with *venire* and *andare***, and **impersonal *si***. The specification's definition of complex language includes the passive voice.
 
 :::exam Where the passive and si are tested
-- **Papers 2 and 3** (essays and speaking): the AO3 range grids reward "consistent variation of structures including complex language" (Paper 2) and "different complex structures" (Paper 3). A passive (*è stato approvato*), a *si passivante* (*si trovano*) and an impersonal *si* are three different structures, so one paragraph can show all three. Wrong tense formation hinders clarity in the accuracy grid, and that includes a participle that does not agree.
+- **Papers 2 and 3** (essays and speaking): the AO3 range grids reward "consistent variation of structures including complex language" (Paper 2) and "different complex structures" (Paper 3). A passive (*è stato approvato*), a *si passivante* (*si trovano*) and an impersonal *si* are three different structures, so one paragraph can show all three. In the accuracy grid, wrong tense formation (*è venuto approvato*) is an error that hinders clarity; a participle that does not agree is closer to an agreement error, which the grid lists among errors that do not hinder, but it still costs accuracy, and in the translation it loses the section.
 - **Paper 2 Section A** (translation into Italian, 1 mark per section): verb endings must be correct and count as grammar, so *è stato approvata* for *è stata approvata* loses the section, and *Si vende case* for *Si vendono case* loses it too. English passives such as "I was told" are the trap: a literal rendering is not Italian.
-- **Paper 1 Section C** (translation into English): a passive may be rendered by an English passive, an active with "people" or "they", or "it is said that". Pearson's 2025 mark scheme rejected a wrong tense in a legend (*sarebbe nato*), so check the tense of *essere* before you translate a participle.
+- **Paper 1 Section C** (translation into English): a passive may be rendered by an English passive, an active with "people" or "they", or "it is said that". Pearson's 2025 mark scheme rejected "would be born" for *sarebbe nato* in a legend, so check the tense of *essere* before you translate a participle.
 - **Paper 1 Sections A and B**: news and history texts are full of passives (*è stato arrestato, sono rimasti feriti, fu proclamata*): you must understand who did what to whom.
 :::
 
@@ -177,7 +177,7 @@ Spoken Italian often avoids the passive: *Hanno approvato la legge* (active, "th
 4. **Science and formal essays**: *I dati sono stati raccolti nel 2024.*
 
 :::key Dates for the passive: the Republic and the Constitution
-- **2 June 1946**: Italians voted in the referendum on monarchy or republic (and, for the first time in a national vote, women voted); the Court of Cassation proclaimed the results on **18 June 1946** (Il Post; Quirinale). *Il 2 giugno 1946 gli italiani furono chiamati a scegliere tra monarchia e repubblica.*
+- **2 June 1946** (voting continued on the morning of 3 June): Italians voted in the referendum on monarchy or republic (and, for the first time in a national vote, women voted); the Court of Cassation proclaimed the results on **18 June 1946** (Il Post; Quirinale). *Il 2 giugno 1946 gli italiani furono chiamati a scegliere tra monarchia e repubblica.*
 - **22 December 1947**: the Constituent Assembly approved the Constitution; it came into force on **1 January 1948** (Senato della Repubblica). *La Costituzione fu approvata dall'Assemblea costituente il 22 dicembre 1947 ed entrò in vigore il 1° gennaio 1948.*
 - **25 July 1943**: Mussolini was arrested after the Grand Council voted against him (Il Post). *Mussolini fu arrestato il 25 luglio 1943.*
 - **25 March 1957**: the Treaties of Rome, creating the European Economic Community, were signed (EUR-Lex). *I Trattati di Roma furono firmati il 25 marzo 1957.*
@@ -248,7 +248,7 @@ With **no object noun** (an intransitive verb, or a verb with no object), *si* +
 :::eg Which si is it?
 Say whether each *si* is reflexive, passivante or impersonale, and translate. (a) *In Italia si beve molto caffè.* (b) *Qui si vendono libri usati.* (c) *Marco si veste in fretta.* (d) *Quando si è giovani, si è più ottimisti.* (e) *Ieri si è parlato di immigrazione.*
 
-(a) **Passivante or impersonale?** *Caffè* is a singular noun, so *beve* agrees with it: "a lot of coffee is drunk in Italy". (b) **Passivante**: *libri* is plural, so *vendono* agrees: "used books are sold here". (c) **Reflexive**: Marco dresses himself. (d) **Impersonale** with an adjective: *si è* + plural adjective *ottimisti*: "when one is young, one is more optimistic". (e) **Impersonale** in the passato prossimo with an *avere* verb: *si è parlato*, singular: "people talked about immigration yesterday".
+(a) **Passivante**: *caffè* is a singular noun, so *beve* agrees with it: "a lot of coffee is drunk in Italy". (b) **Passivante**: *libri* is plural, so *vendono* agrees: "used books are sold here". (c) **Reflexive**: Marco dresses himself. (d) **Impersonale** with an adjective: *si è* + plural adjective *ottimisti*: "when one is young, one is more optimistic". (e) **Impersonale** in the passato prossimo with an *avere* verb: *si è parlato*, singular: "people talked about immigration yesterday".
 :::
 
 ## Putting several passives together
@@ -268,7 +268,7 @@ A paragraph of A Level Italian uses **both** the passive and *si* to avoid repea
 | *si studiano* | si passivante | *i principi*: the verb is plural |
 | *viene spiegato* | *venire* passive, present | an action; *agli studenti* is the indirect object |
 
-That is **six different passive structures** in four sentences: exactly the "different complex structures" of the top band.
+That is **eight passive or *si* forms and five different structures** (*essere*, *venire*, *andare*, *si passivante*, *si impersonale*) in five sentences: exactly the "different complex structures" of the top band.
 
 ## Beyond the main verb: passives in infinitives and participles
 
@@ -388,7 +388,7 @@ A: *Si passivante* (the verb agrees with *appartamenti*); *si impersonale* (sing
 Q: Translate: "People got up early" (the passato prossimo of *alzarsi*, with *si*).
 A: *Ci si è alzati presto.*
 Q: Translate: "He was killed in 1943 and she was injured."
-A: *Fu ucciso nel 1943 e lei è rimasta ferita.* (Or *è stato ucciso*.) *Rimanere* + participle for a result in the news.
+A: *È stato ucciso nel 1943 e lei è rimasta ferita.* (In a history book: *Fu ucciso … rimase ferita*; keep both verbs in the same tense.) *Rimanere* + participle for a result in the news.
 Q: Translate: "My bike was stolen."
 A: *Mi hanno rubato la bicicletta.* The active with *loro* is the natural Italian.
 Q: Translate: "Italian is spoken here."
@@ -397,7 +397,7 @@ A: *Qui si parla italiano.*
 
 :::try Exam practice ★ to ★★★
 Q: [6 marks] ★ Put into the passive, keeping the tense: (i) Il Parlamento approva la legge. (ii) Il governo ha firmato il decreto. (iii) Il sindaco inaugurerà il museo. (iv) Gli studenti leggevano i giornali. (v) I giornalisti hanno pubblicato le notizie. (vi) Il governo cambierebbe le regole.
-A: (i) *La legge è approvata dal Parlamento.* (1) (ii) *Il decreto è stato firmato dal governo.* (1) (iii) *Il museo sarà inaugurato dal sindaco.* (1) (iv) *I giornali erano letti dagli studenti.* (1) (v) *Le notizie sono state pubblicate dai giornalisti.* (1) (vi) *Le regole sarebbero cambiate dal governo.* (1).
+A: (i) *La legge è approvata dal Parlamento.* (1) (ii) *Il decreto è stato firmato dal governo.* (1) (iii) *Il museo sarà inaugurato dal sindaco.* (1) (iv) *I giornali erano letti dagli studenti.* (1) (v) *Le notizie sono state pubblicate dai giornalisti.* (1) (vi) *Le regole sarebbero cambiate dal governo.* (1) (Also accept *verrebbero cambiate*, which is clearer: *sarebbero cambiate* without an agent could also mean "would have changed".)
 Q: [6 marks] ★ Complete with the correct form of *venire* or *andare*: (i) Le regole (…) rispettate. (must be) (ii) Il film (…) girato a Roma. (is being) (iii) Questo problema (…) risolto subito. (must be) (iv) I biglietti (…) venduti online. (are) (v) Una volta la pasta (…) fatta in casa. (used to be) (vi) Domani (…) annunciato il risultato. (will be)
 H: *Andare* means "must be"; *venire* means the action.
 A: (i) *vanno* (1) (ii) *viene* (1) (iii) *va* (1) (iv) *vengono* (1) (v) *veniva* (1) (vi) *verrà* (1).

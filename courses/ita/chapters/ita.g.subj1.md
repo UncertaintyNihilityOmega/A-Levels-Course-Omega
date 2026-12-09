@@ -270,7 +270,7 @@ Step 3: turn *deve* into a necessity with a purpose clause: *È necessario che i
 
 *Penso che gli immigrati siano importanti per l'economia, benché alcuni italiani abbiano paura di loro. È necessario che il governo li aiuti affinché possano integrarsi.*
 
-The two sentences contain five subjunctives (*siano, abbiano, aiuti, possano*, with *integrarsi* after a purpose clause), four different triggers (opinion, concession, necessity, purpose) and a pronoun in each clause: that is the "consistent variation of structures including complex language" that the AO3 range grid names.
+The two sentences contain four subjunctives (*siano, abbiano, aiuti, possano*, the last followed by the infinitive *integrarsi*), four different triggers (opinion, concession, necessity, purpose) and a pronoun in each clause: that is the "consistent variation of structures including complex language" that the AO3 range grid names.
 :::
 
 :::eg Indicative or subjunctive? Eight sentences
