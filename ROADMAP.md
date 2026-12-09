@@ -4,8 +4,8 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
-  chapter ita.t1.family). Dec 9: P1, P2 written; Writers on P3 and P4; REVIEW P1–P4 next; preview ita-preview on 5114
-  (user present).
+  chapter ita.t1.family). P1–P4 written and reviewed (Dec 9; 13 chapters). 1 open FIX item (ita.f.words).
+  Next: FIX + WRITE P5, then WRITE P6. Waiting for the reset at 11:30 UTC Dec 9 (5-hour window 80%).
 - Usage gate: AGENT-RUN.md "Usage gate"; weekly limit raised by the user on Dec 8: launches may go on up to the
   weekly limit (start no agent that could reach 100%), but do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
