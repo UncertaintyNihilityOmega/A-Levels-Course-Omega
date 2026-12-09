@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · WRITE P5 · ita.g.pasttenses (6.7k words), ita.g.subj1 (6.4k), ita.g.subj2 (5.9k); no new widget, 7 ita-verbs attribute strings probed clean (passato, cong-presente, cong-imperfetto); forms rebuilt by rule and compared with the ita-verbs engine; passato remoto taught as receptive (R) with advice (labelled as ours) to use prossimo/imperfetto/trapassato/presente storico; no claims about the tense of set works (not verified); 1922/1940/1943/1945/1946 dates not checked on a primary page; no 9IN0 paper opened, exam facts from FACTS.md
+Last: 2026-12-09 · WRITE P7 · ita.g.nonfinite (9,348 words kit count), ita.g.reported (7,502), ita.g.style (7,917); check and phone pass, no notes; no new widgets (ita-transmark used once per chapter). Reviewer: tense-shift table cross-checked against ita-verbs engine and subj2; only dated fact is the 2-3 June 1946 referendum (Il Post, Focus); IRP example uses ISTAT 2024 and Eurostat 2024 figures from FACTS; band placements of the three paragraph versions are labelled as inference; nonfinite is long (kit count 9,348).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -11,8 +11,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P4: reviewed 2026-12-09
 - P5: written 2026-12-09
 - P6: written 2026-12-09
-- P7: writing 2026-12-09
-- P8: open
+- P7: written 2026-12-09
+- P8: writing 2026-12-09
 - P9: open
 - P10: open
 - P11: open
