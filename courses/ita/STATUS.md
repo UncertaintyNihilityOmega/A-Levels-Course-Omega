@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-11 · WRITE P11 · ita.t3.northsouth (10,626 words) and ita.t3.crime (9,092 words); each with a checked figure (GDP per head and three rates; anti-mafia timeline), 7 eg, 24-25 try, 8 quiz; check and phone pass; no new widgets, ita-listen and ita-transmark probed clean (light, dark, phone). Notes for the reviewer in packages/P11.md: SVIMEZ 2026, ISTAT BES/annual-report, ANBSC regional shares and some court figures come from press coverage of primary sources (PDFs unreadable by the fetch tool) and should be re-checked; Cassa end date and maxiprocesso conviction counts are given as ranges because sources differ; ex-ILVA status as of November 2026.
+Last: 2026-12-11 · WRITE P10 · ita.t3.immigration (9,429 words) and ita.t3.migration (9,550); check and phone pass; one figure script each in data/ (foreign communities; sea arrivals 2014-2025), one ita-listen and one ita-transmark each (20 sections), probes clean; no new widgets. Reviewer: see Writer's notes in packages/P10.md for sources (Moressa 2026 via press, ISTAT nationalities via Tuttitalia, Court sentence 63/2026 via communique), unverified general-knowledge items, 6 new curl-200 links, and word counts a little over 9,000
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -14,9 +14,9 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P7: reviewed 2026-12-09
 - P8: reviewed 2026-12-09
 - P9: written 2026-12-09
-- P10: writing 2026-12-11
+- P10: written 2026-12-11
 - P11: written 2026-12-11
-- P12: open
+- P12: writing 2026-12-11
 - P13: open
 - P14: open
 - P15: open
