@@ -4,10 +4,11 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
-  chapter ita.t1.family). P1–P4 written and reviewed; P5–P8 written and reviewed (Dec 9).
-  P9–P13 written (Dec 11; 36 chapters), not reviewed. Next: REVIEW P9–P12 (Opus), then P13 with the next group; the
-  reviewer also fixes the open REQUESTS.md line (ita-verbs: eletto, vinto, esistito) and reads ita.t4.republic for
-  damage from one scripted edit. Then WRITE P14. Waiting for the reset at 16:20 UTC Dec 11 (5-hour window 98%).
+  chapter ita.t1.family). P1–P12 written and reviewed; P13–P17 written (Dec 11; 44 chapters), no open FIX items.
+  Next: REVIEW P13–P16 (Opus; P17 waits for the next group), and WRITE P18. The reviewer of P17 confirms the plot
+  points its Writer could not check (list at the end of `courses/ita/packages/P17.md`). Waiting for the reset at
+  21:20 UTC Dec 11 (5-hour window 89%).
+- After Italian: queue item 20, Latin (`lat`), set up on Dec 11 and not started.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
@@ -45,7 +46,7 @@ Order of work: 17, 20, 11, 12, 18, 19, 13, 14, 15, 16.
 20. **Latin Language and Literature** (`lat`, OCR H443; user request Dec 11 2026): full course from the foundations:
    grammar, unseen translation, prose composition, the prose and verse set texts (2027–2029 cycle), four papers.
    Starts as soon as Italian is finished. Set up Dec 11: section under Italian, About page, sketch of 44 chapters.
-   First step LEAD; OCR's site could not be opened on Dec 11, so LEAD confirms every exam fact on the specification
+   First step LEAD: confirm every exam fact on OCR's specification (so far known only from search results)
    (starting notes in `courses/lat/COURSE.md`).
 11. **Engineering** (`eng`).
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md

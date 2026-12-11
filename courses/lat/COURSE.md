@@ -6,7 +6,7 @@
 
 ## Course
 - **Board: OCR A Level Latin (H443)**, four written papers, linear, no coursework. Confirmed Dec 11 2026 only through
-  web search results of OCR's pages (ocr.org.uk could not be opened that day), so LEAD checks every line below on the
+  web search results of OCR's pages (the site did not open during setup), so LEAD checks every line below on the
   specification itself:
   - 01 Unseen Translation: 100 marks, 1 h 45 min, 33%; a prose passage and a verse passage (with scansion of two
     lines); the unseen authors are Livy and Ovid.
