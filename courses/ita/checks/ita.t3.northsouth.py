@@ -100,7 +100,7 @@ has("example numbers", "1.095 ÷ 1.066 = 1.0272")
 has("example 0.587", "0.571 × 1.0272 = 0.587, a ratio of 1.70")
 has("example 83 years", "is about 83 years")
 has("more than eighty years", "più di ottant'anni")
-ok("643,000 and 70,000: under-35 share about 11 per cent", round(70 / 643 * 100) == 11)
+ok("568,000 and 70,000: share of the 25-34s about 12 per cent (SVIMEZ 2026, executive summary p. 27)", round(70 / 568 * 100) == 12)
 
 # --- internal migration (ISTAT, 3 Aug 2026) ---
 ok("112,000 - 67,000 = 45,000", 112_000 - 67_000 == 45_000)
@@ -161,14 +161,14 @@ for a, b in shift.items():
     has("report row", f"*Il Sud {a}.*")
     has("report row", f"*…il Sud {b}.*")
 ok("three tense shifts", len(shift) == 3)
-for s in ["Benché il Sud sia cresciuto", "Benché il divario sia ancora ampio", "Pur essendo cresciuto", "il cui tasso di emigrazione è il più alto del Sud", "Lo SVIMEZ prevede che nel 2027 il Sud cresca meno del Centro-Nord"]:
+for s in ["Benché il Sud sia cresciuto", "Benché il divario sia ancora ampio", "Pur essendo cresciuto", "il cui tasso di emigrazione è il più alto del Sud", "La SVIMEZ prevede che nel 2027 il Sud cresca meno del Centro-Nord"]:
     has("grammar example", s)
 def gerund(inf):
     if inf == "essere": return "essendo"
     return inf[:-3] + ("ando" if inf.endswith("are") else "endo")
 ok("essendo", gerund("essere") == "essendo")
 # decimal comma and thousands full stop: every figure written in Italian uses them
-for s in ["54,2%", "150.000", "1,75 volte", "719.000", "1.160.000", "643.000", "46,1 ÷ 24,8 = 1,86", "24,8 ÷ 46,1 = 0,54"]:
+for s in ["54,2%", "150.000", "1,75 volte", "719.000", "1.160.000", "568.000", "46,1 ÷ 24,8 = 1,86", "24,8 ÷ 46,1 = 0,54"]:
     has("Italian number format", s)
 near("1,86 in text", 46.1 / 24.8, 1.86, 0.005)
 near("0,54 in text", 24.8 / 46.1, 0.54, 0.005)

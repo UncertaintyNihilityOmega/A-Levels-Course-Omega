@@ -76,6 +76,10 @@ Reading texts are authentic or adapted: contemporary, historical, literary, fict
   response (5); Q3 open response (9); Q4(a) open response (6) and Q4(b) summary with six bullet prompts, 1 mark each
   (6). Open answers may be single words or phrases, except the 4(b) summary, which needs short phrases (no single
   words). Words from the passage may be used, but whole sections must not be transcribed.
+  **One recording per question part** (front of Section A, June 2025): Passage 1 (1 min 19 s) = Q1; Passage 2 (1 min
+  28 s) = Q2; Passage 3 (2 min 31 s) = Q3; Passage 4a (1 min 34 s) = Q4(a); Passage 4b (2 min 11 s) = Q4(b). Each
+  question is headed with its *Brano*; 4(a) and 4(b) are two recordings with the same title and topic. Q4(b) has two
+  halves, (i) and (ii), three bullet prompts each, one half per speaker (in 2025 a teacher, then a student).
 - **Section B, reading, 30 marks.** Five questions, set and answered in Italian. June 2025: Q5 article, four
   sentence completions A–D (4); Q6 article, mark the four correct statements out of nine, A–I (4); Q7 personal
   story, open response (6); Q8 personal story, open response (8); Q9 extract from a novel, open response including
@@ -103,6 +107,16 @@ and evaluate; translate an unseen passage from English into Italian.
   in the wrong language; **verb endings and adjective endings must be correct** and are not spelling errors (the
   2025 report: *a* for *ha* lost the mark as a grammatical spelling error; omitting *ancora* in "has not yet won"
   lost the mark).
+  The June 2025 examiners' report on this task: **the most challenging part was "by both Italian artists and those
+  from San Marino"**: candidates struggled with *sia … che* and with the prepositions *da* and *di*, and *entrambi* is
+  not correct there. *e* without the accent for "is" is rejected (the accent is part of the verb), while *piu* and
+  *republica* are tolerated. Also marked wrong: *dei stati* for *degli Stati*; *paesi* for "states"; *al* or no
+  article agreement in "in Eurovision" (*a* or *all'*); *in 2008* for *nel 2008*; "qualified" without the reflexive;
+  *il finale* for *la finale*; "over the years" as *tra gli anni*; *contest* or *contesto* for *concorso*; missing
+  *ancora*; *un opportunità* without the apostrophe; *sapienza* or a missing article for *la conoscenza*; *unico*
+  left out or a paraphrase (*storia e cultura*) for "unique cultural heritage"; *rapporti*, *collegamenti* for
+  "links"; *europeani* for *europei*. Advice: look at every element; verb tenses, articulated prepositions and
+  adjective agreement; do not paraphrase.
 - **Sections B (literary texts) and C (films), 2 h 10 min, 100 marks.** Two essays, 50 marks each: either two
   questions from Section B (two different literary texts) or one from B and one from C. Never two films. Each work
   has a choice of two questions, (a) or (b). Questions are set in Italian and answered in Italian. Recommended
@@ -178,6 +192,12 @@ and evaluate; translate an unseen passage from English into Italian.
   4 Music; 5 Media; 6 Cultural Heritage; 7 Positive impact of immigration on Italian society; 8 Facing the
   challenges of migration to Italian society; 9 North/South Divide; 10 The rise of Mussolini; 11 Fascism in WW2;
   12 From dictatorship to democracy.
+
+  - Lower AO4 wording in Task 1 (SAMs grid): 4–6 "some analysis", straightforward arguments and points of view
+    "sometimes developed and justified", "relies on description rather than analysis in places"; 7–9 "occasionally
+    perceptive ideas frequently supported by pertinent information/examples/references", "frequently developed and
+    justified arguments", "often drawing convincing conclusions". AO1 top band: elicits points of view and checks
+    understanding "naturally and appropriately at different points in the conversation".
 
 ## Prescribed literary texts and films (Appendix 2)
 Two works: two literary texts, or one literary text and one film.

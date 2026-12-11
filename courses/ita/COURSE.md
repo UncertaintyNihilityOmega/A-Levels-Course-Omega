@@ -77,7 +77,7 @@ Pearson's site (the `papers` link below).
 - Never claim a mark the real scheme would not give, and never invent a Pearson rule: if FACTS.md does not say it,
   leave it out.
 - Put Pearson wording in quotation marks only where FACTS.md itself quotes it; otherwise paraphrase. A conclusion you
-  draw from a FACTS.md rule (e.g. *e* for *è* treated like *a* for *ha*) is labelled as yours ("probably", "expect
+  draw from a FACTS.md rule (e.g. *ne* for *né* treated like *a* for *ha*) is labelled as yours ("probably", "expect
   it to"). Never name FACTS.md, COURSE.md or a package in chapter text: say "Pearson's mark scheme", "the 2025
   examiners' report" or "Pearson's instructions for Paper 3".
 
@@ -140,6 +140,17 @@ write about AQA, OCR or CAIE Italian (none offers A Level Italian now).
 - (Review P5–P8) A commentary that counts features of a model ("five subjunctives", "six relative pronouns", "four
   sentences") is recounted in the checks file: two such counts were wrong. Never say what examiners "do not
   penalise" or put band words in quotation marks unless FACTS.md has them; give your own reading as yours.
+- (Review P9–P12) **PDFs can be read**: `curl -sL -A "Mozilla/5.0" -o scratch/x.pdf <url>`, then `pdftotext -layout
+  scratch/x.pdf scratch/x.txt` and grep. A figure taken from the press because "the PDF could not be read" is not
+  finished: three of them were wrong or wrongly paired. Cite the report itself.
+- (Review P9–P12) In `ita-transmark` the third field is **also accepted**, the fourth **rejected**. Never put a wrong
+  form in the third field (*il Sud è perdendo* and *che il Stato* were there); leave it empty if there is nothing to add.
+- (Review P9–P12) 7–9 and 4–6 are different AO4 bands: "some analysis" and points of view "sometimes developed" are
+  the 4–6 wording, "frequently developed and justified" is 7–9 (FACTS.md, Paper 3). Never put invented words in
+  the mouth of a real person, even in a grammar table: use *un ministro*, and say the sentence is invented.
+- (Review P9–P12) Usage: *la SVIMEZ* (feminine); *di oltre il 24%*, not *di più del 24%*; *emigrare* and *durare* take
+  *essere*; the passato remoto is common in speech in the South, not the North. Real cases are told without the
+  names of private people.
 - Quizzes: wrong options are real misconceptions (false friends, wrong mood, English word order, a fact from the
   wrong year).
 

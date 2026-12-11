@@ -2,7 +2,7 @@
 # Sources (read on the source pages in December 2026): Eurostat datasets lfsi_emp_a, lfst_r_lfe2emprt, une_rt_a, lfst_r_lfu3rt, sdg_05_20,
 # lfsa_esgaed, lfsa_egan, lfsa_ehomp (API, values for 2014, 2019, 2024, 2025); ISTAT "Il mercato del lavoro IV trimestre 2025" (12 Mar 2026),
 # ISTAT nidi 2023/24 (3 Feb 2026), ISTAT longitudinal labour force study (2 Oct 2026), Consob Report corporate governance 2025,
-# INL convalide 2024, ISTAT census of firms 2022 and Osservatorio AUB XVII (2 Feb 2026), Intesa Sanpaolo press release (26 May 2023).
+# INL convalide 2025 (report of 11 June 2026, read with pdftotext), ISTAT census of firms 2022 and Osservatorio AUB XVII (2 Feb 2026), Intesa Sanpaolo press release (26 May 2023).
 # The ISTAT December 2025 monthly counts (16.5m / 2.4m / 5.2m) and the family-firm shares (ISTAT 2022, reported by Teleborsa 27 Oct 2026)
 # are flagged in the package notes for the reviewer.
 import re
@@ -57,13 +57,13 @@ ok("nurseries below the 33% target", 31.6 < 33 < 45)
 ok("South and Islands below 20", 19.0 < 20 and 19.5 < 20)
 ok("Centre 40.4 and North-East 39.1 above 33", 40.4 > 33 and 39.1 > 33)
 has("nurseries", "**31.6 places per 100 children aged 0–2**")
-mothers, fathers = 42237, 18519
-ok("INL total 60,756", mothers + fathers == 60756)
-ok("mothers 69.5%", round(mothers / 60756 * 100, 1) == 69.5)
-ok("fathers 30.5%", round(fathers / 60756 * 100, 1) == 30.5)
-ok("quasi il settanta per cento", 0.69 < mothers / 60756 < 0.70)
-has("INL", "**60,756** resignations of parents; **42,237** (69.5%) were by mothers and 18,519 (30.5%) by fathers")
-ok("47.5% is almost one in two", 0.45 < 0.475 < 0.5)
+mothers, fathers = 40628, 19142
+ok("INL total 59,770", mothers + fathers == 59770)
+ok("mothers 68.0%", round(mothers / 59770 * 100, 1) == 68.0)
+ok("fathers 32.0%", round(fathers / 59770 * 100, 1) == 32.0)
+ok("più di due terzi", mothers / 59770 > 2 / 3)
+has("INL", "**59,770** resignations of parents; **40,628** (68.0%) were by mothers and 19,142 (32.0%) by fathers")
+ok("46.4% of the mothers' reasons concern services (Tab. 22: 35,356 of 76,204)", round(35356 / 76204 * 100, 1) == 46.4)
 ok("pay gap 5.3 below the EU 11.1", 5.3 < 11.1)
 has("pay gap", "**5.3% in Italy in 2024** (provisional), against **11.1%** for the EU")
 ok("Consob 44% and 41% are above two fifths", 44 > 40 and 41 > 40)

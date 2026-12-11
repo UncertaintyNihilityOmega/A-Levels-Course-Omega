@@ -62,6 +62,22 @@ const R = {
   arrabbiarsi: ['arrabbio arrabbi arrabbia arrabbiamo arrabbiate arrabbiano', 'arrabbiato', 'e', 'arrabbiav', 'arrabbier', 'arrabbia', 'arrabbi arrabbi arrabbi arrabbiamo arrabbiate arrabbino', 'arrabbiati|si arrabbi|arrabbiamoci|arrabbiatevi|si arrabbino']
 };
 
+// verbs added after review P9-P12: the passato prossimo (lui / lei f.) and one telling form each, written by hand
+const R2 = {
+  eleggere: 'ha eletto|io presente eleggo', vincere: 'ha vinto|io presente vinco', esistere: 'è esistita|lui presente esiste', convincere: 'ha convinto', correggere: 'ha corretto',
+  proteggere: 'ha protetto', dirigere: 'ha diretto', uccidere: 'ha ucciso', dividere: 'ha diviso', condividere: 'ha condiviso', ridere: 'ha riso', sorridere: 'ha sorriso', invadere: 'ha invaso',
+  concedere: 'ha concesso', spendere: 'ha speso', difendere: 'ha difeso', accendere: 'ha acceso', offendere: 'ha offeso', sospendere: 'ha sospeso', comprendere: 'ha compreso', apprendere: 'ha appreso',
+  sorprendere: 'ha sorpreso', nascondere: 'ha nascosto', rompere: 'ha rotto', discutere: 'ha discusso', esprimere: 'ha espresso', assumere: 'ha assunto', risolvere: 'ha risolto', distruggere: 'ha distrutto',
+  sconfiggere: 'ha sconfitto', raggiungere: 'ha raggiunto', aggiungere: 'ha aggiunto', piangere: 'ha pianto', dipingere: 'ha dipinto', spingere: 'ha spinto', costringere: 'ha costretto', correre: 'ha corso',
+  conoscere: 'ha conosciuto|loro presente conoscono', riconoscere: 'ha riconosciuto', permettere: 'ha permesso', promettere: 'ha promesso', trasmettere: 'ha trasmesso', ammettere: 'ha ammesso',
+  commettere: 'ha commesso', smettere: 'ha smesso', descrivere: 'ha descritto', iscrivere: 'ha iscritto', resistere: 'ha resistito', assistere: 'ha assistito', insistere: 'ha insistito',
+  offrire: 'ha offerto|io presente offro', soffrire: 'ha sofferto', coprire: 'ha coperto', scoprire: 'ha scoperto', consistere: 'è consistita', crescere: 'è cresciuta', succedere: 'è successa',
+  scendere: 'è scesa', giungere: 'è giunta', sorgere: 'è sorta', dipendere: 'è dipesa', piacere: 'è piaciuta|loro presente piacciono|lui cong-presente piaccia|noi cong-presente piacciamo',
+  riuscire: 'è riuscita|io presente riesco|noi presente riusciamo|lui cong-presente riesca|lui futuro riuscirà', cogliere: 'ha colto|io presente colgo', accogliere: 'ha accolto|loro presente accolgono|lui cong-presente accolga|noi cong-presente accogliamo',
+  raccogliere: 'ha raccolto|tu presente raccogli', togliere: 'ha tolto|io presente tolgo|lui cong-presente tolga', ottenere: 'ha ottenuto|io presente ottengo|lui futuro otterrà|lui cong-presente ottenga',
+  mantenere: 'ha mantenuto|lui presente mantiene', sostenere: 'ha sostenuto|lui futuro sosterrà', ritenere: 'ha ritenuto|loro presente ritengono',
+  contribuire: 'ha contribuito|lui presente contribuisce', garantire: 'ha garantito|io presente garantisco', sparire: 'è sparita|lui presente sparisce', abolire: 'ha abolito|lui cong-presente abolisca', subire: 'ha subito|loro presente subiscono'
+};
 let n = 0, errors = [];
 function eq(label, got, want) {
   n++;
@@ -98,6 +114,16 @@ Object.keys(R).forEach(function (vb) {
     eq(vb + ' imperativo ' + p, got && got.main, imp[p - 1]);
   }
 });
+
+const WHO = ['io', 'tu', 'lui', 'noi', 'voi', 'loro'];
+Object.keys(R2).forEach(function (vb) {
+  const c = R2[vb].split('|');
+  eq(vb + ' passato lei', E.form(vb, 'passato', 2, 'f').main, c[0]);
+  c.slice(1).forEach(function (x) { const w = x.split(' '); eq(vb + ' ' + x, E.form(vb, w[1], WHO.indexOf(w[0])).main, w[2]); });
+  n++; if (!E.known(vb)) errors.push(vb + ' is not known to the widget');
+});
+// every irregular participle in the widget's table is covered by one of the two reference tables or a set
+Object.keys(E.IRR).forEach(function (vb) { n++; if (!R[vb] && !R2[vb] && !Object.keys(E.SETS).some(function (k) { return E.SETS[k].includes(vb); }) && !/(durre|porre|cadere)$/.test(vb)) errors.push(vb + ': no reference form'); });
 
 // alternative answers
 eq('fare tu alt', E.form('fare', 'imperativo', 1).alts.join(','), 'fai');

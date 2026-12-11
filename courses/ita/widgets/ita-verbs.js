@@ -75,9 +75,25 @@
     var r = inf.slice(0, -5);
     IRR[inf] = { pres: ['pongo', 'poni', 'pone', 'poniamo', 'ponete', 'pongono'].map(function (e) { return r + e; }), part: r + 'posto', impf: r + 'ponev', fut: r + 'porr', sub: [r + 'pong', r + 'pon'], isub: r + 'pone' };
   });
+  // verbs whose only irregular form is the past participle (the second list takes essere)
+  var PART_A = { eleggere: 'eletto', vincere: 'vinto', convincere: 'convinto', correggere: 'corretto', proteggere: 'protetto', dirigere: 'diretto', uccidere: 'ucciso', dividere: 'diviso', condividere: 'condiviso', ridere: 'riso', sorridere: 'sorriso', invadere: 'invaso', concedere: 'concesso', spendere: 'speso', difendere: 'difeso', accendere: 'acceso', offendere: 'offeso', sospendere: 'sospeso', comprendere: 'compreso', apprendere: 'appreso', sorprendere: 'sorpreso', nascondere: 'nascosto', rompere: 'rotto', discutere: 'discusso', esprimere: 'espresso', assumere: 'assunto', risolvere: 'risolto', distruggere: 'distrutto', sconfiggere: 'sconfitto', raggiungere: 'raggiunto', aggiungere: 'aggiunto', piangere: 'pianto', dipingere: 'dipinto', spingere: 'spinto', costringere: 'costretto', correre: 'corso', conoscere: 'conosciuto', riconoscere: 'riconosciuto', permettere: 'permesso', promettere: 'promesso', trasmettere: 'trasmesso', ammettere: 'ammesso', commettere: 'commesso', smettere: 'smesso', descrivere: 'descritto', iscrivere: 'iscritto', resistere: 'resistito', assistere: 'assistito', insistere: 'insistito', offrire: 'offerto', soffrire: 'sofferto', coprire: 'coperto', scoprire: 'scoperto' };
+  var PART_E = { esistere: 'esistito', consistere: 'consistito', crescere: 'cresciuto', succedere: 'successo', scendere: 'sceso', giungere: 'giunto', sorgere: 'sorto', dipendere: 'dipeso' };
+  Object.keys(PART_A).forEach(function (inf) { IRR[inf] = { part: PART_A[inf] }; });
+  Object.keys(PART_E).forEach(function (inf) { IRR[inf] = { part: PART_E[inf], aux: 'e' }; });
+  IRR.piacere = { pres: ['piaccio', 'piaci', 'piace', 'piacciamo', 'piacete', 'piacciono'], part: 'piaciuto', aux: 'e', sub: ['piacci', 'piacc'] };
+  IRR.riuscire = { pres: ['riesco', 'riesci', 'riesce', 'riusciamo', 'riuscite', 'riescono'], aux: 'e', sub: ['riesc', 'riusc'] };
+  // -cogliere and togliere (accolgo, accolto); compounds of tenere (ottengo, otterrò)
+  ['cogliere', 'accogliere', 'raccogliere', 'togliere'].forEach(function (inf) {
+    var r = inf.slice(0, -7);
+    IRR[inf] = { pres: ['olgo', 'ogli', 'oglie', 'ogliamo', 'ogliete', 'olgono'].map(function (e) { return r + e; }), part: r + 'olto', sub: [r + 'olg', r + 'ogl'] };
+  });
+  ['ottenere', 'mantenere', 'sostenere', 'ritenere'].forEach(function (inf) {
+    var r = inf.slice(0, -6);
+    IRR[inf] = { pres: ['tengo', 'tieni', 'tiene', 'teniamo', 'tenete', 'tengono'].map(function (e) { return r + e; }), fut: r + 'terr', sub: [r + 'teng', r + 'ten'] };
+  });
   // regular verbs that take essere in the passato prossimo
-  var ESS_REG = ['arrivare', 'partire', 'entrare', 'tornare', 'restare', 'diventare', 'cadere'];
-  var ISC = ['finire', 'capire', 'preferire', 'pulire', 'costruire', 'spedire', 'restituire', 'unire', 'guarire', 'obbedire', 'trasferire'];
+  var ESS_REG = ['arrivare', 'partire', 'entrare', 'tornare', 'restare', 'diventare', 'cadere', 'sparire'];
+  var ISC = ['finire', 'capire', 'preferire', 'pulire', 'costruire', 'spedire', 'restituire', 'unire', 'guarire', 'obbedire', 'trasferire', 'contribuire', 'garantire', 'sostituire', 'istituire', 'distribuire', 'abolire', 'proibire', 'colpire', 'punire', 'tradire', 'favorire', 'impedire', 'stabilire', 'fornire', 'subire', 'gestire', 'sparire'];
   IRR.cadere = { fut: 'cadr', part: 'caduto', aux: 'e' };
 
   var SETS = {
@@ -94,7 +110,7 @@
   function known(inf) {
     inf = String(inf || '').toLowerCase().trim();
     for (var k in SETS) if (has(SETS[k], inf)) return true;
-    return !!IRR[inf] || has(ESS_REG, inf);
+    return !!IRR[inf] || has(ESS_REG, inf) || has(ISC, inf);
   }
 
   function info(inf) {

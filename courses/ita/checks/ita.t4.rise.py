@@ -46,14 +46,14 @@ ok("Matteotti speech to kidnapping 11 days", (date(1924, 6, 10) - date(1924, 5, 
 # 1919 election (Wikipedia 1919 Italian general election)
 seats19, psi, ppi = 508, 156, 100
 ok("PSI + PPI = 256 seats", psi + ppi == 256)
-ok("half of 508 is 254, so 256 is a majority", psi + ppi > seats19 / 2 and seats19 / 2 == 254)
+ok("half of 508 is 254, a majority is 255, so 256 is a majority", psi + ppi >= seats19 // 2 + 1 == 255)
 total_votes = 1834792 / 0.3228   # total valid votes implied by the PSI share
 ok("PPI share 20.5% follows from the votes", round(1167354 / total_votes * 100, 1) == 20.5)
 ok("PSI share 32.3%", round(0.3228 * 100, 1) == 32.3)
 has("1919 seats", "**156 of 508 seats** (32.3%)")
 has("1919 PPI", "**100 seats** (20.5%)")
 has("turnout 1919", "Turnout was 56.6%")
-has("arithmetic", "256 seats, and a majority of 508 is 254")
+has("arithmetic", "256 seats, and a majority of 508 is 255 (half is 254)")
 
 # Livorno 1921 (Il Post)
 ok("Livorno one third", round(58783 / 171506 * 100, 1) == 34.3)

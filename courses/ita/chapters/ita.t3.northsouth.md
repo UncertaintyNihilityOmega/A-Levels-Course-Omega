@@ -114,13 +114,13 @@ Italian statistics divide the 20 regions into five areas. You need the list, bec
 
 On 17 March 1861 the Kingdom of Italy was proclaimed. The South had been the Kingdom of the Two Sicilies; in 1860 Garibaldi's volunteers conquered it and plebiscites joined it to the new state. The new Italy inherited very different economies. Railways, banks and the first factories were concentrated in the North-West, around Piedmont and Lombardy, while much of the South lived from agriculture, often on large estates (*i latifondi*) with few roads. Historians still argue about how big the gap was in 1861 and how quickly it grew afterwards, so a careful answer says "the gap was already there, and it was not closed".
 
-The South itself began to be described to the rest of the country by writers and politicians who travelled there and wrote reports. Pasquale Villari's *Lettere meridionali* (1875) argued that the problems of the South were social, not only political; Leopoldo Franchetti and Sidney Sonnino published their inquiry into conditions in Sicily in 1876. From then on, *la questione meridionale* was a permanent subject of national debate. Millions of southerners also emigrated abroad between the 1880s and the 1920s, a story you will meet in [Theme 3: the challenges of migration](#ita.t3.migration).
+The South itself began to be described to the rest of the country by writers and politicians who travelled there and wrote reports. Pasquale Villari's *Lettere meridionali* (1875) argued that the problems of the South were social, not only political; Leopoldo Franchetti and Sidney Sonnino travelled through Sicily in 1876 and published their inquiry into its conditions in 1877. From then on, *la questione meridionale* was a permanent subject of national debate. Millions of southerners also emigrated abroad between the 1880s and the 1920s, a story you will meet in [Theme 3: the challenges of migration](#ita.t3.migration).
 
 :::key Dates to quote: from 1861 to the present
 | Year | Event | In a sentence |
 |---|---|---|
 | 1861 | The Kingdom of Italy is proclaimed (17 March) | *Il divario Nord/Sud esiste dall'Unità d'Italia.* |
-| 1875–76 | Villari's *Lettere meridionali*; the Franchetti and Sonnino inquiry in Sicily | *La questione meridionale entra nel dibattito nazionale.* |
+| 1875–77 | Villari's *Lettere meridionali*; the Franchetti and Sonnino inquiry in Sicily | *La questione meridionale entra nel dibattito nazionale.* |
 | 1950 | The *Cassa per il Mezzogiorno* is created (law 646 of 10 August 1950) | *Nel 1950 lo Stato istituisce la Cassa per il Mezzogiorno.* |
 | 1950s–1960s | The great internal migration to the industrial North | *Milioni di italiani si spostano verso il Nord.* |
 | Mid-1980s | The Cassa is wound up and replaced (law 64 of 1986 sets the new rules); sources differ between 1984 and 1986 | *L'intervento straordinario finisce negli anni Ottanta.* |
@@ -259,9 +259,9 @@ GDP says how much a place produces; the next indicators say who is working, who 
 
 ## Is the South catching up?
 
-There is good news, and it is the kind that A* answers include. ISTAT's preliminary estimates for 2025 (26 June 2026) give GDP growth in volume of +0.6% in the Mezzogiorno against +0.5% in each of the other areas, and growth in the number of employed people of **+1.5%** in the Mezzogiorno, ahead of the Centro (+1.1%), the Nord-ovest (+0.9%) and the Nord-est (+0.8%). SVIMEZ, the association for the development of the South, presented its 2026 report on 10 November 2026: between 2021 and 2025 the GDP of the Mezzogiorno grew by **9.5%**, against **6.6%** for the Centro-Nord and 7.2% for Italy, and by the second quarter of 2026 there were **643,000 more employed people** in the Mezzogiorno than in 2021. SVIMEZ connects the recovery to the PNRR funds and other public incentives.
+There is good news, and it is the kind that A* answers include. ISTAT's preliminary estimates for 2025 (26 June 2026) give GDP growth in volume of +0.6% in the Mezzogiorno against +0.5% in each of the other areas, and growth in the number of employed people of **+1.5%** in the Mezzogiorno, ahead of the Centro (+1.1%), the Nord-ovest (+0.9%) and the Nord-est (+0.8%). SVIMEZ, the association for the development of the South (*la SVIMEZ*, feminine, because it is an *associazione*), presented its 2026 report on 10 November 2026: between 2021 and 2025 the GDP of the Mezzogiorno grew by **9.5%**, against **6.6%** for the Centro-Nord and 7.2% for Italy, and the Mezzogiorno had about **568,000 more employed people** in 2025 than in 2021. SVIMEZ connects the recovery to the PNRR funds and other public incentives.
 
-But the same report adds three cautions. First, only **70,000** of those new workers were under 35. Second, real hourly wages fell by almost 10% between 2021 and the first half of 2026. Third, SVIMEZ expects the South to grow slightly less than the rest of the country in 2027 (+0.5% against +0.6%) as the PNRR money runs out, so the catching-up may stop.
+But the same report adds three cautions. First, only just over **70,000** of those extra workers (12%) were aged 25 to 34, while more than 400,000 were 50 or older. Second, real hourly wages in the Mezzogiorno fell by 9.9% between 2021 and 2026 (7.2% in Italy as a whole). Third, SVIMEZ expects the South to grow slightly less than the rest of the country in 2027 (+0.5% against +0.6%) as the PNRR money runs out, so the catching-up may stop.
 
 :::eg Does growing faster mean closing the gap?
 Take SVIMEZ's figures: Mezzogiorno +9.5%, Centro-Nord +6.6% between 2021 and 2025. Does this close the gap with the 1.75 ratio?
@@ -339,9 +339,9 @@ The third heading is the most delicate, because it invites stereotypes. The exam
 
 **What the data show.** There are real differences in services and opportunities: the 2.7 years of life expectancy between Campania and Trentino-Alto Adige, the 40.7% of women working in the South, the 20.2% NEET rate. These are **differences in conditions**, not in character.
 
-**What the data do not show.** Fertility used to be higher in the South; in 2025 it is 1.16 in the Mezzogiorno and 1.15 in the Nord. The clichés about the South (lazy, dependent) or about the North (cold, selfish) do not survive the figures: the Mezzogiorno has added 643,000 jobs since 2021, and the North has its own poor areas. A cliché is a generalisation about *millions of people* from a few anecdotes.
+**What the data do not show.** Fertility used to be higher in the South; in 2025 it is 1.16 in the Mezzogiorno and 1.15 in the Nord. The clichés about the South (lazy, dependent) or about the North (cold, selfish) do not survive the figures: the Mezzogiorno added 568,000 jobs between 2021 and 2025, and the North has its own poor areas. A cliché is a generalisation about *millions of people* from a few anecdotes.
 
-**The cultural weight of the South.** The first poems in the Italian vernacular were written in Sicily: the *Scuola siciliana* flourished at the court of the emperor Frederick II in the first half of the 13th century. In 1224 Frederick also founded the University of Naples, today *Università Federico II*. A balanced answer remembers that the South is one of the sources of the Italian language and culture, and not only a "problem".
+**The cultural weight of the South.** The first school of poetry in an Italian vernacular was born in the South: the *Scuola siciliana* flourished at the court of the emperor Frederick II in the first half of the 13th century. In 1224 Frederick also founded the University of Naples, today *Università Federico II*. A balanced answer remembers that the South is one of the sources of the Italian language and culture, and not only a "problem".
 
 **Local identity.** Italians feel strong ties to the *comune*, the *paese* or the city: *il campanilismo*. The rivalry is real (Milan against Rome, Naples against Turin) but is often playful, and it exists inside the North and inside the South too. Dialects (*i dialetti*) are another part of local identity: many Italians use dialect with family and Italian at work.
 
@@ -353,7 +353,7 @@ The third heading is the most delicate, because it invites stereotypes. The exam
 :::
 :::col "Un fatto, con la fonte" (a fact, with the source)
 - *nel 2025 lavora il 54,2% dei meridionali tra i 20 e i 64 anni (ISTAT)*
-- *dal 2021 il Sud ha 643.000 occupati in più (SVIMEZ)*
+- *tra il 2021 e il 2025 il Sud ha avuto 568.000 occupati in più (SVIMEZ)*
 - *la Calabria ha il PIL pro capite più basso, l'Abruzzo il più alto del Sud (ISTAT, 2024)*
 :::
 :::
@@ -374,7 +374,7 @@ You will use five structures again and again in this topic. Each is taught in a 
 - **quasi il doppio di, la metà di, X volte … di**: *Il PIL pro capite del Nord-ovest è quasi il doppio di quello del Mezzogiorno* (46.1 ÷ 24.8 = 1.86). *Il PIL pro capite del Centro-Nord è 1,75 volte quello del Mezzogiorno.*
 - **tanto … quanto / (così) … come**: *Il Sud non è così povero come si dice, ma non è ricco quanto il Nord.*
 - **di + number** for the size of the difference: *il divario è di 21,1 punti percentuali.*
-- In Italian the decimal separator is a **comma** (*54,2%*) and thousands are separated by a **full stop** (*150.000*): *1,75* is one and three quarters; *1.75* would look like a thousand.
+- In Italian the decimal separator is a **comma** (*54,2%*) and thousands are separated by a **full stop** (*150.000*): *1,75* is one and three quarters, and *1.750* is one thousand seven hundred and fifty.
 :::
 
 ### 2. The passive for policy and history
@@ -409,13 +409,13 @@ You will use five structures again and again in this topic. Each is taught in a 
 
 To report ISTAT or SVIMEZ you need the sequence of tenses from [Reported speech](#ita.g.reported). When the reporting verb is in the past, the tenses of the original statement move back:
 
-| What the source wrote | What you say after *Lo SVIMEZ ha detto che…* |
+| What the source wrote | What you say after *La SVIMEZ ha detto che…* |
 |---|---|
 | *Il Sud cresce.* (present) | *…il Sud cresceva.* |
 | *Il Sud è cresciuto.* (passato prossimo) | *…il Sud era cresciuto.* |
 | *Il Sud crescerà.* (future) | *…il Sud sarebbe cresciuto.* (conditional perfect) |
 
-With a reporting verb in the present, nothing changes: *Lo SVIMEZ prevede che nel 2027 il Sud cresca meno del Centro-Nord* (*prevedere che* + subjunctive) or *Lo SVIMEZ prevede che nel 2027 il Sud crescerà meno* (future). Journalists also use the **conditional of unconfirmed information**: *il Sud avrebbe perso 150.000 laureati* (it is reported, not confirmed).
+With a reporting verb in the present, nothing changes: *La SVIMEZ prevede che nel 2027 il Sud cresca meno del Centro-Nord* (*prevedere che* + subjunctive) or *La SVIMEZ prevede che nel 2027 il Sud crescerà meno* (future). Journalists also use the **conditional of unconfirmed information**: *il Sud avrebbe perso 150.000 laureati* (it is reported, not confirmed).
 
 :::eg Upgrade a GCSE answer to A Level
 GCSE-style: *Il Sud è più povero del Nord. Molti giovani partono. È un problema.*
@@ -483,7 +483,7 @@ A question that asks for the number of curricula needs the number (*venti*), not
 In the exam you control your own recording and can replay it as often as you like. The widget gives you the same control over a computer voice. Listen once with the transcript hidden for the gist, then sentence by sentence for detail, then check against the transcript.
 
 :::html
-<div class="widget" data-w="ita-listen" data-title="Intervista: il Sud sta recuperando terreno?" data-hide="1" data-text="I: Dottoressa, il Sud sta davvero recuperando terreno? | S: In parte sì. Secondo lo SVIMEZ, tra il 2021 e il 2025 il prodotto interno lordo del Mezzogiorno è cresciuto del 9,5 per cento, contro il 6,6 per cento del Centro-Nord. Ma il punto di partenza era molto più basso. | I: Quanto è grande il divario sul lavoro? | S: Nel 2025, tra i venti e i sessantaquattro anni, lavorava il 54,2 per cento dei meridionali e il 75,3 per cento dei settentrionali. Per le donne la distanza è ancora più grande: nel Sud lavora meno di una donna su due. | I: Perché la crescita non basta? | S: Perché una parte dei nuovi posti di lavoro è stata creata grazie ai fondi europei del PNRR, che finiranno presto, e perché molti giovani continuano a partire. | I: Che cosa propone? | S: Investire in asili nido, trasporti e scuole a tempo pieno, così che le donne possano lavorare, e attirare imprese che offrano contratti stabili. Se non si facesse nulla, il Sud rischierebbe di spopolarsi."></div>
+<div class="widget" data-w="ita-listen" data-title="Intervista: il Sud sta recuperando terreno?" data-hide="1" data-text="I: Dottoressa, il Sud sta davvero recuperando terreno? | S: In parte sì. Secondo la SVIMEZ, tra il 2021 e il 2025 il prodotto interno lordo del Mezzogiorno è cresciuto del 9,5 per cento, contro il 6,6 per cento del Centro-Nord. Ma il punto di partenza era molto più basso. | I: Quanto è grande il divario sul lavoro? | S: Nel 2025, tra i venti e i sessantaquattro anni, lavorava il 54,2 per cento dei meridionali e il 75,3 per cento dei settentrionali. Per le donne la distanza è ancora più grande: nel Sud lavora meno di una donna su due. | I: Perché la crescita non basta? | S: Perché una parte dei nuovi posti di lavoro è stata creata grazie ai fondi europei del PNRR, che finiranno presto, e perché molti giovani continuano a partire. | I: Che cosa propone? | S: Investire in asili nido, trasporti e scuole a tempo pieno, così che le donne possano lavorare, e attirare imprese che offrano contratti stabili. Se non si facesse nulla, il Sud rischierebbe di spopolarsi."></div>
 :::
 
 :::try Ascolta l'intervista con una ricercatrice. Rispondi alle domande in italiano.
@@ -602,7 +602,7 @@ Relevant but **straightforward**: a standard reason with no Italian figure, and 
 Now there is **pertinent information** (two figures with source and year), a clear main reason and a second factor. The language has a subjunctive (*credo che … sia*), a contrast with *contro* and *però*, and a good topic vocabulary. What is missing: the points are listed, not connected, and there is no conclusion.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
-*Il luogo comune dice che i giovani del Sud non hanno voglia di lavorare, ma i dati raccontano un'altra storia. Dal 2021 il PIL del Mezzogiorno è cresciuto del 9,5%, più di quello del Centro-Nord, e ci sono 643.000 occupati in più. Eppure, benché i posti aumentino, solo 70.000 di questi nuovi occupati hanno meno di 35 anni: ecco perché i giovani continuano a partire, ed è questo il vero paradosso. Quindi direi che la causa non è la mentalità, ma la qualità dei posti di lavoro. Se le imprese offrissero contratti stabili e stipendi decenti, credo che molti di questi giovani resterebbero volentieri. Lei è d'accordo che sia soprattutto un problema di contratti?*
+*Il luogo comune dice che i giovani del Sud non hanno voglia di lavorare, ma i dati raccontano un'altra storia. Tra il 2021 e il 2025 il PIL del Mezzogiorno è cresciuto del 9,5%, più di quello del Centro-Nord, e ci sono 568.000 occupati in più. Eppure, benché i posti aumentino, solo 70.000 di questi nuovi occupati hanno tra i 25 e i 34 anni: ecco perché i giovani continuano a partire, ed è questo il vero paradosso. Quindi direi che la causa non è la mentalità, ma la qualità dei posti di lavoro. Se le imprese offrissero contratti stabili e stipendi decenti, credo che molti di questi giovani resterebbero volentieri. Lei è d'accordo che sia soprattutto un problema di contratti?*
 
 This answer **tests a stereotype against evidence**, makes a connection between two figures (jobs are growing but not for the young: this is what the grid calls perceptive), weighs the cause and concludes. The language is varied: a concession with *benché* + present subjunctive (*aumentino*), a hypothesis with *se* + imperfect subjunctive (*offrissero*) and the conditional (*resterebbero*), *eppure* and *quindi* as connectors, a subjunctive after *è d'accordo che* (*sia*), and a natural question to the examiner at the end.
 :::
@@ -664,8 +664,8 @@ H: "Would be able to work" is the conditional of *potere* + infinitive.
 A: Six sections: *La ricercatrice ha detto* (1) | *che se il Sud avesse* (1) | *più asili nido* (1) | *più donne* (1) | *potrebbero* (1) | *lavorare* (1). *Avesse* is the imperfect subjunctive of *avere*; *potrebbero* is the third person plural conditional of *potere*, agreeing with *donne*. A conditional perfect (*avrebbero potuto lavorare*) would also be understood in reported speech, but the present conditional is right for a situation still open.
 Q: [12 marks] ★★★ ISTAT's preliminary estimates for 2025 give an increase in the number of employed people of 1.5% in the Mezzogiorno (1.1% in Italy), while ISTAT's net internal migration rate for the Sud was −2.6 per thousand in the same year. In Italian, in about 120 words, explain what these two facts together suggest about the southern labour market, as you would in the broadening part of Task 1.
 H: The paradox: more jobs and still more people leaving. Ask whether the jobs are of the right kind or in the right places.
-H: A perceptive answer links this to the 70,000 new workers under 35 out of 643,000 (SVIMEZ).
-A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzogiorno, più della media nazionale, eppure il Sud continua a perdere abitanti: il saldo migratorio interno è di meno 2,6 ogni mille residenti. Secondo me questi due dati insieme mostrano che il problema non è soltanto la quantità di lavoro, ma la sua qualità: lo SVIMEZ calcola che, tra i 643.000 nuovi occupati dal 2021, solo 70.000 abbiano meno di 35 anni. Quindi i posti aumentano, ma non sono per i giovani, o non sono abbastanza stabili e ben pagati per convincerli a restare. Se le imprese offrissero contratti migliori, credo che il saldo migratorio migliorerebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects two figures, adds a third and concludes; AO3 10–12 for *eppure*, the subjunctive *abbiano*, *se* + imperfect subjunctive + conditional, and the varied connectors.
+H: A perceptive answer links this to the 70,000 new workers aged 25–34 out of 568,000 (SVIMEZ).
+A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzogiorno, più della media nazionale, eppure il Sud continua a perdere abitanti: il saldo migratorio interno è di meno 2,6 ogni mille residenti. Secondo me questi due dati insieme mostrano che il problema non è soltanto la quantità di lavoro, ma la sua qualità: la SVIMEZ calcola che, tra i 568.000 occupati in più dal 2021 al 2025, solo 70.000 abbiano tra i 25 e i 34 anni. Quindi i posti aumentano, ma non sono per i giovani, o non sono abbastanza stabili e ben pagati per convincerli a restare. Se le imprese offrissero contratti migliori, credo che il saldo migratorio migliorerebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects two figures, adds a third and concludes; AO3 10–12 for *eppure*, the subjunctive *abbiano*, *se* + imperfect subjunctive + conditional, and the varied connectors.
 :::
 
 :::quiz
@@ -735,7 +735,7 @@ A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzog
 - **Mezzogiorno** = Sud (six regions) + Isole. *Questione meridionale*: the gap since 1861. The Cassa per il Mezzogiorno was created in 1950 (law 646) and wound up in the mid-1980s.
 - 1950s–60s: migration to the industrial triangle; Turin grew from 719,300 (1951) to 1,167,968 (1971).
 - ISTAT 2024: GDP per head Mezzogiorno 24,800 euro, Nord-ovest 46,100; Centro-Nord 1.75 times the Mezzogiorno. ISTAT 2025: employment rate (20–64) Mezzogiorno 54.2%, Nord 75.3%.
-- SVIMEZ 2026: GDP 2021–2025 Mezzogiorno +9.5%, Centro-Nord +6.6%; 643,000 more employed than in 2021, but only 70,000 under 35.
+- SVIMEZ 2026: GDP 2021–2025 Mezzogiorno +9.5%, Centro-Nord +6.6%; 568,000 more employed, but only 70,000 of them aged 25–34.
 - ISTAT migration 2025: 112,000 left for the Centro-Nord, 67,000 came back, net −45,000; 150,000 graduates lost between 2019 and 2025 (122,000 to the Centro-Nord, 28,000 abroad).
 - Industry: ILVA (seized 26 July 2012; extraordinary administration), Pomigliano (1972), tourism (Sud 57.6 million stays in 2024), the 5 billion euro chip campus in Catania, PNRR 40%, ZES unica.
 - Stereotypes: differences in conditions (life expectancy, women's work) are real; cultural clichés fail against data (fertility 1.16 and 1.15).

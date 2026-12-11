@@ -194,7 +194,7 @@ Read the chart as an examiner would. The national average of 58.0% is made of tw
 The reasons come in three groups, and you should be able to name one fact for each.
 
 1. **Care of children.** Italy has few places in nurseries: in 2023/24 there were **31.6 places per 100 children aged 0–2** (ISTAT, published 3 February 2026), just below the 33% that the law now sets as the minimum for 2027 and well below the European target of 45% by 2030. The South has **19.0** and the Islands **19.5**, against 40.4 in the Centre and 39.1 in the North-East.
-2. **Leaving work after a birth.** In 2024 the Labour Inspectorate (*Ispettorato nazionale del lavoro*) validated **60,756** resignations of parents; **42,237** (69.5%) were by mothers and 18,519 (30.5%) by fathers. About **47.5%** of the mothers gave reasons linked to the lack of childcare services.
+2. **Leaving work after a birth.** In 2025 the Labour Inspectorate (*Ispettorato nazionale del lavoro*, report of 11 June 2026) validated **59,770** resignations of parents; **40,628** (68.0%) were by mothers and 19,142 (32.0%) by fathers. Of the reasons the mothers gave, **46.4%** were linked to the lack of care services, and for fathers the main reason was a move to another firm (62.3%).
 3. **Attitudes and roles.** Women still do most of the unpaid care at home, as the family chapter said, and employers sometimes assume that a young woman will leave. This is a widely held view and an *opinion* in an answer unless you quote a study.
 
 ### Is there a pay gap?
@@ -459,7 +459,7 @@ In an open response the key words of the question (*quando*, *che cosa*, *chi*, 
 Try the widget first with the transcript hidden: listen once for gist, then sentence by sentence for the numbers, and only then read the transcript. It reads an original interview with an economist, built on the figures of this chapter.
 
 :::html
-<div class="widget" data-w="ita-listen" data-title="Intervista: perché lavorano così poche donne?" data-hide="1" data-text="I: Professoressa, nel 2025 in Italia ha lavorato il 58% delle donne tra i 20 e i 64 anni. È tanto o poco? | E: È poco. La media europea è del 71%, e anche in Italia ci sono grandi differenze: in provincia di Bolzano lavorano tre donne su quattro, in Campania meno di quattro su dieci. | I: Perché? | E: Il motivo principale è la difficoltà di conciliare lavoro e famiglia. In Italia ci sono poco più di trentuno posti negli asili nido ogni cento bambini sotto i tre anni, e al Sud ancora meno. | I: Quindi molte madri lasciano il lavoro? | E: Sì. Nel 2024 quasi il settanta per cento delle dimissioni convalidate dall'Ispettorato del lavoro riguardava madri. Quasi una su due ha indicato come motivo la mancanza di servizi per i bambini. | I: Che cosa si può fare? | E: Servono più asili nido, ma anche padri più presenti. Dal 2022 il congedo di paternità obbligatorio è di dieci giorni: è un primo passo."></div>
+<div class="widget" data-w="ita-listen" data-title="Intervista: perché lavorano così poche donne?" data-hide="1" data-text="I: Professoressa, nel 2025 in Italia ha lavorato il 58% delle donne tra i 20 e i 64 anni. È tanto o poco? | E: È poco. La media europea è del 71%, e anche in Italia ci sono grandi differenze: in provincia di Bolzano lavorano tre donne su quattro, in Campania meno di quattro su dieci. | I: Perché? | E: Il motivo principale è la difficoltà di conciliare lavoro e famiglia. In Italia ci sono poco più di trentuno posti negli asili nido ogni cento bambini sotto i tre anni, e al Sud ancora meno. | I: Quindi molte madri lasciano il lavoro? | E: Sì. Nel 2025 più di due terzi delle dimissioni convalidate dall'Ispettorato del lavoro riguardavano madri. Il motivo più frequente è la mancanza di servizi per i bambini. | I: Che cosa si può fare? | E: Servono più asili nido, ma anche padri più presenti. Dal 2022 il congedo di paternità obbligatorio è di dieci giorni: è un primo passo."></div>
 :::
 
 :::try Ascolta l'intervista con un'economista. Rispondi alle domande in italiano.
@@ -470,7 +470,7 @@ A: A Bolzano lavorano tre donne su quattro (1); in Campania meno di quattro su d
 Q: [1 mark] Qual è il motivo principale?
 A: La difficoltà di conciliare lavoro e famiglia (1).
 Q: [2 marks] Quali dati cita sugli asili nido e sulle dimissioni? Da' due particolari.
-A: Poco più di 31 posti ogni 100 bambini (1); quasi il 70% delle dimissioni convalidate nel 2024 riguardava madri (1).
+A: Poco più di 31 posti ogni 100 bambini (1); più di due terzi delle dimissioni convalidate nel 2025 riguardavano madri (1).
 Q: [2 marks] Che cosa si può fare? Da' due particolari.
 A: Più asili nido (1); padri più presenti / il congedo di paternità obbligatorio (1). *Dieci giorni* alone does not score.
 :::
@@ -576,10 +576,10 @@ Relevant but **straightforward and generalised**: no figure, one reason, an opin
 **A 7–9 answer (AO4 7–9, AO3 7–9).**
 *Secondo Eurostat, nel 2025 lavorava il 58% delle donne italiane tra i 20 e i 64 anni, contro il 71% della media europea. Credo che il motivo principale sia la difficoltà di conciliare lavoro e famiglia, perché ci sono pochi asili nido: poco più di 31 posti ogni 100 bambini. Inoltre, molte madri lasciano il lavoro dopo la nascita di un figlio.*
 
-Now there is a **pertinent fact**, a clear main reason with a second fact, and a subjunctive (*credo che … sia*). It shows some analysis. What is missing: the facts are listed, not connected, and there is no conclusion.
+Now there is a **pertinent fact**, a clear main reason with a second fact, and a subjunctive (*credo che … sia*). The ideas are supported by "pertinent information". What is missing: the facts are listed, not connected, and there is no conclusion.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
-*Il dato nazionale nasconde una frattura: nel 2025 in provincia di Bolzano lavorava il 74% delle donne, ma in Campania, in Calabria e in Sicilia circa il 37%. Questo suggerisce che il problema non sia solo culturale. Nelle regioni del Sud gli asili nido coprono meno di venti bambini su cento, mentre la media nazionale è di 31,6, e non credo che sia una coincidenza. Inoltre quasi il 70% delle dimissioni di genitori convalidate nel 2024 riguardava madri. Benché la legge preveda dal 2022 dieci giorni di congedo di paternità obbligatorio, è un tempo molto breve. Se ci fossero più nidi e un congedo più lungo per i padri, penso che più donne resterebbero al lavoro. Lei è d'accordo che siano soprattutto i servizi a fare la differenza?*
+*Il dato nazionale nasconde una frattura: nel 2025 in provincia di Bolzano lavorava il 74% delle donne, ma in Campania, in Calabria e in Sicilia circa il 37%. Questo suggerisce che il problema non sia solo culturale. Nelle regioni del Sud gli asili nido coprono meno di venti bambini su cento, mentre la media nazionale è di 31,6, e non credo che sia una coincidenza. Inoltre il 68% delle dimissioni di genitori convalidate nel 2025 riguardava madri. Benché la legge preveda dal 2022 dieci giorni di congedo di paternità obbligatorio, è un tempo molto breve. Se ci fossero più nidi e un congedo più lungo per i padri, penso che più donne resterebbero al lavoro. Lei è d'accordo che siano soprattutto i servizi a fare la differenza?*
 
 This answer **breaks the national average into regions**, **links** two sets of figures (nurseries and employment: that is the "perceptive" connection, though it is careful to say it is not necessarily proof), weighs the law against the need, and **concludes** with a hypothesis. The language is varied: *suggerisce che … sia*, *non credo che sia una coincidenza*, *benché … preveda*, *se ci fossero … resterebbero* and *è d'accordo che siano*. The closing question elicits the examiner's view.
 :::
@@ -700,7 +700,7 @@ A: A model: *Tra il 2019 e il 2025 la quota di occupati che lavora da casa, alme
 :::recap
 - The sub-theme: gender equality, unemployment, family businesses, new models of work. Theme 1 is about **Italy only**. *L'Italia è una Repubblica democratica, fondata sul lavoro* (Constitution, article 1).
 - Labour market 2025: employment (15–64) 62.5%, unemployment 6.1%, inactivity 33.3% (ISTAT); Eurostat (20–64): Italy 67.6%, EU 76.1%.
-- Women 58.0%, men 77.1%, EU women 71.3% (Eurostat, 2025); Bolzano 74.3%, Campania 36.8%. Nurseries: 31.6 places per 100 children (South 19.0). INL 2024: 42,237 of 60,756 parental resignations were mothers. Pay gap 5.3% (2024, provisional) against 11.1% in the EU, low because fewer women work.
+- Women 58.0%, men 77.1%, EU women 71.3% (Eurostat, 2025); Bolzano 74.3%, Campania 36.8%. Nurseries: 31.6 places per 100 children (South 19.0). INL 2025: 40,628 of 59,770 parental resignations were by mothers (68.0%). Pay gap 5.3% (2024, provisional) against 11.1% in the EU, low because fewer women work.
 - Laws: Golfo-Mosca 2011 (one third), law 160 of 2019 (two fifths, six terms; Consob end 2025: 44% of directors, 17 women CEOs); paternity leave 10 days (2022); law 81 of 2017 (lavoro agile); *decreto Dignità* 2018; riders 2019; EU platform directive 2024.
 - Unemployment: Italy 6.1%, EU 6.0%; youth 20.6% against 15.2% (42.7% in 2014); Campania 13.9%, Lombardia 3.0%. Fixed-term employees moving to a permanent job fell from 18% to 13.6% (ISTAT, 2024–25).
 - Family firms: 80.9% of firms with 3+ employees (ISTAT, 2022); 33.5% of those above €20 million could change leader in 2025–2034 (AUB).

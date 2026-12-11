@@ -82,7 +82,7 @@ ok("cominciate (sanzioni f pl)", agree("cominciato", "f", "pl") == "cominciate")
 has("participial clause 1", "*Sciolti i partiti, rimase soltanto il PNF.*")
 has("participial clause 2", "*Abolita la libertà di stampa")
 # reported speech: tense shift table
-SHIFT = {"è": "era", "ho preso": "aveva preso", "nascerà": "sarebbe nato", "annuncerò": "avrebbe annunciato"}
+SHIFT = {"è": "era", "ho firmato": "aveva firmato", "chiuderanno": "avrebbero chiuso", "annuncerò": "avrebbe annunciato"}
 for d, r in SHIFT.items():
     ok(f"reported {d} -> {r}", r in T)
 for pair in [("oggi", "quel giorno"), ("ieri", "il giorno prima"), ("domani", "il giorno dopo")]:

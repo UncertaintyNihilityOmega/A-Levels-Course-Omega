@@ -49,12 +49,12 @@ for s in ["**19 life sentences**", "about 340 convictions in total (sources give
 ok("Ucciardone in text", T.count("Ucciardone") >= 3)
 
 # --- confiscated assets (ANBSC, Sep 2025) ---
-shares = {"Sicilia": 38.4, "Campania": 14.7, "Calabria": 11.8, "Lombardia": 7.4}
+shares = {"Sicilia": 38.4, "Campania": 14.7, "Calabria": 11.8, "Lazio": 9.1, "Lombardia": 7.4, "Puglia": 6.6}
 south3 = round(shares["Sicilia"] + shares["Campania"] + shares["Calabria"], 1)
 ok("three southern regions 64.9%", south3 == 64.9)
 ok("about two thirds", abs(south3 / 100 - 2 / 3) < 0.02)
-ok("Lombardia fourth in the table", sorted(shares, key=shares.get, reverse=True)[3] == "Lombardia")
-for s in ["**Sicilia 38.4%**, **Campania 14.7%**, **Calabria 11.8%**, **Lombardia 7.4%**", "(64.9%)", "more than 43,000 properties", "more than 1,600"]:
+ok("Lazio fourth, Lombardia fifth (ANBSC, 8 Sept 2025)", sorted(shares, key=shares.get, reverse=True)[3:5] == ["Lazio", "Lombardia"])
+for s in ["**Sicilia 38.4%**, **Campania 14.7%**, **Calabria 11.8%**, **Lazio 9.1%**, **Lombardia 7.4%**", "(64.9%)", "more than 43,000 properties", "more than 1,600"]:
     has("confiscation box", s)
 ok("16% (Pinotti)", "**lowered GDP per head by 16%**" in T)
 has("Rinascita-Scott", "207 convictions")

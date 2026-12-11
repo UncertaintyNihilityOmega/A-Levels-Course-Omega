@@ -280,7 +280,7 @@ Step 1: add a fact and a comparative: *Sanremo è il programma più visto della 
 Step 2: add a concession with the subjunctive: *Benché gli ascolti siano calati rispetto al 2025, la finale ha avuto più di undici milioni di spettatori.*
 Step 3: add a relative clause and a conclusion: *Per questo il Festival, di cui si parla per settimane, resta un fenomeno culturale e non solo musicale.*
 
-The final answer has a superlative, a concession with the subjunctive, a relative pronoun (*di cui*), a *si passivante*-like impersonal (*si parla*), a fact and a conclusion: five kinds of complex language, still one clear idea.
+The final answer has a superlative, a concession with the subjunctive, a relative pronoun (*di cui*), and an impersonal *si* (*si parla*): four complex structures, plus a fact and a conclusion, and still one clear idea.
 :::
 
 ### 5. Reading biographies: the past historic (receptive)
@@ -312,7 +312,7 @@ Read this article. It is original, written in the style of the adapted articles 
 :::eg Scegli la conclusione corretta delle frasi (choose the correct ending of each sentence)
 (i) Nel 2026 la finale di Sanremo ha avuto … **A** più spettatori del 2025. **B** meno spettatori del 2025. **C** lo stesso numero di spettatori del 2025. **D** meno di nove milioni di spettatori.
 
-Find the line: *Sono meno dei 13.427.000 dell'anno precedente*. *Meno* means fewer, so A and C are wrong; D is a trap because 9.6 million was the audience of the first evening, not of the final. **Answer: B** (1).
+Find the line: *Sono meno dei 13.427.000 dell'anno precedente*. *Meno* means fewer, so A and C are wrong; D fails because the text gives more than eleven million. **Answer: B** (1).
 
 (ii) Il Festival di Sanremo è nato … **A** come programma televisivo. **B** nel 1951 come gara alla radio. **C** nel 2026. **D** a Brescia.
 
@@ -334,7 +334,7 @@ Read the article again. Which four statements are true?
 
 **A** La finale del 2026 ha avuto più di undici milioni di spettatori. **B** Sal Da Vinci ha vinto con «Per sempre sì». **C** Sanremo è nato nel 1951 alla televisione. **D** Il Festival unisce persone di età diverse. **E** Chiara guarda il Festival da sola. **F** Nel 2025 la finale ha avuto meno spettatori che nel 2026. **G** Lo streaming porta circa due terzi dei ricavi della musica italiana. **H** Nessun critico pensa che Sanremo sia importante. **I** La prima serata ha avuto più spettatori della finale.
 
-**A** is true (11.022.000 is more than eleven million) (1); **B** is true (1); **D** is true (*generazioni diverse*) (1); **G** is true (1). The traps: C (radio, not television), E (she watches with her grandparents and comments with friends), F (the reverse: 13.4 million in 2025), H (some critics say it is only a showcase, which is a criticism of its type, not a denial of its importance), I (the final is the biggest). **Answer: A, B, D, G** (4).
+**A** is true (11.022.000 is more than eleven million) (1); **B** is true (1); **D** is true (*generazioni diverse*) (1); **G** is true (1). The traps: C (radio, not television), E (she watches with her grandparents and comments with friends), F (the reverse: 13.4 million in 2025), H (some critics say it is only a showcase, which is a criticism of its type, not a denial of its importance), I (the article gives no figure for the first evening, so you cannot mark it as true). **Answer: A, B, D, G** (4).
 
 On the real paper you tick or write the four letters. Marks go only to correct letters, so do not choose more than four.
 :::
@@ -358,7 +358,7 @@ Any two of: *unisce generazioni diverse* (1); *nessun altro programma italiano r
 In the exam you have your own recording and can stop, replay and revisit it as often as you like. The widget below gives you the same control over a computer voice. Try it first with the transcript hidden: listen once for gist, then sentence by sentence for detail, and only then read the transcript.
 
 :::html
-<div class="widget" data-w="ita-listen" data-title="Intervista: il mercato musicale italiano oggi" data-hide="1" data-text="I: Dottoressa, come sta il mercato musicale italiano? | G: Molto bene, almeno secondo i numeri. Nel 2025 il mercato è cresciuto del 10,7% e ha superato i 513 milioni di euro: è l'ottavo anno di crescita consecutivo. | I: Da dove vengono questi soldi? | G: Soprattutto dallo streaming, che vale circa due terzi dei ricavi. Ma c'è una sorpresa: anche il vinile è cresciuto, di più del 24%. | I: Perché i giovani comprano i vinili, se hanno già un abbonamento? | G: Perché un disco è un oggetto, qualcosa di concreto, e comprarlo è un modo per sostenere un artista. Per molti è quasi un souvenir. | I: Gli artisti guadagnano abbastanza? | G: Dipende. Con lo streaming si guadagna pochissimo per ogni ascolto, quindi servono milioni di ascolti. Per questo i concerti sono diventati fondamentali. | I: L'Italia è un mercato importante in Europa? | G: È il terzo dell'Unione europea, dopo la Germania e la Francia. Ma l'italiano resta una lingua difficile da esportare, e per questo ogni successo all'estero, come quello dei Måneskin nel 2021, è un evento."></div>
+<div class="widget" data-w="ita-listen" data-title="Intervista: il mercato musicale italiano oggi" data-hide="1" data-text="I: Dottoressa, come sta il mercato musicale italiano? | G: Molto bene, almeno secondo i numeri. Nel 2025 il mercato è cresciuto del 10,7% e ha superato i 513 milioni di euro: è l'ottavo anno di crescita consecutivo. | I: Da dove vengono questi soldi? | G: Soprattutto dallo streaming, che vale circa due terzi dei ricavi. Ma c'è una sorpresa: anche il vinile è cresciuto, di oltre il 24%. | I: Perché i giovani comprano i vinili, se hanno già un abbonamento? | G: Perché un disco è un oggetto, qualcosa di concreto, e comprarlo è un modo per sostenere un artista. Per molti è quasi un souvenir. | I: Gli artisti guadagnano abbastanza? | G: Dipende. Con lo streaming si guadagna pochissimo per ogni ascolto, quindi servono milioni di ascolti. Per questo i concerti sono diventati fondamentali. | I: L'Italia è un mercato importante in Europa? | G: È il terzo dell'Unione europea, dopo la Germania e la Francia. Ma l'italiano resta una lingua difficile da esportare, e per questo ogni successo all'estero, come quello dei Måneskin nel 2021, è un evento."></div>
 :::
 
 :::try Ascolta l'intervista con una giornalista musicale. Rispondi alle domande in italiano.
@@ -367,7 +367,7 @@ A: Il mercato è cresciuto del 10,7% (1); ha superato i 513 milioni di euro / è
 Q: [1 mark] Qual è la fonte principale dei ricavi?
 A: Lo streaming / circa due terzi dei ricavi (1).
 Q: [1 mark] Che cosa c'è di sorprendente sul vinile?
-A: È cresciuto (di più del 24%) (1).
+A: È cresciuto (di oltre il 24%) (1).
 Q: [2 marks] Perché i giovani comprano i vinili, secondo la giornalista?
 A: Un disco è un oggetto / qualcosa di concreto (1); è un modo per sostenere un artista / è quasi un souvenir (1).
 Q: [1 mark] Perché i concerti sono diventati fondamentali per gli artisti?
@@ -480,7 +480,7 @@ Relevant but **straightforward and generalised**: no fact, a personal taste inst
 **A 7–9 answer (AO4 7–9, AO3 7–9).**
 *Credo che Sanremo rappresenti ancora una parte della musica italiana. Nel 2026 la finale ha avuto più di undici milioni di spettatori, e nessun altro programma raggiunge questi numeri. Però gli ascolti sono calati rispetto al 2025, quando erano più di tredici milioni. Il Festival è il più seguito della televisione italiana, ma non rappresenta tutta la musica: molti artisti di rap e di trap non partecipano.*
 
-Now there is a **pertinent fact**, a counter-point and a comparison with the previous year: "some analysis", "points of view sometimes developed". The language has a subjunctive (*credo che … rappresenti*) and a superlative. What is missing: the two halves are placed side by side, not connected, and there is no conclusion.
+Now there is a **pertinent fact**, a counter-point and a comparison with the previous year: the arguments are developed and justified more often than not. The language has a subjunctive (*credo che … rappresenti*) and a superlative. What is missing: the two halves are placed side by side, not connected, and there is no conclusion.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
 *Dipende da che cosa intendiamo con «rappresentare». Se intendiamo la varietà di tutta la musica italiana, no: molti artisti di rap e di trap, che hanno milioni di ascolti in streaming, non passano da Sanremo. Ma se intendiamo ciò che gli italiani ascoltano insieme, allora sì. Nel 2026 la finale è stata vista da 11 milioni di persone, il 68,8% di share, benché il pubblico sia calato rispetto al 2025. Non è un caso che il Festival cambi con il mercato: nel 2021 ha vinto una band rock, i Måneskin, che poi hanno vinto anche l'Eurovision, e nel 2024 sul palco si è parlato di temi politici. Quindi direi che Sanremo non rappresenta più tutta la musica, ma rappresenta ancora il Paese. Lei è d'accordo che il Festival abbia questa funzione?*
@@ -516,7 +516,7 @@ A: *Questa è la canzone di cui ti ho parlato.* The preposition *di* stays in fr
 Q: Rewrite with *si passivante*: "Italian songs are listened to in Switzerland."
 A: *In Svizzera si ascoltano canzoni italiane.* The verb is plural because *canzoni* is plural.
 Q: Give one reason why Sanremo matters for Italian culture, in Italian.
-A: For example: *È il programma più visto della televisione* / *unisce generazioni diverse* / *porta in televisione la musica nuova* / *scelgono il rappresentante per l'Eurovision*.
+A: For example: *È il programma più visto della televisione* / *unisce generazioni diverse* / *porta in televisione la musica nuova* / *di solito sceglie il rappresentante per l'Eurovision*.
 :::
 
 :::try Exam practice ★ to ★★★

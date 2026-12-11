@@ -129,7 +129,7 @@ ok("stretch marks", q_marks[12:] == [6, 12])
 ans = re.findall(r"^A: (.*)$", T, flags=re.M)
 def ones(a): return a.count("(1)")
 def find(prefix): return [a for a in ans if a.startswith(prefix)][0]
-for pre, k in [("Il mercato è cresciuto del 10,7%", 2), ("Lo streaming / circa due terzi", 1), ("È cresciuto (di più", 1),
+for pre, k in [("Il mercato è cresciuto del 10,7%", 2), ("Lo streaming / circa due terzi", 1), ("È cresciuto (di oltre", 1),
                ("Un disco è un oggetto", 2), ("Perché con lo streaming", 1), ("È il terzo mercato", 1)]:
     ok(f"listening answer {pre[:20]}", ones(find(pre)) == k)
 ok("reading 4 = 4 x (1)", ones(find("(i) B (1)")) == 4)

@@ -75,7 +75,7 @@ for s in ["**76.6% for men but only 45.7% for women**, a gap of 30.9 points", "a
           "about **196,000** (ISTAT)", "**Turnout: 30.6%.**", "**65.5% voted Yes and 34.5% voted No** (about 4.6 million No votes)",
           "the four labour questions each received over 80% Yes", "**8 and 9 June 2025**", "**halve from ten to five the years of legal residence**",
           "**law 91 of 5 February 1992**", "**ten years** of legal residence", "**Law 199 of 29 October 2016**", "article 603-bis",
-          "**19 June 2024**", "**8 July 2026**", "**16 years**", "31-year-old Indian farm worker",
+          "**17 June 2024**", "**19 June 2024**", "**8 July 2026**", "**16 years**", "31-year-old Indian farm worker",
           "**Law 74 of 23 May 2025**", "**limit of two generations**", "sentence 63 of 2026"]:
     has("law / referendum line", s)
 
@@ -118,8 +118,8 @@ def pluperf_subj(aux_forms, parts, refl=None):
 avere_isub = ["avessi", "avessi", "avesse", "avessimo", "aveste", "avessero"]
 essere_isub = ["fossi", "fossi", "fosse", "fossimo", "foste", "fossero"]
 sing = ["", "", "", "", "", ""]
-emi = [f"{a} emigrato" for a in avere_isub]
-par = [f"{a} {'partito/a' if i < 3 else 'partiti/e'}" for i, a in enumerate(essere_isub)]
+emi = [f"{a} trovato" for a in avere_isub]
+par = [f"{a} {'emigrato/a' if i < 3 else 'emigrati/e'}" for i, a in enumerate(essere_isub)]
 pro = ["mi", "ti", "si", "ci", "vi", "si"]
 integ = [f"{pro[i]} {a} {'integrato/a' if i < 3 else 'integrati/e'}" for i, a in enumerate(essere_isub)]
 for lab, a, b, c in zip(["(se) io", "(se) tu", "(se) lui / lei", "(se) noi", "(se) voi", "(se) loro"], emi, par, integ):

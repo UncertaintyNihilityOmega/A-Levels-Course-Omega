@@ -184,11 +184,11 @@ Both columns are positions held by serious people. In the speaking test, present
 
 ### Exploited work: il caporalato
 
-Many migrants work in agriculture in conditions that break the law. The system is called *caporalato*. A *caporale* recruits workers at dawn, drives them to the fields, takes a share of their pay and sometimes charges for transport and food. The workers may have no contract, may be paid by the hour or by the crate, and may live in an informal settlement near the farm. One example is **Borgo Mezzanone**, near Foggia in Puglia, described in the press as the largest informal settlement in Italy; the National Recovery Plan (PNRR) set aside €200 million for 29 municipalities to replace such settlements, with about €53 million for Manfredonia, which includes Borgo Mezzanone.
+Many migrants work in agriculture in conditions that break the law. The system is called *caporalato*. A *caporale* recruits workers at dawn, drives them to the fields, takes a share of their pay and sometimes charges for transport and food. The workers may have no contract, may be paid by the hour or by the crate, and may live in an informal settlement near the farm. One example is **Borgo Mezzanone**, near Foggia in Puglia, described in the press as the largest informal settlement in Italy; the National Recovery Plan (PNRR) set aside €200 million to replace such settlements, but according to *Avvenire* (17 January 2026) only about €24.8 million was going to be spent, in 11 of the 37 municipalities first chosen, and the large settlements around Foggia, Borgo Mezzanone included, were left out.
 
 The law has changed. **Law 199 of 29 October 2016** rewrote article 603-bis of the Criminal Code so that the crime of *intermediazione illecita e sfruttamento del lavoro* punishes not only the intermediary but also the employer who uses the labour, with confiscation and judicial control of the business. The difficulty is that exploitation hides: exact numbers are uncertain. The *Osservatorio Placido Rizzotto*, the research body of the farm-workers' union Flai-Cgil, estimates in its recent reports that around 200,000 farm workers are at risk of exploitation. That is an estimate by a union, not an official count; official inspections find far fewer proven cases, because proof is hard.
 
-The case that shocked Italy was that of **Satnam Singh**, a 31-year-old Indian farm worker employed without a contract on a farm near Latina (Lazio). According to the investigators, on **19 June 2024** his arm was severed by a machine used to wrap the plastic of greenhouses; instead of calling an ambulance, his employer left him, with the severed arm, outside his home. He died two days later. On **8 July 2026** the court of Latina sentenced the employer, Antonello Lovato, to **16 years** in prison for voluntary homicide with *dolo eventuale* (accepting the risk of death), in a first-instance judgment; a separate trial of the employer and his father for *caporalato* is still in progress. The trade-union confederation CGIL took part in the case as a civil party. A fair account of the case says three things: the sentence was passed by a first-instance court and may be appealed; a tragedy of this kind is not typical of every farm; and it showed that the problem of undeclared and exploited work exists in the heart of rich agricultural areas.
+The case that shocked Italy was that of **Satnam Singh**, a 31-year-old Indian farm worker employed without a contract on a farm near Latina (Lazio). According to the investigators, on **17 June 2024** his arm was severed by a machine used to wrap the plastic of greenhouses; instead of calling an ambulance, his employer left him, with the severed arm, outside his home. He died in a Rome hospital two days later, on **19 June 2024**. On **8 July 2026** the court of Latina sentenced the employer to **16 years** in prison for voluntary homicide with *dolo eventuale* (accepting the risk of death), in a first-instance judgment; a separate trial of the employer and his father for *caporalato* is still in progress. The trade-union confederation CGIL took part in the case as a civil party. A fair account of the case says three things: the sentence was passed by a first-instance court and may be appealed; a tragedy of this kind is not typical of every farm; and it showed that the problem of undeclared and exploited work exists in the heart of rich agricultural areas.
 
 ### Unequal chances
 
@@ -294,7 +294,7 @@ Five structures carry this topic.
 
 ### 1. The passato remoto for history
 
-When you tell the story of a finished past that is far from the present (the great emigration, Marcinelle) written Italian often uses the *passato remoto*; in conversation, and in the south of Italy, you hear the passato prossimo instead. For the exam you must **recognise** the passato remoto in reading and translation and may use it in writing about history.
+When you tell the story of a finished past that is far from the present (the great emigration, Marcinelle) written Italian often uses the *passato remoto*; in everyday conversation, above all in the North, you hear the passato prossimo instead, while in much of the South the passato remoto is also common in speech. For the exam you must **recognise** the passato remoto in reading and translation and may use it in writing about history.
 
 :::key Passato remoto: three verbs you need here
 | | emigrare | partire | essere |
@@ -327,7 +327,7 @@ In a report (*il ministro ha dichiarato che…*) the tenses move back when the r
 
 :::key Two small words that save you from repetition
 - ***Ne* with a quantity:** *Sono arrivate 66.000 persone? **Ne** sono arrivate 66.296.* (of them); *ne sono arrivate molte*. The past participle agrees with *ne* when it refers to a plural: *ne sono arrivate 66.296*.
-- ***Ne* for "from there":** *Libia? **Ne** partono quasi nove su dieci.* (From there leave nearly nine in ten.)
+- ***Ne* for "from there":** *E la Libia? **Ne** partono quasi nove su dieci.* (From there leave nearly nine in ten.)
 - ***Ci* for "there":** *In Germania? **Ci** vivono migliaia di italiani.* (Thousands of Italians live there.)
 - **Ci sono / ce ne sono:** *In Italia ce ne sono quasi cinque milioni e mezzo.* (There are almost five and a half million of them.)
 :::
@@ -337,14 +337,14 @@ In a report (*il ministro ha dichiarato che…*) the tenses move back when the r
 To say what would have happened if the past had been different, use *se* + the pluperfect subjunctive (*avessi / fossi* + past participle) and the conditional perfect (*avrei / sarei* + past participle). This is how you discuss policies and regrets.
 
 :::key Pluperfect subjunctive: three verbs you need here
-| | emigrare (avere) | partire (essere) | integrarsi (essere) |
+| | trovare (avere) | emigrare (essere) | integrarsi (essere) |
 |---|---|---|---|
-| (se) io | avessi emigrato | fossi partito/a | mi fossi integrato/a |
-| (se) tu | avessi emigrato | fossi partito/a | ti fossi integrato/a |
-| (se) lui / lei | avesse emigrato | fosse partito/a | si fosse integrato/a |
-| (se) noi | avessimo emigrato | fossimo partiti/e | ci fossimo integrati/e |
-| (se) voi | aveste emigrato | foste partiti/e | vi foste integrati/e |
-| (se) loro | avessero emigrato | fossero partiti/e | si fossero integrati/e |
+| (se) io | avessi trovato | fossi emigrato/a | mi fossi integrato/a |
+| (se) tu | avessi trovato | fossi emigrato/a | ti fossi integrato/a |
+| (se) lui / lei | avesse trovato | fosse emigrato/a | si fosse integrato/a |
+| (se) noi | avessimo trovato | fossimo emigrati/e | ci fossimo integrati/e |
+| (se) voi | aveste trovato | foste emigrati/e | vi foste integrati/e |
+| (se) loro | avessero trovato | fossero emigrati/e | si fossero integrati/e |
 :::
 
 :::eg Make a past hypothesis about policy
@@ -374,7 +374,7 @@ GCSE-style: *Gli immigrati sono sfruttati perché non hanno i documenti e nessun
 Step 1: add a concession and the right mood: *Benché la legge punisca lo sfruttamento, molti lavoratori restano invisibili.*
 Step 2: add a condition: *Le cose cambieranno solo se i controlli aumenteranno e a patto che i lavoratori non abbiano paura di denunciare.* (*A patto che* behaves like *purché*.)
 Step 3: add a past hypothesis: *Se lo Stato fosse intervenuto prima, forse la tragedia di Latina non sarebbe avvenuta.*
-Step 4: finish with the qualification: *Non si tratta di una colpa unica, ma di un sistema.*
+Step 4: finish with the qualification: *Il problema non è un singolo imprenditore, ma un intero sistema.*
 
 Each sentence adds one move: a fact (*la legge punisce*), a contrast (*molti restano invisibili*), a condition, a hypothesis and a conclusion, and the mood is correct after each connector (*punisca, abbiano, fosse intervenuto*).
 :::
@@ -446,7 +446,7 @@ Q: [1 mark] Quanti italiani erano iscritti all'AIRE al primo gennaio 2026?
 A: Più di sei milioni e seicentomila / circa uno ogni otto italiani che vivono in Italia (1). Either scores.
 Q: [2 marks] Chi sono gli iscritti all'AIRE? Da' due particolari.
 A: Il 46% si è iscritto per espatrio / è partito (1); il 42% è nato all'estero, spesso figli e nipoti di emigrati (1).
-Q: [1 mark] Quanti anni aveva quasi la metà dei giovani iscritti nel 2025?
+Q: [1 mark] Quanti anni aveva quasi la metà degli iscritti per espatrio nel 2025?
 A: Tra diciotto e trentaquattro anni (1).
 Q: [2 marks] Che cosa è successo al Mezzogiorno tra il 2019 e il 2025?
 A: Ha perso 150.000 giovani laureati (1); la maggior parte si è trasferita al Centro-Nord / circa 28.000 sono andati all'estero (1).
@@ -504,7 +504,7 @@ Paper 2 begins with 20 marks for an English passage on one of the themes, transl
 Use the self-check below. Write your translation in the box without looking at the grid, then press *Mark my translation*, compare section by section and tick only the sections that are fully right. The widget suggests a tick when it finds a model answer in your text; you decide.
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: l'emigrazione italiana" data-chunks="Between 1876 and 1976 ~ Tra il 1876 e il 1976 ~ Fra il 1876 e il 1976 ~ Da il 1876 al 1976 | about twenty-seven million Italians ~ circa ventisette milioni di italiani ~ intorno a ventisette milioni di italiani ~ circa ventisette milione di italiani | left their country. ~ lasciarono il loro Paese. / hanno lasciato il loro Paese. / emigrarono. ~ lasciarono la loro paese ~ lasciavano il loro Paese | Many went to America, ~ Molti andarono in America, / Molti sono andati in America, ~ Molti partirono per l'America, ~ Molto andarono in America | others to France, Switzerland, ~ altri in Francia, in Svizzera, / altri in Francia e in Svizzera, ~ altri alla Francia, alla Svizzera ~ altre in Francia | Germany or Belgium. ~ in Germania o in Belgio. ~ in Germania o nel Belgio ~ nella Germania o Belgio | In 1956, ~ Nel 1956, ~ Durante il 1956, ~ In 1956, | 136 Italian miners died ~ morirono 136 minatori italiani / 136 minatori italiani morirono ~ sono morti 136 minatori italiani ~ morirono 136 minatore italiani | in the Marcinelle disaster. ~ nella tragedia di Marcinelle. / nel disastro di Marcinelle. ~ nel disastro a Marcinelle ~ nella disastra di Marcinelle | Even today Italians emigrate: ~ Ancora oggi gli italiani emigrano: / Anche oggi gli italiani emigrano: ~ Ancora oggi italiani emigrano ~ Ancora oggi gli italiani emigra: | in 2025 more than 91,000 ~ nel 2025 più di 91.000 ~ nel 2025 oltre 91.000 ~ in 2025 più che 91.000 | registered abroad as emigrants, ~ si sono iscritti all'estero come emigrati, / si sono registrati all'estero come emigrati, ~ si sono iscritti all'estero come emigranti ~ hanno iscritto all'estero come emigrati | and almost half of them ~ e quasi la metà di loro ~ e quasi la metà di essi ~ e quasi metà di loro | were aged between 18 and 34. ~ aveva tra i 18 e i 34 anni. / avevano tra i 18 e i 34 anni. ~ aveva fra 18 e 34 anni ~ era tra i 18 e i 34 anni | The South is losing ~ Il Sud sta perdendo / Il Sud perde ~ Il Sud è perdendo ~ Il Sud sta perdere | many of its graduates, ~ molti dei suoi laureati, ~ molti dei suoi laureate ~ molti dei loro laureati | and small villages ~ e i piccoli paesi ~ e i paesi piccoli ~ e i piccole paesi | are becoming emptier. ~ si stanno svuotando. / diventano sempre più vuoti. ~ sono svuotando ~ stanno svuotare | Many people ask ~ Molti si chiedono ~ Molti chiedono ~ Molti si chiede | how to bring them back. ~ come farli tornare. ~ come riportarli a casa ~ come fare loro ritornare"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: l'emigrazione italiana" data-chunks="Between 1876 and 1976 ~ Tra il 1876 e il 1976 ~ Fra il 1876 e il 1976 ~ Da il 1876 al 1976 | about twenty-seven million Italians ~ circa ventisette milioni di italiani ~ intorno a ventisette milioni di italiani ~ circa ventisette milione di italiani | left their country. ~ lasciarono il loro Paese. / hanno lasciato il loro Paese. / emigrarono. ~ partirono dal loro Paese ~ lasciarono la loro paese / lasciavano il loro Paese | Many went to America, ~ Molti andarono in America, / Molti sono andati in America, ~ Molti partirono per l'America, ~ Molto andarono in America | others to France, Switzerland, ~ altri in Francia, in Svizzera, / altri in Francia e in Svizzera, ~ altri verso la Francia, la Svizzera ~ altri alla Francia, alla Svizzera | Germany or Belgium. ~ in Germania o in Belgio. ~ la Germania o il Belgio (after verso) ~ nella Germania o Belgio | In 1956, ~ Nel 1956, ~ Durante il 1956, ~ In 1956, | 136 Italian miners died ~ morirono 136 minatori italiani / 136 minatori italiani morirono ~ sono morti 136 minatori italiani ~ morirono 136 minatore italiani | in the Marcinelle disaster. ~ nella tragedia di Marcinelle. / nel disastro di Marcinelle. ~ nella catastrofe di Marcinelle ~ nella disastra di Marcinelle | Even today Italians emigrate: ~ Ancora oggi gli italiani emigrano: / Anche oggi gli italiani emigrano: ~ Gli italiani emigrano ancora oggi: ~ Ancora oggi italiani emigrano / Ancora oggi gli italiani emigra: | in 2025 more than 91,000 ~ nel 2025 più di 91.000 ~ nel 2025 oltre 91.000 ~ in 2025 più che 91.000 | registered abroad as emigrants, ~ si sono iscritti all'estero come emigrati, / si sono registrati all'estero come emigrati, ~ si sono iscritti all'estero come emigranti ~ hanno iscritto all'estero come emigrati | and almost half of them ~ e quasi la metà di loro ~ e quasi la metà di essi / e quasi metà di loro ~ e quasi il metà di loro | were aged between 18 and 34. ~ aveva tra i 18 e i 34 anni. / avevano tra i 18 e i 34 anni. ~ aveva fra 18 e 34 anni ~ era tra i 18 e i 34 anni | The South is losing ~ Il Sud sta perdendo / Il Sud perde ~ Il Meridione sta perdendo ~ Il Sud è perdendo / Il Sud sta perdere | many of its graduates, ~ molti dei suoi laureati, ~ tanti dei suoi laureati ~ molti dei suoi laureate / molti dei loro laureati | and small villages ~ e i piccoli paesi ~ e i paesi piccoli ~ e i piccole paesi | are becoming emptier. ~ si stanno svuotando. / diventano sempre più vuoti. ~ si svuotano sempre di più ~ sono svuotando / stanno svuotare | Many people ask ~ Molti si chiedono ~ Molti chiedono ~ Molti si chiede | how to bring them back. ~ come farli tornare. ~ come riportarli a casa ~ come fare loro ritornare"></div>
 :::
 
 :::tip Choices that make translating into Italian safer
@@ -582,11 +582,11 @@ Pearson's AS Italian (8IN0) is a separate qualification built on Themes 1 and 2.
 Q: Give the Italian, with the article: (a) asylum seeker (b) the brain drain (c) citizenship (d) depopulation.
 A: (a) *il richiedente asilo* (b) *la fuga dei cervelli* (c) *la cittadinanza* (d) *lo spopolamento*.
 Q: Put into the passato remoto: "Many miners died at Marcinelle."
-A: *Molti minatori morirono a Marcinelle.* *Morire* has an irregular passato remoto in the third person plural: *morirono* (regular *-irono*).
+A: *Molti minatori morirono a Marcinelle.* *Morire* is irregular in the present (*muoio, muoiono*) but regular in the passato remoto: *morì, morirono*.
 Q: Report the sentence, with the reporting verb in the passato prossimo: *Il ministro ha detto: «Ci saranno più controlli.»*
 A: *Il ministro ha detto che ci sarebbero stati più controlli.* Future → conditional perfect.
-Q: Replace the words in italics with *ne* or *ci*: *In Libia partono quasi nove migranti su dieci.* / *In Germania vivono migliaia di italiani.*
-A: *Ne partono quasi nove su dieci.* (from there) / *Ci vivono migliaia di italiani.* (there)
+Q: Replace the place with *ne* (from there) or *ci* (there): *Dalla Libia partono quasi nove migranti su dieci.* / *In Germania vivono migliaia di italiani.*
+A: *Ne partono quasi nove migranti su dieci.* (from there) / *Ci vivono migliaia di italiani.* (there)
 Q: Complete: *Se ci fossero più canali legali, meno persone (morire) in mare.*
 A: *morirebbero*. This is a present hypothesis (*se* + imperfect subjunctive), so the simple conditional; for the past ("if there had been … they would have died") it would be *sarebbero morte*.
 Q: Choose the right mood: *Servono corsi di italiano affinché i nuovi arrivati (si integrano / si integrino).*

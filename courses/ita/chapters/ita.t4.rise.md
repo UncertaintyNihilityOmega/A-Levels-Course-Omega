@@ -99,7 +99,7 @@ The Aventine secession: after the murder of Matteotti, the opposition deputies r
 :::
 
 :::warn False friends and traps in this topic
-*Il fascio* (plural *i fasci*) is a bundle; the Fascists took the *fascio littorio*, the bundle of rods carried in front of Roman magistrates, as their badge. *Il partito* is a political party; *la parte* is a part or a side. *La Camera* is the Chamber of Deputies, *la camera* a room. *Marciare* is to march; *la marcia* is also a march in music or a gear in a car. *Il governo* is the government, never the "governance". *Assassinare* is always to murder someone important or for a political reason; for an ordinary killing use *uccidere*. *Il brigante* is a bandit; *il broglio* (plural *brogli*) is a fraud, and has nothing to do with English "broil".
+*Il fascio* (plural *i fasci*) is a bundle; the Fascists took the *fascio littorio*, the bundle of rods carried in front of Roman magistrates, as their badge. *Il partito* is a political party; *la parte* is a part or a side. *La Camera* is the Chamber of Deputies, *la camera* a room. *Marciare* is to march; *la marcia* is also a march in music or a gear in a car. *Il governo* is the government, never the "governance". *Assassinare* is to murder (newspapers use it above all for political murders); *uccidere* is the general word, to kill. *Il brigante* is a bandit; *il broglio* (plural *brogli*) is a fraud, and has nothing to do with English "broil".
 :::
 
 ## Italy after the First World War: a country in crisis
@@ -113,7 +113,7 @@ Italy entered the First World War in May 1915 and the fighting ended for Italy o
 - **Unrest**: the *biennio rosso* of 1919–1920 (see below).
 :::
 
-Look at the arithmetic of the 1919 election. The Socialists and the Popular Party together had 256 seats, and a majority of 508 is 254. So the two largest parties could in theory have governed together, but they were enemies: the Socialists would not join a "bourgeois" government and the Catholics would not work with a party that wanted a revolution. Italy was governed instead by weak liberal coalitions that fell one after another. That weakness is the first cause of what followed.
+Look at the arithmetic of the 1919 election. The Socialists and the Popular Party together had 256 seats, and a majority of 508 is 255 (half is 254). So the two largest parties could in theory have governed together, but they were enemies: the Socialists would not join a "bourgeois" government and the Catholics would not work with a party that wanted a revolution. Italy was governed instead by weak liberal coalitions that fell one after another. That weakness is the first cause of what followed.
 
 ### The mutilated victory and Fiume
 
@@ -126,7 +126,7 @@ The lesson that Mussolini drew is important: a government that would not use for
 In 1919 there were 1,663 industrial strikes in Italy, and in 1920 there were 1,881, against 810 in 1913 (counts given in the Wikipedia article on the *Biennio Rosso*). In **September 1920**, metalworkers in Turin occupied 185 factories on 3 September, and about 400,000 metalworkers took part in the occupations across the country. The occupations ended after about a month with an agreement, not a revolution. But for landowners and employers, who had followed the Russian Revolution of 1917 in the newspapers, "the red years" looked like the first act of a revolution, and many of them were ready to pay for a force that would break the unions.
 
 :::tip Fear is a cause, not a justification
-Write that Fascism grew *because* many Italians feared a socialist revolution, not that this fear was right. In fact the occupations of 1920 ended peacefully, and the Socialists were divided. The distinction between *the cause* and *the excuse* is exactly what an AO4 "perceptive" answer makes (FACTS: perceptive means connections between ideas, beyond the standard predictable response).
+Write that Fascism grew *because* many Italians feared a socialist revolution, not that this fear was right. In fact the occupations of 1920 ended peacefully, and the Socialists were divided. The distinction between *the cause* and *the excuse* is exactly what a "perceptive" answer makes on the AO4 grid: it connects ideas and goes beyond the standard, predictable response.
 :::
 
 ## The birth of Fascism: the Fasci, the squads and the party
@@ -188,7 +188,7 @@ The government of 31 October 1922 was a coalition that also included Liberals, C
 
 ## From prime minister to dictator: the Acerbo law, the 1924 election and Matteotti
 
-The next steps (1923–1925) are often confused with the later laws of 1925–1926, which belong to [Theme 4: Mussolini's government and the dictatorship](#ita.t4.regime). The distinction matters: until January 1925 Italy still had a parliament, opposition newspapers and elections; after January 1925 it did not.
+The next steps (1923–1925) are often confused with the later laws of 1925–1926, which belong to [Theme 4: Mussolini's government and the dictatorship](#ita.t4.regime). The distinction matters: until January 1925 Italy still had an opposition, with its own parties and newspapers; in the two years after January 1925 it lost them by law.
 
 ### The Acerbo law and the election of 6 April 1924
 
@@ -230,7 +230,7 @@ For a Task 1 answer or a Paper 1 reading, a list of events is description. A cau
 | **Violence tolerated by the state** | The squads, the police looking away, the 35 Fascist seats of May 1921 won with Giolitti's blocs | It explains how the party grew; the state could have stopped it. |
 | **The king's decision** | The refusal to sign the state of siege on 28 October 1922 | It is the immediate cause: without it, the March on Rome probably fails. |
 
-An A* answer does not stop at the table. It **ranks** the causes and justifies the ranking: for example, *the crisis made Fascism possible, the tolerance of the liberals made it strong, but the king's signature made it government*. That is a perceptive link between ideas, not just a fact.
+An A* answer does not stop at the table. It **ranks** the causes and justifies the ranking: for example, *the crisis made Fascism possible, the tolerance of the liberals made it strong, but the king's refusal to sign made it government*. That is a perceptive link between ideas, not just a fact.
 
 ### A figure for the whole story
 
@@ -426,7 +426,7 @@ Model answer: *La firma del re.* (1) A short phrase is enough.
 :::
 
 :::warn Passato remoto in a question
-Mark schemes accept short phrases, but you must recognise the tense to understand the question. *Chi fondò i Fasci?* is "Who founded the Fasci?": *fondò* is the remoto of *fondare*, not the present of an invented verb *fondò*.
+Mark schemes accept short phrases, but you must recognise the tense to understand the question. *Chi fondò i Fasci?* is "Who founded the Fasci?": *fondò*, with the accent, is the remoto of *fondare*; *fondo*, without it, is "I found" or the noun "bottom".
 :::
 
 ## Listening practice (Paper 1, Section A)
@@ -604,7 +604,7 @@ H: Use short phrases, not single words, and change *i fascisti* to *loro* where 
 A: (a) *nel 1919 non ebbero nessun seggio* (1); *le squadre bruciavano i giornali socialisti* (1); *nel 1921 entrarono in Parlamento con 35 deputati* (1). (b) *il voto avvenne sotto la minaccia della violenza* (1); *la Lista nazionale prese quasi il 65%* (1); *Matteotti denunciò i brogli e fu ucciso* (1).
 Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Il nonno di Elena raccontava sempre la stessa scena: nell'ottobre 1922, a Cremona, aveva visto sfilare gli squadristi con i manganelli. Nessuno intervenne. "Pensavamo che fosse una cosa passeggera", diceva. "Se avessimo capito, forse avremmo reagito."»* (a) Dove aveva visto gli squadristi il nonno? (1) (b) Che cosa portavano? (1) (c) Chi intervenne? (1) (d) Che cosa pensava la gente? (2) (e) Secondo te, che cosa significa «forse avremmo reagito»? (3)
 H: In (e) you must infer: the grandfather imagines a different past.
-A: (a) A Cremona (1). (b) I manganelli (1). (c) Nessuno (1). (d) Pensavano che fosse una cosa passeggera / non la prendevano sul serio (1); non avevano capito (il pericolo) (1). (e) Any three of: *si rimprovera di non aver agito* (1); *capisce solo dopo* (1); *è una ipotesi sul passato che non si può verificare* (1); *il fascismo fu sottovalutato* (1).
+A: (a) A Cremona (1). (b) I manganelli (1). (c) Nessuno (1). (d) Pensavano che fosse una cosa passeggera / non la prendevano sul serio (1); non avevano capito (il pericolo) (1). (e) Any three of: *si rimprovera di non aver agito* (1); *capisce solo dopo* (1); *è un'ipotesi sul passato che non si può verificare* (1); *il fascismo fu sottovalutato* (1).
 Q: [12 marks] ★★★ Speaking, statement B, compulsory question 2: *Fino a che punto la violenza fu decisiva per il successo del fascismo?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
 H: Weigh violence against two other causes: the weakness of the liberal governments and the king's choice.
 H: Bring in one exact date or figure (the 35 seats of 1921, 374 seats in 1924, 28 October 1922) and finish with a conclusion and a question to the examiner.

@@ -89,7 +89,7 @@ The collapse of consent: the loss of public support for the regime, visible in t
 :::
 
 :::warn False friends and traps in this topic
-*La fabbrica* is a factory, not "fabric" (*il tessuto*). *Il fronte* is the front in war, but also forehead; *la fronte* is the forehead, *il fronte* the front. *L'armata* is a large army formation; *l'armadio* is a wardrobe. *Il rifugio* is a shelter, also a mountain hut. *La pressione* is pressure; *la carenza* is shortage. *Il pane* is bread, *la panna* is cream. *Sfollare* has no common English cognate: do not write "to follow".
+*La fabbrica* is a factory, not "fabric" (*il tessuto*). *Il fronte* (masculine) is the front in war; *la fronte* (feminine) is the forehead. *L'armata* is a large army formation; *l'armadio* is a wardrobe. *Il rifugio* is a shelter, also a mountain hut. *La pressione* is pressure; *la carenza* is shortage. *Il pane* is bread, *la panna* is cream. *Sfollare* has no common English cognate: do not write "to follow".
 :::
 
 ## 10 June 1940: Italy enters the war
@@ -100,7 +100,7 @@ When Germany invaded Poland in September 1939, Italy was not ready for war and s
 *«Un'ora, segnata dal destino, batte nel cielo della nostra patria.»* (10 June 1940, Italian Wikisource). The speech announced that the declaration of war had already been delivered, and its last word was *vincere!* ("to win").
 :::
 
-Notice the grammar of the opening: an inversion (*batte … un'ora*) and a participle (*segnata dal destino*) that agrees with *ora*. It is the language of propaganda: destiny, the nation, the hour.
+Notice the grammar of the opening: a participle (*segnata dal destino*) that agrees with *ora* and stands between the subject and its verb (*batte*), so that the listener has to wait for it. It is the language of propaganda: destiny, the nation, the hour.
 
 ## The war abroad: Greece, Africa, Russia
 
@@ -252,7 +252,7 @@ Write *furono arrestati* and *furono deportati ad Auschwitz*, not "were taken aw
 Step through the same period with Italian captions in the widget, then switch to *Quiz me* to test the order.
 
 :::html
-<div class="widget" data-w="ita-timeline" data-from="1939" data-to="1943"></div>
+<div class="widget" data-w="ita-timeline" data-title="Timeline: Italy at war, 1940–1943" data-from="1940" data-to="1943" data-events="1940-05-06 ~ La legge n. 577 introduce il razionamento ~ Law no. 577 introduces rationing | 1940-06-10 ~ L'Italia entra in guerra ~ Italy enters the war | 1940-10-28 ~ L'Italia attacca la Grecia dall'Albania ~ Italy attacks Greece from Albania | 1940-12-09 ~ Gli inglesi contrattaccano in Nord Africa ~ The British counter-attack in North Africa | 1941-07 ~ Tre divisioni italiane partono per la Russia ~ Three Italian divisions leave for Russia | 1941-10-01 ~ La razione normale di pane è di 200 grammi ~ The normal bread ration is 200 grams a day | 1943-01-26 ~ Gli alpini rompono l'accerchiamento a Nikolajewka ~ The Alpini break the encirclement at Nikolayevka | 1943-03-05 ~ Cominciano gli scioperi di Torino ~ The Turin strikes begin | 1943-05-13 ~ L'Asse si arrende in Tunisia ~ The Axis forces surrender in Tunisia | 1943-07-10 ~ Gli Alleati sbarcano in Sicilia ~ The Allies land in Sicily | 1943-07-19 ~ Gli Alleati bombardano Roma ~ The Allies bomb Rome | 1943-07-25 ~ Mussolini viene arrestato ~ Mussolini is arrested | 1943-09-08 ~ Si annuncia l'armistizio ~ The armistice is announced | 1943-10-16 ~ Rastrellamento degli ebrei a Roma ~ Roundup of Jews in Rome"></div>
 :::
 
 ## Grammar in context: the language of daily life in wartime
@@ -293,7 +293,7 @@ After a verb of fear, belief or wish in the past, the verb that follows is in th
 
 :::key Past main verb, imperfect subjunctive
 - *Molti temevano che il pane finisse.* = Many feared that the bread would run out.
-- *Si credeva che la guerra fosse breve.* = People thought that the war was going to be short.
+- *Si credeva che l'esercito fosse pronto.* = People believed that the army was ready. (For a belief about the future use the conditional perfect: *si credeva che la guerra sarebbe stata breve*.)
 - *Il regime voleva che le donne restassero a casa.* = The regime wanted women to stay at home.
 - *Dovevano partire prima che suonasse la sirena.* = They had to leave before the siren sounded.
 :::
@@ -433,7 +433,7 @@ The sections that catch most candidates:
 Paper 2 begins with 20 marks for an English passage on a theme. It is marked by sections; **verb endings and adjective endings must be correct**; accent slips and non-grammatical spelling slips are tolerated. Write your translation in the box, then press *Mark my translation* and tick only the sections that are fully right.
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: gli sfollati di Torino" data-chunks="By 1 July 1943 ~ Entro il primo luglio 1943 ~ Al primo luglio 1943 / Il primo luglio 1943 ~ Da il primo luglio | almost half ~ quasi la metà ~ circa la metà ~ quasi il metà | of the inhabitants of Turin ~ degli abitanti di Torino ~ della popolazione di Torino ~ degli abitanti a Torino | had left the city ~ aveva lasciato la città ~ avevano lasciato la città / era partita dalla città ~ ha lasciato la città | to escape the bombing. ~ per sfuggire ai bombardamenti. ~ per scappare dai bombardamenti / per fuggire dai bombardamenti ~ per sfuggire i bombardamenti | A month later ~ Un mese dopo ~ Un mese più tardi ~ Un mese fa | the number of evacuees ~ il numero degli sfollati ~ il numero di persone sfollate / il numero degli evacuati ~ il numero di sfolliti | had risen ~ era salito ~ era aumentato / era cresciuto ~ aveva salito | to 465,000. ~ a 465.000. ~ fino a 465.000 ~ a 465,000 persone | The workers ~ Gli operai ~ I lavoratori ~ Le operai | who had been evacuated ~ che erano stati sfollati ~ che erano stati evacuati ~ che erano sfollati stati | had received ~ avevano ricevuto ~ ricevettero ~ hanno ricevuto | an extra allowance ~ un'indennità supplementare ~ un'indennità aggiuntiva / un'indennità in più ~ uno indennità supplementare | of 192 hours' pay. ~ di 192 ore di paga. ~ di centonovantadue ore di paga ~ di 192 ora di paga | In March ~ A marzo ~ In marzo / Nel mese di marzo ~ Nel marzo | the strikers ~ gli scioperanti ~ i lavoratori in sciopero ~ gli scioperi | had asked ~ avevano chiesto ~ chiesero ~ avevano chiedere | for the same allowance for everyone, ~ la stessa indennità per tutti, ~ la stessa indennità a tutti ~ lo stesso indennità per tutti | together with higher wages ~ insieme a salari più alti ~ oltre a salari più alti / e inoltre salari più alti ~ insieme a salari più alte | and more food. ~ e più cibo. ~ e più generi alimentari / e più viveri ~ e più cibi più"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: gli sfollati di Torino" data-chunks="By 1 July 1943 ~ Entro il primo luglio 1943 ~ Al primo luglio 1943 / Il primo luglio 1943 ~ Da il primo luglio | almost half ~ quasi la metà ~ quasi metà ~ quasi il metà | of the inhabitants of Turin ~ degli abitanti di Torino ~ della popolazione di Torino ~ degli abitanti a Torino | had left the city ~ aveva lasciato la città ~ avevano lasciato la città / era partita dalla città ~ ha lasciato la città | to escape the bombing. ~ per sfuggire ai bombardamenti. ~ per scappare dai bombardamenti / per fuggire dai bombardamenti ~ per sfuggire i bombardamenti | A month later ~ Un mese dopo ~ Un mese più tardi ~ Un mese fa | the number of evacuees ~ il numero degli sfollati ~ il numero di persone sfollate / il numero degli evacuati ~ il numero di sfolliti | had risen ~ era salito ~ era aumentato / era cresciuto ~ aveva salito | to 465,000. ~ a 465.000. ~ fino a 465.000 ~ a 465,000 persone | The workers ~ Gli operai ~ I lavoratori ~ Le operai | who had been evacuated ~ che erano stati sfollati ~ che erano stati evacuati ~ che erano sfollati stati | had received ~ avevano ricevuto ~ avevano avuto ~ hanno ricevuto / ricevettero | an extra allowance ~ un'indennità supplementare ~ un'indennità aggiuntiva / un'indennità in più ~ uno indennità supplementare | of 192 hours' pay. ~ di 192 ore di paga. ~ di centonovantadue ore di paga ~ di 192 ora di paga | In March ~ A marzo ~ In marzo / Nel mese di marzo ~ Nel marzo | the strikers ~ gli scioperanti ~ i lavoratori in sciopero ~ gli scioperi | had asked ~ avevano chiesto ~ avevano richiesto ~ chiesero / avevano chiedere | for the same allowance for everyone, ~ la stessa indennità per tutti, ~ la stessa indennità a tutti ~ lo stesso indennità per tutti | together with higher wages ~ insieme a salari più alti ~ oltre a salari più alti / e inoltre salari più alti ~ insieme a salari più alte | and more food. ~ e più cibo. ~ e più generi alimentari / e più viveri ~ e più cibi più"></div>
 :::
 
 :::tip Choices that make translating into Italian safer

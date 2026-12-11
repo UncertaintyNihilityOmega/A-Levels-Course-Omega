@@ -328,7 +328,7 @@ The regime's laws are often best described with *si* + third person: the verb ag
 - *Si dice che il consenso fosse reale*: *si dice che* + subjunctive when you doubt the statement.
 :::
 
-### 2. Reported speech: what Mussolini and the Pope said
+### 2. Reported speech: what ministers and the Pope said
 
 When you report what someone said in the past, the tenses shift: present → imperfetto; passato prossimo or remoto → trapassato; future → conditional perfect; and time words change.
 
@@ -336,20 +336,20 @@ When you report what someone said in the past, the tenses shift: present → imp
 | Direct | Reported (after *disse / dichiarò / affermò che*) |
 |---|---|
 | «L'antisemitismo è inammissibile.» | Pio XI disse che l'antisemitismo era inammissibile. |
-| «Ho preso la responsabilità.» | Mussolini disse che aveva preso la responsabilità. |
-| «L'impero nascerà.» | Mussolini dichiarò che l'impero sarebbe nato. |
-| «Oggi l'Italia è libera.» | Disse che quel giorno l'Italia era libera. |
+| «Ho firmato il decreto.» | Il ministro disse che aveva firmato il decreto. |
+| «I giornali chiuderanno.» | Il prefetto dichiarò che i giornali avrebbero chiuso. |
+| «Oggi la scuola è chiusa.» | Il maestro disse che quel giorno la scuola era chiusa. |
 
-Time words shift: *oggi* → *quel giorno*, *ieri* → *il giorno prima*, *domani* → *il giorno dopo*.
+Only the first line is a historical statement; the other three are invented practice sentences. Time words shift: *oggi* → *quel giorno*, *ieri* → *il giorno prima*, *domani* → *il giorno dopo*.
 :::
 
 :::eg Report a speech correctly
-Mussolini said: «Domani annuncerò la fine della guerra in Africa.» Report it, as a historian would.
+An invented practice sentence: a minister says «Domani annuncerò la fine della guerra in Africa.» Report it, as a historian would.
 
 Step 1: the main verb is in the past (*disse*), so the future *annuncerò* becomes the conditional perfect: *avrebbe annunciato*.
 Step 2: *domani* becomes *il giorno dopo*; the first person becomes the third.
 
-*Mussolini disse che il giorno dopo avrebbe annunciato la fine della guerra in Africa.*
+*Il ministro disse che il giorno dopo avrebbe annunciato la fine della guerra in Africa.*
 :::
 
 ### 3. Concession: *benché*, *sebbene* + subjunctive, *nonostante*
@@ -359,7 +359,7 @@ A concession admits a fact and then qualifies it, and is the main structure of "
 :::key Concession
 - *Benché il regime vietasse il lei, molti italiani lo usarono in privato.* (although + imperfect subjunctive after a past main verb)
 - *Sebbene la propaganda fosse ovunque, il consenso non era totale.*
-- *Nonostante la censura, alcuni giornali riuscirono a criticare il governo.* (*nonostante* + noun, no subjunctive). With a verb: *nonostante fosse vietato*.
+- *Nonostante la censura, alcuni antifascisti fecero circolare giornali clandestini.* (*nonostante* + noun, no subjunctive). With a verb: *nonostante fosse vietato*.
 - *Anche se* + indicative for a real fact: *Anche se il regime era forte, non controllava la lingua.*
 :::
 
@@ -496,12 +496,12 @@ The sections that catch most candidates:
 Paper 2 begins with 20 marks for an English passage on one of the themes. It is marked by sections, and **verb endings and adjective endings must be correct**; accent slips and non-grammatical spelling slips are tolerated. Write your translation in the box, then press *Mark my translation* and tick only the sections that are fully right.
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: i Patti lateranensi" data-chunks="In 1929 Mussolini ~ Nel 1929 Mussolini ~ Nel millenovecentoventinove Mussolini ~ Il 1929 Mussolini | and Cardinal Gasparri ~ e il cardinale Gasparri ~ e il Cardinal Gasparri ~ e cardinale Gasparri | signed ~ firmarono ~ hanno firmato ~ firmavano | the Lateran Pacts, ~ i Patti lateranensi, ~ gli accordi del Laterano / i Patti del Laterano ~ le patte lateranensi | which ended ~ che posero fine a ~ che misero fine a / che conclusero ~ che finirono | a conflict ~ un conflitto ~ una disputa / una controversia ~ un conflitta | between the State and the Church ~ tra lo Stato e la Chiesa ~ fra lo Stato e la Chiesa ~ tra il Stato e la Chiesa | that had lasted ~ che durava ~ che era durato / che andava avanti ~ che duri | for almost sixty years. ~ da quasi sessant'anni. ~ per quasi sessant'anni / da quasi sessanta anni ~ per quasi sessanta anno | The Pope recognised ~ Il Papa riconobbe ~ Il Papa ha riconosciuto / Il Papa riconosceva ~ Il Papa riconosciuto | the Kingdom of Italy, ~ il Regno d'Italia, ~ il regno italiano ~ la Regno d'Italia | and Italy recognised ~ e l'Italia riconobbe ~ e l'Italia ha riconosciuto ~ e l'Italia riconoscere | Vatican City ~ la Città del Vaticano ~ lo Stato della Città del Vaticano ~ Vaticano Città | as an independent state. ~ come Stato indipendente. ~ come uno Stato indipendente ~ come uno stato indipendenza | The Pacts also made Catholicism ~ I Patti resero anche il cattolicesimo ~ I Patti fecero anche del cattolicesimo ~ I Patti fecero il cattolicesimo anche | the religion of the State. ~ la religione dello Stato. ~ la religione di Stato ~ la religione del Stato | They were revised ~ Furono rivisti ~ Vennero rivisti / Sono stati rivisti ~ Furono riviste | in 1984, ~ nel 1984, ~ nel millenovecentoottantaquattro ~ in 1984, | and since then Italy ~ e da allora l'Italia ~ e da quel momento l'Italia ~ e dopo allora l'Italia | has been neutral in religious matters. ~ è neutrale in materia religiosa. ~ è neutrale in materia di religione ~ è stata neutra in materia religiosa"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: i Patti lateranensi" data-chunks="In 1929 Mussolini ~ Nel 1929 Mussolini ~ Nel millenovecentoventinove Mussolini ~ Il 1929 Mussolini | and Cardinal Gasparri ~ e il cardinale Gasparri ~ e il Cardinal Gasparri ~ e cardinale Gasparri | signed ~ firmarono ~ hanno firmato ~ firmavano | the Lateran Pacts, ~ i Patti lateranensi, ~ gli accordi del Laterano / i Patti del Laterano ~ le patte lateranensi | which ended ~ che posero fine a ~ che misero fine a / che conclusero ~ che finirono | a conflict ~ un conflitto ~ una disputa / una controversia ~ un conflitta | between the State and the Church ~ tra lo Stato e la Chiesa ~ fra lo Stato e la Chiesa ~ tra il Stato e la Chiesa | that had lasted ~ che durava ~ che era durato / che andava avanti ~ che duri | for almost sixty years. ~ da quasi sessant'anni. ~ per quasi sessant'anni / da quasi sessanta anni ~ per quasi sessanta anno | The Pope recognised ~ Il Papa riconobbe ~ Il Papa ha riconosciuto ~ Il Papa riconosceva / Il Papa riconosciuto | the Kingdom of Italy, ~ il Regno d'Italia, ~ il regno italiano ~ la Regno d'Italia | and Italy recognised ~ e l'Italia riconobbe ~ e l'Italia ha riconosciuto ~ e l'Italia riconoscere | Vatican City ~ la Città del Vaticano ~ lo Stato della Città del Vaticano ~ Vaticano Città | as an independent state. ~ come Stato indipendente. ~ come uno Stato indipendente ~ come uno stato indipendenza | The Pacts also made Catholicism ~ I Patti resero anche il cattolicesimo ~ I Patti fecero anche del cattolicesimo ~ I Patti fecero il cattolicesimo anche | the religion of the State. ~ la religione dello Stato. ~ la religione di Stato ~ la religione del Stato | They were revised ~ Furono rivisti ~ Vennero rivisti / Sono stati rivisti ~ Furono riviste | in 1984, ~ nel 1984, ~ nel millenovecentoottantaquattro ~ in 1984, | and since then Italy ~ e da allora l'Italia ~ e da quel momento l'Italia ~ e dopo allora l'Italia | has been neutral in religious matters. ~ è neutrale in materia religiosa. ~ è neutrale in materia di religione ~ è stata neutra in materia religiosa"></div>
 :::
 
 :::tip Choices that make translating into Italian safer
 - *Lateran Pacts* is *Patti lateranensi* (masculine plural, adjective agreeing: *-i*). Never *patte*.
-- "Had lasted for almost sixty years" is *durava da quasi sessant'anni*: an imperfetto with *da* for a situation that had been going on. A past participle alone (*aveva durato*) would be possible but heavier.
+- "Had lasted for almost sixty years" is *durava da quasi sessant'anni*: an imperfetto with *da* for a situation that had been going on. The trapassato with *per* is also accepted: *era durato per quasi sessant'anni* (*durare* normally takes *essere*).
 - *Revised*: *rivisti* agrees with *Patti* (masculine plural).
 - "Since then" is *da allora*, with the present tense: *da allora l'Italia è neutrale*.
 :::
@@ -600,9 +600,9 @@ A: Five sections: *La radio di Stato* (1) | *trasmetteva* (1) | *i discorsi di M
 Q: [6 marks] ★★ Read this transcript, then summarise in Italian, in short phrases, what the speaker says about (a) school and youth (3 points) and (b) his family (3 points). *«Ero nato nel 1917 e avevo nove anni quando fu fondata l'Opera nazionale Balilla. A scuola portavo la divisa e facevo ginnastica; imparavamo anche a marciare. Mio padre lavorava in fabbrica e non poteva scioperare, perché lo sciopero era vietato. In casa non parlavamo di politica: avevamo paura che qualcuno ci sentisse.»*
 H: Use short phrases, not single words, and change *io* to *lui* where needed.
 A: (a) *portava la divisa (dei Balilla)* (1); *faceva ginnastica / imparava a marciare* (1); *aveva nove anni quando fu fondata l'ONB* (1). (b) *il padre lavorava in fabbrica* (1); *non poteva scioperare / lo sciopero era vietato* (1); *in casa non parlavano di politica per paura* (1).
-Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Nel settembre 1938 Dina, undici anni, tornò a scuola e non trovò più i suoi compagni di banco ebrei: erano stati allontanati. Il maestro non diceva nulla e non guardava nessuno. Sua madre le spiegò che c'era una nuova legge. "Ma non hanno fatto niente", disse Dina. "Appunto", rispose la madre.»* (a) In che mese e anno si svolge la scena? (1) (b) Che cosa non trovò Dina a scuola? (1) (c) Perché i compagni non c'erano più? (1) (d) Come si comportava il maestro? Da' due particolari. (2) (e) Secondo te, che cosa significa la risposta della madre, «Appunto»? (3)
+Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Nell'ottobre 1938 Dina, undici anni, tornò a scuola e non trovò più i suoi compagni di banco ebrei: erano stati allontanati. Il maestro non diceva nulla e non guardava nessuno. Sua madre le spiegò che c'era una nuova legge. "Ma non hanno fatto niente", disse Dina. "Appunto", rispose la madre.»* (a) In che mese e anno si svolge la scena? (1) (b) Che cosa non trovò Dina a scuola? (1) (c) Perché i compagni non c'erano più? (1) (d) Come si comportava il maestro? Da' due particolari. (2) (e) Secondo te, che cosa significa la risposta della madre, «Appunto»? (3)
 H: In (e) you must infer: no sentence explains the mother's word. Use what Dina says as evidence.
-A: (a) Settembre 1938 (1). (b) I compagni di banco ebrei (1). (c) Erano stati allontanati / c'era una nuova legge (1). (d) Non diceva nulla (1); non guardava nessuno (1). (e) Any three of: *la madre è d'accordo con Dina che i compagni sono innocenti* (1); *proprio perché non hanno fatto niente, la legge è ingiusta* (1); *non può dirlo apertamente / ha paura* (1); *vuole che la figlia capisca che il problema non è la colpa dei compagni, ma la legge* (1).
+A: (a) Ottobre 1938 (1). (b) I compagni di banco ebrei (1). (c) Erano stati allontanati / c'era una nuova legge (1). (d) Non diceva nulla (1); non guardava nessuno (1). (e) Any three of: *la madre è d'accordo con Dina che i compagni sono innocenti* (1); *proprio perché non hanno fatto niente, la legge è ingiusta* (1); *non può dirlo apertamente / ha paura* (1); *vuole che la figlia capisca che il problema non è la colpa dei compagni, ma la legge* (1).
 Q: [12 marks] ★★★ Speaking, statement A, compulsory question 2: *Fino a che punto la paura fu importante?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
 H: Use both sides: what fear did (OVRA, *confino*, the 1926 laws) and what it did not do (the *lei* ban failed).
 H: Bring in one exact date or figure and finish with a conclusion and a question to the examiner.
