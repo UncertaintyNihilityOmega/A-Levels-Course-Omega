@@ -5,7 +5,9 @@
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
   chapter ita.t1.family). P1–P4 written and reviewed; P5–P8 written and reviewed (Dec 9).
-  P9–P11 written (Dec 11; 31 chapters, 0 open fixes). Running (12:05 UTC): WRITE P12, WRITE P13. Next: REVIEW P9–P12 (Opus).
+  P9–P13 written (Dec 11; 36 chapters), not reviewed. Next: REVIEW P9–P12 (Opus), then P13 with the next group; the
+  reviewer also fixes the open REQUESTS.md line (ita-verbs: eletto, vinto, esistito) and reads ita.t4.republic for
+  damage from one scripted edit. Then WRITE P14. Waiting for the reset at 16:20 UTC Dec 11 (5-hour window 98%).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
