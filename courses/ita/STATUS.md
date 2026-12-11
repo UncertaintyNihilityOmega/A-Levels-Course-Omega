@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-11 · WRITE P10 · ita.t3.immigration (9,429 words) and ita.t3.migration (9,550); check and phone pass; one figure script each in data/ (foreign communities; sea arrivals 2014-2025), one ita-listen and one ita-transmark each (20 sections), probes clean; no new widgets. Reviewer: see Writer's notes in packages/P10.md for sources (Moressa 2026 via press, ISTAT nationalities via Tuttitalia, Court sentence 63/2026 via communique), unverified general-knowledge items, 6 new curl-200 links, and word counts a little over 9,000
+Last: 2026-12-11 · WRITE P12 · ita.t4.rise (9,748 words), ita.t4.regime (9,310), ita.t4.war (8,087): checks ok, phone ok; widget ita-timeline (35 built-in events, Browse and Quiz me, probes clean, Node test data/ita-timeline-test.js); see Writer's notes in packages/P12.md for sources, omitted figures and facts to spot-check
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,8 +16,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: written 2026-12-09
 - P10: written 2026-12-11
 - P11: written 2026-12-11
-- P12: writing 2026-12-11
-- P13: open
+- P12: written 2026-12-11
+- P13: written 2026-12-11
 - P14: open
 - P15: open
 - P16: open
