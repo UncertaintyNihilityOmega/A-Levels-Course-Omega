@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-11 · WRITE P14 · ita.s.reading (8,823 words; full original Section B of 30 marks, five question types, marking principles incl. faccio/fa, passato remoto, inference); ita.s.listening (7,023 words; 9 ita-listen passages on all four themes, full original Section A of 30 marks, summary 4(b) skill). No new widgets (ita-listen reused, probe clean). Checks pass and recompute every figure (education, 1946 referendum, North/South, festival dates, births, foreigners, maturita, women's work, 1943); listening check spells every spoken number with data/ita_numwords.py and compares it with the transcripts. Notes for reviewer: all exam facts from FACTS.md only (Pearson host unreachable from the sandbox, so the June 2025 paper itself was NOT re-read); FACTS lists five passages but four questions in Section A, so the chapter tells students to check on a real past paper how questions map to recordings, and the practice Section A layout (Q3 uses two passages) is labelled original. The 50-minute plans are labelled as suggestions. Practice passages are about 1 minute, shorter than real ones (1:19 to 2:31); the chapter says so. All practice facts reuse figures already verified in P8-P13 chapters.
+Last: 2026-12-11 · WRITE P15 · ita.s.toenglish (8,101 words) and ita.s.toitalian (7,788 words); both check ok, phone ok; no new widgets (ita-transmark used once in each, it-en and en-it, one phone shot looked at); reviewer: grids are my own and labelled so, borderline rejects flagged as expectation; passage facts reuse verified earlier-chapter figures (ISTAT 2026 figures re-checked on istat.it); the package note that the 2025 report called both-and the hardest part is not in FACTS so left out; passages run 80-109 words against 101-103 real
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -19,7 +19,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P12: written 2026-12-11
 - P13: written 2026-12-11
 - P14: written 2026-12-11
-- P15: writing 2026-12-11
+- P15: written 2026-12-11
 - P16: open
 - P17: open
 - P18: open
