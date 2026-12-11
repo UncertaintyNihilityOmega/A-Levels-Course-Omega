@@ -126,4 +126,7 @@ quiz = re.search(r"^:::quiz\n(.*?)^:::$", T, flags=re.M | re.S).group(1)
 for blk in re.split(r"^\? ", quiz, flags=re.M)[1:]:
     ok("one correct answer", len(re.findall(r"^\+ ", blk, flags=re.M)) == 1)
 
+# --- FIX round: SVIMEZ is an associazione, so feminine ---
+ok("la SVIMEZ twice, never lo SVIMEZ", T.count("secondo la SVIMEZ") + T.count("Secondo la SVIMEZ") == 2 and "lo SVIMEZ" not in T)
+
 print(f"ok ({n} checks)")

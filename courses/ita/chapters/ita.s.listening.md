@@ -25,18 +25,18 @@ A: *ho* (I have), after the elided pronoun *lo* → *l'*: *l'ho* is said as one 
 Section A is the listening section of Paper 1: 30 marks, with 50 minutes recommended in the paper's own timings. You work with an **individual device** that holds the recording, and you control it yourself: you may stop, replay and revisit any passage as often as you wish, and you may write your answers whenever you wish. In June 2025 there were **five passages of about 1 minute 19 seconds to 2 minutes 31 seconds**, with male and female speakers, and the sources included online media. Everything is set and answered in Italian, and the passages cover the themes.
 
 :::key The four questions of Section A (June 2025)
-| Question | Task | Marks |
-|---|---|---|
-| 1 | multiple choice: four sentence completions, A–D | 4 |
-| 2 | open response | 5 |
-| 3 | open response | 9 |
-| 4(a) | open response | 6 |
-| 4(b) | summary with six bullet prompts, 1 mark each | 6 |
+| Question | Task | Recording (June 2025) | Marks |
+|---|---|---|---|
+| 1 | multiple choice: four sentence completions, A–D | Passage 1 (1 min 19 s) | 4 |
+| 2 | open response | Passage 2 (1 min 28 s) | 5 |
+| 3 | open response | Passage 3 (2 min 31 s) | 9 |
+| 4(a) | open response | Passage 4(a) (1 min 34 s) | 6 |
+| 4(b) | summary: parts (i) and (ii), three bullet prompts each, 1 mark each | Passage 4(b) (2 min 11 s) | 6 |
 :::
 
 That is 4 + 5 + 9 + 6 + 6 = 30 marks. Open answers may be single words or phrases, **except Question 4(b), the summary, which needs short phrases: single words do not earn the mark.** Words from the passage may be used, but whole sections must not be transcribed.
 
-There are five passages and four questions, so the questions do not match the passages one to one: check on a real past paper which recording each question uses and how the paper tells you so. The practice paper at the end of this chapter has its own layout (Question 3 uses two passages), which is an original design for practice, not Pearson's.
+Each question part has its own recording: five passages for five parts. Questions 4(a) and 4(b) are two recordings on the same topic, and Question 3 has the longest recording. Each question is headed with its *Brano*, so you always know which recording to play. In the 4(b) summary the six prompts come in two halves, (i) and (ii), with three prompts each. The practice paper at the end of this chapter keeps the same one-to-one layout, with original recordings that are shorter than the real ones.
 
 :::key The marking principles (the same as in Section B)
 - Answer in Italian: an answer in English or another language scores 0.
@@ -251,7 +251,7 @@ Each question gives a short question in Italian and a number of marks. Listen fo
 
 ### Question 4(b): the summary
 
-The summary is a set of six bullet prompts, each worth 1 mark. The prompts name the points the summary must cover, in the order of the passage, for example: *• la data del voto; • il risultato*. For each prompt you write a **short phrase** that says what the recording said about it.
+The summary is a set of six bullet prompts, each worth 1 mark, with its own recording (Passage 4(b)). As in June 2025, the prompts come in two halves, (i) and (ii), three prompts each, and the paper tells you to give three details for each half. The prompts name the points the summary must cover, in the order of the passage, for example: *• la data del voto; • il risultato*. For each prompt you write a **short phrase** that says what the recording said about it.
 
 The rule that matters: **a single word does not earn the mark.** The reason is that the question is a summary: it wants a point, and a point has a verb or a modifier. And you must not transcribe whole sections of the recording: a copied block of the recording shows that you can hear, but a summary shows that you have understood.
 
@@ -426,9 +426,11 @@ These are words that you can expect to hear, with their meaning. Learn them with
 
 ## A full Section A to practise (30 marks, 50 minutes)
 
-This is a complete original Section A in the shape of the real one: 4 + 5 + 9 + 6 + 6 = 30 marks. Its layout is original: Question 3 uses two passages. Real recordings are longer than these. All people are invented and have first names only; the facts are verified in the theme chapters. Set a timer for 50 minutes; read each question before pressing play; open the transcript only when you have finished.
+This is a complete original Section A in the shape of the real one: 4 + 5 + 9 + 6 + 6 = 30 marks. As in the real paper, each question part has its own recording (Brano 1, 2, 3, 4(a) and 4(b)). Real recordings are longer than these. All people are invented and have first names only; the facts are verified in the theme chapters. Set a timer for 50 minutes; read each question before pressing play; open the transcript only when you have finished.
 
 ### Question 1: la maturità (Theme 1)
+
+**Brano 1**
 
 :::html
 <div class="widget" data-w="ita-listen" data-title="Due studenti: il punteggio della maturità" data-hide="1" data-text="Sara: Allora, Marco, hai capito come funziona il punteggio della maturità? | Marco: Più o meno. In tutto si arriva a cento punti, e per passare ne servono almeno sessanta. | Sara: Esatto. Quaranta punti al massimo vengono dai crediti scolastici, cioè dai voti degli ultimi tre anni: dodici in terza, tredici in quarta e quindici in quinta. | Marco: E gli altri sessanta? | Sara: Dalle tre prove d'esame: la prima prova scritta, la seconda prova e l'orale. Ognuna vale al massimo venti punti. | Marco: E se uno è molto bravo? | Sara: Se ha già almeno novanta punti, la commissione può aggiungere fino a tre punti di bonus. Una volta erano cinque. | Marco: E per prendere la lode? | Sara: Servono cento punti senza il bonus e l'approvazione di tutta la commissione. Io spero almeno di arrivare a ottanta."></div>
@@ -441,6 +443,8 @@ A: (i) B, *per passare ne servono almeno sessanta* (1) (ii) D, *quaranta punti a
 :::
 
 ### Question 2: il Nabucco e l'opera (Theme 2)
+
+**Brano 2**
 
 :::html
 <div class="widget" data-w="ita-listen" data-title="Radio: Verdi, l'opera e l'UNESCO" data-hide="1" data-text="Nel milleottocentoquarantadue, alla Scala di Milano, andò in scena il Nabucco di Giuseppe Verdi. Il coro più famoso dell'opera, «Va, pensiero», diventò presto una specie di inno non ufficiale del Risorgimento, il movimento che portò all'unità d'Italia. Questo fatto dimostra che in Italia la musica è sempre stata legata alla politica. Ma l'opera non è soltanto storia. Nel duemilaventitré l'UNESCO ha inserito la pratica del canto lirico in Italia nella lista del patrimonio culturale immateriale dell'umanità. Che cosa significa? Che non si proteggono soltanto i teatri, ma anche le competenze: il modo di respirare, di studiare e di cantare, che i maestri trasmettono agli allievi. Per questo i maestri di canto sono considerati i custodi di un'eredità viva."></div>
@@ -461,14 +465,10 @@ A: Le competenze / il modo di respirare, studiare e cantare (1).
 
 ### Question 3: il Nord, il Sud e il lavoro delle donne (Themes 3 and 1)
 
-Question 3 uses two passages: (a) to (c) come from the first, (d) to (g) from the second.
+**Brano 3**: one recording. The interviewer talks to the economist, then turns to the women's figures with a researcher in the same programme.
 
 :::html
-<div class="widget" data-w="ita-listen" data-title="Intervista a un economista: Nord e Sud" data-hide="1" data-text="I: Professore, quanto è grande oggi il divario tra Nord e Sud? | E: Molto grande. Nel duemilaventiquattro il prodotto interno lordo per abitante era di quarantaseimilacento euro nel Nord-ovest e di ventiquattromilaottocento nel Mezzogiorno. | I: Quindi il Nord produce quasi il doppio? | E: Quasi, ma bisogna stare attenti: il Mezzogiorno non è un blocco unico. La regione più ricca d'Italia, la provincia di Bolzano, arriva a sessantunomilaseicento euro, mentre la più povera, la Calabria, si ferma a ventunomilasettecento. L'Abruzzo, invece, è già oltre i trentaduemila. | I: E il lavoro? | E: Nel duemilaventicinque lavorava il settantacinque virgola tre per cento delle persone tra i venti e i sessantaquattro anni nel Nord, ma solo il cinquantaquattro virgola due per cento nel Mezzogiorno."></div>
-:::
-
-:::html
-<div class="widget" data-w="ita-listen" data-title="Una ricercatrice: le donne e il lavoro" data-hide="1" data-text="In Italia lavora il cinquantotto per cento delle donne, contro il settantasette per cento degli uomini: la differenza è di circa diciannove punti. Nell'Unione europea il divario è molto più piccolo: lavora il settantuno per cento delle donne e quasi l'ottantuno per cento degli uomini. E non è lo stesso in tutto il Paese: a Bolzano lavora più del settantaquattro per cento delle donne, mentre in Calabria meno del trentotto per cento. Perché? Prima di tutto ci sono pochi posti negli asili nido: soltanto trentuno virgola sei posti ogni cento bambini sotto i tre anni. Poi molte madri lasciano il lavoro dopo la nascita di un figlio. Infine pesa la tradizione: in molte famiglie la cura dei figli e degli anziani ricade ancora sulle donne. Qualcosa sta cambiando: dal duemilaventidue il congedo di paternità obbligatorio è di dieci giorni lavorativi."></div>
+<div class="widget" data-w="ita-listen" data-title="Radio: il Nord, il Sud e il lavoro delle donne" data-hide="1" data-text="I: Professore, quanto è grande oggi il divario tra Nord e Sud? | E: Molto grande. Nel duemilaventiquattro il prodotto interno lordo per abitante era di quarantaseimilacento euro nel Nord-ovest e di ventiquattromilaottocento nel Mezzogiorno. | I: Quindi il Nord produce quasi il doppio? | E: Quasi, ma bisogna stare attenti: il Mezzogiorno non è un blocco unico. La regione più ricca d'Italia, la provincia di Bolzano, arriva a sessantunomilaseicento euro, mentre la più povera, la Calabria, si ferma a ventunomilasettecento. L'Abruzzo, invece, è già oltre i trentaduemila. | I: E il lavoro? | E: Nel duemilaventicinque lavorava il settantacinque virgola tre per cento delle persone tra i venti e i sessantaquattro anni nel Nord, ma solo il cinquantaquattro virgola due per cento nel Mezzogiorno. | I: Grazie, professore. Passiamo ora alle donne, con una ricercatrice. | R: In Italia lavora il cinquantotto per cento delle donne, contro il settantasette per cento degli uomini: la differenza è di circa diciannove punti. Nell'Unione europea il divario è molto più piccolo: lavora il settantuno per cento delle donne e quasi l'ottantuno per cento degli uomini. E non è lo stesso in tutto il Paese: a Bolzano lavora più del settantaquattro per cento delle donne, mentre in Calabria meno del trentotto per cento. Perché? Prima di tutto ci sono pochi posti negli asili nido: soltanto trentuno virgola sei posti ogni cento bambini sotto i tre anni. Poi molte madri lasciano il lavoro dopo la nascita di un figlio. Infine pesa la tradizione: in molte famiglie la cura dei figli e degli anziani ricade ancora sulle donne. Qualcosa sta cambiando: dal duemilaventidue il congedo di paternità obbligatorio è di dieci giorni lavorativi."></div>
 :::
 
 :::try Question 3: rispondi alle domande in italiano
@@ -490,11 +490,15 @@ A: Any two of: pochi posti negli asili nido (1); molte madri lasciano il lavoro 
 
 ### Question 4: la caduta di Mussolini (Theme 4)
 
+Question 4 has two recordings on the same topic, as in the real paper: Brano 4(a) for part (a) and Brano 4(b) for the summary.
+
+**Brano 4(a)**
+
 :::html
-<div class="widget" data-w="ita-listen" data-title="Radio: dal venticinque luglio all'otto settembre" data-hide="1" data-text="Tra il dieci e il venticinque luglio del millenovecentoquarantatré passarono soltanto quindici giorni: il dieci gli Alleati sbarcarono in Sicilia, il venticinque il regime fascista cadde. Il ventiquattro luglio il Gran Consiglio del Fascismo, l'organo supremo del regime, si riunì a Roma, a Palazzo Venezia. Erano presenti tutti e ventotto i membri. Il gerarca Dino Grandi presentò una mozione per restituire al re il comando delle forze armate. Verso le due e mezza di notte, il venticinque, la mozione fu approvata da diciannove membri. Nel pomeriggio dello stesso giorno Mussolini andò a Villa Savoia, la residenza del re, e l'incontro durò circa venti minuti. Il re gli disse che era stato destituito e che il nuovo capo del governo era il maresciallo Pietro Badoglio. All'uscita della villa Mussolini fu arrestato dai carabinieri, una cinquantina di uomini che lo aspettavano, e portato via in ambulanza. Ma la guerra non era finita. Il governo di Badoglio disse in pubblico che l'Italia continuava a combattere, mentre trattava in segreto con gli Alleati. L'armistizio fu firmato il tre settembre a Cassibile, in Sicilia, e annunciato l'otto settembre. I quarantacinque giorni tra il venticinque luglio e l'otto settembre sono uno dei periodi più confusi della storia italiana."></div>
+<div class="widget" data-w="ita-listen" data-title="Radio: la caduta di Mussolini, il venticinque luglio" data-hide="1" data-text="Tra il dieci e il venticinque luglio del millenovecentoquarantatré passarono soltanto quindici giorni: il dieci gli Alleati sbarcarono in Sicilia, il venticinque il regime fascista cadde. Il ventiquattro luglio il Gran Consiglio del Fascismo, l'organo supremo del regime, si riunì a Roma, a Palazzo Venezia. Erano presenti tutti e ventotto i membri. Il gerarca Dino Grandi presentò una mozione per restituire al re il comando delle forze armate. Verso le due e mezza di notte, il venticinque, la mozione fu approvata da diciannove membri. Nel pomeriggio dello stesso giorno Mussolini andò a Villa Savoia, la residenza del re. All'uscita della villa fu arrestato dai carabinieri, una cinquantina di uomini che lo aspettavano, e portato via in ambulanza."></div>
 :::
 
-:::try Question 4: rispondi alle domande in italiano
+:::try Question 4(a): rispondi alle domande in italiano
 Q: [1 mark] (a) (i) Quanti giorni passarono tra lo sbarco in Sicilia e la caduta del regime?
 A: Quindici (1).
 Q: [1 mark] (ii) Dove si riunì il Gran Consiglio?
@@ -505,9 +509,18 @@ Q: [1 mark] (iv) Quanti membri votarono a favore?
 A: Diciannove / 19 su 28 (1).
 Q: [2 marks] (v) Che cosa successe a Mussolini all'uscita da Villa Savoia? Da' due particolari.
 A: Fu arrestato dai carabinieri (1); fu portato via in ambulanza (1) / una cinquantina di carabinieri lo aspettavano.
-Q: [6 marks] (b) Riassumi quello che dice il testo su ciascun punto, con brevi frasi in italiano. • la durata dell'incontro con il re • che cosa disse il re a Mussolini • il nuovo capo del governo • che cosa disse il governo in pubblico • che cosa fece il governo in segreto • quando fu annunciato l'armistizio
+:::
+
+**Brano 4(b)**
+
+:::html
+<div class="widget" data-w="ita-listen" data-title="Radio: dal re all'armistizio" data-hide="1" data-text="Il pomeriggio del venticinque luglio Mussolini andò a Villa Savoia per incontrare il re. L'incontro durò circa venti minuti. Il re gli disse che era stato destituito e che il nuovo capo del governo era il maresciallo Pietro Badoglio. Ma la guerra non era finita. Il governo di Badoglio disse in pubblico che l'Italia continuava a combattere, mentre trattava in segreto con gli Alleati. L'armistizio fu firmato il tre settembre a Cassibile, in Sicilia, e annunciato l'otto settembre. I quarantacinque giorni tra il venticinque luglio e l'otto settembre sono uno dei periodi più confusi della storia italiana."></div>
+:::
+
+:::try Question 4(b): riassumi con brevi frasi in italiano
+Q: [6 marks] (b) Riassumi il brano. Bastano frasi brevi. Devi dare tre particolari per la Domanda (b)(i) e tre per la Domanda (b)(ii). (i) Riassumi che cosa successe a Villa Savoia: • la durata dell'incontro con il re • che cosa disse il re a Mussolini • il nuovo capo del governo. (ii) Riassumi che cosa fece il governo: • che cosa disse in pubblico • che cosa fece in segreto • quando fu annunciato l'armistizio.
 H: One short phrase per bullet, in the order of the recording. A single word does not earn the mark.
-A: • durata: circa venti minuti (1) • il re: lo ha destituito / gli ha detto che non era più capo del governo (1) • il nuovo capo: il maresciallo Badoglio (è diventato capo del governo) (1) • in pubblico: l'Italia continuava a combattere / la guerra continuava (1) • in segreto: trattava con gli Alleati (1) • l'armistizio: annunciato l'8 settembre (1).
+A: (i) • durata: circa venti minuti (1) • il re: lo ha destituito / gli ha detto che non era più capo del governo (1) • il nuovo capo: il maresciallo Badoglio (è diventato capo del governo) (1). (ii) • in pubblico: l'Italia continuava a combattere / la guerra continuava (1) • in segreto: trattava con gli Alleati (1) • l'armistizio: annunciato l'8 settembre (1).
 :::
 
 :::tip Mark yourself and learn from it
@@ -617,7 +630,7 @@ A: B (1): a short phrase that says the date. A is a single word and scores 0, ev
 :::
 
 :::checklist What you can now do
-- [ ] I can name the four questions of Paper 1 Section A, their marks and the layout of the passages, and plan my 50 minutes.
+- [ ] I can name the four questions of Paper 1 Section A, their marks and which recording each one uses (one recording per question part), and plan my 50 minutes.
 - [ ] I can use the individual recording control well: read, listen for gist, replay by question, check.
 - [ ] I can hear numbers, years, dates and percentages in Italian, and tell teens from tens.
 - [ ] I can spot and handle self-corrections (*anzi, no scusate*), rejections (*né … né*) and distractors.
@@ -628,7 +641,7 @@ A: B (1): a short phrase that says the date. A is a single word and scores 0, ev
 :::
 
 :::recap
-- Section A: 30 marks, 50 minutes recommended, an individual device with a recording you control. June 2025: five passages (1 min 19 s to 2 min 31 s), four questions in Italian: Q1 multiple choice (4), Q2 (5), Q3 (9), Q4(a) (6) and Q4(b) summary (6).
+- Section A: 30 marks, 50 minutes recommended, an individual device with a recording you control. June 2025: five passages (1 min 19 s to 2 min 31 s), one per question part: Passage 1 = Q1 multiple choice (4), 2 = Q2 (5), 3 = Q3 (9), 4(a) = Q4(a) (6), 4(b) = Q4(b) summary (6, in halves (i) and (ii) of three prompts each).
 - Marking: answer in Italian; no marks for language quality; only as many elements as marks, in order; copied sentences that needed manipulating score 0; no transcription of whole sections.
 - The summary 4(b): six bullet prompts, one short phrase each, no single words.
 - Method: read the questions first; listen for gist; replay by question; check person, count and Italian.

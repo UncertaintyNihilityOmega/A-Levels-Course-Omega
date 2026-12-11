@@ -66,13 +66,26 @@ Here is a short sentence cut into four sections the way the examiners cut it. Th
 
 | Forgiven (non-grammatical) | Not forgiven (grammatical) |
 |---|---|
-| A wrong or missing accent that does not change the word (*perche* for *perché*, *citta* for *città*) | An ending that is wrong for the person, number or gender (*molti giovani coppie*, *loro lavora*) |
-| A spelling slip that stays recognisable (*orechie*, *intèressante*) | A different word (*a* for *ha*, *e* for *è*, *ne* for *né*, probably) |
+| A wrong or missing accent that does not change the word (*perche* for *perché*, *citta* for *città*, *piu* for *più*) | An ending that is wrong for the person, number or gender (*molti giovani coppie*, *loro lavora*) |
+| A spelling slip that stays recognisable (*orechie*, *intèressante*, *republica* for *repubblica*) | A different word (*a* for *ha*, *e* for *è*; probably *ne* for *né* and *si* for *sì*) |
 | Any other Italian that conveys the same meaning correctly | A missing word that carries meaning (*ancora*, *già*, *più*, *mai*) |
-| Another correct order of words | A wrong preposition or article (*in Roma*, *il problema* for *la problema*) |
+| Another correct order of words | A wrong preposition or article (*in Roma*, *la problema* for *il problema*) |
 | A slip in a double consonant that keeps the same word (*pizza* for *piza*) | Spelling that makes another word or an ambiguous one (*sete* for *sette*) |
 
-The row *e* for *è* needs a comment: the 2025 examiners' report counted *a* for *ha* as a grammatical error, and I expect *e* for *è*, *ne* for *né* and *si* for *sì* to be treated the same way, because each pair is two different words, one of them a verb form. It is not worth finding out the hard way: write the accent on *è* every time.
+The row *e* for *è* is not a guess any more. The 2025 examiners' report says that *e* is rejected as the translation of "is", because the accent is part of the verb form, while *piu* and *republica* are tolerated as non-grammatical slips; it also counted *ha* written without the *h* as wrong. For *ne* for *né* and *si* for *sì* I have no report to quote: my expectation is that they are treated the same way as *e* for *è*, because each pair is two different words. It is not worth finding out the hard way: write the accent on *è* every time.
+
+The same report lists other errors that cost marks in 2025. In each line the wrong form comes first, in italics, and the right form after it:
+
+- *dei stati* for *degli Stati*: the articulated preposition must agree with the word that follows.
+- *al* for *all'* before a vowel (*all'Eurovision*): the apostrophe is part of the answer.
+- *in 2008* for *nel 2008*: a year after "in" takes the articulated form.
+- a missing reflexive: "and finally qualified" needed *si è qualificata*, not a plain verb.
+- *il finale* for *la finale*: the final of a contest is feminine.
+- *un opportunità* for *un'opportunità*: *opportunità* is feminine, so the elided article needs its apostrophe.
+- *contest* or *contesto* for *concorso*: the English word is not Italian, and *contesto* means "context".
+- *promuovere conoscenza* for *promuovere la conoscenza*: a missing article loses the mark.
+- *europeani* for *europei*: an invented adjective.
+- paraphrasing instead of translating: "cultural heritage" written as *storia e cultura*. Translate what is written.
 
 ## A method in eight steps
 
@@ -308,7 +321,7 @@ The impersonal and passive *si* are among the most useful structures in Section 
 
 ### "Both … and", "either … or", "neither … nor"
 
-"Both … and" is a favourite trap, because English has one word where Italian needs a pair, so give it extra time.
+"Both … and" was the most challenging part of the 2025 translation. The examiners' report names "by both Italian artists and those from San Marino": candidates struggled with *sia … che* and with the prepositions *da* and *di*, and many used *entrambi*, which was not correct there. Give it extra time.
 
 :::key Correlatives
 | English | Italian | Example |
@@ -321,6 +334,8 @@ The impersonal and passive *si* are among the most useful structures in Section 
 | the more … the more | *più … più* | *Più studia, più impara.* |
 | as … as | *così … come*, *tanto … quanto*, *(altrettanto)* | *È tanto importante quanto difficile.* |
 :::
+
+When the second part of the pair is a preposition phrase, repeat the preposition: *sia da artisti italiani sia da quelli di San Marino* (the structure of the 2025 sentence). Do not reach for *entrambi*: the report says it was not correct in that context. Learn the pair *sia … sia* (or *sia … che*) with its prepositions, and check both *da* and *di* once you have written it.
 
 With *sia … sia*, the verb is usually plural when the subjects are plural or two nouns: *sia gli studenti sia i professori sono contenti*. Avoid *sia … e*: use *sia … sia* or *sia … che*.
 
@@ -591,7 +606,7 @@ A: Six sections: *Nel 1946* (1) | *le donne votarono / hanno votato per la prima
 - Agreement: noun and adjective; article; participle with *essere* (agrees with the subject); *avere* participle agrees only with a pronoun before it.
 - Tense: *da* + present for "has lived for"; *fa* for "ago"; imperfetto for "used to" and "would" of habit; conditional for "would" and "should"; the imperfect subjunctive after *se*.
 - Subjunctive after opinion, wish, doubt, feelings, impersonal expressions and *benché*, *affinché*, *prima che*.
-- *Sia … sia* for "both … and"; *né … né* with no *non* before the verb; *non … ancora*, *non … più*, *non … mai*.
+- *Sia … sia* for "both … and" (the hardest part of the 2025 translation: repeat the preposition, *sia da artisti italiani sia da quelli di San Marino*, and avoid *entrambi* there); *né … né* with no *non* before the verb; *non … ancora*, *non … più*, *non … mai*.
 - Little words and prepositions: *a Roma*, *in Italia*, *negli Stati Uniti*, *il 25 marzo*, *dal 2014*, *il 54 per cento*, *all'8,2*.
 :::
 

@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-11 · WRITE P16 · ita.s.essay (9,600 words), ita.w.study (7,357); widget ita-grid (essay/task1/task2 grids; probe clean light/dark/phone/bad data-task; logic tested in data/ita-grid-test.js); notes in packages/P16.md: model essay marks are the Writer's reading, Paper 3 lower-band wording paraphrased from the SAMs, only two quotations used (both exact)
+Last: 2026-12-11 · WRITE P17 · ita.w.paura (8,810 words), ita.w.pantaloni (8,935); checks and phone pass; no new widget (ita-grid used after each model essay); character-map SVG per chapter (data/*-figs.py). Notes for the reviewer in packages/P17.md: novels not read, plot from Pearson SAMs/2025 documents plus summaries, so chapters use stages and say check your copy for the ending of Io non ho paura, the mother's role, Annetta's ages and which parent states the trousers rule; only quotes angelo custode and puttana; model essay marks (41/50 each) are the Writer's reading
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -21,7 +21,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P14: written 2026-12-11
 - P15: written 2026-12-11
 - P16: written 2026-12-11
-- P17: open
+- P17: written 2026-12-11
 - P18: open
 - P19: open
 - P20: open

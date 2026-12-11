@@ -184,4 +184,12 @@ for q in re.split(r"^\? ", quiz, flags=re.M)[1:]:
     ok("one + per quiz question", len(re.findall(r"^\+ ", q, flags=re.M)) == 1)
 ok("at least 8 quiz questions", len(re.findall(r"^\? ", quiz, flags=re.M)) >= 8)
 
+# --- FIX round: June 2025 examiners' report (both ... and; accents; the other errors) ---
+for s in ["sia da artisti italiani sia da quelli di San Marino", "*la problema* for *il problema*", "*e* is rejected as the translation of \"is\"",
+          "*dei stati* for *degli Stati*", "*al* for *all'*", "*in 2008* for *nel 2008*", "*si è qualificata*", "*il finale* for *la finale*",
+          "*un opportunità* for *un'opportunità*", "*contesto*", "*promuovere la conoscenza*", "*europeani* for *europei*", "*storia e cultura*"]:
+    has("2025 report error", s)
+ok("old trap sentence removed", "favourite trap" not in T and "*il problema* for *la problema*" not in T)
+ok("the report names 6 + 2 error lines beyond the table: ten bullets", len(re.findall(r"^- \*(?:dei stati|al\*|in 2008|il finale|un opportunità|europeani|promuovere)", T, flags=re.M)) >= 6)
+
 print(f"ok ({n} checks)")

@@ -246,5 +246,8 @@ ok("aid ended 1952, growth until 1963: 11 more years", 1963 - 1952 == 11)
 for s in ["Next: [Reading comprehension: strategies and question types](#ita.s.reading)", "*Per un'Europa libera e unita*", "Sala degli Orazi e Curiazi", "Altiero Spinelli", "Ernesto Rossi"]:
     has("fixed string", s)
 
+ok("transmark: accepted field has uno / sue, rejected field has una / loro", "~ era uno dei sei Paesi fondatori ~ era una dei sei Stati fondatori" in T
+   and "~ le sue esportazioni verso gli altri cinque Paesi fondatori ~ le loro esportazioni" in T)
+
 assert not FAIL, "\n" + "\n".join(FAIL)
 print(f"ok ({n} checks)")

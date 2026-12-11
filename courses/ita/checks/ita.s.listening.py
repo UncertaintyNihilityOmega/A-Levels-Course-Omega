@@ -27,8 +27,12 @@ def spoken(label, value):
 
 # --- Section A shape (FACTS.md) ---
 ok("Section A is 30 marks", 4 + 5 + 9 + 6 + 6 == 30)
-has("question table", "| 1 | multiple choice: four sentence completions, A–D | 4 |")
-has("question table", "| 4(b) | summary with six bullet prompts, 1 mark each | 6 |")
+has("question table", "| 1 | multiple choice: four sentence completions, A–D | Passage 1 (1 min 19 s) | 4 |")
+for row in ["| 2 | open response | Passage 2 (1 min 28 s) | 5 |", "| 3 | open response | Passage 3 (2 min 31 s) | 9 |", "| 4(a) | open response | Passage 4(a) (1 min 34 s) | 6 |"]:
+    has("recording column", row)
+ok("one recording per question part: five passages for five parts", len([1, 2, 3, "4a", "4b"]) == 5)
+ok("no leftover two-recording claim", "two passages" not in T and "do not match the passages one to one" not in T)
+has("question table", "| 4(b) | summary: parts (i) and (ii), three bullet prompts each, 1 mark each | Passage 4(b) (2 min 11 s) | 6 |")
 ok("plan adds to 50", 6 + 8 + 14 + 18 + 4 == 50)
 has("plan row", "| Check | 4 |")
 has("five passages", "five passages of about 1 minute 19 seconds to 2 minutes 31 seconds")
@@ -171,13 +175,14 @@ ok("Passage 4 is 6", block("Passage 4") == 6)
 ok("Q1 is 4", block("Question 1") == 4)
 ok("Q2 is 5", block("Question 2") == 5)
 ok("Q3 is 9", block("Question 3") == 9)
-ok("Q4 is 12 (6 + 6)", block("Question 4") == 12)
-ok("full Section A is 30", sum(block(f"Question {i}") for i in range(1, 5)) == 30)
+ok("Q4 is 12 (6 + 6)", block("Question 4(a)") == 6 and block("Question 4(b)") == 6)
+ok("full Section A is 30", sum(block(f"Question {i}") for i in (1, 2, 3)) + block("Question 4(a)") + block("Question 4(b)") == 30)
 
 # the summary prompts: six bullets, six marks
 bul = lambda s: s.count("•")
 ok("Passage 4 summary has six prompts", len(re.search(r"Riassumi quello che dice il testo su ciascun punto\. (.*?)\nH:", T).group(1).split("•")) - 1 == 6)
-ok("Q4(b) has six prompts", len(re.search(r"con brevi frasi in italiano\. (.*?)\nH:", T).group(1).split("•")) - 1 == 6)
+q4b = re.search(r"Devi dare tre particolari per la Domanda \(b\)\(i\) e tre per la Domanda \(b\)\(ii\)\. (.*?)\nH:", T).group(1)
+ok("Q4(b) has six prompts, three in each half", q4b.count("•") == 6 and all(h.count("•") == 3 for h in q4b.split("(ii)")))
 ok("stretch summary has six prompts", len(re.search(r"Riassumi con brevi frasi: (.*?)\nH:", T).group(1).split("•")) - 1 == 6)
 ok("spot-the-error: 5 out of 6", "**5 out of 6**" in T)
 
