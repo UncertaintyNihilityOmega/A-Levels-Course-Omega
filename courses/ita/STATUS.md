@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-09 · REVIEW P5, P6, P7, P8 · 1 REVIEW item (ita.t1.work: update INL resignations to 2025). Fixed myself: passive (agreement vs accuracy grid, structure count, 1946 dates, mixed tenses, si label), subj1 count, pasttenses figure redrawn + quiz note, subj2 transmark alternatives, imperative card claim, nonfinite unverified examiner claim, work (offra, compagnia, quoted band words, Next), education (tense, quiz note). P8 press figures spot-checked on Eurostat API, ISTAT, INL, AlmaLaurea, MIM, AUB: all correct. nonfinite length judged earned. COURSE.md rule: recount feature counts in checks; no unquoted examiner claims.
+Last: 2026-12-09 · WRITE P9 · ita.t2.music (8,473 words), ita.t2.media (7,887), ita.t2.festivals (7,938); check and phone pass, each with figure script in data/, one ita-listen and one ita-transmark (20 sections); no new widgets. Reviewer: see Writer's notes in packages/P9.md for sources, facts left out and unverified general-knowledge items (RSF ranks 2020-24 from secondary sources, FIMI 2024 value calculated, Eurovision 2022 Turin).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -13,7 +13,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P6: reviewed 2026-12-09
 - P7: reviewed 2026-12-09
 - P8: reviewed 2026-12-09
-- P9: writing 2026-12-09
+- P9: written 2026-12-09
 - P10: open
 - P11: open
 - P12: open
