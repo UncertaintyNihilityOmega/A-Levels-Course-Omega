@@ -150,6 +150,16 @@
         "5114"
       ],
       "port": 5114
+    },
+    {
+      "name": "lat-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/lat/kit/zta.js",
+        "serve",
+        "5115"
+      ],
+      "port": 5115
     }
   ]
 }

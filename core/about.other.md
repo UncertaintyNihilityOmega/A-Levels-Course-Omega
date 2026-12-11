@@ -11,7 +11,7 @@ There are dozens of A Level subjects, and the right combination matters more tha
 
 ## What this section is
 
-The full courses in this guide teach a whole syllabus: the sciences, Computer Science, Engineering, Sciences and Technology (Information Technology, Marine Science, Physical Education and Environmental Management), the business subjects, History, English Language and Literature, and Italian. Many students take at least one subject this guide does not teach in full. For those, **Other subjects** will give a short guide to each, covering:
+The full courses in this guide teach a whole syllabus: the sciences, Computer Science, Engineering, Sciences and Technology (Information Technology, Marine Science, Physical Education and Environmental Management), the business subjects, History, English Language and Literature, Italian, and Latin. Many students take at least one subject this guide does not teach in full. For those, **Other subjects** will give a short guide to each, covering:
 
 - what the subject is and what you actually do in it;
 - how it is assessed (exams, essays, coursework, practical work), in general terms;
@@ -23,7 +23,7 @@ The full courses in this guide teach a whole syllabus: the sciences, Computer Sc
 
 The section is planned in these groups:
 
-- **Languages and classics:** other modern languages (French, Spanish, German, Chinese and more), and Classics and Latin.
+- **Languages and classics:** other modern languages (French, Spanish, German, Chinese and more), and Classical Civilisation, Ancient History and Classical Greek.
 - **Humanities and social sciences:** Psychology, Geography, Sociology, Law, Politics and Government, Religious Studies and Philosophy, and Global Perspectives, Thinking Skills and the EPQ.
 - **Creative subjects:** Art and Design, Music, Drama and Theatre, and Media and Film Studies.
 - **More subjects at a glance:** short notes on further subjects.

@@ -4,7 +4,7 @@
 const { splitMarks, sumMarks, markRe } = require('./lib');
 
 const TOPIC = new Set(['pre', 'as', 'a2', 'ext', 'fm']);
-const ESSAY = new Set(['bus', 'econ', 'other', 'hist', 'engl', 'ita']);
+const ESSAY = new Set(['bus', 'econ', 'other', 'hist', 'engl', 'ita', 'lat']);
 
 function blocks(text, type) {
   // bodies of top-level-or-nested ":::type" blocks

@@ -16,6 +16,7 @@
     "hist",
     "engl",
     "ita",
+    "lat",
     "other",
     "tools",
     "practice"
@@ -128,6 +129,12 @@
         {
           "id": "about.ita",
           "title": "About Italian Language and Literature",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.lat",
+          "title": "About Latin Language and Literature",
           "level": "start",
           "group": "About this course"
         },

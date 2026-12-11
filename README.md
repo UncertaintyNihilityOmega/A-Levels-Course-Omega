@@ -30,6 +30,7 @@ interactive widgets, paper guides and full mock papers, plus a study roadmap and
 | History | Cambridge International 9489 | complete |
 | English Language and Literature | Cambridge International 9093, 9695 | planned |
 | Italian Language and Literature | Pearson Edexcel 9IN0 | being built |
+| Latin Language and Literature | OCR H443 | planned |
 | Other subjects | short guides to other A Levels | planned |
 
 Chapter counts per course: `node engine/status.js`. Build queue: [ROADMAP.md](ROADMAP.md).

@@ -39,9 +39,14 @@
   Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
-Order of work: 17, 11, 12, 18, 19, 13, 14, 15, 16.
+Order of work: 17, 20, 11, 12, 18, 19, 13, 14, 15, 16.
 17. **Italian Language and Literature** (`ita`, Pearson Edexcel 9IN0; user request Dec 8 2026): full course from the
    foundations, the four themes, set works and films, all three papers.
+20. **Latin Language and Literature** (`lat`, OCR H443; user request Dec 11 2026): full course from the foundations:
+   grammar, unseen translation, prose composition, the prose and verse set texts (2027–2029 cycle), four papers.
+   Starts as soon as Italian is finished. Set up Dec 11: section under Italian, About page, sketch of 44 chapters.
+   First step LEAD; OCR's site could not be opened on Dec 11, so LEAD confirms every exam fact on the specification
+   (starting notes in `courses/lat/COURSE.md`).
 11. **Engineering** (`eng`).
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).

@@ -63,7 +63,7 @@ No `:::try` or `:::quiz` blocks are required, but one short `:::quiz` per chapte
 | other.english | English Literature |
 | other.englang | English Language (and the combined English Language and Literature) |
 | other.languages | Modern foreign languages (and first-language options) |
-| other.classics | Classics, Classical Civilisation and Latin |
+| other.classics | Classical Civilisation, Ancient History and Classical Greek (Latin is a full course, `lat`) |
 | other.psychology | Psychology (Cambridge 9990: approaches, research methods, core studies, options) |
 | other.geography | Geography |
 | other.sociology | Sociology |
