@@ -193,6 +193,8 @@ You cannot practise a conversation alone, but you can practise the three things 
 <div class="widget" data-w="ita-card"></div>
 :::
 
+The self-mark widget that the card mentions is not on this page: it is at the end of [Speaking: the theme discussion (Task 1)](#ita.sp.card).
+
 A schedule that works over the last eight weeks (our suggestion):
 
 | Weeks | Focus | Each week |

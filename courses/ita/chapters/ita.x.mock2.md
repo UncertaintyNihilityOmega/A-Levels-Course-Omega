@@ -7,14 +7,15 @@
 @answer 3
 @summary A full original mock of Pearson Edexcel Paper 2 in the real format: Section A translation into Italian (20 marks) and Sections B and C, two questions on each of the fourteen set works (eight literary texts, six films), of which you answer two, 50 marks each. Every question comes with indicative content in Italian and a note on how the three grids apply.
 
-This is a full-length practice for **Paper 2** of the Pearson Edexcel A Level in Italian (9IN0/02). It follows the June 2025 paper in layout, in the order of the works, in the style of the questions (*Analizza…*, *Esamina…*, *Spiega…*, and a quotation followed by *Valuta fino a che punto questa affermazione è giustificata*) and in marks, but every question is original: none of them is a question from the 2024 or 2025 papers, and the translation passage is new. All 28 essay questions are here, so that you can choose; the page marks only the three you answer.
+This is a full-length practice for **Paper 2** of the Pearson Edexcel A Level in Italian (9IN0/02). It follows the June 2025 paper in layout, in the order of the works, in the style of the questions (*Analizza…*, *Esamina…*, *Spiega…*, a quotation followed by *Valuta fino a che punto questa affermazione è giustificata*, and *Valuta fino a che punto…* on its own) and in marks, but every question is original: none of them repeats a question from the June 2025 paper, and the translation passage is new. All 28 essay questions are here, so that you can choose; the page marks only the three you answer.
 
 **How to sit it.** Allow 2 hours 40 minutes: about 30 minutes for the translation and about 2 hours 10 minutes for two essays of 300 to 350 words (the real paper recommends this length, and the whole essay is marked whatever its length). Use no dictionary and no copy of the book: from memory, as in the real exam. Choose your two works **before** you start, with the rule in the box below. Press **Finish** when you have written all three answers; the page then shows the mark scheme for every question, so you can also read the indicative content for the works you did not choose, as revision.
 
-:::exam Instructions (as on the front of the real paper)
-- Time allowed: 2 hours 40 minutes. Total marks: 120.
+:::exam Instructions (from the June 2025 paper and its mark scheme)
+- Time allowed: 2 hours 40 minutes. Total marks: 120. You do not need any other materials. Use black ink or ball-point pen.
 - **Answer Question 1 in Section A. Then answer two questions from Sections B and C: either two questions from Section B (two different literary texts), or one question from Section B and one question from Section C (one literary text and one film). Never two films, and never two questions on the same work.**
-- Each work has a choice of two questions, **(a) or (b)**. Questions are set in Italian and answered in Italian.
+- Each work has a choice of two questions, **EITHER (a) OR (b)**. Questions are set in Italian and answered in Italian.
+- The answer booklet has one page for your first essay, which must answer a Section B question, and one for your second, from Section B or C. Indicate the question you are answering by marking a cross in its box (*Question 2(a)*, *Question 2(b)* …); if you change your mind, put a line through the box and cross the new one.
 - Recommended: 30 minutes on Section A; 300 to 350 words for each essay in Sections B and C.
 - No dictionary. No copies of the works. An essay on a literary text must not be based on its film.
 - Marks: Question 1 is worth 20 marks; each essay is worth 50 marks (AO4 critical and analytical response /20, AO3 range of grammatical structures and vocabulary /20, AO3 accuracy /10). Total 120.
@@ -52,7 +53,7 @@ A: Mark scheme: 20 sections, 1 mark each (20). Facts: Eurostat 2025 (graduates a
 | 4 aged between 25 and 34 | tra i 25 e i 34 anni / di età compresa tra i 25 e i 34 anni / dai 25 ai 34 anni | *con 25 e 34 anni*; *tra 25 a 34* |
 | 5 had a university degree, | aveva / avevano una laurea / un titolo universitario (singular or plural verb after *il 31,1% delle persone*) | *aveva un diploma universitaria*; *ha avuto* |
 | 6 whereas the European average | mentre / invece la media europea / la media dell'Unione Europea | *mentre il media europea* |
-| 7 was 44.8%. | era del 44,8% / era pari al 44,8% | *è stata del 44,8%*; *aveva 44,8%* |
+| 7 was 44.8%. | era del 44,8% / era pari al 44,8% / è stata del 44,8% | *è 44,8%*; *aveva 44,8%* |
 | 8 Every year thousands of young graduates | Ogni anno migliaia di giovani laureati | *migliaia giovani laureati*; *mille di* |
 | 9 leave Italy to work abroad: | lasciano / abbandonano l'Italia per lavorare all'estero | *lasciare l'Italia*; *per lavorano all'estero* |
 | 10 in 2024 about 25,000 of them left | nel 2024 ne sono partiti circa 25.000 / circa 25.000 di loro sono partiti / se ne sono andati | *in 2024*; *sono partito*; *hanno partito* |
@@ -230,7 +231,7 @@ A: **(a) Indicative content**
 - Il Capocomico rappresenta il teatro come mestiere, con regole, orari e attori da dirigere: è la voce del buon senso e della professione.
 - All'inizio è scettico e irritato dall'interruzione; poi si interessa al dramma dei personaggi e li ascolta, perché ci vede materia per uno spettacolo.
 - Fa da mediatore tra gli attori e i personaggi e tra i personaggi e il pubblico: è lui a organizzare la messa in scena.
-- Ma non capisce fino in fondo il loro dolore: per lui è «materiale», per loro è una vita; alla fine si lamenta di aver perso la giornata (controlla la battuta nella tua edizione).
+- Ma non capisce fino in fondo il loro dolore: per lui è «materiale», per loro è una vita; alla fine grida «Finzione! realtà! Andate al diavolo tutti quanti!» e si lamenta: «Mi hanno fatto perdere una giornata!»
 - Conclusione: il Capocomico mostra l'incomprensione tra l'arte come lavoro e l'arte come vita.
 
 *Grids (b).* AO4: *analizza il ruolo* asks for his function in the play's ideas, not a description of his lines. AO3 range: *il mediatore*, *l'incomprensione*, *il testo teatrale*, *la messa in scena*; the passive (*il dramma viene messo in scena*). Accuracy: *il Capocomico* is masculine; do not confuse *il regista* and *il capocomico* without comment.
@@ -467,10 +468,10 @@ A: **(a) Indicative content**
 *Grids (b).* AO4: link the radio to the themes (truth, the media, modernity), with two precise sequences; the report says many answers were too narrative. AO3 range: *la radio libera*, *la satira*, *la denuncia*, *i mezzi di comunicazione*; the passive (*la verità viene nascosta*). Accuracy: *la radio*, *i mafiosi*, *il boss*.
 :::
 
-### Question 14: *Il postino* (Michael Radford)
+### Question 14: *Il postino* (Michael Radford e Massimo Troisi)
 
 :::try
-Q: [50 marks] (#ita.w.otherfilms) **14 Il postino (Michael Radford)**
+Q: [50 marks] (#ita.w.otherfilms) **14 Il postino (Michael Radford e Massimo Troisi)**
 
 EITHER
 

@@ -7,7 +7,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 def r(v): return round(v, 1)
 
-def gantt(total, rows, ticks, aria, X0=20, W=300, step=60, top=22):
+def gantt(total, rows, ticks, aria, X0=20, W=300, step=72, top=22):
     """rows: (label, [(start, length, cls)], caption or None)."""
     S = W / total
     out = [f'<svg viewBox="0 0 340 {top + step * len(rows) + 40}" role="img" aria-label="{aria}">']
@@ -19,7 +19,7 @@ def gantt(total, rows, ticks, aria, X0=20, W=300, step=60, top=22):
         for st, ln, cls in segs:
             out.append(f'<rect class="{cls}" x="{r(X0 + st * S)}" y="{ly + 6}" width="{r(ln * S)}" height="20"/>')
         if cap:
-            out.append(f'<text class="tl" x="{X0}" y="{ly + 42}">{cap}</text>')
+            out.append(f'<text class="ts" x="{X0}" y="{ly + 42}">{cap}</text>')
             boxes.append((X0, ly + 32, X0 + 7 * len(cap), ly + 45))
     ay = top + step * len(rows) + 10
     out.append(f'<line class="ax" x1="{X0}" y1="{ay}" x2="{r(X0 + total * S)}" y2="{ay}"/>')

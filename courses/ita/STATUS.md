@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · FIX · READER batch 1: 21 items closed on ita.overview, howto, f.sounds, f.nouns, f.present, f.past, f.basics, f.words (glosses for forms used before taught, teacher-examiner, Luca named, magazzino sentence now a real false friend, essere list +mancare/suonare, widget prompt described); howto check updated
+Last: 2026-12-12 · REVIEW P21, P22 · 1 item (ita.s.essay: cross the question box, not write the number); fixed: checked against the real June 2025 QPs and MSs; mock1 Q6 'first four crosses' rule replaced (not in paper/MS), Q8 names Marco, Q10 sections re-cut; paper1/paper2/mock exam boxes now quote the 2025 front pages (digital recording, answer-page question crosses, EITHER/OR, Valuta without quotation); mock2 Il postino authors, Q1 s7 accept, Sei personaggi ending quoted; timing figures re-spaced; FACTS.md front pages added
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -25,7 +25,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P18: reviewed 2026-12-12
 - P19: reviewed 2026-12-12
 - P20: reviewed 2026-12-12
-- P21: written 2026-12-12
-- P22: written 2026-12-12
+- P21: reviewed 2026-12-12
+- P22: reviewed 2026-12-12
 - READER: open
 - FINAL: open

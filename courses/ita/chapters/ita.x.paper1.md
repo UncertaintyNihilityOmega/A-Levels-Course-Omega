@@ -26,7 +26,7 @@ The Italian word the paper uses for a recording or a reading text: *Brano 1*, *B
 :::
 
 :::exam What the front of the paper tells you
-Pearson's sample paper prints these instructions, and you should expect the same pattern on yours: write in black ink or ball-point pen; **answer all questions**; answer in the spaces provided; the recommended 50 + 50 + 20 minutes; **you must not use a dictionary**; the marks in brackets show how much time a question deserves; start with Section A and work through the sections in the order of the answer booklet. Section A needs the listening equipment: the 2025 examiners' report says centres receive the recordings on CD or as an mp3 file to download.
+The June 2025 paper printed: black ink or ball-point pen; **answer all questions**; start with Section A and work through the sections in order; 50 + 50 + 20 minutes recommended; **you must not use a dictionary**; the marks in brackets guide your time. You need the digital recording (downloaded at your centre) and an individual listening device. In Sections A and B, **multiple-choice answers are a cross in a box**; to change one, put a line through the box and cross the new answer.
 :::
 
 The skills chapters teach the techniques in depth: [Listening comprehension and summary](#ita.s.listening), [Reading comprehension: strategies and question types](#ita.s.reading) and [Translating into English](#ita.s.toenglish). This guide is the map above them. Read it early to know what you are training for, and again in the last two weeks.
@@ -36,25 +36,25 @@ The skills chapters teach the techniques in depth: [Listening comprehension and 
 The figure shows the paper as the examiners print it. Two numbers matter. In Sections A and B you have **1 minute 40 seconds for each mark** (50 minutes for 30 marks). In Section C you have **1 minute for each mark**: one short passage of about 100 words, where every phrase has to be read, rendered and checked.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 242" role="img" aria-label="Timeline of Paper 1 in minutes: Section A listening from minute 0 to 50 for 30 marks; Section B reading from 50 to 100 for 30 marks; Section C translation into English from 100 to 120 for 20 marks. A and B give 1 minute 40 seconds for each mark, C 1 minute.">
+<figure class="fig small"><svg viewBox="0 0 340 278" role="img" aria-label="Timeline of Paper 1 in minutes: Section A listening from minute 0 to 50 for 30 marks; Section B reading from 50 to 100 for 30 marks; Section C translation into English from 100 to 120 for 20 marks. A and B give 1 minute 40 seconds for each mark, C 1 minute.">
 <text class="tl" x="20" y="22">A Listening: 30 marks, 50 min</text>
 <rect class="f1 s-acc" x="20.0" y="28" width="125.0" height="20"/>
-<text class="tl" x="20" y="64">1 min 40 s for each mark</text>
-<text class="tl" x="20" y="82">B Reading: 30 marks, 50 min</text>
-<rect class="f3 s-acc" x="145.0" y="88" width="125.0" height="20"/>
-<text class="tl" x="20" y="124">1 min 40 s for each mark</text>
-<text class="tl" x="20" y="142">C Translation: 20 marks, 20 min</text>
-<rect class="f2 s-acc sw2" x="270.0" y="148" width="50.0" height="20"/>
-<text class="tl" x="20" y="184">1 min for each mark</text>
-<line class="ax" x1="20" y1="212" x2="320.0" y2="212"/>
-<line class="ax" x1="20.0" y1="212" x2="20.0" y2="216"/>
-<text class="ts tc" x="20.0" y="228">0</text>
-<line class="ax" x1="145.0" y1="212" x2="145.0" y2="216"/>
-<text class="ts tc" x="145.0" y="228">50</text>
-<line class="ax" x1="270.0" y1="212" x2="270.0" y2="216"/>
-<text class="ts tc" x="270.0" y="228">100</text>
-<line class="ax" x1="320.0" y1="212" x2="320.0" y2="216"/>
-<text class="ts tc" x="320.0" y="228">120</text>
+<text class="ts" x="20" y="64">1 min 40 s for each mark</text>
+<text class="tl" x="20" y="94">B Reading: 30 marks, 50 min</text>
+<rect class="f3 s-acc" x="145.0" y="100" width="125.0" height="20"/>
+<text class="ts" x="20" y="136">1 min 40 s for each mark</text>
+<text class="tl" x="20" y="166">C Translation: 20 marks, 20 min</text>
+<rect class="f2 s-acc sw2" x="270.0" y="172" width="50.0" height="20"/>
+<text class="ts" x="20" y="208">1 min for each mark</text>
+<line class="ax" x1="20" y1="248" x2="320.0" y2="248"/>
+<line class="ax" x1="20.0" y1="248" x2="20.0" y2="252"/>
+<text class="ts tc" x="20.0" y="264">0</text>
+<line class="ax" x1="145.0" y1="248" x2="145.0" y2="252"/>
+<text class="ts tc" x="145.0" y="264">50</text>
+<line class="ax" x1="270.0" y1="248" x2="270.0" y2="252"/>
+<text class="ts tc" x="270.0" y="264">100</text>
+<line class="ax" x1="320.0" y1="248" x2="320.0" y2="252"/>
+<text class="ts tc" x="320.0" y="264">120</text>
 </svg><figcaption>The 120 minutes of Paper 1, in the order the paper is printed. The times are Pearson's recommendation, and the paper recommends starting with Section A and working through the sections in order.</figcaption></figure>
 :::
 
@@ -81,7 +81,7 @@ The plan below divides each section further. It is **our suggestion, not Pearson
 | | **Total** | **20** |
 
 :::tip Time is a tool, not a rule
-If you finish a section early, use the spare minutes on that section's checklist (below), not on the next section. If a question is taking much longer than the plan, mark it with a cross, move on and come back: a 1-mark question that costs four minutes is worth less than the next four marks. Practise the plan on whole sections before the mocks, because it only works once you have felt how long 14 minutes is.
+If you finish a section early, use the spare minutes on that section's checklist (below), not on the next section. If a question is taking much longer than the plan, put a small mark in the margin (not a cross in an answer box), move on and come back: a 1-mark question that costs four minutes is worth less than the next four marks. Practise the plan on whole sections before the mocks, because it only works once you have felt how long 14 minutes is.
 :::
 
 ## Section A: listening (30 marks)
@@ -100,7 +100,7 @@ The five recordings add up to 9 minutes 3 seconds, and the section marks add up 
 
 ### What the individual device lets you do
 
-Every candidate has their own device and controls the recording. The paper's rules are generous: you may **stop, replay and revisit any passage as often as you wish**, and you may write your answers whenever you wish. Fifty minutes is more than five and a half times the 9 minutes 3 seconds of audio (50 × 60 = 3,000 seconds, and 3,000 ÷ 543 is about 5.5), so the problem is never the length of the audio. It is using the replays without a plan.
+Every candidate has their own device and controls the recording. The paper's rules are generous: "You will be in charge of the recording", so you may **stop, replay and revisit any passage as often as you wish**, and you may write your answers whenever you wish. Fifty minutes is more than five and a half times the 9 minutes 3 seconds of audio (50 × 60 = 3,000 seconds, and 3,000 ÷ 543 is about 5.5), so the problem is never the length of the audio. It is using the replays without a plan.
 
 Dividing the minutes in the suggested plan below by the length of each recording gives 4.1 to 5.7 minutes for each minute of audio (6 minutes for 1 min 19 s is 4.6, 8 for 1 min 28 s is 5.5, 14 for 2 min 31 s is 5.6, 9 for 1 min 34 s is 5.7, 9 for 2 min 11 s is 4.1). So you can hear every passage about four or five times, **including the time you spend writing**. This is our arithmetic, not a Pearson rule. A good use of those hearings follows.
 
@@ -203,6 +203,7 @@ The reading techniques (skimming, signposts, quantity words, reference words, in
 :::checklist Section B: before and after every reading task
 - [ ] I can read the question words first and underline *perché*, *chi*, *come*, *quanto* and the number of marks.
 - [ ] I can find the passage by skimming for the names, numbers and dates in the question.
+- [ ] In Q6 I cross exactly four statements (*le quattro frasi corrette*).
 - [ ] I can change the verb person and replace pronouns so that a phrase from the text answers the question.
 - [ ] I can give exactly as many separate points as there are marks, best ones first.
 - [ ] I can write the reason in full when the question starts *perché* and not stop at a single word.

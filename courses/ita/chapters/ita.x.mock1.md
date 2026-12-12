@@ -9,11 +9,11 @@ This is a full-length practice for **Paper 1** of the Pearson Edexcel A Level in
 
 **How to sit it.** Find two uninterrupted hours and a pen. Press the clock when you begin. Do **not** use a dictionary: the real paper does not allow one. In Section A you control the recording yourself, as in the real exam: the listening widgets below read the transcript with your browser's Italian voice, so open each widget, start it with the transcript hidden, and stop, replay and repeat as often as you like. Write your answers on paper before you press **Finish**; the page then shows the mark scheme. Mark yourself strictly, one mark per creditable point, then enter your mark for each question.
 
-:::exam Instructions (as on the front of the real paper)
-- Time allowed: 2 hours. Total marks: 80. Answer **all** questions.
+:::exam Instructions (from the June 2025 paper and its mark scheme)
+- Time allowed: 2 hours. Total marks: 80. Use black ink or ball-point pen. Answer **all** questions, in the spaces provided.
 - Recommended timings: **Section A (listening) 50 minutes, Section B (reading) 50 minutes, Section C (translation into English) 20 minutes.** Start with Section A and work through the sections in order.
-- No dictionary. In the real exam you use your own device with the recordings, and you may stop, replay and revisit any passage as often as you wish and write your answers whenever you wish.
-- Multiple-choice questions: mark one box. Open-response questions: you may answer with single words or phrases, except Question 4(b), where you must write short phrases (no single words). You may use words from the passage or text, but you must not transcribe or copy whole sections.
+- No dictionary: "You must not use a dictionary." In the real exam you have your own device with the recordings: you are in charge of the recording, may listen to each passage as often as you wish and write your answers whenever you wish.
+- Multiple-choice questions are answered with a cross in a box. If you change your mind, put a line through the box and mark your new answer with a cross. Open-response questions: you may answer with single words or phrases, except Question 4(b), where you must write short phrases (no single words). You may use words from the passage or text, but you must not transcribe or copy whole sections.
 - Questions in Sections A and B are set in Italian and **answered in Italian**; an answer in English scores 0. There are no marks for the quality of your Italian in Sections A and B: spelling and grammar slips are tolerated unless they make the message ambiguous.
 - Only as many points as there are marks are considered, in the order you write them: a wrong first answer to a 1-mark question is not rescued by a right one after it.
 :::
@@ -298,7 +298,7 @@ Q: [4 marks] (#ita.t4.republic) Leggi questo articolo sul miracolo economico. Qu
 **H** Nel 1961 la popolazione italiana superava i 50 milioni.
 
 **I** Nel 1953 tutte le famiglie avevano una casa confortevole.
-A: **A** (1) **C** (1) **E** (1) **H** (1), in any order. Award 1 mark for each correct cross; if more than four boxes are marked, only the first four crosses count, so a wrong cross early uses up a place.
+A: **A** (1) **C** (1) **E** (1) **H** (1), in any order. Award 1 mark for each correct statement crossed, up to 4. Cross exactly four: the real paper asks for *le quattro frasi corrette*, and its mark scheme lists the four answers and gives no rule for a fifth cross, so an extra cross can never gain a mark. For this mock (our rule, not Pearson's), if you crossed more than four boxes, count only four of them: the first four from A to I.
 
 Why the others fail: B (the *sorpasso* was in 1958); D (the population grew from 47,5 to 50,6 million); F (in the South 50,2% of families were in difficulty, in the North 5,8%); G and I (the text says that the well-being did not reach everyone and that many families still lived in cellars, attics or shacks).
 :::
@@ -336,7 +336,7 @@ Note on (a): the mark scheme rewards the reason, *per raggiungere il padre*, not
 
 > **«Il mio congedo di paternità»**
 >
-> Quando è nata Emma, io e mia moglie Giulia avevamo trentaquattro e trentadue anni. Grazie alla legge, ho avuto dieci giorni di congedo di paternità e sono rimasto a casa. Era la prima volta che stavo con lei così a lungo. Mio padre, quando sono nato io, lavorava dalla mattina alla sera e non ha mai cambiato un pannolino: per lui era un compito delle donne. Io invece ho imparato tutto: il bagnetto, le poppate con il biberon, le notti in bianco.
+> Mi chiamo Marco. Quando è nata Emma, io e mia moglie Giulia avevamo trentaquattro e trentadue anni. Grazie alla legge, ho avuto dieci giorni di congedo di paternità e sono rimasto a casa. Era la prima volta che stavo con lei così a lungo. Mio padre, quando sono nato io, lavorava dalla mattina alla sera e non ha mai cambiato un pannolino: per lui era un compito delle donne. Io invece ho imparato tutto: il bagnetto, le poppate con il biberon, le notti in bianco.
 >
 > Dopo i dieci giorni sono tornato in ufficio, ma ho chiesto di lavorare due giorni a settimana da casa. Al mio capo, all'inizio, non piaceva l'idea. Poi ha capito che lavoravo bene lo stesso. Giulia è tornata al lavoro quando Emma aveva sei mesi; da allora ci dividiamo i compiti: io faccio la spesa e preparo la cena, lei porta la bambina al nido. Non è sempre facile, e a volte sono stanco, ma non cambierei questa vita con nessun'altra. Vorrei solo che più aziende pensassero ai padri.
 
@@ -421,27 +421,27 @@ A: Mark scheme: 20 sections, 1 mark each (20). Facts: the 2026 Venice access fee
 | 1 Nel 2026 Venezia ha chiesto | In 2026 Venice asked for / introduced / charged | has asked for (a finished year needs the simple past) |
 | 2 un contributo di accesso | an access fee / an entry charge / an access contribution | an access contribute |
 | 3 ai turisti che arrivano in giornata. | (from) tourists / visitors who come for the day / day-trippers | who arrive in a day |
-| 4 Per sessanta giorni, | For sixty days, / For 60 days, | In sixty days |
-| 5 tra aprile e luglio, | between April and July, | |
-| 6 i visitatori hanno dovuto pagare un biglietto: | visitors had to pay for a ticket / pay a fee | visitors must pay / have to pay |
-| 7 costava cinque euro, | it cost five euros / it was five euros | it costs |
-| 8 oppure dieci | or ten | |
-| 9 per chi lo comprava | for those who bought it / for anyone buying it | for who bought it |
-| 10 all'ultimo momento. | at the last minute / at the last moment / late | in the last moment |
-| 11 I bambini sotto i quattordici anni | Children under fourteen (years old / years of age) | children under the fourteen |
-| 12 e chi dormiva a Venezia | and those who slept / stayed in Venice | and who sleeps in Venice |
-| 13 non pagavano. | did not pay / were exempt | do not pay |
-| 14 Secondo la stampa, | According to the press, | Second the press |
-| 15 il Comune ha incassato | the city council / the municipality / the city collected / took in | the common collected |
-| 16 più di cinque milioni di euro | more than / over five million euros | more that five millions |
-| 17 da oltre seicentocinquantamila visitatori. | from over 650,000 visitors. | |
-| 18 Molti veneziani pensano | Many Venetians think | many Venices think |
-| 19 che il contributo sia utile | (that) the fee is / may be useful | (that) the contribution would be |
-| 20 per proteggere la città, mentre altri credono che non risolva il problema del turismo di massa. | to protect the city, while others believe it does not solve the problem of mass tourism. | whereas others believe not to solve |
+| 4 Per sessanta giorni, tra aprile e luglio, | For sixty days / For 60 days, between April and July, | In sixty days |
+| 5 i visitatori hanno dovuto pagare un biglietto: | visitors had to pay for a ticket / pay a fee | visitors must pay / have to pay |
+| 6 costava cinque euro, oppure dieci | it cost five euros, or ten / it was five euros or ten | it costs |
+| 7 per chi lo comprava | for those who bought it / for anyone buying it | for who bought it |
+| 8 all'ultimo momento. | at the last minute / at the last moment / late | in the last moment |
+| 9 I bambini sotto i quattordici anni | Children under fourteen (years old / years of age) | children under the fourteen |
+| 10 e chi dormiva a Venezia | and those who slept / stayed in Venice | and who sleeps in Venice |
+| 11 non pagavano. | did not pay / were exempt | do not pay |
+| 12 Secondo la stampa, | According to the press, | Second the press |
+| 13 il Comune ha incassato | the city council / the municipality / the city collected / took in | the common collected |
+| 14 più di cinque milioni di euro | more than / over five million euros | more that five millions |
+| 15 da oltre seicentocinquantamila visitatori. | from over 650,000 visitors. | |
+| 16 Molti veneziani pensano | Many Venetians think | many Venices think |
+| 17 che il contributo sia utile | (that) the fee is / may be useful | (that) the contribution would be |
+| 18 per proteggere la città, | to protect the city, | for protect the city |
+| 19 mentre altri credono che non risolva | while / whereas others believe it does not solve / it will not solve | whereas others believe not to solve |
+| 20 il problema del turismo di massa. | the problem of mass tourism. | the problem of the tourism of mass |
 
-Section 20 is longer than the others in the real paper's cut too: the key phrase is *mentre altri credono che non risolva*, so award the mark if the contrast ("while / whereas others") and the negative are both present.
+The sections are short, as in the real mark scheme, where each of the 20 sections is a phrase of about three to ten words.
 
-Where the marks go: Section 1 and Section 7 test tense (*ha chiesto* with a year is the simple past; *costava* is "cost", not "costs"); Section 9 tests *chi* ("those who"); Section 15 tests *il Comune* (the city administration, not "the common"); Section 19 tests the subjunctive *sia*, which is translated as an ordinary indicative in English.
+Where the marks go: Sections 1 and 6 test tense (*ha chiesto* with a year is the simple past; *costava* is "cost", not "costs"); Section 7 tests *chi* ("those who"); Section 13 tests *il Comune* (the city administration, not "the common"); Sections 17 and 19 test the subjunctive (*sia*, *risolva*), which is translated as an ordinary indicative in English, and Section 19 also needs the contrast ("while" or "whereas") and the negative.
 :::
 
 ## After you finish

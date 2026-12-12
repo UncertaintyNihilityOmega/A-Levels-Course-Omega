@@ -24,14 +24,14 @@ You answer **Question 1** (the translation) and **two questions from Sections B 
 Because the paper is 30% of the qualification and has 120 marks, **every mark is worth a quarter of a percent** (30 divided by 120). The translation is therefore 5% of your A Level and each essay is 12.5%.
 
 :::exam What the front of the paper tells you
-Pearson's sample paper prints these instructions, and you should expect the same pattern: black ink or ball-point pen; answer Question 1 in Section A and two questions from Sections B and C; **we recommend 300 to 350 words for each essay**; we recommend 30 minutes on Section A; answer in the spaces provided; **dictionaries are not allowed**; **copies of works are not allowed**. The 2025 report says the paper was set in the same format as the specimen paper.
+The June 2025 paper printed these instructions: "You do not need any other materials"; use black ink or ball-point pen; answer Question 1 in Section A and two questions from Sections B and C, either two from Section B or one from Section B and one from Section C; **we recommend 300 to 350 words** for the questions in Sections B and C; we recommend 30 minutes on Section A; answer in the spaces provided; **dictionaries are not allowed**; **copies of works are not allowed**. The heading of Sections B and C repeats it: "Write between 300–350 words in response to each question."
 :::
 
 ### How the questions are numbered
 
-In June 2025 the paper had 15 questions. Question 1 was the translation. **Questions 2 to 9** were Section B: one pair of questions for each of the eight literary texts. **Questions 10 to 15** were Section C: one pair for each of the six films. Every work has two questions, (a) and (b), and you answer **one** of them. The numbering follows the order of the specification's list, so the same work may carry a different number in another year. Write the number of your question and its letter at the top of every essay, because the report says some candidates did not indicate it correctly.
+In June 2025 the paper had 15 questions. Question 1 was the translation. **Questions 2 to 9** were Section B: one pair of questions for each of the eight literary texts. **Questions 10 to 15** were Section C: one pair for each of the six films. Every work has two questions, (a) and (b), and you answer **one** of them. The numbering follows the order of the specification's list, so the same work may carry a different number in another year. Each pair is printed as **EITHER (a) … OR (b)**. You do not choose where to write: the answer booklet has a page for your **first** essay, which must be a Section B question (a literary text), and a page for your **second**, from Section B or Section C. At the top of each, you **mark a cross in the box** of the question you are answering (*Question 2(a)*, *Question 2(b)* and so on); if you change your mind, you put a line through the box and cross the new one. Do it every time, because the report says some candidates did not indicate their question correctly.
 
-The table gives the topic of each June 2025 question, as the examiners' report describes it (the wording is the report's summary, not the exact Italian of the paper). Look at the pattern: for every work there is one question on a **theme, character or relationship**, and one on a **technique or structure** (tension, stage directions, narrative style, the setting, the title, the letter-diary). You need both kinds for both of your works.
+The table gives the topic of each June 2025 question in English (our summary of the paper's Italian). Look at the pattern: for every work there is one question on a **theme, character or relationship**, and one on a **technique or structure** (tension, stage directions, narrative style, the setting, the title, the letter-diary). You need both kinds for both of your works.
 
 | Q | Work | (a) | (b) |
 |---|---|---|---|
@@ -50,36 +50,36 @@ The table gives the topic of each June 2025 question, as the examiners' report d
 | 14 | *Il postino* | the most important theme | the importance of the setting |
 | 15 | *La grande bellezza* | to what extent Rome is the real protagonist | the role of the female characters |
 
-The stems in 2025 were *Analizza…* (analyse), *Esamina…* (examine), *Spiega…* (explain), and a quotation followed by *Valuta fino a che punto questa affermazione è giustificata* (assess how far this statement is justified). The report advises students and teachers to think carefully, when choosing what to study, whether they have covered enough of a work to answer **any** question on it. [How to study a literary work or a film](#ita.w.study) shows how.
+The stems in 2025 were *Analizza…* (analyse), *Esamina…* (examine), *Spiega…* (explain), a quotation followed by *Valuta fino a che punto questa affermazione è giustificata* (assess how far this statement is justified; Questions 4, 5, 8 and 13), and *Valuta fino a che punto…* with no quotation (Questions 7, 9 and 15: *Valuta fino a che punto Senza sangue è un romanzo imprevedibile*). The report advises students and teachers to think carefully, when choosing what to study, whether they have covered enough of a work to answer **any** question on it. [How to study a literary work or a film](#ita.w.study) shows how.
 
 ## Your 2 hours 40 minutes
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 242" role="img" aria-label="Timeline of Paper 2 in minutes: Section A translation from minute 0 to 30 (read and plan 7, write 15, check 8); essay 1 from 30 to 95 (plan 10, write 45, check 10); essay 2 from 95 to 160 (plan 10, write 45, check 10). 30 + 65 + 65 = 160 minutes.">
+<figure class="fig small"><svg viewBox="0 0 340 278" role="img" aria-label="Timeline of Paper 2 in minutes: Section A translation from minute 0 to 30 (read and plan 7, write 15, check 8); essay 1 from 30 to 95 (plan 10, write 45, check 10); essay 2 from 95 to 160 (plan 10, write 45, check 10). 30 + 65 + 65 = 160 minutes.">
 <text class="tl" x="20" y="22">Section A: translation, 20 marks, 30 min</text>
 <rect class="f3 s-acc" x="20.0" y="28" width="13.1" height="20"/>
 <rect class="f1 s-acc" x="33.1" y="28" width="28.1" height="20"/>
 <rect class="f2 s-acc" x="61.2" y="28" width="15.0" height="20"/>
-<text class="tl" x="20" y="64">read and plan 7 · write 15 · check 8</text>
-<text class="tl" x="20" y="82">Essay 1: 50 marks, 65 min</text>
-<rect class="f3 s-acc" x="76.2" y="88" width="18.8" height="20"/>
-<rect class="f1 s-acc" x="95.0" y="88" width="84.4" height="20"/>
-<rect class="f2 s-acc" x="179.4" y="88" width="18.8" height="20"/>
-<text class="tl" x="20" y="124">plan 10 · write 45 · check 10</text>
-<text class="tl" x="20" y="142">Essay 2: 50 marks, 65 min</text>
-<rect class="f3 s-acc" x="198.1" y="148" width="18.8" height="20"/>
-<rect class="f1 s-acc" x="216.9" y="148" width="84.4" height="20"/>
-<rect class="f2 s-acc" x="301.2" y="148" width="18.8" height="20"/>
-<text class="tl" x="20" y="184">plan 10 · write 45 · check 10</text>
-<line class="ax" x1="20" y1="212" x2="320.0" y2="212"/>
-<line class="ax" x1="20.0" y1="212" x2="20.0" y2="216"/>
-<text class="ts tc" x="20.0" y="228">0</text>
-<line class="ax" x1="76.2" y1="212" x2="76.2" y2="216"/>
-<text class="ts tc" x="76.2" y="228">30</text>
-<line class="ax" x1="198.1" y1="212" x2="198.1" y2="216"/>
-<text class="ts tc" x="198.1" y="228">95</text>
-<line class="ax" x1="320.0" y1="212" x2="320.0" y2="216"/>
-<text class="ts tc" x="320.0" y="228">160</text>
+<text class="ts" x="20" y="64">read and plan 7 · write 15 · check 8</text>
+<text class="tl" x="20" y="94">Essay 1: 50 marks, 65 min</text>
+<rect class="f3 s-acc" x="76.2" y="100" width="18.8" height="20"/>
+<rect class="f1 s-acc" x="95.0" y="100" width="84.4" height="20"/>
+<rect class="f2 s-acc" x="179.4" y="100" width="18.8" height="20"/>
+<text class="ts" x="20" y="136">plan 10 · write 45 · check 10</text>
+<text class="tl" x="20" y="166">Essay 2: 50 marks, 65 min</text>
+<rect class="f3 s-acc" x="198.1" y="172" width="18.8" height="20"/>
+<rect class="f1 s-acc" x="216.9" y="172" width="84.4" height="20"/>
+<rect class="f2 s-acc" x="301.2" y="172" width="18.8" height="20"/>
+<text class="ts" x="20" y="208">plan 10 · write 45 · check 10</text>
+<line class="ax" x1="20" y1="248" x2="320.0" y2="248"/>
+<line class="ax" x1="20.0" y1="248" x2="20.0" y2="252"/>
+<text class="ts tc" x="20.0" y="264">0</text>
+<line class="ax" x1="76.2" y1="248" x2="76.2" y2="252"/>
+<text class="ts tc" x="76.2" y="264">30</text>
+<line class="ax" x1="198.1" y1="248" x2="198.1" y2="252"/>
+<text class="ts tc" x="198.1" y="264">95</text>
+<line class="ax" x1="320.0" y1="248" x2="320.0" y2="252"/>
+<text class="ts tc" x="320.0" y="264">160</text>
 </svg><figcaption>The 160 minutes of Paper 2. Pearson recommends 30 minutes for Section A and leaves 2 h 10 min for the essays; the split into 65 minutes each, and the steps inside each block, are our suggestion.</figcaption></figure>
 :::
 
@@ -138,7 +138,7 @@ The report on the San Marino passage is a list of small things. Each is a sectio
 | an excellent opportunity | *un opportunità* | *un'opportunità eccellente*: the apostrophe |
 | to promote knowledge | *sapienza*; no article | *per promuovere la conoscenza* |
 | of its unique cultural heritage | *unico* left out; *storia e cultura* | *del suo unico patrimonio culturale*: translate, do not paraphrase |
-| and to develop links | *rapporti*, *collegamenti*, *links* | *legami*, the word in the mark scheme |
+| and to develop links | *rapporti*, *collegamenti*, *links* | *sviluppare* *legami* or *connessioni*, as in the mark scheme (*creare* or *formare* also accepted for "develop") |
 | with other European countries | *europeani* | *europei* |
 
 Three themes run through it. **Attention to detail**: apostrophes, accents on the verb, the *h* of *ha*. **Grammar of small words**: articulated prepositions (*degli*, *nel*, *all'*), reflexives, the article before an abstract noun. **Do not paraphrase**: the examiners advise translating exactly what is written, because a clever rewording loses the section. The report's overall advice is to look at every element: verb tenses, articulated prepositions and adjective agreement, and to check spelling where an error is grammatical.
@@ -196,7 +196,7 @@ Plan on paper in this shape every time. The question below is original, and the 
 | 6 Counter-point | for *Valuta* questions only | where the other view is strong, and why it does not win |
 | 7 Conclusion | answer the question in its words | the adults make tension because they are the threat the child cannot read |
 
-Notice that every point is a **reason**, not an event, and has a **technique** beside it. The paragraph pattern that carries each point (claim, proof, analysis, link) and the connectives are in [Writing a critical essay in Italian](#ita.s.essay). Write the question number at the top.
+Notice that every point is a **reason**, not an event, and has a **technique** beside it. The paragraph pattern that carries each point (claim, proof, analysis, link) and the connectives are in [Writing a critical essay in Italian](#ita.s.essay). Cross the box of your question at the top of the answer page.
 
 :::html
 <div class="widget" data-w="ita-grid" data-task="essay" data-title="Self-mark an essay against the Paper 2 grids"></div>
@@ -217,7 +217,7 @@ The report for Paper 2 praised centres' preparation: evidence of good practice i
 | A discursive essay on a topic with little reference to the work (industrialisation) | AO4 | Answer in the context of the set text |
 | Essay in English | zero | Plan in English if you wish; write in Italian |
 | Two Section C questions | one essay credited | One literary text and one film, or two literary texts |
-| Question number missing; untidy handwriting | clarity | Write the number at the top; write legibly and cross out neatly |
+| Question number missing; untidy handwriting | clarity | Cross the box of your question on the answer page; write legibly and cross out neatly |
 
 Two reassurances in the report matter. **It is not necessary to quote from the work** unless the quotation is a relevant illustration of the point. And **language does not have to be perfect** to show a good critical response. A secure scene or image, named and analysed, is worth more than a quotation recalled with doubt.
 
@@ -241,7 +241,7 @@ Telling the story (the report's constant complaint) and answering a question you
 :::recap
 - Paper 2 (9IN0/02): **2 h 40 min, 120 marks, 30%** of the A Level. A: translation into Italian, **20 marks, 30 minutes recommended**. B and C: **two essays of 50 marks, 2 h 10 min** in all. No dictionary and no copies of the works.
 - Answer Question 1 and **two** questions from Sections B and C: two literary texts, or one literary text and one film. **Never two films.** Each work has (a) and (b): choose one. Questions are set and answered in **Italian**; an essay in English scores zero.
-- 300 to 350 words recommended; the whole essay is marked. Write the question number at the top.
+- 300 to 350 words recommended; the whole essay is marked. Mark your question with a cross in its box on the answer page; the first essay page is for a Section B question.
 - Translation: 20 sections, 1 mark each. Verb and adjective endings must be correct; *a* for *ha* and *e* for *è* lose the mark; accent slips and non-grammatical spelling are tolerated; do not paraphrase; *ancora* and small words are marks.
 - Essay grids: AO4 critical and analytical response /20; AO3 range of structures and vocabulary /20; AO3 accuracy /10. Language is 30 of every essay's 50 marks, yet an essay that does not answer the question loses its AO4 whatever its language.
 - Complex language: pluperfect and future perfect, passive, subjunctive, relative pronouns, extended sentences for abstract ideas, synonyms.

@@ -69,6 +69,13 @@ Specification skills: understand main points, gist and detail; infer meaning fro
 use information, including from online media; summarise information from spoken sources; translate into English.
 Reading texts are authentic or adapted: contemporary, historical, literary, fiction and non-fiction.
 - **Recommended timings** (printed on the paper): A 50 min, B 50 min, C 20 min. Answer all questions.
+- **Front page, June 2025 question paper (P74230A, read in REVIEW P21-P22):** "You must have: the correct digital
+  recording (downloaded at your centre) and a suitable individual listening device"; black ink or ball-point pen;
+  answer all questions in the spaces provided; start with Section A and work through each section as presented;
+  "You must not use a dictionary"; total 80. Sections A and B: "Multiple-choice questions must be answered with a
+  cross in a box. If you change your mind … put a line through the box and then mark your new answer with a cross."
+  Q6 rubric: "Indica con una crocetta le quattro frasi corrette"; the mark scheme lists four letters, (4), and gives
+  no rule for extra crosses.
 - **Section A, listening, 30 marks.** Each candidate has an individual device with the recording and controls it:
   may stop, replay and revisit any passage as often as they wish and write answers whenever they wish. June 2025:
   five passages of about 1 min 19 s to 2 min 31 s; male and female speakers; sources include online media.
@@ -122,6 +129,12 @@ and evaluate; translate an unseen passage from English into Italian.
   has a choice of two questions, (a) or (b). Questions are set in Italian and answered in Italian. Recommended
   length 300–350 words per essay; "the whole essay will be marked regardless of length". No credit for essays on a
   literary text based on its film version.
+- **Front page and layout, June 2025 question paper (P74275A, read in REVIEW P21-P22):** "You do not need any other
+  materials"; black ink; answer Q1 and two questions from B and C; "We recommend that you write between 300 and 350
+  words"; "We recommend that you spend 30 minutes on Section A"; "Dictionaries are not allowed"; "Copies of works are
+  not allowed". Each work: EITHER (a) OR (b). The answer booklet has a FIRST-choice page (must be a Section B
+  question) and a SECOND-choice page (B or C); the candidate marks a cross in the "Chosen question number" box.
+  Il postino is printed as "(Michael Radford e Massimo Troisi)".
 - **June 2025 question styles:** "Analizza…", "Esamina…", "Spiega…", and a quotation followed by "Valuta fino a
   che punto questa affermazione è giustificata."
 - **Essay mark grids, each applied to each essay:**
