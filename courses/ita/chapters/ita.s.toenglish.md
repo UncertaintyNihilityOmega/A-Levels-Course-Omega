@@ -309,7 +309,7 @@ Learn these in pairs. The right-hand column is the English you should write; a f
 | *farcela* | to make it, to manage |
 | *essere in via di sviluppo* | to be developing |
 | *per lo più* | mostly |
-| *in vece di* / *al posto di* | instead of |
+| *invece di* / *al posto di* | instead of |
 
 :::warn False friends in disguise: *attualmente* and *eventualmente*
 A student who writes "actually" for *attualmente* and "eventually" for *eventualmente* produces English that is grammatical, natural and wrong. The error is dangerous because it does not look like an error. When you meet an adverb ending in *-mente* that resembles an English word, stop and check: *finalmente* is "at last", *evidentemente* "obviously", *generalmente* "usually" or "in general", *precisamente* "exactly", *recentemente* "recently", *attualmente* "currently", *eventualmente* "possibly", *effettivamente* "indeed", *sicuramente* "certainly" or "surely".
@@ -320,7 +320,7 @@ A student who writes "actually" for *attualmente* and "eventually" for *eventual
 You will meet two or three words in every passage that you have not learned. Every one is a section at risk, but each can be rescued.
 
 1. **Cognates.** Italian *-zione* is English "-tion" (*la situazione*, *l'istruzione*); *-ità* is "-ity" (*la città* is "the city", *l'università*); *-oso* is "-ous" (*numeroso*); *-mente* is "-ly"; *-ico* is "-ic" (*economico*); *-ale* is "-al" (*nazionale*); and *-tore* is often "-tor" or "-er" (*il direttore*, *l'allenatore*). Check each against the false-friend list.
-2. **Word families.** *Disoccupato* is *dis-* (not) + *occupato* (employed): unemployed. *Rinunciare* has the family of *annunciare*: to give up. *Sottovalutare* is *sotto* + *valutare*: to underestimate. *Prefix s-* often reverses the meaning: *fare* / *sfare*, *conoscere* / *sconosciuto* (unknown).
+2. **Word families.** *Disoccupato* is *dis-* (not) + *occupato* (employed): unemployed. *Rinunciare* has the family of *annunciare*: to give up. *Sottovalutare* is *sotto* + *valutare*: to underestimate. The prefix *s-* often reverses the meaning: *fortuna* / *sfortuna* (bad luck), *conosciuto* / *sconosciuto* (unknown).
 3. **The sentence around it.** In *il governo ha stanziato dei fondi per la scuola*, even if you do not know *stanziato*, you know a government does something with funds for a school: "allocated". A word that fits the sentence and the grammar earns more often than a word that is only a cognate.
 4. **A safe guess.** Write one answer. Two alternatives side by side ("allocated / spent") are a habit of weak translations: write the one you believe in.
 

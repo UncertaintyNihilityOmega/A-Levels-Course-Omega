@@ -38,7 +38,7 @@ def timeline():
 SECTORS = [("Agriculture", 42.2, 29.0), ("Industry", 32.1, 40.4), ("Services and other", 25.7, 30.6)]
 X0, TOPB, BH, GAP, GROUP, SCALE = 124, 54, 16, 4, 62, 4.0
 def employment():
-    h = TOPB + GROUP * len(SECTORS) + 34
+    h = TOPB + GROUP * len(SECTORS) - 2
     out = [f'<svg viewBox="0 0 340 {h}" role="img" aria-label="Bar chart of the share of employed people by sector in Italy, 1951 and 1961. '
            f'Agriculture 42.2 per cent then 29.0; industry 32.1 then 40.4; services and other activities 25.7 then 30.6.">']
     out.append('<text class="tl" x="6" y="20">Share of jobs by sector (%)</text>')

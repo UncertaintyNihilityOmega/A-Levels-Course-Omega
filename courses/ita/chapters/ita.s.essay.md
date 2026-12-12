@@ -154,7 +154,7 @@ Writing 330 words in 45 minutes needs only about 7 words a minute, which is slow
 The introduction does three jobs, in this order: it **answers the question** in one sentence (the thesis), it **names the lines of argument** (what you will show), and it **sets the focus** (which aspects of the work). It does not tell the story, define the author's life or say "in questa composizione parlerò di…".
 
 :::key Three openings that work
-- Thesis + plan: *Nel romanzo l'estate non è un semplice sfondo: condiziona le azioni dei personaggi. Analizzerò come il caldo isola gli adulti, come il paesaggio diventa ambiguo e come l'ambiente rispecchi il cambiamento del protagonista.*
+- Thesis + plan: *Nel romanzo l'estate non è un semplice sfondo: condiziona le azioni dei personaggi. Analizzerò come il caldo isola gli adulti, come il paesaggio diventa ambiguo e come l'ambiente rispecchia il cambiamento del protagonista.*
 - Thesis + concession (best for *Valuta*): *L'affermazione è in gran parte giustificata, ma non del tutto: l'immaginazione protegge il bambino, però non cambia la realtà.*
 - Thesis + definition of a key term: *Il «romanzo di formazione» racconta la crescita di un personaggio; in quest'opera la crescita avviene attraverso una perdita.*
 :::
@@ -198,7 +198,7 @@ Strong essays move with small words. Learn two in each group and use them on pur
 |---|---|---|
 | Too vague | *Michele è coraggioso.* | A claim with no evidence |
 | Descriptive | *Michele porta da mangiare a Filippo e poi suo padre gli dice di non tornare.* | Evidence with no analysis: it only retells |
-| Precise and analysed | *Michele disobbedisce al divieto del padre e continua a portare da mangiare a Filippo: così sceglie da solo ciò che è giusto.* | The episode proves the claim about courage |
+| Precise and analysed | *Michele disobbedisce al divieto del padre e torna da Filippo: così sceglie da solo ciò che è giusto.* | The episode proves the claim about courage |
 | With a quotation | *Guido saluta Dora con «Buongiorno principessa!»: la formula trasforma il quotidiano in favola.* | A one-line quotation, introduced and explained |
 
 :::key Rules for quotations (the course rule, and the exam rule)
@@ -253,7 +253,7 @@ The AO3 range grid has a trait of its own: the use of terminology appropriate to
 
 | Italian | English |
 |---|---|
-| l'atto, la scena | act, scene |
+| l'atto, la scena | act, scene (*Sei personaggi* has neither: two interruptions split it into three parts) |
 | la didascalia | stage direction |
 | il palcoscenico | stage |
 | il metateatro (il teatro nel teatro) | play within a play |
@@ -475,24 +475,24 @@ Each essay below is original, between 300 and 350 words, and written the way the
 :::eg La vita è bella · *«La vita è bella dimostra che l'immaginazione può proteggere dall'orrore.» Valuta fino a che punto questa affermazione è giustificata.*
 > **Introduzione.** L'affermazione secondo cui l'immaginazione protegge dall'orrore è in gran parte giustificata, ma non del tutto. Nel film di Benigni il gioco inventato da Guido salva la serenità e la vita del figlio; tuttavia la fantasia non cambia la realtà del campo e non salva Guido. Sosterrò dunque che l'immaginazione è una forma di protezione, non una vittoria sulla violenza.
 >
-> Il gioco è l'esempio più chiaro. Quando la famiglia viene deportata, Guido spiega a Giosuè che il campo è una competizione in cui si vince un vero carro armato, e trasforma ogni regola crudele in una regola del gioco. La scena della traduzione è emblematica: Guido si offre di tradurre le parole di un ufficiale tedesco, di cui non conosce la lingua, e ne inventa il significato. Grazie a questa menzogna il bambino rimane innocente, e il regista dimostra che la parola, anche se falsa, può proteggere.
+> Il gioco è l'esempio più chiaro. Quando padre e figlio vengono deportati, Guido spiega a Giosuè che il campo è una competizione in cui si vince un vero carro armato, e trasforma ogni regola crudele in una regola del gioco. La scena della traduzione è emblematica: Guido si offre di tradurre le parole di un ufficiale tedesco, di cui non conosce la lingua, e ne inventa il significato. Grazie a questa menzogna il bambino rimane innocente, e il regista dimostra che la parola, anche se falsa, può proteggere.
 >
 > La struttura conferma l'idea. La prima parte, ambientata ad Arezzo nel 1939, è una commedia in cui Guido trasforma gli ostacoli in scherzi, a cominciare dal saluto «Buongiorno principessa!». Nella seconda parte la stessa logica entra nel campo, e il contrasto rende l'orrore più evidente, non meno. La voce fuori campo di Giosuè adulto racconta la vicenda come una favola.
 >
 > Tuttavia la fantasia ha limiti precisi. Il campo non è mai un gioco per gli adulti, e la regia lascia che lo spettatore capisca ciò che Giosuè non capisce. Inoltre Guido, che ha protetto il figlio, viene ucciso mentre cerca Dora: il gioco non può impedire la sua morte. Se l'immaginazione fosse davvero più forte della violenza, Guido sopravvivrebbe.
 >
-> Il finale riassume questa ambiguità. Quando arriva il carro armato americano, Giosuè grida «Abbiamo vinto!»: per lui la promessa del padre si è avverata, ma il prezzo è la morte di Guido, che il bambino ancora non conosce.
+> Il finale riassume questa ambiguità. Dopo l'arrivo del carro armato americano, Giosuè ritrova la madre e grida «Abbiamo vinto!»: per lui la promessa del padre si è avverata, ma il prezzo è la morte di Guido, che il bambino ancora non conosce.
 >
 > **Conclusione.** In conclusione, l'affermazione è giustificata se significa che l'immaginazione protegge l'infanzia, non se significa che sconfigge la violenza. Benigni usa la commedia non per dimenticare l'orrore, ma per sopravvivergli, e lascia allo spettatore il compito di capirne il costo.
 
-**English gloss.** *Emblematica* = typical, representative; *menzogna* = lie; *scherzi* = jokes; *si è avverata* = has come true; *sopravvivergli* = to survive it. Two one-line quotations are used and both are exact: «Buongiorno principessa!» (the greeting Guido repeats to Dora) and «Abbiamo vinto!» (Giosuè's cry when the tank arrives).
+**English gloss.** *Emblematica* = typical, representative; *menzogna* = lie; *scherzi* = jokes; *si è avverata* = has come true; *sopravvivergli* = to survive it. Two one-line quotations are used and both are exact: «Buongiorno principessa!» (the greeting Guido repeats to Dora) and «Abbiamo vinto!» (Giosuè's cry when he finds his mother again, after the tank has arrived).
 
 **Marking (my reading of Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
 | AO4 | 17 / 20 | Top band, at its foot. It weighs the statement honestly: three paragraphs for it, one against, a finale that holds both, and a verdict with a degree (*in gran parte… ma non del tutto*). Interpretations are justified by episodes and two exact quotations. Not higher because the case against is shorter than the case for, and no context (Italy's racial laws of 1938, the deportations) is brought in to widen the argument. |
-| AO3 range | 17 / 20 | Top band: a counterfactual (*Se… fosse… sopravvivrebbe*), passives (*viene deportata*, *viene ucciso*), relatives (*in cui*, *di cui*, *che*, *ciò che*), concessive and contrastive connectives, and film terms (*regia, voce fuori campo, commedia, struttura*). |
+| AO3 range | 17 / 20 | Top band: a counterfactual (*Se… fosse… sopravvivrebbe*), passives (*vengono deportati*, *viene ucciso*), relatives (*in cui*, *di cui*, *che*, *ciò che*), concessive and contrastive connectives, and film terms (*regia, voce fuori campo, commedia, struttura*). |
 | AO3 accuracy | 9 / 10 | Top band: accurate throughout. |
 | **Total** | **43 / 50** | |
 :::
@@ -593,7 +593,7 @@ H: A conclusion must answer the question and connect to your argument; personal 
 A: It reports taste and lists topics, so it does not answer the question or link the arguments (1) (1). It repeats nothing from an argument and uses simple language (1). Rewrite, e.g.: *In conclusione, l'affermazione è solo in parte giustificata: il gioco è una bugia, ma una bugia che protegge e che il film trasforma in un atto d'amore. Se Guido avesse detto la verità, Giosuè avrebbe perso l'infanzia.* (answers the question with a degree (1); a link to the argument (1); a counterfactual (1); about 40 words.)
 Q: [8 marks] ★★★ Read this 90-word extract and mark it on the three grids (give a band and one reason each). Question (original): *Spiega come l'autore crea simpatia per il protagonista.* *Il protagonista è un bambino di nove anni e questo fa simpatia perché è piccolo. Il narratore racconta tutto in prima persona e così il lettore sente quello che sente lui. Quando ha paura, anche noi abbiamo paura, perché il narratore ci mostra le sue emozioni. Infine l'autore usa il caldo per fare sentire che è nervoso. Penso che questo sia un buon modo per creare simpatia.*
 H: Focus on what is analysis and what is repeated or vague. Count the complex structures.
-A: AO4 9–12 (2): relevant, with a real technique (first-person narration) and a reason (we feel what he feels), but the other points are thin and the evidence is general, not placed in an episode. AO3 range 5–8 (2): short repetitive sentences (*e*, *questo*, *perché* twice), one subjunctive (*sia*), no passive or relative clause, terminology limited to *narratore* and *prima persona*. AO3 accuracy 7–8 (2): mostly accurate; *fa simpatia* should be *suscita simpatia* (an English structure, "makes sympathy"), and *quello che sente lui* is correct but informal (*ciò che prova*). Your reasons may differ slightly: a defensible band with one valid reason earns the 2 marks for each grid. Then name one concrete fix for each grid (2): e.g. an episode for AO4, a passive or relative for range, *suscitare simpatia* for accuracy.
+A: AO4 9–12 (2): relevant, with a real technique (first-person narration) and a reason (we feel what he feels), but the other points are thin and the evidence is general, not placed in an episode. AO3 range 5–8 (2): short repetitive sentences (*e*, *questo*, *perché* twice), one subjunctive (*sia*), no passive or relative clause, terminology limited to *narratore* and *prima persona*. AO3 accuracy 7–8 (2): mostly accurate; *fa simpatia* and *quello che sente lui* are correct but colloquial (*suscita simpatia*, *ciò che prova* suit an essay better), and *per fare sentire che è nervoso* leaves unclear who is nervous. Your reasons may differ slightly: a defensible band with one valid reason earns the 2 marks for each grid. Then name one concrete fix for each grid (2): e.g. an episode for AO4, a passive or relative for range, *suscitare simpatia* for accuracy.
 :::
 
 :::quiz

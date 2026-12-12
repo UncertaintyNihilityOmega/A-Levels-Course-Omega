@@ -226,7 +226,7 @@ You need very few quotations, but the ones you use must be exact. The 2025 exami
 | Quotation | Where | What it shows | Technique |
 |---|---|---|---|
 | «Buongiorno principessa!» | Guido's greeting to Dora, repeated through the film | his playful way of making the everyday a fairy tale | repetition as a motif |
-| «Abbiamo vinto!» | Giosuè's cry when the tank arrives | the game's prize has come true for the boy, at the cost of his father | a child's perspective at the end |
+| «Abbiamo vinto!» | Giosuè's cry when he finds his mother again, after the tank has arrived | the game's prize has come true for the boy, at the cost of his father | a child's perspective at the end |
 
 These two exact lines of *La vita è bella* were checked against a published summary of the film. They are enough to show the format. A real bank has a row for each of your 8 to 10.
 
@@ -289,7 +289,7 @@ The method is the same for every work; only the unit of the log and the techniqu
 | Novel (*Il giorno della civetta*, *Io non ho paura*, *Jack Frusciante*, *Senza sangue*, *Volevo i pantaloni*) | chapter | the narrator and point of view, the structure, the setting and its symbols |
 | Short stories (*Marcovaldo*) | story: the book has twenty stories in five cycles of four seasons | the repeated pattern (same man, new season, new misadventure), nature and the city |
 | Family memoir (*Lessico famigliare*) | episode or family saying | the voice of the narrator, the family's words and expressions, history in the background |
-| Play (*Sei personaggi in cerca d'autore*) | act and scene | stage directions (*le didascalie*), the play within a play (*il metateatro*), dialogue as action |
+| Play (*Sei personaggi in cerca d'autore*) | key moment: the play has no acts or scenes, only two interruptions that split it into three parts | stage directions (*le didascalie*), the play within a play (*il metateatro*), dialogue as action |
 | Film (all six) | sequence, with the approximate minute | the camera, the editing, the sound, the performance, the *mise en scène* |
 
 ## Revising without the book
@@ -340,7 +340,7 @@ Every revision week, write your own questions in the style of the paper, because
 Front: *Io non ho paura · il divieto del padre.*
 
 Back, in Italian and English:
-- **Che cosa succede.** Il padre vieta a Michele di tornare da Filippo; Michele continua ad andare. (The father forbids Michele to go back to Filippo; Michele keeps going.)
+- **Che cosa succede.** Il padre vieta a Michele di tornare da Filippo; Michele ci torna lo stesso. (The father forbids Michele to go back to Filippo; Michele goes back all the same.)
 - **Personaggio.** Michele: il coraggio di disobbedire. **Tema.** La perdita dell'innocenza: l'autorità del padre non è più giusta. **Tecnica.** Il narratore bambino capisce solo una parte della verità.
 - **Domande che aiuta a rispondere.** Il ruolo degli adulti; il rapporto tra Michele e Filippo; la tensione; il tema della crescita.
 - **Termini.** *la disobbedienza, il narratore in prima persona, il romanzo di formazione, la tensione.*
@@ -387,7 +387,7 @@ Q: Translate: "the narrator", "the stage directions", "the voice-over".
 A: *il narratore*; *le didascalie*; *la voce fuori campo*.
 Q: What is one episode with three tags? Make one for any work.
 A: For example, in *La vita è bella*, the translation scene: character (Guido's cleverness and love), theme (imagination against horror), technique (comic irony and mistranslation).
-Q: In a film essay, which is stronger evidence: "the film is sad" or "in the last scene a tank arrives and Giosuè shouts «Abbiamo vinto!»"? Why?
+Q: In a film essay, which is stronger evidence: "the film is sad" or "in the last scene a tank arrives, and Giosuè runs to his mother and shouts «Abbiamo vinto!»"? Why?
 A: The second: it is a precise scene with an exact line, which the sentence can then analyse. "The film is sad" is a claim with no evidence.
 Q: Why must you revise by retrieval and not only by re-reading?
 A: You will not have the book in the exam, so you must be able to bring the details out of your memory; testing yourself practises exactly that.
@@ -404,7 +404,7 @@ Q: [4 marks] ★ Write a log row for the translation scene in *La vita è bella*
 A: What happens: Guido offers to translate the camp rules and invents them as the rules of a game (1). Who: Guido, Giosuè and a German officer (1). Theme: imagination as protection, language (1). Technique: comic irony, mistranslation / the contrast between the harsh tone and the invented words (1).
 Q: [6 marks] ★★ Choose one episode from a work you know and give it three uses: a character use, a theme use and a technique use. Each use needs a claim and the evidence from the episode.
 H: Use the form: *L'episodio … dimostra che … (personaggio) / sviluppa il tema … / usa … (tecnica).*
-A: Sample for *Io non ho paura*, the ban from Michele's father: character, *Michele disobbedisce al padre e mostra coraggio* (1) with the evidence of the food he keeps bringing (1); theme, *l'innocenza si perde quando capisce che l'autorità del padre è sbagliata* (1) with the evidence that the father is linked to the kidnapping (1); technique, *il narratore bambino conosce solo una parte della verità* (1) with the evidence of the first-person narration (1).
+A: Sample for *Io non ho paura*, the ban from Michele's father: character, *Michele disobbedisce al padre e mostra coraggio* (1) with the evidence that he goes back to Filippo all the same (1); theme, *l'innocenza si perde quando capisce che l'autorità del padre è sbagliata* (1) with the evidence that the father is linked to the kidnapping (1); technique, *il narratore bambino conosce solo una parte della verità* (1) with the evidence of the first-person narration (1).
 Q: [5 marks] ★★ For each IRP idea say whether it is allowed under the rule, and why. (a) A project on the ending of one of your two Paper 2 films. (b) A project on the director's wider life and the context in which he worked. (c) A project on Italian public transport, with at least two written sources. (d) A project on a Paper 2 novel's characters. (e) A project with only one written source.
 A: (a) no, it is on a Paper 2 work (1). (b) allowed in principle, since wider life and context are allowed, but check with your teacher because it sits close to the work (1). (c) yes, on Italian culture or society, with two sources (1). (d) no, a Paper 2 work (1). (e) no: the presentation needs at least two written sources and one only caps the presentation mark at 3 (1).
 Q: [6 marks] ★★ Name each film technique and say what it does. (a) Two places shown alternately. (b) A narrator's voice from outside the scene. (c) One long scene without cuts.

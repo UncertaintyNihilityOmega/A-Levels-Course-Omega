@@ -596,7 +596,7 @@ A: B (1): a short phrase that says the date. A is a single word and scores 0, ev
 - It scores 1, because the name is right.
 - It scores a half mark.
 - It scores 1, because open answers can be single words.
-> Open answers in Questions 1 to 4(a) may be single words or phrases, but the summary 4(b) needs short phrases. Write *Badoglio è il nuovo capo del governo*.
+> Open answers in Questions 2 to 4(a) may be single words or phrases, but the summary 4(b) needs short phrases. Write *Badoglio è il nuovo capo del governo*.
 ? You hear *Non cantava né di politici né di eroi.* What can you conclude?
 + He did not sing about politicians or heroes.
 - He sang about politicians and heroes.

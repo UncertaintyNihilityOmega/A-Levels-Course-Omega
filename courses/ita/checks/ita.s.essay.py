@@ -77,7 +77,7 @@ for s in ["se Michele non fosse libero", "rimarrebbe nascosto", "come se il temp
           "è dominato dai campi", "è imprigionato", "è mimetizzato", "ciò che gli adulti", "in cui è imprigionato", "Narrata in prima persona",
           "sfondo", "trama", "atmosfera", "ambivalente", "tema"]:
     ok(f"essay 1 contains {s!r}", s in E1)
-for s in ["Se l'immaginazione fosse davvero più forte della violenza, Guido sopravvivrebbe", "viene deportata", "viene ucciso", "in cui si vince",
+for s in ["Se l'immaginazione fosse davvero più forte della violenza, Guido sopravvivrebbe", "vengono deportati", "viene ucciso", "in cui si vince",
           "di cui non conosce la lingua", "ciò che Giosuè non capisce", "«Buongiorno principessa!»", "«Abbiamo vinto!»", "voce fuori campo",
           "in gran parte giustificata, ma non del tutto", "ambientata ad Arezzo nel 1939", "regia", "struttura", "commedia"]:
     ok(f"essay 2 contains {s!r}", s in E2)

@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-11 · WRITE P17 · ita.w.paura (8,810 words), ita.w.pantaloni (8,935); checks and phone pass; no new widget (ita-grid used after each model essay); character-map SVG per chapter (data/*-figs.py). Notes for the reviewer in packages/P17.md: novels not read, plot from Pearson SAMs/2025 documents plus summaries, so chapters use stages and say check your copy for the ending of Io non ho paura, the mother's role, Annetta's ages and which parent states the trousers rule; only quotes angelo custode and puttana; model essay marks (41/50 each) are the Writer's reading
+Last: 2026-12-12 · REVIEW P13, P14, P15, P16 · 0 FIX items; 8 chapters reviewed, earlier FIX items hold (Section A one recording per part, SVIMEZ, 2025 report errors, transmark forms); fixed by Specialist: Badoglio broadcast time, end-of-war days, speaking hypothesis (liberation); partial article quotations, subjunctive label (republic); La vita è bella context (Abbiamo vinto, Dora not deported) and Michele plot claims (essay, study); Sei personaggi has no acts; Italian slips in toitalian/toenglish/reading; ita-grid phone readout; COURSE.md rule on plot details
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -17,13 +17,13 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P10: reviewed 2026-12-11
 - P11: reviewed 2026-12-11
 - P12: reviewed 2026-12-11
-- P13: written 2026-12-11
-- P14: written 2026-12-11
-- P15: written 2026-12-11
-- P16: written 2026-12-11
+- P13: reviewed 2026-12-12
+- P14: reviewed 2026-12-12
+- P15: reviewed 2026-12-12
+- P16: reviewed 2026-12-12
 - P17: written 2026-12-11
-- P18: open
-- P19: open
+- P18: writing 2026-12-12
+- P19: writing 2026-12-12
 - P20: open
 - P21: open
 - P22: open

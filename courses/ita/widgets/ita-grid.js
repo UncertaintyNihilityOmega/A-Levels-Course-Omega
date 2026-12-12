@@ -126,7 +126,7 @@
       totalPct.set(Math.round(t * 100 / maxTotal) + '%');
       T.grids.forEach(function (g, i) {
         const b = g.bands[state[i].band];
-        readout.set(g.id, 'band ' + bandLabel(b) + ', mark ' + state[i].mark);
+        readout.set(g.id, 'band ' + bandLabel(b).replace('–', '⁠–⁠') + ', mark ' + state[i].mark);
       });
     }
 

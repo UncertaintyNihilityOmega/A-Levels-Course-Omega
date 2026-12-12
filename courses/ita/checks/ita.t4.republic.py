@@ -75,7 +75,7 @@ ok("453 + 62 = 515 voters", 453 + 62 == 515)
 has("453 to 62", "**453 votes to 62**")
 has("139 articles", "**139 articles** and **18 transitional and final provisions**")
 for s in ["*L'Italia è una Repubblica democratica, fondata sul lavoro.*", "*Tutti i cittadini hanno pari dignità sociale e sono eguali davanti alla legge.*",
-          "*L'Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli.*", "*Tutti hanno diritto di manifestare liberamente il proprio pensiero.*",
+          "*L'Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli…*", "*Tutti hanno diritto di manifestare liberamente il proprio pensiero…*",
           "*La forma repubblicana non può essere oggetto di revisione costituzionale.*"]:
     has("article quotation", s)
 ok("quotations are one line each (under 20 words)", all(len(q.split()) < 20 for q in ["L'Italia è una Repubblica democratica, fondata sul lavoro.", "Tutti i cittadini hanno pari dignità sociale e sono eguali davanti alla legge.",

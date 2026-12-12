@@ -96,6 +96,11 @@ Pearson's site (the `papers` link below).
 - **Never invent a quotation.** Check every quotation against a reliable source (the text itself in a public
   domain edition such as Liber Liber for Pirandello, a university study page, a published review); if you cannot
   check it, paraphrase instead and say it is a paraphrase.
+- **Plot details are facts too** (REVIEW P13–P16). Say only what a reliable summary states, at that level of detail,
+  and give a quotation's real context: Giosuè shouts «Abbiamo vinto!» when he finds his mother, after the tank has
+  arrived; Michele goes back to Filippo after his father's ban (he does not "keep bringing food"); Dora is not
+  deported, she asks to board the train; *Sei personaggi* has no acts or scenes, only two interruptions. Do not
+  invent a sequence of events to make an example neater.
 - Past papers and mark schemes are never copied: questions are original, in the board's style and wording
   pattern (FACTS.md lists the real question stems).
 
