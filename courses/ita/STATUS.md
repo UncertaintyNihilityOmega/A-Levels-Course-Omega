@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · WRITE P19 · ita.w.vitabella (9,933 words), ita.w.centopassi (9,435), ita.w.otherfilms (6,363); check and phone pass; no new widget (ita-grid twice in each full chapter); figures from data/*-figs.py; real June 2025 Q12/Q13/Q10/Q11/Q14/Q15 stems and report read from Pearson PDFs (paraphrased, no model essay answers a 2025 stem); scene details to verify against the films are listed in packages/P19.md
+Last: 2026-12-12 · WRITE P20 · ita.sp.card (11,756 words), ita.sp.irp (8,531); check and phone pass; widget ita-card probed clean (4 stages, light/dark/phone, bad attributes, 71 logic checks, intervals cleared on removal/hide). Reviewer: read the two real IRP model sources (De Mauro, Internazionale 14 Jul 2016; Cigna, Open 31 Mar 2023) once, unverified details listed in packages/P20.md; marks in the model discussions are labelled as our reading; theme-chapter figures not re-verified at source.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,7 +24,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: written 2026-12-11
 - P18: written 2026-12-12
 - P19: written 2026-12-12
-- P20: writing 2026-12-12
+- P20: written 2026-12-12
 - P21: open
 - P22: open
 - READER: open
