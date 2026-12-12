@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · WRITE P20 · ita.sp.card (11,756 words), ita.sp.irp (8,531); check and phone pass; widget ita-card probed clean (4 stages, light/dark/phone, bad attributes, 71 logic checks, intervals cleared on removal/hide). Reviewer: read the two real IRP model sources (De Mauro, Internazionale 14 Jul 2016; Cigna, Open 31 Mar 2023) once, unverified details listed in packages/P20.md; marks in the model discussions are labelled as our reading; theme-chapter figures not re-verified at source.
+Last: 2026-12-12 · WRITE P21 · ita.x.paper1 (4,646 words), ita.x.paper2 (3,993), ita.x.paper3 (3,830); check and phone pass; no new widgets (ita-listen, ita-grid, ita-card reused, probed); three timing figures from data/ita.x.paper-figs.py; notes for the reviewer (unconfirmed front-page wording from 2017 SAMs, our timing plans, Paper 2 item 19 grid) at the end of packages/P21.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -21,11 +21,11 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P14: reviewed 2026-12-12
 - P15: reviewed 2026-12-12
 - P16: reviewed 2026-12-12
-- P17: written 2026-12-11
-- P18: written 2026-12-12
-- P19: written 2026-12-12
-- P20: written 2026-12-12
-- P21: open
-- P22: open
+- P17: reviewed 2026-12-12
+- P18: reviewed 2026-12-12
+- P19: reviewed 2026-12-12
+- P20: reviewed 2026-12-12
+- P21: written 2026-12-12
+- P22: writing 2026-12-12
 - READER: open
 - FINAL: open
