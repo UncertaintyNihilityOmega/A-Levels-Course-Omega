@@ -140,7 +140,8 @@ and evaluate; translate an unseen passage from English into Italian.
   sometimes hinder and occasionally prevent meaning; 5–6 generally coherent, errors occasionally hinder; 7–8 mostly
   coherent, errors rarely hinder; 9–10 as in the table.
 - **Complex language** (specification definition, used by the AO3 grids in Papers 2 and 3): sequence of tenses in
-  reported speech; passive voice; subjunctive mood; relative pronouns; extended sentences expressing abstract ideas
+  reported speech (the June 2025 Paper 2 mark scheme, p. "Additional guidance", has "conceptually challenging tenses
+  such as the pluperfect, future perfect" in this slot instead; teach both); passive voice; subjunctive mood; relative pronouns; extended sentences expressing abstract ideas
   or justified arguments (conjunctions, pronouns); synonyms and varied expression; any grammar on the list specific
   to A Level. **Errors that do not hinder clarity:** e.g. gender, adjectival agreement. **Errors that hinder:**
   e.g. wrong tense formation, subject and possessive mismatch. **Errors that prevent meaning:** wrong person of the
