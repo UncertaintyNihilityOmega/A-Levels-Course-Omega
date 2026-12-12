@@ -4,10 +4,11 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
-  chapter ita.t1.family). P1–P12 written and reviewed; P13–P17 written (Dec 11; 44 chapters), no open FIX items.
-  Next: REVIEW P13–P16 (Opus; P17 waits for the next group), and WRITE P18. The reviewer of P17 confirms the plot
-  points its Writer could not check (list at the end of `courses/ita/packages/P17.md`). Waiting for the reset at
-  21:20 UTC Dec 11 (5-hour window 89%).
+  chapter ita.t1.family). P1–P16 written and reviewed; P17–P20 written (51 of 57 chapters), no open FIX items.
+  Next: REVIEW P17, P18, P19, P20 (Opus) and WRITE P21 (paper guides), then P22. The reviewer confirms the plot,
+  scene and source points the Writers could not check (lists at the end of `courses/ita/packages/P17.md`–`P20.md`;
+  REVIEW P13–P16 found a "keeps bringing food" error to look for in ita.w.paura). Waiting for the reset at
+  11:50 UTC Dec 12 (5-hour window 75%).
 - After Italian: queue item 20, Latin (`lat`), set up on Dec 11 and not started.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
