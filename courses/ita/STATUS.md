@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · WRITE P21 · ita.x.paper1 (4,646 words), ita.x.paper2 (3,993), ita.x.paper3 (3,830); check and phone pass; no new widgets (ita-listen, ita-grid, ita-card reused, probed); three timing figures from data/ita.x.paper-figs.py; notes for the reviewer (unconfirmed front-page wording from 2017 SAMs, our timing plans, Paper 2 item 19 grid) at the end of packages/P21.md
+Last: 2026-12-12 · FIX · READER batch 1: 21 items closed on ita.overview, howto, f.sounds, f.nouns, f.present, f.past, f.basics, f.words (glosses for forms used before taught, teacher-examiner, Luca named, magazzino sentence now a real false friend, essere list +mancare/suonare, widget prompt described); howto check updated
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -26,6 +26,6 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P19: reviewed 2026-12-12
 - P20: reviewed 2026-12-12
 - P21: written 2026-12-12
-- P22: writing 2026-12-12
+- P22: written 2026-12-12
 - READER: open
 - FINAL: open

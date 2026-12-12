@@ -272,7 +272,7 @@ To read a long word, cut it into syllables. The rules are simple and match the d
 - A syllable has **one vowel sound** (a nucleus). Count the vowel sounds.
 - **One consonant between vowels** goes with the next vowel: *ca-sa*, *a-mi-co*.
 - **Two consonants** are split between the vowels: *pal-la*, *can-to*. A double consonant is always split: *non-no*, *cap-pel-lo*. But a group that can begin an Italian word (*dr, br, tr, pr, bl, gl, st*) stays together: *ma-dre*, *li-bro*, *fi-glio*, *fi-ne-stra* (*gli* and *gn* are single sounds and stay together too: *ba-gno*).
-- ***i* and *u* are weak vowels.** Next to another vowel they usually join it in one syllable (a diphthong): *scuo-la* (2), *buo-no* (2), *stu-dia-re* (3), *ie-ri* (2), *quan-do* (2). Two strong vowels (*a, e, o*) are always **separate** syllables: *te-a-tro* (3), *pa-e-se* (3), *po-e-ta* (3), *a-e-ro-por-to* (5).
+- ***i* and *u* are weak vowels** (the quiet vowels, as opposed to the strong *a, e, o*). Next to another vowel they usually join it in one syllable (a diphthong: two vowels said in one syllable): *scuo-la* (2), *buo-no* (2), *stu-dia-re* (3), *ie-ri* (2), *quan-do* (2). Two strong vowels (*a, e, o*) are always **separate** syllables: *te-a-tro* (3), *pa-e-se* (3), *po-e-ta* (3), *a-e-ro-por-to* (5).
 - When the stress falls on an *i* or *u* next to another vowel, they are separate: *far-ma-CI-a* (chemist's), *ZI-o* (uncle). Dictionaries mark these.
 
 :::eg Count the syllables and find the stress
@@ -288,6 +288,8 @@ To read a long word, cut it into syllables. The rules are simple and match the d
 ## Elision and the apostrophe
 
 Italian avoids two vowels meeting, so a short word drops its final vowel and an **apostrophe** takes its place. This is **elision**.
+
+A note on the abbreviations in the box: m. = masculine, f. = feminine. Every Italian noun is one or the other (the next chapter explains this). For now read the little words *lo, la, una* as "the" and "a".
 
 :::key Elision
 - *lo* and *la* become **l'** before a vowel: *l'amico* (the friend, m.), *l'amica* (the friend, f.), *l'università* (the university), *l'ora* (the hour).
@@ -337,7 +339,7 @@ Q: Is the *c* hard or soft? (a) *cuore* (b) *cena* (c) *chiesa* (d) *arancia*
 A: (a) hard (k): *c* before *u*. (b) soft (ch): *c* before *e*. (c) hard (k): *ch* before *i* keeps *c* hard. (d) soft (ch): *cia* has a soft *c* and a silent *i*.
 Q: Is the *g* hard or soft? (a) *gatto* (b) *gelato* (c) *funghi* (d) *giorno*
 A: (a) hard: *g* before *a*. (b) soft (j): *g* before *e*. (c) hard: *gh* before *i*. (d) soft: *gio*, with a silent *i*.
-Q: Say these three words and describe the sound of the underlined group: *sciare*, *scuola*, *schema*.
+Q: Say these three words and describe the sound of the groups *sci* in *sciare*, *scu* in *scuola* and *sch* in *schema*.
 A: *Sciare* has *sci* + *a*, so *sh* with a silent *i*; *scuola* has *scu*, so *sk*; *schema* has *sch* before *e*, so *sk*.
 Q: How do you say *gli* in *famiglia* and *gn* in *bagno*?
 A: *Gli* is like *lli* in *million* (*fa-MEE-lya*); *gn* is like *ny* in *canyon* (*BA-nyo*).

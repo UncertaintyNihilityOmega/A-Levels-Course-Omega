@@ -376,9 +376,9 @@ Start one notebook page for each of the 12 sub-themes. Seed each page with four 
 
 Read this personal story. It is original, written in the style of the real paper, and it hides five false friends.
 
-> **Una vita in libreria**
+> **Una vita in libreria** (la storia di Luca)
 >
-> Attualmente lavoro in una libreria di Bologna, ma da bambino abitavo in una fattoria con i miei nonni e molti parenti. Ero un ragazzo educato e molto sensibile: non sopportavo il rumore dei trattori e le sere in cui non c'era nessuno. A quindici anni sono andato in un collegio a Parma. Ho avuto una grande delusione quando ho scoperto che la mia camera era piccola e senza finestre, ma il direttore era una persona gentile. Eventualmente, se un giorno avrò abbastanza soldi, vorrei comprare una fattoria come quella di mio nonno.
+> Mi chiamo Luca. Attualmente lavoro in una libreria di Bologna, ma da bambino abitavo in una fattoria con i miei nonni e molti parenti. Ero un ragazzo educato e molto sensibile: non sopportavo il rumore dei trattori e le sere in cui non c'era nessuno. A quindici anni sono andato in un collegio a Parma. Ho avuto una grande delusione quando ho scoperto che la mia camera era piccola e senza finestre, ma il direttore era una persona gentile. Eventualmente, se un giorno avrò abbastanza soldi, vorrei comprare una fattoria come quella di mio nonno.
 
 :::eg Scegli la conclusione corretta delle frasi (choose the correct ending of each sentence)
 (i) Attualmente Luca … **A** studia in un collegio. **B** abita in una fattoria. **C** lavora in una libreria. **D** lavora in una biblioteca.
@@ -471,7 +471,8 @@ The sections that catch most candidates:
 - **Section 7**: *argomento* is "subject" or "topic" here, so "on the subject of disappointment".
 - **Section 9**: *l'aveva* is *la* ("it", the book) + *aveva*: the imperfect of *avere*. "Did not have it" is right.
 - **Section 15**: *dai parenti* is "to the relatives' (house)": *da* + people means "at / to someone's place".
-- **Section 19**: *la aiuti* is a subjunctive after *spero che*, but the English is simply "helps her".
+- **Section 11**: *ordinarlo* is *ordinare* ("to order") with *-lo* ("it", the book) joined to the end; the pronouns chapter comes later, so just read *-lo* as "it".
+- **Section 19**: *la aiuti* is *la* ("her", placed before the verb) + *aiuti*, a special verb form (the subjunctive, taught later) that follows *spero che* ("I hope that"). The English is simply "helps her".
 - **Section 20**: *nessuno dei colleghi … niente* is a double negation without *non*, because *nessuno* comes first. In English it is "noticed anything".
 :::
 
@@ -534,6 +535,7 @@ A: (a) population (1) (b) moment (1) (c) famous (1) (d) polite (1) (e) bookshop 
 Q: [6 marks] ★★ Translate into English: *Attualmente mio zio lavora in una fabbrica. Ha una firma speciale, ma non è molto simpatico.*
 A: Six sections, 1 mark each: At the moment / Currently (1) | my uncle works (1) | in a factory. (1) | He has a special signature, (1) | but he is not (1) | very nice / likeable. (1). Reject "actually", "fabric", "firm" and "sympathetic".
 Q: [5 marks] ★★ Translate into Italian: "My relatives live on a farm. Eventually, they will sell it."
+H: "Will sell" is the future tense, taught in a later chapter: use *venderanno* (they will sell), and put *la* (it, the farm) before it.
 A: Five sections: *I miei parenti* (1) | *abitano / vivono* (1) | *in una fattoria.* (1) | *Alla fine / Infine* (1) | *la venderanno.* (1). Reject *genitori* (parents), *fabbrica*, *eventualmente*.
 Q: [4 marks] ★★ Give the adverb in *-mente* and its meaning for each: (a) *probabile* (b) *particolare* (c) *chiaro* (d) *recente*.
 A: (a) *probabilmente* (probably) (1) (b) *particolarmente* (particularly) (1) (c) *chiaramente* (clearly) (1) (d) *recentemente* (recently) (1).
@@ -542,13 +544,14 @@ A: (a) *irregolare* (irregular) (1) (b) *disaccordo* (disagreement) (1) (c) *sot
 Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mia madre dice che sono troppo sensibile. Ieri, per esempio, ho pianto perché una cliente maleducata ha gridato a mia sorella nel negozio di famiglia. Mia madre invece ha risposto con calma, ha chiesto scusa e ha offerto un caffè alla signora. Alla fine la cliente ha comprato due libri e ha lasciato una buona recensione. Da quel giorno penso che la gentilezza sia più forte di qualsiasi rumore.»* (a) Che cosa dice la madre della narratrice? (1) (b) Perché la narratrice ha pianto? (2) (c) Come ha reagito la madre? Da' tre particolari. (3) (d) Che cosa ha fatto la cliente alla fine? (2)
 H: In (c) there are four actions; give any three.
 A: (a) Che è troppo sensibile (1). (b) Una cliente maleducata (1) ha gridato a sua sorella (1). (c) Any three of: ha risposto con calma (1); ha chiesto scusa (1); ha offerto un caffè (1); ha trattato bene la signora (1). (d) Ha comprato due libri (1); ha lasciato una buona recensione (1).
-Q: [4 marks] ★★★ Say whether each sentence is correct, and correct it if not. (a) *L'argomento della lezione era la storia di Napoli.* (b) *Il collegio è un'università.* (c) *Ho letto una rivista nel magazzino.* (d) *Ha comprato un romanzo d'amore alla libreria.*
+Q: [4 marks] ★★★ Say whether each sentence is correct, and correct it if not. (a) *L'argomento della lezione era la storia di Napoli.* (b) *Il collegio è un'università.* (c) *Ho letto un magazzino interessante sul calcio.* (meaning: "I read an interesting magazine about football") (d) *Ha comprato un romanzo d'amore alla libreria.*
 H: Only some of them contain a false friend.
-A: (a) Correct (*argomento* = topic) (1). (b) Wrong: *collegio* is a boarding school (1). (c) Wrong in meaning: a *magazzino* is a warehouse; a magazine is a *rivista*, so "in the warehouse" reads oddly (1). (d) Correct: *romanzo* is a novel and *libreria* is the shop (1).
+A: (a) Correct (*argomento* = topic) (1). (b) Wrong: *collegio* is a boarding school (1). (c) Wrong: a *magazzino* is a warehouse, so the sentence says "I read a warehouse"; a magazine is a *rivista*: *Ho letto una rivista interessante sul calcio* (1). (d) Correct: *romanzo* is a novel and *libreria* is the shop (1).
 :::
 
 :::try Stretch for A*
 Q: [6 marks] ★★★ Translate into English: *Se trovassero un lavoro stabile, i giovani andrebbero via di casa prima; eventualmente potrebbero dividere l'affitto con un amico. Ma attualmente pochi lo fanno.*
+H: The verbs are forms taught in later chapters: *trovassero* = "they found" (after *se*, "if"), *andrebbero* = "they would go", *potrebbero* = "they could"; *lo fanno* = "(they) do it".
 H: *Eventualmente* is "if need be" or "possibly", not "eventually".
 H: *Attualmente* is "at the moment", not "actually".
 A: Six sections: If they found / were to find a stable job (1) | young people would leave home earlier; (1) | if need be / if necessary (1) | they could share the rent with a friend. (1) | But at the moment / currently (1) | few (people) do (so / it). (1) Reject "eventually" and "actually".
@@ -611,7 +614,7 @@ A: Mark one each: three cognates in *-zione / -tà* used correctly (1); a correc
 - Parents
 - Neighbours
 - In-laws only
-> *Parenti* are relatives; parents are *i genitori*. The false friend is in the gold chapter's warning too.
+> *Parenti* are relatives; parents are *i genitori*.
 :::
 
 :::checklist What you can now do

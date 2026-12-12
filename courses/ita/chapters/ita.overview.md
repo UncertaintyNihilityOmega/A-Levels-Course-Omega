@@ -79,7 +79,7 @@ Many students learn Italian without a teacher in the room. Read [How to learn a 
 
 You prepare for 5 minutes, then speak with a teacher-examiner for 16–18 minutes. The test is recorded and marked by Pearson.
 
-- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes the invigilator offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
+- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes the teacher-examiner offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
 - **Task 2, independent research project (10–11 minutes, 42 marks).** A presentation of at most two minutes on at least two written sources you found yourself, then a discussion of your research.
 - The speaking test is taken with your teacher-examiner at a time they choose in a window of five weeks in April and May.
 
@@ -123,7 +123,7 @@ Papers 1 and 3 (and the passage in the Paper 2 translation) draw on four **theme
 | | *Il Fascismo durante la Seconda Guerra Mondiale* | Fascism in the Second World War: the dictatorship and life under Mussolini |
 | | *Dalla dittatura alla democrazia* | From dictatorship to democracy: the fall of Mussolini, the liberation, the six nations |
 
-The speaking test has **twelve stimulus cards, one per sub-theme**. The invigilator offers you two sub-themes (in English, from two different themes) and you choose one.
+The speaking test has **twelve stimulus cards, one per sub-theme**. The teacher-examiner offers you two sub-themes (in English, from two different themes) and you choose one.
 
 :::note The six nations
 The specification does not define *le 6 nazioni*. This course reads it as the six founding states of European integration (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands, in the European Coal and Steel Community of 1951 and the Economic Community of 1957). It also teaches the 1946 referendum, the Constitution and post-war reconstruction, which examiners have used. You will see the reasoning in [Theme 4: the Republic, reconstruction and the six founding nations of Europe](#ita.t4.republic).
@@ -297,7 +297,7 @@ A* is the top grade, decided by your total across the three papers. This course 
 | Task | Top-band words (Pearson's mark grids) | What it means in practice |
 |---|---|---|
 | Essay, critical response (AO4, 20 marks) | relevant throughout; convincing interpretations consistently justified with appropriately selected evidence; detailed, logical arguments and conclusions that consistently link | Answer the question asked; give a reading of the text and prove it with a short quotation or a scene; end each paragraph by linking back to the question. |
-| Essay, range (AO3, 20 marks) | consistent variation of structures including complex language; consistently varied vocabulary; consistent use of literary or cinematic terminology | Use the subjunctive, passive, relative pronouns and linked clauses, and the words *il narratore*, *il punto di vista*, *la carrellata*. |
+| Essay, range (AO3, 20 marks) | consistent variation of structures including complex language; consistently varied vocabulary; consistent use of literary or cinematic terminology | Use the subjunctive, passive, relative pronouns and linked clauses, and the words *il narratore* (the narrator), *il punto di vista* (the point of view), *la carrellata* (the tracking shot). |
 | Essay, accuracy (AO3, 10 marks) | accurate language throughout, consistently coherent; any errors do not hinder clarity | Check endings, tenses and agreement in the last five minutes. |
 | Speaking Task 1 and 2 (AO4) | relevant, perceptive ideas consistently supported by pertinent information, examples, references; consistently developed and justified arguments with convincing conclusions | Quote facts with their source, link ideas to each other, and conclude. |
 | Speaking (AO3) | consistent variation of structures including different complex structures and idiomatic language; accurate throughout; pronunciation and intonation accurate and authentic sounding | Sound Italian: stress, double consonants, intonation. |

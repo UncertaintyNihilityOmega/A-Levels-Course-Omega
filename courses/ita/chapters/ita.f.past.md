@@ -6,7 +6,7 @@
 @summary The two main past tenses of spoken and written Italian: the passato prossimo (essere or avere + past participle, with its irregular participles and agreement) and the imperfetto (forms and uses), and how to choose between them. You practise with a narrated family memory, translations both ways and the tense-choice questions the exam asks.
 
 :::why
-Almost every topic in the course looks backwards at some point: the changes in the Italian family since 1970, a childhood memory in a speaking answer, the history of Theme 4, the plot of a set work. To do that you need two past tenses and a feeling for which one to use. The examiners notice: in the 2025 translation into English, "would be born" was rejected for *sarebbe nato* in a legend, and "chose" was rejected for *decise*. Wrong tense formation is also listed in the AO3 grids among the errors that **hinder** meaning. This chapter gives you both tenses from zero and a simple test for choosing.
+Almost every topic in the course looks backwards at some point: the changes in the Italian family since 1970, a childhood memory in a speaking answer, the history of Theme 4, the plot of a set work. To do that you need two past tenses and a feeling for which one to use. The examiners notice: in the 2025 translation into English, "would be born" was rejected for *sarebbe nato* in a legend (a conditional form, taught in a later chapter), and "chose" was rejected for *decise* (a past historic, also taught later). Wrong tense formation is also listed in the AO3 grids among the errors that **hinder** meaning. This chapter gives you both tenses from zero and a simple test for choosing.
 :::
 
 **Before you start**: you need the present of *essere* and *avere*, reflexive verbs and the agreement rules from [The present tense, reflexive verbs and essere / avere](#ita.f.present) and [Nouns, articles and adjectives: gender and agreement](#ita.f.nouns). The next chapter, [Questions, negatives, numbers, dates and time](#ita.f.basics), adds the question words and dates you need to tell a story.
@@ -25,7 +25,7 @@ A: *stanche.* Feminine plural. The same agreement idea will return in the partic
 The grammar list of the specification (Appendix 3) names two tenses for this level of the course: the **perfect** "with past participle agreement" (the *passato prossimo*) and the **imperfect** (the *imperfetto*). Later chapters add the pluperfect, the future and the past historic.
 
 :::exam Where the past tenses are marked
-- **Paper 1 Section C** (translation into English, 20 marks): tense matters. In June 2025, "would be born" was rejected for *sarebbe nato* in a legend, "chose" was rejected for *decise*, and a past tense was rejected where the present "derives / is derived" was required. Translating a tense wrongly loses the section.
+- **Paper 1 Section C** (translation into English, 20 marks): tense matters. In June 2025, "would be born" was rejected for *sarebbe nato* in a legend (a conditional, taught later), "chose" was rejected for *decise* (a past historic, taught later), and a past tense was rejected where the present "derives / is derived" was required. Translating a tense wrongly loses the section.
 - **Paper 2 Section A** (translation into Italian): verb endings must be correct. Writing *a* for *ha* lost a section in 2025, because it is a grammatical error, not just a spelling slip.
 - **Paper 2 essays and Paper 3**: the AO3 grids list **wrong tense formation** among the errors that hinder clarity. Using the right tense with a small mistake is much cheaper than using the wrong tense.
 - **Paper 1 Sections A and B**: you are not marked for your Italian, but the answer to *Che cosa è successo?* (What happened?) is in the past tense, and you must recognise it.
@@ -108,6 +108,7 @@ Many common verbs, especially in *-ere*, have an **irregular participle**. Learn
 3. **Staying and being**: *essere, stare, rimanere, restare*.
 4. ***Piacere*** and its relatives (*mi è piaciuto il film*, I liked the film).
 5. **All reflexive and reciprocal verbs**: *mi sono alzato, ci siamo incontrati*.
+6. **Things that happen to something, with no one doing them**: *mancare* (to be lacking, to fail) and *suonare* (to ring, said of a phone or bell): *è mancata la luce* (the light went out), *è suonato il telefono* (the phone rang). With a person as subject and an object, *suonare* takes *avere*: *ho suonato la chitarra*.
 :::
 
 A few verbs take *essere* when there is no direct object and *avere* when there is one: *Sono salito sul treno* (I got on the train), but *Ho salito le scale* (I climbed the stairs); *Sono finito* is rare, but *Il film è finito* (the film has ended) and *Ho finito i compiti* (I finished the homework). The safe approach is to learn the list above and to treat everything else as *avere*.

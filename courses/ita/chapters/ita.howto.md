@@ -73,22 +73,22 @@ You forget most of what you study within days unless you meet it again. Two find
 | **Gender in the article** | *il tasso*, *la nascita*, *l'affitto* | *tasso*, *nascita* |
 | **Gap the key word** (a cloze card) | *Penso che il matrimonio ___ (essere) importante.* → *sia* | *essere: sia, sei, è…* as a block |
 | **Two directions for key words** | Italian to English **and** English to Italian for the 200 words you need to *produce* | Only Italian to English, so you can read but not write |
-| **Use the course's own phrases** | The *:::def* terms and the sentences in the *:::key* boxes | Long lists copied from a website |
+| **Use the course's own phrases** | The terms in the Definition boxes and the sentences in the Key boxes of the course chapters | Long lists copied from a website |
 
 Review every day, even when you are tired: ten minutes keeps the schedule short, and skipping a week produces a mountain. A sensible limit is **10 to 15 new cards a day**. If your reviews take more than 25 minutes, add fewer new cards for a while. Never add a card you are not going to see again.
 
 :::eg Turn a mistake into a card
 **The mistake**, found in a student's marked paragraph: *Penso che il matrimonio è ancora importante.*
 
-**Step 1: name the rule.** After *penso che* (an opinion) Italian uses the subjunctive, so the verb should be *sia*, not *è*.
+**Step 1: name the rule.** After *penso che* (I think that, an opinion) Italian uses the subjunctive, so the verb should be *sia*, not *è*. (The subjunctive is a special verb form, taught in [The subjunctive (1): present and past](#ita.g.subj1); for now just learn that *penso che* is followed by *sia*, "is".)
 
 **Step 2: make a gap card from the corrected sentence.**
 *Front:* *Penso che il matrimonio ___ ancora importante.* (essere)
 *Back:* *sia* · subjunctive after *penso che* (opinion).
 
 **Step 3: make a second card that makes the contrast.**
-*Front:* *Secondo me* + indicative, or *penso che* + ___?
-*Back:* *penso che* + subjunctive; *secondo me* and *sono sicuro che* + indicative.
+*Front:* *Secondo me* (in my view) + the ordinary verb form, or *penso che* + the special subjunctive form?
+*Back:* *penso che* + subjunctive (*sia*); *secondo me* and *sono sicuro che* (I am sure that) + the ordinary form (*è*).
 
 **Step 4: write the error in your log** (see Habit 4), so that after a month you can see how often this one comes back.
 
@@ -113,7 +113,7 @@ Speaking Italian does not come from knowing about it. It comes from moving your 
 
 The speaking test has a fixed shape, so you can rehearse its timings alone. **Task 1** (the theme discussion) lasts 6 to 7 minutes and **Task 2** (the research project) 10 to 11 minutes. With the 5 minutes of preparation, the whole test is 21 to 23 minutes. Practise at these lengths:
 
-1. Pick a stimulus card from [Speaking: the theme discussion (Task 1)](#ita.sp.card) or a Theme chapter. Give yourself 5 minutes with one side of A4 for notes.
+1. Pick a stimulus card (the card with two statements, A and B, that you are given in Task 1) from [Speaking: the theme discussion (Task 1)](#ita.sp.card) or a Theme chapter. You do not need the cards in your first year; they are explained in that chapter, so until then just talk about a theme. Give yourself 5 minutes with one side of A4 for notes.
 2. Record yourself speaking for 6 minutes. Answer the questions in order and then broaden the topic, as the examiner would.
 3. Listen back with the grid next to you. Mark three things: did I give a fact, a reason and a conclusion (AO4)? did I use any complex structure (AO3)? did I ask a question or check understanding (AO1)?
 4. Pick one thing to improve and record the answer again. The second recording is the one that teaches you most.
@@ -138,9 +138,9 @@ Writing is where accuracy is trained, because you have time to think about each 
 | Date | My sentence | Correct | Type | Rule |
 |---|---|---|---|---|
 | 4 Oct | *Molti giovani coppie* | *Molte giovani coppie* | agreement | adjective agrees with feminine plural *coppie* |
-| 4 Oct | *Penso che è importante* | *Penso che sia importante* | mood | opinion verb + subjunctive |
+| 4 Oct | *Penso che è importante* | *Penso che sia importante* | verb form | after *penso che* use the subjunctive form *sia* |
 | 11 Oct | *Sono andato a il cinema* | *Sono andato al cinema* | preposition | *a* + *il* = *al* |
-| 11 Oct | *Ieri ho andato a Roma* | *Ieri sono andato a Roma* | tense | *andare* takes *essere* in the passato prossimo |
+| 11 Oct | *Ieri ho andato a Roma* | *Ieri sono andato a Roma* | tense | past tense (*ho andato* is wrong): *andare* takes *essere* |
 | 18 Oct | *la citta* | *la città* | accent | final stressed vowel takes a written accent |
 
 Every month, count the types. You will probably find that two or three categories account for most of your errors (agreement, tense choice and prepositions are common ones). Whatever your own are, they decide your next weeks' grammar practice.
@@ -172,7 +172,7 @@ You do not need to give up your weekends. **Seven hours a week**, spread over se
 | | Plan next week; look at your progress | 10 |
 
 :::eg A week in Theme 1 (the family)
-You are in the fortnight on [Theme 1: the changing Italian family](#ita.t1.family). In the first week, on Tuesday, you listen to the chapter's interview three times: gist, sentence by sentence, then with the transcript, and you shadow the last four sentences. On Wednesday you do the vocabulary tables and put twelve phrases into Anki (*il tasso di natalità*, *la famiglia allargata*, *ci si sposa*…). On Thursday you translate the family passage into Italian from memory of the structures, correct it against the grid, and log three errors. On Saturday you do the timed reading section. On Sunday you record the answer to compulsory question A1 in six minutes and listen to it.
+You are in the fortnight on [Theme 1: the changing Italian family](#ita.t1.family). In the first week, on Tuesday, you listen to the chapter's interview three times: gist, sentence by sentence, then with the transcript, and you shadow the last four sentences. On Wednesday you do the vocabulary tables and put twelve phrases into Anki (*il tasso di natalità*, *la famiglia allargata*, *ci si sposa*…). On Thursday you translate the family passage into Italian from memory of the structures, correct it against the grid, and log three errors. On Saturday you do the timed reading section. On Sunday you record your answer to the first speaking question of the chapter (question A1, one of the compulsory questions explained in [Speaking: the theme discussion (Task 1)](#ita.sp.card); you do not need them in the first year) in six minutes and listen to it.
 
 Notice that no single day is long, and that every day touches Italian. At the end of the week you have used all four habits.
 :::

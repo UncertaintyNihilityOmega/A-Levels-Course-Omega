@@ -344,7 +344,7 @@ Days and months are written with a **small letter** in Italian: *lunedì*, *mart
 :::key Dates
 - Order: **day, month, year**. Use cardinal numbers with the article **il**: *il 2 giugno 1946*, *il 25 aprile*, *il 17 marzo 1861*.
 - The only ordinal is the first: **il primo** maggio (1 May), never *il uno*.
-- Question and answer: *Che giorno è oggi? Oggi è lunedì 9 dicembre.* / *Quanti ne abbiamo oggi? Ne abbiamo nove.*
+- Question and answer: *Che giorno è oggi? Oggi è lunedì 9 dicembre.* / *Quanti ne abbiamo oggi? Ne abbiamo nove.* (How many of them do we have today? We have nine. *Ne* means "of them", here of the days of the month; learn the phrase as it stands.)
 - "On" a date is just *il*: *Sono nato il 12 aprile.* With a year: **nel** 1946, but with a full date *il 2 giugno 1946*.
 - "From … to …": *dal 2 al 5 giugno*, *dal lunedì al venerdì*, *dal 1970 al 1975*, *dalle nove alle cinque*.
 - A year on its own takes *nel*: *nel 2024*, *nel duemilaventiquattro*.
@@ -475,7 +475,7 @@ Model answer: *Nel 2008* (1). A short phrase is enough: answers may be single wo
 
 ## Listening practice (Paper 1, Section A)
 
-Numbers are heard once and gone, so the best listening habit is to note each figure as digits at once. Try the bulletin below with the transcript hidden: it is written with the numbers spelled out, exactly as you would hear them. Listen for gist first, then write the figures.
+Numbers are heard once and gone, so the best listening habit is to note each figure as digits at once. Try the bulletin below with the transcript hidden: it is written with the numbers spelled out, exactly as you would hear them. Listen for gist first, then write the figures. One help: the last sentence uses the future tense, which is taught in a later chapter (*ci saranno* = there will be); and the last question's *farà* is the future of *fare* ("will make", here "will be": *Che tempo farà?* = What will the weather be like?).
 
 :::html
 <div class="widget" data-w="ita-listen" data-title="Notiziario: matrimoni e meteo" data-hide="1" data-rate="0.85" data-text="Radio Italia, le notizie delle sette. | Secondo l'ISTAT, nel duemilaventiquattro in Italia ci sono stati centosettantatremiladuecentosettantadue matrimoni, il cinque virgola nove per cento in meno rispetto al duemilaventitré. | Più di sei matrimoni su dieci, il sessantuno virgola tre per cento, sono stati celebrati con rito civile. | In media gli uomini si sposano a trentaquattro virgola otto anni e le donne a trentadue virgola otto. | Le coppie che vivono insieme senza essere sposate sono più di un milione e settecentomila. | Le unioni civili tra persone dello stesso sesso sono state duemilanovecentotrentasei. | E ora il meteo: domani a Milano ci saranno sei gradi alle otto di mattina e dodici gradi alle tre del pomeriggio."></div>
@@ -537,6 +537,7 @@ The sections that catch most candidates:
 - **Sections 9 and 10**: *né … né* is "neither … nor", and English then takes a positive verb: "He has neither…", not "does not have neither".
 - **Section 16**: *fa* after a time means "ago", and the English verb that follows needs the simple past (Section 17: "received").
 - **Section 18**: *colloquio* is a job interview, not a "colloquium".
+- **Section 19**: *avrà* is the future of *avere* ("will have"; the future tense is taught later), so "if he will be lucky / have luck" is right, and the present "has" is wrong.
 :::
 
 ## Translation into Italian (Paper 2, Section A)

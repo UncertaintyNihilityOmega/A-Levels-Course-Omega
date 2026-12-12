@@ -276,7 +276,7 @@ Step 3: put them together: *Ogni mattina mia sorella si sveglia alle sei, si alz
 A sentence with four reflexive verbs in a row repeats *si* each time, as English repeats "she". *Vestirsi* is an *-ire* verb **without** *-isc-*: *si veste*, not *si vestisce*.
 :::
 
-Drill the reflexives (the widget fills in the pronoun for you to type):
+Drill the reflexives. The widget does not supply the pronoun: its prompt gives the person, the verb and the tense (for example *io · alzarsi · presente*), and you type the whole form, pronoun included (*mi alzo*):
 
 :::html
 <div class="widget" data-w="ita-verbs" data-tense="presente" data-verbs="reflexive" data-count="10" data-title="Drill: reflexive verbs in the present"></div>
@@ -384,7 +384,7 @@ Read this short original text, written in the style of Paper 1 Section B.
 >
 > Ogni domenica Marta e suo fratello Luca vanno a pranzo dai nonni. La nonna cucina fin dal mattino: prepara la pasta fatta in casa e un dolce. Il nonno, che ha ottant'anni, non esce molto, ma legge il giornale e racconta storie di quando lavorava in fabbrica. Luca non può restare a lungo perché la sera gioca a calcio, mentre Marta si ferma volentieri fino alle sei. «Da quando i miei nonni vivono soli, ci teniamo molto a stare con loro», dice. «Loro ci aspettano tutta la settimana.»
 
-Help with the harder parts: *fin dal mattino* (from the morning on); *la pasta fatta in casa* (home-made pasta); *racconta storie di quando lavorava in fabbrica* (he tells stories of the time he worked in a factory; *lavorava* is the imperfetto, taught in the next chapter); *ci teniamo molto a stare con loro* (we care a lot about being with them); *ci aspettano* (they wait for us).
+Help with the harder parts: *fin dal mattino* (from the morning on); *la pasta fatta in casa* (home-made pasta); *racconta storie di quando lavorava in fabbrica* (he tells stories of the time he worked in a factory; *lavorava* is the imperfetto, taught in the next chapter); *ci teniamo molto a stare con loro* (we care a lot about being with them); *ci aspettano* (they wait for us); *ci* = us, *-la* in *andare a trovarla* and *disturbarla* = her (little pronoun words that join the end of an infinitive; taught in the pronouns chapter later).
 
 :::eg Rispondi alle domande in italiano
 (a) Dove vanno a pranzo Marta e Luca la domenica? (1)
@@ -447,7 +447,7 @@ The key points: sections 2 and 5 test the reflexive pronoun and the verb person;
 | 11 Vogliamo andare a trovarla, | We want to go and see her, | We want to find her |
 | 12 ma nostra madre dice che non dobbiamo disturbarla. | but our mother says (that) we must not disturb / bother her. | but our mother says we do not have to |
 
-Three sections carry the grammar: the *da* + present gives "has been studying … for three years" (sections 2 and 4); *sta preparando* is the continuous of something in progress today (section 7); and *non dobbiamo* with *dovere* means "we must not", not "we do not have to" (section 12). *Andare a trovare* means to visit a person; *trovare* alone is "to find".
+In sections 11 and 12, *-la* (in *trovarla*, *disturbarla*) means "her": a small pronoun that joins the end of the infinitive (the pronouns chapter comes later; for now read *-la* as "her"). Three sections carry the grammar: the *da* + present gives "has been studying … for three years" (sections 2 and 4); *sta preparando* is the continuous of something in progress today (section 7); and *non dobbiamo* with *dovere* means "we must not", not "we do not have to" (section 12). *Andare a trovare* means to visit a person; *trovare* alone is "to find".
 :::
 
 :::eg Spot the error: a student's translation of "My parents get up at seven, but I get up later."
@@ -511,8 +511,8 @@ A: (i) *Io mangio* (1) (ii) *Noi siamo di Roma* (1) (iii) *Lei si chiama* (1) (i
 :::try Stretch for A*
 Q: [10 marks] ★★★ Translate into Italian: "Excuse me, how long have you been living in Italy? — I have been living here for five years. My parents are moving to Naples next year, so I am looking for a flat. Can you help me?"
 H: "How long have you been living" is *da quanto tempo* + the present. To the examiner or a stranger use *Lei*: *vive*, *può*.
-H: "Are moving" takes a reflexive *-isc-* verb: *trasferirsi*. "I am looking for" can be the simple present or *sto cercando*.
-A: Ten sections, 1 mark each: *Scusi,* (1) | *da quanto tempo vive* (1) | *in Italia?* (1) | *Vivo qui* (1) | *da cinque anni.* (1) | *I miei genitori si trasferiscono* (1) | *a Napoli l'anno prossimo,* (1) | *quindi cerco / sto cercando* (1) | *un appartamento.* (1) | *Può aiutarmi?* / *Mi può aiutare?* (1). The present with *da* gives "have been living"; *si trasferiscono* keeps *-isc-* in the *loro* form; the pronoun *mi* either joins the infinitive (*aiutarmi*, with the *-e* dropped) or stands before the modal.
+H: "Are moving" takes a reflexive *-isc-* verb: *trasferirsi*. "I am looking for" can be the simple present or *sto cercando*. "Help me" needs the pronoun *mi* (me), which you can add to the end of *aiutare* (*aiutarmi*) or put before *può* (*mi può aiutare*); pronouns are taught in a later chapter.
+A: Ten sections, 1 mark each: *Scusi,* (1) | *da quanto tempo vive* (1) | *in Italia?* (1) | *Vivo qui* (1) | *da cinque anni.* (1) | *I miei genitori si trasferiscono* (1) | *a Napoli l'anno prossimo,* (1) | *quindi cerco / sto cercando* (1) | *un appartamento.* (1) | *Può aiutarmi?* / *Mi può aiutare?* (1) (*-mi* / *mi* = me, a pronoun taught in the pronouns chapter later). The present with *da* gives "have been living"; *si trasferiscono* keeps *-isc-* in the *loro* form; the pronoun *mi* either joins the infinitive (*aiutarmi*, with the *-e* dropped) or stands before the modal.
 Q: [6 marks] ★★★ A pupil's paragraph has three verb errors. Find each one, correct it (1) and state the rule (1). *Mia nonna abita con noi da due anni. Ogni mattina lei si alzo presto, prepara la colazione e poi chiamo i nipoti. Io e mio fratello ci alziamo tardi perché non vuoliamo andare a scuola.*
 H: Check the subject of every verb: who does the action?
 A: First error: *si alzo* → *si alza* (1); the subject is *lei*, so the ending is *-a* (1). Second error: *chiamo* → *chiama* (1); the subject is still *lei*, third person singular, so *-a*, not the *io* form (1). Third error: *vuoliamo* → *vogliamo* (1); *volere* is irregular in the present, and the *noi* form is *vogliamo* (1).

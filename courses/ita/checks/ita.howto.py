@@ -67,7 +67,8 @@ has("sempre piu", "*always more couples* for *sempre più coppie*")
 # the family-week example: twelve phrases, three plays, four sentences
 has("twelve phrases", "put twelve phrases into Anki")
 has("three listens", "listen to the chapter's interview three times: gist, sentence by sentence, then with the transcript")
-has("six minutes", "record the answer to compulsory question A1 in six minutes")
+has("six minutes", "compulsory questions explained in")
+has("six minutes", "in six minutes and listen to it")
 ok("task 1 is 6-7 minutes so a 6-minute recording is within it", 6 <= 6 <= 7)
 # listening widget: sentences, no quotes or pipes in them
 w = re.search(r'data-w="ita-listen" data-title="([^"]*)" data-text="([^"]*)"', T)
