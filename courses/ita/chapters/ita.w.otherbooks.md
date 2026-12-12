@@ -163,7 +163,7 @@ Do not tell the story from start to end: the exam rewards the *effect* of the st
 
 ### The author and the book
 
-**Natalia Ginzburg** was born Natalia Levi in Palermo on 14 July 1916 and died in Rome on 7 October 1991. Her family moved to Turin in 1919, when her father, the histologist Giuseppe Levi, took a post at the university. In 1938 she married the anti-Fascist Leone Ginzburg, who was sent into internal exile in Pizzoli, in Abruzzo, from 1941 to 1943, and died in 1944 after torture in prison. She worked for Einaudi, and in 1983 she was elected to the Chamber of Deputies as an independent.
+**Natalia Ginzburg** was born Natalia Levi in Palermo on 14 July 1916 and died in Rome on 8 October 1991 (Italian Wikipedia; some references give the 7th, the night of her death). Her family moved to Turin in 1919, when her father, the histologist Giuseppe Levi, took a post at the university. In 1938 she married the anti-Fascist Leone Ginzburg, who was sent into internal exile in Pizzoli, in Abruzzo, from 1940 to 1943 (she and the children went with him), and died in 1944 after torture in prison. She worked for Einaudi, and in 1983 she was elected to the Chamber of Deputies as an independent.
 
 *Lessico famigliare* ("family lexicon") was published by Einaudi in 1963 and won the Premio Strega, Italy's best-known literary prize, in the same year. It is usually called an autobiographical novel or a family chronicle, and Ginzburg herself says it is not an autobiography but a book about the people of her life. It covers roughly the 1920s to the early 1950s. English titles are *Family Sayings* (1967) and *Family Lexicon* (2017).
 

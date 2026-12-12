@@ -94,7 +94,7 @@ The table gives the story of the film in twelve sequences, in order. The sequenc
 |---|---|---|
 | 1. The car | Peppino, as a boy, sings a Domenico Modugno song in a car on the way to a family gathering. The family is well regarded in Cinisi. | the child's view of the Mafia as normal; the opening tone |
 | 2. The bomb | His uncle Cesare Manzella, a Mafia boss, is killed by a car bomb. For Peppino, the childhood world ends. | violence; the end of innocence; the Mafia within the family |
-| 3. The painter | After the funeral Peppino asks the painter Stefano Venuti, a communist, to paint his uncle; Stefano refuses. Later he takes Peppino under his wing. | the second family; politics; the generational break |
+| 3. The painter | After his uncle's death the boy Peppino meets the painter Stefano Venuti, a communist (check the film for what they say at their first meeting). Later Stefano takes Peppino under his wing. | the second family; politics; the generational break |
 | 4. The airport | Peppino and his comrades protest against the seizure of farmland for an airport. They are arrested and his father pays to get him out. | the Mafia and public works; the father's power; first rebellion |
 | 5. The article | Peppino writes an article whose title says that the Mafia is a mountain of excrement (*una montagna di merda*). Stefano thinks it too dangerous; they split. | courage; the break with the old teacher; the first open denunciation |
 | 6. The break with the father | The article leads to a bitter quarrel with Luigi. Peppino leaves home (the summaries say he is thrown out); his mother Felicia brings him books and food in secret. | family against family; the mother's role; tradition and modernity |
