@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · REVIEW P13, P14, P15, P16 · 0 FIX items; 8 chapters reviewed, earlier FIX items hold (Section A one recording per part, SVIMEZ, 2025 report errors, transmark forms); fixed by Specialist: Badoglio broadcast time, end-of-war days, speaking hypothesis (liberation); partial article quotations, subjunctive label (republic); La vita è bella context (Abbiamo vinto, Dora not deported) and Michele plot claims (essay, study); Sei personaggi has no acts; Italian slips in toitalian/toenglish/reading; ita-grid phone readout; COURSE.md rule on plot details
+Last: 2026-12-12 · WRITE P18 · ita.w.civetta (9,369 words) and ita.w.otherbooks (8,643); checks and phone pass; no new widget (ita-grid twice in civetta); character-map SVG; notes for the reviewer in packages/P18.md: novels not read, plot from Pearson 2025 documents plus summaries so many details say check your copy (names spelling, order of events, epigraph Henry VI vs Macbeth, 17 chapters, ending of Senza sangue, acts of Sei personaggi); model essay marks (41/50) are the Writer's reading
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -22,7 +22,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P15: reviewed 2026-12-12
 - P16: reviewed 2026-12-12
 - P17: written 2026-12-11
-- P18: writing 2026-12-12
+- P18: written 2026-12-12
 - P19: writing 2026-12-12
 - P20: open
 - P21: open
