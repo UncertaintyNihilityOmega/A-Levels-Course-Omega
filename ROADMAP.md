@@ -3,15 +3,11 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): LEAD done Dec 8 (57 chapters in 22 packages, gold
-  chapter ita.t1.family). All 57 chapters written and reviewed (guides and mocks checked against the June 2025
-  papers). READER batch 1 (ita.overview to ita.f.words) read and fixed (21 items closed); READER batch 2
-  (ita.g.prepositions to ita.g.imperative) read, 34 items open, plus 1 review item (ita.s.essay: cross the question
-  box).
-  Next: FIX of those 35 items (worst: ita.g.subj1 and ita.g.imperative cite the later ita.t1.family; ita.g.future's
-  irregular-stem paragraph contradicts its table), with READER batch 3 from ita.g.passive alongside; then the
-  remaining READER batches (8 chapters each, mocks skipped), REVIEW FINAL, assembly.
-  Waiting for the reset at 19:20 UTC Dec 12 (5-hour window 78%).
+- Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): all 57 chapters written and reviewed. READER batches 1–5
+  (ita.overview to ita.s.toitalian) read and fixed; batch 6 (ita.s.essay to ita.w.centopassi) being read.
+  Next: FIX of the open REVIEW.md items (batch 6, and 4 small ones from the Organizer's check); READER batch 7
+  (ita.w.otherfilms, ita.sp.card, ita.sp.irp, ita.x.paper1, ita.x.paper2, ita.x.paper3, ita.x.mixed; the two mocks are
+  skipped); its FIX; REVIEW FINAL; assembly.
 - After Italian: queue item 20, Latin (`lat`), set up on Dec 11 and not started.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
