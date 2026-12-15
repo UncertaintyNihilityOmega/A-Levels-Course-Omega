@@ -45,7 +45,7 @@ ok("Pact of Steel to the Polish invasion: May 1939 to Sept 1939", date(1939, 5, 
 ok("Turin: 338,000 is 48.45% so population is about 697,600", round(338000 / 0.4845, -2) == 697600)
 ok("Turin: nearly half displaced", 0.48 < 0.4845 < 0.5)
 ok("Turin: 465,000 more than 338,000", 465000 > 338000)
-ok("SS roundup: 379 men; gathered 1,259; about 1,250 gathered", abs(1259 - 1250) < 10)
+ok("SS roundup: 379 men; 1,259 arrested (CDEC; Museo della Shoah: over 1,250)", 1259 > 1250)
 ok("15 men and 1 woman = 16", 15 + 1 == 16)
 ok("1,259 minus a little over 200 released is about 1,000 deported", 1000 <= 1259 - 220 <= 1060)
 ok("Greece: 28 divisions against 14 = double", 28 == 2 * 14)
@@ -59,10 +59,10 @@ for s in ["**10 June 1940**", "**28 October 1940**", "**9 September 1940**", "**
     has("date", s)
 for s in ["Italy reinforced the front to 28 divisions against 14".replace("Italy reinforced", "Italy reinforced"), "roughly 130,000 prisoners",
           "over 275,000 prisoners", "235,000 men in twelve divisions", "87,795 men were killed or missing and 34,474 wounded or frostbitten",
-          "about 102,064, including 13,755 dead", "more than 521 American bombers", "About 3,000 civilians were killed and at least 10,000 wounded",
+          "about 102,064, including 13,755 dead", "more than 500 American bombers", "About 3,000 civilians were killed and at least 10,000 wounded",
           "338,000 people (48.45% of the population)", "465,000 a month later", "950 calories", "half a litre of oil and 300 g of butter",
           "over 100,000 workers", "850 arrests", "119,000 strikers", "72,000 of them in Turin", "379 men in all under Captain Theo Dannecker",
-          "About 1,250 people", "Fifteen men and one woman", "192 hours", "«pane, pace e libertà»", "seven workers were arrested in Bologna on 23 January 1943"]:
+          "1,259 people were arrested", "Fifteen men and one woman", "192 hours", "«pane, pace e libertà»", "seven workers were arrested in Bologna on 23 January 1943"]:
     has("figure", s.replace("Italy reinforced the front to 28 divisions against 14", "28 divisions against 14"))
 ok("speech quote", "«Un'ora, segnata dal destino, batte nel cielo della nostra patria.»" in T)
 

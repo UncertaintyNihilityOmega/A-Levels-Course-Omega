@@ -86,7 +86,7 @@ has("squads 207", "207 political killings")
 
 # the one-line quotations are exactly the Wikisource wording
 has("speech quote", "«Io dichiaro qui al cospetto di questa assemblea ed al cospetto di tutto il popolo italiano che assumo, io solo, la responsabilità politica, morale, storica di tutto quanto è avvenuto.»")
-ok("Aventine about 120 deputies, 27 June", "about 120 opposition deputies" in T and "27 June 1924" in T)
+ok("Aventine about 120 deputies, 26-27 June", "about 120 opposition deputies" in T and "26–27 June 1924" in T)
 
 # --- grammar: passato remoto ---
 def remoto_regular(inf):

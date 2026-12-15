@@ -51,7 +51,7 @@ A word that looks the same in English and Italian and means something different,
 
 ## How the marking works
 
-Here is a short sentence cut into four sections the way the examiners cut it. The grids in this chapter are my own, built the way Pearson builds its grids: Pearson's real decisions are in its published mark schemes, which you should study as soon as you can (see the links at the end).
+Here is a short sentence cut into four sections the way the examiners cut it. The grids in this chapter are built the way Pearson builds its grids: Pearson's real decisions are in its published mark schemes, which you should study as soon as you can (see the links at the end).
 
 *"The new law, which Parliament discussed last week, has not yet been approved."*
 
@@ -72,7 +72,7 @@ Here is a short sentence cut into four sections the way the examiners cut it. Th
 | Another correct order of words | A wrong preposition or article (*in Roma*, *la problema* for *il problema*) |
 | A slip in a double consonant that keeps the same word (*piza* for *pizza*) | Spelling that makes another word or an ambiguous one (*sete* for *sette*) |
 
-The row *e* for *è* is not a guess any more. The 2025 examiners' report says that *e* is rejected as the translation of "is", because the accent is part of the verb form, while *piu* and *republica* are tolerated as non-grammatical slips; it also counted *ha* written without the *h* as wrong. For *ne* for *né* and *si* for *sì* I have no report to quote: my expectation is that they are treated the same way as *e* for *è*, because each pair is two different words. It is not worth finding out the hard way: write the accent on *è* every time.
+The row *e* for *è* is not a guess any more. The 2025 examiners' report says that *e* is rejected as the translation of "is", because the accent is part of the verb form, while *piu* and *republica* are tolerated as non-grammatical slips; it also counted *ha* written without the *h* as wrong. The report does not mention *ne* / *né* or *si* / *sì*; treat them like *e* / *è*, because each pair is two different words. It is not worth finding out the hard way: write the accent on *è* every time.
 
 The same report lists other errors that cost marks in 2025. In each line the wrong form comes first, in italics, and the right form after it:
 
@@ -357,7 +357,7 @@ With *sia … sia*, the verb is usually plural when the subjects are plural or t
 | more and more | *sempre più* |
 | less and less | *sempre meno* |
 
-When the negative word comes after the verb, *non* comes before it: *Non lavora più* (she no longer works), *Non ho mai visto* (I have never seen). When it comes before the verb, *non* disappears: *Nessuno lo sa*, *Né io né lui lo sappiamo*, *Mai l'ho visto*. Omitting the *non* in the first pattern is an error.
+When the negative word comes after the verb, *non* comes before it: *Non lavora più* (she no longer works), *Non ho mai visto* (I have never seen). When it comes before the verb, *non* disappears: *Nessuno lo sa*, *Né io né lui lo sappiamo*, *Nulla è cambiato*. Omitting the *non* in the first pattern is an error.
 
 ### English words with several Italian equivalents
 
@@ -405,7 +405,7 @@ Do steps 1 to 3 of the method first. The verbs are: *held* (a state in 2025: imp
 | 10 and Italy | e l'Italia | e Italia |
 | 11 has not yet reached that level. | non ha ancora raggiunto quel livello / quella soglia / quel traguardo | non ha raggiunto quel livello (no *ancora*); non è ancora raggiunto |
 | 12 However, fewer young people | Tuttavia meno giovani / Però meno giovani / Comunque meno giovani | Tuttavia meno giovane; Anche se meno giovani |
-| 13 leave school early than before: | abbandonano la scuola rispetto a prima / rispetto al passato / lasciano gli studi presto rispetto al passato | abbandonano la scuola che prima; lasciano scuola |
+| 13 leave school early than before: | abbandonano la scuola prima del tempo rispetto al passato / lasciano gli studi presto rispetto al passato | abbandonano la scuola che prima; lasciano scuola; abbandonano la scuola rispetto a prima (drops *early*) |
 | 14 the figure has fallen | il dato è sceso / la percentuale è scesa / il valore è calato | la percentuale è sceso; il dato ha sceso |
 | 15 from 15.0 per cent in 2014 | dal 15 per cento del 2014 / dal 15,0% nel 2014 | da il 15 per cento; dal 15 per cento a 2014 |
 | 16 to 8.2 per cent, | all'8,2 per cento / all'8,2% / fino all'8,2% | al 8,2 per cento; a 8,2 per cento |

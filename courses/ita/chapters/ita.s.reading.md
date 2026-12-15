@@ -484,7 +484,7 @@ A: Ha aperto un negozio online / spedisce in tutta Italia (1). Reject *spedisco*
 
 > **Una valigia di sola andata**
 >
-> Quando sono partita per Monaco di Baviera avevo ventiquattro anni e un biglietto di sola andata. A Padova, dopo la laurea in ingegneria, mi avevano offerto soltanto uno stage non pagato. A Monaco, invece, nel giro di un mese ho trovato un contratto regolare e uno stipendio che mi permetteva di vivere da sola. Non è stato tutto facile: i primi mesi ho pianto spesso, perché non capivo i colleghi e mi mancavano i pranzi della domenica. Poi ho imparato il tedesco, ho conosciuto altri italiani e ho cominciato a sentirmi a casa. Oggi, dopo cinque anni, sono responsabile di un piccolo gruppo di lavoro. I miei genitori vengono a trovarmi due volte l'anno. Tornare in Italia? Ci penso, ma solo se trovassi un lavoro simile e un affitto ragionevole.
+> Mi chiamo Chiara. Quando sono partita per Monaco di Baviera avevo ventiquattro anni e un biglietto di sola andata. A Padova, dopo la laurea in ingegneria, mi avevano offerto soltanto uno stage non pagato. A Monaco, invece, nel giro di un mese ho trovato un contratto regolare e uno stipendio che mi permetteva di vivere da sola. Non è stato tutto facile: i primi mesi ho pianto spesso, perché non capivo i colleghi e mi mancavano i pranzi della domenica. Poi ho imparato il tedesco, ho conosciuto altri italiani e ho cominciato a sentirmi a casa. Oggi, dopo cinque anni, sono responsabile di un piccolo gruppo di lavoro. I miei genitori vengono a trovarmi due volte l'anno. Tornare in Italia? Ci penso, ma solo se trovassi un lavoro simile e un affitto ragionevole.
 
 :::try Question 8: rispondi alle domande in italiano
 Q: [1 mark] (a) Perché Chiara è partita da Padova?

@@ -547,7 +547,7 @@ Q: Which two words in *Costa venti euro, anzi, venticinque* are numbers, and whi
 A: *venti* (20) and *venticinque* (25); the price is 25 euros. *Anzi* introduces a correction.
 Q: A speaker says *Non è il prezzo, è il tempo.* What is the problem?
 A: Time. The price is mentioned only to be rejected: *Non è il prezzo*.
-Q: Write in Italian: "quarantotto" and "ottantatré" as figures.
+Q: Write as figures: *quarantotto* and *ottantatré*.
 A: 48 and 83. *Quarantotto* drops the final *-a* of *quaranta* before *otto*; *ottantatré* keeps an accent on the final *tré*.
 Q: Is a single word accepted in Question 4(b)? And in Question 2?
 A: No in 4(b): the summary needs short phrases. Yes in Question 2 (open answers may be single words or phrases).
@@ -569,8 +569,8 @@ A: (a) 188.000 (1) (b) 21.700 (1) (c) 1943 (1) (d) 4% (1).
 Q: [4 marks] ★★ Read this transcript as if you heard it, and answer in Italian. *«La conferenza comincia alle otto, no, scusate, alle nove e mezza. Non è nell'aula magna, ma nella sala del primo piano. Il biglietto costa dodici euro, anzi, quindici per chi non è studente. Gli studenti entrano gratis.»* (a) A che ora comincia? (b) Dove si svolge? (c) Quanto pagano i non studenti? (d) Quanto pagano gli studenti?
 H: Each sentence has a correction or a rejection. Write both versions, then choose the one after the correction.
 A: (a) Alle 9:30 (1), not alle otto. (b) Nella sala del primo piano (1), not nell'aula magna. (c) 15 euro (1), not 12. (d) Niente / nulla / entrano gratis (1).
-Q: [4 marks] ★★★ Each line below was written for a 4(b) prompt and would score 0. Rewrite each so it scores. (a) prompt *le cause del calo delle nascite*: *Soldi.* (b) prompt *l'età delle madri*: *31,9.* (c) prompt *l'aiuto dello Stato*: *Assegno.* (d) prompt *la parola degli esperti*: *Il denaro da solo non basta: servono anche contratti di lavoro stabili e case a prezzi accessibili.*
-A: (a) *Mancano i soldi / i giovani hanno pochi soldi* (1). (b) *Le madri hanno il primo figlio a 31,9 anni* (1): a bare figure is not a phrase that says the point. (c) *Lo Stato paga l'assegno unico (ogni mese)* (1). (d) *Il denaro non basta: servono lavoro stabile e case accessibili* (1): shorter than a copy of the whole sentence, with the two ideas.
+Q: [4 marks] ★★★ Each line below was written for a 4(b) prompt and would score 0. Rewrite each so it scores. (a) prompt *il record*: *Record.* (b) prompt *l'età delle madri*: *31,9.* (c) prompt *l'aiuto dello Stato*: *Assegno.* (d) prompt *la parola degli esperti*: *Il denaro da solo non basta: servono anche contratti di lavoro stabili e case a prezzi accessibili.*
+A: (a) *Il numero di figli per donna (1,18) è il più basso mai registrato* (1). (b) *Le madri hanno il primo figlio a 31,9 anni* (1): a bare figure is not a phrase that says the point. (c) *Lo Stato paga l'assegno unico (ogni mese)* (1). (d) *Il denaro non basta: servono lavoro stabile e case accessibili* (1): shorter than a copy of the whole sentence, with the two ideas.
 Q: [2 marks] ★★★ A speaker says: *Non è né il prezzo né la distanza il problema: è la mancanza di tempo.* (a) Qual è il problema? (b) Che cosa dice dei prezzi?
 H: This is a rejection: *né … né* names two things in order to deny them.
 A: (a) La mancanza di tempo (1). (b) Che non sono il problema / che non contano (1). Reject *il prezzo è il problema*.

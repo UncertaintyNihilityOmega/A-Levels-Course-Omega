@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-15 · FIX · 53 REVIEW items closed on ita.t2.music, media, festivals, ita.t3.immigration, migration, northsouth, crime, ita.t4.rise, ita.g.passive, nonfinite: glosses added before first use, first-person hedges rewritten, passato remoto made recognition-only in migration and rise (questions, recap, quiz, Paper 2 widget), June 2025 referendum figures replaced with official totals (29.9% turnout, 65.3% Yes / 34.7% No), Aventine date 27 June, 1919 percentages marked as vote shares, wrong statements and Accept/Reject cells fixed; check and phone pass on all 10
+Last: 2026-12-15 · FIX · 37 REVIEW items closed on ita.t4.regime, war, liberation, republic, rise, ita.t2.media, ita.s.reading, listening, toenglish, toitalian, ita.sp.card: glosses added before use, first-person hedges rewritten, Rome 19 July 1943 'more than 500 bombers' and 16 Oct 1943 '1,259 arrested, about two hundred children' made identical in war and liberation, Aventine 26-27 June, Republic grid and passage 1 of toenglish corrected (1949 holiday, eight remoti), passage 2 now 107 words, toitalian section 13 answers, card referendum figures 29,9% and 65,3%; check and phone pass on all 11
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

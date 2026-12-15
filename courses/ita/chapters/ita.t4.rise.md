@@ -210,7 +210,7 @@ The Fascists did not even need the bonus. In the election of **6 April 1924** th
 
 The Socialist deputy **Giacomo Matteotti** (Unitary Socialist Party, the secretary of which he was) stood up in the Chamber on **30 May 1924** and denounced the violence and fraud of the election, asking for the results to be annulled. On **10 June 1924** he was kidnapped in Rome by Fascist hired killers and murdered; his body was found on **16 August 1924** (Il Post). The crime caused a political crisis: Mussolini's own circle was implicated, many Italians were horrified, and the newspapers of the opposition said so.
 
-On **27 June 1924** (Treccani; the Chamber's historical portal records the opposition motion of that day) about 120 opposition deputies (123 in Il Post, who dates the decision to the 26th) left the Chamber and refused to return until the murderers were tried: the **Aventine secession**. They hoped that the king would dismiss Mussolini. The king did not, and Parliament was left to the Fascists and their allies.
+On **26–27 June 1924** about 120 opposition deputies left the Chamber and refused to return until the murderers were tried: the **Aventine secession**. They hoped that the king would dismiss Mussolini. The king did not, and Parliament was left to the Fascists and their allies.
 
 ### The speech of 3 January 1925
 
@@ -692,7 +692,7 @@ A: A model: *Nel 1919 i fascisti non hanno ottenuto nessun seggio: il loro progr
 - After the war (ANPI): about 680,000 dead, 450,000 disabled, the lira down by up to 40%, the cost of living tripled. 1919 election: PSI 156, PPI 100 of 508 seats; Fiume seized 12 September 1919; *biennio rosso* 1919–1920.
 - **23 March 1919** Fasci founded in Milan; no seat in 1919; **15 May 1921** 35 seats; **November 1921** PNF; **28 October 1922** the king refuses to sign the state of siege; **31 October** Mussolini presents his government at 39.
 - **Acerbo law** (18 November 1923): two thirds of the seats for the list with the most votes and at least 25%. **6 April 1924**: 4,653,488 votes, 64.94%, 374 of 535 seats.
-- **Matteotti**: speech 30 May 1924; kidnapped 10 June; body found 16 August; Aventine secession 27 June; Mussolini's speech **3 January 1925**.
+- **Matteotti**: speech 30 May 1924; kidnapped 10 June; body found 16 August; Aventine secession 26–27 June; Mussolini's speech **3 January 1925**.
 - Causes to weigh: crisis, weak liberal politics, violence tolerated by the state, the king's decision. Label motives as inferences.
 - Grammar: passato remoto, to recognise (*fu, ebbe, fece, disse, nacque*; -ò / -arono; in your own answers use the passato prossimo), passive *fu fondato / venne approvata*, trapassato *era stato fondato*, *se avesse firmato … sarebbe fallita*, relatives *che / cui / il quale*.
 - Translation is marked by sections, 1 mark each. Into Italian: accent and spelling slips are tolerated, verb and adjective endings are not.

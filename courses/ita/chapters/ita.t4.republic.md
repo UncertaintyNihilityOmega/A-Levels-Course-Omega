@@ -71,6 +71,7 @@ Say each word aloud and learn the article with it. The first table is the core; 
 | l'atlantismo, l'europeismo | support for the Atlantic alliance, for European unity |
 | la cessione di sovranità | transfer of sovereignty |
 | l'integrazione europea | European integration |
+| il PIL (prodotto interno lordo) | GDP (gross domestic product) |
 | il benessere | well-being, prosperity |
 | l'elettrodomestico, l'utilitaria | household appliance, small family car |
 | l'emigrazione, l'esodo rurale | emigration, flight from the countryside |
@@ -94,7 +95,7 @@ The American programme of aid to Western Europe, announced by the Secretary of S
 :::
 
 :::def Il miracolo economico
-The period of very fast economic growth in Italy in the 1950s and early 1960s: between 1951 and 1963 GDP grew on average by 5.9% a year, with a peak of 8.3% in 1961 (University of Turin, from ISTAT data). Italy changed from a country of farmers to a country of industry.
+The period of very fast economic growth in Italy in the 1950s and early 1960s: between 1951 and 1963 GDP (*il PIL*) grew on average by 5.9% a year, with a peak of 8.3% in 1961 (University of Turin, from ISTAT data). Italy changed from a country of farmers to a country of industry.
 :::
 
 :::def Le sei nazioni (the six founding states)
@@ -242,12 +243,12 @@ On **5 June 1947**, in a speech at Harvard University, the American Secretary of
 Not every Italian welcomed it. The country had the largest Communist Party in Western Europe, and many on the left said that "Uncle Sam had bought Europe"; about half of the new political class, Focus says, accepted it with reluctance. A good answer weighs the two views: the aid supplied goods, machinery and funds at the moment they were most needed, and it tied Italy to the Western bloc in the Cold War.
 
 :::tip A question to test, not to repeat
-"The Marshall Plan caused the economic miracle" is a claim worth testing. The aid ended in 1952, but the fast growth ran until 1963. **My reading**: the Plan helped the first recovery, but the boom had other causes too: cheap labour, exports, new industry, and the opening of the European market. Use the dates to argue it.
+"The Marshall Plan caused the economic miracle" is a claim worth testing. The aid ended in 1952, but the fast growth ran until 1963. **A reasonable reading**: the Plan helped the first recovery, but the boom had other causes too: cheap labour, exports, new industry, and the opening of the European market. Use the dates to argue it.
 :::
 
 ### Land reform, the Southern Fund and NATO
 
-In **1950** the government started a land reform, promoted by the minister of Agriculture Antonio Segni, and created the **Cassa per il Mezzogiorno** (the Southern Fund), to pay for roads, water and public works in the South. In 1951 the finance minister Ezio Vanoni introduced a tax reform against tax evasion (University of Turin). In foreign policy, Italy was a **founding member of NATO**: the North Atlantic Treaty was signed in Washington on **4 April 1949** by 12 states (NATO). NATO gave Italy security and a place among the Western democracies; Europe offered the second pillar. How a defence alliance fits with article 11, which rejects war as an instrument of offence, is a good point to discuss (my reading: the article forbids aggression, not defence).
+In **1950** the government started a land reform, promoted by the minister of Agriculture Antonio Segni, and created the **Cassa per il Mezzogiorno** (the Southern Fund), to pay for roads, water and public works in the South. In 1951 the finance minister Ezio Vanoni introduced a tax reform against tax evasion (University of Turin). In foreign policy, Italy was a **founding member of NATO**: the North Atlantic Treaty was signed in Washington on **4 April 1949** by 12 states (NATO). NATO gave Italy security and a place among the Western democracies; Europe offered the second pillar. How a defence alliance fits with article 11, which rejects war as an instrument of offence, is a good point to discuss (one reading: the article forbids aggression, not defence).
 
 ## The economic miracle (1951–1963)
 
@@ -458,14 +459,14 @@ A: Il Sud restò più povero (1); circa sette milioni e mezzo di italiani emigra
 The translation is marked by **sections**: the examiners cut the passage into 20 pieces and give 1 mark for each piece an English speaker would understand without seeing the Italian. Spelling slips are forgiven unless they make a different word. Tense, agreement and passive forms decide most marks in a historical passage.
 
 :::eg Translate into English (a 20-section passage, about 100 words)
-*Il 2 e 3 giugno 1946 gli italiani, e per la prima volta anche le italiane, votarono per scegliere tra la monarchia e la repubblica. Vinse la repubblica, con circa due milioni di voti in più, ma il risultato mostrò un Paese diviso: il Nord votò in maggioranza per la repubblica, mentre nel Sud la monarchia ebbe più voti. Nello stesso giorno si elesse l'Assemblea Costituente, che scrisse la nuova Costituzione. Il re Umberto II lasciò l'Italia il 13 giugno, e la Costituzione entrò in vigore il 1° gennaio 1948.*
+*Il 2 e 3 giugno 1946 gli italiani, e per la prima volta a livello nazionale anche le italiane, votarono per scegliere tra la monarchia e la repubblica. Vinse la repubblica, con circa due milioni di voti in più, ma il risultato mostrò un Paese diviso: il Nord votò in maggioranza per la repubblica, mentre nel Sud la monarchia ebbe più voti. Nello stesso giorno si elesse l'Assemblea Costituente, che scrisse la nuova Costituzione. Il re Umberto II lasciò l'Italia il 13 giugno, e la Costituzione entrò in vigore il 1° gennaio 1948.*
 
 How an examiner would cut and mark it:
 
 | Section | Accept | Reject |
 |---|---|---|
 | 1 Il 2 e 3 giugno 1946 | On 2 and 3 June 1946 | the 2 and 3 of June |
-| 2 gli italiani, e per la prima volta | Italians and, for the first time, | Italians and for first time |
+| 2 gli italiani, e per la prima volta a livello nazionale | Italians and, for the first time at national level, | Italians and for first time at national level |
 | 3 anche le italiane, | Italian women too / also Italian women, | also the Italians (f) |
 | 4 votarono per scegliere | voted to choose | voted for choosing |
 | 5 tra la monarchia e la repubblica. | between the monarchy and the republic. | between the monarchy and republic. (article lost) |
@@ -487,7 +488,7 @@ How an examiner would cut and mark it:
 
 The sections that catch most candidates:
 
-- **Section 3**: *le italiane* is feminine plural: "Italian women". "Italians" alone loses the point of the sentence (the first vote of women).
+- **Section 3**: *le italiane* is feminine plural: "Italian women". "Italians" alone loses the point of the sentence (the first national vote with women).
 - **Section 6**: *vinse* is the passato remoto of *vincere*: "won". Present tense ("wins") is wrong.
 - **Section 14**: *si elesse* is a *si passivante* in the remoto: "was elected", not "one elected".
 - **Section 17**: *lasciare* means "to leave" (a place or a person); "let" is *lasciare + infinitive*, which is not here.
@@ -528,7 +529,7 @@ The fix: find the subject first (*la Costituzione*, feminine singular), then mak
 
 ## Speaking: the stimulus card (Paper 3, Task 1)
 
-In Task 1 you get a card with two statements, A and B. You choose one in your 5 minutes of preparation and may make notes on one side of A4. The teacher-examiner then asks the **two compulsory questions** printed on their copy of the card, in order, followed by follow-up questions; in the second part of the discussion they **broaden** the conversation to the rest of Theme 4. The discussion lasts 6–7 minutes and is marked out of 30: knowledge and understanding of society and culture (AO4, 12 marks), accuracy and range of language (AO3, 12 marks) and interaction (AO1, 6 marks). Pearson's June 2025 card for this sub-theme had a statement on reconstruction and the Marshall Plan, so statement B below is a realistic type of card, though the wording here is mine.
+In Task 1 you get a card with two statements, A and B. You choose one in your 5 minutes of preparation and may make notes on one side of A4. The teacher-examiner then asks the **two compulsory questions** printed on their copy of the card, in order, followed by follow-up questions; in the second part of the discussion they **broaden** the conversation to the rest of Theme 4. The discussion lasts 6–7 minutes and is marked out of 30: knowledge and understanding of society and culture (AO4, 12 marks), accuracy and range of language (AO3, 12 marks) and interaction (AO1, 6 marks). Pearson's June 2025 card for this sub-theme had a statement on reconstruction and the Marshall Plan, so statement B below is a realistic type of card, though the wording here is original.
 
 Here is an original practice card in the real format, with the two compulsory questions the teacher-examiner would see.
 
