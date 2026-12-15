@@ -50,8 +50,8 @@ ok("half of 508 is 254, a majority is 255, so 256 is a majority", psi + ppi >= s
 total_votes = 1834792 / 0.3228   # total valid votes implied by the PSI share
 ok("PPI share 20.5% follows from the votes", round(1167354 / total_votes * 100, 1) == 20.5)
 ok("PSI share 32.3%", round(0.3228 * 100, 1) == 32.3)
-has("1919 seats", "**156 of 508 seats** (32.3%)")
-has("1919 PPI", "**100 seats** (20.5%)")
+has("1919 seats", "**156 of 508 seats** (32.3% of the votes)")
+has("1919 PPI", "**100 seats** (20.5% of the votes)")
 has("turnout 1919", "Turnout was 56.6%")
 has("arithmetic", "256 seats, and a majority of 508 is 255 (half is 254)")
 
@@ -86,7 +86,7 @@ has("squads 207", "207 political killings")
 
 # the one-line quotations are exactly the Wikisource wording
 has("speech quote", "«Io dichiaro qui al cospetto di questa assemblea ed al cospetto di tutto il popolo italiano che assumo, io solo, la responsabilità politica, morale, storica di tutto quanto è avvenuto.»")
-ok("Aventine 123 deputies (Il Post)", "123 opposition deputies" in T)
+ok("Aventine about 120 deputies, 27 June", "about 120 opposition deputies" in T and "27 June 1924" in T)
 
 # --- grammar: passato remoto ---
 def remoto_regular(inf):
@@ -112,9 +112,9 @@ ok("imperfetto of avere/essere in the key box", ", ".join(AUXA) in T and ", ".jo
 # pluperfect subjunctive: imperfect subjunctive of the auxiliary + participle
 def subj_imperf_stem_are(inf): return inf[:-3] + "assi"
 ok("firmasse/governassero (imperfect subjunctive -are) from the rule", subj_imperf_stem_are("firmare") == "firmassi")
-ok("avesse firmato / avessero governato / si fossero alleati / fosse stata modificata in the text",
-   all(w in T for w in ["avesse firmato", "avessero governato", "si fossero alleati", "fosse stata modificata"]))
-ok("conditional perfect forms in the text", all(w in T for w in ["sarebbe fallita", "avrebbe preso", "sarebbe diventato", "sarebbe stato molto diverso"]))
+ok("avesse firmato / avessero governato / si fossero alleati in the text",
+   all(w in T for w in ["avesse firmato", "avessero governato", "si fossero alleati"]))
+ok("conditional perfect forms in the text", all(w in T for w in ["sarebbe fallita", "avrebbe preso", "sarebbe diventato"]))
 # agreement
 def agree(adj, g, num):
     st = adj[:-1]

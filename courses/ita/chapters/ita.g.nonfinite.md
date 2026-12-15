@@ -112,7 +112,7 @@ After the **modal verbs** and several others, the infinitive follows directly.
 :::
 
 :::warn English speakers' traps with verb + infinitive
-- **English "to" does not tell you which preposition Italian uses.** English "to" tells you nothing: "I want to go", "I decided to go" and "I began to go" use three patterns: *voglio andare, ho deciso di andare, ho cominciato ad andare*. Learn each verb **with** its preposition, as you learn it with its gender (*il, la*).
+- **English "to" does not tell you which preposition Italian uses.** "I want to go", "I decided to go" and "I began to go" use three patterns: *voglio andare, ho deciso di andare, ho cominciato ad andare*. Learn each verb **with** its preposition, just as you learn a noun with its article (*il, la*).
 - **Before a vowel**, *a* often becomes *ad*: *ad andare, ad aiutare*. It is a spelling convention that avoids two *a* sounds; *a andare* is not a grammar error, but *ad andare* is the usual written form and looks careful.
 - **English "enjoy doing"** is *piacere* or *divertirsi a*: *Mi piace leggere* (I enjoy reading). **"Stop doing"** is *smettere di*, but **"stop to do"** is *fermarsi a* or *fermarsi per*: *Si è fermato a parlare con me* (He stopped to talk to me).
 - **"I hope / I think I will"** uses *di* when the subject stays the same: *Spero di farcela* (I hope to manage it).

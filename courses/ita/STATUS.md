@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-15 · FIX · 53 REVIEW items closed on ita.g.pasttenses, pronouns, future, imperative (4 organizer fixes), ita.g.passive, relatives, nonfinite, reported, style and ita.t1.family, education, work: forward Theme 1 links and tags removed, glosses added before first use, wrong statements and counts fixed, Accept/Reject and Common errors cells cleaned, widget chunks aligned; check and phone pass on all 12
+Last: 2026-12-15 · FIX · 53 REVIEW items closed on ita.t2.music, media, festivals, ita.t3.immigration, migration, northsouth, crime, ita.t4.rise, ita.g.passive, nonfinite: glosses added before first use, first-person hedges rewritten, passato remoto made recognition-only in migration and rise (questions, recap, quiz, Paper 2 widget), June 2025 referendum figures replaced with official totals (29.9% turnout, 65.3% Yes / 34.7% No), Aventine date 27 June, 1919 percentages marked as vote shares, wrong statements and Accept/Reject cells fixed; check and phone pass on all 10
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

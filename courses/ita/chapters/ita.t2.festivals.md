@@ -69,6 +69,10 @@ Theme 2 is **La cultura politica ed artistica nei Paesi di lingua italiana**, so
 | proteggere, tutelare | to protect, to safeguard |
 | mercificare, la mercificazione | to commercialise, commercialisation |
 | partecipare a | to take part in |
+| la candidatura | nomination, bid |
+| iscrivere | to inscribe, to enter on a list |
+| le foglie | leaves |
+| effimero, effimera | short-lived |
 
 :::def Il patrimonio culturale immateriale
 Cultural heritage that is not a building or an object but a practice handed down by a community: festivals, songs, crafts, skills, ways of cooking. UNESCO keeps lists of it under a convention of 2003.
@@ -87,7 +91,7 @@ One of the seventeen districts of Siena, each with its own name, colours, church
 :::
 
 :::warn Words that look like English but are not
-*Il costume* is a custom, but also a costume or a swimming costume; the context decides. *Il patrimonio* is heritage, not "patrimony" in the sense of inheritance only. *La festa* can be a festival, a party or a holiday. *Il turismo* and *il turista* are straightforward, but *il turista* is also used of a visitor who does not belong: a Sienese may call a tourist *il turista* with a hint of distance.
+*Il costume* is a custom, but also a costume or a swimming costume; the context decides. *Il patrimonio* is heritage, not "patrimony" in the sense of inheritance only. *La festa* can be a festival, a party or a holiday. *Il turismo* and *il turista* are straightforward.
 :::
 
 ## The Italian calendar: civic and religious
@@ -123,7 +127,7 @@ On top of these come **local holidays**: each city celebrates its patron saint, 
 
 ### The Palio di Siena
 
-The **Palio** is a horse race run in the Piazza del Campo in Siena twice a year, on **2 July** (in honour of the Madonna of Provenzano) and **16 August** (the Assumption). Ten of the seventeen *contrade* take part in each race, each with a jockey on a horse, and the race lasts only three laps of the square. The Comune di Siena organises it. The first race of the modern kind in the square is dated to the seventeenth century (a print of 1633 documents one), after bullfighting had been banned in 1590, so it has been run for almost four centuries.
+The **Palio** is a horse race run in the Piazza del Campo in Siena twice a year, on **2 July** (in honour of the Madonna of Provenzano) and **16 August** (the Assumption). Ten of the seventeen *contrade* take part in each race, each with a jockey on a horse, and the race lasts only three laps of the square. The Comune di Siena and the *contrade* organise it. The first race of the modern kind in the square is dated to the seventeenth century (a print of 1633 documents one), after bullfighting had been banned in 1590, so it has been run for almost four centuries.
 
 For the Sienese the race is the climax of a year of life in the *contrada*: baptism into the district, dinners in the streets, and the rivalry between neighbouring *contrade*. That is why a Sienese will say that the Palio is not a show but a rite.
 
@@ -159,7 +163,7 @@ UNESCO keeps two kinds of list, and the exam rewards students who know the diffe
 
 :::key World Heritage and intangible heritage (UNESCO, 2026)
 - **World Heritage** (*patrimonio mondiale*) protects **places**: monuments, towns and landscapes. Italy has **62** properties (56 cultural, 6 natural), the highest of any country. The most recent is the **system of eighteenth- and nineteenth-century "condominio" theatres in Central Italy**, inscribed in July 2026 by the World Heritage Committee in Busan. Earlier examples include the Via Appia (2024) and the Porticoes of Bologna (2021).
-- **Intangible heritage** (*patrimonio immateriale*) protects **practices**. Italy has **22 elements**: 21 on the Representative List and 1 on the Register of Good Safeguarding Practices (Tocatì, 2022). Examples: the Sicilian puppet theatre (2008), *canto a tenore* (2008), Cremona violin-making (2012), falconry (2021), truffle hunting (2021), opera singing (2023), manual bell ringing (2024), Italian cooking (2025), flower carpets (2026). Several are shared with other countries.
+- **Intangible heritage** (*patrimonio immateriale*) protects **practices**. Italy has **22 elements**: 21 on the Representative List and 1 on the Register of Good Safeguarding Practices (Tocatì, 2022). Examples: the Sicilian puppet theatre (2008), *canto a tenore* (Sardinian polyphonic singing, 2008), Cremona violin-making (2012), falconry (2021), truffle hunting (2021), opera singing (2023), manual bell ringing (2024), Italian cooking (2025), flower carpets (2026). Several are shared with other countries.
 :::
 
 :::html
@@ -226,7 +230,7 @@ Theme 2 invites examples from outside Italy. Three are especially useful.
 
 - **Italian-speaking Switzerland.** The *Processioni della Settimana Santa di Mendrisio* (Holy Week processions in Mendrisio, Ticino) were inscribed on UNESCO's Representative List in **December 2019**, after the Swiss nomination of 2018. On Maundy Thursday the people of the town act out the Way of the Cross in historical costume; the solemn Good Friday procession, documented from the seventeenth century, passes under *trasparenti* (painted canvases lit from inside). It is a religious rite of the town itself, and shows that a minority-language region can hold a world-class tradition.
 - **San Marino.** The *Historic Centre and Mount Titano* were inscribed on the World Heritage List in **2008**. By tradition the republic was founded on **3 September 301** by Saint Marinus, a stonecutter, and every 3 September is the republic's feast day.
-- **Italian communities abroad.** The **Feast of San Gennaro** in Little Italy, New York, began in **1926** when Neapolitan immigrants held a day of devotion to the patron saint of Naples on Mulberry Street. It now lasts more than a week and attracts about a million visitors a year; **2026 was its hundredth edition**. For emigrants, the saint's day is a way of staying Neapolitan in New York.
+- **Italian communities abroad.** The **Feast of San Gennaro** in Little Italy, New York, began in **1926** when Neapolitan immigrants held a day of devotion to the patron saint of Naples on Mulberry Street. It now lasts more than a week and attracts about a million visitors a year; **2026 was its centenary (100 years)**. For emigrants, the saint's day is a way of staying Neapolitan in New York.
 
 :::exam Always add one example from outside Italy
 One sentence is enough and shows range: *Anche in Svizzera, a Mendrisio, le processioni del Venerdì Santo sono patrimonio dell'UNESCO dal 2019 e mostrano che una tradizione può essere viva anche in una piccola comunità.*
@@ -239,7 +243,7 @@ Heritage is a gift and a problem. UNESCO status, good publicity and the success 
 :::key The Venice access fee (*contributo di accesso*), 2026
 - In 2026 Venice charged day visitors on **60 days** between **3 April and 26 July**, mainly weekends, holidays and long weekends, between 8:30 and 16:30.
 - The fee was **€5** if paid well in advance and **€10** if paid late. Children under 14 and visitors who sleep in the Comune di Venezia were exempt.
-- According to press reports of the results, the city collected **more than €5 million** from **more than 650,000 day visitors**. That is an average of at least €7.7 for each payer (5,000,000 divided by 650,000): so many people paid the higher price.
+- According to press reports of the results, the city collected **more than €5 million** from **more than 650,000 day visitors**. That is an average of about €7.7 for each payer (5,000,000 divided by 650,000): so many people paid the higher price.
 :::
 
 Arguments for and against, which you can weigh on the speaking test:
@@ -252,7 +256,7 @@ Arguments for and against, which you can weigh on the speaking test:
 | it spreads Italian culture and language | local people no longer feel the festival is theirs |
 
 :::tip Take a position and test it
-A good answer does not simply say "tourism is good" or "bad". It says that tourism is a **tool**: it depends on who controls it. *Il problema non è il turismo, ma come lo si gestisce.* Then it proves the point with an example: Venice's fee shows a city trying to manage visitors, while the Palio is organised by the community and not for tourists.
+A good answer does not simply say "tourism is good" or "bad". It says that tourism is a **tool**: it depends on who controls it. *Il problema non è il turismo, ma come lo si gestisce.* Then it proves the point with an example: Venice's fee shows a city trying to manage visitors, while the Palio is organised by the city and the *contrade* and not for tourists.
 :::
 
 ## Grammar in context: calendars, customs and conditions
@@ -433,7 +437,7 @@ Use the self-check below. Write your translation in the box without looking at t
 :::tip Choices that make translating into Italian safer
 - *Festa* is feminine, so *la festa più importante*; *santo patrono* is masculine; the adjective must agree with *feste*: *antiche*, not *antichi*.
 - *Chi è emigrato* takes a singular verb (*torna*); *le persone che sono emigrate* takes the plural (*tornano*). Make the verb agree with the subject you chose.
-- After *se* in a hypothesis about the present, use the imperfect subjunctive (*diventasse*), not the imperfetto indicative (*diventava*): the second is a common spoken form but I would not count on it being accepted (my reading of Pearson's rule on verb forms).
+- After *se* in a hypothesis about the present, use the imperfect subjunctive (*diventasse*), not the imperfetto indicative (*diventava*): the second is a common spoken form, but mood is a verb ending: *diventava* loses the section.
 - "Take part in" is *partecipare a*: *vi partecipano* (they take part in it) or *partecipano alla festa*.
 :::
 
@@ -486,7 +490,7 @@ Relevant but **straightforward and generalised**: no fact, a personal experience
 Now there is a **pertinent fact**, a counter-point and a weighed conclusion: the arguments are developed and justified more often than not. The language has two subjunctives (*possa*, *sia*) and a conclusion with *quindi*. What is missing: the example is not connected to the festivals in the question, and the answer is only about Venice.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
-*Dipende da chi controlla il turismo. Se una festa viene organizzata per i turisti, diventa uno spettacolo e perde il suo significato. Per questo i senesi dicono che il Palio, che si corre il 2 luglio e il 16 agosto, non è uno spettacolo ma un rito, e lo organizza la comunità. Il caso di Venezia mostra l'altra faccia: nel 2026 il contributo di accesso ha fruttato più di cinque milioni di euro da più di 650.000 visitatori giornalieri, ma una città che deve far pagare l'ingresso ha ormai troppi visitatori. Anche in Svizzera, a Mendrisio, le processioni del Venerdì Santo sono patrimonio dell'UNESCO dal 2019 e restano una cerimonia della comunità. Quindi direi che il turismo non rovina le feste, purché la comunità ne mantenga il controllo. Lei pensa che l'UNESCO aiuti a proteggere le tradizioni o che le trasformi in prodotti?*
+*Dipende da chi controlla il turismo. Se una festa viene organizzata per i turisti, diventa uno spettacolo e perde il suo significato. Per questo i senesi dicono che il Palio, che si corre il 2 luglio e il 16 agosto, non è uno spettacolo ma un rito, e lo organizzano il Comune e le contrade. Il caso di Venezia mostra l'altra faccia: nel 2026 il contributo di accesso ha fruttato più di cinque milioni di euro da più di 650.000 visitatori giornalieri, ma una città che deve far pagare l'ingresso ha ormai troppi visitatori. Anche in Svizzera, a Mendrisio, le processioni del Venerdì Santo sono patrimonio dell'UNESCO dal 2019 e restano una cerimonia della comunità. Quindi direi che il turismo non rovina le feste, purché la comunità ne mantenga il controllo. Lei pensa che l'UNESCO aiuti a proteggere le tradizioni o che le trasformi in prodotti?*
 
 This answer **defines the real question** (who controls tourism?), which is the "perceptive" move; backs it with three contrasting examples (Siena, Venice, a Swiss example) and **exact, dated figures**; and **concludes** with a condition. The language is consistently varied: *se* + passive (*viene organizzata*), a relative clause (*che si corre…*), *purché* + subjunctive, *ormai troppi*, and a question to the examiner that uses two subjunctives (*aiuti*, *trasformi*), which is what the interaction grid (AO1) means by eliciting a point of view.
 :::
@@ -538,7 +542,7 @@ A: (a) Accendeva il forno (prima dell'alba) / preparava la pasta (1). (b) I pare
 Q: [12 marks] ★★★ Speaking, statement B, compulsory question 1: *Secondo te, il turismo di massa rovina le feste tradizionali?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
 H: Use two sides: tourism brings money, but it can turn a rite into a show.
 H: Bring in one exact figure, one example from outside Italy and one example from Italy, and finish with a conclusion and a question to the examiner.
-A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: a **definition of the problem** (*non è il turismo, ma chi lo controlla*); **evidence from Italy** (*il Palio di Siena si corre due volte l'anno, il 2 luglio e il 16 agosto, e lo organizza la comunità; a Venezia nel 2026 il contributo di accesso ha fruttato più di cinque milioni di euro*); a **non-Italian example** (*le processioni di Mendrisio, in Ticino, patrimonio UNESCO dal 2019*); a **connection** (*l'UNESCO attira visitatori: la protezione può aumentare il rischio*); a **conclusion** (*il turismo non rovina le feste purché la comunità ne mantenga il controllo*); a question (*Lei pensa che si debba limitare il numero dei turisti?*). An answer with only opinions and no fact stays in 4–6; one with facts listed but not weighed reaches 7–9.
+A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: a **definition of the problem** (*non è il turismo, ma chi lo controlla*); **evidence from Italy** (*il Palio di Siena si corre due volte l'anno, il 2 luglio e il 16 agosto, e lo organizzano il Comune e le contrade; a Venezia nel 2026 il contributo di accesso ha fruttato più di cinque milioni di euro*); a **non-Italian example** (*le processioni di Mendrisio, in Ticino, patrimonio UNESCO dal 2019*); a **connection** (*l'UNESCO attira visitatori: la protezione può aumentare il rischio*); a **conclusion** (*il turismo non rovina le feste purché la comunità ne mantenga il controllo*); a question (*Lei pensa che si debba limitare il numero dei turisti?*). An answer with only opinions and no fact stays in 4–6; one with facts listed but not weighed reaches 7–9.
 :::
 
 :::try Stretch for A*
@@ -620,7 +624,7 @@ A: A model: *Nel 2026 Venezia ha fatto pagare un contributo di accesso in sessan
 - Calendar: national holidays set by law 260 of 1949 and later laws (25 April, 2 June restored in 2001, 15 August); 4 October is new from 2026 (law 151 of 2025). Local patron saints: San Gennaro (19 September), Sant'Ambrogio (7 December).
 - Festivals: Palio di Siena (2 July and 16 August, ten of seventeen *contrade*); Carnival of Venice (1296), Viareggio (1873); the Genzano infiorata (1778) and UNESCO's flower carpets listing (2 December 2026).
 - UNESCO 2026: 62 World Heritage properties; 22 intangible elements, among them opera singing (2023) and Italian cooking (10 December 2025).
-- Outside Italy: Mendrisio processions (UNESCO 2019), San Marino (World Heritage 2008; 3 September), San Gennaro in New York (since 1926, 100th edition in 2026).
+- Outside Italy: Mendrisio processions (UNESCO 2019), San Marino (World Heritage 2008; 3 September), San Gennaro in New York (since 1926, centenary in 2026).
 - Tourism: Venice's fee in 2026, 60 days, €5 or €10, more than €5 million from more than 650,000 day visitors.
 - Grammar: *il 25 aprile / il primo maggio*, *a Natale*, *si preparano*, *ci* and *ne*, *purché / sebbene* + subjunctive; centuries (*il Duecento*).
 - Translation is marked by sections, 1 mark each. Into Italian: accent and spelling slips are tolerated, verb and adjective endings are not.

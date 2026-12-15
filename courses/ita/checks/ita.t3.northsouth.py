@@ -7,7 +7,7 @@
 # ISTAT, I flussi turistici anno 2024 (9 Mar 2026); SVIMEZ Rapporto 2026 (10 Nov 2026, via Avvenire and L'Espresso);
 # Comune di Torino statistics office (719,300 in 1951; 1,167,968 in 1971); law 646/1950; Corte costituzionale sentenza 192/2024.
 import re
-from math import log
+from math import log, ceil
 from pathlib import Path
 
 ch = Path(__file__).resolve().parent.parent / "chapters" / "ita.t3.northsouth.md"
@@ -95,10 +95,11 @@ r0 = 1 / 1.75
 near("ratio after 4 years", r0 * f, 0.587, 0.001)
 near("1 / that ratio = 1.70", 1 / (r0 * f), 1.70, 0.005)
 years = log(1.75) / log(f) * 4
-ok(f"about 83 years (got {years:.1f})", round(years) == 83)
+ok(f"about 83 years exactly, so 21 steps of four years (got {years:.1f})", round(years) == 83 and ceil(years / 4) == 21)
+ok("1.0272 to the 21st is about 1.75 (21 x 4 = 84 years)", abs(1.0272 ** 21 - 1.75) < 0.02)
 has("example numbers", "1.095 ÷ 1.066 = 1.0272")
 has("example 0.587", "0.571 × 1.0272 = 0.587, a ratio of 1.70")
-has("example 83 years", "is about 83 years")
+has("example 21 steps", "after 21 steps (21 × 4 = 84 years) it reaches about 1.75")
 has("more than eighty years", "più di ottant'anni")
 ok("568,000 and 70,000: share of the 25-34s about 12 per cent (SVIMEZ 2026, executive summary p. 27)", round(70 / 568 * 100) == 12)
 

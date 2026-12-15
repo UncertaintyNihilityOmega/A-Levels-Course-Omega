@@ -64,6 +64,9 @@ The topic carries a charged vocabulary. Learn the neutral, precise words first: 
 | il bracciante | farm labourer |
 | il cantiere, l'edilizia | building site, the building industry |
 | la ristorazione | catering, restaurants |
+| il dipendente, la dipendente | employee |
+| il muratore | bricklayer, builder |
+| sfumato, sfumata | nuanced, not black and white |
 | la denatalità, il tasso di fecondità | the falling birth rate, fertility rate |
 | la seconda generazione | the second generation (children of immigrants) |
 | l'integrazione, l'arricchimento culturale | integration, cultural enrichment |
@@ -87,7 +90,7 @@ The difference between what a group pays the State in taxes and social-security 
 :::
 
 :::warn Words to use carefully
-*Immigrato* and *emigrato* are mirror words: one comes in, the other goes out, and the Theme 3 sub-themes cover both. *Extracomunitario* technically means "from outside the European Union" and it is inaccurate for most of Italy's foreign residents, who are European or have a particular nationality; many journalists avoid it. The journalists' code called *Carta di Roma* (2008) tells reporters to use precise words (*richiedente asilo, rifugiato, migrante*) and to avoid *clandestino* (illegal), which labels a person instead of describing a legal status. In an essay or on the speaking test, *cittadino straniero*, *persona di origine straniera* and *immigrato* are all safe. *Sensibile* means sensitive, not sensible; *eventuale* means possible, not eventual.
+*Immigrato* and *emigrato* are mirror words: one comes in, the other goes out, and the Theme 3 sub-themes cover both. *Extracomunitario* means "from outside the EU". It is true of most foreign residents, but it defines people by what they are not, so many journalists prefer *cittadino straniero*. The journalists' code called *Carta di Roma* (2008) tells reporters to use precise words (*richiedente asilo, rifugiato, migrante*) and to avoid *clandestino* (illegal), which labels a person instead of describing a legal status. In an essay or on the speaking test, *cittadino straniero*, *persona di origine straniera* and *immigrato* are all safe. *Sensibile* means sensitive, not sensible; *eventuale* means possible, not eventual.
 :::
 
 ## Who lives in Italy: the numbers
@@ -182,7 +185,7 @@ Look at the last two points together, because a careful answer uses both. The **
 
 The sectors where foreign workers weigh most are the ones where work is hardest, and each has a human face.
 
-- **Agriculture.** Foreign workers produce 21.3% of the sector's value added. Many are *braccianti* (day labourers) who pick fruit and vegetables in the South and in the North's orchards. The darker side of this work, *il caporalato*, is covered in [Theme 3: the challenges of migration: marginalisation, integration and emigration](#ita.t3.migration).
+- **Agriculture.** Foreign workers produce 21.3% of the sector's value added. Many are *braccianti* (day labourers) who pick fruit and vegetables in the South and in the North's orchards. The darker side of this work, *il caporalato* (the illegal hiring of day labourers through an intermediary), is covered in [Theme 3: the challenges of migration: marginalisation, integration and emigration](#ita.t3.migration).
 - **Care work in the home.** The most reliable official figures are those of INPS, the national social-security institute. In **2025 INPS counted 804,464 domestic workers** with at least one contribution paid, 2.3% fewer than in 2024 and the fourth fall in a row. **68.9% were foreign citizens** and **88.7% were women**. *Badanti* (carers, 51.3%) now outnumber *colf* (domestic cleaners, 48.7%), as they have since 2024, when they overtook them for the first time: the figures reflect an ageing Italy, where families rely on paid carers for parents and grandparents. Remember that these are only the workers with contributions paid to INPS; work done without a contract does not appear.
 - **Construction and the building trades.** Foreign workers produce 18.4% of the value added and almost one in five foreign-born entrepreneurs is a builder or a building contractor.
 - **Hotels, restaurants and catering.** Italian tourism and food, two pillars of the image of Italy abroad, rely on kitchen and service staff of every nationality. Foreign-born owners are 13.9% of foreign-born entrepreneurs.
@@ -214,7 +217,7 @@ Look also at the second figure: the 29,309 marriages with a foreign spouse. A mi
 
 Three consequences matter for the exam:
 
-1. **Citizenship.** A child born in Italy to foreign parents is not Italian at birth. Under law 91 of 1992 they can apply at 18, within one year, if they have lived in Italy without a break since birth; others wait for a parent to be naturalised or for ten years' residence. The ISTAT figures for 2024 show how important this route is: of 217,448 acquisitions of citizenship, **31.7% were minors who acquired it through a parent**. This is the heart of the debate on *ius soli* and *ius scholae* covered in [Theme 3: the challenges of migration: marginalisation, integration and emigration](#ita.t3.migration).
+1. **Citizenship.** A child born in Italy to foreign parents is not Italian at birth. Under law 91 of 1992 they can apply at 18, within one year, if they have lived in Italy without a break since birth; others wait for a parent to be naturalised or for ten years' residence. The ISTAT figures for 2024 show how important this route is: of 217,448 acquisitions of citizenship, **31.7% were minors who acquired it through a parent**. This is the heart of the debate on *ius soli* (citizenship by birth in the country) and *ius scholae* (citizenship through schooling) covered in [Theme 3: the challenges of migration: marginalisation, integration and emigration](#ita.t3.migration).
 2. **Language and school.** For the children of immigrants school is the main place where Italian is learned and friendships are formed. The same ISMU release (September 2025) reported that in upper secondary school only about a third of pupils with non-Italian citizenship choose a *liceo* (general academic school), against 54% of Italians: many go to technical and vocational schools. Whether that is a free choice or a sign of unequal opportunities is itself a topic of debate.
 3. **Identity.** A young person who is Italian in language and habits but foreign in the register may feel they belong fully to neither country. This theme returns in the next chapter, under *alienazione* (alienation).
 
@@ -269,7 +272,7 @@ Say: "According to INPS, in 2025 there were 804,464 domestic workers, 2.3% fewer
 Step 1: the source: *Secondo l'INPS*.
 Step 2: the main figure and the time: *nel 2025 i lavoratori domestici erano 804.464* (imperfetto: a situation, with a closed year; *sono stati* is also correct if you present it as a count).
 Step 3: the change, with *di* + the number and *del* for percentages: *il 2,3% in meno rispetto all'anno precedente*.
-Step 4: the proportion, with *quasi* for a figure just under: *quasi sette su dieci sono stranieri* (68.9% is almost seven in ten).
+Step 4: the proportion, with *quasi* for a figure just under: *quasi sette su dieci erano stranieri* (68.9% is almost seven in ten; *erano* because the sentence reports 2025).
 
 *Secondo l'INPS, nel 2025 i lavoratori domestici erano 804.464, il 2,3% in meno rispetto all'anno precedente, e quasi sette su dieci erano stranieri.*
 
@@ -301,7 +304,7 @@ A long sentence needs a relative pronoun. *Che* (who, which, that) is the subjec
 
 ### 4. The subjunctive of evaluation
 
-To say what is right, necessary or likely, the structures *è giusto che, è importante che, bisogna che, è possibile che, penso che* are followed by the subjunctive. So are the concessions *benché, sebbene, nonostante che* and the conditions *purché, a meno che non*. *Anche se* takes the indicative.
+To say what is right, necessary or likely, the structures *è giusto che, è importante che, bisogna che, è possibile che, penso che* are followed by the subjunctive. So are the concessions *benché, sebbene, nonostante che* and the conditions *purché, a meno che non*. *Anche se* takes the indicative (or the conditional in a hypothesis).
 
 :::key Present subjunctive: three verbs you need here
 | | contribuire (-isc-) | pagare | integrarsi |
@@ -523,7 +526,7 @@ Now there are **pertinent facts with sources**, a clear main point and a subjunc
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
 *Direi che i settori sono tre: agricoltura, costruzioni e lavoro domestico. Secondo la Fondazione Leone Moressa, gli stranieri producono il 21,3% del valore aggiunto dell'agricoltura e il 18,4% di quello delle costruzioni; e secondo l'INPS, nel 2025 quasi il 69% dei lavoratori domestici era straniero. Non è un caso: sono i settori più faticosi e, nel caso delle badanti, quelli in cui la società ha più bisogno di assistenza, perché gli italiani sono sempre più anziani. Detto questo, bisogna distinguere la dipendenza dall'esagerazione: nel complesso gli stranieri producono il 9,7% del valore aggiunto, non tutta la ricchezza del Paese. Se gli stranieri sparissero domani, in questi settori ci sarebbero problemi gravi, ma l'economia non si fermerebbe. Lei che cosa ne pensa?*
 
-This answer **names the sectors, gives sourced figures**, makes a **connection** (the hardest jobs, and an ageing society that needs carers: this is what the grid calls "perceptive"), **qualifies** its own claim and **concludes**, with a question to the examiner. It also gives you a preview of A2: the answer reuses a figure to refute the statement. The language is varied: a *se* + imperfect subjunctive + conditional hypothesis, *bisogna distinguere*, *detto questo* as a discourse marker, a relative clause (*quelli in cui*) and a causal clause.
+This answer **names the sectors, gives sourced figures**, makes a **connection** (the hardest jobs, and an ageing society that needs carers: this is what the grid calls "perceptive"), **qualifies** its own claim and **concludes**, with a question to the examiner. It also gives you a preview of question A2 on the card (*Quanto è vera l'affermazione …*): the answer reuses a figure to refute the statement. The language is varied: a *se* + imperfect subjunctive + conditional hypothesis, *bisogna distinguere*, *detto questo* as a discourse marker, a relative clause (*quelli in cui*) and a causal clause.
 :::
 
 :::warn Interaction is 6 of the 30 marks

@@ -12,8 +12,8 @@ Migration is the subject on which Italy is both a destination and a place of dep
 **Before you start**, read [Theme 3: the positive impact of immigration](#ita.t3.immigration), which gives the numbers of foreign residents and the economic background. For the grammar you need the narrative tenses from [Trapassato, passato remoto and the narrative past](#ita.g.pasttenses), reported speech from [Reported speech](#ita.g.reported) and *se* clauses from [The subjunctive (2): imperfect, pluperfect, sequence of tenses and se clauses](#ita.g.subj2). The brain drain also appears in [Theme 1: education and the brain drain](#ita.t1.education).
 
 :::try Warm-up
-Q: Put into the passato remoto: "In 1913 many Italians emigrated." (from [Trapassato, passato remoto and the narrative past](#ita.g.pasttenses))
-A: *Nel 1913 molti italiani emigrarono.* The third person plural of the passato remoto of *emigrare* is *emigrarono* (stem *emigr-* + *-arono*).
+Q: Translate into English: *Nel 1913 molti italiani emigrarono.* (from [Trapassato, passato remoto and the narrative past](#ita.g.pasttenses))
+A: In 1913 many Italians emigrated. *Emigrarono* is the passato remoto (third person plural of *emigrare*, stem *emigr-* + *-arono*): you recognise it, and in your own answer you would write *sono emigrati*.
 Q: Report this sentence: *Il ministro ha detto: «Gli sbarchi sono diminuiti.»* (from [Reported speech](#ita.g.reported))
 A: *Il ministro ha detto che gli sbarchi erano diminuiti.* After a reporting verb in the past, the passato prossimo (*sono diminuiti*) becomes the trapassato prossimo (*erano diminuiti*).
 Q: Complete: *Gli immigrati (integrarsi) meglio se imparassero l'italiano.* (from [The subjunctive (2): imperfect, pluperfect, sequence of tenses and se clauses](#ita.g.subj2))
@@ -230,8 +230,8 @@ The number of new citizens is large. In **2024** there were **217,448** acquisit
 On **8 and 9 June 2025** Italians voted on five referendums. The fifth, on citizenship, asked whether to **halve from ten to five the years of legal residence** that a non-EU adult must have before applying. The result was clear but not decisive:
 
 :::key Numbers to quote: the citizenship referendum (Ministry of the Interior figures, 8–9 June 2025)
-- **Turnout: 30.6%.** A referendum of this kind is valid only if more than half of the electorate votes (the *quorum*), so the question failed.
-- Among those who voted on the citizenship question, **65.5% voted Yes and 34.5% voted No** (about 4.6 million No votes).
+- **Turnout: 29.9%** of all electors, Italians abroad included (30.6% counting only the electors in Italy, the figure most newspapers quoted). A referendum of this kind is valid only if more than half of the electorate votes (the *quorum*), so the question failed.
+- Among those who voted on the citizenship question, **65.3% voted Yes (9.7 million) and 34.7% voted No (5.2 million)**.
 - It was the least supported of the five questions: the four labour questions each received over 80% Yes.
 :::
 
@@ -292,11 +292,11 @@ Two warnings about the figures. The AIRE and ISTAT count different things (consu
 
 Five structures carry this topic.
 
-### 1. The passato remoto for history
+### 1. The passato remoto: recognise it in history
 
-When you tell the story of a finished past that is far from the present (the great emigration, Marcinelle) written Italian often uses the *passato remoto*; in everyday conversation, above all in the North, you hear the passato prossimo instead, while in much of the South the passato remoto is also common in speech. For the exam you must **recognise** the passato remoto in reading and translation and may use it in writing about history.
+When you tell the story of a finished past that is far from the present (the great emigration, Marcinelle) written Italian often uses the *passato remoto*; in everyday conversation, above all in the North, you hear the passato prossimo instead, while in much of the South the passato remoto is also common in speech. The specification marks it as receptive only: **recognise it** in reading and translation; **in your own answers use the passato prossimo** (*sono emigrati, sono partiti, sono morti*).
 
-:::key Passato remoto: three verbs you need here
+:::key Passato remoto: three verbs to recognise here
 | | emigrare | partire | essere |
 |---|---|---|---|
 | io | emigrai | partii | fui |
@@ -307,7 +307,7 @@ When you tell the story of a finished past that is far from the present (the gre
 | loro | emigrarono | partirono | furono |
 :::
 
-Notice the accents on the third person singular (*emigrò, partì*) and the third person plural endings (*-arono, -irono*). Examples: *Nel 1913 partirono più di 870.000 italiani.* *L'8 agosto 1956 morirono 262 minatori.* (Careful with the article: *l'8 agosto*.) The passato prossimo is used if the past is still connected to the present or in conversation.
+Notice the accents on the third person singular (*emigrò, partì*) and the third person plural endings (*-arono, -irono*). Examples: *Nel 1913 partirono più di 870.000 italiani.* *L'8 agosto 1956 morirono 262 minatori.* (Careful with the article: *l'8 agosto*.) In your own writing and speaking, say the same things with the passato prossimo: *Nel 1913 sono partiti più di 870.000 italiani. L'8 agosto 1956 sono morti 262 minatori.*
 
 ### 2. Reported speech and the sequence of tenses
 
@@ -365,7 +365,7 @@ Notice what the sentence does not say: it does not claim that this is true, only
 - *purché* (provided that): *la cittadinanza è giusta purché ci sia un percorso chiaro.*
 - *a meno che non* (unless): *i giovani non torneranno a meno che non trovino un lavoro.*
 - *prima che* (before), *senza che* (without): *prima che il sistema si sovraccarichi; senza che nessuno controlli.*
-- *nonostante / benché / sebbene* (although) also take the subjunctive; *anche se* takes the indicative (*anche se il numero è calato, il problema resta*).
+- *nonostante / benché / sebbene* (although) also take the subjunctive; *anche se* takes the indicative (or the conditional in a hypothesis): *anche se il numero è calato, il problema resta*.
 :::
 
 :::eg Upgrade an argument from GCSE to A Level
@@ -392,6 +392,8 @@ Read this personal story. It is original, written in the style of the real paper
 > «Non voglio restare all'estero per sempre», dice Davide. «Ma tornare non è semplice: dovrei trovare un lavoro all'altezza e una casa. Mia madre mi chiede ogni domenica quando torno. Le rispondo: appena possibile.»
 >
 > L'ISTAT conferma che la fuga si è attenuata: nel 2025 gli espatri sono scesi a 109.000, contro 141.000 nel 2024. Ma tra il 2019 e il 2025 il Mezzogiorno ha perso 150.000 giovani laureati.
+
+(un contratto a termine = a fixed-term contract; un lavoro all'altezza = a job that matches his qualifications; appena possibile = as soon as possible)
 
 :::eg Scegli la conclusione corretta delle frasi (choose the correct ending of each sentence)
 (i) Davide è partito perché … **A** non aveva una laurea. **B** il suo contratto a termine non veniva rinnovato. **C** vuole restare all'estero per sempre. **D** sua madre lo ha chiesto.
@@ -504,12 +506,12 @@ Paper 2 begins with 20 marks for an English passage on one of the themes, transl
 Use the self-check below. Write your translation in the box without looking at the grid, then press *Mark my translation*, compare section by section and tick only the sections that are fully right. The widget suggests a tick when it finds a model answer in your text; you decide.
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: l'emigrazione italiana" data-chunks="Between 1876 and 1976 ~ Tra il 1876 e il 1976 ~ Fra il 1876 e il 1976 ~ Da il 1876 al 1976 | about twenty-seven million Italians ~ circa ventisette milioni di italiani ~ intorno a ventisette milioni di italiani ~ circa ventisette milione di italiani | left their country. ~ lasciarono il loro Paese. / hanno lasciato il loro Paese. / emigrarono. ~ partirono dal loro Paese ~ lasciarono la loro paese / lasciavano il loro Paese | Many went to America, ~ Molti andarono in America, / Molti sono andati in America, ~ Molti partirono per l'America, ~ Molto andarono in America | others to France, Switzerland, ~ altri in Francia, in Svizzera, / altri in Francia e in Svizzera, ~ altri verso la Francia, la Svizzera ~ altri alla Francia, alla Svizzera | Germany or Belgium. ~ in Germania o in Belgio. ~ la Germania o il Belgio (after verso) ~ nella Germania o Belgio | In 1956, ~ Nel 1956, ~ Durante il 1956, ~ In 1956, | 136 Italian miners died ~ morirono 136 minatori italiani / 136 minatori italiani morirono ~ sono morti 136 minatori italiani ~ morirono 136 minatore italiani | in the Marcinelle disaster. ~ nella tragedia di Marcinelle. / nel disastro di Marcinelle. ~ nella catastrofe di Marcinelle ~ nella disastra di Marcinelle | Even today Italians emigrate: ~ Ancora oggi gli italiani emigrano: / Anche oggi gli italiani emigrano: ~ Gli italiani emigrano ancora oggi: ~ Ancora oggi italiani emigrano / Ancora oggi gli italiani emigra: | in 2025 more than 91,000 ~ nel 2025 più di 91.000 ~ nel 2025 oltre 91.000 ~ in 2025 più che 91.000 | registered abroad as emigrants, ~ si sono iscritti all'estero come emigrati, / si sono registrati all'estero come emigrati, ~ si sono iscritti all'estero come emigranti ~ hanno iscritto all'estero come emigrati | and almost half of them ~ e quasi la metà di loro ~ e quasi la metà di essi / e quasi metà di loro ~ e quasi il metà di loro | were aged between 18 and 34. ~ aveva tra i 18 e i 34 anni. / avevano tra i 18 e i 34 anni. ~ aveva fra 18 e 34 anni ~ era tra i 18 e i 34 anni | The South is losing ~ Il Sud sta perdendo / Il Sud perde ~ Il Meridione sta perdendo ~ Il Sud è perdendo / Il Sud sta perdere | many of its graduates, ~ molti dei suoi laureati, ~ tanti dei suoi laureati ~ molti dei suoi laureate / molti dei loro laureati | and small villages ~ e i piccoli paesi ~ e i paesi piccoli ~ e i piccole paesi | are becoming emptier. ~ si stanno svuotando. / diventano sempre più vuoti. ~ si svuotano sempre di più ~ sono svuotando / stanno svuotare | Many people ask ~ Molti si chiedono ~ Molti chiedono ~ Molti si chiede | how to bring them back. ~ come farli tornare. ~ come riportarli a casa ~ come fare loro ritornare"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: l'emigrazione italiana" data-chunks="Between 1876 and 1976 ~ Tra il 1876 e il 1976 ~ Fra il 1876 e il 1976 ~ Da il 1876 al 1976 | about twenty-seven million Italians ~ circa ventisette milioni di italiani ~ intorno a ventisette milioni di italiani ~ circa ventisette milione di italiani | left their country. ~ hanno lasciato il loro Paese. / lasciarono il loro Paese. / sono emigrati. ~ sono partiti dal loro Paese ~ lasciarono la loro paese / lasciavano il loro Paese | Many went to America, ~ Molti sono andati in America, / Molti andarono in America, ~ Molti sono partiti per l'America, ~ Molto andarono in America | others to France, Switzerland, ~ altri in Francia, in Svizzera, / altri in Francia e in Svizzera, ~ altri verso la Francia, la Svizzera ~ altri alla Francia, alla Svizzera | Germany or Belgium. ~ in Germania o in Belgio. ~ la Germania o il Belgio (after verso) ~ nella Germania o Belgio | In 1956, ~ Nel 1956, ~ Durante il 1956, ~ In 1956, | 136 Italian miners died ~ sono morti 136 minatori italiani / 136 minatori italiani sono morti ~ morirono 136 minatori italiani ~ morirono 136 minatore italiani | in the Marcinelle disaster. ~ nella tragedia di Marcinelle. / nel disastro di Marcinelle. ~ nella catastrofe di Marcinelle ~ nella disastra di Marcinelle | Even today Italians emigrate: ~ Ancora oggi gli italiani emigrano: / Anche oggi gli italiani emigrano: ~ Gli italiani emigrano ancora oggi: ~ Ancora oggi italiani emigrano / Ancora oggi gli italiani emigra: | in 2025 more than 91,000 ~ nel 2025 più di 91.000 ~ nel 2025 oltre 91.000 ~ in 2025 più che 91.000 | registered abroad as emigrants, ~ si sono iscritti all'estero come emigrati, / si sono registrati all'estero come emigrati, ~ si sono iscritti all'estero come emigranti ~ hanno iscritto all'estero come emigrati | and almost half of them ~ e quasi la metà di loro ~ e quasi la metà di essi / e quasi metà di loro ~ e quasi il metà di loro | were aged between 18 and 34. ~ aveva tra i 18 e i 34 anni. / avevano tra i 18 e i 34 anni. ~ aveva fra 18 e 34 anni ~ era tra i 18 e i 34 anni | The South is losing ~ Il Sud sta perdendo / Il Sud perde ~ Il Meridione sta perdendo ~ Il Sud è perdendo / Il Sud sta perdere | many of its graduates, ~ molti dei suoi laureati, ~ tanti dei suoi laureati ~ molti dei suoi laureate / molti dei loro laureati | and small villages ~ e i piccoli paesi ~ e i paesi piccoli ~ e i piccole paesi | are becoming emptier. ~ si stanno svuotando. / diventano sempre più vuoti. ~ si svuotano sempre di più ~ sono svuotando / stanno svuotare | Many people ask ~ Molti si chiedono ~ Molti chiedono ~ Molti si chiede | how to bring them back. ~ come farli tornare. ~ come riportarli a casa ~ come fare loro ritornare"></div>
 :::
 
 :::tip Choices that make translating into Italian safer
 - A date range is *tra il 1876 e il 1976* (or *dal 1876 al 1976*); a precise year is *nel 1956*, never *in 1956*.
-- For the finished past you may use the passato remoto (*lasciarono*) or the passato prossimo (*hanno lasciato*): both are accepted. Do not use the imperfetto for a completed event.
+- For the finished past use the passato prossimo (*hanno lasciato*): the passato remoto (*lasciarono*) is only for you to recognise, so it is not what you practise. Do not use the imperfetto for a completed event.
 - "Were aged between 18 and 34" is *aveva(no) tra i 18 e i 34 anni*, with *avere* and not *essere*. After *quasi la metà di loro*, the singular verb *aveva* or the plural *avevano* are both used.
 - "Are becoming emptier" is *si stanno svuotando* (a reflexive verb with *stare* + gerund), not an English-style *sono svuotando*.
 :::
@@ -581,8 +583,8 @@ Pearson's AS Italian (8IN0) is a separate qualification built on Themes 1 and 2.
 :::try Start easy, finish at exam standard
 Q: Give the Italian, with the article: (a) asylum seeker (b) the brain drain (c) citizenship (d) depopulation.
 A: (a) *il richiedente asilo* (b) *la fuga dei cervelli* (c) *la cittadinanza* (d) *lo spopolamento*.
-Q: Put into the passato remoto: "Many miners died at Marcinelle."
-A: *Molti minatori morirono a Marcinelle.* *Morire* is irregular in the present (*muoio, muoiono*) but regular in the passato remoto: *morì, morirono*.
+Q: Translate into English: *Molti minatori morirono a Marcinelle.*
+A: Many miners died at Marcinelle. *Morirono* is the passato remoto of *morire* (regular there: *morì, morirono*). Recognise it; in your own answer say *sono morti*.
 Q: Report the sentence, with the reporting verb in the passato prossimo: *Il ministro ha detto: «Ci saranno più controlli.»*
 A: *Il ministro ha detto che ci sarebbero stati più controlli.* Future → conditional perfect.
 Q: Replace the place with *ne* (from there) or *ci* (there): *Dalla Libia partono quasi nove migranti su dieci.* / *In Germania vivono migliaia di italiani.*
@@ -607,7 +609,7 @@ A: Five sections: *Se i giovani* (1) | *trovassero buoni lavori / un buon lavoro
 Q: [4 marks] ★★ Leggi il testo. Segna le QUATTRO affermazioni corrette. *«A Latina ho lavorato dieci ore al giorno per cinque euro l'ora, senza contratto», racconta Moussa, 34 anni, arrivato dal Mali nel 2019. «Il caporale ci veniva a prendere alle quattro del mattino e ci portava ai campi. Dormivamo in una casa con altri nove uomini. Poi ho conosciuto un sindacalista che mi ha aiutato a trovare un contratto regolare. Oggi lavoro in una cooperativa e guadagno meno di un italiano, ma ho i documenti e le ferie. Non voglio tornare indietro.»* A Moussa è arrivato nel 2019. B Moussa lavorava otto ore al giorno. C Moussa non aveva un contratto. D Il caporale lo portava al lavoro. E Moussa dormiva da solo. F Un sindacalista lo ha aiutato. G Oggi guadagna più di un italiano. H Moussa è tornato in Mali. I Moussa è arrivato dall'Albania.
 H: Only four are true: check each letter against one sentence.
 A: A (1) C (1) D (1) F (1). The traps: B (ten hours), E (with nine other men), G (he earns less), H (he does not want to go back) and I (from Mali).
-Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mio nonno partì per il Belgio nel 1955, a ventidue anni, per lavorare in una miniera. Dopo l'incidente di Marcinelle del 1956, che uccise 136 italiani, la famiglia gli chiese di tornare. Lui rimase. "Se fossi tornato", diceva, "oggi non avrei una casa a Charleroi." Quando morì, fu seppellito nel suo paese in Abruzzo, accanto ai genitori.»* (a) In che anno partì il nonno? (1) (b) Perché la famiglia gli chiese di tornare? (1) (c) Che cosa fece lui? (1) (d) Che cosa diceva? Da' due particolari. (2) (e) Che cosa significa, secondo te, il fatto che fu seppellito in Abruzzo? (3)
+Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mio nonno partì per il Belgio nel 1955, a ventidue anni, per lavorare in una miniera. Dopo l'incidente di Marcinelle del 1956, che uccise 136 italiani, la famiglia gli chiese di tornare. Lui rimase. "Se fossi tornato", diceva, "oggi non avrei una casa a Charleroi." Quando morì, fu seppellito nel suo paese in Abruzzo, accanto ai genitori.»* (seppellito = buried; miniera = mine) (a) In che anno partì il nonno? (1) (b) Perché la famiglia gli chiese di tornare? (1) (c) Che cosa fece lui? (1) (d) Che cosa diceva? Da' due particolari. (2) (e) Che cosa significa, secondo te, il fatto che fu seppellito in Abruzzo? (3)
 H: In (e) you must infer: use the end of the text as evidence.
 A: (a) Nel 1955 (1). (b) Dopo l'incidente di Marcinelle / dopo la morte dei 136 italiani (1). (c) Rimase (in Belgio) (1). (d) *Se fosse tornato* (1) *oggi non avrebbe una casa a Charleroi* (1). (e) Any three reasonable inferences: *non aveva dimenticato il paese d'origine* (1); *il legame con la famiglia e la terra restava forte* (1); *l'emigrato vive tra due mondi* (1); *il ritorno simbolico dopo la morte* (1). Max 3.
 Q: [12 marks] ★★★ Speaking, statement A, compulsory question 1: *Quali sono, secondo te, i principali ostacoli all'integrazione degli immigrati in Italia?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
@@ -625,11 +627,11 @@ A: Six sections: *Se l'Italia avesse offerto* (1) | *più canali legali* (1) | *
 
 :::quiz
 ? What was the result of the citizenship referendum of 8–9 June 2025?
-+ Yes won about 65.5% of the votes, but turnout was 30.6%, below the quorum, so the question failed
++ Yes won about 65% of the votes, but turnout was under 31%, below the quorum, so the question failed
 - Yes won and citizenship now requires only five years of residence
 - No won with about 65% of the votes
 - The referendum was not held because of the quorum
-> The law did not change: a referendum is valid only if more than half of the electorate votes. Among those who voted, Yes had 65.5%.
+> The law did not change: a referendum is valid only if more than half of the electorate votes. Among those who voted, Yes had 65.3%.
 ? What did law 199 of 2016 change?
 + It rewrote the crime of *intermediazione illecita e sfruttamento del lavoro* so that the employer who uses exploited labour can also be punished
 - It legalised the recruitment of farm workers through intermediaries
@@ -648,12 +650,12 @@ A: Six sections: *Se l'Italia avesse offerto* (1) | *più canali legali* (1) | *
 - 150,000 and 91,220
 - 141,000 and 217,448
 > 6,630,284 is the total registered in the AIRE at 1 January 2026; 150,000 is the graduates lost by the South in 2019–2025; 141,000 is ISTAT's figure for 2024; 217,448 is the number of new citizens in 2024.
-? What is the third person plural of the passato remoto of *emigrare*?
+? Which of these forms is the passato remoto, a tense you must recognise in a text?
 + emigrarono
 - emigravano
 - emigreranno
 - hanno emigrato
-> The passato remoto of a regular *-are* verb ends in *-arono* in the third person plural. *Emigravano* is the imperfetto, *emigreranno* the future and *hanno emigrato* a (wrongly formed) passato prossimo: *emigrare* takes *essere*, so *sono emigrati*.
+> The passato remoto of a regular *-are* verb ends in *-arono* in the third person plural; in your own answers use the passato prossimo (*sono emigrati*) instead. *Emigravano* is the imperfetto, *emigreranno* the future and *hanno emigrato* a (wrongly formed) passato prossimo: *emigrare* takes *essere*, so *sono emigrati*.
 ? What does *il tasso di occupazione delle donne non comunitarie è del 45,7%* tell you?
 + Fewer than half of non-EU women of working age have a job, against 76.6% of non-EU men
 - 45.7% of non-EU women are unemployed
@@ -673,7 +675,7 @@ A: Six sections: *Se l'Italia avesse offerto* (1) | *più canali legali* (1) | *
 - [ ] I can explain marginalisation and alienation with examples: *caporalato* (law 199 of 2016, the case of Satnam Singh), unequal work and school chances, and the difficulty of identity for the second generation.
 - [ ] I can explain how foreigners become Italian (law 91 of 1992), the June 2025 referendum and the *ius scholae* debate, giving both sides.
 - [ ] I can describe Italian emigration from 1876 to today, with Marcinelle and the Fondazione Migrantes and ISTAT figures, and say what it does to the places that lose people.
-- [ ] I can use the passato remoto, reported speech, *ne* and *ci*, past hypotheses and *affinché / purché / a meno che non* to talk about migration.
+- [ ] I can recognise the passato remoto and use reported speech, *ne* and *ci*, past hypotheses and *affinché / purché / a meno che non* to talk about migration.
 - [ ] I can answer Paper 1 reading and listening questions on migration in Italian, and translate a passage into English and into Italian, section by section.
 - [ ] I can answer the compulsory questions on a migration stimulus card with sourced facts, balanced arguments and natural interaction.
 :::
@@ -684,11 +686,11 @@ A: Six sections: *Se l'Italia avesse offerto* (1) | *più canali legali* (1) | *
 - Reception: CAS (extraordinary) and SAI; EU Pact on Migration and Asylum from 12 June 2026; Italy–Albania protocol (November 2023) debated.
 - *Caporalato*: article 603-bis, law 199 of 2016; Satnam Singh (Latina, June 2024); the first-instance sentence of 8 July 2026 was 16 years.
 - Unequal chances: non-EU employment 76.6% (men) against 45.7% (women), 2025; one third of pupils with non-Italian citizenship choose a *liceo*, against 54% of Italians.
-- Citizenship: law 91 of 1992 (*ius sanguinis*, 18 for those born in Italy, ten years of residence); 217,448 acquisitions in 2024, about 196,000 in 2025; referendum of 8–9 June 2025: turnout 30.6%, Yes 65.5%, quorum not reached; *ius scholae* not law.
+- Citizenship: law 91 of 1992 (*ius sanguinis*, 18 for those born in Italy, ten years of residence); 217,448 acquisitions in 2024, about 196,000 in 2025; referendum of 8–9 June 2025: turnout 29.9% (30.6% in Italy alone), Yes 65.3%, quorum not reached; *ius scholae* not law.
 - Emigration: about 27 million (24–27) between 1876 and 1976; 1913 over 870,000; Marcinelle, 8 August 1956, 262 dead, 136 Italians; Article 35 of the Constitution.
 - Today: 6,630,284 in the AIRE (1 January 2026); 91,220 registered as emigrants in 2025, 47.5% aged 18–34; ISTAT: 109,000 left in 2025 (141,000 in 2024), net −53,000; the South lost 150,000 young graduates 2019–2025.
 - Law 74 of 2025: two-generation limit on citizenship by descent; Constitutional Court sentence 63 of 2026 rejected most challenges.
-- Grammar: passato remoto, reported speech, *ne / ci*, *se* + pluperfect subjunctive + conditional perfect, *affinché / purché / a meno che non*.
+- Grammar: passato remoto (recognise it; use the passato prossimo in your own answers), reported speech, *ne / ci*, *se* + pluperfect subjunctive + conditional perfect, *affinché / purché / a meno che non*.
 - Translation is marked by sections, 1 mark each. Into Italian: accent and spelling slips are tolerated, verb and adjective endings are not.
 :::
 

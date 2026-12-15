@@ -65,14 +65,15 @@ for s in ["**66,296** people landed in 2025, against **66,617** in 2024 (−0.48
 ok("employment gap 30.9 points", round(76.6 - 45.7, 1) == 30.9)
 ok("fewer than half of non-EU women work", 45.7 < 50)
 ok("2025 acquisitions fell from 2024", 196_000 < 217_448)
-ok("referendum shares add to 100", round(65.5 + 34.5, 1) == 100.0)
-ok("turnout below the quorum", 30.6 < 50)
+ok("referendum shares add to 100", round(65.3 + 34.7, 1) == 100.0)
+ok("official totals: 9,748,806 Yes + 5,172,207 No gives 65.3 / 34.7", (round(9748806 / (9748806 + 5172207) * 100, 1), round(5172207 / (9748806 + 5172207) * 100, 1)) == (65.3, 34.7))
+ok("turnout 15,315,092 of 51,301,377 electors is 29.9%", round(15315092 / 51301377 * 100, 1) == 29.9)
+ok("turnout below the quorum", 29.9 < 50 and 30.6 < 50)
 ok("four labour questions over 80%", 80 < 81)
-ok("about 4.6 million No votes is 34.5% of about 13.3 million valid votes", 13e6 < 4.6e6 / 0.3451 < 13.6e6)
-ok("two out of three", abs(0.655 - 2 / 3) < 0.02)
+ok("two out of three", abs(0.653 - 2 / 3) < 0.02)
 for s in ["**76.6% for men but only 45.7% for women**, a gap of 30.9 points", "against **54%** of Italians", "more than 94 Italians of Albanian origin",
           "the figure is 73 per 100", "**217,448** acquisitions of citizenship, 91.9% of them by non-EU citizens", "residence (over 42%) and minors who acquired it through a parent (31.7%)",
-          "about **196,000** (ISTAT)", "**Turnout: 30.6%.**", "**65.5% voted Yes and 34.5% voted No** (about 4.6 million No votes)",
+          "about **196,000** (ISTAT)", "**Turnout: 29.9%**", "**65.3% voted Yes (9.7 million) and 34.7% voted No (5.2 million)**",
           "the four labour questions each received over 80% Yes", "**8 and 9 June 2025**", "**halve from ten to five the years of legal residence**",
           "**law 91 of 5 February 1992**", "**ten years** of legal residence", "**Law 199 of 29 October 2016**", "article 603-bis",
           "**17 June 2024**", "**19 June 2024**", "**8 July 2026**", "**16 years**", "31-year-old Indian farm worker",

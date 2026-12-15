@@ -412,7 +412,7 @@ Q: [8 marks] ★★★ Leggi la notizia e rispondi in italiano. *Ieri sera tre e
 H: Answer in short phrases; do not copy a whole sentence.
 A: (a) Tre escursionisti (1). (b) Dalla nebbia (1). (c) Intorno a mezzanotte (1). (d) Dai soccorritori (1). (e) È stato ricoverato (per ipotermia) (1). (f) Sono stati dimessi (stamattina) (1). (g) Fino a lunedì (1). (h) Di evitare la zona (1).
 Q: [6 marks] ★★★ Each sentence has one mistake. Rewrite it correctly. (i) *Le leggi sono approvato dal Parlamento.* (ii) *Si affitta camere in centro.* (iii) *Il museo è venuto inaugurato ieri.* (iv) *I diritti vanno difeso.* (v) *Si è arrivato tardi.* (vi) *Sono stata data una risposta.* (I was given an answer.)
-A: (i) *Le leggi sono approvate dal Parlamento.* (1) (ii) *Si affittano camere in centro.* (1) (iii) *Il museo è stato inaugurato ieri.* (1) (iv) *I diritti vanno difesi.* (1) (v) *Si è arrivati tardi.* (1) (vi) *Mi è stata data una risposta.* (1) (*mi* because the English says "I"; any indirect pronoun would be as good: *Le è stata data una risposta*).
+A: (i) *Le leggi sono approvate dal Parlamento.* (1) (ii) *Si affittano camere in centro.* (1) (iii) *Il museo è stato inaugurato ieri.* (1) (iv) *I diritti vanno difesi.* (1) (v) *Si è arrivati tardi.* (1) (vi) *Mi è stata data una risposta.* (1) (*mi* because the English says "I").
 :::
 
 :::try Stretch for A*

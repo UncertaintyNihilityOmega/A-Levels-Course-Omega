@@ -62,6 +62,9 @@ Learn each word with its article. The first table is the core; the second gives 
 | i giovani laureati | young graduates |
 | il lavoro da remoto, lo smart working | remote working |
 | lo stabilimento, la fabbrica, l'acciaieria | plant, factory, steelworks |
+| il tirocinio | internship, traineeship |
+| lo stipendio | salary |
+| l'affitto | rent |
 | la cassa integrazione | state pay for workers whose firm has cut hours or stopped work |
 | gli investimenti, le infrastrutture | investments, infrastructure |
 | i fondi europei | EU funds |
@@ -268,9 +271,9 @@ Take SVIMEZ's figures: Mezzogiorno +9.5%, Centro-Nord +6.6% between 2021 and 202
 
 Step 1: relative growth. If one area grows 9.5% and the other 6.6%, the first grows by a factor 1.095 ÷ 1.066 = 1.0272 compared with the second, about 2.7% more in four years.
 Step 2: apply it to the gap as an illustration (GDP per head and GDP are not the same thing, so this is a rough picture only). If the South produces 1 for every 1.75 produced in the Centro-Nord (1 ÷ 1.75 = 0.571), four years of faster growth lift this to 0.571 × 1.0272 = 0.587, a ratio of 1.70.
-Step 3: how long would parity take at that pace? You need 1.0272 to multiply 4 years' worth until it reaches 1.75: (ln 1.75 ÷ ln 1.0272) × 4 is about 83 years.
+Step 3: how long would parity take at that pace? Multiply 1.0272 by itself again and again: after 21 steps (21 × 4 = 84 years) it reaches about 1.75, so more than eighty years.
 
-*Crescere più in fretta non basta: con questo ritmo ci vorrebbero più di ottant'anni per chiudere il divario.* This is **my own illustration**, not a forecast by SVIMEZ or ISTAT; it shows why economists say the South needs several decades of faster growth, not four good years.
+*Crescere più in fretta non basta: con questo ritmo ci vorrebbero più di ottant'anni per chiudere il divario.* This is an illustration, not a forecast by SVIMEZ or ISTAT; it shows why economists say the South needs several decades of faster growth, not four good years.
 :::
 
 ## Movement today: who leaves, who comes back
@@ -565,7 +568,7 @@ Section 4: *partono ancora.*
 
 Sections 2, 3 and 4 are correct (3 marks).
 
-**Section 1 is wrong: *benché* needs the subjunctive: *Benché il Sud sia cresciuto*.** Pearson says verb endings must be correct in Paper 2 Section A; an indicative where the conjunction requires a subjunctive is a wrong verb form, so I would expect it to lose the section (this is my reading, not a quotation of a rule). Total: 3 out of 4.
+**Section 1 is wrong: *benché* needs the subjunctive: *Benché il Sud sia cresciuto*.** Pearson says verb endings must be correct in Paper 2 Section A; an indicative where the conjunction requires a subjunctive is a wrong verb form, so the section scores 0. Total: 3 out of 4.
 
 The fix: after *benché, sebbene, nonostante che, affinché, purché* the verb is subjunctive. If you want to keep the indicative, change the conjunction: *Anche se il Sud è cresciuto più rapidamente…*
 :::
@@ -645,7 +648,7 @@ Q: [6 marks] ★★ Translate into English: *Il South working è nato durante la
 A: Six sections, 1 mark each: South working began / started / was born during the pandemic (1) | Some workers returned / have returned to the South (1) | but continue to work (1) | for northern companies / firms (1) | In this way / So they earn more (1) | and spend less on rent (1). Reject "is born" (wrong tense: the verb is a past event) and "for companies of the North" if the meaning is unclear.
 Q: [5 marks] ★★ Translate into Italian: "The South has lost many young graduates. Without jobs, they cannot stay."
 A: Five sections: *Il Sud ha perso* (1) | *molti giovani laureati* (1) | *Senza lavoro* (1) | *non possono* (1) | *restare* (1). *Molti* agrees with *giovani laureati* (masculine plural); *ha perso* uses *avere*; *senza lavoro* has no article.
-Q: [6 marks] ★★ Read this transcript of a radio phone-in, then summarise in Italian, in short phrases, what Anna says about (a) her family and her job (3 points) and (b) her hopes (3 points). *«Mi chiamo Anna e abito a Taranto. Mio padre ha lavorato per trent'anni in acciaieria, e anche mio nonno. Oggi molti suoi colleghi sono in cassa integrazione e non sanno se il lavoro tornerà. Io ho studiato ingegneria e vorrei restare, ma qui non ci sono molte alternative. Se lo Stato investisse in altri settori, come il turismo o le energie rinnovabili, forse potrei restare.»*
+Q: [6 marks] ★★ Read this transcript of a radio phone-in, then summarise in Italian, in short phrases, what Anna says about (a) her family (3 points) and (b) herself and her hopes (3 points). *«Mi chiamo Anna e abito a Taranto. Mio padre ha lavorato per trent'anni in acciaieria, e anche mio nonno. Oggi molti suoi colleghi sono in cassa integrazione e non sanno se il lavoro tornerà. Io ho studiato ingegneria e vorrei restare, ma qui non ci sono molte alternative. Se lo Stato investisse in altri settori, come il turismo o le energie rinnovabili, forse potrei restare.»*
 H: Use short phrases, not single words, and change *io* to *lei* and *mio padre* to *suo padre* where needed.
 A: (a) *il padre ha lavorato trent'anni in acciaieria* (1); *anche il nonno* (1); *molti colleghi del padre sono in cassa integrazione / non sanno se il lavoro tornerà* (1). (b) *ha studiato ingegneria* (1); *vorrebbe restare (a Taranto)* (1); *se lo Stato investisse in altri settori (turismo, energie rinnovabili) forse potrebbe restare / ora non ci sono molte alternative* (1).
 Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«A Matera, Pietro ha aperto un laboratorio di ceramica con due amici. All'inizio i parenti dicevano che era una follia. Oggi il laboratorio dà lavoro a sette persone e vende in tutta Europa. "Non volevo andare via", racconta Pietro. "Volevo costruire qualcosa qui."»* (a) Che cosa ha aperto Pietro? (1) (b) Con chi? (1) (c) Che cosa dicevano i parenti all'inizio? (1) (d) Quante persone lavorano oggi nel laboratorio? (1) (e) Dove vende i suoi prodotti? (1) (f) Secondo te, perché Pietro dice che voleva costruire qualcosa «qui»? Da' tre ragioni possibili. (3)
@@ -662,10 +665,10 @@ Q: [6 marks] ★★★ Translate into Italian: "The researcher said that if the 
 H: "Said that" is in the past, and the sentence contains a hypothesis: *se* + imperfect subjunctive, then conditional.
 H: "Would be able to work" is the conditional of *potere* + infinitive.
 A: Six sections: *La ricercatrice ha detto* (1) | *che se il Sud avesse* (1) | *più asili nido* (1) | *più donne* (1) | *potrebbero* (1) | *lavorare* (1). *Avesse* is the imperfect subjunctive of *avere*; *potrebbero* is the third person plural conditional of *potere*, agreeing with *donne*. A conditional perfect (*avrebbero potuto lavorare*) would also be understood in reported speech, but the present conditional is right for a situation still open.
-Q: [12 marks] ★★★ ISTAT's preliminary estimates for 2025 give an increase in the number of employed people of 1.5% in the Mezzogiorno (1.1% in Italy), while ISTAT's net internal migration rate for the Sud was −2.6 per thousand in the same year. In Italian, in about 120 words, explain what these two facts together suggest about the southern labour market, as you would in the broadening part of Task 1.
+Q: [12 marks] ★★★ ISTAT's preliminary estimates for 2025 give an increase in the number of employed people of 1.5% in the Mezzogiorno (1.1% in the Centro), while ISTAT's net internal migration rate for the Sud was −2.6 per thousand in the same year. In Italian, in about 120 words, explain what these two facts together suggest about the southern labour market, as you would in the broadening part of Task 1.
 H: The paradox: more jobs and still more people leaving. Ask whether the jobs are of the right kind or in the right places.
 H: A perceptive answer links this to the 70,000 new workers aged 25–34 out of 568,000 (SVIMEZ).
-A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzogiorno, più della media nazionale, eppure il Sud continua a perdere abitanti: il saldo migratorio interno è di meno 2,6 ogni mille residenti. Secondo me questi due dati insieme mostrano che il problema non è soltanto la quantità di lavoro, ma la sua qualità: la SVIMEZ calcola che, tra i 568.000 occupati in più dal 2021 al 2025, solo 70.000 abbiano tra i 25 e i 34 anni. Quindi i posti aumentano, ma non sono per i giovani, o non sono abbastanza stabili e ben pagati per convincerli a restare. Se le imprese offrissero contratti migliori, credo che il saldo migratorio migliorerebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects two figures, adds a third and concludes; AO3 10–12 for *eppure*, the subjunctive *abbiano*, *se* + imperfect subjunctive + conditional, and the varied connectors.
+A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzogiorno, più che nel Centro e nel Nord, eppure il Sud continua a perdere abitanti: il saldo migratorio interno è di meno 2,6 ogni mille residenti. Secondo me questi due dati insieme mostrano che il problema non è soltanto la quantità di lavoro, ma la sua qualità: la SVIMEZ calcola che, tra i 568.000 occupati in più dal 2021 al 2025, solo 70.000 abbiano tra i 25 e i 34 anni. Quindi i posti aumentano, ma non sono per i giovani, o non sono abbastanza stabili e ben pagati per convincerli a restare. Se le imprese offrissero contratti migliori, credo che il saldo migratorio migliorerebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects two figures, adds a third and concludes; AO3 10–12 for *eppure*, the subjunctive *abbiano*, *se* + imperfect subjunctive + conditional, and the varied connectors.
 :::
 
 :::quiz
@@ -680,7 +683,7 @@ A: A model: *Nel 2025 il numero degli occupati è aumentato dell'1,5% nel Mezzog
 - 1861
 - 1992
 - 2021
-> Law 646 of 10 August 1950. 1861 is the unification of Italy, 1992 is the year of the anti-mafia murders, and 2021 is the year of the PNRR.
+> Law 646 of 10 August 1950. 1861 is the unification of Italy, 1992 is the year of citizenship law 91, and 2021 is the year of the PNRR.
 ? According to ISTAT, how does the Centro-Nord's GDP per head in 2024 compare with the Mezzogiorno's?
 + About 1.75 times as high
 - About 3 times as high

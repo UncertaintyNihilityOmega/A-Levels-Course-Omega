@@ -69,6 +69,8 @@ Theme 2 is **La cultura politica ed artistica nei Paesi di lingua italiana**, so
 | il testimone, l'inchiesta | witness, investigation (by a journalist) |
 | l'editore | publisher, owner |
 | essere di parte | to be biased |
+| fidarsi di | to trust |
+| i ricavi | revenue, income |
 
 :::def La libertà di espressione
 The right to say and publish one's thoughts without prior permission or censorship. In Italy it is guaranteed by Article 21 of the Constitution of 1948.
@@ -110,7 +112,7 @@ Italian television began on **3 January 1954**, when RAI (*Radiotelevisione Ital
 
 - **Control.** Until 1975 the government oversaw RAI. **Law 103 of 1975** moved the control to Parliament, which was meant to make RAI more pluralist. In practice it led to the *lottizzazione*: each main party had its own channel and its own news programme.
 - **Governance.** A further reform (**law 220 of 2015**) is generally read as giving the government of the day more influence over the choice of the managing director, so the question of political control has never gone away.
-- **Today.** In its 2026 report RSF writes that RAI is facing a resurgence of "direct interference" meant to turn it into a propaganda tool of the government, and that journalists' unions condemn the growing political pressure on public media.
+- **Today.** In its 2026 report Reporters Without Borders (RSF) writes that RAI is facing a resurgence of "direct interference" meant to turn it into a propaganda tool of the government, and that journalists' unions condemn the growing political pressure on public media.
 
 :::tip Explain *lottizzazione* in one sentence
 *La lottizzazione è la spartizione dei posti in RAI tra i partiti: ogni partito ha i suoi giornalisti, il suo telegiornale e il suo canale.* A clear definition like this is exactly the "pertinent information" the AO4 grid asks for.
@@ -163,7 +165,7 @@ These numbers allow a three-step argument: fewer people pay, fewer people trust,
 
 Italy is unusual in Western Europe because journalists who investigate organised crime and corruption are threatened and sometimes live under police protection. In its 2026 report RSF says that about twenty journalists live under permanent police protection, and describes attacks on their homes and cars.
 
-- **Giancarlo Siani**, a young journalist, was murdered by the Camorra in 1985.
+- **Giancarlo Siani**, a young journalist, was murdered by the Camorra (the mafia of Naples and Campania) in 1985.
 - **Roberto Saviano**, author of *Gomorra* (2006) about the Camorra, has lived under police protection for almost twenty years.
 - **Federica Angeli**, a reporter who wrote about the mafia in Ostia, near Rome, has lived with a police escort.
 - **Sigfrido Ranucci**, who presents the RAI investigative programme *Report* and has been under police protection since 2021, was targeted on the night of 16 October 2025, when a bomb destroyed his car outside his home in Pomezia, south of Rome. Nobody was hurt, and the anti-mafia prosecutors in Rome opened an investigation.
@@ -231,7 +233,7 @@ The media affect politics in three ways that you can name and illustrate:
 2. **They affect trust.** With only 32% of Italians trusting the news in 2026, citizens are more open to simple claims on social media, and to politicians who speak directly to them, bypassing journalists.
 3. **They can be a check on power.** Investigative programmes and papers expose scandals, which is why threats to journalists matter for democracy and not only for the journalists.
 
-A balanced answer also gives the other side: the supporters of rules such as the 2024 decree argue that they protect the presumption of innocence (the usual argument for such rules; my summary, not a quotation), while RSF says they limit transparency. In the exam, say who holds which view and why, rather than choosing a side by instinct.
+A balanced answer also gives the other side: the supporters of rules such as the 2024 decree argue that they protect the presumption of innocence (the usual argument for such rules, summarised here, not quoted), while RSF says they limit transparency. In the exam, say who holds which view and why, rather than choosing a side by instinct.
 
 ## The media in other Italian-speaking communities
 
@@ -397,7 +399,7 @@ How an examiner would cut and mark it:
 | 16 dove le informazioni false | where false information | where the false informations |
 | 17 circolano molto più rapidamente. | circulate / spread much more quickly | circulate much more rapid |
 | 18 Per questo è necessario | For this reason it is necessary / That is why it is necessary | For this is necessary |
-| 19 che la scuola insegni | that schools teach / that school should teach | that the school teaches (accepted only if the sentence reads well) |
+| 19 che la scuola insegni | that schools teach / that the school teaches / that school should teach | that the school taught |
 | 20 a leggere i giornali con spirito critico. | to read newspapers critically / with a critical spirit | to read the journals with critical spirit |
 
 The sections that catch most candidates:
@@ -422,8 +424,8 @@ Use the self-check below. Write your translation in the box without looking at t
 :::tip Choices that make translating into Italian safer
 - *La RAI* is feminine, and so is *la televisione*: *la televisione pubblica*, not *il televisione*. *Il servizio pubblico* is masculine.
 - With *i partiti* (masculine plural), a participle after *avere* does not change: *hanno scelto*, not *hanno scelti*.
-- "Only 8% of Italians pay" takes a singular verb in careful Italian (*l'8% degli italiani paga*), but a plural (*pagano*) is common and probably accepted; I would use the singular.
-- After *affinché* the subjunctive is compulsory: *possano*, not *possono* (my reading of Pearson's rule on verb forms).
+- "Only 8% of Italians pay" takes a singular verb in careful Italian (*l'8% degli italiani paga*), but a plural (*pagano*) is common; in your own answers use the singular *paga*.
+- *Affinché* needs the subjunctive: *possano*, not *possono*.
 :::
 
 :::eg Spot the error: a student's translation of "Journalists who write about the mafia are often threatened, and some live under police protection."
@@ -514,20 +516,20 @@ A: For example: *Senza stampa libera i cittadini non possono controllare chi gov
 :::try Exam practice ★ to ★★★
 Q: [4 marks] ★ Leggi il testo e scegli la conclusione corretta di ogni frase. *«Io mi informo su Instagram e su TikTok», dice Marta, 16 anni, di Padova. «Il telegiornale lo guardano i miei genitori. Qualche volta le notizie sono false: una volta ho condiviso un video e poi ho scoperto che era vecchio di tre anni. Adesso controllo sempre la data e cerco la stessa notizia su un sito di un giornale.»* (i) Marta si informa soprattutto … A in televisione B sui social C sui giornali di carta. (ii) Il telegiornale lo guardano … A i genitori di Marta B Marta e gli amici C i nonni. (iii) Una volta Marta ha condiviso … A una notizia vera B un video vecchio di tre anni C un articolo del padre. (iv) Adesso Marta … A non usa più i social B controlla la data e cerca un'altra fonte C legge solo il telegiornale.
 A: (i) B (1) (ii) A (1) (iii) B (1) (iv) B (1).
-Q: [6 marks] ★★ Translate into English: *Nel 2026 l'Italia è scesa al cinquantaseiesimo posto nella classifica sulla libertà di stampa. Secondo l'organizzazione, la RAI subisce interferenze politiche dirette.*
-A: Six sections, 1 mark each: In 2026 (1) | Italy fell / dropped to 56th place (1) | in the press freedom ranking (1) | According to the organisation (1) | the RAI suffers / is subject to (1) | direct political interference (1). Reject "Italy is descended" and "second to the organisation".
+Q: [6 marks] ★★ Translate into English: *Nel 2026 l'Italia è scesa al cinquantaseiesimo posto nella classifica sulla libertà di stampa. Secondo Reporter senza frontiere, la RAI subisce interferenze politiche dirette.*
+A: Six sections, 1 mark each: In 2026 (1) | Italy fell / dropped to 56th place (1) | in the press freedom ranking (1) | According to Reporters Without Borders (1) | the RAI suffers / is subject to (1) | direct political interference (1). Reject "Italy is descended" and "second to Reporters Without Borders".
 Q: [5 marks] ★★ Translate into Italian: "Journalists must be able to work without fear. Nobody should be threatened because of what he writes."
 A: Five sections: *I giornalisti devono poter* (1) | *lavorare* (1) | *senza paura.* (1) | *Nessuno dovrebbe essere minacciato* (1) | *per quello che scrive* (1). *Dovrebbe* is the conditional of *dovere*, "should"; *minacciato* is masculine singular, agreeing with *nessuno*.
 Q: [6 marks] ★★ Read this transcript of a radio phone-in, then summarise in Italian, in short phrases, (a) how Franco and his granddaughter get the news (3 points) and (b) what he thinks about it (3 points). *«Da ragazzo guardavamo il telegiornale tutti insieme, a cena. Oggi mia nipote legge le notizie su Instagram. Mi preoccupa, perché non sa distinguere una notizia vera da una falsa. Però ha ragione quando dice che i telegiornali sono noiosi e troppo lunghi. Io vorrei che a scuola si studiasse come funzionano i giornali.»*
 H: Use short phrases, not single words, and change *io* to *lui* where needed.
 A: (a) *guardavano il telegiornale tutti insieme* (1); *a cena* (1); *la nipote legge le notizie su Instagram* (1). (b) *è preoccupato: la nipote non sa distinguere il vero dal falso* (1); *i telegiornali sono noiosi / troppo lunghi* (1); *vorrebbe che a scuola si studiasse come funzionano i giornali* (1).
-Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Quando Elisa ha pubblicato l'inchiesta sul sindaco, ha ricevuto una telefonata anonima: "Smetti di scrivere." Non ha smesso. Il giorno dopo il direttore le ha consigliato di prendersi una settimana di ferie, ma lei è rimasta in redazione. "Se mi fermo", ha pensato, "hanno vinto loro."»* (a) Che cosa ha pubblicato Elisa? (1) (b) Che cosa ha ricevuto? (1) (c) Che cosa le hanno detto? (1) (d) Che cosa le ha consigliato il direttore? (1) (e) Che cosa ha fatto lei? (1) (f) Che cosa pensa Elisa che succeda se si ferma? (1) (g) Secondo te, perché Elisa non ha smesso? (2)
+Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Quando Elisa ha pubblicato l'inchiesta sul sindaco, ha ricevuto una telefonata anonima: "Smetti di scrivere." Non ha smesso. Il giorno dopo il direttore le ha consigliato di prendersi una settimana di ferie, ma lei è rimasta in redazione. "Se mi fermo", ha pensato, "hanno vinto loro."»* (sindaco = mayor; ferie = holiday; redazione = newsroom; smettere = to stop) (a) Che cosa ha pubblicato Elisa? (1) (b) Che cosa ha ricevuto? (1) (c) Che cosa le hanno detto? (1) (d) Che cosa le ha consigliato il direttore? (1) (e) Che cosa ha fatto lei? (1) (f) Che cosa pensa Elisa che succeda se si ferma? (1) (g) Secondo te, perché Elisa non ha smesso? (2)
 H: In (g) you must infer: no sentence gives the answer. Use her last thought as evidence.
 A: (a) Un'inchiesta sul sindaco (1). (b) Una telefonata anonima (1). (c) «Smetti di scrivere» (1). (d) Di prendersi una settimana di ferie (1). (e) È rimasta in redazione / non ha smesso (1). (f) Che hanno vinto loro / i minacciatori vincono (1). (g) Any two reasonable inferences: *non vuole farsi intimidire* (1); *crede che i cittadini abbiano il diritto di sapere* (1); *per lei il lavoro è una missione* (1).
 Q: [12 marks] ★★★ Speaking, statement A, compulsory question 1: *Secondo te, perché è importante che la RAI sia indipendente dalla politica?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
 H: Use the history: the 1975 law, *lottizzazione*, and what RSF says in 2026.
 H: Bring in one exact figure, one example from outside Italy (the Swiss vote of 2026), and finish with a conclusion and a question to the examiner.
-A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: a **definition** (*il servizio pubblico deve informare tutti, non un partito*); the **history** (*dal 1975 il controllo passò al Parlamento, ma questo portò alla lottizzazione*); the **evidence** (*nel 2026 Reporter senza frontiere scrive che la RAI subisce interferenze dirette e che i sindacati dei giornalisti denunciano le pressioni della politica; l'Italia è scesa al 56° posto*); a **comparison** (*in Svizzera, nel marzo 2026, il 62% ha votato per difendere il servizio pubblico: i cittadini sanno che è un bene comune*); a **conclusion** (*l'indipendenza non è un lusso, è una condizione della democrazia*); a question (*Lei crede che sia possibile separare del tutto i media dalla politica?*). An answer with only opinions and no fact stays in 4–6; one with facts listed but not weighed reaches 7–9.
+A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: a **definition** (*il servizio pubblico deve informare tutti, non un partito*); the **history** (*dal 1975 il controllo è passato al Parlamento, ma questo portò alla lottizzazione*); the **evidence** (*nel 2026 Reporter senza frontiere scrive che la RAI subisce interferenze dirette e che i sindacati dei giornalisti denunciano le pressioni della politica; l'Italia è scesa al 56° posto*); a **comparison** (*in Svizzera, nel marzo 2026, il 62% ha votato per difendere il servizio pubblico: i cittadini sanno che è un bene comune*); a **conclusion** (*l'indipendenza non è un lusso, è una condizione della democrazia*); a question (*Lei crede che sia possibile separare del tutto i media dalla politica?*). An answer with only opinions and no fact stays in 4–6; one with facts listed but not weighed reaches 7–9.
 :::
 
 :::try Stretch for A*
@@ -577,7 +579,7 @@ A: A model: *Tra il 2023 e il 2026 l'Italia è scesa di quindici posti nella cla
 - They abolished the licence fee.
 - They approved a cut to 200 francs by a small majority.
 - They voted to close RSI.
-> The initiative «200 franchi bastano!» was rejected by about 62% and by all the cantons (RSI). The government's own proposal for a smaller reduction was not the issue on the ballot.
+> The initiative «200 franchi bastano!» was rejected by about 62% and by all the cantons (RSI).
 ? In Paper 2, a student writes *I giornalisti sono minacciate*. What happens to that section?
 + It scores 0, because the participle must agree with *i giornalisti*: *minacciati*.
 - It scores 1, because the meaning is clear.

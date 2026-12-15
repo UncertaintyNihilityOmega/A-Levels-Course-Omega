@@ -9,7 +9,7 @@
 Music is the easiest sub-theme to talk about and the hardest to talk about well. Everyone has an opinion on a song, but the exam rewards opinions that are backed by facts, dates and a developed argument. Italian music is also a good window on the whole country: Sanremo is watched by millions on one night, a singer-songwriter from Genoa wrote in dialect and changed what a song could be, and a rock band from Rome won Eurovision for a country that had not won for thirty-one years. This chapter gives you the facts, the Italian to evaluate them, and the grammar of description (comparing, the passive, relative clauses, concession) that turns "I like it" into an A* answer.
 :::
 
-**Before you start**, you should know the past tenses from [Talking about the past: passato prossimo and imperfetto](#ita.f.past) and agreement from [Nouns, articles and adjectives: gender and agreement](#ita.f.nouns). This chapter also gives a first taste of the passive, relative pronouns and the subjunctive after *benché*, taught fully in [The passive, si impersonale and si passivante](#ita.g.passive), [Relative pronouns and complex sentences](#ita.g.relatives) and [The subjunctive (1): present and past](#ita.g.subj1).
+**Before you start**, you should know the past tenses from [Talking about the past: passato prossimo and imperfetto](#ita.f.past) and agreement from [Nouns, articles and adjectives: gender and agreement](#ita.f.nouns). This chapter uses the passive, relative pronouns and the subjunctive after *benché*, which you met in [The passive, si impersonale and si passivante](#ita.g.passive), [Relative pronouns and complex sentences](#ita.g.relatives) and [The subjunctive (1): present and past](#ita.g.subj1).
 
 :::try Warm-up
 Q: Put *vincere* (to win) into the passato prossimo: "Måneskin won the contest in 2021". (from [Talking about the past](#ita.f.past))
@@ -70,6 +70,9 @@ Learn each word with its article, and say it aloud. The first table is the core;
 | il successo, il fenomeno | success, phenomenon |
 | la lirica, l'opera | opera, an opera |
 | dialettale | in dialect |
+| i ricavi | revenue, income |
+| la vetrina | showcase, shop window |
+| sostenere | to support; to maintain (that), to claim |
 
 :::def Il cantautore (la canzone d'autore)
 A singer who writes both the words and the music of their own songs. The *cantautori* appeared in Italy from the late 1950s and 1960s, and the *canzone d'autore* treats the song as a literary form, with serious lyrics about love, society and politics.
@@ -249,7 +252,7 @@ Five structures turn a description into an evaluation. Each is taught fully in a
 
 The passive says what happens to the subject. With *essere* the participle agrees with the subject, with *venire* it describes an ongoing event, and with *andare* it expresses obligation.
 
-:::key Three ways to form the passive
+:::key Four ways to say it
 - *essere* + participle: *La canzone è stata scritta da un cantautore.* (The song was written by a singer-songwriter.)
 - *venire* + participle: *Il Festival viene seguito da milioni di persone.* (is followed by millions)
 - *andare* + participle (must be): *I testi di De André vanno letti con attenzione.* (must be read carefully)
@@ -410,7 +413,7 @@ How an examiner would cut and mark it:
 
 The sections that catch most candidates:
 
-- **Section 4**: *è stato trasmesso* is a passive in the passato prossimo; "was broadcast" (or "has been broadcast" if the sentence allows it), never "is broadcast", which loses the past.
+- **Section 4**: *è stato trasmesso* is a passive in the passato prossimo; "was broadcast", never "is broadcast", which loses the past.
 - **Section 10**: *non vinceva* is an imperfetto in a "since" clause; English needs the pluperfect, "had not won since 1990".
 - **Section 14**: *eppure* means "and yet", a contrast. "Even though" is a different word (*anche se*).
 - **Section 16**: *riescono a* is "manage to / succeed in"; *farsi ascoltare* is "get oneself listened to". Translate the meaning ("cannot get heard"), not word by word.
@@ -430,7 +433,7 @@ Use the self-check below. Write your translation in the box without looking at t
 :::tip Choices that make translating into Italian safer
 - *Il cantautore* is the word for singer-songwriter: do not write *il cantante-autore*. The plural is *i cantautori*.
 - "Songs" are feminine plural, so a pronoun that replaces them is *le*: *le ascoltano*, not *li ascoltano*.
-- After *pensano che* the verb is subjunctive (*siano*). The indicative (*sono*) is the commonest mistake; I would not count on an examiner forgiving it, because mood is grammar (my reading of Pearson's rule on verb endings).
+- After *pensano che* the verb is subjunctive (*siano*). The indicative (*sono*) is the commonest mistake. Mood is a verb ending, so the indicative here loses the section.
 - *Diritto* ("right") is also a legal word; the expression is *avere diritto a* + noun and *avere il diritto di* + verb.
 :::
 
@@ -493,7 +496,7 @@ The top AO1 band asks you to take the lead "consistently" and to elicit views an
 :::
 
 :::tip Prepare the broadening part
-After the card questions, the examiner moves to the rest of Theme 2: the media and cultural heritage. Link music to them: Sanremo is a television event, so it belongs to [Theme 2: the media](#ita.t2.media); and festivals, customs and local music belong to [Theme 2: cultural heritage: festivals, customs and traditions](#ita.t2.festivals). Opera and the *canto a tenore* are on UNESCO's lists, which is a bridge to heritage.
+After the card questions, the examiner moves to the rest of Theme 2: the media and cultural heritage. Link music to them: Sanremo is a television event, so it belongs to [Theme 2: the media](#ita.t2.media); and festivals, customs and local music belong to [Theme 2: cultural heritage: festivals, customs and traditions](#ita.t2.festivals). Opera and the *canto a tenore* (Sardinian polyphonic singing by four male voices) are on UNESCO's lists, which is a bridge to heritage.
 :::
 
 :::board
@@ -504,7 +507,7 @@ Pearson's AS Italian (8IN0) is a separate qualification. The specification says 
 Q: Give the Italian, with the article: (a) singer-songwriter (b) the lyrics (c) the charts (d) vinyl record.
 A: (a) *il cantautore* (or *la cantautrice*) (b) *il testo* (c) *la classifica* (d) *il vinile* (or *il disco in vinile*).
 Q: Translate into Italian: "Sanremo is the most watched programme on Italian television."
-A: *Sanremo è il programma più visto della televisione italiana.* After a superlative with a place, English "on" becomes *di* or the article-with-preposition: *della televisione*.
+A: *Sanremo è il programma più visto della televisione italiana.* After a superlative with a place, *della televisione italiana*: after a superlative Italian says "of" (*di* + *la*), not "on".
 Q: Make the sentence passive: *Un cantautore ha scritto questa canzone.*
 A: *Questa canzone è stata scritta da un cantautore.* The participle *scritta* agrees with *canzone*.
 Q: Correct the mood: *Benché il rap è molto popolare, non piace a tutti.*
@@ -525,7 +528,7 @@ A: (i) B (1) (ii) A (1) (iii) B (1) (iv) B, *è più veloce, ma a volte dice cos
 Q: [6 marks] ★★ Translate into English: *Fabrizio De André nacque a Genova nel 1940. Scrisse canzoni sugli emarginati e pubblicò nel 1984 un album cantato in dialetto genovese.*
 A: Six sections, 1 mark each: Fabrizio De André was born (1) | in Genoa in 1940 (1) | He wrote songs (1) | about outsiders / the marginalised (1) | and in 1984 released / published (1) | an album sung in Genoese dialect (1). Accept "Genoese" or "the dialect of Genoa". Reject "he is born" (the passato remoto is a simple past) and "emarginati = emigrants".
 Q: [5 marks] ★★ Translate into Italian: "The festival is followed by millions of people, although the audience has fallen."
-A: Five sections: *Il Festival viene seguito / è seguito* (1) | *da milioni di persone,* (1) | *benché* (1) | *il pubblico* (1) | *sia calato / sia diminuito* (1). The passive with *venire* or *essere*, and *benché* + perfect subjunctive (*sia calato*, with *essere* because *calare* is intransitive). *Benché* + indicative is wrong.
+A: Five sections: *Il Festival viene seguito / è seguito* (1) | *da milioni di persone,* (1) | *benché* (or *sebbene*) (1) | *il pubblico* (1) | *sia calato / sia diminuito* (1). The passive with *venire* or *essere*, and *benché* + perfect subjunctive (*sia calato*, with *essere* because *calare* is intransitive). *Benché* + indicative is wrong.
 Q: [6 marks] ★★ Read this transcript of a radio phone-in, then summarise in Italian, in short phrases, what Marco says about (a) why he went to Sanremo (3 points) and (b) what he thought of the festival (3 points). *«Sono andato a Sanremo con mia sorella perché volevo vedere il Festival dal vivo, almeno una volta. Abbiamo aspettato quattro ore fuori dal teatro per vedere i cantanti sul tappeto rosso. Il Festival non mi è piaciuto molto: le canzoni erano tutte uguali. Però l'atmosfera nella città era fantastica, e mia sorella è stata contentissima.»*
 H: Use short phrases, not single words, and change *io* to *lui* where needed.
 A: (a) *è andato con la sorella* (1); *voleva vedere il Festival dal vivo* (1); *almeno una volta* (1). (b) *non gli è piaciuto molto / le canzoni erano tutte uguali* (1); *l'atmosfera in città era fantastica* (1); *la sorella è stata contentissima* (1).
@@ -546,7 +549,7 @@ A: Six sections: *Se il festival non esistesse* (1) | *i giovani cantanti* (1) |
 Q: [12 marks] ★★★ The FIMI report says that streaming earned €340 million of a €513.4 million market in 2025, and that vinyl grew by 24.2%. In Italian, in about 120 words, explain what these two facts together suggest about how Italians listen to music, as you would in the broadening part of Task 1.
 H: Compute first: 340 divided by 513.4 is about 66%. Then ask what the vinyl rise adds: is it nostalgia, or a new way to support an artist?
 H: A perceptive answer says the two trends do not contradict each other: streaming is for listening, vinyl for owning and showing support.
-A: A model: *Nel 2025 lo streaming ha portato 340 milioni di euro, circa il 66% del mercato musicale italiano, che valeva 513,4 milioni. Allo stesso tempo, il vinile è cresciuto del 24,2%. Secondo me questi due dati insieme mostrano che gli italiani non hanno abbandonato i dischi, ma li usano in modo diverso: lo streaming serve per ascoltare ogni giorno, mentre il vinile è un oggetto che si compra per sostenere un artista e per averne un ricordo. Il vero problema non è lo streaming, bensì la distribuzione dei guadagni: se gli artisti guadagnassero di più per ogni ascolto, i concerti non sarebbero l'unica fonte di reddito. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two figures (perceptive), draws a conclusion and justifies it; AO3 10–12 for *bensì*, *se* + imperfect subjunctive + conditional, and the varied structures.
+A: A model: *Nel 2025 lo streaming ha portato 340 milioni di euro, circa il 66% del mercato musicale italiano, che valeva 513,4 milioni. Allo stesso tempo, il vinile è cresciuto del 24,2%. Secondo me questi due dati insieme mostrano che gli italiani non hanno abbandonato i dischi, ma li usano in modo diverso: lo streaming serve per ascoltare ogni giorno, mentre il vinile è un oggetto che si compra per sostenere un artista e per averne un ricordo. Il vero problema non è lo streaming, bensì la distribuzione dei guadagni: se gli artisti guadagnassero di più per ogni ascolto, i concerti non sarebbero l'unica fonte di reddito. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two figures (perceptive), draws a conclusion and justifies it; AO3 10–12 for *bensì* (= but rather), *se* + imperfect subjunctive + conditional, and the varied structures.
 :::
 
 :::quiz

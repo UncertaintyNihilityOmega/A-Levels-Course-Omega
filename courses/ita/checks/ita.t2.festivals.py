@@ -46,7 +46,7 @@ ok("starts 3 April, ends 26 July", days[0][:2] == (4, 3) and days[-1][0] == 7 an
 ok("3 April 2026 is a Friday (the first day)", datetime.date(2026, 4, 3).weekday() == 4)
 ok("average about 7.7", round(5_000_000 / 650_000, 1) == 7.7 and 5 < 5_000_000 / 650_000 < 10)
 for k in ("**60 days** between **3 April and 26 July**", "**more than €5 million** from **more than 650,000 day visitors**",
-          "at least €7.7 for each payer (5,000,000 divided by 650,000)"):
+          "about €7.7 for each payer (5,000,000 divided by 650,000)"):
     has("Venice", k)
 
 # --- calendar and dates ---
