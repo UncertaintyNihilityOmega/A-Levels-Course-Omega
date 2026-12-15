@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-15 · FIX · 37 REVIEW items closed on ita.t4.regime, war, liberation, republic, rise, ita.t2.media, ita.s.reading, listening, toenglish, toitalian, ita.sp.card: glosses added before use, first-person hedges rewritten, Rome 19 July 1943 'more than 500 bombers' and 16 Oct 1943 '1,259 arrested, about two hundred children' made identical in war and liberation, Aventine 26-27 June, Republic grid and passage 1 of toenglish corrected (1949 holiday, eight remoti), passage 2 now 107 words, toitalian section 13 answers, card referendum figures 29,9% and 65,3%; check and phone pass on all 11
+Last: 2026-12-15 · FIX · READER/ORGANIZER items closed on ita.s.essay (works box, 40 per cent, one chosen-question-number instruction, glosses, Pirandello, spot-error and quiz fixes, hedges), ita.w.study, ita.w.paura (ending stated, Sergio order, seven families), ita.w.pantaloni (first-person narration, four roles, remoto to prossimo), ita.s.toitalian, ita.t4.liberation, and model answers moved from remoto to passato prossimo in ita.t4.regime, war, liberation, republic; check and phone pass
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

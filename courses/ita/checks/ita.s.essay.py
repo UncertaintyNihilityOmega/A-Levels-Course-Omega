@@ -127,7 +127,7 @@ def terms(rs):
 nl, nt, nf = terms(lit), terms(thea), terms(film)
 print("terms:", nl, nt, nf, "total", nl + nt + nf)
 ok("more than 50 terms", nl + nt + nf > 50)
-ok("literary rows", len(lit) == 26)
+ok("literary rows", len(lit) == 27)
 for t in ["la trama", "il narratore", "il punto di vista", "la metafora", "la similitudine", "il primo piano", "la carrellata", "il montaggio", "la colonna sonora",
           "la voce fuori campo", "il bianco e nero", "la messa in scena", "la didascalia", "il romanzo di formazione", "il finale aperto"]:
     has("terminology", t)

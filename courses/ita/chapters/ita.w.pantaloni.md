@@ -12,7 +12,7 @@
 **Before you start**, you should know how to build a critical essay from [Writing a critical essay in Italian](#ita.s.essay) and the study routine in [How to study a literary work or a film](#ita.w.study). The family laws of the twentieth century are in [Theme 1: the changing Italian family](#ita.t1.family), and you will use the passive and the relative pronouns from [The passive, si impersonale and si passivante](#ita.g.passive) and [Relative pronouns and complex sentences](#ita.g.relatives).
 
 :::try Warm-up
-Q: How do you say "she is considered a cheat" with *venire* and a past participle, and what does *venire* add? (from [The passive, si impersonale and si passivante](#ita.g.passive))
+Q: How do you say "she is considered a liar" with *venire* and a past participle, and what does *venire* add? (from [The passive, si impersonale and si passivante](#ita.g.passive))
 A: *Viene considerata una bugiarda.* With *venire* the passive describes the action of judging, as it happens: society keeps judging her. With *essere* (*è considerata*) the sentence can describe a state.
 Q: Which law of 1970 made divorce legal, and what changed for husband and wife in 1975? (from [Theme 1: the changing Italian family](#ita.t1.family))
 A: Law 898 of 1 December 1970 made divorce legal. The family-law reform of 1975 (law 151) made husband and wife equal in law and ended the legal role of the husband as head of the family (*il capofamiglia*).
@@ -67,7 +67,7 @@ Two ideas from this history matter for the novel. First, **honour is attached to
 The second part of the context is **the South and work**. Women's lives in the South were, and are, shaped by lower employment and by the family as an institution: see [Theme 1: the world of work](#ita.t1.work) and [Theme 3: the North/South divide](#ita.t3.northsouth). In the novel the North is a place of escape, and the sample indicative content notes that zia Vannina dreamed of running away to the North with a married man.
 
 :::tip Context in one sentence
-*In un paese siciliano in cui l'onore della famiglia dipende dalla condotta delle donne, il desiderio di Annetta di portare i pantaloni non è un capriccio ma una sfida all'ordine sociale.* One precise sentence like this does more than a paragraph of history.
+*In un paese siciliano in cui l'onore della famiglia dipende dalla condotta delle donne, il desiderio di Annetta di portare i pantaloni non è un capriccio ma una sfida all'ordine sociale.* (*Un capriccio* = a whim; *una sfida* = a challenge.) One precise sentence like this does more than a paragraph of history.
 :::
 
 ## The story, stage by stage
@@ -190,7 +190,7 @@ Eight themes is too many to learn equally. Choose **three**, for example gender 
 
 ## Form and narrative technique
 
-**Point of view.** The narration follows Annetta; reviews describe her as the narrator. The reader sees the village through her eyes, so the injustice is *felt*, not argued. The story is told simply and directly, in a young person's voice, and some critics find it simple, even didactic. In an essay you can evaluate this: the simplicity makes the violence clear and the story accessible, but it also leaves less room for ambiguity in the adult characters.
+**Point of view.** Annetta is the narrator: she tells her own story in the first person (*io*), so we know only what she sees, feels and understands. The reader sees the village through her eyes, so the injustice is *felt*, not argued. The story is told simply and directly, in a young person's voice, and some critics find it simple, even didactic. In an essay you can evaluate this: the simplicity makes the violence clear and the story accessible, but it also leaves less room for ambiguity in the adult characters.
 
 **Structure.** The book is short and moves in clear steps: the three attempts to be free, the punishment, the house of the aunt and uncle, the climax and the ending. It reads like a series of *experiments* followed by a *trial*. This progression gives the novel the shape of a *romanzo di formazione*, a growth by failure.
 
@@ -270,7 +270,7 @@ AO3 rewards variety, complex structures and the right terminology. These are the
 GCSE-style: *Annetta vuole i pantaloni ma i genitori non vogliono e lei è triste.*
 
 Step 1: say what the trousers mean, in a relative clause: *Annetta vuole i pantaloni, che per lei sono il simbolo della libertà.*
-Step 2: add the opposition with a concession: *Per quanto i pantaloni siano solo un capo di abbigliamento, i genitori li considerano un segno di disonore.*
+Step 2: add the opposition with a concession: *Per quanto i pantaloni siano solo un capo di abbigliamento, i genitori li considerano un segno di disonore.* (*Un capo di abbigliamento* = a garment; *il disonore* = dishonour.)
 Step 3: add a hypothesis that proves the point: *Se fosse un ragazzo, nessuno la punirebbe.*
 
 Final version: *Annetta vuole i pantaloni, che per lei sono il simbolo della libertà; per quanto siano soltanto un capo di abbigliamento, i genitori li considerano un segno di disonore, e se fosse un ragazzo nessuno la punirebbe.* A relative (*che… sono*), a concession (*per quanto… siano*), a hypothesis (*se fosse… punirebbe*) and an idea, in one sentence.
@@ -278,7 +278,7 @@ Final version: *Annetta vuole i pantaloni, che per lei sono il simbolo della lib
 
 ## How to plan a question on this novel
 
-Every question belongs to a family. Decide which, and use the skeleton; each gives three lines of argument, to be adapted.
+Every question belongs to a family. Decide which, and use the skeleton; each gives three lines of argument, to be adapted. The five skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character has the first two; theme, setting and context, and genre or purpose follow "Representation"; title or symbol and technique are the fourth; statement has the fifth.
 
 :::key Skeletons for the families of question
 - **A character** (*Analizza il ruolo di… / Esamina l'importanza di…*): (1) what the character does; (2) what the character shows about a theme; (3) how the character affects Annetta or the plot; link to the context.
@@ -290,10 +290,10 @@ Every question belongs to a family. Decide which, and use the skeleton; each giv
 
 ## Two full model essays, marked
 
-Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and indicative content is not exhaustive.
+Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg Volevo i pantaloni · *Analizza il ruolo di Angelina nel romanzo.*
-> **Introduzione.** In *Volevo i pantaloni* Angelina non è soltanto un'amica di Annetta: è la guida attraverso cui la protagonista scopre un modo diverso di vivere. Analizzerò il suo ruolo come modello di libertà, come mezzo di accesso a un mondo che Annetta non conosce e come figura il cui esempio ha un prezzo.
+> **Introduzione.** In *Volevo i pantaloni* Angelina non è soltanto un'amica di Annetta: è la guida attraverso cui la protagonista scopre un modo diverso di vivere. Analizzerò il suo ruolo come modello di libertà, come mezzo di accesso a un mondo nuovo, come figura il cui esempio ha un prezzo e come motore della trama.
 >
 > Angelina rappresenta anzitutto un modello. Dopo aver tentato di farsi suora e di diventare un maschio, Annetta cerca in lei la terza via per ottenere la libertà che i pantaloni simboleggiano: poiché nel paese la donna libera è chiamata «puttana», decide di diventare ciò che gli altri temono. La scelta è ironica: Annetta non rifiuta l'insulto, lo adotta.
 >
@@ -307,7 +307,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss of the hard parts.** *Guida* = guide; *mezzo di accesso* = a way in; *terza via* = third way; *il trucco* = make-up; *avvia* = starts; *denunciare* = to denounce, to report. One quotation is used, the insult «puttana», which Pearson's mark scheme uses for the label society puts on a woman who steps out of line: check the exact form (and the dialect form) in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -332,13 +332,13 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 >
 > Inoltre Nicola non è soltanto un marito imposto. Può essere letto come un uomo più moderno degli altri e come un simbolo di speranza: se non fosse diverso dagli uomini del romanzo, il matrimonio sarebbe una prigione senza uscita, e invece lascia aperta la possibilità di un cambiamento.
 >
-> Infine la stessa esistenza del libro, scritto da un'autrice di diciannove anni, mostra una vittoria: l'opera trasforma l'esperienza di una ragazza in una denuncia pubblica, che nel paese dell'autrice provocò uno scandalo.
+> Infine la stessa esistenza del libro, scritto da un'autrice di diciannove anni, mostra una vittoria: l'opera trasforma l'esperienza di una ragazza in una denuncia pubblica, che nel paese dell'autrice ha provocato uno scandalo.
 >
 > **Conclusione.** In conclusione, l'affermazione è giustificata se per sconfitta si intende il ritorno a un ruolo tradizionale, non se si intende la perdita della voce. Annetta cede sul matrimonio, ma non sul silenzio: la sua ribellione cambia forma e trova nella denuncia la propria espressione.
 
 **English gloss.** *Resa* = surrender; *benché sappiano* = although they know; *voltarsi dall'altra parte* = to look away; *imposto* = imposed; *scandalo* = scandal. The essay uses one word from the novel's world as a title of its theme (*pantaloni*) and no quotation. Its facts (the marriage to Nicola, the report to the police, the parents sending her to the uncle although they know the danger, Cardella's age, the scandal) come from Pearson's materials and reference works and are to be checked in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -370,10 +370,10 @@ Student's paragraph:
 **Repair, in three moves.**
 
 1. *A claim that answers the question*: *Il padre ha il ruolo di incarnare il potere maschile in una società patriarcale.*
-2. *The evidence, placed and turned into argument*: *Quando Annetta vuole portare i pantaloni, il padre risponde con la violenza e con la regola che essi spettano soltanto agli uomini.*
+2. *The evidence, placed and turned into argument*: *Quando Annetta vuole portare i pantaloni, il padre risponde con la violenza e la famiglia con la regola che essi spettano soltanto agli uomini.*
 3. *The analysis and the link*: *Il suo comportamento non nasce soltanto dal carattere: riflette una mentalità in cui l'autorità dell'uomo è una questione d'onore, e rende così Annetta una vittima del sistema oltre che di una persona.*
 
-**Result.** *Il padre ha il ruolo di incarnare il potere maschile in una società patriarcale. Quando Annetta vuole portare i pantaloni, risponde con la violenza e con la regola che essi spettano soltanto agli uomini. Il suo comportamento non nasce soltanto dal carattere: riflette una mentalità in cui l'autorità dell'uomo è una questione d'onore, e rende così Annetta una vittima del sistema oltre che di una persona.* The same facts now prove one idea.
+**Result.** *Il padre ha il ruolo di incarnare il potere maschile in una società patriarcale. Quando Annetta vuole portare i pantaloni, il padre risponde con la violenza e la famiglia con la regola che essi spettano soltanto agli uomini. Il suo comportamento non nasce soltanto dal carattere: riflette una mentalità in cui l'autorità dell'uomo è una questione d'onore, e rende così Annetta una vittima del sistema oltre che di una persona.* The same facts now prove one idea.
 :::
 
 :::eg Spot the error: the language of a 4–6 paragraph
@@ -386,7 +386,7 @@ Find the errors and say what they cost.
 **1.** *Credo che Annetta è* → *sia*: a verb of opinion takes the subjunctive.
 **2.** *Lei e andata* → *è andata*: *e* for *è* is a different word (*e* is "and"). Pearson's 2025 report says the accent on *è* is part of the verb and *e* is rejected in a translation; in an essay it counts against accuracy.
 **3.** *lo zio è stata arrestato* → *è stato arrestato*: the participle agrees with *zio* (masculine). One slip of this kind does not hinder meaning.
-**4.** The paragraph also **invents** the arrest: the sources I have used say that Annetta reports her uncle to the police, not that he is arrested. A claim that is not in the novel is worse than a language error, because it shows that the evidence is not secure.
+**4.** The paragraph also **invents** the arrest: the sources say that Annetta reports her uncle to the police, not that he is arrested. A claim that is not in the novel is worse than a language error, because it shows that the evidence is not secure.
 
 Three language slips keep accuracy in the middle bands and one invented fact keeps AO4 low. The fix: *Credo che Annetta sia coraggiosa perché denuncia lo zio: andare alla polizia di notte, in un paese in cui tutti tacciono, è un atto di rottura.*
 :::
@@ -435,7 +435,7 @@ H: Is Annetta's wish for freedom the wish of a person, or of a woman in a societ
 H: Use the symbol of the trousers: the object, the freedom, the equality, the insult.
 A: Indicative content: a thesis such as *i due aspetti non si separano: la libertà che Annetta cerca è negata proprio perché è una donna*; for: the wish is a universal desire and the structure of the story (the attempts) is about freedom; against: every obstacle is specific to women (the honour code, the insult, the uncle's abuse, the marriage) and the male characters are not punished for the same acts. A top-band answer defines the two terms, weighs both sides and ends with a verdict with a degree.
 Q: ★★★ In four sentences, compare the law of 1981 on the *matrimonio riparatore* with the novel of 1989, and say what the novel shows about the effect of the law.
-A: A model: *Nel 1981 la legge 442 abolì il matrimonio riparatore, che permetteva a chi aveva commesso una violenza di evitare la pena sposando la vittima. Il romanzo, pubblicato otto anni dopo, descrive un paese in cui la legge era cambiata, ma la mentalità no: l'onore della famiglia contava ancora più della sicurezza di una ragazza. Il matrimonio finale di Annetta con Nicola, che molti lettori leggono come un compromesso, mostra quanto fosse difficile liberarsi dalle aspettative della società. Il romanzo diventa così una testimonianza sul ritardo tra la legge e i costumi.*
+A: A model: *Nel 1981 la legge 442 ha abolito il matrimonio riparatore, che permetteva a chi aveva commesso una violenza di evitare la pena sposando la vittima. Il romanzo, pubblicato otto anni dopo, descrive un paese in cui la legge era cambiata, ma la mentalità no: l'onore della famiglia contava ancora più della sicurezza di una ragazza. Il matrimonio finale di Annetta con Nicola, che molti lettori leggono come un compromesso, mostra quanto fosse difficile liberarsi dalle aspettative della società. Il romanzo diventa così una testimonianza sul ritardo tra la legge e i costumi.*
 :::
 
 :::quiz
@@ -496,7 +496,7 @@ A: A model: *Nel 1981 la legge 442 abolì il matrimonio riparatore, che permette
 - [ ] I can analyse at least three themes (gender roles, honour, violence and silence) with episodes from the beginning, middle and end.
 - [ ] I can explain the four levels of the symbol of the trousers and how its meaning changes.
 - [ ] I can name and use the narrative techniques: point of view, structure by attempts, irony, the village as chorus, contrast and register.
-- [ ] I can plan an answer to the five families of question in ten minutes.
+- [ ] I can plan an answer to any of the seven families of question (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement) in ten minutes, using the five skeletons.
 - [ ] I can write a 300–350-word essay in Italian with a thesis, A-P-A-C paragraphs and complex language, and mark it against the three grids.
 :::
 

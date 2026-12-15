@@ -49,7 +49,7 @@ The voice that tells the story. In *Io non ho paura* it is Michele's own: a firs
 The novel is both a **thriller** (a child, a secret, a crime and a race against time) and a **coming-of-age story**. Examiners expect you to treat it as the second as well as the first: the kidnapping is the event, but Michele's change is the subject.
 
 :::warn Your own copy is the authority
-This chapter retells and analyses the novel in its own words. The novel is in copyright, so nothing is copied from it, and the few words quoted are short and marked. The details of a plot come from Pearson's own materials, from reference works and from several summaries; where sources differ I say so. Read the book, keep your copy open, and check every detail you plan to use in an essay: a wrong name or a wrong order of events costs credit, and a precise reference is the best evidence you can give.
+This chapter retells and analyses the novel in its own words. The novel is in copyright, so nothing is copied from it, and the few words quoted are short and marked. The details of a plot come from Pearson's own materials, from reference works and from several summaries; where sources differ, the chapter says so. Read the book, keep your copy open, and check every detail you plan to use in an essay: a wrong name or a wrong order of events costs credit, and a precise reference is the best evidence you can give.
 :::
 
 ## Italy in 1978: the world behind the novel
@@ -78,14 +78,14 @@ The table gives the story in seven stages, in the order of the novel. Names and 
 |---|---|---|
 | 1. The forfeit | In the heat of summer 1978, Michele, nine, races across the wheat fields with the village children, who are led by the boy nicknamed Teschio (Skull). He falls behind to help his little sister Maria. The forfeit (*la penitenza*) is meant for Barbara, the girl who always comes last, and Michele takes it on in her place. At an abandoned farmhouse (*il casolare*) he finds a covered hole, and in the hole he sees a figure he cannot understand. He tells no one. | the setting; curiosity turning into fear; the start of the tension |
 | 2. The prisoner | Michele goes back and discovers that the figure is a boy of his own age, alive, chained, dirty and thirsty. He brings him water and food. Filippo is a kidnapped child from a rich family of the North. | the relationship; Michele's courage; the contrast between children and adults |
-| 3. The secret at home | Michele's father, a man who is often away working in the North, comes home. A friend of the father, Sergio, arrives to stay. Michele begins to realise, from small signs and from the television, that the people around him are involved in the kidnapping, and that includes his own parents. | dramatic irony; the family as a place of fear; the loss of innocence |
+| 3. The secret at home | Michele's father, a man who is often away working in the North, comes home. A friend of the father, Sergio, arrives to stay. Michele begins to realise, from small signs and from the television (which shows the appeal of Filippo's mother, while the kidnappers answer with threats against the boy if the ransom is not paid), that the people around him are involved in the kidnapping, and that includes his own parents. | dramatic irony; the family as a place of fear; the loss of innocence |
 | 4. The friendship | Michele keeps visiting. A friendship grows between the two boys, and Filippo comes to see Michele as his protector (the Pearson sample materials give his name for him: *angelo custode*, "guardian angel"). | solidarity; the importance of the relationship for both boys |
 | 5. The betrayal | Michele tells his best friend Salvatore about the boy, and Salvatore passes the secret on. Felice catches Michele, and the adults find out that he knows. His father forbids him to go back. Michele disobeys, but finds the hole empty: the gang has moved Filippo. | betrayal; disobedience as the way to adulthood; the father–son relationship |
 | 6. The decision | The police are getting closer. The adults, tense and quarrelling, decide that the boy must be got rid of. Michele overhears what they say. That night he leaves the house alone. | the climax of the tension; the adults' complicity; courage against fear |
-| 7. The night | Michele crosses the dark countryside, finds Filippo in his new prison (another hole, in a ravine) and helps him out. His father arrives in the dark. Most summaries say that the father fires a shot, thinking the figure is Filippo, and that Michele is wounded. The novel ends with Michele in his father's arms, in the noise of helicopters, between consciousness and unconsciousness. | the ending as an open and painful image; guilt; the father's love and responsibility |
+| 7. The night | Michele crosses the dark countryside, finds Filippo in his new prison (another hole, in a ravine) and helps him out. His father arrives in the dark and, mistaking Michele for Filippo, shoots him. The novel ends with Michele in his father's arms, in the noise of helicopters (*gli elicotteri*), between consciousness and unconsciousness. | the ending as an open and painful image; guilt; the father's love and responsibility |
 
-:::warn The ending needs your own reading
-Summaries agree that Michele is shot by mistake by his father and that the novel ends with the arrival of rescuers, with a helicopter overhead, but they differ on small points, such as where the bullet hits him. Read the last pages of your copy twice and make your own note of exactly what happens and what the narrator does and does not say. An essay on the ending must be precise, and you must not claim more than the text shows.
+:::warn The ending: check the small details in your own copy
+The ending is as stage 7 says: the father shoots Michele by mistake, thinking he is Filippo, and helicopters are overhead. Summaries differ only on small details, such as where the bullet hits him. Read the last pages of your copy twice and make your own note of exactly what happens and what the narrator does and does not say. An essay on the ending must be precise, and you must not claim more than the text shows.
 :::
 
 Stages 1 to 3 are the *discovery* of the secret; stages 4 and 5 are its *cost* (a friendship that deepens, a trust that is betrayed); stages 6 and 7 are the *choice*. If you can say in one sentence what each of the three phases adds to Michele's growth, you have the shape of almost every essay on the novel.
@@ -127,7 +127,7 @@ Stages 1 to 3 are the *discovery* of the secret; stages 4 and 5 are its *cost* (
 <text class="tl" x="277" y="98">amico di</text>
 <line class="ln" x1="269" y1="138" x2="269" y2="170"/>
 <text class="tl" x="277" y="158">la banda</text>
-</svg><figcaption>The main characters of the novel. Each horizontal line joins a child to an adult connected with him or her; each vertical line shows a link inside the children's group (left) or the adults' group (right). Felice is the young man to whom Salvatore passes the secret; the mother's part in the plot is for you to check in your copy.</figcaption></figure>
+</svg><figcaption>The main characters of the novel. Each horizontal line joins a child to an adult connected with him or her; each vertical line shows a link inside the children's group (left) or the adults' group (right). Felice is the young man to whom Salvatore passes the secret; the mother's part in the plot is for you to check in your copy. Words: *ostaggio* = hostage, *la banda* = the gang, *amico di* = friend of, *figlio di / figlia di* = son / daughter of, *tradimento* = betrayal.</figcaption></figure>
 :::
 
 **Michele Amitrano** is the narrator and the centre of the novel. He is nine, a boy of the village who plays, obeys, is afraid of the dark and of his own imagination, and loves his father and his little sister. The novel's title makes him a boy who says he is not afraid, while the story shows how much he is. Three things make him a strong subject for essays. First, he *changes*: the boy who takes on a forfeit to spare a girl at the start is, at the end, a boy who crosses the dark countryside alone to do what no adult will do. Second, his change comes from **choices**, not from events: he returns to the hole, he disobeys his father, he leaves home at night. Third, he is **limited**: because he is nine, he sees things he cannot fully understand, and this limit is the novel's main technique (see below).
@@ -284,7 +284,7 @@ Final version: *Benché abbia paura, Michele va a salvare Filippo: è una scelta
 
 ## How to plan a question on this novel
 
-Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts.
+Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The five skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, setting and context, and statement have a skeleton each; title or symbol and technique follow "How is X created?"; genre or purpose follows "A theme".
 
 :::key Skeletons for the families of question
 - **A relationship or character** (*Analizza il ruolo / l'importanza di…*): (1) what the character does; (2) what the character shows about a theme; (3) how the character changes the story or another character; link to the context.
@@ -296,7 +296,7 @@ Every question belongs to a family. Decide which, and use the skeleton. The skel
 
 ## Two full model essays, marked
 
-Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and indicative content is not exhaustive.
+Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg Io non ho paura · *Esamina in che modo la narrazione in prima persona influenza la lettura del romanzo.*
 > **Introduzione.** In *Io non ho paura* la scelta di far raccontare la storia a Michele, un bambino di nove anni, non è soltanto una tecnica: determina ciò che il lettore sa, ciò che teme e ciò che giudica. Mostrerò come la prima persona limiti la conoscenza, crei tensione e renda più forte la perdita dell'innocenza.
@@ -313,7 +313,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss of the hard parts.** *Indizio* = clue; *coinvolgimento* = involvement; *sequestro* = kidnapping; *insopportabile* = unbearable; *condanna implicita* = an unspoken judgement; *cronaca* = news report; *infantile* = of a child. One short quotation is used, «angelo custode», and it is Filippo's name for Michele as the Pearson sample materials give it (check the exact form in your copy).
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -344,7 +344,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss.** *Condotta* = behaviour; *i rapitori* = the kidnappers; *prepotenza* = bullying; *penitenze* = forfeits; *travolga* = overwhelms; *si adegua* = goes along with things. The essay uses no direct quotation: its evidence is episodes (the food, the ban, Salvatore's betrayal, the father's shot) that you must check in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -423,7 +423,7 @@ A: Indicative content (any arguable thesis that names a role): *Il padre ha il r
 Q: ★★ *Analizza come Ammaniti usa la luce e il buio.* Plan three paragraphs (one line each) and name a technique for each.
 A: Indicative content: (1) the sun and the heat outside against the hole's darkness: contrast, symbol of the visible and hidden worlds; (2) the wheat, golden and beautiful, that hides the crime: ambiguity, setting; (3) the night walk of the end: darkness as the place of fear and of choice, the climax of tension. Credit also for the helicopter and the arrival of light and noise at the end if explained.
 Q: ★★ *Esamina il tema della paura nel romanzo.* List four episodes in order and say what each shows.
-A: Indicative content, in the order of the novel: the discovery of the hole (fear of the unknown); the father's ban (fear of authority); Sergio in the house (fear of the adult world); the night walk (fear overcome). The best answers conclude that courage means acting despite fear.
+A: Indicative content, in the order of the novel: the discovery of the hole (fear of the unknown); Sergio in the house (fear of the adult world); the father's ban (fear of authority); the night walk (fear overcome). The best answers conclude that courage means acting despite fear.
 Q: ★★ *Spiega perché Michele decide di disobbedire al padre.* Give three reasons, each with an episode.
 A: Indicative content: his bond with Filippo and his sense of responsibility (the visits and the food); his discovery that the adults are doing something wrong (the television, the overheard conversation); the adults' decision to harm Filippo (the final night). Analysis: the choice shows moral growth, not rebellion for its own sake.
 Q: ★★★ *«Il Sud è il vero protagonista del romanzo.» Valuta fino a che punto questa affermazione è giustificata.* Plan: points for, points against, verdict.
@@ -431,7 +431,7 @@ A: Indicative content: For: the village, its poverty and isolation make the crim
 Q: ★★★ *Esamina il significato del finale del romanzo.* Write the introduction (about 45 words).
 A: Indicative content: a thesis about the ending (for example, that it joins love and guilt, that it shows the loss of innocence, that it is open); a mention of the father and the shot; the helicopter as the outside world; the final image of the father and the son. Marks for precision about what the ending shows and for avoiding "happy" or "sad" without explanation.
 Q: ★★★ *Analizza l'importanza di Salvatore e del gruppo dei bambini.* Write one full analytical paragraph (about 80 words) in the A-P-A-C shape.
-A: A model: *Il gruppo dei bambini mostra che l'infanzia di Michele non è un mondo perfetto. Il gioco con le sue penitenze rivela una gerarchia e una crudeltà che anticipano quella degli adulti; quando poi Salvatore tradisce il segreto, la fiducia tra amici si rompe. Così il romanzo anticipa la perdita dell'innocenza prima ancora dell'arrivo degli adulti, e prepara la solitudine morale di Michele.*
+A: A model: *Il gruppo dei bambini mostra che l'infanzia di Michele non è un mondo perfetto. Il gioco con le sue penitenze rivela una gerarchia e una crudeltà che anticipano quella degli adulti: è proprio una penitenza, accettata da Michele al posto di Barbara, a portarlo davanti al buco. Quando poi Salvatore tradisce il segreto, la fiducia tra amici si rompe. Così il romanzo anticipa la perdita dell'innocenza prima ancora dell'arrivo degli adulti, e prepara la solitudine morale di Michele.*
 :::
 
 :::try Stretch for A*
@@ -440,7 +440,7 @@ H: Define *eroe*: someone who acts for others at risk to himself, or someone who
 H: Use the title: a boy who says he is not afraid, in a novel about fear.
 A: Indicative content: a thesis such as *è un eroe nel senso che sceglie il bene malgrado la paura, non nel senso che sia invincibile*; for: the food, the visits, the disobedience, the night rescue; against: he is a child, he is afraid, he partly fails (the ending), the novel gives him no triumph. A top-band answer defines the term, weighs both sides, and ends with a verdict with a degree.
 Q: ★★★ Compare the two kinds of kidnapping of 1978 (Moro and the novel's) in four sentences, and say what the novel gains by choosing the second.
-A: A model: *Nel 1978 il rapimento di Aldo Moro fu un attacco politico allo Stato; il sequestro di Filippo, invece, è un reato per denaro, commesso da persone povere contro una famiglia ricca. Il romanzo sceglie il secondo caso perché permette di mostrare il crimine da vicino, nelle case e nei campi di un villaggio, e non nei palazzi della politica. Così diventa possibile analizzare la complicità di persone comuni e il divario tra Nord e Sud. Il lettore capisce che il male non appartiene soltanto ai terroristi.*
+A: A model: *Nel 1978 il rapimento di Aldo Moro è stato un attacco politico allo Stato; il sequestro di Filippo, invece, è un reato per denaro, commesso da persone povere contro una famiglia ricca. Il romanzo sceglie il secondo caso perché permette di mostrare il crimine da vicino, nelle case e nei campi di un villaggio, e non nei palazzi della politica. Così diventa possibile analizzare la complicità di persone comuni e il divario tra Nord e Sud. Il lettore capisce che il male non appartiene soltanto ai terroristi.*
 :::
 
 :::quiz
@@ -500,7 +500,7 @@ A: A model: *Nel 1978 il rapimento di Aldo Moro fu un attacco politico allo Stat
 - [ ] I can place the novel in 1978 and in the South, with the dated facts that matter, in one precise sentence.
 - [ ] I can analyse at least three themes (loss of innocence, fear and courage, children and adults) with episodes from the beginning, middle and end.
 - [ ] I can name and use the narrative techniques: first-person narrator, limited point of view, dramatic irony, tension, symbol and setting.
-- [ ] I can plan an answer to the five families of question (character, how is X created, theme, setting, statement) in ten minutes.
+- [ ] I can plan an answer to any of the seven families of question (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement) in ten minutes, using the five skeletons.
 - [ ] I can write a 300–350-word essay in Italian with a thesis, A-P-A-C paragraphs and complex language, and mark it against the three grids.
 - [ ] I can avoid the narrative fault by turning every piece of evidence into an argument.
 :::

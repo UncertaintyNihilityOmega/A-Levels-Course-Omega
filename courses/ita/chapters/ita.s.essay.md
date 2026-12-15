@@ -6,10 +6,15 @@
 @summary How to score the 100 marks of Paper 2 that come from two essays in Italian on your set works: what the question stems *Analizza*, *Esamina*, *Spiega* and *Valuta fino a che punto* ask, a ten-minute plan, the shape of an essay (thesis, analytical paragraphs, conclusion), evidence with and without quotations, more than 50 literary and film terms, the complex language the grids reward, the faults examiners report, and two full model essays marked on all three grids.
 
 :::why
-Two essays are five sixths of Paper 2: 100 of its 120 marks, and since Paper 2 is 30 per cent of the A Level, they are 25 per cent of the whole qualification. They are also where an Italian A Level is won or lost, because three grids mark the same 330 words at once: what you say about the work (50 per cent of the essay's marks), how rich your Italian is, and how accurate it is. Most candidates know their book well enough. The marks go to the ones who answer the question set, in a planned argument, in varied and correct Italian. This chapter teaches that method; the chapters on each work give you the content.
+Two essays are five sixths of Paper 2: 100 of its 120 marks, and since Paper 2 is 30 per cent of the A Level, they are 25 per cent of the whole qualification. They are also where an Italian A Level is won or lost, because three grids mark the same 330 words at once: what you say about the work (40 per cent of the essay's marks: 20 of 50), how rich your Italian is, and how accurate it is. Most candidates know their book well enough. The marks go to the ones who answer the question set, in a planned argument, in varied and correct Italian. This chapter teaches that method; the chapters on each work give you the content.
 :::
 
-**Before you start**, you should know the relative pronouns from [Relative pronouns and complex sentences](#ita.g.relatives), the *se* clauses from [The subjunctive (2)](#ita.g.subj2) and the passive from [The passive, si impersonale and si passivante](#ita.g.passive). You can write this chapter's practice essays before you have studied a work in depth, because the model essays are on [Io non ho paura](#ita.w.paura) and [La vita è bella](#ita.w.vitabella), and the practice questions give you the facts you need. To choose and study your own two works, go on to [How to study a literary work or a film](#ita.w.study).
+**Before you start**, you should know the relative pronouns from [Relative pronouns and complex sentences](#ita.g.relatives), the *se* clauses from [The subjunctive (2)](#ita.g.subj2) and the passive from [The passive, si impersonale and si passivante](#ita.g.passive). You can write this chapter's practice essays before you have studied a work in depth, because every example here comes from two works, summarised in the box below, and the model essays are on them ([Io non ho paura](#ita.w.paura) and [La vita è bella](#ita.w.vitabella)). To choose and study your own two works, go on to [How to study a literary work or a film](#ita.w.study).
+
+:::key The two works used for examples
+- ***Io non ho paura*** (Niccolò Ammaniti, a novel, 2001): in a hot summer in a small village in the south of Italy, nine-year-old Michele finds Filippo, a kidnapped boy, chained in a hole (*il buco*, also *la buca*) hidden in the wheat fields (*il grano*). The kidnappers (*i rapitori*) include Michele's own father and the adult Sergio, a friend of the father who comes to stay. Michele brings Filippo food, disobeys his father's ban, and in the last scene crosses the fields at night to free him.
+- ***La vita è bella*** (Roberto Benigni, a film, 1997): Guido, a Jewish Italian, marries Dora and has a son, Giosuè. Father and son are deported to a camp, and Guido tells Giosuè that it is a game whose prize is a real tank (*un carro armato*), so that the boy does not understand the horror.
+:::
 
 :::try Warm-up
 Q: Complete with a relative pronoun: *Il romanzo ___ parliamo è molto famoso.* (from [Relative pronouns and complex sentences](#ita.g.relatives))
@@ -42,7 +47,7 @@ The 100 marks come from three grids, applied to each essay separately:
 Check the sums: 20 + 20 + 10 = 50 marks an essay, and two essays make 100. The language grids together (30 marks) are worth more than the content grid (20), so an essay that is brilliant on content but plain in its Italian leaves most of the 30 language marks behind. But the 2025 examiners' report also says that very good language did not rescue an essay that never answered the question. The three grids are marked separately, so you need all three: an answer to the question, in rich Italian, that is accurate enough to be read without effort.
 
 :::exam The facts to put on your hands
-Two essays; 65 minutes each; 300–350 words each; in Italian only; no copies of the works; never two films; write the number of the question you are answering at the top of each essay.
+Two essays; 65 minutes each; 300–350 words each; in Italian only; no copies of the works; never two films; mark a cross in the "Chosen question number" box on each answer page.
 :::
 
 :::def Il saggio critico (the critical essay)
@@ -87,13 +92,17 @@ The 2025 report says some candidates answered only some aspects of the question,
 A plan costs about ten minutes and saves more than ten, because an essay with a thread does not need to be rewritten in your head. The 2025 report asks candidates to plan how they will structure the answer, with an effective introduction and conclusion and arguments that link. Use these steps every time.
 
 :::steps
-1. **Read the question twice** and underline the stem, the focus and any second part. Mark a cross in the "Chosen question number" box at the top of the answer page (first page: Section B only).
+1. **Read the question twice** and underline the stem, the focus and any second part. Mark a cross in the "Chosen question number" box on the answer page (see the box below the steps).
 2. **Write your thesis in one sentence**: your answer to the question. It must be arguable ("il caldo non è solo uno sfondo ma condiziona la trama"), not a fact ("il romanzo è ambientato d'estate").
 3. **Choose three points** (four if the question has two parts) that prove the thesis. Each point must be a reason, not an event: "the heat isolates the adults", not "Michele finds Filippo".
 4. **Find the evidence for each point**: one precise episode, scene or image (and a short quotation only if you are sure of it). Write the chapter, scene or place beside it.
 5. **Name the technique** that gives each point its effect: the narrator, the setting, the camera, the music, the structure. A technique turns evidence into analysis.
 6. **Fix the order**: from the clearest point to the most important, so the essay builds, or in the order of the story if the question is about development. Write one link word between each pair (*inoltre*, *tuttavia*, *di conseguenza*).
 7. **Write the conclusion first** in one line: it must answer the question in the words of the question. If the last line of your plan does not match your thesis, change one of them now.
+:::
+
+:::tip The answer booklet
+The answer booklet has a **first-choice page** and a **second-choice page**. The first-choice page must hold a Section B essay (a literary text); the second-choice page can hold Section B or Section C (a film). On each page, mark a cross in the "Chosen question number" box so that the examiner knows which question you answered.
 :::
 
 Here is a plan for a question on a work you may know (original question): *Analizza il ruolo del caldo e del paesaggio nel romanzo* ([Io non ho paura](#ita.w.paura)).
@@ -170,7 +179,7 @@ Each body paragraph is a small argument. The most reliable pattern has four move
 :::key The A-P-A-C paragraph
 1. **Affermazione** (claim): the topic sentence, a reason that supports the thesis. *Il caldo ha una funzione precisa nella trama.*
 2. **Prova** (proof): one precise piece of evidence, an episode or image, with where it is. *Poiché gli adulti restano in casa nelle ore centrali, i bambini girano liberi per la campagna.*
-3. **Analisi** (analysis): how or why the evidence supports the claim, with a technique named. *Questa libertà rende possibile la scoperta di Filippo; il ritmo lento della narrazione rende il caldo una presenza opprimente.*
+3. **Analisi** (analysis): how or why the evidence supports the claim, with a technique named. *Questa libertà rende possibile la scoperta di Filippo; il ritmo lento della narrazione rende il caldo una presenza opprimente* (oppressive).
 4. **Collegamento** (link): a sentence that ties the paragraph back to the question and forward to the next. *Il caldo, dunque, non è solo uno sfondo: prepara il tema della perdita dell'innocenza.*
 :::
 
@@ -242,6 +251,7 @@ The AO3 range grid has a trait of its own: the use of terminology appropriate to
 | il tono | tone |
 | l'atmosfera | atmosphere |
 | l'ambientazione | setting |
+| lo sfondo | background (*non è solo uno sfondo*: it is not just a backdrop) |
 | il linguaggio, il registro | language, register |
 | il dialetto | dialect |
 | il dialogo, il monologo | dialogue, monologue |
@@ -249,7 +259,7 @@ The AO3 range grid has a trait of its own: the use of terminology appropriate to
 | il finale aperto | open ending |
 | il romanzo di formazione | coming-of-age novel |
 
-**Theatre terms** (for Pirandello)
+**Theatre terms** (for Luigi Pirandello's play *Sei personaggi in cerca d'autore*, one of the eight set literary texts; see [How to study a literary work or a film](#ita.w.study))
 
 | Italian | English |
 |---|---|
@@ -294,7 +304,7 @@ The AO3 range grid has a trait of its own: the use of terminology appropriate to
 | *rappresentare* | to represent | *Il padre rappresenta il mondo degli adulti.* |
 | *rivelare* | to reveal | *La scena rivela la paura del bambino.* |
 | *suggerire* | to suggest | *La musica suggerisce un presagio.* |
-| *simboleggiare* | to symbolise | *Il carro armato simboleggia la salvezza.* |
+| *simboleggiare* | to symbolise | *Il carro armato simboleggia la salvezza.* (the tank in *La vita è bella*) |
 | *sottolineare, evidenziare* | to stress, to highlight | *Il regista sottolinea il contrasto.* |
 | *contrapporre* | to set against | *Il romanzo contrappone i bambini agli adulti.* |
 | *riflettere, rispecchiare* | to reflect | *Il paesaggio rispecchia lo stato d'animo di Michele.* |
@@ -389,7 +399,8 @@ So: **do not panic about *il* for *la***, and **never let tense, person or Engli
 | *Nel film c'è molti personaggi.* | *Nel film ci sono molti personaggi.* | *Ci sono* + plural |
 | *Il film è circa la guerra.* | *Il film parla della guerra.* | "About" is *parlare di*, not *circa* |
 | *Lui fa il padre sembrare forte.* | *Il regista fa sembrare forte il padre.* | *Fare* + infinitive, not "make someone seem" |
-| *Michele è molto coraggioso e ha nove anni.* | *Michele, che ha nove anni, è molto coraggioso.* | Not an error: a relative clause joins two short sentences into one (complex language) |
+
+Not every plain sentence is an error: *Michele è molto coraggioso e ha nove anni* is correct Italian. Joining the two ideas, *Michele, che ha nove anni, è molto coraggioso*, is not a correction but an upgrade to complex language (a relative clause), which the range grid rewards.
 
 :::exam What to do in the last ten minutes
 Read the essay once for **verbs** (person, tense, mood), once for **agreement** (noun, article, adjective), once for **small words** (prepositions with articles, *ci*, *ne*, accents on *è*, *più*, *perché*). Then read the first and last sentences together: they must tell the same story. Fix by crossing out neatly; the report asks candidates to take care with handwriting and presentation.
@@ -401,6 +412,8 @@ The 2025 report returns to one fault again and again: answers that were "overly 
 
 :::eg Spot the weak paragraph: the story retold
 Question (original): *Esamina come cambia Michele nel corso del romanzo.*
+
+Words: *la buca* = hole, *i rapitori* = the kidnappers, *libera* = frees.
 
 Student's paragraph:
 
@@ -441,7 +454,7 @@ The counterfactual (*se… non fosse… rimarrebbe*) **proves** the point; the p
 
 ## Two full model essays, marked
 
-Each essay below is original, between 300 and 350 words, and written the way the top band asks. After each one you see how the three grids would mark it. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and the indicative content in Pearson's mark schemes is not exhaustive, so another essay on the same question could earn marks with other points. The facts about the works come from the texts and films; check them against [Io non ho paura](#ita.w.paura) and [La vita è bella](#ita.w.vitabella).
+Each essay below is original, between 300 and 350 words, and written the way the top band asks. After each one you see how the three grids would mark it. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and the indicative content in Pearson's mark schemes is not exhaustive, so another essay on the same question could earn marks with other points. The facts about the works come from the texts and films; check them against [Io non ho paura](#ita.w.paura) and [La vita è bella](#ita.w.vitabella).
 
 ### Model essay 1: an *Analizza* question
 
@@ -456,9 +469,9 @@ Each essay below is original, between 300 and 350 words, and written the way the
 >
 > **Conclusione.** In conclusione, il caldo e il paesaggio non sono elementi decorativi: favoriscono la trama, creano un'atmosfera opprimente e segnano il passaggio di Michele dall'innocenza alla consapevolezza. Benché il romanzo racconti una vicenda criminale, Ammaniti la colloca sotto la luce abbagliante dell'estate, e questo contrasto rende il male ancora più inquietante.
 
-**English gloss of the hard parts.** *Condizionare* = to shape, to influence; *a perdita d'occhio* = as far as the eye can see; *mimetizzato* = camouflaged; *si cela* = is hidden (literary); *abbagliante* = dazzling; *inquietante* = disturbing.
+**English gloss of the hard parts.** *Condizionare* = to shape, to influence; *a perdita d'occhio* = as far as the eye can see; *mimetizzato* = camouflaged; *si cela* = is hidden (literary); *abbagliante* = dazzling; *inquietante* = disturbing; *opprimente / soffocante* = oppressive / stifling; *fastidioso* = annoying; *consapevolezza* = awareness; *angoscia* = anguish; *il buco* = hole; *il grano* = wheat; *lo sfondo* = background.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -485,13 +498,13 @@ Each essay below is original, between 300 and 350 words, and written the way the
 >
 > **Conclusione.** In conclusione, l'affermazione è giustificata se significa che l'immaginazione protegge l'infanzia, non se significa che sconfigge la violenza. Benigni usa la commedia non per dimenticare l'orrore, ma per sopravvivergli, e lascia allo spettatore il compito di capirne il costo.
 
-**English gloss.** *Emblematica* = typical, representative; *menzogna* = lie; *scherzi* = jokes; *si è avverata* = has come true; *sopravvivergli* = to survive it. Two one-line quotations are used and both are exact: «Buongiorno principessa!» (the greeting Guido repeats to Dora) and «Abbiamo vinto!» (Giosuè's cry when he finds his mother again, after the tank has arrived).
+**English gloss.** *Emblematica* = typical, representative; *menzogna* = lie; *scherzi* = jokes; *si è avverata* = has come true; *sopravvivergli* = to survive it; *il carro armato* = tank; *la competizione* = competition; *deportati* = deported. Two one-line quotations are used and both are exact: «Buongiorno principessa!» (the greeting Guido repeats to Dora) and «Abbiamo vinto!» (Giosuè's cry when he finds his mother again, after the tank has arrived).
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
-| AO4 | 17 / 20 | Top band, at its foot. It weighs the statement honestly: three paragraphs for it, one against, a finale that holds both, and a verdict with a degree (*in gran parte… ma non del tutto*). Interpretations are justified by episodes and two exact quotations. Not higher because the case against is shorter than the case for, and no context (Italy's racial laws of 1938, the deportations) is brought in to widen the argument. |
+| AO4 | 17 / 20 | Top band, at its foot. It weighs the statement honestly: two paragraphs for it, one against, a finale that holds both, and a verdict with a degree (*in gran parte… ma non del tutto*). Interpretations are justified by episodes and two exact quotations. Not higher because the case against is shorter than the case for, and no context (Italy's racial laws of 1938, the deportations) is brought in to widen the argument. |
 | AO3 range | 17 / 20 | Top band: a counterfactual (*Se… fosse… sopravvivrebbe*), passives (*vengono deportati*, *viene ucciso*), relatives (*in cui*, *di cui*, *che*, *ciò che*), concessive and contrastive connectives, and film terms (*regia, voce fuori campo, commedia, struttura*). |
 | AO3 accuracy | 9 / 10 | Top band: accurate throughout. |
 | **Total** | **43 / 50** | |
@@ -511,7 +524,7 @@ Mark any essay you write against the three grids. Choose the band that best fits
 
 ## What the 2025 examiners report: faults and fixes
 
-The faults below are taken from Pearson's report on the June 2025 paper; the fixes are mine.
+The faults below are taken from Pearson's report on the June 2025 paper; the fixes are this course's advice.
 
 | Fault the report describes | What it costs | The fix |
 |---|---|---|
@@ -523,10 +536,10 @@ The faults below are taken from Pearson's report on the June 2025 paper; the fix
 | No choice made when the question asks for *the most important* | question not answered | Choose one, say why, and show why the others rank lower |
 | A response written in English | zero | Plan in English if it helps, but write the essay in Italian |
 | Two Section C questions (two films) | only one essay credited | Choose one literary text and one film, or two literary texts |
-| The chosen question number not marked | examiner confusion | Mark a cross in the "Chosen question number" box at the top of each answer page (first page: Section B only) |
+| The chosen question number not marked | examiner confusion | Mark a cross in the "Chosen question number" box on each answer page (see "The answer booklet" above) |
 | Untidy handwriting | accuracy and meaning lost | Write clearly, cross out neatly |
 
-:::eg Spot the error: five sentences, five types of error
+:::eg Spot the error: five sentences, four errors
 A student's paragraph on the film's use of the voice-over (original), with the errors an examiner would notice:
 
 1. *La voce fuori campo fa che il film sembra una favola.*
@@ -538,7 +551,7 @@ A student's paragraph on the film's use of the voice-over (original), with the e
 **Sentence 1: mother-tongue interference** ("makes the film seem like a fable" translated word for word, with the wrong mood). It hinders and may prevent meaning: write *La voce fuori campo fa sembrare il film una favola* (*fare* + infinitive) or *…ha l'effetto di far sembrare il film una favola*.
 **Sentence 2: no error.** *Racconta la storia di suo padre e di sua madre* is correct. Part of checking is recognising correct Italian: changing it to *dei suoi genitori* is optional and wastes time.
 **Sentence 3: false friend *realizzare*** and a sentence that does not parse: *Questa scena è realizzata che…* has no meaning in Italian. Write *Nella scena il bambino non capisce ciò che il pubblico capisce.* This is a "wrong message" error, in the category that prevents meaning.
-**Sentence 4: wrong hypothesis.** *Se* + indicative with a conditional main clause is not the construction: the past hypothesis needs *Se il regista non avesse usato la voce, il film sarebbe più duro* (pluperfect subjunctive, then conditional). A tense-formation error, so it hinders clarity.
+**Sentence 4: wrong hypothesis.** *Se* + indicative with a conditional main clause is not the construction: the correction is *Se il regista non avesse usato la voce, il film sarebbe più duro* (pluperfect subjunctive for the past condition, then a present conditional for the result that still holds: a mixed hypothesis; *sarebbe stato più duro* is also correct). A tense-formation error, so it hinders clarity.
 **Sentence 5: wrong person.** *Il padre… lei cerca Dora* uses *lei* (she) for the father, so it is unclear who acts: the wrong-person error in Pearson's "prevents meaning" list. Write *e poi cerca Dora*.
 
 Four of the five sentences contain errors that matter, and none is a simple gender or adjective slip, the kind Pearson says does not hinder clarity. Fix them in this order: mood and tense, person, structure copied from English, agreement.
@@ -548,7 +561,7 @@ Four of the five sentences contain errors that matter, and none is a simple gend
 
 :::try Start easy: from question to plan
 Q: Underline the stem and the focus: *Esamina l'importanza del passato per il protagonista nel film.* Which family of question is it?
-A: Stem *Esamina*; focus *l'importanza del passato per il protagonista*. Family: relationship or character (the character's past is a theme in his development).
+A: Stem *Esamina*; focus *l'importanza del passato per il protagonista*. Family: relationship or character (or theme: the past is both). The character's past is part of his development, so a plan can treat it either way, as long as it answers *l'importanza del passato per il protagonista*.
 Q: Which of these is an arguable thesis and which is only a fact? (a) *Il romanzo è ambientato in una piccola frazione di campagna.* (b) *L'ambientazione isola i personaggi e rende possibile il crimine.*
 A: (a) is a fact (descriptive); (b) is arguable, because it claims a role for the setting. A thesis must be arguable.
 Q: Turn into evidence for an argument about courage: *Michele porta da mangiare a Filippo.*
@@ -591,7 +604,7 @@ A: Check against the grids: an AO4 13–16 essay has a thesis, three relevant an
 Q: [6 marks] ★★★ A student writes this conclusion: *In conclusione, il film è molto bello e parla della guerra e della famiglia. Mi è piaciuto molto.* Explain in English why it scores low, then rewrite it in 40 words for the question *«Il gioco di Guido è solo una bugia.» Valuta fino a che punto questa affermazione è giustificata.*
 H: A conclusion must answer the question and connect to your argument; personal taste scores nothing on AO4.
 A: It reports taste and lists topics, so it does not answer the question or link the arguments (1) (1). It repeats nothing from an argument and uses simple language (1). Rewrite, e.g.: *In conclusione, l'affermazione è solo in parte giustificata: il gioco è una bugia, ma una bugia che protegge e che il film trasforma in un atto d'amore. Se Guido avesse detto la verità, Giosuè avrebbe perso l'infanzia.* (answers the question with a degree (1); a link to the argument (1); a counterfactual (1); about 40 words.)
-Q: [8 marks] ★★★ Read this 90-word extract and mark it on the three grids (give a band and one reason each). Question (original): *Spiega come l'autore crea simpatia per il protagonista.* *Il protagonista è un bambino di nove anni e questo fa simpatia perché è piccolo. Il narratore racconta tutto in prima persona e così il lettore sente quello che sente lui. Quando ha paura, anche noi abbiamo paura, perché il narratore ci mostra le sue emozioni. Infine l'autore usa il caldo per fare sentire che è nervoso. Penso che questo sia un buon modo per creare simpatia.*
+Q: [8 marks] ★★★ Read this 67-word extract and mark it on the three grids (give a band and one reason each). Question (original): *Spiega come l'autore crea simpatia per il protagonista.* *Il protagonista è un bambino di nove anni e questo fa simpatia perché è piccolo. Il narratore racconta tutto in prima persona e così il lettore sente quello che sente lui. Quando ha paura, anche noi abbiamo paura, perché il narratore ci mostra le sue emozioni. Infine l'autore usa il caldo per fare sentire che è nervoso. Penso che questo sia un buon modo per creare simpatia.*
 H: Focus on what is analysis and what is repeated or vague. Count the complex structures.
 A: AO4 9–12 (2): relevant, with a real technique (first-person narration) and a reason (we feel what he feels), but the other points are thin and the evidence is general, not placed in an episode. AO3 range 5–8 (2): short repetitive sentences (*e*, *questo*, *perché* twice), one subjunctive (*sia*), no passive or relative clause, terminology limited to *narratore* and *prima persona*. AO3 accuracy 7–8 (2): mostly accurate; *fa simpatia* and *quello che sente lui* are correct but colloquial (*suscita simpatia*, *ciò che prova* suit an essay better), and *per fare sentire che è nervoso* leaves unclear who is nervous. Your reasons may differ slightly: a defensible band with one valid reason earns the 2 marks for each grid. Then name one concrete fix for each grid (2): e.g. an episode for AO4, a passive or relative for range, *suscitare simpatia* for accuracy.
 :::
@@ -615,7 +628,7 @@ A: AO4 9–12 (2): relevant, with a real technique (first-person narration) and 
 - L'ambientazione è importante perché è importante.
 - Il romanzo ha un'ambientazione, un protagonista e un finale.
 > A thesis takes a position that needs proof. A fact, a circular statement or a list cannot be argued.
-? How many words and how many minutes does Pearson's paper suggest for each essay?
+? How many words does the paper recommend for each essay, and how many minutes does each get if you divide the 130 minutes equally?
 + 300–350 words; about 65 minutes (130 minutes for two)
 - 150–200 words; about 30 minutes
 - 500–600 words; about 90 minutes

@@ -27,7 +27,7 @@ ok("15 days from the Sicily landing to the fall", (date(1943, 7, 25) - date(1943
 has("fifteen days", "**Fifteen days** passed between the landing in Sicily and Mussolini's fall (10 to 25 July)")
 ok("forty-five days between 25 July and 8 September", (date(1943, 9, 8) - date(1943, 7, 25)).days == 45)
 has("45 days", "*i quarantacinque giorni*")
-has("45 days in model", "passarono quarantacinque giorni")
+has("45 days in model", "sono passati quarantacinque giorni")
 ok("armistice signed 3 Sep, announced 8 Sep: five days", (date(1943, 9, 8) - date(1943, 9, 3)).days == 5)
 ok("seppero soltanto cinque giorni dopo", "cinque giorni dopo" in T)
 ok("RSI 23 Sep is 11 days after the Gran Sasso raid", (date(1943, 9, 23) - date(1943, 9, 12)).days == 11)
@@ -158,7 +158,7 @@ ok("fu arrestato", passive_remoto("arrestato", "m", "sg") == "fu arrestato")
 ok("furono arrestate", passive_remoto("arrestato", "f", "pl") == "furono arrestate")
 ok("furono catturati", passive_remoto("catturato", "m", "pl") == "furono catturati")
 for s in ["*fu arrestato dai carabinieri*", "*le donne furono arrestate*", "*i soldati furono catturati*", "*I soldati furono catturati dai tedeschi.*",
-          "*Centinaia di migliaia di soldati furono catturati dai tedeschi.*", "*Mussolini fu arrestato il 25 luglio 1943.*"]:
+          "*Centinaia di migliaia di soldati sono stati catturati dai tedeschi.*", "*Mussolini è stato arrestato il 25 luglio 1943.*"]:
     has("passive example", s)
 
 # --- subjunctive after conjunctions ---
@@ -193,7 +193,7 @@ ok("21 of them: ventuno", "twenty-one" in en and "ventuno" in T)
 has("21 women elected", "ventuno di loro furono elette")
 
 # --- spot the error ---
-has("spot error fix", "*I partigiani liberarono la città prima che gli Alleati arrivassero.*")
+has("spot error fix", "*I partigiani hanno liberato la città prima che gli Alleati arrivassero.*")
 
 # --- listening: the widget text has no | inside turns, speakers alternate ---
 lt = re.search(r'data-w="ita-listen".*?data-text="([^"]*)"', T).group(1)
@@ -231,7 +231,7 @@ ok("band-3 pur sapendo", "pur sapendo che sarebbero rimasti" in band3)
 ok("band-3 question to the examiner", band3.rstrip("*").endswith("Lei che cosa ne pensa?"))
 ok("band-3 figures: 250,000 and 600,000", "250.000" in band3 and "seicentomila" in band3)
 has("commentary names five features", "a relative clause (*che rischiavano la vita*), a past hypothesis (*se … non avessero scelto … sarebbe stata*), a concession with *benché* + subjunctive, *pur sapendo* (a gerund of concession) and a conditional of the future in the past (*sarebbero rimasti*)")
-band2 = re.search(r"\*La Resistenza fu fatta da gruppi molto diversi.*?aveva un'arma\.\*", T, flags=re.S).group(0)
+band2 = re.search(r"\*La Resistenza è stata fatta da gruppi molto diversi.*?aveva un'arma\.\*", T, flags=re.S).group(0)
 ok("band-2 has 35.000 and 70.000", "35.000" in band2 and "70.000" in band2)
 
 # --- references that must stay in the text ---

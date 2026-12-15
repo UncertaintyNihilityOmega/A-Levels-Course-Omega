@@ -15,7 +15,7 @@ A dictatorship rests on two supports: fear and agreement. This chapter shows you
 Q: Rewrite with *si*: "The parties were banned" (use *vietare*). (from [The passive, si impersonale and si passivante](#ita.g.passive))
 A: *Si vietarono i partiti.* With *si passivante* the verb agrees with the noun that follows: *i partiti* is plural, so *vietarono* (or *si sono vietati*). The agent is not named.
 Q: Turn into indirect speech: *Mussolini disse: «Assumo io la responsabilità».* (from [Reported speech](#ita.g.reported))
-A: *Mussolini disse che assumeva lui la responsabilità.* After a main verb in the past, the present becomes the imperfetto.
+A: *Mussolini ha detto che assumeva lui la responsabilità.* After a main verb in the past, the present becomes the imperfetto. (The question gives the remoto *disse*, as a history text would; in your own answer use *ha detto*.)
 Q: Write in words: 1929 and 1938. (from [Questions, negatives, numbers, dates and time](#ita.f.basics))
 A: *millenovecentoventinove* and *millenovecentotrentotto*.
 :::
@@ -509,15 +509,15 @@ Paper 2 begins with 20 marks for an English passage on one of the themes. It is 
 :::eg Spot the error: a student's translation of "The parties were banned and the newspapers were closed."
 Student's answer, by section:
 
-Section 1: *I partiti furono sciolti*
+Section 1: *I partiti sono stati sciolti*
 Section 2: *e i giornali*
-Section 3: *furono chiuse.*
+Section 3: *sono state chiuse.*
 
 Sections 1 and 2 are correct. *Sciolti* agrees with *partiti* (masculine plural), and *sciolti* (dissolved) is a good rendering of "banned".
 
 **Section 3 is wrong.** *Giornali* is masculine plural, so the participle must be *chiusi*, not *chiuse*. Adjective and participle endings are grammar, not spelling, so the section scores 0. Total: 2 out of 3.
 
-The fix: *I partiti furono sciolti e i giornali furono chiusi.* Find the noun, work out its gender and number, and make every participle of a passive agree with it. With *si passivante* the same agreement applies: *Si chiusero i giornali.*
+The fix: *I partiti sono stati sciolti e i giornali sono stati chiusi.* (A history text would use the remoto, *furono sciolti … furono chiusi*; in your own answers use the passato prossimo.) Find the noun, work out its gender and number, and make every participle of a passive agree with it. With *si passivante* the same agreement applies: *Si sono chiusi i giornali.*
 :::
 
 ## Speaking: the stimulus card (Paper 3, Task 1)
@@ -549,12 +549,12 @@ Here is an original practice card in the real format.
 Relevant but **straightforward and generalised**: three instruments named but not dated or explained, and an overstatement (*tutti erano fascisti*). The language is simple: *penso che era* should be *penso che fosse*, and *usava* (imperfetto) suggests a habit, not a policy.
 
 **A 7–9 answer (AO4 7–9, AO3 7–9).**
-*Il regime usò diversi strumenti. L'Istituto Luce, diventato ente pubblico nel 1925, produsse dal 1927 un cinegiornale che si vedeva al cinema prima di ogni film. La radio trasmetteva i discorsi di Mussolini dal balcone di Palazzo Venezia. L'Opera nazionale Balilla, istituita nel 1926, organizzava i ragazzi dagli otto ai diciotto anni. Credo che questi strumenti siano stati importanti, anche se non possiamo misurare quanto abbiano convinto davvero gli italiani.*
+*Il regime ha usato diversi strumenti. L'Istituto Luce, diventato ente pubblico nel 1925, ha prodotto dal 1927 un cinegiornale che si vedeva al cinema prima di ogni film. La radio trasmetteva i discorsi di Mussolini dal balcone di Palazzo Venezia. L'Opera nazionale Balilla, istituita nel 1926, organizzava i ragazzi dagli otto ai diciotto anni. Credo che questi strumenti siano stati importanti, anche se non possiamo misurare quanto abbiano convinto davvero gli italiani.*
 
 Now there are **pertinent facts** with dates, a clear account, and a limit stated honestly. The language has participial phrases (*diventato ente pubblico*), a passive-like *si vedeva*, a perfect subjunctive (*siano stati*, *abbiano convinto*) and a concession (*anche se*). What is missing: no weighing of which instrument mattered most, and no link to coercion.
 
 **A 10–12 answer (AO4 10–12, AO3 10–12).**
-*Gli strumenti furono molti, ma non agivano allo stesso modo. Il cinegiornale Luce, nato nel 1924 e reso ente pubblico nel 1925, offriva a chi non leggeva i giornali un'unica finestra sul mondo, una finestra con le tende, come dice oggi chi lavora nell'archivio. La radio, che dal 1927 trasmetteva i discorsi del Duce, e l'Opera nazionale Balilla, creata nel 1926, formavano i giovani prima che potessero votare. Tuttavia questi strumenti funzionavano proprio perché il regime aveva già eliminato le alternative: sciolti i partiti e chiusi i giornali, il cinegiornale non aveva concorrenti. Direi quindi che consenso e coercizione non si possono separare. Benché il regime si presentasse come amato, il fatto che non riuscisse a vietare il lei mostra i limiti del suo controllo. Lei è d'accordo che il consenso sia stato più forte tra i giovani?*
+*Gli strumenti sono stati molti, ma non agivano allo stesso modo. Il cinegiornale Luce, nato nel 1924 e reso ente pubblico nel 1925, offriva a chi non leggeva i giornali un'unica finestra sul mondo, una finestra con le tende, come dice oggi chi lavora nell'archivio. La radio, che dal 1927 trasmetteva i discorsi del Duce, e l'Opera nazionale Balilla, creata nel 1926, formavano i giovani prima che potessero votare. Tuttavia questi strumenti funzionavano proprio perché il regime aveva già eliminato le alternative: sciolti i partiti e chiusi i giornali, il cinegiornale non aveva concorrenti. Direi quindi che consenso e coercizione non si possono separare. Benché il regime si presentasse come amato, il fatto che non riuscisse a vietare il lei mostra i limiti del suo controllo. Lei è d'accordo che il consenso sia stato più forte tra i giovani?*
 
 This answer **connects** propaganda and repression (the newsreel worked because the alternatives had been removed): that connection is the grid's "perceptive". It uses a precise date for each instrument, ends with a judgement, adds a limit (the failed *lei* ban), and shows the language of range: absolute participles (*sciolti i partiti e chiusi i giornali*), a concession with *benché* + subjunctive (*si presentasse*, *riuscisse*), *potessero* (subjunctive after *prima che*), a conditional-looking judgement (*direi quindi che*) and a final question that elicits the examiner's view.
 :::
@@ -574,12 +574,12 @@ Pearson's AS Italian (8IN0) is a separate qualification built on Themes 1 and 2,
 :::try Start easy, finish at exam standard
 Q: Give the Italian, with the article: (a) the secret police (b) the newsreel (c) internal exile (d) the youth organisation.
 A: (a) *la polizia segreta* (the OVRA) (b) *il cinegiornale* (c) *il confino* (d) *l'organizzazione giovanile* (*l'Opera nazionale Balilla*).
-Q: Put into the passato remoto: *Mussolini (firmare) i Patti nel 1929 e il Papa (riconoscere) il Regno d'Italia.*
-A: *Mussolini firmò i Patti nel 1929 e il Papa riconobbe il Regno d'Italia.* *Firmò* is regular (-are); *riconobbe* is irregular (*riconoscere* → *riconobbe*, like *conoscere* → *conobbe*).
+Q: Put into the passato prossimo: *Mussolini (firmare) i Patti nel 1929 e il Papa (riconoscere) il Regno d'Italia.*
+A: *Mussolini ha firmato i Patti nel 1929 e il Papa ha riconosciuto il Regno d'Italia.* Both verbs take *avere*. A history book would print the remoto, *firmò … riconobbe*, which you must recognise but need not write.
 Q: Rewrite with *si passivante*: "The strikes were banned."
-A: *Si vietarono gli scioperi.* The verb agrees with *gli scioperi* (masculine plural).
+A: *Si sono vietati gli scioperi.* The participle agrees with *gli scioperi* (masculine plural). (A history text would print the remoto, *si vietarono gli scioperi*.)
 Q: Report this speech in the past: *Pio XI disse: «L'antisemitismo è inammissibile.»*
-A: *Pio XI disse che l'antisemitismo era inammissibile.* Present → imperfetto after a past main verb.
+A: *Pio XI ha detto che l'antisemitismo era inammissibile.* Present → imperfetto after a past main verb. (The question gives the remoto *disse*; in your own answer use *ha detto*.)
 Q: Complete: *Benché il regime (vietare) il lei, molti italiani (continuare) a usarlo in privato.* (use the subjunctive where needed)
 A: *Benché il regime vietasse il lei, molti italiani continuarono a usarlo in privato.* After *benché* the imperfect subjunctive (*vietasse*), because the main verb is in the past.
 Q: Translate into English: *Sciolti i partiti, rimase soltanto il PNF.*
@@ -587,7 +587,7 @@ A: "Once the parties were dissolved, only the PNF remained." (also: "With the pa
 Q: Which is the better connector: *Le sanzioni colpivano l'Italia; ___ il regime promosse l'autarchia.* (a) perciò (b) benché (c) sebbene
 A: (a) *perciò* (therefore). *Benché* and *sebbene* are concessive: they would say "although the regime promoted autarky".
 Q: Write one sentence on how far the *lei* ban worked, with a concession.
-A: For example: *Benché il regime avesse vietato il lei ai funzionari, molti italiani continuarono a usarlo in privato, e dopo la guerra tornò nell'uso normale.*
+A: For example: *Benché il regime avesse vietato il lei ai funzionari, molti italiani hanno continuato a usarlo in privato, e dopo la guerra è tornato nell'uso normale.*
 :::
 
 :::try Exam practice ★ to ★★★
@@ -596,28 +596,28 @@ A: (i) B (1) (ii) C (1) (iii) B (1) (iv) B (1).
 Q: [6 marks] ★★ Translate into English: *Nel 1926 il regime sciolse i partiti e creò il Tribunale speciale. Chi criticava il governo poteva essere mandato al confino, lontano dalla famiglia, oppure essere processato da quel tribunale.*
 A: Six sections, 1 mark each: In 1926 the regime dissolved / banned the parties (1) | and created the Special Tribunal (1) | Anyone who criticised the government (1) | could be sent into internal exile / *confino* (1) | far from their family (1) | or be tried by that court / tribunal (1). Reject "sent to the confine" and "was criticising".
 Q: [5 marks] ★★ Translate into Italian: "The state radio broadcast Mussolini's speeches from Palazzo Venezia, and every citizen could feel present."
-A: Five sections: *La radio di Stato* (1) | *trasmetteva* (1) | *i discorsi di Mussolini* (1) | *da Palazzo Venezia* (1) | *e ogni cittadino poteva sentirsi presente* (1). *Trasmetteva* (imperfetto) or *trasmise*; *ogni cittadino* takes a singular verb; *presente* has the same form for masculine and feminine.
+A: Five sections: *La radio di Stato* (1) | *trasmetteva* (1) | *i discorsi di Mussolini* (1) | *da Palazzo Venezia* (1) | *e ogni cittadino poteva sentirsi presente* (1). *Trasmetteva* (imperfetto) or *ha trasmesso*; *ogni cittadino* takes a singular verb; *presente* has the same form for masculine and feminine.
 Q: [6 marks] ★★ Read this transcript, then summarise in Italian, in short phrases, what the speaker says about (a) school and youth (3 points) and (b) his family (3 points). *«Ero nato nel 1917 e avevo nove anni quando fu fondata l'Opera nazionale Balilla. A scuola portavo la divisa e facevo ginnastica; imparavamo anche a marciare. Mio padre lavorava in fabbrica e non poteva scioperare, perché lo sciopero era vietato. In casa non parlavamo di politica: avevamo paura che qualcuno ci sentisse.»*
 H: Use short phrases, not single words, and change *io* to *lui* where needed.
-A: (a) *portava la divisa (dei Balilla)* (1); *faceva ginnastica / imparava a marciare* (1); *aveva nove anni quando fu fondata l'ONB* (1). (b) *il padre lavorava in fabbrica* (1); *non poteva scioperare / lo sciopero era vietato* (1); *in casa non parlavano di politica per paura* (1).
+A: (a) *portava la divisa (dei Balilla)* (1); *faceva ginnastica / imparava a marciare* (1); *aveva nove anni quando è stata fondata l'ONB* (1). (b) *il padre lavorava in fabbrica* (1); *non poteva scioperare / lo sciopero era vietato* (1); *in casa non parlavano di politica per paura* (1).
 Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Nell'ottobre 1938 Dina, undici anni, tornò a scuola e non trovò più i suoi compagni di banco ebrei: erano stati allontanati. Il maestro non diceva nulla e non guardava nessuno. Sua madre le spiegò che c'era una nuova legge. "Ma non hanno fatto niente", disse Dina. "Appunto", rispose la madre.»* (a) In che mese e anno si svolge la scena? (1) (b) Che cosa non trovò Dina a scuola? (1) (c) Perché i compagni non c'erano più? (1) (d) Come si comportava il maestro? Da' due particolari. (2) (e) Secondo te, che cosa significa la risposta della madre, «Appunto»? (3)
 H: *appunto* = exactly; *compagni di banco* = classmates (desk-mates). In (e) you must infer: no sentence explains the mother's word. Use what Dina says as evidence.
 A: (a) Ottobre 1938 (1). (b) I compagni di banco ebrei (1). (c) Erano stati allontanati / c'era una nuova legge (1). (d) Non diceva nulla (1); non guardava nessuno (1). (e) Any three of: *la madre è d'accordo con Dina che i compagni sono innocenti* (1); *proprio perché non hanno fatto niente, la legge è ingiusta* (1); *non può dirlo apertamente / ha paura* (1); *vuole che la figlia capisca che il problema non è la colpa dei compagni, ma la legge* (1).
 Q: [12 marks] ★★★ Speaking, statement A, compulsory question 2: *Fino a che punto la paura fu importante?* Prepare notes and say a 60–90 second answer aloud. Then mark it for AO4 against the grid: what does a 10–12 answer need?
 H: Use both sides: what fear did (OVRA, *confino*, the 1926 laws) and what it did not do (the *lei* ban failed).
 H: Bring in one exact date or figure and finish with a conclusion and a question to the examiner.
-A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: fear was important as a **background condition** (*dal 1926 il Tribunale speciale, la pena di morte e il confino rendevano costosa l'opposizione*); but it was **not the only tool** (*il cinegiornale, l'Opera nazionale Balilla e i Patti lateranensi cercavano il consenso*); and the limits of control show that fear did not reach everything (*il divieto del lei fallì, e nel 1951 più dei quattro quinti degli italiani usava ancora il dialetto*). A perceptive link: *la paura non cambia le convinzioni, ma cambia i comportamenti pubblici*. A conclusion: *il regime si reggeva su paura e consenso insieme*. A question: *Lei pensa che si possa misurare il consenso in una dittatura?* An answer that only says "people were afraid" stays in 4–6; one that lists tools without weighing them reaches 7–9.
+A: A 10–12 answer (AO4) is relevant throughout, with perceptive ideas supported by pertinent information, and consistently developed arguments leading to a convincing conclusion. For example: fear was important as a **background condition** (*dal 1926 il Tribunale speciale, la pena di morte e il confino rendevano costosa l'opposizione*); but it was **not the only tool** (*il cinegiornale, l'Opera nazionale Balilla e i Patti lateranensi cercavano il consenso*); and the limits of control show that fear did not reach everything (*il divieto del lei è fallito, e nel 1951 più dei quattro quinti degli italiani usava ancora il dialetto*). A perceptive link: *la paura non cambia le convinzioni, ma cambia i comportamenti pubblici*. A conclusion: *il regime si reggeva su paura e consenso insieme*. A question: *Lei pensa che si possa misurare il consenso in una dittatura?* An answer that only says "people were afraid" stays in 4–6; one that lists tools without weighing them reaches 7–9.
 :::
 
 :::try Stretch for A*
 Q: [6 marks] ★★★ Translate into Italian: "Mussolini declared that the war in Ethiopia would give Italy an empire, but the sanctions had already begun."
 H: Reported speech after a past main verb: the future becomes the conditional perfect (*avrebbe dato*).
 H: "Had already begun" is a trapassato of *cominciare* (intransitive: *essere*), agreeing with *le sanzioni*.
-A: Six sections: *Mussolini dichiarò* (1) | *che la guerra in Etiopia* (1) | *avrebbe dato un impero all'Italia* (1) | *ma* (1) | *le sanzioni* (1) | *erano già cominciate* (1). *Avrebbe dato* is the conditional perfect of *dare*; *erano cominciate* is feminine plural to agree with *le sanzioni*.
+A: Six sections: *Mussolini ha dichiarato* (1) | *che la guerra in Etiopia* (1) | *avrebbe dato un impero all'Italia* (1) | *ma* (1) | *le sanzioni* (1) | *erano già cominciate* (1). *Avrebbe dato* is the conditional perfect of *dare*; *erano cominciate* is feminine plural to agree with *le sanzioni*.
 Q: [12 marks] ★★★ The Battle for Grain (1925) and the Day of the Faith (1935) were both campaigns. In Italian, in about 120 words, explain what they have in common and what they cost, as you would in the broadening part of Task 1.
 H: Think of the language: an economic problem presented as a battle in which every citizen is a soldier.
 H: Use the figures you know: grain output rose but at the cost of other crops; about 70% of married adults in Rome gave their ring, and the rings received were without value.
-A: A model: *Le due campagne, la battaglia del grano del 1925 e la Giornata della fede del 1935, hanno in comune il linguaggio della guerra: l'economia diventa una battaglia nazionale e ogni cittadino un soldato. Nel primo caso l'obiettivo era produrre più grano per non importarlo; nel secondo, raccogliere oro mentre le sanzioni colpivano l'Italia. In entrambi i casi la propaganda trasformò un problema economico in una prova di fedeltà al regime. Secondo me il risultato fu diverso dalla promessa: il grano aumentò, ma a scapito di altre colture, e l'oro dato dalle famiglie fu soprattutto un gesto di propaganda. Se il regime avesse parlato meno di battaglie, forse avrebbe visto meglio i costi. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two campaigns (perceptive) and judges their cost; AO3 10–12 for *hanno in comune*, *a scapito di*, the hypothesis *se … avesse parlato … avrebbe visto* and the varied structures.
+A: A model: *Le due campagne, la battaglia del grano del 1925 e la Giornata della fede del 1935, hanno in comune il linguaggio della guerra: l'economia diventa una battaglia nazionale e ogni cittadino un soldato. Nel primo caso l'obiettivo era produrre più grano per non importarlo; nel secondo, raccogliere oro mentre le sanzioni colpivano l'Italia. In entrambi i casi la propaganda ha trasformato un problema economico in una prova di fedeltà al regime. Secondo me il risultato è stato diverso dalla promessa: il grano è aumentato, ma a scapito di altre colture, e l'oro dato dalle famiglie è stato soprattutto un gesto di propaganda. Se il regime avesse parlato meno di battaglie, forse avrebbe visto meglio i costi. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two campaigns (perceptive) and judges their cost; AO3 10–12 for *hanno in comune*, *a scapito di*, the hypothesis *se … avesse parlato … avrebbe visto* and the varied structures.
 :::
 
 :::quiz

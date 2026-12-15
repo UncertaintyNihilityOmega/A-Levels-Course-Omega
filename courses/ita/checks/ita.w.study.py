@@ -108,7 +108,7 @@ for s in ["Benigni usa l'umorismo come strumento di protezione", "Nella scena de
 # --- quotations ---
 for q in ["«Buongiorno principessa!»", "«Abbiamo vinto!»"]:
     has("quotation", q)
-ok("exactly the two checked quotations in the bank table", len(re.findall(r"\| «", part("| Quotation | Where |", "These two exact lines"))) == 2)
+ok("exactly the two checked quotations in the bank table", len(re.findall(r"\| «", part("| Quotation | Where |", "These two lines of"))) == 2)
 
 # --- context page facts ---
 for s in ["Grand Prix of the jury at Cannes in 1998", "three Academy Awards", "Best Foreign Language Film and Best Actor, in 1999", "1939–1945"]:
@@ -134,7 +134,7 @@ qb = part("| Work | Question | Family |", ":::eg A revision card done well")
 qr = table_rows(qb)[1:]
 ok("twelve questions", len(qr) == 12)
 fams = {r.split("|")[3].strip() for r in qr}
-ok("families", fams <= {"relationship or character", "theme", "title or symbol", "technique", "statement", "genre or purpose", "setting or context"})
+ok("families", fams <= {"relationship or character", "theme", "title or symbol", "technique", "statement", "genre or purpose", "setting or context", "setting and context"})
 ok("seven families named in the essay chapter", 7 == len(["relationship or character", "theme", "setting or context", "title or symbol", "technique", "genre or purpose", "statement"]))
 ok("one statement question uses Valuta", "Valuta fino a che punto" in qb)
 for r in qr:

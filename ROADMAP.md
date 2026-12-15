@@ -4,12 +4,13 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): all 57 chapters written and reviewed. READER batches 1–6
-  (ita.overview to ita.w.centopassi) read; batches 1–5 fixed. 75 items open in REVIEW.md: 71 from batch 6 (ita.s.essay,
-  ita.w.study and the six works chapters) and 4 small ones (ita.t4.*, ita.s.toitalian, ita.s.essay).
-  Next: FIX of those 75 items, alongside READER batch 7 (ita.w.otherfilms, ita.sp.card, ita.sp.irp, ita.x.paper1,
+  (ita.overview to ita.w.centopassi) read; batches 1–5 and the first half of 6 fixed. 36 items open in REVIEW.md:
+  ita.w.civetta 11, ita.w.vitabella 9, ita.w.centopassi 9, ita.w.otherbooks 6, ita.w.pantaloni 1.
+  Next: FIX of those 36 items, alongside READER batch 7 (ita.w.otherfilms, ita.sp.card, ita.sp.irp, ita.x.paper1,
   ita.x.paper2, ita.x.paper3, ita.x.mixed; the two mocks are skipped); its FIX; REVIEW FINAL; assembly.
-  The seven "families of question" must read the same in every works chapter, ita.w.otherfilms included.
-  Waiting for the reset at 22:10 UTC Dec 15 (5-hour window 85%; the weekly limit, 85%, resets at 23:00 UTC).
+  The works chapters share two wordings (see ita.w.paura): the sentence that maps its skeletons to the seven families
+  of question, and "Marking (an estimate with Pearson's grids)"; ita.w.otherfilms needs them too.
+  Waiting for the reset at 22:10 UTC Dec 15 (5-hour window 96%; the weekly limit, 87%, resets at 23:00 UTC).
 - After Italian: queue item 20, Latin (`lat`), set up on Dec 11 and not started.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.

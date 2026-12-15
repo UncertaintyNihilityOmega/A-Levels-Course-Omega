@@ -6,7 +6,7 @@
 @summary How to choose your two works from Pearson's list of fourteen (two literary texts, or one text and one film, never two films), learn them in six stages, keep a log of chapters or sequences, build character, theme and context grids, learn a small bank of exact quotations, use film and literary technique, and revise without the book, which is not allowed in the exam room. It also explains the rule that your research project must not be on a Paper 2 work.
 
 :::why
-You cannot take the book or a copy of the film into Paper 2, and the questions are in Italian. So you have to hold two whole works in your head, with their episodes, characters, techniques and a little context, and be ready for any of the questions the paper might set. Students who simply read the book once and hope usually retell the story, which is the first fault in the examiners' report. Students who study methodically arrive with 15 episodes, 8 ready-made plans and a few exact quotations per work, and the essay writes itself. This chapter is the method.
+You cannot take the book or a copy of the film into Paper 2, and the questions are in Italian. So you have to hold two whole works in your head, with their episodes, characters, techniques and a little context, and be ready for any of the questions the paper might set. Students who simply read the book once and hope usually retell the story, which is the first fault in the examiners' report. Students who study methodically arrive with 12 to 15 episodes, seven ready-made plans and a few exact quotations per work, and the essay writes itself. This chapter is the method.
 :::
 
 **Before you start**, read [Writing a critical essay in Italian](#ita.s.essay): you need to know what the essay asks of your knowledge before you decide what to collect. Everything in this chapter feeds the A-P-A-C paragraphs and the plans taught there.
@@ -140,11 +140,11 @@ A **log** is a table with one row per chapter (or per sequence in a film). It is
 |---|---|---|---|---|
 | 1 | | | | |
 
-Here is a log for the film in this chapter's model essay. It records only well-known events of *La vita è bella* and is deliberately short.
+Here is a log for the film of the second model essay in [Writing a critical essay in Italian](#ita.s.essay), *La vita è bella*. It records only well-known events of *La vita è bella* and is deliberately short.
 
 | Sequence | What happens | Who | Theme | Technique |
 |---|---|---|---|---|
-| 1. Italy, 1939 | Guido and Ferruccio go to Arezzo; Guido meets Dora | Guido, Dora, Ferruccio | love, comedy, fate | comedy of coincidence |
+| 1. Italy, 1939 | Guido and his friend Ferruccio go to Arezzo; Guido meets Dora | Guido, Dora, Ferruccio | love, comedy, fate | comedy of coincidence |
 | 2. The school | Guido passes himself off as an official inspector at Dora's school | Guido, Dora | fascism made absurd | satire, performance |
 | 3. The marriage | Guido and Dora marry; their son Giosuè is born | Guido, Dora, Giosuè | family, happiness | the story told as a fable |
 | 4. The deportation (1944) | Guido, Giosuè and Guido's uncle are deported; Dora follows them on the train | Guido, Dora, Giosuè | love, solidarity | comedy turning to tragedy |
@@ -180,19 +180,19 @@ A **character grid** has one row per character and columns for *role*, *developm
 
 A short example for *Io non ho paura* (facts from the novel's plot as summarised in Pearson's mark scheme):
 
-| Character | Role | Development | Key episodes |
-|---|---|---|---|
-| Michele | nine-year-old narrator and protagonist | from child's curiosity and fear to the courage to do what is right | the discovery of Filippo; the food; the ban from the father; the final night |
-| Filippo | the kidnapped boy | from a hidden, helpless prisoner to a friend who does not lose hope | the hole; the meetings with Michele |
-| Michele's father | an adult involved in the kidnapping | the authority Michele trusts becomes the one he must disobey | the ban; the final scene |
-| Sergio | a domineering adult linked to the kidnap | his presence turns the family home tense | his arrival in the house |
+| Character | Role | Development | Key episodes | Language or technique |
+|---|---|---|---|---|
+| Michele | nine-year-old narrator and protagonist | from child's curiosity and fear to the courage to do what is right | the discovery of Filippo; the food; the ban from the father; the final night | first-person narration: we know only what he knows |
+| Filippo | the kidnapped boy | from a hidden, helpless prisoner to a friend who does not lose hope | the hole; the meetings with Michele | we see him only through Michele's eyes |
+| Michele's father | an adult involved in the kidnapping | the authority Michele trusts becomes the one he must disobey | the ban; the final scene | seen from outside, through a child's eyes |
+| Sergio | a domineering adult linked to the kidnap | his presence turns the family home tense | his arrival in the house | a menacing presence that creates foreboding |
 
-| Theme | Where it appears | How it is shown |
-|---|---|---|
-| loss of innocence | Michele's discoveries about his parents | a child narrator who gradually understands the adults |
-| solidarity and responsibility | Michele looks after Filippo | the contrast between children's kindness and adults' violence |
-| the north-south divide | the kidnapping of a boy from the industrial north in a poor southern village | the setting and the social contrast |
-| fear and courage | the final night | tension built in Michele's journey |
+| Theme | Where it appears | How it is shown | What the work says |
+|---|---|---|---|
+| loss of innocence | Michele's discoveries about his parents | a child narrator who gradually understands the adults | growing up means seeing the adults as they are |
+| solidarity and responsibility | Michele looks after Filippo | the contrast between children's kindness and adults' violence | a child can be more humane than the adults |
+| the north-south divide | the kidnapping of a boy from the industrial north in a poor southern village | the setting and the social contrast | poverty and the pull of money shape the crime |
+| fear and courage | the final night | tension built in Michele's journey | courage is acting despite fear |
 
 :::key One episode, three uses
 Learn each important episode as a card with three tags: a **character** use, a **theme** use and a **technique** use. The ban from Michele's father is evidence of *courage* (character), of *loss of innocence* (theme) and of *a child narrator's limited knowledge* (technique). With 12 to 15 episodes tagged like this, a single revision card feeds essays on very different questions. That is how you cover every family of question without learning a separate answer for each.
@@ -228,7 +228,7 @@ You need very few quotations, but the ones you use must be exact. The 2025 exami
 | «Buongiorno principessa!» | Guido's greeting to Dora, repeated through the film | his playful way of making the everyday a fairy tale | repetition as a motif |
 | «Abbiamo vinto!» | Giosuè's cry when he finds his mother again, after the tank has arrived | the game's prize has come true for the boy, at the cost of his father | a child's perspective at the end |
 
-These two exact lines of *La vita è bella* were checked against a published summary of the film. They are enough to show the format. A real bank has a row for each of your 8 to 10.
+These two lines of *La vita è bella* are enough to show the format. A real bank has a row for each of your 8 to 10, each one checked in your own copy of the work.
 
 :::warn Quotations that lose marks
 A quotation that is wrong or half remembered is worse than a paraphrase. A quotation of two or three lines is too long for the time you have. A translation from English subtitles is not the Italian original. A quotation with no explanation is padding: after every quotation, say what it shows in one sentence.
@@ -242,7 +242,7 @@ The AO3 grid and the AO4 grid both reward technique, because technique is how a 
 
 :::key Four questions for any passage
 1. **Who tells it?** (*il narratore*: first or third person, a character or the author.) Is the narrator a child, an adult looking back, an outsider?
-2. **From where and when?** (*il punto di vista*, *la focalizzazione*): what can the narrator know and not know?
+2. **From where and when?** (*il punto di vista*, *la focalizzazione*, focalisation: through whose eyes we see): what can the narrator know and not know?
 3. **How is it arranged?** (*la struttura*: chapters, flashbacks, frame, time jumps, short stories in a cycle, acts and scenes.)
 4. **In what words?** (*il linguaggio*, *il registro*, *il dialetto*, images and symbols, humour, irony.)
 :::
@@ -251,7 +251,7 @@ For each literary work, learn the answer to each question in one line. For examp
 
 ### Film technique
 
-A film is made of what we see and what we hear. Learn this vocabulary by sorting it into the three groups below and, for each, what it does.
+A film is made of what we see and what we hear. Learn the table below and, for each term, what it does. The terms fall into four kinds: shots and angles (from *il campo lungo* to *la panoramica*), editing (*il piano sequenza* to *il montaggio alternato*), sound (*la colonna sonora* to *il silenzio*) and picture and set (*l'illuminazione* to *i costumi*).
 
 | Italian | English | What it can do |
 |---|---|---|
@@ -331,7 +331,7 @@ Every revision week, write your own questions in the style of the paper, because
 | *Sei personaggi in cerca d'autore* | *Analizza il rapporto tra realtà e finzione nell'opera.* | theme |
 | *Volevo i pantaloni* | *Spiega il valore simbolico dei pantaloni nel romanzo.* | title or symbol |
 | *I cento passi* | *Esamina il ruolo della famiglia di Peppino nel film.* | relationship or character |
-| *Il giorno della civetta* | *Spiega come Sciascia rappresenta il silenzio della gente.* | technique |
+| *Il giorno della civetta* | *Analizza il ruolo dell'ambientazione siciliana nel romanzo.* | setting and context |
 | *Il Postino* | *Esamina l'importanza della poesia nel film.* | theme |
 | *La grande bellezza* | *Analizza il ruolo della musica nel film.* | technique |
 | *Lessico famigliare* | *Esamina l'importanza delle parole e dei detti della famiglia.* | genre or purpose |
@@ -349,12 +349,12 @@ The card fits on a postcard, uses Italian a student will need, and links one epi
 :::
 
 :::exam In the exam room
-You choose between (a) and (b) for each of your two works. Spend two or three minutes reading both before you choose: pick the question for which you can name three points with evidence at once. If a question seems to need a quotation you do not remember, plan with episodes instead. Write the question number, and write in Italian.
+You choose between (a) and (b) for each of your two works. Spend two or three minutes reading both before you choose: pick the question for which you can name three points with evidence at once. If a question seems to need a quotation you do not remember, plan with episodes instead. Mark a cross in the "Chosen question number" box on each answer page (the first-choice page must hold a literary-text essay), and write in Italian.
 :::
 
 ## The independent research project and your works
 
-Task 2 of Paper 3 is a presentation (at most 2 minutes) and a discussion of your independent research project (IRP), **10–11 minutes and 42 marks**. Pearson's rules say the IRP is on Italian culture or society and **must not be on a Paper 2 work**. A project on a Paper 2 work scores 0 for Task 2. The author's or director's wider life and context is allowed. Form RP3 lists your key findings, at least two written sources and the Paper 2 works you have declared; it is signed by you and your teacher and submitted at least three weeks before the test.
+Task 2 of Paper 3 is a presentation (at most 2 minutes) and a discussion of your independent research project (IRP), **10–11 minutes and 42 marks**. Pearson's rules say the IRP is on Italian culture or society and **must not be on a Paper 2 work**. A project on a Paper 2 work scores 0 for Task 2. The presentation must summarise at least two named written sources; with only one, its mark is capped at 3 out of 12. The author's or director's wider life and context is allowed. Form RP3 lists your key findings, at least two written sources and the Paper 2 works you have declared; it is signed by you and your teacher and submitted at least three weeks before the test.
 
 :::warn The overlap trap
 If your project is on *La vita è bella*, do not take *La vita è bella* for Paper 2. If you take *Il giorno della civetta* for Paper 2, a project about the Mafia in Sicily is dangerous: ask your teacher whether it is too close to the work. The safe projects are on topics unrelated to your two works. The speaking chapter ([Paper 3 guide](#ita.x.paper3)) explains Task 2 in full.
@@ -420,10 +420,10 @@ A: A sample: Mon 2 h one-page maps (both); Tue 2 h episode index (work 1); Wed 2
 :::try Stretch for A*
 Q: [8 marks] ★★★ Write seven one-line plans (a thesis and its three points in one line) for one work you know, one for each family of question: relationship or character, theme, setting, title or symbol, technique, genre, statement. Then say which family you are least ready for. Marks: one for each arguable plan (7), and one for an honest self-assessment (1).
 H: Use the table of families in [Writing a critical essay in Italian](#ita.s.essay).
-A: Any set of plans, each with an arguable thesis, and a self-assessment that names the family for which you cannot give three pieces of evidence. For *La vita è bella*, for instance: relationship, *Guido e Giosuè: l'amore del padre si esprime attraverso il gioco*; theme, *l'immaginazione protegge*; setting, *Arezzo e il campo: un contrasto*; title, *il titolo è ironico o è una dichiarazione di fede?*; technique, *la voce fuori campo racconta come una favola*; genre, *una favola tragica*; statement, *«Il film banalizza l'orrore» Valuta*. The weakest family is the one for which you cannot name three pieces of evidence.
-Q: [6 marks] ★★★ Compare what an essay on a literary text and an essay on a film need from your study. Give three differences and one thing both share.
+A: Any set of plans, each with an arguable thesis, and a self-assessment that names the family for which you cannot give three pieces of evidence. For *La vita è bella*, for instance: relationship, *Guido e Giosuè: l'amore del padre si esprime attraverso il gioco*; theme, *l'immaginazione protegge*; setting, *Arezzo e il campo creano un contrasto che rende più forte l'orrore*; title, *Il titolo è ironico: la vita è bella solo grazie all'inganno di Guido*; technique, *la voce fuori campo racconta come una favola*; genre, *il film è una favola tragica*; statement (for *«Il film banalizza l'orrore.» Valuta fino a che punto questa affermazione è giustificata*), *L'affermazione è solo in parte giustificata: il film non banalizza l'orrore, perché lo mostra attraverso il contrasto con il gioco*. The weakest family is the one for which you cannot name three pieces of evidence.
+Q: [5 marks] ★★★ Compare what an essay on a literary text and an essay on a film need from your study. Give three differences and two things both share.
 H: Think about evidence, terminology and who "tells" the story.
-A: Evidence in a novel can be an episode or a short quotation (1); in a film, the scene or the technique, since lines of dialogue are harder to recall exactly (1). Terminology differs: narrator, point of view, symbol against shot, editing, soundtrack (1). The "voice" differs: a narrator on the page, a camera and a soundtrack on the screen (1). Shared: both need a thesis, evidence, analysis and a link to the question (1), and both are marked on the same three grids (1).
+A: Three differences. Evidence in a novel can be an episode or a short quotation; in a film, the scene or the technique, since lines of dialogue are harder to recall exactly (1). Terminology differs: narrator, point of view, symbol against shot, editing, soundtrack (1). The "voice" differs: a narrator on the page, a camera and a soundtrack on the screen (1). Two things both share: both need a thesis, evidence, analysis and a link to the question (1), and both are marked on the same three grids (1).
 :::
 
 :::quiz

@@ -72,7 +72,7 @@ Here is a short sentence cut into four sections the way the examiners cut it. Th
 | Another correct order of words | A wrong preposition or article (*in Roma*, *la problema* for *il problema*) |
 | A slip in a double consonant that keeps the same word (*piza* for *pizza*) | Spelling that makes another word or an ambiguous one (*sete* for *sette*) |
 
-The row *e* for *è* is not a guess any more. The 2025 examiners' report says that *e* is rejected as the translation of "is", because the accent is part of the verb form, while *piu* and *republica* are tolerated as non-grammatical slips; it also counted *ha* written without the *h* as wrong. The report does not mention *ne* / *né* or *si* / *sì*; treat them like *e* / *è*, because each pair is two different words. It is not worth finding out the hard way: write the accent on *è* every time.
+The 2025 examiners' report says that *e* is rejected as the translation of "is", because the accent is part of the verb form, while *piu* and *republica* are tolerated as non-grammatical slips; it also counted *ha* written without the *h* as wrong. The report does not mention *ne* / *né* or *si* / *sì*; treat them like *e* / *è*, because each pair is two different words. It is not worth finding out the hard way: write the accent on *è* every time.
 
 The same report lists other errors that cost marks in 2025. In each line the wrong form comes first, in italics, and the right form after it:
 
