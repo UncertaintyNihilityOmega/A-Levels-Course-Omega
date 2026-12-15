@@ -71,11 +71,11 @@ The possessive normally carries the **definite article**: *il mio telefono, la t
 
 *Un mio amico* is "a friend of mine": Italian does not need "of mine". *Questo mio libro* is "this book of mine". And the article returns when the possessive stands alone as a pronoun: *Questa è la mia. Dov'è il tuo?* (This one is mine. Where is yours?)
 
-*I miei* (without a noun) means "my family, my parents": *Vivo ancora con i miei* (I still live with my parents). *I tuoi* greets a family: *Saluta i tuoi!* (Say hello to your family!). *Fare del proprio meglio* and *dire la sua* (to have one's say) are idioms you can borrow.
+*I miei* (without a noun) means "my family, my parents": *Vivo ancora con i miei* (I still live with my parents). *I tuoi* greets a family: *Saluta i tuoi!* (Say hello to your family!). *Fare del proprio meglio* (to do one's best) and *dire la sua* (to have one's say) are idioms you can borrow.
 
 ### Body parts and clothes: use the article
 
-English says "I washed my hands"; Italian says the hands, and shows who they belong to with a **reflexive** pronoun or an indirect pronoun. The possessive appears only to avoid doubt.
+English says "I washed my hands"; Italian says the hands, and shows who they belong to with a small pronoun in front of the verb: a **reflexive** pronoun (*mi lavo* = "I wash myself"; *si* in *si è rotta il braccio* = "to herself", so "she broke her arm") or an indirect pronoun (*mi fa male* = "it does harm to me"). Do not worry about the names yet: the indirect pronoun is taught in [Object pronouns, ci and ne](#ita.g.pronouns); here read *mi, si* as "me, to me, to herself". The possessive appears only to avoid doubt.
 
 :::eg Body, clothes and belongings
 (a) *Mi lavo le mani* (I wash my hands). (b) *Marta si è rotta il braccio* (Marta broke her arm). (c) *Ha messo le mani in tasca* (He put his hands in his pockets). (d) *Mi fa male la testa* (My head hurts).
@@ -424,7 +424,7 @@ Q: [6 marks] ★★ Translate into English: *Quest'anno parecchi giovani ascolta
 A: Six sections, 1 mark each: This year (1) | quite a few / several young people (1) | listen only to (1) | Italian music. (1) | Everyone has their own tastes, (1) | but almost everyone knows that band / group. (1). Reject "this old year" for *quest'anno*, "listen the" for *ascoltano*.
 Q: [7 marks] ★★★ Leggi il testo e rispondi in italiano. *Radio Giovane trasmette ogni sera un programma di musica nuova. Alcuni ascoltatori telefonano per scegliere una canzone, altri scrivono un messaggio. Il conduttore dice che tutti hanno gusti diversi, ma che quasi nessuno ascolta ancora la radio in macchina, perché la maggior parte dei giovani usa lo streaming.* (a) Quando va in onda il programma? (1) (b) Come scelgono la canzone gli ascoltatori? Due modi. (2) (c) Che cosa hanno tutti, secondo il conduttore? (1) (d) Quanti giovani ascoltano la radio in macchina? (1) (e) Perché? (1) (f) Che differenza c'è tra *alcuni* e *altri* nel testo? (1)
 H: In (d) read *quasi nessuno*: it is not "nobody".
-A: (a) Ogni sera (1). (b) Any two of: alcuni telefonano / altri scrivono un messaggio (1) (1). (c) Gusti diversi (1). (d) Quasi nessuno / pochissimi (1). (e) Perché la maggior parte dei giovani usa lo streaming (1). (f) *Alcuni* e *altri* dividono gli ascoltatori in due gruppi: chi telefona e chi scrive (1).
+A: (a) Ogni sera (1). (b) Any two of: alcuni telefonano / altri scrivono un messaggio (1) (1). (c) Gusti diversi (1). (d) Quasi nessuno / pochi (1). (e) Perché la maggior parte dei giovani usa lo streaming (1). (f) *Alcuni* e *altri* dividono gli ascoltatori in due gruppi: chi telefona e chi scrive (1).
 Q: [6 marks] ★★★ Each sentence has one mistake (possessive, demonstrative, quantifier, indefinite, exclamation or spelling). Rewrite it correctly. (i) *I ragazzi amano la sua musica.* (ii) *Ho visto quei amici ieri.* (iii) *Sono molte stanche.* (iv) *Non è venuto qualcuno.* (v) *Che una bella canzone!* (vi) *Qual'è il tuo gruppo preferito?*
 A: (i) *la loro musica* (1) (ii) *quegli amici* (1) (iii) *molto stanche* (1) (iv) *Non è venuto nessuno* (1) (v) *Che bella canzone!* (1) (vi) *Qual è il tuo gruppo preferito?* (1).
 :::
@@ -432,9 +432,9 @@ A: (i) *la loro musica* (1) (ii) *quegli amici* (1) (iii) *molto stanche* (1) (i
 :::try Stretch for A*
 Q: [10 marks] ★★★ Translate into Italian: "Most young people listen to music every day, and many of them download songs for free. Some singers earn very little, but others are rich. In those years the radio was the only way to hear a new song, and everybody listened to the same programmes."
 H: "Most" needs *la maggior parte di* + article. "Those years" is *quegli anni* (past, distant). Songs are feminine plural; *tutti* is the pronoun for "everybody".
-H: "Earn very little" is an adverb: *molto poco* / *pochissimo*; "others" is *altri*.
+H: "Earn very little" is an adverb: *molto poco* (very little); "others" is *altri*.
 A: Ten sections, 1 mark each: *La maggior parte dei giovani* (1) | *ascolta / ascoltano musica ogni giorno,* (1) | *e molti di loro* (1) | *scaricano canzoni gratis.* (1) | *Alcuni cantanti* (1) | *guadagnano molto poco,* (1) | *ma altri sono ricchi.* (1) | *In quegli anni* (1) | *la radio era l'unico modo per ascoltare una nuova canzone,* (1) | *e tutti ascoltavano gli stessi programmi.* (1). The agreement points: *quegli* (the *anni* are masculine plural with a vowel), *molto poco* with an invariable adverb, *gli stessi programmi*.
-Q: [3 marks] ★★★ *Marco ha detto a Luca che suo fratello sarebbe arrivato.* Explain in English why the sentence is ambiguous, and give two Italian rewrites that remove the ambiguity.
+Q: [3 marks] ★★★ *Marco ha detto a Luca che suo fratello sarebbe arrivato.* ("Marco told Luca that his brother would arrive"; *sarebbe arrivato* = "would arrive", taught in [The future and the conditional](#ita.g.future).) Explain in English why the sentence is ambiguous, and give two Italian rewrites that remove the ambiguity.
 H: *Suo* can mean his own or someone else's. Name the person with *di*.
 A: *Suo* can refer to Marco's brother or to Luca's brother (1). *…che il fratello di Marco sarebbe arrivato* (1). *…che il fratello di Luca sarebbe arrivato* (1). (*Il proprio fratello* does not solve it here, because it would refer to the subject Marco only.)
 Q: [8 marks] ★★★ Write 6–8 sentences in Italian about the music or television habits of your family. Mark yourself: 1 mark for each point on this list that your text meets. (1) a possessive with no article before a singular family noun (*mia madre*); (2) a possessive with the article (*la mia musica*); (3) *loro* with the right article; (4) a form of *quello* (*quel, quella, quegli…*); (5) *ogni*, *tutti i giorni* or *tutte le sere*; (6) *qualche* with a singular noun or *alcuni* with a plural; (7) *molto / troppo / poco / parecchio* in the right form, once as an adjective and once as an adverb; (8) *la maggior parte di* with the article.

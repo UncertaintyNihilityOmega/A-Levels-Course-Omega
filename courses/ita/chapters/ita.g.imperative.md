@@ -16,7 +16,7 @@ Q: Give the present tense of *parlare* and *finire* for *tu* and for *noi*. (fro
 A: *Parli, parliamo; finisci, finiamo.* The imperative borrows some of these forms: *tu* of *-ere* and *-ire* verbs, and *noi*, are identical to the present.
 Q: Replace the noun by a pronoun: *Vedo Marta ogni giorno.* (from [Object pronouns, ci and ne](#ita.g.pronouns))
 A: *La vedo ogni giorno.* In an affirmative command the pronoun moves behind the verb: *Vedila!*
-Q: Give the present subjunctive of *essere* for *lei* and *loro*. (from [Theme 1: the changing Italian family](#ita.t1.family))
+Q: Give the present subjunctive of *essere* for *lei* and *loro*. (from [The subjunctive (1)](#ita.g.subj1))
 A: *Sia* and *siano*. These are the forms of the polite imperative of *essere*: *Sia gentile!* (Be kind!).
 :::
 
@@ -211,7 +211,7 @@ Polite commands, with the pronoun in front, are the ones you most need to **say*
 | Mi dica. | Tell me (how can I help?). |
 | Mi scusi. | Excuse me. |
 | Si accomodi. | Make yourself comfortable / please sit. |
-| Si figuri. | Don't mention it (to Lei). |
+| Si figuri. | Don't mention it (to Lei); *si figuri* = "imagine", with *si* as the polite *Lei* reflexive ("imagine yourself"), not the impersonal *si*. |
 | Mi faccia sapere. | Let me know. |
 | Ci pensi. | Think about it. |
 | Ne prenda un altro. | Have another (one of them). |
@@ -253,7 +253,7 @@ Step 2: to a friend, the *tu* forms: *vai* (or *va'*), *attraversa, prendi*; the
 
 ### Notices, signs and the infinitive
 
-When the order is to everyone and no one in particular, Italian uses the **infinitive**, not the imperative: *Non fumare. Spingere. Tirare. Tenere la destra. Rispettare le file. Non gettare rifiuti.* Public notices also say *Si prega di non fumare* (you are requested not to smoke, literally "it is asked to…") and *È vietato fumare* (smoking is forbidden). In a Paper 1 reading, an infinitive at the start of a sentence in a notice or a recipe is an instruction.
+When the order is to everyone and no one in particular, Italian uses the **infinitive**, not the imperative: *Non fumare. Spingere. Tirare. Tenere la destra. Rispettare le file. Non gettare rifiuti.* Public notices also say *Si prega di non fumare* (you are requested not to smoke, literally "it is asked to…"; *si* + a verb in the third person is the impersonal / passive *si*, as in *si parla italiano*, "Italian is spoken", taught in [The passive, si impersonale and si passivante](#ita.g.passive)) and *È vietato fumare* (smoking is forbidden). In a Paper 1 reading, an infinitive at the start of a sentence in a notice or a recipe is an instruction.
 
 ### Advice, requests and softening
 
@@ -293,7 +293,7 @@ You do not understand a question, or you want a moment to think, or you want to 
 
 ### In writing: Si pensi a… and Basti pensare a…
 
-In essays and formal articles Italian uses the *Lei* form with *si*, to mean "let us consider": ***Si pensi alla Costituzione del 1948…*** (Think of the Constitution of 1948…), ***Si consideri il caso di…*** (Consider the case of…), ***Basti pensare a…*** (It is enough to think of…). These are impersonal commands, and they are a neat way to introduce an example in a Paper 2 essay.
+In essays and formal articles Italian uses the *Lei* form (the present subjunctive) with *si*, to mean "let us consider". This *si* is the impersonal *si* ("one", "people": *si parla italiano* = "Italian is spoken"), taught in [The passive, si impersonale and si passivante](#ita.g.passive); here it is enough to learn the phrases: ***Si pensi alla Costituzione del 1948…*** (Think of the Constitution of 1948…), ***Si consideri il caso di…*** (Consider the case of…), ***Basti pensare a…*** (It is enough to think of…; *basti* = "let it be enough", from *bastare*, "to be enough"). These are impersonal commands, and they are a neat way to introduce an example in a Paper 2 essay.
 
 ### Commands you report, and commands to third persons
 
@@ -363,8 +363,8 @@ Use the drills until each form comes without thought. Each question names a verb
 What decides the marks: every *voi* command must be an English **command** (sections 2, 3, 5, 6, 8, 9, 12, 14), not a statement. In section 1 the Italian infinitive after *prima di* becomes an English "-ing" form. In section 8, *ricordarsi di* is "to remember to", not "to remind oneself of".
 :::
 
-:::eg Translate into Italian (12 sections)
-"Read the news every day, compare different sources and don't trust the first article you see. If you are not sure, ask your teacher and tell me what you find. Please give me your opinion: let's discuss it together, and don't be afraid of making mistakes."
+:::eg Translate into Italian (12 sections), to a friend
+(You are advising a friend, so use *tu* throughout.) "Read the news every day, compare different sources and don't trust the first article you see. If you are not sure, ask your teacher and tell me what you find. Please give me your opinion: let's discuss it together, and don't be afraid of making mistakes."
 
 | Section | Model answer | Common errors |
 |---|---|---|
@@ -385,7 +385,7 @@ The pairs that carry the marks: **3 and 11** (*non fidarti, non avere paura*: ne
 :::
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: consigli sulle notizie" data-chunks="Read the news every day, ~ Leggi le notizie ogni giorno, / Leggi ogni giorno le notizie, ~ Leggi le notizie tutti i giorni, ~ Leggi ogni giorno la notizia, / Leggo le notizie | compare different sources ~ confronta fonti diverse / confronta più fonti ~ confronta fonti differenti ~ confronti fonti diverse | and don't trust ~ e non fidarti / e non ti fidare ~ ~ e non fidi | the first article you see. ~ del primo articolo che vedi. ~ del primo articolo che trovi ~ della primo articolo | If you are not sure, ~ Se non sei sicuro, / Se non sei sicura, ~ Se hai dei dubbi, ~ Se non sei sicuri | ask your teacher ~ chiedi al tuo professore / chiedi al tuo insegnante / chiedi alla tua professoressa ~ chiedi al professore ~ chiede al tuo professore | and tell me what you find. ~ e dimmi che cosa trovi. / e dimmi cosa trovi. ~ e dimmi quello che trovi ~ e dica mi | Please give me ~ Per favore, dammi / Per piacere, dammi ~ ~ Per favore, da' mi | your opinion: ~ la tua opinione: ~ il tuo parere: ~ il tuo opinione | let's discuss it together ~ discutiamone insieme ~ parliamone insieme ~ discutiamo lo | and don't be afraid ~ e non avere paura ~ e non aver paura / e non temere ~ e non hai paura | of making mistakes. ~ di sbagliare. ~ di commettere errori / di fare errori ~ di sbagliando"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano (a un amico): consigli sulle notizie" data-chunks="Read the news every day, ~ Leggi le notizie ogni giorno, / Leggi ogni giorno le notizie, ~ Leggi le notizie tutti i giorni, ~ Leggi ogni giorno la notizia, / Leggo le notizie | compare different sources ~ confronta fonti diverse / confronta più fonti ~ confronta fonti differenti ~ confronti fonti diverse | and don't trust ~ e non fidarti / e non ti fidare ~ ~ e non fidi | the first article you see. ~ del primo articolo che vedi. ~ del primo articolo che trovi ~ della primo articolo | If you are not sure, ~ Se non sei sicuro, / Se non sei sicura, ~ Se hai dei dubbi, ~ Se non sei sicuri | ask your teacher ~ chiedi al tuo professore / chiedi al tuo insegnante / chiedi alla tua professoressa ~ chiedi al professore ~ chiede al tuo professore | and tell me what you find. ~ e dimmi che cosa trovi. / e dimmi cosa trovi. ~ e dimmi quello che trovi ~ e dica mi | Please give me ~ Per favore, dammi / Per piacere, dammi ~ ~ Per favore, da' mi | your opinion: ~ la tua opinione: ~ il tuo parere: ~ il tuo opinione | let's discuss it together ~ discutiamone insieme ~ parliamone insieme ~ discutiamo lo | and don't be afraid ~ e non avere paura ~ e non aver paura / e non temere ~ e non hai paura | of making mistakes. ~ di sbagliare. ~ di commettere errori / di fare errori ~ di sbagliando"></div>
 :::
 
 :::eg Spot the error: a student's translation of "Don't wait for me, call him and tell him that I am late." (to a friend)

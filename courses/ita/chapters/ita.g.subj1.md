@@ -9,15 +9,15 @@
 The subjunctive is the most visible mark of A Level Italian. Pearson's definition of **complex language** names the **subjunctive mood** among the structures that the AO3 grids reward ("consistent variation of structures including complex language" in the top band of the range grid for the essays and for the speaking test), and the grammar list requires the present subjunctive "(possibility, necessity, opinion; after conjunctions such as *benché*)" and the perfect subjunctive. It is also the tool of argument: *Penso che sia importante che lo Stato aiuti i giovani* is an opinion with a justified demand in a single line. A candidate who says *penso che è* still communicates, but the answer has no complex language at that point, and in a translation into Italian a wrong mood or a wrong ending loses the section. The good news is that the forms are mostly regular and the triggers form a short list, which this chapter gives you.
 :::
 
-**Before you start**, you need the present tense of regular and irregular verbs ([The present tense, reflexive verbs and essere / avere](#ita.f.present)), the past participles of [Talking about the past](#ita.f.past), and the idea of subject, verb and clause. You have already met one subjunctive sentence in [Theme 1: the changing Italian family](#ita.t1.family). The next chapter, [The subjunctive (2)](#ita.g.subj2), adds the imperfect and pluperfect subjunctive, the sequence of tenses and the *se* clauses.
+**Before you start**, you need the present tense of regular and irregular verbs ([The present tense, reflexive verbs and essere / avere](#ita.f.present)), the past participles of [Talking about the past](#ita.f.past), and the idea of subject, verb and clause. The next chapter, [The subjunctive (2)](#ita.g.subj2), adds the imperfect and pluperfect subjunctive, the sequence of tenses and the *se* clauses.
 
 :::try Warm-up
 Q: Give the *io* form of the present of *venire*, *fare* and *dire*. (from [The present tense](#ita.f.present))
 A: *Vengo, faccio, dico.* The present subjunctive of these verbs is built on these *io* forms: *venga, faccia, dica*.
 Q: Give the past participle of *capire*, *partire* (feminine) and *fare*. (from [Talking about the past](#ita.f.past))
 A: *Capito; partita; fatto.* The perfect subjunctive uses the same participles.
-Q: Which tense: "if young people had a steady job, they would leave home earlier"? (from [Theme 1: the changing Italian family](#ita.t1.family))
-A: *Se i giovani avessero un lavoro stabile, andrebbero via di casa prima.* Imperfect subjunctive after *se*, then conditional; this is taught in the next chapter.
+Q: Give the *noi* and *loro* forms of the present of *andare* and *finire*. (from [The present tense](#ita.f.present))
+A: *Andiamo, vanno; finiamo, finiscono.* The *noi* form of the present subjunctive is the same as the indicative (*andiamo, finiamo*), and the *loro* form is built on *finiscono* (*finiscano*).
 :::
 
 ## What the exam asks of the subjunctive
@@ -31,7 +31,7 @@ A: *Se i giovani avessero un lavoro stabile, andrebbero via di casa prima.* Impe
 
 ## What the subjunctive is
 
-**Tense** tells you *when* something happens. **Mood** tells you *how the speaker sees it*. The **indicative** is the mood of facts: *Il numero dei matrimoni è calato.* (The number of marriages has fallen.) The **subjunctive** (*il congiuntivo*) is the mood of what is **not presented as a fact**: an opinion, a doubt, a feeling, a wish, a requirement, a possibility, a concession. It almost always appears in a **subordinate clause** introduced by *che* or by a conjunction, and the main clause tells you which mood to use.
+**Tense** tells you *when* something happens. **Mood** tells you *how the speaker sees it*. The **indicative** is the mood of facts: *Il numero dei matrimoni è calato.* (The number of marriages has fallen.) The **subjunctive** (*il congiuntivo*) is the mood of what is **not presented as a fact**: an opinion, a doubt, a feeling, a wish, a requirement, a possibility, a concession. It almost always appears in a **subordinate clause** introduced by *che* or by a conjunction, and the main clause tells you which mood to use. (A **main clause** can stand alone as a sentence: *Penso* ... A **subordinate clause** depends on it: ... *che sia felice*. In *Penso che sia felice* ("I think that he is happy"), *penso* is the main clause and *che sia felice* the subordinate one; *che* here is simply "that".)
 
 English has only fragments of it ("I suggest that he **go**", "if I **were** you", "God **save** the Queen"), which is why English speakers forget it. Italian has a full set of forms and uses it every day in writing and in careful speech.
 
@@ -227,7 +227,7 @@ When the **subject of both clauses is the same**, Italian uses **di + infinitive
 
 ### Relative clauses and indefinites
 
-A relative clause takes the subjunctive when the thing it describes is **wished for, unknown, or unique in a superlative way**, not when it is real and known.
+A **relative clause** is a subordinate clause that describes a noun and begins with *che* meaning "that / which / who" (*un lavoro **che** mi permetta* = "a job **that** lets me"). The noun it describes is the **antecedent** (here *un lavoro*). The clause takes the subjunctive when the antecedent is **wished for, unknown, or unique in a superlative way**, not when it is real and known.
 
 :::key Subjunctive after relative pronouns and indefinites
 - **A wished-for or unknown antecedent:** *Cerco un lavoro che mi permetta di viaggiare.* (I am looking for a job that lets me travel: it may not exist.) Compare *Ho un lavoro che mi permette di viaggiare* (it exists: indicative).
@@ -446,7 +446,7 @@ Q: [4 marks] ★★ Say in Italian, using the subjunctive: (a) "I think she has 
 H: Use the perfect subjunctive for the earlier actions in (a) and (b).
 A: (a) *Penso che sia già partita.* (1) (b) *Dubito che abbia capito.* (1) (c) *È probabile che arrivino domani.* (1) (d) *Sono contento / contenta che tu sia qui.* (1).
 Q: [6 marks] ★★ Translate into English: *Credo che la situazione sia migliorata, anche se è improbabile che tutti i problemi siano risolti entro il 2030.*
-H: *Sia migliorata* is a perfect subjunctive: in English, "has improved".
+H: *Sia migliorata* is a perfect subjunctive: in English, "has improved". *Siano risolti* = "are solved / will be solved" (a passive subjunctive, taught in [The passive, si impersonale and si passivante](#ita.g.passive)).
 A: Six sections: I think / believe (1) | the situation has improved, (1) | even though / although (1) | it is unlikely (1) | that all the problems will be / are solved (1) | by 2030. (1). Reject "the situation is improved" (wrong tense).
 Q: [5 marks] ★★ Translate into Italian: "I am sorry that you cannot come, but it is possible that she will arrive later."
 H: *Mi dispiace* and *è possibile* both take *che* + subjunctive.

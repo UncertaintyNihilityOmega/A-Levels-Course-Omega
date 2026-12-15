@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-12 · REVIEW P21, P22 · 1 item (ita.s.essay: cross the question box, not write the number); fixed: checked against the real June 2025 QPs and MSs; mock1 Q6 'first four crosses' rule replaced (not in paper/MS), Q8 names Marco, Q10 sections re-cut; paper1/paper2/mock exam boxes now quote the 2025 front pages (digital recording, answer-page question crosses, EITHER/OR, Valuta without quotation); mock2 Il postino authors, Q1 s7 accept, Sei personaggi ending quoted; timing figures re-spaced; FACTS.md front pages added
+Last: 2026-12-15 · FIX · 35 REVIEW items closed: ita.s.essay (cross in the Chosen question number box), reader items on prepositions, determiners, pronouns, future, pasttenses, subj1, subj2, imperative (glosses, forward references, table re-laid, wrong statements fixed, t1 links removed); check and phone pass on all 9
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

@@ -87,7 +87,7 @@ The 2025 report says some candidates answered only some aspects of the question,
 A plan costs about ten minutes and saves more than ten, because an essay with a thread does not need to be rewritten in your head. The 2025 report asks candidates to plan how they will structure the answer, with an effective introduction and conclusion and arguments that link. Use these steps every time.
 
 :::steps
-1. **Read the question twice** and underline the stem, the focus and any second part. Write the question number.
+1. **Read the question twice** and underline the stem, the focus and any second part. Mark a cross in the "Chosen question number" box at the top of the answer page (first page: Section B only).
 2. **Write your thesis in one sentence**: your answer to the question. It must be arguable ("il caldo non è solo uno sfondo ma condiziona la trama"), not a fact ("il romanzo è ambientato d'estate").
 3. **Choose three points** (four if the question has two parts) that prove the thesis. Each point must be a reason, not an event: "the heat isolates the adults", not "Michele finds Filippo".
 4. **Find the evidence for each point**: one precise episode, scene or image (and a short quotation only if you are sure of it). Write the chapter, scene or place beside it.
@@ -523,7 +523,7 @@ The faults below are taken from Pearson's report on the June 2025 paper; the fix
 | No choice made when the question asks for *the most important* | question not answered | Choose one, say why, and show why the others rank lower |
 | A response written in English | zero | Plan in English if it helps, but write the essay in Italian |
 | Two Section C questions (two films) | only one essay credited | Choose one literary text and one film, or two literary texts |
-| The question number not shown | examiner confusion | Write it at the top of every essay |
+| The chosen question number not marked | examiner confusion | Mark a cross in the "Chosen question number" box at the top of each answer page (first page: Section B only) |
 | Untidy handwriting | accuracy and meaning lost | Write clearly, cross out neatly |
 
 :::eg Spot the error: five sentences, five types of error
@@ -659,7 +659,7 @@ A: AO4 9–12 (2): relevant, with a real technique (first-person narration) and 
 - Evidence: a precise episode or image first; a one-line quotation only when exact; never quote to fill space.
 - Language: terminology in every paragraph; analytical verbs; present tense for the work; complex language of several kinds (subjunctive, passive, relatives, *se* clauses, reported speech, pluperfect, participles).
 - Errors: agreement does not hinder; tense formation hinders; wrong person and English structure prevent meaning.
-- The 2025 report: avoid retelling; answer the whole question; develop points to a conclusion; link arguments to the title; write in Italian; show the question number.
+- The 2025 report: avoid retelling; answer the whole question; develop points to a conclusion; link arguments to the title; write in Italian; mark the chosen question number with a cross in its box.
 :::
 
 :::links

@@ -106,11 +106,10 @@ The tense of the subjunctive depends on **two things**: the tense of the main ve
 :::key The sequence of tenses with the subjunctive
 | Main verb | The subordinate action is at the same time or later | The subordinate action is earlier |
 |---|---|---|
-| **present, future, imperative** | **present subjunctive** | **perfect subjunctive** |
-| *Penso che sia felice.* (I think she is happy.) | *Penso che parta domani.* | *Penso che abbia capito.* |
-| **past** (imperfetto, passato prossimo, passato remoto, trapassato) or **conditional** | **imperfect subjunctive** | **pluperfect subjunctive** |
-| *Pensavo che fosse felice.* (I thought she was happy.) | *Pensavo che partisse il giorno dopo.* | *Pensavo che avesse capito.* |
-| *Vorrei che tu venissi.* (I would like you to come.) | *Avrei voluto che tu venissi.* | *Avrei voluto che tu fossi venuto.* |
+| **present, future, imperative**: *Penso che…* (I think that…) | **present subjunctive**: *Penso che sia felice.* (I think she is happy.) *Penso che parta domani.* (I think she is leaving tomorrow.) | **perfect subjunctive**: *Penso che abbia capito.* (I think she has understood.) |
+| **past** (imperfetto, passato prossimo, passato remoto, trapassato): *Pensavo che…* (I thought that…) | **imperfect subjunctive**: *Pensavo che fosse felice.* (I thought she was happy.) *Pensavo che partisse il giorno dopo.* (I thought she was leaving the next day.) | **pluperfect subjunctive**: *Pensavo che avesse capito.* (I thought she had understood.) |
+| **conditional**: *Vorrei che…* (I would like…) | **imperfect subjunctive**: *Vorrei che tu venissi.* (I would like you to come.) | **pluperfect subjunctive**: *Vorrei che tu fossi venuto.* (I would like you to have come.) |
+| **conditional perfect**: *Avrei voluto che…* (I would have liked…) | **imperfect subjunctive**: *Avrei voluto che tu venissi.* (I would have liked you to come.) | **pluperfect subjunctive**: *Avrei voluto che tu fossi venuto.* (I would have liked you to have come.) |
 :::
 
 **The rule in one sentence:** a main verb in a **past tense or the conditional** pulls the subjunctive into the **past** (imperfect or pluperfect); a main verb in the **present or future** keeps it in the **present or perfect**.
@@ -265,7 +264,7 @@ Counterfactuals are the style of a history or society essay: you test the cause 
 | *Magari i nostri nonni avessero avuto più scelta!* | wish | a regret about the past |
 
 :::tip Say it, then test it
-In an essay or in the speaking test, state a fact in the indicative, then imagine its opposite: *Nel 2024 gli italiani hanno lasciato la casa dei genitori a 30,1 anni (Eurostat). Se i contratti fossero più stabili, probabilmente se ne andrebbero prima.* The first sentence is evidence; the second shows that you can reason from it, and uses a complex structure. The historian's saying *la storia non si fa con i «se»* (history is not made with "ifs") reminds you that a counterfactual is a thinking tool, not a fact: use *forse* and *probabilmente* to keep it honest.
+In an essay or in the speaking test, state a fact in the indicative, then imagine its opposite: *Nel 2024 gli italiani hanno lasciato la casa dei genitori a 30,1 anni (Eurostat). Se i contratti fossero più stabili, probabilmente se ne andrebbero prima.* The first sentence is evidence; the second shows that you can reason from it, and uses a complex structure. The historian's saying *la storia non si fa con i «se»* (history is not made with "ifs"; *si fa* = "is made": *si* + a verb gives "is done", taught in [The passive, si impersonale and si passivante](#ita.g.passive)) reminds you that a counterfactual is a thinking tool, not a fact: use *forse* and *probabilmente* to keep it honest.
 :::
 
 ## Vocabulary: wishes, regrets and hypotheses
@@ -332,7 +331,7 @@ The sections that catch most candidates:
 - **Sections 1, 6, 9:** the pluperfect subjunctive is "had" + participle in English, never "would have". The main clause carries the "would have" (sections 5, 8, 11).
 - **Section 5:** *forse* sits between the auxiliary and the participle in Italian; in English it comes before the verb ("would perhaps have failed" or "might have failed").
 - **Section 7:** *entrare in guerra* is "to enter the war" or "to go to war".
-- **Section 14:** *non si fa* is the impersonal *si* (passive meaning): "is not made".
+- **Section 14:** *non si fa* is the impersonal *si* (*si* + verb = "is done", taught in [The passive, si impersonale and si passivante](#ita.g.passive)): "is not made".
 :::
 
 ### Translation into Italian (Paper 2, Section A)

@@ -53,7 +53,7 @@ A short unstressed pronoun that stands in for a noun that is the **object** of t
 
 *Lo* and *la* are shortened before a verb that begins with a vowel or *h*: ***l'ascolto*** (I listen to it / him / her), ***l'ho visto***. *Li* and *le* never shorten. *Mi, ti, ci, vi* may be shortened before a vowel (*m'aiuta*), but the full form is safer in writing. In careful writing the indirect pronoun for "to them" can also be ***a loro*** placed after the verb: *Do loro il libro*; in speech and in most modern writing everybody says *gli*: *Gli do il libro*.
 
-*Lo* can also stand for a whole idea, not a noun: *Sai che è partito? Sì, **lo** so* (Do you know he has left? Yes, I know). *Sei stanca? Sì, **lo** sono.* (Are you tired? Yes, I am.) *Me **l'**ha detto Marta.* (Marta told me [that].) In these sentences *lo* is "it" or "so" and does not change for gender or number.
+*Lo* can also stand for a whole idea, not a noun: *Sai che è partito? Sì, **lo** so* (Do you know he has left? Yes, I know). *Sei stanca? Sì, **lo** sono.* (Are you tired? Yes, I am.) *Me **l'**ha detto Marta.* (Marta told me [that]; *me l'* is *mi* + *lo* joined, see "Combined pronouns" below.) In these sentences *lo* is "it" or "so" and does not change for gender or number.
 
 ### Direct or indirect? Two traps
 
@@ -85,7 +85,7 @@ A stressed pronoun that stands **after a preposition**, for emphasis or contrast
 
 - **After a preposition**: *con me, per te, da lui, senza di lei, a noi, tra voi, per loro, secondo me* (in my opinion), *tra me e te* (between you and me).
 - **For emphasis or contrast**: *Ho chiamato lui, non lei* (I called him, not her). *A me piace il jazz, a lui il rock* (I like jazz, he likes rock). The short pronoun may be repeated: *A me mi piace* is only colloquial; in writing, either *a me piace* or *mi piace*.
-- **After *come*, *quanto*, *di* in comparisons** and **after exclamations**: *È più alto di me. Sei bravo come lui. Beato te! Povero me!* After *di* or *come* the forms are *me* and *te*, not *io* and *tu*: *È più giovane di me* (She is younger than me), *Sei bravo come te*.
+- **After *come*, *quanto*, *di* in comparisons** and **after exclamations**: *È più alto di me. Sei bravo come lui. Beato te! Povero me!* (Lucky you! Poor me!) After *di* or *come* the forms are *me* and *te*, not *io* and *tu*: *È più giovane di me* (She is younger than me), *Sei bravo come te*.
 - **As a subject** in short answers and with *essere*: *Chi è? Io. Sono io. Siamo noi. Anche tu.* After *essere* the subject form stays: *Sei tu? Sì, sono io.* but *Beato te!* uses *te*.
 - ***Sé*** (himself, herself, themselves) after a preposition refers back to the subject: *Pensa solo a sé (stesso)* (She thinks only of herself); *Ognuno pensa per sé* (Each person thinks for themselves). *Con sé*, *tra sé e sé* (to oneself).
 
@@ -104,11 +104,13 @@ Fill the gap: (a) *Vieni con ___?* (with us) (b) *Ho comprato un regalo per ___.
 | passato prossimo and other compound tenses | before the **auxiliary** | L'ho visto. Non l'ho visto. |
 | infinitive | **attached**; the final *-e* is dropped | vederlo, dirgli, farla, alzarsi |
 | gerund | **attached** | vedendolo, parlandogli |
-| imperative: *tu, noi, voi*, affirmative | **attached** | Guardalo! Guardiamolo! Guardatelo! |
-| imperative: *tu, voi*, negative | before or attached | Non lo guardare! / Non guardarlo! Non lo guardate! / Non guardatelo! |
-| imperative: formal *Lei* | **before** | Lo guardi! Mi dica! |
-| *ecco* | attached | Eccolo! Eccomi! Eccoci! |
+| imperative: *tu, noi, voi*, affirmative | **attached** | Guardalo! Guardiamolo! Guardatelo! (Look at it! Let's look at it! Look at it, you all!) |
+| imperative: *tu, voi*, negative | before or attached | Non lo guardare! / Non guardarlo! Non lo guardate! / Non guardatelo! (Don't look at it!) |
+| imperative: formal *Lei* | **before** | Lo guardi! Mi dica! (Look at it! Tell me! said politely to one person) |
+| *ecco* ("here is / here are") | attached | Eccolo! Eccomi! Eccoci! (Here it is! Here I am! Here we are!) |
 :::
+
+The commands (*guarda!, guardiamo!, guardi!*) are taught in [The imperative](#ita.g.imperative), three chapters on. Here read them only to see **where the pronoun sits**: after the verb, joined to it, in most commands.
 
 Notice three things. First, **the negative *non* stays in front of everything**: *Non lo so, Non l'ho visto, Non voglio vederlo*. Second, short adverbs sit **between** the auxiliary and the participle as before: *L'ho già visto* (I have already seen it); the pronoun stays in front of the auxiliary. Third, the pronoun is **never** attached to the participle: *L'ho vista*, not *Ho vistala*.
 
@@ -125,13 +127,13 @@ With **volere, potere, dovere, sapere** and with **stare** + gerund or *stare pe
 | Lo sto per fare. | Sto per farlo. | I am about to do it. |
 | Mi vuole parlare. | Vuole parlarmi. | He wants to talk to me. |
 
-In compound tenses the same two choices exist: ***L'ho dovuto fare*** or ***Ho dovuto farlo*** (I had to do it); ***Ci sono dovuto andare*** or ***Ho dovuto andarci*** (I had to go there). Choose **attached** in the exam when you are unsure: it is the same in every tense, and the auxiliary is then simply the one the modal takes (*avere*), so there is nothing to agree.
+In compound tenses the same two choices exist: ***L'ho dovuto fare*** or ***Ho dovuto farlo*** (I had to do it); ***Ci sono dovuto andare*** or ***Ho dovuto andarci*** (I had to go there). Choose **attached** in the exam when you are unsure: with the pronoun attached to the infinitive, use *avere* with the modal (*Ho dovuto farlo*, *Ho dovuto andarci*) and the participle of the modal does not agree.
 
 With other verbs followed by a preposition and an infinitive (*cominciare a, finire di, provare a, cercare di*) the pronoun is normally **attached**: *Ho cominciato a leggerlo; Ho finito di scriverla; Cerco di capirlo.*
 
 ### Imperatives: dammi, dimmelo, non farlo
 
-The affirmative imperative for *tu, noi, voi* takes the pronoun **attached**: *Ascoltala!* (Listen to it!), *Aiutami!* (Help me!), *Scrivetele!* (Write to them!). The monosyllabic imperatives *da'* (give), *di'* (say), *fa'* (do), *va'* (go), *sta'* (stay) **double the first letter of the pronoun**: ***dammi, dimmi, fammi, vacci, stammi, dacci, fallo, dillo***. *Gli* is the exception: ***dagli, digli, fagli*** (no doubling). Negative commands with *tu* leave the choice: *Non farlo! / Non lo fare!* The formal imperative (taught in [The imperative](#ita.g.imperative)) takes the pronoun **in front**: *Mi dica!* (Tell me!), *Si accomodi!* (Make yourself comfortable!), *Lo faccia subito!* (Do it at once!).
+The affirmative imperative for *tu, noi, voi* takes the pronoun **attached**: *Ascoltala!* (Listen to it!), *Aiutami!* (Help me!), *Scrivetele!* (Write to them!). The short *tu* commands of five common verbs are *da'* (from *dare*, "Give!"), *di'* (from *dire*, "Say!"), *fa'* (from *fare*, "Do!"), *va'* (from *andare*, "Go!") and *sta'* (from *stare*, "Stay!"); for every other verb the *tu* command is just the *-a / -i* form (*guarda!*, *scrivi!*, *telefona!*). When a pronoun follows, these short commands **double the first letter of the pronoun**: ***dammi, dimmi, fammi, vacci, stammi, dacci, fallo, dillo***. *Gli* is the exception: ***dagli, digli, fagli*** (no doubling). Negative commands with *tu* leave the choice: *Non farlo! / Non lo fare!* The formal imperative (taught in [The imperative](#ita.g.imperative)) takes the pronoun **in front**: *Mi dica!* (Tell me!), *Si accomodi!* (Make yourself comfortable!), *Lo faccia subito!* (Do it at once!).
 
 ## Combined pronouns: me lo, glielo, ce ne
 
@@ -360,6 +362,7 @@ A: (a) *Voglio vederlo.* (b) *Posso aiutarti.* (c) *Devo parlargli.* (d) *Sto le
 Q: Write the combined pronoun: (a) to me + it (*il libro*) (b) to you (*tu*) + them (*le foto*) (c) to him + it (*la canzone*) (d) to us + some (e) to you (*voi*) + them (*i dischi*).
 A: (a) *me lo* (b) *te le* (c) *gliela* (d) *ce ne* (e) *ve li*.
 Q: Give the imperative with the pronoun: (a) "Give it to me!" (b) "Tell me!" (c) "Do it!" (d) "Tell him!" (e) "Go there!"
+H: Use the *tu* command and attach the pronoun: the short commands are *da'* (give), *di'* (say), *fa'* (do), *va'* (go), and they double the first letter of the pronoun (see "Imperatives: dammi, dimmelo, non farlo" above).
 A: (a) *Dammelo!* (b) *Dimmi!* (c) *Fallo!* (d) *Digli!* (no doubling with *gli*) (e) *Vacci!*
 Q: *Ci* or *ne*? (a) Quanti fratelli hai? ___ ho due. (b) Vai a Roma? Sì, ___ vado domani. (c) Parli del film? Sì, ___ parlo. (d) Pensi al futuro? Sì, ___ penso spesso.
 A: (a) *Ne* (b) *Ci* (c) *Ne* (d) *Ci*.
@@ -378,13 +381,14 @@ Q: [6 marks] ★ Replace both objects with two pronouns: (i) Dai il disco a me? 
 H: Indirect pronoun first, direct second. *Gli* and *le* become *glie-*. Agree the participle with the direct pronoun.
 A: (i) *Me lo dai?* (1) (ii) *Glieli ho dati* (1) (iii) *Ve la mando* (1) (iv) *Ce l'ha detta* (1) (v) *Gliela presto* (1) (vi) *Glieli hai dati?* (1).
 Q: [6 marks] ★★ Rewrite with the pronoun attached to the infinitive, gerund or imperative: (i) Lo voglio vedere. (ii) Ti posso aiutare. (iii) Gli devo parlare. (iv) Lo sto leggendo. (v) Non lo fare! (vi) Telefona a me!
+H: (vi) is a command to *tu*: *telefona!* ("phone!") is the *tu* command of *telefonare*; attach the pronoun to it (see "Imperatives: dammi, dimmelo, non farlo").
 A: (i) *Voglio vederlo* (1) (ii) *Posso aiutarti* (1) (iii) *Devo parlargli* (1) (iv) *Sto leggendolo* (1) (v) *Non farlo!* (1) (vi) *Telefonami!* (1).
 Q: [5 marks] ★★ Complete with *ci* or *ne*: (i) Quanti fratelli hai? ___ ho due. (ii) Vai spesso a Roma? Sì, ___ vado ogni mese. (iii) Parli del concerto? Sì, ___ parlo volentieri. (iv) Quanto tempo ___ vuole per arrivare? (v) Credi alla pubblicità? No, non ___ credo.
 A: (i) *Ne* (1) (ii) *ci* (1) (iii) *ne* (1) (iv) *ci* (1) (v) *ci* (1).
 Q: [5 marks] ★★ Translate into English: *Ho comprato due biglietti e te li ho mandati ieri. Ce ne servono tre, quindi chiamami appena puoi.*
 A: Five sections, 1 mark each: I bought two tickets (1) | and sent them to you yesterday. (1) | We need three (of them), (1) | so call me (1) | as soon as you can. (1). *Te li ho mandati* is "I sent them to you"; *ce ne servono tre* is "we need three".
 Q: [7 marks] ★★★ Leggi il testo e rispondi in italiano. *Marta ha scaricato un'applicazione per leggere i giornali e la usa ogni mattina. Suo fratello Luca non la conosceva, e Marta gliel'ha mostrata. Lui ci ha passato un'ora e poi l'ha cancellata: dice che le notizie lo stancano. Marta, invece, non ne può fare a meno.* (a) Che cosa ha scaricato Marta? (1) (b) A chi l'ha mostrata? (1) (c) A che cosa si riferisce *ci* in «ci ha passato un'ora»? (1) (d) Che cosa ha fatto Luca dopo un'ora? (1) (e) Perché? (1) (f) A che cosa si riferisce *ne* in «non ne può fare a meno»? (1) (g) Chi si stanca delle notizie? (1)
-H: *Ne* replaces *di* + thing; *ci* replaces *a / su* + thing.
+H: *Ne* replaces *di* + thing; *ci* replaces *a / su* + thing. In the text *fare a meno di* means "to do without" (*Marta non ne può fare a meno* = "Marta cannot do without it"): *ne* stands for the *di* + thing.
 A: (a) Un'applicazione (per leggere i giornali) (1). (b) A suo fratello / a Luca (1). (c) All'applicazione (1). (d) L'ha cancellata (1). (e) Perché le notizie lo stancano (1). (f) All'applicazione (1). (g) Luca (1).
 Q: [6 marks] ★★★ Each sentence has one mistake (pronoun form, position, agreement or stressed pronoun). Rewrite it correctly. (i) *Ho visto Maria e li ho salutata.* (ii) *Voglio lo vedere.* (iii) *Le l'ho dato.* (iv) *Ho comprato le mele e le ho mangiato.* (v) *Penso a ti.* (vi) *Vado spesso a Roma e ne vado ogni anno.*
 A: (i) *l'ho salutata* (1) (ii) *Lo voglio vedere / Voglio vederlo* (1) (iii) *Gliel'ho dato* (1) (iv) *le ho mangiate* (1) (v) *Penso a te* (1) (vi) *ci vado* (1).

@@ -60,7 +60,7 @@ There are many more simple prepositions, and several are used both as prepositio
 | durante | during | *durante l'estate* |
 | fino a | until, as far as | *fino a domani*; *fino a Bologna* |
 | entro | by (a deadline) | *entro venerdì* |
-| secondo | according to | *secondo l'ISTAT* |
+| secondo | according to | *secondo l'ISTAT* (ISTAT = the Italian national statistics office) |
 | oltre | beyond, more than | *oltre il confine* |
 | lungo | along | *lungo il fiume* |
 | presso | at, near, with (formal) | *presso l'università* |
@@ -86,7 +86,7 @@ When *di, a, da, in, su* (and optionally *con*) stand directly before a **defini
 
 :::key How the table is built
 1. The preposition takes a stem: **di → de-**, **a → a-**, **da → da-**, **in → ne-**, **su → su-**.
-2. The article joins on, and its *l* doubles whenever the article has more than one letter after it: **il → l**, **lo → llo**, **l' → ll'**, **la → lla**, **i → i**, **gli → gli**, **le → lle**.
+2. The article joins on in a short form, article by article: **il → -l**, **i → -i**, **gli → -gli**, and **lo / la / le / l' → -llo / -lla / -lle / -ll'** (the *l* is doubled).
 3. So *de* + *llo* = **dello**; *a* + *lla* = **alla**; *ne* + *gli* = **negli**; *su* + *l* = **sul**.
 4. **Con** and **per** do not merge in modern Italian: *con il*, *per la*. (*Col* and *coi* are still written, mostly in literary Italian; *pel* and *pei* are obsolete.)
 5. **Tra / fra** never merge: *tra il 1946 e il 1948*.
@@ -147,7 +147,7 @@ Merging happens only when a definite article is present. Italian has no article 
 
 - **From, out of, away from**: *Vengo da Napoli. Parto da Milano. Esco da casa.*
 - **At or to someone's place** (a person, a profession): *Vado da Marco. Vado dal medico. Sono dal parrucchiere. Da noi, in Italia, …* (Where we live, in Italy).
-- **Agent in the passive** (by): *I Promessi sposi è stato scritto da Manzoni.*
+- **Agent in the passive** (by): *I Promessi sposi è stato scritto da Manzoni.* (The Betrothed was written by Manzoni. *È stato scritto* = "was written", a passive taught in [The passive, si impersonale and si passivante](#ita.g.passive); here just read the *da* as "by".)
 - **Since and for**, with the present: *Abito qui da tre anni.* *Studio dal 2020.* (See [Questions, negatives, numbers, dates and time](#ita.f.basics).)
 - **Purpose or function**: *una tazza da tè*, *una sala da pranzo*.
 - **As, in the role of**: *da bambino* (as a child), *da giovane*, *da adulto*, *da solo* (alone).
@@ -281,9 +281,9 @@ Answer: *Marco abita a Torino, in Piemonte. Lavora in banca, in centro. Sua sore
 
 ## Prepositions before pronouns
 
-After a preposition use the **disjunctive** pronouns: *me, te, lui, lei, Lei, noi, voi, loro*: *per me, con te, da lui, a noi, secondo loro*. With *tra* and *fra*: *tra noi*, *tra di noi*.
+After a preposition use the **stressed (disjunctive) pronouns**, the ones that stand on their own and not beside a verb: *me, te, lui, lei, Lei, noi, voi, loro*: *per me, con te, da lui, a noi, secondo loro*. With *tra* and *fra*: *tra noi*, *tra di noi*.
 
-Prepositions that can also be adverbs (*senza, dopo, prima, sopra, sotto, contro, dentro, dietro, verso*) often take **di** before a pronoun: *senza di me*, *dopo di te*, *contro di loro*, *dietro di lui*. This is the pattern of the gold chapter's *senza di loro* (without them).
+Prepositions that can also be adverbs (*senza, dopo, prima, sopra, sotto, contro, dentro, dietro, verso*) often take **di** before a pronoun: *senza di me*, *dopo di te*, *contro di loro*, *dietro di lui*.
 
 ## Complex prepositions
 
@@ -321,7 +321,7 @@ A **complex preposition** is a group of two or three words that works as one pre
 | means | per mezzo di / tramite / mediante | *tramite un concorso* |
 
 :::tip Use one complex preposition per paragraph
-The speaking and essay grids reward "extended sentences expressing abstract ideas or justified arguments". Replace *perché* + a full clause with *a causa di* + a noun where you can: *I giovani se ne vanno perché il lavoro è precario* becomes *I giovani se ne vanno a causa della precarietà del lavoro.* The sentence is shorter, more formal and still precise.
+The speaking and essay grids reward "extended sentences expressing abstract ideas or justified arguments". Replace *perché* + a full clause with *a causa di* + a noun where you can: *I giovani se ne vanno perché il lavoro è precario* ("young people go away because work is insecure"; *se ne vanno* = "they go away", taught in [Object pronouns, ci and ne](#ita.g.pronouns)) becomes *I giovani se ne vanno a causa della precarietà del lavoro.* The sentence is shorter, more formal and still precise.
 :::
 
 :::eg Upgrade a sentence with complex prepositions
@@ -436,6 +436,8 @@ Each verb "chooses" its own preposition: this is called **verb government**. The
 ## Translation into English (Paper 1, Section C)
 
 :::eg Translate into English (a 20-section passage, about 100 words)
+(Eurostat is the statistics office of the European Union; ISTAT, met above, is Italy's own.)
+
 *Secondo Eurostat, nel 2024 i giovani italiani hanno lasciato la casa dei genitori a 30,1 anni in media, contro i 26,2 della media europea. Per molti di loro la causa principale è il lavoro precario: a causa dei contratti a termine e degli affitti troppo alti, partecipano alla vita economica più tardi. In Finlandia, invece, si va via di casa a 21,4 anni. Grazie al sostegno delle famiglie, però, molti ragazzi italiani non si sentono soli. Alcuni dicono che dipende dal punto di vista di ciascuno.*
 
 How an examiner would cut and mark it:
@@ -469,13 +471,13 @@ The sections that catch most candidates:
 - **Section 4**: *dei genitori* is "of the parents" and *genitori* are parents, not relatives.
 - **Section 10**: *a causa di* is "because of", never "at cause of".
 - **Section 12**: *partecipare a* is "to take part in": English "in", Italian *a*.
-- **Section 15**: *si va via di casa* is the impersonal *si*: "people leave home". *Andare via di casa* is the idiom for leaving home.
+- **Section 15**: *si va via di casa* is the impersonal *si* (*si* + a verb = "people / one …", as in *si parla italiano*, "Italian is spoken"; taught in [The passive, si impersonale and si passivante](#ita.g.passive)): "people leave home". *Andare via di casa* is the idiom for leaving home.
 - **Section 20**: *dipendere da* is "to depend on", where English "on" is *da*.
 :::
 
 ## Translation into Italian (Paper 2, Section A)
 
-Use the self-check, then compare section by section. In Paper 2, a wrong preposition counts as a wrong word, so check each one against the tables above.
+Translate the English text into Italian on paper, then use the self-check below. Type your translation into the box and press **Mark my translation**: the widget splits the text into short sections, ticks each section it finds in your answer, and shows the model answer, other accepted answers and wrong versions beside it. Compare section by section, correct any tick you disagree with (the box is yours to tick or untick), and read your mark out of the total. In Paper 2, a wrong preposition counts as a wrong word, so check each one against the tables above. (The last section uses the future, *tornerò* = "I will return", which is taught in [The future and the conditional](#ita.g.future); you can write *torno* or leave that section for later.)
 
 :::html
 <div class="widget" data-w="ita-transmark" data-dir="en-it" data-title="Traduci in italiano: la mia giornata" data-chunks="I live in Italy, ~ Abito in Italia, / Vivo in Italia, ~ ~ Abito a Italia, | in a small town ~ in una piccola città / in un piccolo paese ~ in una cittadina ~ a una piccola città | near Bologna. ~ vicino a Bologna. ~ ~ vicino di Bologna. | I go to school ~ Vado a scuola ~ ~ Vado alla scuola | by bus, ~ in autobus, / con l'autobus, ~ ~ per autobus, | and on Saturdays ~ e il sabato ~ e di sabato ~ e nei sabati | I work in a café ~ lavoro in un bar / lavoro in un caffè ~ ~ lavoro nel un bar | with my cousin. ~ con mio cugino. / con mia cugina. ~ ~ con il mio cugino. | We leave ~ Partiamo ~ Usciamo ~ Lasciamo | at half past seven ~ alle sette e mezza ~ ~ a le sette e mezza | and we arrive ~ e arriviamo ~ ~ e arrivano | at the station ~ alla stazione ~ ~ nella stazione | at eight. ~ alle otto. ~ ~ a otto ore. | Thanks to my job, ~ Grazie al mio lavoro, ~ ~ Grazie a il mio lavoro, | I can save money ~ posso risparmiare ~ posso risparmiare dei soldi ~ posso salvare soldi | for a trip ~ per un viaggio ~ ~ per una viaggio | to the United States ~ negli Stati Uniti ~ ~ a Stati Uniti | in the summer, ~ in estate, / d'estate, ~ ~ a estate, | and I will return home ~ e tornerò a casa ~ e ritornerò a casa ~ e tornerò alla casa | in September. ~ a settembre. / in settembre. ~ ~ nel settembre."></div>
@@ -529,7 +531,7 @@ A: With *a*: *cominciare a, riuscire a, imparare a*. With *di*: *smettere di, de
 :::
 
 :::try Exam practice ★ to ★★★
-Q: [8 marks] ★ Complete each gap with the right simple or articulated preposition: (a) *Studio ___ università ___ Bologna.* (b) *Vivono ___ Stati Uniti.* (c) *Il libro è ___ tavolo.* (d) *Vengo ___ Italia.* (e) *Parto ___ Milano ___ due giorni.* (f) *Telefono ___ mia madre.*
+Q: [8 marks] ★ Complete each gap with the right simple or articulated preposition: (a) *Studio ___ università ___ Bologna.* (b) *Vivono ___ Stati Uniti.* (c) *Il libro è ___ tavolo.* (d) *Vengo ___ Italia.* (e) *Parto ___ Milano ___ due giorni.* ("I leave for Milan in two days.") (f) *Telefono ___ mia madre.*
 A: (a) *all'* (1) *di* (1): *all'università di Bologna*. (b) *negli* (1). (c) *sul* (1). (d) *dall'* (1). (e) *per* (1), *fra / tra* (1). (f) *a* (1). Reject *in Stati Uniti* (a plural country needs the article) and *Telefono mia madre* (the indirect object needs *a*). Note *dall'Italia*: *da* + *l'* = *dall'*.
 Q: [6 marks] ★★ Translate into English: *Secondo l'ISTAT, nel 2024 le nascite sono calate rispetto al 2023. A causa della precarietà del lavoro, molti giovani non si sposano.*
 A: Six sections, 1 mark each: According to ISTAT, (1) | in 2024 (1) | births fell (1) | compared with 2023. (1) | Because of job insecurity, / because of insecure work, (1) | many young people do not get married / marry. (1). Reject "second ISTAT", "at 2024" and "at cause of".
@@ -541,10 +543,10 @@ Q: [6 marks] ★★ Rewrite each sentence with the preposition in brackets, maki
 A: (a) *a causa* (1) *della crisi* (1): *A causa della crisi molte imprese hanno chiuso.* (b) *nonostante* (1) *la pioggia* (1): *Gli italiani votano nonostante la pioggia.* (c) *rispetto* (1) *al 2008* (1): *Rispetto al 2008, le nascite sono diminuite.*
 Q: [6 marks] ★★ Find and correct the preposition error in each sentence: (a) *Vivo in Milano da tre anni.* (b) *Vado a scuola per treno.* (c) *Ho comprato un libro su storia.* (d) *Aspetto per l'autobus.* (e) *Dipende di te.* (f) *Arrivo a Italia domani.*
 A: (a) *a Milano* (1) (b) *in treno* (1) (c) *di storia* (a book of history) (1) (d) *Aspetto l'autobus* (no preposition) (1) (e) *Dipende da te* (1) (f) *in Italia* (1).
-Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mi chiamo Chiara e abito a Napoli, nel quartiere del Vomero, da cinque anni. Prima vivevo in Sicilia, a Catania, con i miei nonni. Ogni mattina vado all'università in autobus e il sabato lavoro in una libreria in centro. Fra due mesi parto per gli Stati Uniti, dove studierò per un anno.»* (a) Da quanto tempo abita a Napoli? (1) (b) Dove viveva prima, e con chi? (2) (c) Come va all'università? (1) (d) Quando e dove lavora? (2) (e) Quando parte per gli Stati Uniti e per quanto tempo? (2)
+Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Mi chiamo Chiara e abito a Napoli, nel quartiere del Vomero, da cinque anni. Prima vivevo in Sicilia, a Catania, con i miei nonni. Ogni mattina vado all'università in autobus e il sabato lavoro in una libreria in centro. Fra due mesi parto per gli Stati Uniti, dove studierò per un anno.»* (*Studierò* = "I will study", the future, taught in [The future and the conditional](#ita.g.future).) (a) Da quanto tempo abita a Napoli? (1) (b) Dove viveva prima, e con chi? (2) (c) Come va all'università? (1) (d) Quando e dove lavora? (2) (e) Quando parte per gli Stati Uniti e per quanto tempo? (2)
 H: Read the prepositions in the text: *da cinque anni*, *fra due mesi*, *per un anno* answer three of the questions.
 A: (a) Da cinque anni (1). (b) In Sicilia / a Catania (1); con i nonni (1). (c) In autobus (1). (d) Il sabato (1); in una libreria (in centro) (1). (e) Fra due mesi (1); per un anno (1).
-Q: [8 marks] ★★★ Complete the paragraph with eight prepositions (simple or articulated, one word per gap except where the table gives a merged form): *___ l'ISTAT, ___ 2024 il 61,3% ___ matrimoni è stato celebrato con rito civile. ___ causa ___ calo delle nascite ci sono meno giovani, ma, ___ questo, molte coppie convivono prima ___ sposarsi. In media gli uomini si sposano ___ 34,8 anni.*
+Q: [8 marks] ★★★ Complete the paragraph with eight prepositions (simple or articulated, one word per gap except where the table gives a merged form): *___ l'ISTAT, ___ 2024 il 61,3% ___ matrimoni è stato celebrato con rito civile. ___ causa ___ calo delle nascite ci sono meno giovani, ma, ___ questo, molte coppie convivono prima ___ sposarsi. In media gli uomini si sposano ___ 34,8 anni.* (*È stato celebrato* = "was celebrated", a passive taught in [The passive, si impersonale and si passivante](#ita.g.passive); *convivono* = "live together"; *sposarsi* = "to get married".)
 H: The eight gaps are: source, year, partitive "of the", the two halves of the complex "because of", concession, infinitive after *prima*, age.
 A: *Secondo* (1) | *nel* (1) | *dei* (1) | *A* (1) | *del* (1) | *nonostante* (1) | *di* (1) | *a* (1). The completed text: *Secondo l'ISTAT, nel 2024 il 61,3% dei matrimoni è stato celebrato con rito civile. A causa del calo delle nascite ci sono meno giovani, ma, nonostante questo, molte coppie convivono prima di sposarsi. In media gli uomini si sposano a 34,8 anni.*
 :::
@@ -556,7 +558,7 @@ H: "Return home" is *tornare a casa*, never *tornare alla casa*.
 A: Six sections: *Nonostante la crisi,* (1) | *molti giovani* (1) | *hanno lasciato l'Italia,* (1) | *ma tornano spesso* (1) | *a casa* (1) | *per le vacanze / durante le vacanze.* (1). Reject *nonostante di la crisi*, *lasciato in Italia* and *a la casa*.
 Q: [6 marks] ★★★ Write three sentences, one with *da*, one with *per* and one with *fra* (or *tra*) and a period of time, to express three different relations to time. Say in English what each means.
 H: One action still going on, one finished, one in the future.
-A: A model: *Studio italiano da cinque anni.* (1) I have been studying Italian for five years, and I still do (1). *Ho abitato a Londra per cinque anni.* (1) I lived in London for five years, and no longer (1). *Fra cinque anni vorrei lavorare all'estero.* (1) In five years' time (from now) I would like to work abroad (1).
+A: A model: *Studio italiano da cinque anni.* (1) I have been studying Italian for five years, and I still do (1). *Ho abitato a Londra per cinque anni.* (1) I lived in London for five years, and no longer (1). *Fra cinque anni vorrei lavorare all'estero.* (1) (*Vorrei* = "I would like", the conditional of *volere*, taught in [The future and the conditional](#ita.g.future).) In five years' time (from now) I would like to work abroad (1).
 :::
 
 :::quiz

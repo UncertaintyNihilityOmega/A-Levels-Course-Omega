@@ -66,7 +66,7 @@ So: *cercherò, giocherò, dimenticherò, pagherò, spiegherò; comincerò, lasc
 
 ### Irregular stems
 
-Many of the most useful verbs have a **short stem**. The endings are always the regular ones, so you learn only the stem. They fall into four groups.
+Many of the most useful verbs have a **short stem**. The endings are always the regular ones, so you learn only the stem. They fall into three groups.
 
 :::key Irregular future stems (the conditional uses the same stems)
 | Infinitive | Stem | io (future) | noi (future) | Meaning |
@@ -93,9 +93,9 @@ Many of the most useful verbs have a **short stem**. The endings are always the 
 | porre | porr- | porrò | porremo | to put |
 :::
 
-The groups: **the vowel of the ending disappears** (*avr-, andr-, vedr-, potr-, dovr-, sapr-, vivr-, cadr-*, the same stem for the *-ere* verbs that do not have a regular *-er-*); **the stem ends in double *r*** (*verr-, vorr-, rimarr-, terr-, berr-, tradurr-, porr-*), because the last consonant of the stem turns into a second *r* (*ven-* becomes *verr-*, *vol-* becomes *vorr-*) or the infinitive already has *rr*; ***essere*** (*sar-*); and the three **-are verbs that do not change to *-er-***, *fare, dare, stare* (*far-, dar-, star-*). *Dire* is regular (*dirò*), because it already had *-ire* ending in *dir-*. Most verbs in *-ere* and *-ire* are regular (*scegliere → sceglierò, chiedere → chiederò, uscire → uscirò, aprire → aprirò*). Compound verbs follow their root: *ritornare, rivedere → rivedrò, mantenere → manterrò, trattenere → tratterrò*.
+The three groups are these. (1) **A vowel disappears from the stem**: the regular future of *avere* would be *avere-ò*, but the stem loses its *e* and becomes *avr-* (so *andr-, vedr-, potr-, dovr-, sapr-, vivr-, cadr-* too). (2) **The stem ends in double *r***: *verr-, vorr-, rimarr-, terr-, berr-, tradurr-, porr-*, because the last consonant of the stem turns into a second *r* (*ven-* becomes *verr-*, *vol-* becomes *vorr-*) or the infinitive already has *rr*. (3) **Short stems that do not follow the regular pattern**: ***essere*** (*sar-*) and the verbs *fare, dare, stare* (*far-, dar-, star-*, where the *-a-* of the infinitive does not change to *-e-* as it does in *parlare → parlerò*); *dire* belongs here too (*dir-*). *Dire* is in the table because its stem is *dir-*: the infinitive *dire* already ends in *-ire*, so only the final *-e* drops (as in *finire → finirò*), and you must not build the future from *dico* (there is no *dicerò*). Most verbs in *-ere* and *-ire* are regular (*scegliere → sceglierò, chiedere → chiederò, uscire → uscirò, aprire → aprirò*). Compound verbs follow their root: *ritornare, rivedere → rivedrò, mantenere → manterrò, trattenere → tratterrò*.
 
-The widget drills both tenses by person; use the **future** first, then the conditional.
+The widgets drill the **future** by person.
 
 :::html
 <div class="widget" data-w="ita-verbs" data-tense="futuro" data-verbs="regular" data-count="10" data-title="Drill: the future of regular verbs (watch the spelling)"></div>
@@ -256,12 +256,12 @@ When the sentence reports what someone said or thought, and the reporting verb i
 | Direct words | Reporting verb in the present | Reporting verb in the past |
 |---|---|---|
 | «Sono stanco.» (present) | Dice che è stanco. | Ha detto che era stanco. |
-| «Ho finito.» (passato prossimo) | Dice che ha finito. | Ha detto che aveva finito. |
+| «Ho finito.» (passato prossimo) | Dice che ha finito. | Ha detto che aveva finito. (*aveva finito* = had finished; the pluperfect is taught in [Trapassato, passato remoto and the narrative past](#ita.g.pasttenses)) |
 | «Verrò alle otto.» (future) | Dice che verrà alle otto. | **Ha detto che sarebbe venuto** alle otto. |
 | «Avrò finito domani.» (future perfect) | Dice che avrà finito domani. | **Ha detto che avrebbe finito** domani. |
 :::
 
-*Marta ha detto che sarebbe arrivata alle otto* (Marta said she would arrive at eight). *Pensavo che sarebbe stato facile* (I thought it would be easy). *Disse che sarebbe tornato* (He said he would return). In English "would" is used and the learner reaches for *verrebbe*; but the plain conditional (*verrebbe, arriverebbe*) is the "would" of a wish or a hypothesis, not of the **future seen from the past**. When the event is still in the future at the moment you speak, Italian also allows the future: *Ha detto che verrà domani.* The exam answer that reports a past statement with a past verb uses the conditional perfect: ***sarebbe venuto***.
+*Marta ha detto che sarebbe arrivata alle otto* (Marta said she would arrive at eight). *Pensavo che sarebbe stato facile* (I thought it would be easy). *Disse che sarebbe tornato* (He said he would return; *disse* = said, the past historic, taught in [Trapassato, passato remoto and the narrative past](#ita.g.pasttenses)). In English "would" is used and the learner reaches for *verrebbe*; but the plain conditional (*verrebbe, arriverebbe*) is the "would" of a wish or a hypothesis, not of the **future seen from the past**. When the event is still in the future at the moment you speak, Italian also allows the future: *Ha detto che verrà domani.* The exam answer that reports a past statement with a past verb uses the conditional perfect: ***sarebbe venuto***.
 
 :::warn Ha detto che verrebbe: the classic error
 *Marco ha detto che verrebbe alle otto* is the English "Marco said he would come at eight" translated word for word. Italian needs the **conditional perfect**: ***Marco ha detto che sarebbe venuto alle otto.*** (Alternatively *che verrà alle otto* if the time has not yet come.) A plain conditional after a past reporting verb is a wrong tense: in a translation it loses the section, and in an essay it counts against your accuracy. The full treatment of reported speech is in [Reported speech](#ita.g.reported).
@@ -315,6 +315,8 @@ Read this original answer to the Paper 3 question *Che cosa farai dopo la scuola
 
 > Dopo l'esame di maturità mi iscriverò all'università. Vorrei studiare ingegneria, anche se mia madre pensa che sarebbe meglio scegliere medicina. Quando mi sarò laureato, lavorerò forse all'estero: mi piacerebbe vivere a Berlino per qualche anno. I miei amici pensano che avrò molta difficoltà a trovare un lavoro stabile, e hanno detto che sarebbero rimasti in Italia, ma io credo che ce la farò. Avrei dovuto cominciare a pensarci prima, e ci penserò seriamente quest'estate.
 
+In English: "After my final school exam (*la maturità*) I will enrol (*iscriversi*) at university. I would like to study engineering (*ingegneria*), even though my mother thinks it would be better to choose medicine (*medicina*). When I have graduated I will perhaps work abroad: I would like to live in Berlin for a few years. My friends think I will have great difficulty finding a steady job, and they have said they would stay in Italy, but I believe I will manage (*ce la farò*). I should have started thinking about it sooner, and I will think about it seriously this summer."
+
 | Phrase | Form | Why |
 |---|---|---|
 | *mi iscriverò* | futuro | a plan (*iscriversi*, a reflexive verb) |
@@ -329,7 +331,7 @@ Read this original answer to the Paper 3 question *Che cosa farai dopo la scuola
 | *Avrei dovuto cominciare* | condizionale passato | regret |
 | *ci penserò* | futuro | *pensarci* in the future |
 
-That is six different forms in six sentences: exactly the "consistent variation of structures including complex language" the top band of the AO3 range grid asks for.
+That is four different tenses (future, conditional, future perfect and conditional perfect) in five sentences: exactly the "consistent variation of structures including complex language" the top band of the AO3 range grid asks for.
 
 ## Translation both ways
 
@@ -349,7 +351,7 @@ That is six different forms in six sentences: exactly the "consistent variation 
 | 9 ma sarà contenta per me. | but she will be happy for me. | but she is happy for me |
 | 10 Mi piacerebbe | I would like (to) / It would please me (to) | I liked |
 | 11 guadagnare abbastanza | to earn enough | to win enough |
-| 12 per comprare una casa, | to buy a house, | for buying a house (accept) |
+| 12 per comprare una casa, | to buy a house, / for buying a house | for to buy a house |
 | 13 ma i miei amici pensano | but my friends think | but my friends thought |
 | 14 che sarebbe meglio affittare. | that it would be better to rent. | that it would have been better to rent |
 
@@ -434,7 +436,7 @@ A: (i) *Sarà stanco* (1) (ii) *Che ore saranno?* (1) (iii) *Avrà dimenticato* 
 Q: [6 marks] ★★ Translate into English: *Secondo il giornale, il ministro si dimetterebbe domani. Lui dice che non ci ha mai pensato. Tutti sanno che avrebbe dovuto parlare prima.*
 A: Six sections, 1 mark each: According to the newspaper, (1) | the minister is said to be resigning / would resign tomorrow. (1) | He says (1) | that he has never thought about it. (1) | Everyone knows (1) | that he should have spoken earlier / before. (1). *Si dimetterebbe* is the journalistic conditional (an unconfirmed report); *ci* is "about it"; *avrebbe dovuto* is "should have".
 Q: [7 marks] ★★★ Leggi il testo e rispondi in italiano. *Chiara ha diciassette anni e frequenta l'ultimo anno di liceo. Domani parlerà con la professoressa di orientamento. Dopo l'esame di maturità si iscriverà a medicina, anche se sua madre pensa che sarebbe meglio scegliere economia. «Avrei voluto fare l'attrice», dice Chiara, «ma non ci sono molti posti di lavoro». Quando si sarà laureata, lavorerà forse all'estero.* (a) Quando parlerà Chiara con la professoressa? (1) (b) Che cosa farà dopo la maturità? (1) (c) Che cosa pensa sua madre? (1) (d) Che cosa avrebbe voluto fare Chiara? (1) (e) Perché non l'ha scelto? (1) (f) Quando lavorerà forse all'estero? (1) (g) Quale forma verbale del testo esprime un rimpianto? (1)
-H: In (g) look for the conditional perfect.
+H: In (g) look for the conditional perfect. Words: *liceo* = upper secondary school; *professoressa di orientamento* = careers (guidance) teacher; *maturità* = final school exam; *iscriversi a medicina* = to enrol in medicine; *economia* = economics.
 A: (a) Domani (1). (b) Si iscriverà a medicina (1). (c) Che sarebbe meglio scegliere economia (1). (d) L'attrice (1). (e) Perché non ci sono molti posti di lavoro (1). (f) Quando si sarà laureata / dopo la laurea (1). (g) *Avrei voluto* (1).
 Q: [6 marks] ★★★ Each sentence has one mistake (tense, stem or spelling). Rewrite it correctly. (i) *Ha detto che verrebbe domani.* (ii) *Domani andarò al cinema.* (iii) *Cercerò un lavoro.* (iv) *Quando ero piccolo giocherei in cortile.* (v) *Dovrei studiare di più ieri.* (vi) *Mangierò una pizza stasera.*
 A: (i) *sarebbe venuto* (1) (ii) *andrò* (1) (iii) *Cercherò* (1) (iv) *giocavo* (1) (v) *Avrei dovuto studiare* (1) (vi) *Mangerò* (1).

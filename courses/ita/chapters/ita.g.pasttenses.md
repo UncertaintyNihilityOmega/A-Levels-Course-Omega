@@ -103,7 +103,7 @@ Fill the gaps: *Ieri, quando (io, uscire) di casa, (piovere) e (io, accorgersi) 
 Step 1: sequence the events. Buying the umbrella is first (last week), then going out, then noticing.
 Step 2: the setting, the rain, is a background situation in progress: imperfetto, *pioveva*.
 Step 3: going out and noticing are single events in order: passato prossimo, *sono uscito* and *mi sono accorto*. *Uscire* and *accorgersi* take *essere*.
-Step 4: buying came before both and is told as back-story: trapassato, *aveva comprato*, in the relative clause *che avevo comprato* (the speaker's own umbrella, so *avevo*).
+Step 4: buying came before both and is told as back-story: trapassato, *avevo comprato*, in the clause *che avevo comprato* (the umbrella I had bought; the speaker is *io*, so *avevo*).
 
 *Ieri, quando sono uscito di casa, pioveva e mi sono accorto di aver dimenticato l'ombrello, che avevo comprato la settimana prima.*
 :::
@@ -116,7 +116,7 @@ A simple past tense of **completed actions** with no link to the present. It is 
 
 ### Where you will meet it
 
-- **History writing.** *Nel 1861 fu proclamato il Regno d'Italia.* (In 1861 the Kingdom of Italy was proclaimed.) *Roma fu occupata dall'esercito italiano il 20 settembre 1870.* A textbook, an encyclopaedia entry in Treccani or an article on RAI Cultura narrates the past in the passato remoto.
+- **History writing.** *Nel 1861 fu proclamato il Regno d'Italia.* (In 1861 the Kingdom of Italy was proclaimed.) *Roma fu occupata dall'esercito italiano il 20 settembre 1870.* (Rome was occupied by the Italian army on 20 September 1870.) Here *fu proclamato* and *fu occupata* are passives: *essere* (or *venire*) + a participle means "was proclaimed, was occupied"; the passive is taught in [The passive, si impersonale and si passivante](#ita.g.passive), so for now read it as the English passive. A textbook, an encyclopaedia entry in Treccani or an article on RAI Cultura narrates the past in the passato remoto.
 - **Literature.** Novels and stories are very often narrated in the passato remoto, with the imperfetto for description and the trapassato for back-story. Not every author does it: some narrate in the passato prossimo or the present, so open your own set work and check which tense carries its events before you read on.
 - **Fairy tales and legends.** *C'era una volta un re che aveva tre figlie* (imperfetto) *… e un giorno la più giovane partì* (remoto).
 - **Speech in the South.** Linguists describe the choice between the passato prossimo and the passato remoto in conversation as regional: much of the North and centre avoids the passato remoto in speech, while it is alive in many southern regions, Sicily in particular, even for events of the recent past. So a Sicilian character in a novel or a film may say *Ieri mangiai da mia zia* where a Milanese would say *Ieri ho mangiato*.
@@ -127,7 +127,7 @@ The specification asks you to **recognise** the passato remoto, not to produce i
 
 ### The regular forms
 
-The passato remoto has **one stressed ending in the *io*, *lui* and *loro* forms** and a regular pattern in the other persons. Learn to **read** the endings: the doubled consonant of *-mmo*, the accented *-ò* and *-ì*, and the long *-arono, -erono, -irono* give it away.
+In the passato remoto every form is stressed on its ending, not on the stem (*parlài, parlò, parlàrono*), and the endings follow the pattern in the table. Learn to **read** the endings: the doubled consonant of *-mmo*, the accented *-ò* and *-ì*, and the long *-arono, -erono, -irono* give it away.
 
 :::key The passato remoto of regular verbs
 | | parlare | credere | finire |
@@ -206,7 +206,7 @@ Three verbs deserve full tables, because they are the most frequent in any text.
 | loro | furono | ebbero | fecero |
 :::
 
-**How to recognise a strong form you have never seen.** Work backwards from the ending. A form in *-e* or *-ero* with a doubled consonant or an odd cluster (*-ss-, -cqu-, -nn-, -bb-, -pp-*) is almost certainly a strong passato remoto. Take the cluster to a likely infinitive: *-ss-* often comes from a verb whose participle also has *-ss-* or *-s-* (*dissi* from *dire* with *detto*; *scrisse* from *scrivere* with *scritto*; *vissi* from *vivere*); *nacque* gives *nascere*, *conobbe* *conoscere*, *seppe* *sapere*, *tenne* *tenere*, *venne* *venire*. The tu, noi and voi forms are the easy ones, since the infinitive shows through (*scrivesti, vivemmo, nasceste*). Keep a list of the strong verbs and add every new one you meet in your reading.
+**How to recognise a strong form you have never seen.** Work backwards from the ending. A form in *-e* or *-ero* with a doubled consonant or an odd cluster (*-ss-, -cqu-, -nn-, -bb-, -pp-*) is almost certainly a strong passato remoto. Take the cluster to a likely infinitive: *-ss-* and *-s-* often replace a *-v-*, *-g-*, *-d-* or *-t-* of the infinitive (*scrisse* from *scrivere*, *vissi* from *vivere*, *lesse* from *leggere*, *chiuse* from *chiudere*); *nacque* gives *nascere*, *conobbe* *conoscere*, *seppe* *sapere*, *tenne* *tenere*, *venne* *venire*. The tu, noi and voi forms are the easy ones, since the infinitive shows through (*scrivesti, vivemmo, nasceste*). Keep a list of the strong verbs and add every new one you meet in your reading.
 
 ### Passato remoto or passato prossimo?
 
@@ -328,7 +328,7 @@ The sections that catch most candidates:
 
 - **Sections 2, 6, 11, 13 and 20:** every one is a passato remoto and every one is an English **simple past**. "Has voted" or "enters" changes the tense and loses the section.
 - **Section 8:** *fece arrestare* is the causative *fare* + infinitive: "had him arrested", not "made him arrest".
-- **Section 11:** *fu annunciato* is a passive with *essere*; keep the passive in English.
+- **Section 11:** *fu annunciato* is a passive with *essere* ("was announced"; the passive is taught in [The passive, si impersonale and si passivante](#ita.g.passive)); keep the passive in English.
 - **Section 14:** *si unirono* is the reflexive form of *unire* used for "joined", not "united themselves".
 :::
 
@@ -402,7 +402,7 @@ A: The trapassato prossimo: the forgetting came before the saying, and the sente
 Q: Give the passato remoto of *vedere* for *lui* and *loro*, and of *dire* for *lui*.
 A: *Vide, videro; disse.* The *loro* form is the *lui* form + *-ro*.
 Q: Rewrite in the presente storico: *Nel 1861 fu proclamato il Regno d'Italia.*
-A: *Nel 1861 viene proclamato il Regno d'Italia.* The verb is the present of the passive with *venire* (or *Nel 1861 si proclama il Regno d'Italia*).
+A: *Nel 1861 viene proclamato il Regno d'Italia.* The verb is the present of the passive with *venire* (*viene proclamato* = "is proclaimed"; the passive is taught in [The passive, si impersonale and si passivante](#ita.g.passive)). Another correct answer is *Nel 1861 si proclama il Regno d'Italia*, with impersonal *si* (*si* + verb, "the Kingdom is proclaimed", also taught there).
 Q: Choose the tense: "When I woke up, the sun (to shine)", "She told me that she (to be) in Rome."
 A: *Quando mi sono svegliato, il sole splendeva.* (imperfetto, the background); *Mi ha detto che era stata a Roma* (trapassato, earlier than the telling).
 :::
