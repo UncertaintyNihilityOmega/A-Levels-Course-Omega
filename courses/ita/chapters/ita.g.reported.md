@@ -97,7 +97,7 @@ Three patterns make the table easy to remember:
 
 ### Verbs, forms and agreement
 
-The shifted forms are ordinary forms you know. Check the sequence for three verbs, in the third person singular:
+The shifted forms are ordinary forms you know. Check the sequence for four verbs, in the third person singular:
 
 | Direct (io) | Reported (lui) |
 |---|---|
@@ -131,7 +131,7 @@ Three things to watch:
 
 - **The pronoun you use depends on who is reporting and to whom**: if Marta tells you *«Ti telefono»* and you report it to Luca, it becomes *Marta ha detto che mi telefonava* (to me, the reporter). If you report to Marta herself, it stays *ti*. Always ask: who is speaking, who is listening, who am I?
 - **Possessives**: *mio → suo* (his / her) when the speaker is "he" or "she". Italian *suo* means his, her or its, and for clarity you can add *di lui, di lei* (*la casa di lei*). With family members the article is dropped for singular nouns (*mia madre → sua madre*) but kept for plurals (*i miei genitori → i suoi genitori*).
-- **Demonstratives**: *questo → quello* (the speaker's "this" is the reporter's "that"): *questo anno → quell'anno*.
+- **Demonstratives**: *questo → quello* (the speaker's "this" is the reporter's "that"): *quest'anno → quell'anno*.
 
 ## Time and place words
 
@@ -198,7 +198,7 @@ The imperative does not appear in the report. Use *dire / ordinare / chiedere / 
 |---|---|
 | *«Aspetta!»* | *Gli ha detto di aspettare.* |
 | *«Non uscire!»* | *Gli ha detto di non uscire.* |
-| *«Venite presto!»* | *Ci ha detto di andare presto.* (venire often becomes andare) |
+| *«Venite presto!»* | *Ci ha detto di venire presto.* |
 | *«Per favore, aiutami.»* | *Mi ha chiesto di aiutarla.* |
 | *«Studia di più.»* | *Mi ha consigliato di studiare di più.* |
 | *«Non parlate in classe.»* | *Ha proibito agli studenti di parlare in classe.* |
@@ -239,7 +239,7 @@ Notice that the commands do not shift tense at all: the imperative simply disapp
 - **Statements of fact** (*dire, dichiarare, affermare, spiegare, sottolineare, ribadire, aggiungere, osservare, annunciare*): **che + indicative** (*Ha dichiarato che il governo farà di più*).
 - **Opinion and doubt** (*ritenere, credere, pensare, temere, dubitare*) and **denial** (*negare che, smentire che*): **che + subjunctive** (*Nega che sia vero*; *Credo che abbia ragione*).
 - **Same subject**: **di + infinitive**, present or perfect: *Dice di essere stanco* (He says he is tired); *Ha ammesso di aver sbagliato* (He admitted making a mistake); *Nega di aver rubato* (He denies having stolen). *Ha detto di non sapere* (He said he did not know).
-- **Different subjects after promise, advice and command**: *Ha promesso di aiutarmi* (same subject), *Mi ha promesso che sarebbe venuto* (a promise reported with the conditional perfect).
+- **Promise, advice and command**: *Ha promesso di aiutarmi* (same subject: he promised to help me), *Mi ha promesso che sarebbe venuto* (a promise reported with the conditional perfect); with different subjects: *Mi ha consigliato di restare* (advised me to stay: infinitive with *di*), *Ha ordinato che tutti uscissero* (ordered that everyone leave: *che* + imperfect subjunctive).
 - **Sostenere che** takes the indicative for a claim and may take the subjunctive for doubt. When in doubt, use the indicative after *sostenere*, *affermare*.
 :::
 
@@ -316,7 +316,7 @@ The **IRP** and the **essays** need a second kind of report: what a text, a sour
 :::eg A 2-minute IRP opening on the family (two real sources)
 *Nella mia presentazione confronto due fonti. La prima è il comunicato dell'ISTAT sui matrimoni del 2024: l'ISTAT riferisce che i matrimoni sono stati 173.272 e che il 61,3% è stato celebrato con rito civile. Spiega che il calo dipende anche dal minor numero di giovani. La seconda fonte è un articolo di Eurostat del 2025: Eurostat riporta che i giovani italiani lasciano la casa dei genitori a 30,1 anni in media, mentre in Finlandia a 21,4. Le due fonti mostrano che la famiglia italiana cambia, ma resta un punto di riferimento. Personalmente, penso che sia l'economia, più della cultura, a spiegare il fenomeno.*
 
-The report uses **present reporting verbs** (*riferisce, spiega, riporta, mostrano*), keeps the fact's own tense (*sono stati, è stato celebrato, lasciano*), names two sources, and ends with a personal response. The figures are the verified ones used in [Theme 1: the changing Italian family](#ita.t1.family). For a past year, use the passato prossimo; for the present situation, the present.
+The report uses **present reporting verbs** (*riferisce, spiega, riporta, mostrano*), keeps the fact's own tense (*sono stati, è stato celebrato, lasciano*), names two sources, and ends with a personal response. The figures come from ISTAT and Eurostat (Theme 1 gives them in full). For a past year, use the passato prossimo; for the present situation, the present.
 :::
 
 :::tip In an essay, narrate the plot in the present

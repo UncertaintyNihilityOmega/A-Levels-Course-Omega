@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-15 · FIX · 35 REVIEW items closed: ita.s.essay (cross in the Chosen question number box), reader items on prepositions, determiners, pronouns, future, pasttenses, subj1, subj2, imperative (glosses, forward references, table re-laid, wrong statements fixed, t1 links removed); check and phone pass on all 9
+Last: 2026-12-15 · FIX · 53 REVIEW items closed on ita.g.pasttenses, pronouns, future, imperative (4 organizer fixes), ita.g.passive, relatives, nonfinite, reported, style and ita.t1.family, education, work: forward Theme 1 links and tags removed, glosses added before first use, wrong statements and counts fixed, Accept/Reject and Common errors cells cleaned, widget chunks aligned; check and phone pass on all 12
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

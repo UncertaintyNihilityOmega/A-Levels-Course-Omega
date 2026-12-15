@@ -9,15 +9,15 @@
 The **passive voice** is named in the specification's definition of **complex language**, which the top bands of the AO3 range grid in Papers 2 and 3 reward ("consistent variation of structures including complex language"). It is also the grammar of the topics you will write about: laws are *approvate*, a Constitution is *approvata*, a dictator is *arrestato*, a republic is *proclamata*. And it is where English and Italian differ most dangerously: English says "I was given a book", Italian cannot; English says "French is spoken here", Italian says *Qui si parla francese*. A student who masters the three ways of saying "it is done" (the passive, *si* and the active with *loro*) writes the formal, impersonal Italian that Paper 2 essays and the news both use.
 :::
 
-**Before you start**: you need the past participle and the agreement rules from [Talking about the past: passato prossimo and imperfetto](#ita.f.past), the future and conditional forms from [The future and the conditional](#ita.g.future), and the impersonal *si* that [Theme 1: the changing Italian family](#ita.t1.family) introduced with *ci si sposa*. The present subjunctive appears in the tables; [The subjunctive (1): present and past](#ita.g.subj1) teaches it in full.
+**Before you start**: you need the past participle and the agreement rules from [Talking about the past: passato prossimo and imperfetto](#ita.f.past), the future and conditional forms from [The future and the conditional](#ita.g.future), and the reflexive verbs from [The present tense](#ita.f.present). The impersonal *si* (*si parla italiano*, *ci si sposa*) is taught in this chapter, in the section "Si impersonale". The present subjunctive appears in the tables; [The subjunctive (1): present and past](#ita.g.subj1) teaches it in full.
 
 :::try Warm-up
 Q: Give the past participle of *approvare, scrivere, aprire, perdere*. (from [Talking about the past](#ita.f.past))
 A: *Approvato, scritto, aperto, perso* (also *perduto*). A passive uses the participle as an adjective, so it also agrees: *approvata, scritti, aperte, perse*.
 Q: Put into the passato prossimo with *essere*: *la legge (arrivare)*, *le leggi (arrivare)*. (from [Talking about the past](#ita.f.past))
 A: *La legge è arrivata, le leggi sono arrivate.* The participle agrees with the subject, exactly as it will in the passive.
-Q: Translate: "People get married later." (from [Theme 1: the changing Italian family](#ita.t1.family))
-A: *Ci si sposa più tardi.* *Sposarsi* is reflexive, so *si si* becomes *ci si*.
+Q: Put into the passato prossimo: *i miei genitori (sposarsi)*. (from [Talking about the past](#ita.f.past))
+A: *I miei genitori si sono sposati.* A reflexive verb takes *essere*, and the participle agrees with the subject; the passive below does the same.
 :::
 
 ## What the exam asks of the passive
@@ -181,7 +181,7 @@ Spoken Italian often avoids the passive: *Hanno approvato la legge* (active, "th
 - **22 December 1947**: the Constituent Assembly approved the Constitution; it came into force on **1 January 1948** (Senato della Repubblica). *La Costituzione fu approvata dall'Assemblea costituente il 22 dicembre 1947 ed entrò in vigore il 1° gennaio 1948.*
 - **25 July 1943**: Mussolini was arrested after the Grand Council voted against him (Il Post). *Mussolini fu arrestato il 25 luglio 1943.*
 - **25 March 1957**: the Treaties of Rome, creating the European Economic Community, were signed (EUR-Lex). *I Trattati di Roma furono firmati il 25 marzo 1957.*
-- **1970 and 2016** (the laws of [Theme 1: the changing Italian family](#ita.t1.family)): *La legge sul divorzio fu approvata nel 1970* (law 898); *Le unioni civili furono introdotte nel 2016 dalla legge Cirinnà* (law 76).
+- **1970 and 2016** (two laws on family life, met again in Theme 1): *La legge sul divorzio fu approvata nel 1970* (law 898); *Le unioni civili furono introdotte nel 2016 dalla legge Cirinnà* (law 76).
 :::
 
 :::eg Turn the active into the passive, in the same tense
@@ -242,8 +242,8 @@ With **no object noun** (an intransitive verb, or a verb with no object), *si* +
 | alzarsi (reflexive) | ci si alza | ci si è alzati |
 
 - With **avere** verbs, the participle stays **singular masculine**: *Si è mangiato bene*, *Si è parlato molto*.
-- With **essere** verbs and **reflexives**, the participle is **plural**: *Si è arrivati tardi* (We / people arrived late), ***Ci si è sposati*** (as in [Theme 1: the changing Italian family](#ita.t1.family)).
-- *Essere* + adjective: the adjective is **plural**: ***Si è stanchi, quando si è giovani si è più liberi***.
+- With **essere** verbs and **reflexives**, the participle is **plural**: *Si è arrivati tardi* (We / people arrived late), ***Ci si è sposati*** (the usual form of "people get married").
+- *Essere* + adjective: the adjective is **plural**: ***Si è stanchi, quando si è giovani si è più liberi*** ("one is tired; when one is young one is freer": *più* + adjective = "more …", here "more free").
 
 :::eg Which si is it?
 Say whether each *si* is reflexive, passivante or impersonale, and translate. (a) *In Italia si beve molto caffè.* (b) *Qui si vendono libri usati.* (c) *Marco si veste in fretta.* (d) *Quando si è giovani, si è più ottimisti.* (e) *Ieri si è parlato di immigrazione.*
@@ -321,7 +321,7 @@ The passive also appears inside longer sentences, and these are the forms that m
 | 10 sono state cambiate, | have been changed, | were been changed |
 | 11 ma i diritti fondamentali | but fundamental / basic rights | but the foundations rights |
 | 12 vanno difesi ogni giorno. | must be defended every day. | go defended every day |
-| 13 Nelle scuole si studiano i primi articoli | In schools the first articles are studied / people study the first articles | In the schools one studies the first articles (accept) |
+| 13 Nelle scuole si studiano i primi articoli | In schools the first articles are studied / people study the first articles / in the schools one studies the first articles | In the schools one study the first articles |
 | 14 e ai ragazzi viene spiegato che la legge è uguale per tutti. | and it is explained to the young people that the law is the same for everyone. | and the boys it is explained |
 
 The sections that catch most candidates: **2** (*fu proclamata* is a past passive, "was proclaimed", not "has been"), **7** (*è entrata in vigore*: "came into force", never a word-for-word rendering), **10** (a present perfect passive: "have been changed"), **12** (*vanno difesi* is "must be defended", not "go defended") and **14** (*viene spiegato* is a *venire* passive, "is explained"; the indirect object *ai ragazzi* becomes "to the young people").
@@ -408,11 +408,11 @@ Q: [6 marks] ★★ Translate into Italian: (i) I was told to wait. (ii) The law
 A: (i) *Mi è stato detto di aspettare.* (1) (ii) *La legge è stata approvata dal Parlamento.* (1) (iii) *Le regole vanno rispettate / devono essere rispettate.* (1) (iv) *Molti documenti sono andati persi / sono stati persi.* (1) (v) *La Repubblica è stata proclamata / fu proclamata nel 1946.* (1) (vi) *Mi hanno rubato la bicicletta.* (1).
 Q: [6 marks] ★★ Translate into English: *Il decreto è stato firmato ieri e verrà pubblicato domani. Non si sa ancora quando sarà approvato. Nel frattempo, ai cittadini viene chiesto di aspettare.*
 A: Six sections, 1 mark each: The decree was signed yesterday (1) | and will be published tomorrow. (1) | It is not yet known (1) | when it will be approved. (1) | In the meantime, (1) | the citizens are being asked to wait. (1). Reject "has been signed yesterday" (a finished time needs the simple past) and "it is not known yet when it would be approved".
-Q: [8 marks] ★★★ Leggi la notizia e rispondi in italiano. *Ieri sera tre escursionisti sono rimasti bloccati dalla nebbia in montagna. Sono stati trovati dai soccorritori intorno a mezzanotte e portati in ospedale: uno è stato ricoverato per ipotermia, gli altri due sono stati dimessi stamattina. Il sentiero verrà chiuso fino a lunedì e la zona va evitata: lo ha raccomandato il sindaco.* (a) Chi è rimasto bloccato? (1) (b) Da che cosa? (1) (c) Quando sono stati trovati? (1) (d) Da chi? (1) (e) Che cosa è successo a uno dei tre? (1) (f) E agli altri due? (1) (g) Fino a quando resterà chiuso il sentiero? (1) (h) Che cosa ha raccomandato il sindaco? (1)
+Q: [8 marks] ★★★ Leggi la notizia e rispondi in italiano. *Ieri sera tre escursionisti sono rimasti bloccati dalla nebbia in montagna. Sono stati trovati dai soccorritori intorno a mezzanotte e portati in ospedale: uno è stato ricoverato per ipotermia, gli altri due sono stati dimessi stamattina. Il sentiero verrà chiuso fino a lunedì e la zona va evitata: lo ha raccomandato il sindaco.* (Words: *escursionisti* = hikers; *la nebbia* = fog; *i soccorritori* = rescuers; *ricoverato* = admitted to hospital; *dimessi* = discharged; *l'ipotermia* = hypothermia; *il sentiero* = path.) (a) Chi è rimasto bloccato? (1) (b) Da che cosa? (1) (c) Quando sono stati trovati? (1) (d) Da chi? (1) (e) Che cosa è successo a uno dei tre? (1) (f) E agli altri due? (1) (g) Fino a quando resterà chiuso il sentiero? (1) (h) Che cosa ha raccomandato il sindaco? (1)
 H: Answer in short phrases; do not copy a whole sentence.
 A: (a) Tre escursionisti (1). (b) Dalla nebbia (1). (c) Intorno a mezzanotte (1). (d) Dai soccorritori (1). (e) È stato ricoverato (per ipotermia) (1). (f) Sono stati dimessi (stamattina) (1). (g) Fino a lunedì (1). (h) Di evitare la zona (1).
-Q: [6 marks] ★★★ Each sentence has one mistake. Rewrite it correctly. (i) *Le leggi sono approvato dal Parlamento.* (ii) *Si affitta camere in centro.* (iii) *Il museo è venuto inaugurato ieri.* (iv) *I diritti vanno difeso.* (v) *Si è arrivato tardi.* (vi) *Sono stata data una risposta.*
-A: (i) *Le leggi sono approvate dal Parlamento.* (1) (ii) *Si affittano camere in centro.* (1) (iii) *Il museo è stato inaugurato ieri.* (1) (iv) *I diritti vanno difesi.* (1) (v) *Si è arrivati tardi.* (1) (vi) *Mi è stata data una risposta.* (1).
+Q: [6 marks] ★★★ Each sentence has one mistake. Rewrite it correctly. (i) *Le leggi sono approvato dal Parlamento.* (ii) *Si affitta camere in centro.* (iii) *Il museo è venuto inaugurato ieri.* (iv) *I diritti vanno difeso.* (v) *Si è arrivato tardi.* (vi) *Sono stata data una risposta.* (I was given an answer.)
+A: (i) *Le leggi sono approvate dal Parlamento.* (1) (ii) *Si affittano camere in centro.* (1) (iii) *Il museo è stato inaugurato ieri.* (1) (iv) *I diritti vanno difesi.* (1) (v) *Si è arrivati tardi.* (1) (vi) *Mi è stata data una risposta.* (1) (*mi* because the English says "I"; any indirect pronoun would be as good: *Le è stata data una risposta*).
 :::
 
 :::try Stretch for A*
@@ -421,7 +421,7 @@ H: Use the passato prossimo (*è stata approvata*) in your own writing. "Came in
 A: Eight sections, 1 mark each: *La Costituzione* (1) | *è stata approvata dall'Assemblea costituente* (1) | *il 22 dicembre 1947* (1) | *ed è entrata in vigore* (1) | *il 1° gennaio 1948.* (1) | *In Italia si dice* (1) | *che le regole vanno rispettate* (1) | *e che i diritti vanno difesi.* (1). *Fu approvata* and *entrò* are also accepted. *È stata approvata* needs two agreeing participles; *vanno* agrees with *le regole* and with *i diritti*.
 Q: [8 marks] ★★★ Write eight sentences in Italian about a law or an event in Italian history that you know (the Constitution, the divorce law, the Republic). Mark yourself: 1 mark for each point on this list that your text meets. (1) a passive in the passato prossimo (*è stata approvata*); (2) a passive with an agent in *da* (*dal Parlamento*); (3) a passive with *venire* (*viene considerato*); (4) *andare* + participle for obligation (*va difeso*); (5) a *si passivante* with a plural noun (*si studiano i principi*); (6) an impersonal *si* with *ci si*, an adjective or an *essere* verb; (7) a passive with a modal or an infinitive (*deve essere approvata, dopo essere stato arrestato*); (8) a passive in a historic statement (*fu proclamata*) or an absolute participle (*Approvata la legge, …*).
 H: Write one sentence per point; check every participle against its subject.
-A: A model, one point per sentence, in the order of the list: *La Costituzione è stata approvata nel 1947.* (1) = point 1. *Fu scritta da un'assemblea eletta dal popolo.* (1) = point 2 (and the historic passive). *Oggi viene considerata una delle più avanzate d'Europa.* (1) = point 3. *I diritti che garantisce vanno difesi ogni giorno.* (1) = point 4. *Nelle scuole si studiano i principi fondamentali.* (1) = point 5. *Quando ci si informa, si è più liberi.* (1) = point 6. *Ogni legge deve essere approvata dal Parlamento.* (1) = point 7. *Firmata la Costituzione, l'Italia entrò in una nuova epoca.* (1) = point 8. A text that meets every point scores 8; a point is met once only.
+A: A model, one point per sentence, in the order of the list: *La Costituzione è stata approvata nel 1947.* (1) = point 1. *Fu scritta da un'assemblea eletta dal popolo.* (1) = point 2 (and the historic passive). *Oggi viene considerata molto avanzata.* (1) = point 3. *I diritti che garantisce vanno difesi ogni giorno.* (1) = point 4. *Nelle scuole si studiano i principi fondamentali.* (1) = point 5. *Quando ci si informa, si è più liberi.* (1) = point 6. *Ogni legge deve essere approvata dal Parlamento.* (1) = point 7. *Firmata la Costituzione, l'Italia entrò in una nuova epoca.* (1) = point 8. A text that meets every point scores 8; a point is met once only.
 Q: [4 marks] ★★★ Explain in English why *Sono stato dato un libro* is wrong for "I was given a book", and give the correct Italian.
 H: Which noun is the direct object of the active sentence "They gave me a book"?
 A: In Italian only the direct object of the active verb can become the subject of the passive (1). "A book" is the direct object and "me" is the indirect object, which cannot become the subject (1). The correct Italian is *Mi è stato dato un libro* (1), where *libro* is the subject, the participles agree with it, and *mi* stays an indirect pronoun in front of the verb (1).

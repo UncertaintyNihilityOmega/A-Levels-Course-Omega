@@ -14,7 +14,7 @@ Relative pronouns and extended sentences are named in the specification's defini
 :::try Warm-up
 Q: Contract the preposition and the article: *di + il, a + la, in + i, su + le*. (from [Prepositions, with article and with verbs](#ita.g.prepositions))
 A: *del, alla, nei, sulle.* The same contractions appear in *del quale, alla quale, nei quali, sulle quali*.
-Q: Give the present subjunctive (*lui / lei*) of *sapere, avere, potere, essere*. (from [Theme 1: the changing Italian family](#ita.t1.family))
+Q: Give the present subjunctive (*lui / lei*) of *sapere, avere, potere, essere*. (from [The subjunctive (1): present and past](#ita.g.subj1))
 A: *Sappia, abbia, possa, sia.* You need them in relative clauses: *cerco qualcuno che sappia l'inglese*.
 Q: Which tense for a past habit: "when I was little, we lived with my grandparents"? (from [Talking about the past](#ita.f.past))
 A: The imperfetto: *abitavamo*. Relative clauses can be in any tense: *la casa in cui abitavamo*.
@@ -83,14 +83,13 @@ Two details. First, *che* as relative must not be confused with *che* as a conju
 *Cui* is also used for **place, time and manner**: *la casa in cui sono nato*, *il giorno in cui*, *il modo in cui*; and in set phrases: ***tra cui*** (among which: *molte città, tra cui Torino*), ***per cui*** (so, therefore: *Era stanco, per cui è andato a letto*) and ***ciò di cui*** (that of which). In formal writing, *a cui* may drop the *a*: *la persona cui ho scritto*.
 
 :::eg Join with che or cui
-Join the sentences with a relative pronoun. (a) *Ho un'amica. L'amica studia a Bologna.* (b) *La casa è piccola. I miei nonni vivono in quella casa.* (c) *Il tema è difficile. Parlo di questo tema all'esame.* (d) *Ci sono molti studenti. Molti di loro vogliono emigrare.*
+Join the sentences with a relative pronoun. (a) *Ho un'amica. L'amica studia a Bologna.* (b) *La casa è piccola. I miei nonni vivono in quella casa.* (c) *Il tema è difficile. Parlo di questo tema all'esame.*
 
 Step 1: find the antecedent (the noun that is repeated), and what **job** it does in the second sentence.
 Step 2: subject or direct object means *che*; after a preposition means *cui*, keeping that preposition.
 (a) *L'amica* is the subject of *studia*: **Ho un'amica che studia a Bologna.**
 (b) *Quella casa* follows *in*: **La casa in cui vivono i miei nonni è piccola.**
 (c) *Questo tema* follows *di*: **Il tema di cui parlo all'esame è difficile.**
-(d) *Molti di loro*: the pronoun is the plural *loro* with *di*, so the quantity goes with *il quale*: **Ci sono molti studenti, molti dei quali vogliono emigrare.** (see *il quale*, below).
 :::
 
 ## Il cui: whose
@@ -178,6 +177,8 @@ A relative clause normally takes the **indicative**: it describes something real
 | **an indefinite** (*qualunque, chiunque, qualsiasi*) | — | *Qualunque cosa succeda, ti aiuterò.* |
 :::
 
+*Il più* + adjective = "the most …": *il libro più interessante* = the most interesting book (taught fully in [Comparisons, connectives and a richer style](#ita.g.style)); *più* + adjective = "more …"; *sempre più* = "more and more".
+
 The test is simple: **"Does this person or thing exist, and do I know it?"** *Conosco una persona che parla cinque lingue* (I know her: indicative). *Cerco una persona che parli cinque lingue* (I do not know whether she exists: subjunctive).
 
 The tense follows the main verb, as in [The subjunctive (1): present and past](#ita.g.subj1) and [The subjunctive (2)](#ita.g.subj2): a present or future main verb takes the present subjunctive (*cerco, cercherò qualcuno che sappia*), a past or conditional main verb takes the imperfect subjunctive (***cercavo*** *qualcuno che **sapesse**; vorrei una casa che **avesse** un giardino*).
@@ -223,10 +224,10 @@ The most useful conjunctions, by job, with the mood they need.
 | comparison | come se | **subjunctive** (imperfect) | *Parla come se fosse esperto.* |
 | addition | inoltre, per di più, oltre a ciò | indicative | *Inoltre gli stipendi sono bassi.* |
 
-:::key The four conjunctions that work as a pair
+:::key Four groups of conjunctions to watch
 - ***Poiché / siccome / dato che***: cause, indicative. *Siccome* and *dato che* usually come **first** in the sentence; *poiché* can come first or second: *Poiché i genitori li aiutano, restano a casa.*
 - ***Perché*** has two meanings: cause (*Resta a casa perché non ha soldi*, indicative) and purpose (*Lavora perché i figli possano studiare*, subjunctive).
-- ***Mentre***: "while" (time) or "whereas" (contrast): *Mentre gli uomini si sposano a 34,8 anni, le donne si sposano a 32,8* (ISTAT, 2024: the average ages from [Theme 1: the changing Italian family](#ita.t1.family)).
+- ***Mentre***: "while" (time) or "whereas" (contrast): *Mentre gli uomini si sposano a 34,8 anni, le donne si sposano a 32,8* (ISTAT, 2024: average age at first marriage).
 - ***Benché, sebbene, nonostante, per quanto*** + subjunctive: concession. *Nonostante* may also be followed by a noun: *nonostante la crisi*.
 :::
 
@@ -321,23 +322,23 @@ The sections that catch most candidates: **5** (*i cui stipendi* is "whose salar
 | Section | Model answer | Common errors |
 |---|---|---|
 | 1 The city where I live | La città in cui vivo | *La città che vivo*, *La città dove io vivo in* |
-| 2 has a university, | ha un'università, | *ha una università* (acceptable), *ha un'università che* |
-| 3 which is attended by | che è frequentata da | *che è frequentato*, *la quale è frequentata* (accept), *che frequentata da* |
+| 2 has a university, | ha un'università, | *ha una università* (*università* is feminine and starts with a vowel: *un'*), *ha un'università che* |
+| 3 which is attended by | che è frequentata da / la quale è frequentata da | *che è frequentato*, *che frequentata da* |
 | 4 many foreign students. | molti studenti stranieri. | *molte studenti*, *molti studenti straniere* |
 | 5 Those who come from abroad | Chi viene dall'estero / Quelli che vengono dall'estero | *Chi vengono*, *Quelli che viene* |
 | 6 say that they cannot find | dicono che non riescono a trovare | *dicono che non possono trovano*, *non trovano* (wrong meaning) |
-| 7 a flat that they can afford. | un appartamento che possano permettersi. | *un appartamento che possono permettersi* (accepted as the real situation), *che si permettono* |
+| 7 a flat that they can afford. | un appartamento che possano permettersi. / un appartamento che possono permettersi. | *un appartamento che si permettono*, *un appartamento che possa permettersi* |
 | 8 What worries them | Ciò che li preoccupa | *Che li preoccupa*, *Quello li preoccupa* |
 | 9 is the rent, | è l'affitto, | *è il affitto* |
 | 10 which has risen a lot, | che è aumentato molto, | *che ha aumentato*, *che è aumentata* |
-| 11 and whoever has a job | e chi ha un lavoro | *e chiunque ha un lavoro* (accept), *e chi hanno* |
-| 12 helps those who do not. | aiuta chi non ce l'ha. | *aiuta quelli che non hanno lo* |
+| 11 and whoever has a job | e chi ha un lavoro / e chiunque ha un lavoro | *e chi hanno* |
+| 12 helps those who do not. | aiuta chi non ne ha. | *aiuta chi non hanno*, *aiuta quelli che non hanno* |
 
-The pairs that carry the marks: **1** (the preposition before *cui*), **5 and 12** (*chi* + singular verb), **7** (a relative clause with the subjunctive after a wished-for, not yet found flat; the indicative is also acceptable here because the students already have the situation described, so be ready for either), and **10** (*aumentare* with *essere* when it has no object).
+The pairs that carry the marks: **1** (the preposition before *cui*), **5 and 12** (*chi* + singular verb), **7** (a relative clause with the subjunctive: *possano* is the better answer, because the flat is wanted, not found; *possono* is also accepted), and **10** (*aumentare* with *essere* when it has no object).
 :::
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: la città e gli studenti stranieri" data-chunks="The city where I live ~ La città in cui vivo / La città dove vivo ~ ~ La città che vivo | has a university, ~ ha un'università, ~ ha una università, ~ ha un'università che | which is attended by ~ che è frequentata da ~ la quale è frequentata da ~ che frequentata da | many foreign students. ~ molti studenti stranieri. ~ molti studenti esteri ~ molte studenti straniere | Those who come from abroad ~ Chi viene dall'estero / Quelli che vengono dall'estero ~ Coloro che vengono dall'estero ~ Chi vengono dall'estero | say that they cannot find ~ dicono che non riescono a trovare ~ dicono di non riuscire a trovare ~ dicono che non possono trovano | a flat that they can afford. ~ un appartamento che possano permettersi. / un appartamento che possono permettersi. ~ un appartamento che si possano permettere ~ un appartamento che si permettono | What worries them ~ Ciò che li preoccupa ~ Quello che li preoccupa ~ Che li preoccupa | is the rent, ~ è l'affitto, ~ è il canone ~ è il affitto | which has risen a lot, ~ che è aumentato molto, ~ che è salito molto ~ che ha aumentato molto | and whoever has a job ~ e chi ha un lavoro ~ e chiunque ha un lavoro ~ e chi hanno un lavoro | helps those who do not. ~ aiuta chi non ce l'ha. ~ aiuta chi non ne ha ~ aiuta quelli che non hanno"></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: la città e gli studenti stranieri" data-chunks="The city where I live ~ La città in cui vivo / La città dove vivo ~ ~ La città che vivo | has a university, ~ ha un'università, ~ ~ ha una università / ha un'università che | which is attended by ~ che è frequentata da ~ la quale è frequentata da ~ che frequentata da | many foreign students. ~ molti studenti stranieri. ~ molti studenti esteri ~ molte studenti straniere | Those who come from abroad ~ Chi viene dall'estero / Quelli che vengono dall'estero ~ Coloro che vengono dall'estero ~ Chi vengono dall'estero | say that they cannot find ~ dicono che non riescono a trovare ~ dicono di non riuscire a trovare ~ dicono che non possono trovano | a flat that they can afford. ~ un appartamento che possano permettersi. / un appartamento che possono permettersi. ~ un appartamento che si possano permettere ~ un appartamento che si permettono | What worries them ~ Ciò che li preoccupa ~ Quello che li preoccupa ~ Che li preoccupa | is the rent, ~ è l'affitto, ~ è il canone ~ è il affitto | which has risen a lot, ~ che è aumentato molto, ~ che è salito molto ~ che ha aumentato molto | and whoever has a job ~ e chi ha un lavoro ~ e chiunque ha un lavoro ~ e chi hanno un lavoro | helps those who do not. ~ aiuta chi non ne ha. ~ aiuta chi non ce l'ha ~ aiuta chi non hanno / aiuta quelli che non hanno"></div>
 :::
 
 :::eg Spot the error: a student's translation of "The friend I live with is studying medicine."
@@ -398,7 +399,7 @@ Q: [6 marks] ★★ Translate into Italian: (i) The man I spoke to is a teacher.
 A: (i) *L'uomo con cui ho parlato è un professore.* (1) (ii) *Ciò che conta è la salute / Quello che conta è la salute.* (1) (iii) *La città in cui vivo / dove vivo è piccola.* (1) (iv) *Cerco qualcuno che sappia l'italiano.* (1) (v) *Chi studia ce la fa / riesce.* (1) (vi) *Gli studenti, molti dei quali lavorano, sono stanchi.* (1).
 Q: [8 marks] ★★ Translate into English: *Il padre di Giulia, il quale lavora in una banca, dice che i ragazzi di oggi vivono in un mondo in cui nulla è sicuro. Sebbene sia ottimista, ammette che ciò che preoccupa di più i giovani è il lavoro. Chi è stato assunto con un contratto stabile ha una vita più tranquilla.*
 A: Eight sections, 1 mark each: Giulia's father, (1) | who works in a bank, (1) | says that today's young people live (1) | in a world in which nothing is certain / secure. (1) | Although he is optimistic, (1) | he admits that what worries young people most (1) | is work / jobs. (1) | Anyone / Those who have been hired on a permanent contract have a calmer life. (1). Reject "the father of Giulia, the which works" and "that what" for *ciò che*.
-Q: [8 marks] ★★★ Leggi il testo e rispondi in italiano. *Fatima è una mediatrice culturale che lavora in una scuola di Torino. I ragazzi con cui parla ogni giorno sono arrivati da Paesi diversi, e molti non conoscono la lingua che si parla in classe. «Cerco sempre un modo che li faccia sentire a casa», dice. Ciò che la colpisce di più è la curiosità dei compagni italiani, i quali organizzano feste in cui ognuno porta un piatto del proprio Paese. Chi ha provato queste feste dice che è difficile dimenticarle.* (a) Che lavoro fa Fatima? (1) (b) Dove lavora? (1) (c) Che cosa non conoscono molti ragazzi? (1) (d) Che cosa cerca sempre Fatima? (1) (e) Che cosa la colpisce di più? (1) (f) Che cosa organizzano i compagni italiani? (1) (g) Che cosa porta ognuno alle feste? (1) (h) A che cosa si riferisce «in cui» nel testo? (1)
+Q: [8 marks] ★★★ Leggi il testo e rispondi in italiano. *Fatima è una mediatrice culturale che lavora in una scuola di Torino. I ragazzi con cui parla ogni giorno sono arrivati da Paesi diversi, e molti non conoscono la lingua che si parla in classe. «Cerco sempre un modo che li faccia sentire a casa», dice. Ciò che la colpisce di più è la curiosità dei compagni italiani, i quali organizzano feste in cui ognuno porta un piatto del proprio Paese. Chi ha provato queste feste dice che è difficile dimenticarle.* (Words: *che li faccia sentire a casa* = that makes them feel at home; *colpisce di più* = strikes her most; *ognuno* = everyone, each person.) (a) Che lavoro fa Fatima? (1) (b) Dove lavora? (1) (c) Che cosa non conoscono molti ragazzi? (1) (d) Che cosa cerca sempre Fatima? (1) (e) Che cosa la colpisce di più? (1) (f) Che cosa organizzano i compagni italiani? (1) (g) Che cosa porta ognuno alle feste? (1) (h) A che cosa si riferisce «in cui» nel testo? (1)
 H: In (h) find the noun just before *in cui*.
 A: (a) La mediatrice culturale (1). (b) In una scuola di Torino (1). (c) La lingua che si parla in classe / l'italiano (1). (d) Un modo che li faccia sentire a casa (1). (e) La curiosità dei compagni italiani (1). (f) Feste (1). (g) Un piatto del proprio Paese (1). (h) Alle feste (1).
 Q: [6 marks] ★★★ Each sentence has one mistake. Rewrite it correctly. (i) *La ragazza con che parlo è tedesca.* (ii) *Voglio un amico che mi capisce.* (iii) *Non so ciò di che parli.* (iv) *Il libro il quale ho letto è bello.* (v) *Benché piove, usciamo.* (vi) *Cercavo un lavoro che mi permetteva di viaggiare.*

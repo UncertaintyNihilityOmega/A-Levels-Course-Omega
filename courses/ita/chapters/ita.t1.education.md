@@ -461,6 +461,8 @@ Read this article. It is original, written in the style of the adapted articles 
 >
 > Gli esperti invitano alla prudenza: non tutti restano all'estero per sempre. Nel 2025 sono rientrati in Italia 56mila cittadini italiani.
 
+*Words:* *il saldo con l'estero* = the balance with abroad (people arriving minus people leaving); *un contratto a tempo indeterminato* = a permanent contract (with no end date; the next chapter explains it).
+
 :::eg Scegli la conclusione corretta delle frasi (choose the correct ending of each sentence)
 (i) Tra il 2019 e il 2025 il Mezzogiorno ha perso … **A** 150mila giovani laureati. **B** 150mila abitanti. **C** 28mila giovani laureati. **D** 122mila giovani laureati.
 
@@ -507,13 +509,15 @@ In the exam you control your own recording. Here the widget reads an original in
 <div class="widget" data-w="ita-listen" data-title="Intervista: perché i ragazzi lasciano la scuola?" data-hide="1" data-text="I: Professoressa, lei dirige un istituto professionale. Qual è il problema più serio per i suoi studenti? | P: Senza dubbio l'abbandono. A livello nazionale la situazione è migliorata: secondo Eurostat, nel 2025 i giovani che hanno lasciato la scuola troppo presto erano l'8,2%, contro il 23% del 2004. Ma nella nostra regione, in Sicilia, la percentuale è ancora del 13,7%. | I: Perché i ragazzi smettono di studiare? | P: Di solito non c'è un solo motivo. Molti hanno famiglie in difficoltà economica, qualcuno trova un lavoro in nero, altri non si sentono capiti e si annoiano. Ci sono anche casi di bullismo. | I: Che cosa fa la scuola? | P: Cerchiamo di intervenire subito. Se uno studente salta molte lezioni, chiamiamo la famiglia e proponiamo un tutor. Abbiamo anche laboratori pratici, perché chi impara facendo spesso resta a scuola più volentieri. | I: E lo Stato? | P: Dovrebbe investire di più nelle scuole del Sud, affinché ogni ragazzo abbia le stesse possibilità, ovunque viva."></div>
 :::
 
+*Word:* *il lavoro in nero* = undeclared work (paid cash in hand, with no contract).
+
 :::try Ascolta l'intervista con una preside. Rispondi alle domande in italiano.
 Q: [1 mark] Qual è il problema più serio per gli studenti, secondo la professoressa?
 A: L'abbandono (scolastico) (1). Accept *lasciare la scuola troppo presto*.
 Q: [2 marks] Quali dati cita? Da' due particolari.
 A: Any two of: 8,2% a livello nazionale nel 2025 (1); 13,7% in Sicilia (1); 23% nel 2004 (1).
 Q: [3 marks] Perché i ragazzi smettono di studiare? Da' tre particolari.
-A: Any three of: famiglie in difficoltà economica (1); lavoro in nero (1); non si sentono capiti / si annoiano (1); bullismo (1). *Si annoiano* and *non si sentono capiti* are separate reasons, but each counts once only.
+A: Any three of these five reasons, one mark each: famiglie in difficoltà economica (1); lavoro in nero (1); non si sentono capiti (1); si annoiano (1); bullismo (1).
 Q: [2 marks] Che cosa fa la scuola per questi studenti? Da' due particolari.
 A: Chiama la famiglia / propone un tutor (1); laboratori pratici (1).
 Q: [1 mark] Che cosa dovrebbe fare lo Stato?
@@ -665,10 +669,10 @@ A: Reason: *i giovani laureati trovano contratti a termine e stipendi bassi.* Ef
 Q: [4 marks] ★ Leggi il testo e scegli la conclusione corretta di ogni frase. *Giulia, 19 anni, di Bari: «Ho preso 86 alla maturità: 36 di crediti e 50 nelle prove. Il voto non mi interessa molto. Ora voglio iscrivermi a ingegneria a Milano, dove una parte dei corsi è in inglese. I miei genitori sono contenti, ma mia nonna dice che avrei dovuto fare il liceo classico.»* (i) Giulia ha preso … A 60 punti B 86 punti C 100 punti. (ii) Nelle prove ha ottenuto … A 36 punti B 50 punti C 86 punti. (iii) Giulia vuole iscriversi … A a medicina B a ingegneria C a lettere. (iv) Secondo la nonna, Giulia … A ha scelto bene B avrebbe dovuto fare il classico C non deve studiare.
 A: (i) B (1) (ii) B, *50 nelle prove* (1) (iii) B (1) (iv) B, *avrei dovuto fare il liceo classico* (1).
 Q: [6 marks] ★★ Translate into English: *Nel 2025 in Italia l'8,2% dei giovani ha lasciato la scuola troppo presto, un dato inferiore alla media europea. Nel 2004 la percentuale superava il 23%.*
-A: Six sections, 1 mark each: In 2025 in Italy (1) | 8.2% of young people (1) | left school too early, (1) | a figure lower than / below the European average. (1) | In 2004 (1) | the percentage was above / exceeded 23%. (1) Reject "has left" for a finished year in a statistics sentence only if the English becomes unnatural; reject "inferior to the European average" if it suggests quality.
+A: Six sections, 1 mark each: In 2025 in Italy (1) | 8.2% of young people (1) | left school too early, (1) | a figure lower than / below the European average. (1) | In 2004 (1) | the percentage was above / exceeded 23%. (1) Accept "left" or "have left"; reject "inferior to the European average" (use "lower than" or "below").
 Q: [5 marks] ★★ Translate into Italian: "Many teachers have temporary contracts. If they had a permanent job, they would be calmer."
 A: Five sections: *Molti insegnanti* (1) | *hanno contratti a termine / precari* (1) | *Se avessero* (1) | *un posto fisso / un contratto a tempo indeterminato* (1) | *sarebbero più tranquilli* (1). *Insegnanti* is masculine plural here; *se avessero* (not *se hanno*) is the imperfect subjunctive, and *sarebbero* the conditional.
-Q: [6 marks] ★★ Ascolta il racconto di Marco e riassumi in italiano, con brevi frasi, (a) che cosa è successo (3 punti) e (b) che cosa lo ha aiutato (3 punti). *«Alle medie alcuni compagni mi prendevano in giro per gli occhiali. All'inizio non ho detto niente, poi i messaggi sono arrivati anche sul telefono e di notte non dormivo più. Ne ho parlato con la professoressa di italiano, che ha chiamato i miei genitori. La scuola ha organizzato un incontro con uno psicologo e i ragazzi hanno chiesto scusa. Oggi mi sento più sicuro, anche perché in classe parliamo spesso di rispetto.»*
+Q: [6 marks] ★★ Leggi il racconto di Marco e riassumi in italiano, con brevi frasi, (a) che cosa è successo (3 punti) e (b) che cosa lo ha aiutato (3 punti). *«Alle medie alcuni compagni mi prendevano in giro per gli occhiali. All'inizio non ho detto niente, poi i messaggi sono arrivati anche sul telefono e di notte non dormivo più. Ne ho parlato con la professoressa di italiano, che ha chiamato i miei genitori. La scuola ha organizzato un incontro con uno psicologo e i ragazzi hanno chiesto scusa. Oggi mi sento più sicuro, anche perché in classe parliamo spesso di rispetto.»*
 H: Use short phrases, not single words, and change *io* to *lui* where you need to.
 A: (a) *i compagni lo prendevano in giro (per gli occhiali)* (1); *i messaggi arrivavano anche sul telefono / cyberbullismo* (1); *di notte non dormiva più* (1). (b) *ne ha parlato con la professoressa, che ha chiamato i genitori* (1); *un incontro con uno psicologo* (1); *i ragazzi hanno chiesto scusa / in classe si parla di rispetto* (1).
 Q: [8 marks] ★★★ Leggi il brano e rispondi in italiano. *«Francesca, 34 anni, fisica, lavora a Zurigo da sei anni. Quando ha finito il dottorato a Padova, l'unica offerta era una borsa di studio di un anno. In Svizzera le hanno proposto subito un contratto di tre anni e un laboratorio nuovo. "Non sono scappata dall'Italia", dice, "ma qui potevo finalmente fare ricerca senza incertezza". Ogni estate torna in Veneto e collabora con il suo vecchio professore. Vorrebbe rientrare, ma solo se ci fosse un posto stabile.»* (a) Da quanto tempo lavora a Zurigo? (1) (b) Che cosa le offrivano in Italia? (1) (c) Che cosa le hanno proposto in Svizzera? Da' due particolari. (2) (d) Che cosa fa ogni estate? Da' due particolari. (2) (e) Secondo te, perché Francesca dice «non sono scappata»? (2)

@@ -184,7 +184,7 @@ def ones(a): return a.count("(1)")
 def find(start): return [a for a in ans if a.startswith(start)][0]
 ok("listening Q1 = 1", ones(find("L'abbandono (scolastico)")) == 1)
 ok("listening Q2: any two of three", ones(find("Any two of: 8,2%")) == 3)
-ok("listening Q3: any three of four", ones(find("Any three of: famiglie")) == 4)
+ok("listening Q3: any three of five", ones(find("Any three of these five reasons")) == 5)
 ok("listening Q4 = 2", ones(find("Chiama la famiglia")) == 2)
 ok("listening Q5 = 1", ones(find("Investire di più")) == 1)
 ok("reading 4 = 4 x (1)", ones(find("(i) B (1)")) == 4)

@@ -127,7 +127,7 @@ The specification asks you to **recognise** the passato remoto, not to produce i
 
 ### The regular forms
 
-In the passato remoto every form is stressed on its ending, not on the stem (*parlài, parlò, parlàrono*), and the endings follow the pattern in the table. Learn to **read** the endings: the doubled consonant of *-mmo*, the accented *-ò* and *-ì*, and the long *-arono, -erono, -irono* give it away.
+In a **regular** passato remoto every form is stressed on its ending, not on the stem (*parlài, parlò, parlàrono*), and the endings follow the pattern in the table. (The *io, lui* and *loro* forms of the strong verbs are stressed on the stem: *scrìssi, scrìsse, scrìssero*.) Learn to **read** the endings: the doubled consonant of *-mmo*, the accented *-ò* and *-ì*, and the long *-arono, -erono, -irono* give it away.
 
 :::key The passato remoto of regular verbs
 | | parlare | credere | finire |

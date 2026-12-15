@@ -68,6 +68,8 @@ Learn vocabulary in families of words, with the article, so you also learn the g
 | conciliare lavoro e famiglia | to balance work and family |
 | la parità tra i sessi, i ruoli di genere | gender equality, gender roles |
 | un luogo comune, uno stereotipo | a cliché, a stereotype |
+| il Comune | the town hall (civil weddings are held there) |
+| le nozze | the wedding (the ceremony) |
 
 :::def La convivenza (more uxorio)
 Two partners living together as a couple without being married. Italian statistics call these couples *libere unioni* or *coppie di fatto*; since 2016 they can register a cohabitation contract.
@@ -108,7 +110,7 @@ Until 1970 an Italian marriage could not be ended by divorce. The family was def
 - *Dal 2016 le coppie dello stesso sesso possono unirsi civilmente.* Since 2016 same-sex couples have been able to form a civil union.
 :::
 
-Notice the grammar in the last two lines: Italian uses **dal + year + present tense** where English uses "since … have been". You meet this again in [Questions, negatives, numbers, dates and time](#ita.f.basics).
+Notice the grammar in the last two lines: Italian uses **dal + year + present tense** where English uses "since … have been". The same pattern appears in [Questions, negatives, numbers, dates and time](#ita.f.basics).
 
 ## Marriage and the couple today: the numbers
 
@@ -252,7 +254,7 @@ You will use five structures again and again in this topic. Each is taught fully
 :::eg Contrast the past and the present in one sentence
 Join these ideas: "In the past people married young; now they marry at about 33–35."
 
-Step 1: the past habit takes the imperfetto: *una volta ci si sposava giovani*.
+Step 1: the past habit takes the imperfetto: *una volta ci si sposava giovani* (*ci si sposava* = people used to get married; explained in the next section).
 Step 2: the present situation takes the present: *oggi ci si sposa a 33–35 anni*.
 Step 3: join them with a contrast word: *mentre* (while) or *invece* (instead, whereas).
 
@@ -358,6 +360,8 @@ In the exam you have your own recording and can stop, replay and revisit it as o
 :::html
 <div class="widget" data-w="ita-listen" data-title="Intervista: i mammoni, luogo comune o realtà?" data-hide="1" data-text="I: Professoressa, si parla tanto dei mammoni italiani. È un luogo comune o un fatto? | S: Purtroppo è anche un fatto. Secondo Eurostat, nel 2024 i giovani italiani sono usciti di casa in media a trent'anni, circa quattro anni più tardi della media europea. | I: Ma è colpa dei giovani o delle mamme? | S: Né degli uni né delle altre, direi. Il problema principale è il lavoro: molti ragazzi hanno contratti a termine e stipendi bassi, e con un affitto a Milano o a Roma non arrivano a fine mese. | I: Quindi la cultura non c'entra? | S: C'entra anche quella. In Italia la famiglia è una rete di sicurezza: i genitori aiutano i figli, e i nonni aiutano con i nipoti. È una risorsa, ma può anche rallentare l'autonomia dei ragazzi. | I: Che cosa si potrebbe fare? | S: Servirebbero più case in affitto a prezzi accessibili e contratti più stabili. Se i giovani avessero un reddito sicuro, la maggior parte se ne andrebbe volentieri."></div>
 :::
+
+Two expressions in the interview: *non arrivano a fine mese* = they cannot make ends meet; *la cultura non c'entra?* (from *entrarci*) = has culture nothing to do with it?
 
 :::try Ascolta l'intervista con una sociologa. Rispondi alle domande in italiano.
 Q: [1 mark] Secondo la sociologa, i «mammoni» sono solo un luogo comune? Perché?
@@ -539,10 +543,10 @@ Q: [6 marks] ★★★ Translate into Italian: "If young people found stable job
 H: "If … found" is a hypothesis about the present: *se* + imperfect subjunctive, then conditional.
 H: "Leave home" is *andare via di casa*; "sooner" is *prima* or *più presto*.
 A: Six sections: *Se i giovani* (1) | *trovassero un lavoro stabile* (1) | *andrebbero via di casa* (1) | *prima* (1) | *e forse* (1) | *avrebbero figli prima / più presto* (1). *Trovassero* is the imperfect subjunctive of *trovare* (stem *trova-* + *-ssero*); *avrebbero* is the conditional of *avere*.
-Q: [12 marks] ★★★ The number of births fell by about a third between 2008 and 2024, while births outside marriage rose to 43.2%. In Italian, in about 120 words, explain what these two facts together suggest about the Italian family, as you would in the broadening part of Task 1.
+Q: [12 marks] ★★★ The number of births fell by more than a third between 2008 and 2024, while births outside marriage rose to 43.2%. In Italian, in about 120 words, explain what these two facts together suggest about the Italian family, as you would in the broadening part of Task 1.
 H: Compute first: 576,000 to 369,944 is a fall of about 36%. Then ask what changed: the number of children, or the link between marriage and children?
 H: A perceptive answer says the family has not disappeared but separated two things that used to go together.
-A: A model: *Tra il 2008 e il 2024 le nascite sono calate di circa un terzo, da oltre 576.000 a meno di 370.000. Allo stesso tempo, quasi un bambino su due nasce fuori dal matrimonio. Secondo me questi due dati insieme mostrano che la famiglia non è scomparsa, ma è cambiata: avere figli e sposarsi non sono più due tappe obbligatorie della stessa strada. Il problema vero non è la crisi del matrimonio, bensì la denatalità: le coppie, sposate o no, fanno meno figli e li fanno più tardi, perché il lavoro è precario e la casa costa. Se lo Stato aiutasse di più i giovani, forse la natalità risalirebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two figures (perceptive), draws a conclusion and justifies it; AO3 10–12 for *bensì*, *se* + imperfect subjunctive + conditional, and the varied structures.
+A: A model: *Tra il 2008 e il 2024 le nascite sono calate di più di un terzo, da oltre 576.000 a meno di 370.000. Allo stesso tempo, quasi un bambino su due nasce fuori dal matrimonio. Secondo me questi due dati insieme mostrano che la famiglia non è scomparsa, ma è cambiata: avere figli e sposarsi non sono più due tappe obbligatorie della stessa strada. Il problema vero non è la crisi del matrimonio, bensì la denatalità: le coppie, sposate o no, fanno meno figli e li fanno più tardi, perché il lavoro è precario e la casa costa. Se lo Stato aiutasse di più i giovani, forse la natalità risalirebbe. Lei che cosa ne pensa?* It reaches AO4 10–12 because it connects the two figures (perceptive), draws a conclusion and justifies it; AO3 10–12 for *bensì*, *se* + imperfect subjunctive + conditional, and the varied structures.
 :::
 
 :::quiz

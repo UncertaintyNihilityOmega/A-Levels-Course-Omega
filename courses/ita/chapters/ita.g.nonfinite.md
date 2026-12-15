@@ -6,7 +6,7 @@
 @summary The verb forms that have no person: the infinitive after verbs and prepositions (cerco di capire, prima di partire, senza dire niente), the dependent infinitive (far riparare, farsi tagliare i capelli, lasciare, vedere + infinitive), the perfect infinitive (dopo aver letto, dopo essere arrivati), the gerund (imparo ascoltando, pur essendo stanco, avendo finito), the present and past participle (il cantante, Finita la guerra, …) and the impersonal verbs (bisogna, basta, sembra, succede, mi piace). You learn each form, when Italian uses it where English uses -ing, and how to turn long finite sentences into the compact ones that A Level examiners reward.
 
 :::why
-Italian packs a great deal of meaning into verb forms that have no subject of their own. *Dopo aver letto il rapporto, il ministro ha deciso di far cambiare la legge* has three non-finite verbs and one finite one, and it says in 13 words what English needs a longer sentence for. These forms matter in the exam in two ways. In **translation**, English *-ing* and *to* forms map onto Italian infinitives, gerunds and participles in ways that are not word for word: *senza dire niente* is "without saying anything", never *senza dicendo*. In **essays and speaking**, the AO3 range grids reward "consistent variation of structures including complex language", and the specification counts "any grammar on the list specific to A Level" as complex language. Perfect infinitives, gerunds, participle clauses and the *fare* + infinitive construction are all on that list, and they are among the quickest ways to show range without making the sentence harder to follow.
+Italian packs a great deal of meaning into verb forms that have no subject of their own. *Dopo aver letto il rapporto, il ministro ha deciso di far cambiare la legge* has three non-finite verbs and one finite one, and it says in 14 words what English needs a longer sentence for. These forms matter in the exam in two ways. In **translation**, English *-ing* and *to* forms map onto Italian infinitives, gerunds and participles in ways that are not word for word: *senza dire niente* is "without saying anything", never *senza dicendo*. In **essays and speaking**, the AO3 range grids reward "consistent variation of structures including complex language", and the specification counts "any grammar on the list specific to A Level" as complex language. Perfect infinitives, gerunds, participle clauses and the *fare* + infinitive construction are all on that list, and they are among the quickest ways to show range without making the sentence harder to follow.
 :::
 
 **Before you start**, you need the present tense and the passato prossimo from [The present tense, reflexive verbs and essere / avere](#ita.f.present) and [Talking about the past](#ita.f.past), the prepositions in [Prepositions, with article and with verbs](#ita.g.prepositions), and the object pronouns of [Object pronouns, ci and ne](#ita.g.pronouns) (you will attach them to infinitives and gerunds). The previous chapter, [Relative pronouns and complex sentences](#ita.g.relatives), showed how to join sentences with finite verbs; this chapter shows the compact alternative.
@@ -112,7 +112,7 @@ After the **modal verbs** and several others, the infinitive follows directly.
 :::
 
 :::warn English speakers' traps with verb + infinitive
-- **No preposition does not mean no preposition in Italian.** English "to" tells you nothing: "I want to go", "I decided to go" and "I began to go" use three patterns: *voglio andare, ho deciso di andare, ho cominciato ad andare*. Learn each verb **with** its preposition, as you learn it with its gender (*il, la*).
+- **English "to" does not tell you which preposition Italian uses.** English "to" tells you nothing: "I want to go", "I decided to go" and "I began to go" use three patterns: *voglio andare, ho deciso di andare, ho cominciato ad andare*. Learn each verb **with** its preposition, as you learn it with its gender (*il, la*).
 - **Before a vowel**, *a* often becomes *ad*: *ad andare, ad aiutare*. It is a spelling convention that avoids two *a* sounds; *a andare* is not a grammar error, but *ad andare* is the usual written form and looks careful.
 - **English "enjoy doing"** is *piacere* or *divertirsi a*: *Mi piace leggere* (I enjoy reading). **"Stop doing"** is *smettere di*, but **"stop to do"** is *fermarsi a* or *fermarsi per*: *Si è fermato a parlare con me* (He stopped to talk to me).
 - **"I hope / I think I will"** uses *di* when the subject stays the same: *Spero di farcela* (I hope to manage it).
@@ -218,7 +218,7 @@ Check: *fare* + infinitive is the right pattern for both; *hanno costruito* alon
 | *Ho sentito dire che i prezzi salgono.* | I have heard (it said) that prices are rising. |
 | *Si sente parlare spesso di denatalità.* | One often hears talk of the falling birth rate. |
 
-*Mandare* + a + infinitive (*Ha mandato i figli a studiare all'estero*) and *vedere* + *come* + infinitive are used in the same way. With these verbs English often uses "-ing" where Italian uses the plain infinitive.
+*Mandare* + a + infinitive (*Ha mandato i figli a studiare all'estero*) is used in the same way. With these verbs English often uses "-ing" where Italian uses the plain infinitive.
 
 ### Other useful combinations
 
@@ -343,7 +343,7 @@ The new sentence has one finite verb fewer, and the cause is expressed without a
 ### The present participle
 
 :::def Il participio presente
-The present participle ends in **-ante** (-are verbs) or **-ente** (-ere and -ire verbs). It is a **adjective or noun**, not a verb: it agrees in number only (*-ante / -anti, -ente / -enti*). It is used much less than English "-ing" and almost never as a verb.
+The present participle ends in **-ante** (-are verbs) or **-ente** (-ere and -ire verbs). It is an **adjective or noun**, not a verb: it agrees in number only (*-ante / -anti, -ente / -enti*). It is used much less than English "-ing" and almost never as a verb.
 :::
 
 | Verb | Present participle | As an adjective | As a noun |
@@ -370,7 +370,7 @@ So the English "the people living in the north" is *le persone che vivono al Nor
 
 ### The past participle
 
-You know it from the passato prossimo (*ho mangiato, sono andato*). It also works as an adjective, a noun and the head of an **absolute clause**. These are the main irregular participles. The first group is checked against the course's verb engine; learn all of them.
+You know it from the passato prossimo (*ho mangiato, sono andato*). It also works as an adjective, a noun and the head of an **absolute clause**. These are the main irregular participles. Learn all of them.
 
 :::key Irregular past participles to know
 | Infinitive | Participle | Infinitive | Participle |
@@ -392,7 +392,7 @@ You know it from the passato prossimo (*ho mangiato, sono andato*). It also work
 | essere | stato | vivere | vissuto |
 :::
 
-**As an adjective** the participle agrees with its noun: *una porta chiusa, i giovani laureati, le leggi approvate*. **As a noun** (with article): *un laureato* (a graduate), *i disoccupati* (the unemployed), *gli sposati* (the married), *il sopravvissuto, i dispersi*. Many of these are common in Theme 1 and Theme 3: *i licenziati* (those made redundant), *gli occupati* (the employed), *gli iscritti* (those enrolled).
+**As an adjective** the participle agrees with its noun: *una porta chiusa, i giovani laureati, le leggi approvate*. **As a noun** (with article): *un laureato* (a graduate), *i disoccupati* (the unemployed), *gli sposati* (the married), *il sopravvissuto* (the survivor), *i dispersi* (the missing). Many of these are common in Theme 1 and Theme 3: *i licenziati* (those made redundant), *gli occupati* (the employed), *gli iscritti* (those enrolled).
 
 ### The absolute participle clause
 
@@ -456,7 +456,7 @@ An **impersonal verb** has no real subject: it appears in the third person singu
 | *pare che* + subjunctive | *Pare che il governo voglia cambiare la legge.* | It seems that the government wants to change the law. |
 | *succede che* + indicative | *Succede che i giovani restano a casa.* | It happens that young people stay at home. |
 | *capita che* + subjunctive | *Capita che le coppie si separino.* | It happens (now and then) that couples separate. |
-| *si dice che* + indicative | *Si dice che l'economia stia migliorando.* | It is said that the economy is improving. |
+| *si dice che* + indicative | *Si dice che l'economia sta migliorando.* | It is said that the economy is improving. |
 
 *Sembrare* and *parere* take the **subjunctive** after *che* (they express appearance, not fact). *Succedere* and *accadere* usually take the **indicative** (they report that something happens), while *capitare che* often takes the subjunctive. In the passato prossimo, *succedere* and *accadere* take *essere*: *È successo che …*; *Che cosa è successo?* (What happened?)
 
@@ -488,7 +488,7 @@ The most important group of impersonal verbs does not look impersonal. In Italia
 ## Putting it together: a paragraph with non-finite verbs
 
 :::eg A Theme 1 paragraph, upgraded step by step
-**Start:** *Quando i giovani finiscono l'università, cercano un lavoro. Poiché non hanno esperienza, accettano contratti a termine. Poi sperano di guadagnare di più e vogliono andare a vivere da soli. Ma gli affitti sono alti e per questo molti restano a casa.* (Four sentences with finite verbs only.)
+**Start:** *Quando i giovani finiscono l'università, cercano un lavoro. Poiché non hanno esperienza, accettano contratti a termine. Poi sperano di guadagnare di più (to earn more) e vogliono andare a vivere da soli. Ma gli affitti sono alti e per questo molti restano a casa.* (Four sentences with finite verbs only.)
 
 **Step 1: perfect infinitive.** *Dopo aver finito l'università, i giovani cercano un lavoro.*
 **Step 2: gerund for the cause.** *Non avendo esperienza, accettano contratti a termine.*
@@ -497,7 +497,7 @@ The most important group of impersonal verbs does not look impersonal. In Italia
 
 *Dopo aver finito l'università, i giovani cercano un lavoro e, non avendo esperienza, accettano contratti a termine. Sperano di guadagnare di più e di andare a vivere da soli, ma, essendo gli affitti molto alti, molti non riescono a lasciare la casa dei genitori.*
 
-The paragraph has six non-finite verbs (*aver finito, avendo, guadagnare, andare, essendo, lasciare*). The meaning is the same as in the start version, but the sentences are joined and the causes are built into them. Count the finite verbs: 8 in the start version become 4 (*cercano, accettano, sperano, riescono*). The same-subject rule is respected in each case: *aver finito* and *avendo* belong to *i giovani*, and *essendo* has its own subject.
+The paragraph has seven non-finite verbs (*aver finito, avendo, guadagnare, andare, vivere, essendo, lasciare*). The meaning is the same as in the start version, but the sentences are joined and the causes are built into them. Count the finite verbs: 8 in the start version become 4 (*cercano, accettano, sperano, riescono*). The same-subject rule is respected in each case: *aver finito* and *avendo* belong to *i giovani*, and *essendo* has its own subject.
 :::
 
 :::tip Use non-finite forms where they help, not where they show off
@@ -570,7 +570,7 @@ The sections that catch most candidates: **1** (*dopo aver finito* is "after fin
 | 11 Her mother lets her go | Sua madre la lascia andare | *Sua madre le lascia andare* |
 | 12 without saying anything. | senza dire niente. / senza dire nulla. | *senza dicendo niente*, *senza diceva niente* |
 
-The pairs that carry the marks: **1 and 6** (the infinitive after *dopo* needs *aver*, the infinitive after *prima* needs *di*), **4** (*fare* + infinitive: the meaning is "had it checked"), **9** (*sperando di trovarne uno* has *di* and *ne*: "to find some of them", one flat of several; *uno* picks up *appartamento*) and **12** (*senza* + infinitive).
+The pairs that carry the marks: **1 and 6** (the infinitive after *dopo* needs *aver*, the infinitive after *prima* needs *di*), **4** (*fare* + infinitive: the meaning is "had it checked"), **9** (*sperando di trovarne uno*: *ne* = of them (flats) and *uno* = one, so *trovarne uno* = to find one; compare *Ne ho molte* ("I have many of them") in [Object pronouns, ci and ne](#ita.g.pronouns)) and **12** (*senza* + infinitive).
 :::
 
 :::html
@@ -617,7 +617,7 @@ A: *Non avendo un lavoro stabile, non chiede un mutuo.* Same subject, so the ger
 :::
 
 :::try Exam practice ★ to ★★★
-Q: [4 marks] ★ Choose the correct form in each sentence. (i) *Dopo (A partire B essere partito C partendo), ha telefonato.* (ii) *Senza (A dicendo B dire C aver detto) niente, è uscita.* (iii) *Ho bisogno (A a B di C da) riposare.* (iv) *Mi (A piace B piacciono C piaci) i film italiani.*
+Q: [4 marks] ★ Choose the correct form in each sentence. (i) *Dopo (A partire B essere partito C partendo), ha telefonato.* (ii) *Senza (A dicendo B dire C avendo detto) niente, è uscita.* (iii) *Ho bisogno (A a B di C da) riposare.* (iv) *Mi (A piace B piacciono C piaci) i film italiani.*
 A: (i) B, *Dopo essere partito* (the earlier action: perfect infinitive) (1) (ii) B, *senza dire* (1) (iii) B, *avere bisogno di* (1) (iv) B, *piacciono*: the plural thing liked, *i film italiani*, is the subject (1).
 Q: [6 marks] ★★ Translate into English: *Pur essendo stanca, Giulia ha continuato a lavorare. Finito il lavoro, è uscita senza salutare nessuno. Sembra che i colleghi non abbiano capito.*
 A: Six sections: Although she was tired / Despite being tired (1) | Giulia went on working / continued to work (1) | Once the work was finished / When she had finished work (1) | she went out (1) | without saying goodbye to anyone / without greeting anyone (1) | It seems that her colleagues have not understood / did not understand (1). Reject "pure tired" and "she went out without to greet anyone".

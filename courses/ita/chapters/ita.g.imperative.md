@@ -293,7 +293,7 @@ You do not understand a question, or you want a moment to think, or you want to 
 
 ### In writing: Si pensi a… and Basti pensare a…
 
-In essays and formal articles Italian uses the *Lei* form (the present subjunctive) with *si*, to mean "let us consider". This *si* is the impersonal *si* ("one", "people": *si parla italiano* = "Italian is spoken"), taught in [The passive, si impersonale and si passivante](#ita.g.passive); here it is enough to learn the phrases: ***Si pensi alla Costituzione del 1948…*** (Think of the Constitution of 1948…), ***Si consideri il caso di…*** (Consider the case of…), ***Basti pensare a…*** (It is enough to think of…; *basti* = "let it be enough", from *bastare*, "to be enough"). These are impersonal commands, and they are a neat way to introduce an example in a Paper 2 essay.
+In essays and formal articles Italian uses the third person of the present subjunctive (the same form as the *Lei* command) with the impersonal *si*, to mean "let us consider". This *si* is the impersonal *si* ("one", "people": *si parla italiano* = "Italian is spoken"), taught in [The passive, si impersonale and si passivante](#ita.g.passive); here it is enough to learn the phrases: ***Si pensi alla Costituzione del 1948…*** (Think of the Constitution of 1948…), ***Si consideri il caso di…*** (Consider the case of…), ***Basti pensare a…*** (It is enough to think of…; *basti* = "let it be enough", from *bastare*, "to be enough"). These are impersonal commands, and they are a neat way to introduce an example in a Paper 2 essay.
 
 ### Commands you report, and commands to third persons
 

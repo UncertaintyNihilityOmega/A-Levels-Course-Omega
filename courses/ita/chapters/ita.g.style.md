@@ -33,7 +33,7 @@ A: *Prima di partire, senza dire niente.* After a preposition Italian uses the i
 ## Comparatives
 
 :::def Il comparativo
-A comparison has two parts: **the comparative of majority** (*più* + adjective, "more … than"), **of minority** (*meno*, "less … than") and **of equality** (*tanto … quanto, così … come*, "as … as"). The second term, "than", is introduced by **di** or by **che**: choosing the right one is the difficulty.
+A comparison has three kinds: **the comparative of majority** (*più* + adjective, "more … than"), **of minority** (*meno*, "less … than") and **of equality** (*tanto … quanto, così … come*, "as … as"). The second term, "than", is introduced by **di** or by **che**: choosing the right one is the difficulty.
 :::
 
 ### Più and meno: di or che?
@@ -45,13 +45,14 @@ A comparison has two parts: **the comparative of majority** (*più* + adjective,
 | with a **number** | *Ci sono più di 1,7 milioni di coppie conviventi.* | There are more than 1.7 million cohabiting couples. |
 | with the article, if the noun needs it | *Le donne si sposano più giovani degli uomini.* | Women marry younger than men. |
 | to compare with **"what / how much"** (di quanto, di quello che) | *Il problema è più grave di quanto pensassi.* | The problem is more serious than I thought. |
+| to compare with **a time expression** (*dieci anni fa, un tempo*), with no preposition of its own | *Il costo della vita è più alto di dieci anni fa.* *Si vive meglio di un tempo.* | The cost of living is higher than ten years ago. People live better than they used to. |
 
 | Use **che** | Example | English |
 |---|---|---|
 | to compare **two adjectives or adverbs** for the same subject | *È più furbo che intelligente.* | He is more cunning than intelligent. |
 | to compare **two nouns** after the same verb | *Ci sono più giovani che anziani.* | There are more young people than old people. |
 | to compare **two infinitives** | *Mi piace più leggere che guardare la televisione.* | I like reading more than watching television. |
-| before a **preposition** or a place | *Fa più freddo a Torino che a Roma.* *Si vive meglio in famiglia che da soli.* | It is colder in Turin than in Rome. One lives better in a family than alone. |
+| before a **preposition** or a place | *Fa più freddo a Torino che a Roma.* *Si vive meglio in famiglia che da soli.* *Costa più che in passato* (or *rispetto al passato*). | It is colder in Turin than in Rome. One lives better in a family than alone. It costs more than in the past. |
 :::
 
 The rule of thumb: **if the two things compared are the same kind of word in the same position (two adjectives, two nouns, two infinitives, two prepositional phrases), use *che*. If the second term is a noun, a pronoun or a number that stands for the second person or thing, use *di*.** Compare *Marta è più studiosa di Luca* (two people) and *Marta è più studiosa che brillante* (two qualities of Marta).
@@ -90,7 +91,7 @@ After *di*, **personal pronouns are the stressed forms**: *più alto di me, di t
 | *quasi quattro volte più numerose di* | *Le coppie conviventi sono quasi quattro volte più numerose di quelle di inizio secolo.* | Cohabiting couples are almost four times as numerous as at the start of the century. |
 :::
 
-*Più … più …* is a fixed pair with no *e* and no *che*, and the verbs are usually the same tense. It is an elegant way to express a relationship, which is what an argument needs: *Più la famiglia protegge, meno i giovani diventano indipendenti.*
+*Più … più …* is a fixed pair with no *e* and no *che*, and the verbs are usually the same tense. It is an elegant way to express a relationship, which is what an argument needs: *Più la famiglia protegge, meno i giovani diventano indipendenti.* A more formal variant is *quanto più … tanto più …*: *Quanto più studia, tanto più sogna* (The more he studies, the more he dreams).
 
 ### Irregular comparatives
 
@@ -119,7 +120,7 @@ Notes that save marks:
 - **Più** and **meno** can also be adjectives of quantity: *più giovani, meno tempo*.
 
 :::eg Compare two sets of ISTAT figures
-**Task:** use the Theme 1 figures (ISTAT 2024) to write three sentences with a comparison: (a) the age at first marriage for men and women, (b) civil and religious weddings, (c) the fertility rate and the replacement level.
+**Task:** use these ISTAT 2024 figures to write three sentences with a comparison: (a) the average age at first marriage: 34.8 for men, 32.8 for women; (b) 61.3% of weddings are civil, the rest religious; (c) 1.18 children per woman, while the replacement level is about 2.1.
 
 Step 1: (a) compares two prepositional phrases (*per gli uomini*, *per le donne*): **che**.
 Step 2: (b) compares two nouns, civil weddings and those (the religious ones): **di quelli**.
@@ -127,7 +128,7 @@ Step 3: (c) compares a figure with a threshold: **inferiore a** (irregular compa
 
 *L'età media al primo matrimonio è più alta per gli uomini (34,8 anni) che per le donne (32,8). I matrimoni civili, il 61,3% del totale, sono più numerosi di quelli religiosi. Con 1,18 figli per donna, la fecondità è molto inferiore al livello (circa 2,1) necessario per sostituire la popolazione.*
 
-Three constructions (*più … che*, *più … di quelli*, *inferiore a*) in three short sentences, each justified by the rule. The figures are those of [Theme 1: the changing Italian family](#ita.t1.family).
+Three constructions (*più … che*, *più … di quelli*, *inferiore a*) in three short sentences, each justified by the rule.
 :::
 
 ## Superlatives
@@ -253,7 +254,7 @@ In Task 1 you must "take the lead", and fillers are a natural way to open an ans
 
 ## Register and idiomatic language
 
-Italian changes with the situation. In the exam you are talking to a teacher-examiner, so you use **Lei** (*Lei che cosa ne pensa?*) and a standard, neutral register. Avoid slang, but do not write like a legal document either.
+Italian changes with the situation. In the exam you are talking to a teacher-examiner, so you use **Lei** (*Lei che cosa ne pensa?*) and a standard, neutral register. The card questions say *tu* (*Secondo te, …?*); you answer with *Lei* when you speak to the examiner. Avoid slang, but do not write like a legal document either.
 
 | Informal / spoken | Neutral (use in the exam) | Formal / written |
 |---|---|---|
@@ -326,7 +327,7 @@ An essay or speaking answer improves when you **vary structures, vocabulary and 
 
 - **A** repeats *giovani* and *cosa*, uses only simple present sentences with no link, and no fact. It is understandable, but a marker would see very little range.
 - **B** has *perché*, *inoltre*, *quindi*, *però* and *secondo me*: real connectives, and the argument has a shape (cause, consequence, opinion). The structures are still simple, and the vocabulary is repeated (*giovani, genitori*).
-- **C** contains a **pertinent fact** (Eurostat: 30.1 against 26.2, a difference of 3.9 years, "quasi quattro"), a **concession** (*benché … conti*, subjunctive), **gerunds** (*guadagnando, avendo*), a **concession with *per quanto*** (+ subjunctive), a **relative clause** (*che protegge*), the paired comparative **più … più …**, a **hypothesis** (*se … offrisse … migliorerebbe*), a **time conjunction** (*finché*), a comparative clause (*più grave di quanto sembri*), and synonyms (*causa, fattore, paradosso, ostacolo, autonomia*). Every structure serves the argument.
+- **C** contains a **pertinent fact** (Eurostat: 30.1 against 26.2, a difference of 3.9 years, "quasi quattro"), a **concession** (*benché … conti*, subjunctive), **gerunds** (*guadagnando, avendo*), a **concession with *per quanto*** (+ subjunctive), a **relative clause** (*che protegge*), the paired comparative **più … più …**, a **hypothesis** (*se … offrisse … migliorerebbe*), a **time conjunction** (*finché*), a comparative clause (*più grave di quanto sembri*), and synonyms (*causa, paradosso, autonomia, nettamente*). Every structure serves the argument.
 
 In your own judgement of the AO3 range grid, A probably sits in the lower bands, B in the middle, and C meets the language of the top band ("consistent variation of structures including complex language"), **as long as it is accurate**. These placements are our reading of the grid, not Pearson's mark for these paragraphs; but the contrast of kind between A, B and C is exactly what the grids describe.
 :::
@@ -384,7 +385,7 @@ The second version opens with a filler (*Allora, direi di no*), rephrases (*cio�
 | 8 eppure è il più caro | and yet it is the most expensive | and yet it is the dearer |
 | 9 del quartiere. | in the neighbourhood. / in the district. | of the quarter |
 | 10 Tuttavia, nel complesso, | However, on the whole, / all in all, | Anyway, in the complex |
-| 11 è contenta: | she is happy: | she is content (if it keeps the meaning) |
+| 11 è contenta: | she is happy: / she is content: | she is the happy: |
 | 12 più lavora, più si sente indipendente. | the more she works, the more independent she feels. | more she works, more she feels independent |
 
 The sections that catch most candidates: **2 and 3** (*di* = "than"; "of her brother" is the word-for-word slip), **6** (*di quanto vorrebbe*: "than she would like", a clause of comparison), **7** (*piccolissimo* is "very small / tiny", not "the smallest"), **8** (*eppure* is "and yet" and *il più caro* is "the most expensive": *caro* here is "dear, costly"), **10** (*nel complesso* is "on the whole", not "in the complex") and **12** (*più … più …* is "the more … the more …").
@@ -404,15 +405,15 @@ The sections that catch most candidates: **2 and 3** (*di* = "than"; "of her bro
 | 7 the best students | i migliori studenti / gli studenti migliori | *gli studenti più buoni*, *i più bene studenti* |
 | 8 are very ambitious: | sono molto ambiziosi: / sono ambiziosissimi: | *sono molto ambiziosissimi*, *molto ambizioso* |
 | 9 the more they study, | più studiano, | *il più studiano*, *più che studiano* |
-| 10 the more they hope | più sperano | *e più sperano* (accept), *il più sperano* |
+| 10 the more they hope | più sperano / tanto più sperano | *e più sperano*, *il più sperano* |
 | 11 to find a good job. | di trovare un buon lavoro. | *di trovare un lavoro bene*, *un buono lavoro* |
-| 12 In fact, many of them would like to work abroad. | Infatti, molti di loro vorrebbero lavorare all'estero. | *In effetti* (accept), *In fatto*, *molti di loro vogliono* (says "want", not "would like") |
+| 12 In fact, many of them would like to work abroad. | Infatti, molti di loro vorrebbero lavorare all'estero. / In effetti, molti di loro vorrebbero lavorare all'estero. | *In fatto*, *molti di loro vogliono* (says "want", not "would like") |
 
-The pairs that carry the marks: **2 and 5** (*di*, never *che*, before a noun or a time), **7** (*migliori*: *più buoni* is wrong), **8** (never *molto … -issimo*), **9 and 10** (*più … più …* with no *il* and no *che*) and **11** (*buon* before a masculine noun: apocopation of *buono*). Section 12 needs *infatti* only if the meaning "indeed, confirming" suits; *in realtà* would change the meaning.
+The pairs that carry the marks: **2 and 5** (*di*, never *che*, before a noun or a bare time expression such as *dieci anni fa*; *che* only before a preposition, as in *che in passato*), **7** (*migliori*: *più buoni* is wrong), **8** (never *molto … -issimo*), **9 and 10** (*più … più …* with no *il* and no *che*) and **11** (*buon* before a masculine noun: apocopation of *buono*). Section 12 needs *infatti* only if the meaning "indeed, confirming" suits; *in realtà* would change the meaning.
 :::
 
 :::html
-<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: i giovani di oggi" data-chunks="Young people today ~ I giovani di oggi ~ I giovani oggi ~ Gioventù di oggi | are more informed than their parents were, ~ sono più informati dei loro genitori, / sono più informati dei genitori, ~ sono più informati di quanto lo fossero i loro genitori, ~ sono più informati che i loro genitori | but they are also less optimistic. ~ ma sono anche meno ottimisti. ~ ma sono pure meno ottimisti. ~ ma anche sono meno ottimista. | The cost of living is higher ~ Il costo della vita è più alto / Il costo della vita è più elevato ~ La vita costa di più ~ Il costo di vita è più alta | than ten years ago. ~ di dieci anni fa. / rispetto a dieci anni fa. ~ di quanto fosse dieci anni fa. ~ che dieci anni fa. | Nevertheless, ~ Tuttavia, / Nonostante ciò, ~ Ciononostante, ~ Nonostante, / Comunque, | the best students ~ i migliori studenti / gli studenti migliori ~ ~ gli studenti più buoni | are very ambitious: ~ sono molto ambiziosi: / sono ambiziosissimi: ~ sono assai ambiziosi: ~ sono molto ambiziosissimi: | the more they study, ~ più studiano, ~ quanto più studiano, ~ il più studiano, | the more they hope ~ più sperano ~ e più sperano / tanto più sperano ~ più che sperano | to find a good job. ~ di trovare un buon lavoro. ~ di trovare un bel lavoro. ~ di trovare un buono lavoro. | In fact, many of them would like to work abroad. ~ Infatti, molti di loro vorrebbero lavorare all'estero. ~ In effetti, molti di loro vorrebbero lavorare all'estero. ~ In fatto, molti di loro vogliono lavorare all'estero."></div>
+<div class="widget" data-w="ita-transmark" data-dir="en-it" data-out="12" data-title="Traduci in italiano: i giovani di oggi" data-chunks="Young people today ~ I giovani di oggi ~ I giovani oggi ~ Gioventù di oggi | are more informed than their parents were, ~ sono più informati dei loro genitori, / sono più informati dei genitori, ~ sono più informati di quanto lo fossero i loro genitori, ~ sono più informati che i loro genitori | but they are also less optimistic. ~ ma sono anche meno ottimisti. ~ ma sono pure meno ottimisti. ~ ma anche sono meno ottimista. | The cost of living is higher ~ Il costo della vita è più alto / Il costo della vita è più elevato ~ La vita costa di più ~ Il costo di vita è più alta | than ten years ago. ~ di dieci anni fa. / rispetto a dieci anni fa. ~ di quanto fosse dieci anni fa. ~ che dieci anni fa. | Nevertheless, ~ Tuttavia, / Nonostante ciò, ~ Ciononostante, ~ Nonostante, / Comunque, | the best students ~ i migliori studenti / gli studenti migliori ~ ~ gli studenti più buoni | are very ambitious: ~ sono molto ambiziosi: / sono ambiziosissimi: ~ sono assai ambiziosi: ~ sono molto ambiziosissimi: | the more they study, ~ più studiano, ~ quanto più studiano, ~ il più studiano, | the more they hope ~ più sperano ~ tanto più sperano ~ e più sperano / più che sperano | to find a good job. ~ di trovare un buon lavoro. ~ di trovare un bel lavoro. ~ di trovare un buono lavoro. | In fact, many of them would like to work abroad. ~ Infatti, molti di loro vorrebbero lavorare all'estero. ~ In effetti, molti di loro vorrebbero lavorare all'estero. ~ In fatto, molti di loro vogliono lavorare all'estero."></div>
 :::
 
 :::eg Spot the error: a student's translation of "She is as tall as her brother and much more intelligent than him."
@@ -463,9 +464,9 @@ Q: [5 marks] ★★ Translate into Italian: "The cost of rent is much higher tha
 A: Five sections: *Il costo dell'affitto è molto più alto* (1) | *che in passato / rispetto al passato / di un tempo* (1) | *ma gli stipendi* (1) | *sono inferiori* (1) | *al previsto / alle aspettative* (1). *Che* is correct before *in passato* (a prepositional phrase) or use *rispetto a*; *inferiore* takes *a*, never *di*; *molto più alto* is the comparative.
 Q: [6 marks] ★★ Read this text and answer in Italian. *«Mia sorella è più grande di me di tre anni, ma si comporta più da bambina che da adulta», scrive Francesca. «Lei vive ancora con i nostri genitori, mentre io, pur guadagnando meno, ho trovato un piccolo appartamento. Lei dice che sta meglio in famiglia che da sola. Io rispondo che più si resta a casa, più è difficile andarsene.»* (a) Chi è più grande, Francesca o sua sorella? (1) (b) Di quanto? (1) (c) Dove vive la sorella? (1) (d) Chi guadagna di meno? (1) (e) Dove sta meglio la sorella, secondo lei? (1) (f) Che cosa pensa Francesca della vita in famiglia? (1)
 A: (a) *La sorella* (1) (b) *Di tre anni* (1) (c) *Con i genitori / a casa dei genitori* (1) (d) *Francesca* (1) (e) *In famiglia / a casa* (1) (f) *Più si resta a casa, più è difficile andarsene / È difficile andare via se si resta troppo* (1).
-Q: [6 marks] ★★★ Complete with the correct form of the word in brackets, and name the construction: (a) *Gli affitti sono ___ (alto) di quanto i giovani ___ (potere) pagare.* (b) *È ___ (buono) film che io ___ (vedere) quest'anno.* (c) *___ (più) si lavora, ___ (più) si guadagna.* (d) *Sta ___ (bene) di ieri.* (e) *La fecondità è ___ (inferiore) ___ (il) livello di sostituzione.* (f) *Era ___ (stanco): non ne poteva più.*
+Q: [6 marks] ★★★ Complete with the correct form of the word in brackets, and name the construction: (a) *Gli affitti sono ___ (alto) di quanto i giovani ___ (potere) pagare.* (b) *È il ___ (buono) film che io ___ (vedere) quest'anno.* (c) *___ (più) si lavora, ___ (più) si guadagna.* (d) *Sta ___ (bene) di ieri.* (e) *La fecondità è ___ (inferiore) ___ (il) livello di sostituzione.* (f) *Era ___ (stanco): non ne poteva più.*
 H: In (a) the verb after *di quanto* is the subjunctive (opinion). In (e) *inferiore* takes *a*.
-A: (a) *più alti, possano* (comparative clause + subjunctive) (1) (b) *il miglior, abbia visto* (irregular comparative / relative superlative + subjunctive) (1) (c) *Più … più …* (1) (d) *meglio* (adverb of *bene*) (1) (e) *inferiore al* (irregular comparative with *a*) (1) (f) *stanchissimo / molto stanco* (absolute superlative) (1).
+A: (a) *più alti, possano* (comparative clause + subjunctive) (1) (b) *miglior, abbia visto* (irregular comparative / relative superlative + subjunctive) (1) (c) *Più … più …* (1) (d) *meglio* (adverb of *bene*) (1) (e) *inferiore al* (irregular comparative with *a*) (1) (f) *stanchissimo / molto stanco* (absolute superlative) (1).
 Q: ★★★ Speaking (Task 1 style, Theme 1): answer in Italian in 60–90 seconds, using a comparative (*più… di/che*), *più… più…* (or *meno… meno…*), a relative superlative, at least three different connectives and one filler: *Secondo te, i giovani italiani sono più o meno indipendenti dei giovani del resto d'Europa?* Then judge your own answer against the AO3 and AO1 descriptors.
 H: Use Eurostat's figures: Italy 30.1, EU 26.2.
 H: Name the contrast (*mentre, invece, tuttavia*) and close with a question to the examiner.
