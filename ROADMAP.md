@@ -4,9 +4,13 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): LEAD done (78 chapters, 30 packages, 7 widgets; gold
-  chapter lat.g.participles written). Next: WRITE P1 and WRITE P2 (2 Writers at a time, in `status` order); REVIEW when
-  four packages are written.
-  P1 to P3 written. Running since 18:48 UTC Dec 16: WRITE P4; then REVIEW P1 to P4.
+  chapter lat.g.participles written). P1 to P4 written (all 12 Foundations chapters; 13 of 78 chapters).
+  Next: REVIEW P1, P2, P3, P4 (Specialist) and, beside it, WRITE P5 (then P6).
+  For that review: judge whether P1 (3,900 to 4,150 words a chapter; COURSE.md asks 5,000 or more for grammar) needs more
+  depth; check the "June 2025" remarks in the package notes of P2, P3 and P4 against the real papers and examiners'
+  reports, and put the confirmed ones in FACTS.md (the Writers left them out of the chapters because FACTS.md does not
+  have them).
+  Waiting for the reset at 23:10 UTC Dec 16 (5-hour window 86%, weekly 23%).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
