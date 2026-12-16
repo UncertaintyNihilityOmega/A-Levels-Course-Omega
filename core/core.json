@@ -347,6 +347,12 @@
           "title": "Computer Science: learn more online",
           "level": "ref",
           "group": "Learn more online"
+        },
+        {
+          "id": "tools.l.ita",
+          "title": "Italian: learn more online",
+          "level": "ref",
+          "group": "Learn more online"
         }
       ]
     },
@@ -413,6 +419,9 @@
     ],
     "tools.l.cs": [
       "cs"
+    ],
+    "tools.l.ita": [
+      "ita"
     ]
   }
 }

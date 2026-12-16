@@ -3,7 +3,7 @@
 @level start
 @foot none
 @time 8 minutes
-@summary What A Level Latin is, what you study (the language, unseen translation, prose and verse set texts), how it is examined in the OCR A Level Latin (H443), and who it suits. The full course in this guide is planned and comes straight after Italian.
+@summary What A Level Latin is, what you study (the language, unseen translation, prose and verse set texts), how it is examined in the OCR A Level Latin (H443), and who it suits. The full course in this guide is planned and is the next one to be built.
 
 :::why
 Latin is the language of Cicero, Virgil and Ovid, and the parent of Italian, French and Spanish. At A Level you learn to read real Roman authors in their own words, to translate passages you have never seen, and to write about literature that people have argued over for two thousand years. This page explains what that involves and whether it fits you.
@@ -46,4 +46,4 @@ It combines well with **History**, **English Literature**, a modern language suc
 
 ## The Latin course in this guide
 
-The full course is planned, and it is next in the build order after Italian. It will start from the foundations, so a student who has never studied Latin can begin with the first group of chapters. When its first chapters are ready, its card on the home page will open the course instead of this page.
+The full course is planned, and it is the next one to be built. It will start from the foundations, so a student who has never studied Latin can begin with the first group of chapters. When its first chapters are ready, its card on the home page will open the course instead of this page.

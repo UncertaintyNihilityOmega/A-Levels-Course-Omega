@@ -1,7 +1,7 @@
 @chapter road.resources
 @title The best resources by subject
 @level ref
-@paper All boards · Mathematics, sciences, Business and Economics
+@paper All boards · Mathematics, sciences, History, Italian, Business and Economics
 @time 20 minutes to read; come back when you need material
 @summary Where to find trustworthy study material: the official documents every candidate needs, then well-known free and paid websites, videos and books for each subject, and how to judge whether a resource is any good.
 
@@ -98,6 +98,21 @@ In History the mark schemes reward judgement backed by precise knowledge, so rea
 | **The Python documentation** | The official reference for built-in functions, strings, lists and files | Free |
 
 In Computer Science, marks come from writing and tracing code by hand, so practise on paper as well as on screen: Paper 2 and Paper 4 reward pseudocode and programs that follow the guide's conventions exactly. Every Computer Science topic chapter in this guide ends with a short "Learn more online" list picked for that topic. [Computer Science: learn more online](#tools.l.cs) gathers all of them on one page, grouped by topic and by kind.
+
+## Italian
+
+| Resource | Best for | Cost |
+|---|---|---|
+| **Pearson Edexcel A Level Italian (9IN0) page** | The specification, past papers, mark schemes, examiners' reports and recordings | Free (the newest papers are for teachers only) |
+| **Treccani** | The standard Italian dictionary, and an encyclopaedia for history, authors and films | Free |
+| **Accademia della Crusca** | Clear answers to questions of Italian usage, from the academy that studies the language | Free |
+| **Podcast Italiano** | Italian explained in Italian at a careful speed: the step between lessons and real radio | Free and paid |
+| **RaiPlay Sound** | Radio programmes and podcasts for natives, to train listening at normal speed | Free |
+| **Rai Cultura** | Short videos on Italian history, literature and art | Free |
+| **Il Post** | News explained simply, in Italian: good reading practice and up-to-date facts for the themes | Free and paid |
+| **Istat** | Official statistics on Italian society for the theme chapters and the research project | Free |
+
+In Italian a little every day beats one long session a week: ten minutes of listening, one short article and a few new words. Read or watch your two set works more than once, in Italian. Every Italian chapter in this guide ends with a short "Learn more online" list picked for that topic. [Italian: learn more online](#tools.l.ita) gathers all of them on one page, grouped by topic and by kind.
 
 ## Business and Economics
 
