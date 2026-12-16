@@ -300,7 +300,7 @@ Q: [4 marks] (#ita.t4.republic) Leggi questo articolo sul miracolo economico. Qu
 **I** Nel 1953 tutte le famiglie avevano una casa confortevole.
 A: **A** (1) **C** (1) **E** (1) **H** (1), in any order. Award 1 mark for each correct statement crossed, up to 4. Cross exactly four: the real paper asks for *le quattro frasi corrette*, and its mark scheme lists the four answers and gives no rule for a fifth cross, so an extra cross can never gain a mark. For this mock (our rule, not Pearson's), if you crossed more than four boxes, count only four of them: the first four from A to I.
 
-Why the others fail: B (the *sorpasso* was in 1958); D (the population grew from 47,5 to 50,6 million); F (in the South 50,2% of families were in difficulty, in the North 5,8%); G and I (the text says that the well-being did not reach everyone and that many families still lived in cellars, attics or shacks).
+Why the others fail: B (the *sorpasso* was in 1958); D (the population grew from 47.5 to 50.6 million); F (in the South 50.2% of families were in difficulty, in the North 5.8%); G and I (the text says that the well-being did not reach everyone and that many families still lived in cellars, attics or shacks).
 :::
 
 > **«Dal Senegal a Brescia»**
@@ -347,7 +347,7 @@ Q: [8 marks] (#ita.t1.work) Leggi questa testimonianza di un padre e rispondi al
 
 (b) Perché il padre di Marco non ha mai cambiato un pannolino?
 
-(c) Che cosa ha imparato Marco a fare durante il congedo? Da' due particolari.
+(c) Che cosa ha imparato a fare Marco durante il congedo? Da' due particolari.
 
 (d) Che cosa ha chiesto Marco dopo il congedo?
 
@@ -386,7 +386,7 @@ Q: [8 marks] (#ita.s.reading) Leggi questo estratto da un romanzo e rispondi all
 
 (d) Secondo te, perché la narratrice dice che la madre «stava comprando tempo»?
 
-(e) Come ha salutato la madre la figlia in stazione?
+(e) In che modo la madre ha salutato la figlia in stazione?
 
 (f) Che cosa ha sentito la narratrice alla fine, nella sua stanza?
 A: (a) ventidue (anni) (1)

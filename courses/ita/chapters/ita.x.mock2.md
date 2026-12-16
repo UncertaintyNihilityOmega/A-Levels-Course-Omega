@@ -43,7 +43,7 @@ Q: [20 marks] (#ita.s.toitalian) Traduci il brano seguente in italiano.
 *Every year thousands of young graduates leave Italy to work abroad: in 2024 about 25,000 of them left and just over 4,000 came back.*
 
 *According to many experts, the government should invest more in universities and research so that talented young people can find a stimulating job in their own country. Some, however, have decided to return, because they miss their families and the Italian way of life.*
-A: Mark scheme: 20 sections, 1 mark each (20). Facts: Eurostat 2025 (graduates aged 25–34: Italy 31.1%, EU 44.8%); ISTAT annual report 2026 (graduates aged 25–34 who left in 2024: about 25,000; about 4,000 returned). Accept any equivalent wording that is correct in meaning and grammar. Accent slips and non-grammatical spelling slips are tolerated unless they are ambiguous or in the wrong language; **verb endings, adjective endings and agreement must be correct**.
+A: Mark scheme: 20 sections, 1 mark each (20). Facts: Eurostat 2025 (graduates aged 25–34: Italy 31.1%, EU 44.8%); ISTAT annual report 2026 (graduates aged 25–34 who left in 2024: about 25,000; just over 4,000 returned). Accept any equivalent wording that is correct in meaning and grammar. Accent slips and non-grammatical spelling slips are tolerated unless they are ambiguous or in the wrong language; **verb endings, adjective endings and agreement must be correct**.
 
 | Section | Accept (1) | Reject |
 |---|---|---|
@@ -197,8 +197,8 @@ A: **(a) Indicative content**
 
 - A favore: il rapporto con Aidi è un amore-amicizia intenso e tenero; Aidi mostra ad Alex un lato più sensibile e vulnerabile; la sua partenza per un anno negli Stati Uniti rende il rapporto ancora più prezioso.
 - Contro: la svolta più dura è la morte di Martino, il compagno di classe che si toglie la vita: Alex impara il costo di una ribellione che va troppo oltre; contano anche gli amici, la famiglia e la scuola come cose da rifiutare.
-- Tesi possibile: Aidi è la più importante per la crescita *affettiva*, Martino per la crescita *morale*; il romanzo di formazione ha più di una esperienza che trasforma il protagonista.
-- Conclusione: la dichiarazione è giustificata solo in parte.
+- Tesi possibile: Aidi è la più importante per la crescita *affettiva*, Martino per la crescita *morale*; il romanzo di formazione ha più di un'esperienza che trasforma il protagonista.
+- Conclusione: l'affermazione è giustificata solo in parte.
 
 *Grids (b).* AO4: a verdict with a reason; show *how* each character changes Alex, not only who they are. AO3 range: the subjunctive after opinion verbs (*penso che Aidi sia fondamentale*), *la crescita*, *il romanzo di formazione*, a passive. Accuracy: *più importante* with *il personaggio*, not *la più importante*.
 :::
@@ -231,7 +231,7 @@ A: **(a) Indicative content**
 - Il Capocomico rappresenta il teatro come mestiere, con regole, orari e attori da dirigere: è la voce del buon senso e della professione.
 - All'inizio è scettico e irritato dall'interruzione; poi si interessa al dramma dei personaggi e li ascolta, perché ci vede materia per uno spettacolo.
 - Fa da mediatore tra gli attori e i personaggi e tra i personaggi e il pubblico: è lui a organizzare la messa in scena.
-- Ma non capisce fino in fondo il loro dolore: per lui è «materiale», per loro è una vita; alla fine grida «Finzione! realtà! Andate al diavolo tutti quanti!» e si lamenta: «Mi hanno fatto perdere una giornata!»
+- Ma non capisce fino in fondo il loro dolore: per lui è «materiale», per loro è una vita; alla fine grida «Finzione! realtà! Andate al diavolo tutti quanti!» e si lamenta: «E mi hanno fatto perdere una giornata!»
 - Conclusione: il Capocomico mostra l'incomprensione tra l'arte come lavoro e l'arte come vita.
 
 *Grids (b).* AO4: *analizza il ruolo* asks for his function in the play's ideas, not a description of his lines. AO3 range: *il mediatore*, *l'incomprensione*, *il testo teatrale*, *la messa in scena*; the passive (*il dramma viene messo in scena*). Accuracy: *il Capocomico* is masculine; do not confuse *il regista* and *il capocomico* without comment.
@@ -396,7 +396,7 @@ A: **(a) Indicative content**
 - La voce fuori campo di Olga anziana (Virna Lisi) legge la lettera-diario: porta lo spettatore nella sua memoria e dà al film la forma di una confessione.
 - Olga giovane (Margherita Buy) appare nei flashback: il film alterna il presente della scrittura e il passato della vita.
 - La struttura parte dagli eventi più recenti e va indietro nel tempo, come il libro di Susanna Tamaro da cui il film è tratto.
-- L'effetto è doppio: la voce dà intimità e giudizio; i flashback danno prove e emozione; insieme mostrano che il passato spiega il presente.
+- L'effetto è doppio: la voce dà intimità e giudizio; i flashback danno prove ed emozione; insieme mostrano che il passato spiega il presente.
 - Conclusione: voce e flashback sono la tecnica con cui il film trasforma una lettera in un racconto.
 
 *Grids (b).* AO4: say what each device *does* for the film's ideas (memory, regret, forgiveness); a description of the sequence of scenes is narrative. AO3 range: *la voce fuori campo*, *il flashback*, *la struttura*, *il montaggio*, *il punto di vista*. Accuracy: *la voce*, *il passato*; participles after *essere* (*è tratto da*).

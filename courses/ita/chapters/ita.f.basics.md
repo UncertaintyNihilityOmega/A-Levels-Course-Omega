@@ -452,7 +452,7 @@ The comma is a decimal point: *1,18* is "one point one eight". B reverses the di
 
 (iii) Il primo figlio arriva in media … **A** a 31,9 anni. **B** a 34 anni. **C** prima dei 30 anni. **D** a 43 anni.
 
-*Il primo figlio arriva in media a 31,9 anni.* B is Elena's age, and D confuses the age with the 43,2% of children born outside marriage. **Answer: A** (1).
+*Il primo figlio arriva in media a 31,9 anni.* B is Elena's age, and D confuses the age with the 43.2% of children born outside marriage. **Answer: A** (1).
 
 (iv) Elena e il compagno … **A** hanno già un figlio. **B** aspettano da tre anni. **C** non vogliono figli. **D** hanno comprato una casa.
 
@@ -622,7 +622,7 @@ Q: [6 marks] ★★★ Translate into Italian: "Neither the government nor the o
 H: With *né … né* before the verb, no *non* is needed; *ancora* goes before the participle.
 H: "For two years" with a situation that continues needs *da*; "almost nobody" is *quasi nessuno*, again with no *non*.
 A: Six sections: *Né il governo* (1) | *né l'opposizione* (1) | *ha ancora spiegato* (1) (*hanno* is also accepted) | *perché, da due anni,* (1) | *quasi nessuno sotto i trent'anni* (1) | *trova un lavoro stabile.* (1). Reject *Non né il governo…* (no *non* before *né* at the start), *per due anni* (the situation continues), and *trovano* (the subject is *nessuno*, singular).
-Q: [6 marks] ★★★ Explain to a listener, in Italian and in about 60 words, three of the marriage figures for 2024 (173.272 weddings, 5,9% fewer, 61,3% civil, average age 34,8 for men). Say every number in words, use *quasi* or *circa* once, and one negative.
+Q: [6 marks] ★★★ Explain to a listener, in Italian and in about 60 words, three of the marriage figures for 2024 (173,272 weddings, 5.9% fewer, 61.3% civil, average age 34.8 for men). Say every number in words, use *quasi* or *circa* once, and one negative.
 H: Source and year first; then the figure; then the comparison.
 A: A model: *Secondo l'ISTAT, nel duemilaventiquattro in Italia ci sono stati centosettantatremila­duecentosettantadue matrimoni, quasi il sei per cento in meno rispetto all'anno prima. Il sessantuno virgola tre per cento è stato celebrato con rito civile. Gli uomini si sposano in media a trentaquattro virgola otto anni: non si sposano più a vent'anni.* Marks: source and year (1); the number of weddings in words (1); the fall with *quasi* (1); the civil share with the article (1); the age with *virgola* (1); a correct negative (1).
 :::

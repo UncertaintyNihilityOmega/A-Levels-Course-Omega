@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-16 · FIX · reader batch 7 (32 items closed, ita.w.otherfilms to ita.x.mixed): Andrea, Ilaria, Ernesto, Trieste and the exam in Nuovo cinema paradiso checked on Italian Wikipedia and Sorrisi TV; De Mauro column checked; presentation word counts recounted (237); SAM phone sentence confirmed and added to FACTS.md; seven families; Reuters 32% in S5; check and phone pass
+Last: 2026-12-16 · REVIEW FINAL · 57 chapters pass check and phone, one Next chain; mocks, paper guides and overview match FACTS.md; 30+ closed reader items spot-checked; about 20 small fixes (Italian moods, mock wording, invigilator, seven-families sentence in ita.w.paura); 58 link URLs all 200; pages clean in light, dark and phone
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -28,4 +28,4 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P21: reviewed 2026-12-12
 - P22: reviewed 2026-12-12
 - READER: done 2026-12-16
-- FINAL: open
+- FINAL: done 2026-12-16

@@ -283,7 +283,7 @@ Pearson publishes the question papers, the mark schemes and the principal examin
 2. **Mark like an examiner.** Use the Reject column. Count only as many elements as there are marks, in the order you wrote them. Do not give yourself a mark for an answer you would have to explain.
 3. **Keep an error log with a column for the cause.** The causes are few: *vocabulary* (a word I did not know), *copying* (I did not manipulate), *wrong question* (I answered a different sub-question), *over-answering* (I wrote too much), *tense or person*, *time*. After a month the pattern shows where your marks are.
 4. **Do one section under time every week** in the last two months: Section A in 50 minutes, B in 50, C in 20. Then do a **whole paper in two hours** two or three times, using [Mock Paper 1](#ita.x.mock1) and a real paper.
-5. **Read the examiners' report for the same series** after you have marked your own answers. It tells you what a thousand other students wrote, and it often names the very error you made.
+5. **Read the examiners' report for the same series** after you have marked your own answers. It tells you what other students wrote, and it often names the very error you made.
 6. **Practise listening with real voices** every week, as in [How to learn a language to A* standard](#ita.howto): the exam uses recorded native speakers.
 :::
 

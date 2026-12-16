@@ -343,7 +343,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 :::
 
 :::eg I cento passi · *«Il vero nemico di Peppino non è la mafia ma il silenzio.» Valuta fino a che punto questa affermazione è giustificata.*
-> **Introduzione.** L'affermazione è giustificata solo in parte. È vero che nel film la mafia vive del silenzio del paese, ma il silenzio non è un nemico separato: è la condizione che permette alla violenza. Sosterrò che mafia e silenzio sono due aspetti dello stesso potere, e che Peppino li combatte insieme.
+> **Introduzione.** L'affermazione è giustificata solo in parte. È vero che nel film la mafia vive del silenzio del paese, ma il silenzio non è un nemico separato: è la condizione che permette la violenza. Sosterrò che mafia e silenzio sono due aspetti dello stesso potere, e che Peppino li combatte insieme.
 >
 > A favore della tesi c'è il fatto che il boss abita a cento passi da casa Impastato e che tutti lo sanno. Il film non mostra un'organizzazione lontana, ma un paese in cui nessuno parla: il padre di Peppino tace per proteggere la famiglia, e i vicini fanno finta di non vedere. Benché la minaccia sia evidente, la comunità non la nomina, e questo è esattamente ciò che Peppino non accetta.
 >

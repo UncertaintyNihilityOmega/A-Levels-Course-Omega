@@ -319,7 +319,7 @@ Every question belongs to a family. Decide which, and use the skeleton. The skel
 Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg Il giorno della civetta · *Analizza il ruolo del dialogo tra il capitano Bellodi e don Mariano Arena nel romanzo.*
-> **Introduzione.** Nel *Giorno della civetta* il dialogo tra il capitano Bellodi e don Mariano Arena occupa il centro del romanzo, perché mette a confronto due idee opposte di ordine: la legge dello Stato e la legge della mafia. Sosterrò che la scena dà un volto al male, mostra un rispetto reciproco che non è complicità, ne capovolge il modello del giallo e prepara un finale in cui la verità non basta a vincere.
+> **Introduzione.** Nel *Giorno della civetta* il dialogo tra il capitano Bellodi e don Mariano Arena occupa il centro del romanzo, perché mette a confronto due idee opposte di ordine: la legge dello Stato e la legge della mafia. Sosterrò che la scena dà un volto al male, mostra un rispetto reciproco che non è complicità, capovolge il modello del giallo e prepara un finale in cui la verità non basta a vincere.
 >
 > Il dialogo ha anzitutto la funzione di dare un volto alla mafia. Fino a quel momento il lettore ne ha visto soltanto gli effetti: silenzio, un informatore ucciso, un uomo scomparso. Quando Arena parla, la mafia ha una filosofia: la sua classificazione degli uomini, dagli *uomini* ai *quaquaraquà*, rivela un codice morale coerente e mostruoso. Poiché il narratore non commenta, il lettore non può respingere Arena come un semplice delinquente.
 >
@@ -353,7 +353,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 >
 > Gli argomenti a favore sono forti. Bellodi arresta Marchica, Pizzuco e don Mariano Arena e ottiene i nomi con un lavoro paziente; ma mentre si trova a Parma, in licenza, un alibi costruito da persone rispettabili smonta l'accusa. L'informatore Dibella viene ucciso, Paolo Nicolosi scompare e la sua morte è attribuita a un delitto passionale: il sistema difende sé stesso con la violenza e con la menzogna. Se Bellodi fosse un eroe vittorioso, il romanzo finirebbe con una condanna; finisce, invece, con la liberazione dei colpevoli.
 >
-> La sconfitta nasce anche dalle pressioni politiche. Le scene di Roma mostrano che uomini potenti vogliono il suo allontanamento e che l'indagine disturba interessi i quali arrivano fino a un ministro. Bellodi, un capitano venuto dal Nord e privo di protezioni, non ha contro la sola mafia, ma uno Stato che dovrebbe sostenerlo.
+> La sconfitta nasce anche dalle pressioni politiche. Le scene di Roma mostrano che uomini influenti vogliono il suo allontanamento e che l'indagine disturba interessi potenti, i quali arrivano fino a un ministro. Bellodi, un capitano venuto dal Nord e privo di protezioni, non ha contro la sola mafia, ma uno Stato che dovrebbe sostenerlo.
 >
 > Eppure il personaggio non è spezzato. Bellodi rifiuta la violenza e le scorciatoie illegali, e perfino don Mariano Arena riconosce in lui un avversario degno: la sua autorità morale esce intatta dal confronto. È una vittoria di altro genere, perché il capitano non vince in tribunale, ma impedisce al lettore di considerare normale ciò che vede.
 >

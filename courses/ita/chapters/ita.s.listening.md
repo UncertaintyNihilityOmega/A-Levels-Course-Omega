@@ -194,7 +194,7 @@ Listen for *Italia* and *2025*: *venti virgola sei per cento*. A is the European
 
 (iii) La disoccupazione generale italiana è … **A** molto più alta di quella europea. **B** quasi uguale a quella europea. **C** la metà di quella europea. **D** molto più bassa.
 
-*Quasi uguale*: 6,1% against 6%. **Answer: B** (1).
+*Quasi uguale*: 6.1% against 6%. **Answer: B** (1).
 
 (iv) La media europea della disoccupazione giovanile nel 2025 era … **A** del 15,2%. **B** del 6%. **C** del 20,6%. **D** del 42,7%.
 

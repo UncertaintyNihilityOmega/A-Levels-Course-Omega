@@ -459,7 +459,7 @@ Each essay below is original, between 300 and 350 words, and written the way the
 ### Model essay 1: an *Analizza* question
 
 :::eg Io non ho paura · *Analizza il ruolo del caldo e del paesaggio nel romanzo.*
-> **Introduzione.** Nel romanzo di Ammaniti l'estate non è un semplice sfondo: è una presenza che condiziona le azioni dei personaggi e prepara il tema centrale, la perdita dell'innocenza. Analizzerò come il caldo isola gli adulti, come il paesaggio di grano assume un valore ambiguo e come l'ambiente rispecchi, alla fine, il cambiamento di Michele.
+> **Introduzione.** Nel romanzo di Ammaniti l'estate non è un semplice sfondo: è una presenza che condiziona le azioni dei personaggi e prepara il tema centrale, la perdita dell'innocenza. Analizzerò come il caldo isoli gli adulti, come il paesaggio di grano assuma un valore ambiguo e come l'ambiente rispecchi, alla fine, il cambiamento di Michele.
 >
 > Il caldo è così opprimente che gli adulti restano in casa nelle ore centrali, mentre i bambini girano senza controllo nella campagna. Questa libertà rende possibile la scoperta di Filippo: se Michele non fosse libero di esplorare, il segreto del paese rimarrebbe nascosto. Il caldo, dunque, non descrive soltanto il clima, ma fa nascere la trama e dà al racconto un ritmo lento e soffocante, come se il tempo si fosse fermato.
 >

@@ -284,7 +284,7 @@ Final version: *Benché abbia paura, Michele va a salvare Filippo: è una scelta
 
 ## How to plan a question on this novel
 
-Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The five skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, setting and context, and statement have a skeleton each; title or symbol and technique follow "How is X created?"; genre or purpose follows "A theme".
+Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The five skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, theme, setting and context, and statement have a skeleton each; title or symbol and technique follow "How is X created?"; genre or purpose follows "A theme".
 
 :::key Skeletons for the families of question
 - **A relationship or character** (*Analizza il ruolo / l'importanza di…*): (1) what the character does; (2) what the character shows about a theme; (3) how the character changes the story or another character; link to the context.

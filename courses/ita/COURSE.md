@@ -213,5 +213,11 @@ Use only these URLs (add a new one only after checking it returns 200, and add i
 - practise: https://www.savemyexams.com/a-level/italian/ · Save My Exams · revision notes [paid]
 - practise: https://www.italki.com/ · italki · conversation tutors [paid]
 - practise: https://www.italianpod101.com/ · ItalianPod101 [paid]
+- Chapter-specific pages (REVIEW FINAL: all 200): istat.it press releases (bullismo-e-cyberbullismo 2023,
+  mercato-del-lavoro IV trimestre 2025, offerta-di-nidi 2023-2024, indicatori-demografici 2025, migrazioni 2024-2025,
+  conti-economici-territoriali 2022-2024), consob.it (corporate governance 2025), whc.unesco.org and ich.unesco.org
+  (Italy), libera.it, direzioneinvestigativaantimafia.interno.gov.it, benisequestraticonfiscati.it,
+  fondazioneleonemoressa.org, migrantes.it, libertaciviliimmigrazione.dlci.interno.gov.it,
+  integrazionemigranti.gov.it, home-affairs.ec.europa.eu (June 2026 news), svimez.it
 
-Links checked 8 December 2026.
+Links checked 8 December 2026; every URL used in a chapter checked again on 16 December 2026 (58 URLs, all 200).

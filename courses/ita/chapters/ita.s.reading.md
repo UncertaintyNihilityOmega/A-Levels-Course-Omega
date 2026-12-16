@@ -226,11 +226,11 @@ Read this original article. Its facts are from Eurostat and ISTAT, as used in [T
 :::eg Choose the correct ending (Question 5 style)
 (i) Nel 2025 i laureati italiani tra i 25 e i 34 anni erano … **A** il 44,8%. **B** il 31,1%. **C** il 31,6%. **D** il 13,7%.
 
-Key words: *2025*, *25 e 34 anni*, *laureati*. The first sentence gives 31,1% for 2025. C is 2024 (the previous year, a trap), A is the EU average, D is the gap. **Answer: B** (1).
+Key words: *2025*, *25 e 34 anni*, *laureati*. The first sentence gives 31.1% for 2025. C is 2024 (the previous year, a trap), A is the EU average, D is the gap. **Answer: B** (1).
 
 (ii) Rispetto all'Unione europea, l'Italia ha … **A** più laureati. **B** lo stesso numero di laureati. **C** meno laureati. **D** il doppio dei laureati.
 
-31,1% against 44,8%: fewer. *Quindi il divario è di 13,7 punti* confirms it. **Answer: C** (1).
+31.1% against 44.8%: fewer. *Quindi il divario è di 13,7 punti* confirms it. **Answer: C** (1).
 
 (iii) I NEET sono giovani che … **A** studiano e lavorano. **B** studiano all'estero. **C** cercano lavoro solo al Sud. **D** non studiano e non lavorano.
 
@@ -238,7 +238,7 @@ The text defines them in brackets: *non studia e non lavora*. A is the opposite.
 
 (iv) Dal 2014 al 2025 i NEET in Italia … **A** sono raddoppiati. **B** sono rimasti uguali. **C** sono quasi dimezzati. **D** sono scesi sotto la media europea.
 
-*Il dato è quasi dimezzato*: from 26,2% to 13,3%. D is the trap: the text says *il Paese resta sopra la media*, so Italy is still above the EU figure. **Answer: C** (1).
+*Il dato è quasi dimezzato*: from 26.2% to 13.3%. D is the trap: the text says *il Paese resta sopra la media*, so Italy is still above the EU figure. **Answer: C** (1).
 :::
 
 ## Question type 2: choose the four correct statements (Question 6)

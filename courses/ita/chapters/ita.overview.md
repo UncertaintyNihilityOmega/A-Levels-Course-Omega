@@ -79,7 +79,7 @@ Many students learn Italian without a teacher in the room. Read [How to learn a 
 
 You prepare for 5 minutes, then speak with a teacher-examiner for 16–18 minutes. The test is recorded and marked by Pearson.
 
-- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes the teacher-examiner offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
+- **Task 1, discussion on a theme (6–7 minutes, 30 marks).** You choose one of two sub-themes that the invigilator offers, receive a card with two statements, A and B, pick one, and discuss it and then the wider theme.
 - **Task 2, independent research project (10–11 minutes, 42 marks).** A presentation of at most two minutes on at least two written sources you found yourself, then a discussion of your research.
 - The speaking test is taken with your teacher-examiner at a time they choose in a window of five weeks in April and May.
 
@@ -123,7 +123,7 @@ Papers 1 and 3 (and the passage in the Paper 2 translation) draw on four **theme
 | | *Il Fascismo durante la Seconda Guerra Mondiale* | Fascism in the Second World War: the dictatorship and life under Mussolini |
 | | *Dalla dittatura alla democrazia* | From dictatorship to democracy: the fall of Mussolini, the liberation, the six nations |
 
-The speaking test has **twelve stimulus cards, one per sub-theme**. The teacher-examiner offers you two sub-themes (in English, from two different themes) and you choose one.
+The speaking test has **twelve stimulus cards, one per sub-theme**. The invigilator offers you two sub-themes (in English, from two different themes) and you choose one.
 
 :::note The six nations
 The specification does not define *le 6 nazioni*. This course reads it as the six founding states of European integration (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands, in the European Coal and Steel Community of 1951 and the Economic Community of 1957). It also teaches the 1946 referendum, the Constitution and post-war reconstruction, which examiners have used. You will see the reasoning in [Theme 4: the Republic, reconstruction and the six founding nations of Europe](#ita.t4.republic).
