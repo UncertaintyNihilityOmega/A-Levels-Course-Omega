@@ -3,10 +3,13 @@
 1.7.1	priori Remo augurium venisse fertur, sex vultures, iamque nuntiato augurio cum duplex numerus Romulo se ostendisset, utrumque regem sua multitudo consalutaverat: tempore illi praecepto, at hi numero avium regnum trahebant.
 1.7.2	inde cum altercatione congressi certamine irarum ad caedem vertuntur; ibi in turba ictus Remus cecidit. vulgatior fama est ludibrio fratris Remum novos transiluisse muros; inde ab irato Romulo, cum verbis quoque increpitans adiecisset ‘sic deinde, quicumque alius transiliet moenia mea,’ interfectum.
 1.7.3	ita solus potitus imperio Romulus; condita urbs conditoris nomine appellata. Palatium primum, in quo ipse erat educatus, muniit. sacra diis aliis Albano ritu, Graeco Herculi, ut ab Euandro instituta erant, facit.
+1.23.8	neque, recte an perperam, interpreter; fuerit ista eius deliberatio, qui bellum suscepit; me Albani gerendo bello ducem creavere. illud te, Tulle, monitum velim: Etrusca res quanta circa nos teque maxime sit, quo propior es Tuscis, hoc magis scis. multum illi terra, plurimum mari pollent.
+1.34.2	Demarati Corinthii filius erat, qui ob seditiones domo profugus cum Tarquiniis forte consedisset, uxore ibi ducta duos filios genuit. nomina his Lucumo atque Arruns fuerunt. Lucumo superfuit patri bonorum omnium heres; Arruns prior quam pater moritur uxore gravida relicta. nec diu manet superstes filio pater;
 2.10.10	quae cum in obiecto cuncta scuto haesissent, neque ille minus obstinatus ingenti pontem obtineret gradu, iam impetu conabantur detrudere virum, cum simul fragor rupti pontis, simul clamor Romanorum alacritate perfecti operis sublatus, pavore subito impetum sustinuit.
 2.10.11	tum Cocles ‘Tiberine pater’ inquit, ‘te sancte precor, haec arma et hunc militem propitio flumine accipias.’ ita sicut erat armatus in Tiberim desiluit multisque superincidentibus telis incolumis ad suos tranavit rem ausus plus famae habituram ad posteros quam fidei. grata erga tantam virtutem civitas fuit:
 3.26.9	ibi ab legatis, seu fossam fodiens palae innixus seu cum araret, operi certe, id quod constat, agresti intentus, salute data in vicem redditaque rogatus, ut, quod bene verteret ipsi reique publicae, togatus mandata senatus audiret, admiratus rogitansque ‘satin salve?’ togam propere e tugurio proferre uxorem Raciliam iubet.
 3.26.10	qua simul absterso pulvere ac sudore velatus processit, dictatorem eum legati gratulantes consalutant, in urbem vocant, qui terror sit in exercitu, exponunt.
+5.23.6	Iovis solisque equis aequiperatum dictatorem in religionem etiam trahebant, triumphusque ob eam unam maxime rem clarior quam gratior fuit.
 5.27.9	sicut Veios, vincam.’ denudatum deinde eum manibus post tergum inligatis reducendum Falerios pueris tradidit virgasque eis, quibus proditorem agerent in urbem verberantes, dedit. ad quod spectaculum concursu populi primum facto,
 5.27.14	sub dicione vestra sumus; mittite, qui arma, qui obsides, qui urbem patentibus portis accipiant. nec vos fidei nostrae nec nos imperii vestri paenitebit.’
 5.27.15	Camillo et ab hostibus et a civibus gratiae actae. Faliscis in stipendium militum eius anni, ut populus Romanus tributo vacaret, pecunia imperata. pace data exercitus Romam reductus.
@@ -19,12 +22,24 @@
 5.47.5	cuius casus prolapsi cum proximos sterneret, trepidantes alios armisque omissis saxa, quibus adhaerebant, manibus amplexos trucidat. iamque et alii congregati telis missilibusque saxis proturbare hostes, ruinaque tota prolapsa acies in praeceps deferri.
 5.48.9	rei foedissimae per se adiecta indignitas est: pondera ab Gallis adlata iniqua, et tribuno recusante additus ab insolente Gallo ponderi gladius auditaque intoleranda Romanis vox: vae victis.
 7.10.11	iacentis inde corpus ab omni alia vexatione intactum uno torque spoliavit, quem respersum cruore collo circumdedit suo.
+7.24.4	iamque omissa cunctando victoria erat, cum consul vulnere alligato revectus ad prima signa ‘quid stas, miles?’ inquit; ‘non cum Latino Sabinoque hoste res est, quem victum armis socium ex hoste facias;
+7.24.6	nolite expectare, dum stantes vos fugiant; inferenda sunt signa et vadendam in hostem.’
 21.4.1	pauci ac ferme optimus quisque Hannoni adsentiebantur; sed, ut plerumque fit, maior pars meliorem vicit. missus Hannibal in Hispaniam primo statim adventu omnem exercitum in se convertit:
+21.4.2	Hamilcarem iuvenem redditum sibi veteres milites credere, eundem vigorem in vultu vimque in oculis habitum oris lineamentaque intueri. dein brevi effecit, ut pater in se minimum momentum ad favorem conciliandum esset. numquam ingenium idem ad res diversissimas,
+21.4.3	parendum atque imperandum, habilius fuit. itaque haud facile discerneres, utrum imperatori an exercitui carior esset:
+21.4.4	neque Hasdrubal alium quemquam praeficere malle, ubi quid fortiter ac strenue agendum esset, neque milites alio duce plus confidere aut audere.
+21.4.5	plurimum audaciae ad pericula capessenda plurimum consilii inter ipsa pericula erat. nullo labore aut corpus fatigari aut animus vinci poterat.
+21.4.6	caloris ac frigoris patientia par; cibi potionisque desiderio naturali, non voluptate modus finitus; vigiliarum somnique nec die nec nocte discriminata tempora:
+21.4.7	id, quod gerendis rebus superesset, quieti datum; ea neque molli strato neque silentio accersita; multi saepe militari sagulo opertum humi iacentem inter custodias stationesque militum conspexerunt.
+21.4.8	vestitus nihil inter aequales excellens; arma atque equi conspiciebantur. equitum peditumque idem longe primus erat; princeps in proelium ibat, ultimus conserto proelio excedebat.
 21.4.9	has tantas viri virtutes ingentia vitia aequabant: inhumana crudelitas, perfidia plus quam Punica, nihil veri, nihil sancti, nullus deum metus, nullum ius iurandum, nulla religio.
 21.35.8	praegressus signa Hannibal in promunturio quodam, unde longe ac late prospectus erat, consistere iussis militibus Italiam ostentat subiectosque Alpinis montibus Circumpadanos campos,
+21.54.1	erat in medio rivus praealtis utrimque clausus ripis et circa obsitus palustribus herbis et, quibus inculta ferme vestiuntur, virgultis vepribusque. quem ubi equites quoque tegendo satis latebrosum locum circumvectus ipse oculis perlustravit, ‘hic erit locus,’ Magoni fratri ait ‘quem teneas.
+21.54.2	delige centenos viros ex omni pedite atque equite, cum quibus ad me vigilia prima venias;
 21.54.3	nunc corpora curare tempus est.’ ita praetorium missum. mox cum delectis Mago aderat. ‘robora virorum cerno’ inquit Hannibal; ‘sed uti numero etiam, non animis modo valeatis, singuli vobis novenos ex turmis manipulisque vestri similes eligite. Mago locum monstrabit, quem insideatis: hostem caecum ad has belli artes habetis.’ ita mille equitibus Magoni,
 21.54.4	mille peditibus dimissis Hannibal prima luce Numidas equites transgressos Trebiam flumen obequitare iubet hostium portis iaculandoque in stationes elicere ad pugnam hostem, iniecto deinde certamine cedendo sensim citra flumen pertrahere.
 21.54.5	haec mandata Numidis; ceteris ducibus peditum equitumque praeceptum, ut prandere omnes iuberent, armatos deinde instratisque equis signum expectare.
 22.7.6	Romae ad primum nuntium cladis eius cum ingenti terrore ac tumultu concursus in forum populi est factus.
 22.49.6	Cn. Lentulus tribunus militum cum praetervehens equo sedentem in saxo cruore oppletum consulem vidisset,
 22.51.4	tum Maharbal: ‘non omnia nimirum eidem di dedere: vincere scis, Hannibal, victoria uti nescis.’ mora eius diei satis creditur saluti fuisse urbi atque imperio.
+27.19.1	Hasdrubal, iam antequam dimicaret pecunia rapta elephantisque praemissis, quam plurimos poterat de fuga excipiens praeter Tagum flumen ad Pyrenaeum tendit.

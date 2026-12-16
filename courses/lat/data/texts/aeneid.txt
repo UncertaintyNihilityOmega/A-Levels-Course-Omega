@@ -1,7 +1,11 @@
 # Virgil, Aeneid, ed. J. B. Greenough (Boston, 1881)
 1.1	arma virumque cano, Troiae qui primus ab oris
+1.12	urbs antiqua fuit, Tyrii tenuere coloni,
+1.13	Karthago, Italiam contra Tiberinaque longe
 1.34	vix e conspectu Siculae telluris in altum
 1.35	vela dabant laeti, et spumas salis aere ruebant,
+1.71	‘sunt mihi bis septem praestanti corpore nymphae,
+1.72	quarum quae forma pulcherrima Deiopea,’
 1.279	‘imperium sine fine dedi. quin aspera Iuno,’
 1.364	‘Pygmalionis opes pelago; dux femina facti.’
 1.462	‘sunt lacrimae rerum et mentem mortalia tangunt.’
@@ -461,6 +465,11 @@
 4.627	nunc, olim, quocumque dabunt se tempore vires.
 4.628	litora litoribus contraria, fluctibus undas
 4.629	imprecor, arma armis; pugnent ipsique nepotesque.’
+6.163	ut venere, vident indigna morte peremptum,
+6.164	Misenum Aeoliden, quo non praestantior alter
+6.179	itur in antiquam silvam, stabula alta ferarum;
+6.180	procumbunt piceae, sonat icta securibus ilex,
 6.851	‘tu regere imperio populos, Romane, memento;
 6.852	hae tibi erunt artes; pacisque imponere morem,
 6.853	parcere subiectis, et debellare superbos.’
+12.397	maluit et mutas agitare inglorius artes.

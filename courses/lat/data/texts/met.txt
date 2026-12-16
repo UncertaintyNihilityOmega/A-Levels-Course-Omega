@@ -1,4 +1,8 @@
 # Ovid, Metamorphoses, ed. H. Magnus (Gotha, 1892)
+4.81	postera nocturnos Aurora removerat ignes,
+4.82	solque pruinosas radiis siccaverat herbas:
+4.83	ad solitum coiere locum. tum murmure parvo
+4.84	multa prius questi, statuunt, ut nocte silenti
 4.93	callida per tenebras versato cardine Thisbe
 4.94	egreditur fallitque suos, adopertaque vultum
 4.95	pervenit ad tumulum, dictaque sub arbore sedit.
@@ -238,7 +242,15 @@
 7.225	Othrysque Pindusque et Pindo maior Olympus
 7.226	perspicit, et placitas partim radice revellit,
 7.227	partim succidit curvamine falcis aenae.
+7.563	quo propior quisque est servitque fidelius aegro,
+8.203	instruit et natum ‘medio’ que ‘ut limite curras,
+8.204	Icare,’ ait ‘moneo, ne, si demissior ibis,
+8.205	unda gravet pennas, si celsior, ignis adurat.
+8.206	inter utrumque vola. nec te spectare Booten
+8.207	aut Helicen iubeo strictumque Orionis ensem:
 8.208	me duce carpe viam.’ pariter praecepta volandi
+8.209	tradit et ignotas umeris accommodat alas.
+8.210	inter opus monitusque genae maduere seniles,
 8.220	credidit esse deos. et iam Iunonia laeva
 8.221	parte Samos (fuerant Delosque Parosque relictae),
 8.222	dextra Lebinthos erat fecundaque melle Calymne,
@@ -255,6 +267,7 @@
 8.233	‘Icare’ dicebat: pennas adspexit in undis
 8.234	devovitque suas artes corpusque sepulcro
 8.235	condidit, et tellus a nomine dicta sepulti.
+8.282	misit aprum, quanto maiores herbida tauros
 10.55	nec procul afuerunt telluris margine summae:
 10.56	hic, ne deficeret, metuens avidusque videndi
 10.57	flexit amans oculos; et protinus illa relapsa est,
@@ -275,6 +288,9 @@
 11.118	vix spes ipse suas animo capit aurea fingens
 11.119	omnia. gaudenti mensas posuere ministri
 11.120	exstructas dapibus nec tostae frugis egentes.
+11.661	nil opis, Alcyone, nobis tua vota tulerunt:
+11.662	occidimus! falso tibi me promittere noli!
+11.663	nubilus Aegaeo deprendit in aequore navem
 15.234	tempus edax rerum, tuque, invidiosa vetustas,
 15.235	omnia destruitis, vitiataque dentibus aevi
 15.236	paulatim lenta consumitis omnia morte.

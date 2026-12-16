@@ -1,14 +1,14 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-16 · WRITE P2 · lat.f.verbs (5930 words), lat.f.nouns3 (5048), lat.f.adjectives (5022): check and phone clean; widget lat-verb (all 600 forms of the five verbs, build and quiz modes, data-mode=quiz extra, probes clean, node tests in data/); see Writer's notes in packages/P2.md (vis/vires and alii alios taught without exam-report claims; Livy context sentences to verify)
+Last: 2026-12-16 · WRITE P3 · lat.f.perfect (8,655 words), lat.f.irregular (7,086), lat.f.pronouns (8,021): check clean (no notes), phone ok; no new widget, lat-verb embedded in lat.f.perfect (perf,plup,futp) and probed clean in light, dark and phone; new Latin fetched into data/texts (met 4.81-84, 11.661-663; aeneid 1.12, 1.71, 6.163, 6.179, 12.397; livy 7.24.4, 7.24.6); see Writer's notes in packages/P3.md for points to verify (fierī quantity, eō perfect forms, Aeneid 4.119 future perfect, contexts of Livy 22.51 and 7.24, Met 11.661)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-16
 - P1: written 2026-12-16
 - P2: written 2026-12-16
-- P3: writing 2026-12-16
-- P4: open
+- P3: written 2026-12-16
+- P4: writing 2026-12-16
 - P5: open
 - P6: open
 - P7: open

@@ -6,7 +6,7 @@
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): LEAD done (78 chapters, 30 packages, 7 widgets; gold
   chapter lat.g.participles written). Next: WRITE P1 and WRITE P2 (2 Writers at a time, in `status` order); REVIEW when
   four packages are written.
-  P1 and P2 written. Running since 18:48 UTC Dec 16: WRITE P3 and WRITE P4; then REVIEW P1 to P4.
+  P1 to P3 written. Running since 18:48 UTC Dec 16: WRITE P4; then REVIEW P1 to P4.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
