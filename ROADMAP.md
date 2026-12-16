@@ -3,15 +3,8 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 17, Italian (`ita`, Pearson Edexcel 9IN0): all 57 chapters written and reviewed. READER batches 1–6
-  (ita.overview to ita.w.centopassi) read; batches 1–5 and the first half of 6 fixed. 36 items open in REVIEW.md:
-  ita.w.civetta 11, ita.w.vitabella 9, ita.w.centopassi 9, ita.w.otherbooks 6, ita.w.pantaloni 1.
-  Next: FIX of those 36 items, alongside READER batch 7 (ita.w.otherfilms, ita.sp.card, ita.sp.irp, ita.x.paper1,
-  ita.x.paper2, ita.x.paper3, ita.x.mixed; the two mocks are skipped); its FIX; REVIEW FINAL; assembly.
-  The works chapters share two wordings (see ita.w.paura): the sentence that maps its skeletons to the seven families
-  of question, and "Marking (an estimate with Pearson's grids)"; ita.w.otherfilms needs them too.
-  Waiting for the reset at 22:10 UTC Dec 15 (5-hour window 96%; the weekly limit, 87%, resets at 23:00 UTC).
-- After Italian: queue item 20, Latin (`lat`), set up on Dec 11 and not started.
+- Now: queue item 20, Latin (`lat`, OCR H443). Step LEAD (plan and gold chapter) started Dec 16 2026, 08:40 UTC.
+  Next: answer its REQUESTS.md lines, sync, commit, then the Writers (2 at a time) in `status` order.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
@@ -43,12 +36,10 @@
   Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
-Order of work: 17, 20, 11, 12, 18, 19, 13, 14, 15, 16.
-17. **Italian Language and Literature** (`ita`, Pearson Edexcel 9IN0; user request Dec 8 2026): full course from the
-   foundations, the four themes, set works and films, all three papers.
+Order of work: 20, 11, 12, 18, 19, 13, 14, 15, 16.
 20. **Latin Language and Literature** (`lat`, OCR H443; user request Dec 11 2026): full course from the foundations:
    grammar, unseen translation, prose composition, the prose and verse set texts (2027–2029 cycle), four papers.
-   Starts as soon as Italian is finished. Set up Dec 11: section under Italian, About page, sketch of 44 chapters.
+   Set up Dec 11: section under Italian, About page, sketch of 44 chapters.
    First step LEAD: confirm every exam fact on OCR's specification (so far known only from search results)
    (starting notes in `courses/lat/COURSE.md`).
 11. **Engineering** (`eng`).
@@ -93,6 +84,11 @@ Since 0.6.0 (Nov 13 2026). Earlier work: CHANGELOG.md; what readers see of the i
 - 10 Further Mathematics, 9231 (Nov 27 2026): 50 chapters inside the Maths course (math 112 chapters), four mocks
   matching the June 2026 papers; 154 review and reader items closed; its links are on `tools.l.math` (linkSheets
   takes the whole math course). The June 2026 9231 papers stay in courses/math/scratch/papers/ (git-ignored).
+- 17 Italian Language and Literature, Pearson Edexcel 9IN0 (Dec 16 2026): 57 chapters, 6 widgets, mocks of Papers 1 and
+  2 matching the June 2025 papers (Paper 3, speaking, is practised in `ita.sp.card`, `ita.sp.irp` and `ita.x.mixed`);
+  328 review and reader items closed; links page `tools.l.ita` and an Italian section on the resources page. Left as it
+  is: ita.w.pantaloni does not say whether the narrator speaks as *io* or *lei* (no source settles it; the student
+  looks at the first page of the book).
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.

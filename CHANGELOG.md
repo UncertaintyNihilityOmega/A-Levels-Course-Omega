@@ -21,6 +21,10 @@ Planned snapshots:
   papers); its links are on the "Maths: learn more online" page.
 - Computer Science (9618) complete: 49 chapters (AS and A Level theory, Python and pseudocode, a guide per paper,
   mixed practice and four mock papers), 16 widgets, and a "Computer Science: learn more online" page in the Toolbox.
+- Italian Language and Literature (Pearson Edexcel 9IN0) complete: 57 chapters (foundations for a complete beginner,
+  grammar, the four themes, translation and essay skills, guides to the fourteen set works and films, the two speaking
+  tasks, a guide per paper, mixed practice and two mock papers), 6 widgets (listening, speaking cards, marking grids,
+  translation marking, verbs, timeline), and an "Italian: learn more online" page in the Toolbox.
 - Faster loading: each chapter is its own file and search has its own index, so opening a chapter no longer loads
   its whole course and searching no longer loads every chapter (a History chapter: 0.7 s, was 2.2 s; first search:
   1.8 s, was 16.8 s).
