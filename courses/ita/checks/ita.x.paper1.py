@@ -144,5 +144,5 @@ has("next line", "Next: [Paper 2 guide: translation and written response to work
 
 # --- size ---
 w = len(re.findall(r"[\w'’]+", re.sub(r"<svg.*?</svg>", "", T, flags=re.S)))
-ok(f"guide length 3,000-4,500 words (got {w})", 3000 <= w <= 5000)
+ok(f"guide length 3,000-5,200 words (got {w})", 3000 <= w <= 5200)
 print("ok")

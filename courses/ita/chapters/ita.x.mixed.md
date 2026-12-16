@@ -63,7 +63,7 @@ Open each widget with the transcript hidden, listen once for the gist, then agai
 :::
 
 :::try L1: le feste (Theme 2)
-Q: [2 marks] (#ita.t2.festivals) **L1.** (a) Da quando il 4 ottobre è festa nazionale? (b) Perché nel 2026 non c'è un giorno libero in più?
+Q: [2 marks] (#ita.t2.festivals) (a) Da quando il 4 ottobre è festa nazionale? (b) Perché nel 2026 non c'è un giorno libero in più?
 A: (a) dal primo gennaio 2026 (1) (b) perché il 4 ottobre cade di domenica / è una domenica (1)
 :::
 
@@ -72,7 +72,7 @@ A: (a) dal primo gennaio 2026 (1) (b) perché il 4 ottobre cade di domenica / è
 :::
 
 :::try L2: la lotta alla mafia (Theme 3)
-Q: [2 marks] (#ita.t3.crime) **L2.** (a) Dove è stato ucciso Giovanni Falcone? (b) Quanti imputati sono stati condannati all'ergastolo nel maxiprocesso?
+Q: [2 marks] (#ita.t3.crime) (a) Dove è stato ucciso Giovanni Falcone? (b) Quanti imputati sono stati condannati all'ergastolo nel maxiprocesso?
 A: (a) a Capaci (1) (b) diciannove / 19 (1)
 :::
 
@@ -81,7 +81,7 @@ A: (a) a Capaci (1) (b) diciannove / 19 (1)
 :::
 
 :::try L3: le leggi razziali (Theme 4)
-Q: [2 marks] (#ita.t4.regime) **L3.** (a) In quale giornale è stato pubblicato il Manifesto della razza? (b) Che cosa ha detto il papa il 6 settembre?
+Q: [2 marks] (#ita.t4.regime) (a) In quale giornale è stato pubblicato il Manifesto della razza? (b) Che cosa ha detto il papa il 6 settembre?
 A: (a) il Giornale d'Italia (1) (b) che l'antisemitismo era inammissibile (1)
 :::
 
@@ -90,7 +90,7 @@ A: (a) il Giornale d'Italia (1) (b) che l'antisemitismo era inammissibile (1)
 :::
 
 :::try L4: la vita durante la guerra (Theme 4)
-Q: [2 marks] (#ita.t4.war) **L4.** (a) Quanto pane avevano diritto a ricevere gli operai che facevano un lavoro pesante? (b) Com'era il pane?
+Q: [2 marks] (#ita.t4.war) (a) Quanto pane avevano diritto a ricevere gli operai che facevano un lavoro pesante? (b) Com'era il pane?
 A: (a) 400 grammi (al giorno) (1) (b) nero / con molta crusca (1)
 :::
 
@@ -99,7 +99,7 @@ A: (a) 400 grammi (al giorno) (1) (b) nero / con molta crusca (1)
 :::
 
 :::try L5: il mondo del lavoro (Theme 1)
-Q: [2 marks] (#ita.t1.work) **L5.** (a) Quanti giorni dura il congedo di paternità obbligatorio? (b) Quale percentuale degli occupati italiani lavorava da casa nel 2025?
+Q: [2 marks] (#ita.t1.work) (a) Quanti giorni dura il congedo di paternità obbligatorio? (b) Quale percentuale degli occupati italiani lavorava da casa nel 2025?
 A: (a) dieci (giorni) (1) (b) l'8,2% (1) Reject 23%: that is the European average.
 :::
 
@@ -109,7 +109,7 @@ Each sentence is cut into sections, one mark each, as in the real paper: you ear
 
 :::try Four sentences, four sections each
 Q: [4 marks] (#ita.t1.family) **E1.** *Molti giovani italiani vivono ancora con i genitori perché gli affitti sono alti e i contratti di lavoro sono precari.*
-A: Four sections, 1 mark each: *Molti giovani italiani vivono ancora* = Many young Italians still live (1); *con i genitori* = with their parents (1); *perché gli affitti sono alti* = because rents are high (1); *e i contratti di lavoro sono precari* = and work contracts are insecure / precarious / temporary (1). Reject *still lived* (the verb is present) and *parents* for *genitori* written as *relatives*: *genitori* are parents, *parenti* are relatives.
+A: Four sections, 1 mark each: *Molti giovani italiani vivono ancora* = Many young Italians still live (1); *con i genitori* = with their parents (1); *perché gli affitti sono alti* = because rents are high (1); *e i contratti di lavoro sono precari* = and work contracts are insecure / precarious / temporary (1). Reject *still lived* (the verb is present) and *relatives* for *genitori*: *genitori* are parents, *parenti* are relatives.
 
 Q: [4 marks] (#ita.t2.media) **E2.** *Secondo l'ultimo rapporto, la fiducia nelle notizie è scesa e molti italiani preferiscono evitarle.*
 A: *Secondo l'ultimo rapporto* = According to the latest report (1); *la fiducia nelle notizie* = trust in the news (1); *è scesa* = has fallen / fell (1); *e molti italiani preferiscono evitarle* = and many Italians prefer to avoid it / to avoid the news (1). Reject *second the last report* and *is descended*.
@@ -135,8 +135,8 @@ A: *Sotto il fascismo / Durante il fascismo* (1) *gli scioperi erano vietati* (1
 Q: [3 marks] (#ita.t1.work) **I3.** *If more women worked, the economy would grow.*
 A: *Se più donne lavorassero,* (1) *l'economia* (1) *crescerebbe.* (1) Also accept *Se lavorassero più donne*. Reject *Se più donne lavorano* and *lavorerebbero* in the *se* clause: a hypothesis uses the imperfect subjunctive and the conditional.
 
-Q: [3 marks] (#ita.t2.music) **I4.** *The festival, which millions of people watch, began in 1951.*
-A: *Il festival,* (1) *che milioni di persone seguono / che è seguito da milioni di persone,* (1) *è cominciato / iniziato nel 1951.* (1) Reject *ha cominciato* (a festival does not begin something), *che milioni di persone è seguito* (the verb must agree with the subject), *in 1951*.
+Q: [3 marks] (#ita.t2.music) **I4.** *The Sanremo festival, which millions of people watch, began in 1951.*
+A: *Il Festival di Sanremo,* (1) *che milioni di persone seguono / che è seguito da milioni di persone,* (1) *è cominciato / iniziato nel 1951.* (1) Reject *ha cominciato* (a festival does not begin something), *che milioni di persone è seguito* (the verb must agree with the subject), *in 1951*.
 :::
 
 ## Speaking: one question on every sub-theme (Paper 3, Task 1)
@@ -157,7 +157,7 @@ Q: (#ita.t2.music) **S4 · Music.** *La musica italiana è ancora importante nel
 A: Facts: the Måneskin won Eurovision on 22 May 2021 with *Zitti e buoni*, Italy's first win since 1990, thirty-one years earlier; Italy hosted the contest in Turin in 2022. Model: *Sì, anche se non sempre se ne parla. Nel 2021 i Måneskin hanno vinto l'Eurovision, e per l'Italia era la prima vittoria dal 1990, cioè dopo trentuno anni; l'anno dopo il concorso si è svolto a Torino.* Rewarded: dates, *cioè* to explain, *anche se* + indicative.
 
 Q: (#ita.t2.media) **S5 · Media.** *Ci si può fidare delle notizie sui social?*
-A: Facts: in 2026 Italy ranks 56th of 180 in the RSF press-freedom index, down from 49th in 2025, seven places; trust in news in Italy is 32% (Reuters Institute, 2026). Model: *Non sempre: nel 2026 l'Italia è al cinquantaseiesimo posto su 180 nella classifica di Reporter senza frontiere, sette posti più in basso dell'anno precedente. Per questo è importante che i giovani imparino a verificare le fonti prima di condividere una notizia.* Rewarded: a precise figure, *è importante che* + subjunctive, a solution.
+A: Facts: trust in news in Italy is 32% in 2026, four points down from 36% in 2025 (Reuters Institute, Digital News Report 2026). Optional second fact: in 2026 Italy ranks 56th of 180 in the RSF press-freedom index, down from 49th in 2025, seven places. Model: *Non sempre: secondo il Reuters Institute, nel 2026 appena il 32% degli italiani dichiara di fidarsi delle notizie, quattro punti in meno dell'anno prima. Per questo è importante che i giovani imparino a verificare le fonti prima di condividere una notizia.* Rewarded: a precise figure, *è importante che* + subjunctive, a solution.
 
 Q: (#ita.t2.festivals) **S6 · Cultural heritage.** *Il turismo di massa danneggia le tradizioni e le feste?*
 A: Facts: in 2026 Venice charged day visitors for 60 days between 3 April and 26 July: €5, or €10 if bought late; children under 14 and overnight guests were exempt; more than €5 million were collected from more than 650,000 visitors (press reports). Model: *Può danneggiarle, ma dipende da come lo si gestisce. A Venezia, nel 2026, per sessanta giorni i visitatori giornalieri hanno pagato cinque euro, o dieci se compravano il biglietto all'ultimo momento: la città ha incassato più di cinque milioni, ma molti pensano che il problema rimanga.* Rewarded: a concrete example, two sides, the impersonal *lo si gestisce*.

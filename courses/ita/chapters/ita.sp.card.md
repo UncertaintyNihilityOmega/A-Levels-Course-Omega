@@ -154,7 +154,7 @@ The five parts add up to 300 seconds: 30 + 120 + 75 + 45 + 30.
 
 ### The note sheet
 
-Divide the page into boxes so you can find things at a glance. Keywords, numbers and arrows only.
+Divide the page into boxes so you can find things at a glance. Keywords, numbers and arrows only. The example column uses card 7, statement A (card 7 is printed in the section "Twelve practice cards").
 
 | Box | What goes in it | Example (card 7, statement A) |
 |---|---|---|
@@ -218,6 +218,8 @@ You need three kinds of language for Task 1: language for **arguing**, language 
 | *Che cosa pensa di…?* | What do you think of…? |
 | *È d'accordo con me?* | Do you agree with me? |
 | *Capisce il mio punto di vista?* | Do you understand my point of view? |
+
+The examiner will probably say *tu* to you (*Secondo te…*, *Quale affermazione hai scelto?*); you say *Lei* to the examiner, as in Pearson's own examples (*Capisce quello che voglio dire?*).
 
 **Buying a second without losing marks.** *Vediamo…*, *Dunque…*, *È una domanda interessante…*, *Come posso dire…* Two or three natural fillers are fine and sound Italian; a long silence or a stream of *ehm* does not. If you need a question repeated, say *Mi scusi, può ripetere la domanda?* The examiner may repeat a compulsory question but cannot rephrase it, so never ask what it "means"; ask for it again, and listen for the key word.
 
@@ -331,7 +333,7 @@ The examiners' report for Paper 3 (Summer 2025) is the best guide to what the ex
 - **Cards 1–3** (family, education, work) were the easiest because the sub-themes are the students' own world. Students on card 1 showed solid understanding of Italian family culture; on card 2 they explained challenges in the school system; students on card 4 showed excellent knowledge of the genres young Italians listen to, new singers and the Sanremo Festival; on card 5 they discussed the evolution of internet use and social media; on cards 7 and 8 they discussed both the positive and negative sides of immigration, and some drew on their own experience of living in Italy; on card 9 they analysed regional differences and stereotypes; most students on cards 10–12 showed good knowledge of the historical period.
 - The most frequent concern was **narrow questioning**: some candidates were asked mainly personal questions (family background, time spent in Italy, plans after school), which the report calls inappropriate and below the intended academic level; many examiners did not move beyond the first sub-topic of the card. Comparisons with other societies should be strictly limited, and Task 1 should keep to the Italian world.
 - Students should give **succinct answers to the two compulsory questions**, and there should be at least one follow-on question on the card's sub-theme.
-- An example of a good performance in the report (card IN2, statement B, on school stress) used figures, a clear structure, a link from school to leaving home to the brain drain, and the *Cirinnà* law of 2016 in Part 2, which shows what moving through a theme looks like.
+- An example of a good performance in the report (the real card on Education, which the report calls IN2, statement B, on school stress) used figures, a clear structure, a link from school to leaving home to the brain drain, and the *Cirinnà* law of 2016 in Part 2, which shows what moving through a theme looks like.
 
 :::warn If you are asked a personal question
 The report says personal questions are not appropriate, but you may still meet one. Answer in a single sentence, then **return to Italy with a fact**: *Io personalmente ho studiato poco la questione, ma in Italia, secondo l'ISTAT…* This is our advice, not a Pearson rule. You lose nothing by answering politely and everything by spending a minute on yourself.
@@ -403,7 +405,7 @@ In English: A says that having children is now a luxury, which is why so few are
 >
 > *Part 2 (broadening):* 1. Perché in Italia ci sono meno laureati che nella media europea? 2. Quali problemi hanno gli studenti nelle scuole italiane? 3. Perché tanti giovani italiani vanno a lavorare all'estero? 4. Come cambia la famiglia quando i figli studiano più a lungo?
 
-In English: A says Italian universities are too theoretical; B says the *maturità* exam is no longer needed. Prepare from [Theme 1: education and the brain drain](#ita.t1.education); the broadening draws on [the family](#ita.t1.family) and [the world of work](#ita.t1.work).
+In English: A says Italian universities are too theoretical (*gli stage* are work placements); B says the *maturità* exam is no longer needed. Prepare from [Theme 1: education and the brain drain](#ita.t1.education); the broadening draws on [the family](#ita.t1.family) and [the world of work](#ita.t1.work).
 
 > **Carta 3 · Tema 1: I cambiamenti della società italiana · Il mondo del lavoro**
 >
@@ -421,7 +423,7 @@ In English: A says Italian universities are too theoretical; B says the *maturit
 >
 > *Part 2 (broadening):* 1. Perché in Italia lavorano meno donne che negli altri Paesi europei? 2. Come ha cambiato il lavoro da casa la vita dei lavoratori? 3. Com'è la situazione della disoccupazione giovanile? 4. Come influisce il lavoro precario sulle scelte familiari dei giovani?
 
-In English: A says a legal minimum wage is the only way to protect poor workers; B says family firms are the heart of the economy but hold young people back. Prepare from [Theme 1: the world of work](#ita.t1.work). This is the card used in the third model discussion below.
+In English: A says a legal minimum wage is the only way to protect poor workers (*i salari* are wages, *i sindacati* are trade unions); B says family firms are the heart of the economy but hold young people back. Prepare from [Theme 1: the world of work](#ita.t1.work). This is the card used in the third model discussion below.
 
 > **Carta 4 · Tema 2: La cultura politica ed artistica nei Paesi di lingua italiana · La musica**
 >
@@ -511,7 +513,7 @@ In English: A says immigrants do the jobs Italians no longer want; B says sport 
 >
 > *Part 2 (broadening):* 1. Gli immigrati possono compensare la partenza dei giovani italiani? 2. Perché i giovani del Sud lasciano la loro regione? 3. Quale contributo danno gli immigrati all'economia? 4. Come viene percepita l'immigrazione nelle diverse parti d'Italia?
 
-In English: A says learning Italian is the first step to integration; B says young Italians who emigrate are a loss to the country, not an opportunity. Prepare from [Theme 3: the challenges of migration](#ita.t3.migration); the broadening draws on [immigration](#ita.t3.immigration) and [the North/South divide](#ita.t3.northsouth). This is the card used in the second model discussion below.
+In English: A says learning Italian is the first step to integration; B says young Italians who emigrate are a loss to the country, not an opportunity. The first broadening question asks whether immigrants can make up for (*compensare*) the departure of young Italians. Prepare from [Theme 3: the challenges of migration](#ita.t3.migration); the broadening draws on [immigration](#ita.t3.immigration) and [the North/South divide](#ita.t3.northsouth). This is the card used in the second model discussion below.
 
 > **Carta 9 · Tema 3: L'Italia: una società in evoluzione · Il divario Nord/Sud**
 >
@@ -655,14 +657,14 @@ Here are three full Task 1 discussions, with the examiner's turns, marked on all
 
 **Esaminatore:** Quali sono le difficoltà dell'integrazione?
 
-**Candidata:** Una difficoltà è la cittadinanza. Nel giugno 2025 c'è stato un referendum per ridurre da dieci a cinque anni il tempo necessario per chiederla, ma l'affluenza è stata solo del 29,9%, quindi il quesito non è stato valido. Tra chi ha votato, il 65,3% ha votato sì. Credo che molti giovani nati in Italia da genitori stranieri si sentano italiani ma non lo siano per la legge.
+**Candidata:** Una difficoltà è la cittadinanza. Nel giugno 2025 c'è stato un referendum per ridurre da dieci a cinque anni il tempo necessario per chiederla, ma l'affluenza (turnout) è stata solo del 29,9%, quindi il quesito (the question on the ballot) non è stato valido. Tra chi ha votato, il 65,3% ha votato sì. Credo che molti giovani nati in Italia da genitori stranieri si sentano italiani ma non lo siano per la legge.
 
 :::eg Marking discussion 2
 **AO4, 8 of 12 (band 7–9).** The ideas are relevant and supported by **pertinent facts** with sources and years (ISTAT 2024 and 2025, the figures on the South, the foreign residents, the 2025 referendum). Arguments are frequently developed (economic then demographic consequence, the "two departures" of southern graduates, the two different phenomena). It falls short of the top band because several points stop at the fact: the demographic consequence is asserted, not tested, and the answer on the referendum states the result without saying what it shows. Conclusions are drawn only sometimes.
 
 **AO3, 8 of 12 (band 7–9).** Accurate throughout, with subjunctives (*sia, si sentano, non lo siano*), an impersonal construction (*bisogna dire*), a hypothesis (*senza gli stranieri la popolazione sarebbe calata*) and a contrast (*mentre*). The complex language is **repeated** rather than varied: most subjunctives are after *penso/credo che*, with no passive proper and few relative pronouns beyond *che*; the top band wants different types.
 
-**AO1, 4 of 6 (band 3–4).** Spontaneous for long stretches, takes the lead (*Però bisogna dire…*, the correction with the 2025 figure), and asks for the examiner's view. But the questions come at the end of **almost every answer** (*Lei è d'accordo? / Che cosa ne pensa lei? / Lei che cosa ne pensa?*) in similar words: that is the contrived, wrong-moment end of the grid.
+**AO1, 4 of 6 (band 3–4).** Spontaneous for long stretches, takes the lead (*Però bisogna dire…*, the correction with the 2025 figure), and asks for the examiner's view. But the questions come after three of her five answers (the first, second and fourth: *Lei è d'accordo? / Che cosa ne pensa lei? / Lei che cosa ne pensa?*), in similar words: that is the contrived, wrong-moment end of the grid.
 
 **Total: 20 of 30.**
 
@@ -677,11 +679,11 @@ Here are three full Task 1 discussions, with the examiner's turns, marked on all
 
 **Esaminatore:** Secondo te, quali sono i punti di forza delle imprese familiari?
 
-**Candidata:** Direi che il primo punto di forza è la fiducia. Secondo l'ISTAT, nel 2022 l'80,9% delle imprese italiane con almeno tre addetti era a controllo familiare, cioè 826.953 su più di un milione: non sono un'eccezione, sono la regola. Questa struttura permette decisioni rapide e una visione a lungo termine, perché chi dirige pensa all'azienda che lascerà ai figli, non al bilancio del prossimo trimestre. Tuttavia, questa forza ha un rovescio, perché la fiducia può diventare chiusura. Capisce quello che voglio dire?
+**Candidata:** Direi che il primo punto di forza è la fiducia. Secondo l'ISTAT, nel 2022 l'80,9% delle imprese italiane con almeno tre addetti (employees) era a controllo familiare, cioè 826.953 su più di un milione: non sono un'eccezione, sono la regola. Questa struttura permette decisioni rapide e una visione a lungo termine, perché chi dirige pensa all'azienda che lascerà ai figli, non al bilancio del prossimo trimestre (next quarter's accounts). Tuttavia, questa forza ha un rovescio (a downside), perché la fiducia può diventare chiusura. Capisce quello che voglio dire?
 
 **Esaminatore:** Sì, capisco. Perché il passaggio da una generazione all'altra è difficile?
 
-**Candidata:** Perché non è solo una questione di eredità, ma di potere. Un fondatore che ha costruito l'impresa spesso fatica a lasciare il comando e, se i figli non sono preparati o non vogliono continuare, l'azienda rischia di perdere la sua guida. L'Osservatorio AUB ha calcolato che, tra il 2025 e il 2034, il 33,5% delle imprese familiari con un fatturato superiore a 20 milioni di euro potrebbe dover cambiare guida, e il 48,8% se il capo si ritirasse a 70 anni invece che a 75. Se il passaggio fosse pianificato per tempo, il rischio sarebbe minore; ma credo che molti imprenditori rimandino la decisione.
+**Candidata:** Perché non è solo una questione di eredità, ma di potere. Un fondatore che ha costruito l'impresa spesso fatica a lasciare il comando e, se i figli non sono preparati o non vogliono continuare, l'azienda rischia di perdere la sua guida. L'Osservatorio AUB ha calcolato che, tra il 2025 e il 2034, il 33,5% delle imprese familiari con un fatturato (turnover) superiore a 20 milioni di euro potrebbe dover cambiare guida, e il 48,8% se il capo si ritirasse a 70 anni invece che a 75. Se il passaggio fosse pianificato per tempo, il rischio sarebbe minore; ma credo che molti imprenditori rimandino la decisione.
 
 **Esaminatore:** Dunque l'impresa familiare è un vantaggio o un ostacolo per un giovane?
 
@@ -720,7 +722,7 @@ Record yourself answering one card (for example, one of the four compulsory ques
 :::eg Spot the error
 A candidate on card 12 (statement B) answers question 1, *Perché il voto delle donne nel 1946 fu un passo storico?*, with one clear slip in a strong answer:
 
-*Il 2 giugno 1946 le donne italiane hanno votato per la prima volta in un referendum nazionale: l'affluenza fu dell'89,08%. Credo che questo cambiamento è stato storico perché le donne, che prima erano escluse dalla politica nazionale, sono diventate cittadine a pieno titolo.*
+*Il 2 giugno 1946 le donne italiane hanno votato per la prima volta in un referendum nazionale: l'affluenza (turnout) fu dell'89,08%. Credo che questo cambiamento è stato storico perché le donne, che prima erano escluse dalla politica nazionale, sono diventate cittadine a pieno titolo.*
 
 **The slip:** *Credo che questo cambiamento è stato storico.* After *credo che*, which expresses an opinion, the verb must be in the **subjunctive**: *Credo che questo cambiamento sia stato storico* (past subjunctive: *sia stato*).
 

@@ -31,7 +31,7 @@ The June 2025 paper printed these instructions: "You do not need any other mater
 
 In June 2025 the paper had 15 questions. Question 1 was the translation. **Questions 2 to 9** were Section B: one pair of questions for each of the eight literary texts. **Questions 10 to 15** were Section C: one pair for each of the six films. Every work has two questions, (a) and (b), and you answer **one** of them. The numbering follows the order of the specification's list, so the same work may carry a different number in another year. Each pair is printed as **EITHER (a) … OR (b)**. You do not choose where to write: the answer booklet has a page for your **first** essay, which must be a Section B question (a literary text), and a page for your **second**, from Section B or Section C. At the top of each, you **mark a cross in the box** of the question you are answering (*Question 2(a)*, *Question 2(b)* and so on); if you change your mind, you put a line through the box and cross the new one. Do it every time, because the report says some candidates did not indicate their question correctly.
 
-The table gives the topic of each June 2025 question in English (our summary of the paper's Italian). Look at the pattern: for every work there is one question on a **theme, character or relationship**, and one on a **technique or structure** (tension, stage directions, narrative style, the setting, the title, the letter-diary). You need both kinds for both of your works.
+The table gives the topic of each June 2025 question in English (our summary of the paper's Italian). Look at the pattern: across the 28 questions the paper asked about relationships, themes, setting, titles, technique, genre and statements, the seven families of [Writing a critical essay in Italian](#ita.s.essay). Any family can be (a) or (b), so prepare each of your works for all seven.
 
 | Q | Work | (a) | (b) |
 |---|---|---|---|
@@ -160,7 +160,7 @@ Three themes run through it. **Attention to detail**: apostrophes, accents on th
 - An essay on a literary text that is really about its **film version** earns no credit.
 :::
 
-Choose your two works early (see [How to study a literary work or a film](#ita.w.study)) and choose them for two reasons: you can write about them from memory, and you can answer both a *theme* question and a *technique* question on each. The report's popularity notes show where most candidates went: *Io non ho paura* was again the most popular of the literary works and *La vita è bella* the most popular film; *Volevo i pantaloni*, *Il giorno della civetta* and *I cento passi* were also popular; *Lessico famigliare* had a large increase; very few chose *Sei personaggi*. Popularity is not quality: choose the work you know best.
+Choose your two works early (see [How to study a literary work or a film](#ita.w.study)) and choose them for two reasons: you can write about them from memory, and you can answer a question of any of the seven families on each. The report's popularity notes show where most candidates went: *Io non ho paura* was again the most popular of the literary works and *La vita è bella* the most popular film; *Volevo i pantaloni*, *Il giorno della civetta* and *I cento passi* were also popular; *Lessico famigliare* had a large increase; very few chose *Sei personaggi*. Popularity is not quality: choose the work you know best.
 
 ### The three grids in plain English
 

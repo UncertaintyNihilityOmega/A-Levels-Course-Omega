@@ -54,7 +54,7 @@ A figure of speech that names one thing as if it were another (*le ali del vento
 - **Setting**: the invented village of **Giancaldo**, in Sicily; the cinema scenes were shot mostly at Palazzo Adriano. **Cast**: Philippe Noiret (Alfredo), Salvatore Cascio (Totò as a child), Marco Leonardi (Totò as a teenager), Jacques Perrin (Salvatore as an adult).
 :::
 
-The film begins in Rome in the 1980s. **Salvatore Di Vita**, a successful film director who has not been back to his Sicilian village for about thirty years, learns that **Alfredo**, the projectionist of his childhood, has died. The news sends him back, in memory, to the years after the war, when the child nicknamed **Totò** spent his days in the village cinema, the Cinema Paradiso, and learned to run the projector. In the memory, the priest who looks after the cinema has the kisses cut out of the films; Totò and Alfredo become friends; a fire destroys the cinema, and Alfredo loses his sight; a villager who has won money in the football pools pays for a new cinema, the Nuovo Cinema Paradiso; Totò, now a teenager, falls in love with **Elena**, whose family opposes the match, and she disappears from his life. Alfredo urges Totò to leave the village and not to look back. The adult Salvatore returns for the funeral, finds the cinema about to be demolished, learns something about what happened with Elena, and receives from Alfredo's widow a gift: a reel that holds all the kisses that the priest had cut.
+The film begins in Rome in the 1980s. **Salvatore Di Vita**, a successful film director who has not been back to his Sicilian village for about thirty years, learns that **Alfredo**, the projectionist of his childhood, has died. The news sends him back, in memory, to the years after the war, when the child nicknamed **Totò** spent his days in the village cinema, the Cinema Paradiso, and learned to run the projector. Alfredo cannot read, and both of them have to sit the primary-school leaving exam (*l'esame di licenza elementare*): they make a deal, in which Totò helps Alfredo to pass and Alfredo teaches Totò to work the projector in return. In the memory, the priest who looks after the cinema has the kisses cut out of the films; Totò and Alfredo become friends; a fire destroys the cinema, and Alfredo loses his sight; a villager who has won money in the football pools pays for a new cinema, the Nuovo Cinema Paradiso; Totò, now a teenager, falls in love with **Elena**, whose family opposes the match, and she disappears from his life. Alfredo urges Totò to leave the village and not to look back. The adult Salvatore returns for the funeral, finds the cinema about to be demolished, learns something about what happened with Elena, and receives from Alfredo's widow a gift: a reel that holds all the kisses that the priest had cut.
 
 ### Characters and themes
 
@@ -90,12 +90,12 @@ The film is built as a **long flashback** (*il flashback*) framed by the present
 2. *«La partenza di Salvatore dal villaggio è una scelta giusta.» Valuta fino a che punto questa affermazione è giustificata.*
 
 :::eg Model introduction and plan: Nuovo cinema paradiso · *Analizza il ruolo di Alfredo nella vita di Salvatore.*
-> **Introduzione.** Nel film di Tornatore Alfredo è molto più di un proiezionista: è il maestro, il padre scelto e la coscienza di Salvatore. Analizzerò come il suo ruolo cambi nel corso del film, dal rifiuto iniziale al consiglio di partire, e come la sua morte riporti Salvatore al passato.
+> **Introduzione.** Nel film di Tornatore Alfredo è molto più di un proiezionista: è il maestro, il padre scelto e la coscienza (conscience) di Salvatore. Analizzerò come il suo ruolo cambi nel corso del film, dal rifiuto iniziale al consiglio di partire, e come la sua morte riporti Salvatore al passato.
 
 **Plan (three paragraphs, each with a claim, a scene and a term).**
-1. *Il maestro*: Alfredo prima respinge il bambino e poi, in cambio di un aiuto per l'esame, gli insegna a usare il proiettore; la cabina di proiezione è il luogo in cui nasce la vocazione di Salvatore.
-2. *Il padre scelto*: nell'incendio Totò salva Alfredo, che perde la vista; da quel momento il legame è familiare (the 2025 report speaks of a father-and-son relationship); the key term is *il rapporto padre-figlio*.
-3. *Il consiglio e il dono*: Alfredo lo spinge a partire e a non voltarsi indietro, e lascia una bobina con i baci tagliati: l'ultima scena, *il montaggio finale*, è un atto d'amore che Salvatore capisce soltanto dopo la morte.
+1. *Il maestro* (the teacher): Alfredo prima respinge (pushes away) il bambino e poi, in cambio di un aiuto per l'esame, gli insegna a usare il proiettore; la cabina di proiezione è il luogo in cui nasce la vocazione di Salvatore.
+2. *Il padre scelto* (the chosen father): nell'incendio Totò salva Alfredo, che perde la vista; da quel momento il legame è familiare (the 2025 report speaks of a father-and-son relationship); the key term is *il rapporto padre-figlio*.
+3. *Il consiglio e il dono* (the advice and the gift): Alfredo lo spinge (pushes him) a partire e a non voltarsi indietro, e lascia una bobina (reel) con i baci tagliati: il dono (gift) è l'ultima scena, *il montaggio finale*, un atto d'amore che Salvatore capisce soltanto dopo la morte.
 
 **Why it works.** The introduction answers the question (maestro, padre, coscienza) and promises a development in time; the plan follows the film's chronology, so each paragraph can be anchored to a scene. A top answer would add one sentence of analysis on technique in each paragraph (*il flashback*, *la musica*, *il montaggio*).
 :::
@@ -150,9 +150,9 @@ The setting is the film's first image: a **long shot** (*il campo lungo*) of the
 > **Introduzione.** L'affermazione è giustificata in gran parte. Nel film di Radford la poesia dà a Mario le parole per amare e per guardare il mondo; tuttavia la storia parla anche di amicizia, di politica e di perdita. Sosterrò che la poesia è il mezzo con cui il film racconta questi temi, non l'unico tema.
 
 **Plan (points for, points against, verdict).**
-1. *A favore*: Mario scopre le metafore e le usa per conquistare Beatrice; la poesia lo rende capace di esprimersi e di vedere la bellezza della sua isola; le registrazioni dei suoni dell'isola sono una forma di poesia.
-2. *Contro*: il rapporto con Neruda è anche un'amicizia, con i suoi limiti (il poeta parte e sembra dimenticare); la politica (l'esilio, il comizio in cui Mario muore) è decisiva e il finale è una perdita, non un trionfo della poesia.
-3. *Verdetto*: in gran parte giustificata, ma poesia, amicizia e politica non sono separabili: la poesia è il linguaggio dell'amicizia e della dignità.
+1. *A favore* (for): Mario scopre le metafore e le usa per conquistare (win over) Beatrice; la poesia lo rende capace di esprimersi e di vedere la bellezza della sua isola; le registrazioni dei suoni dell'isola sono una forma di poesia.
+2. *Contro* (against): il rapporto con Neruda è anche un'amicizia, con i suoi limiti (il poeta parte e sembra dimenticare); la politica (l'esilio, il comizio, the political rally, in cui Mario muore) è decisiva e il finale è una perdita, non un trionfo della poesia.
+3. *Verdetto* (verdict): in gran parte (largely) giustificata, ma poesia, amicizia e politica non sono separabili: la poesia è il linguaggio dell'amicizia e della dignità.
 
 **Why it works.** A *Valuta* introduction gives the verdict with a degree in its first sentence, then says what the essay will argue. The plan keeps an equal number of points on each side and ends on a thesis that joins them.
 :::
@@ -169,7 +169,7 @@ The setting is the film's first image: a **long shot** (*il campo lungo*) of the
 - Critics often compare the film to Federico Fellini's *La dolce vita* (1960). Italian Wikipedia reports that Sorrentino names only one direct citation, a scene on Via Veneto, and says that the wider influence is indirect.
 :::
 
-**Jep Gambardella** is a journalist and critic of about sixty-five, who wrote one successful novel as a young man and has spent his life in the parties, terraces and palaces of Rome. The film follows him over a period after his 65th birthday. He meets a series of people: **Ramona**, a young stripper, the daughter of an old friend; a cardinal who cares more about cooking than faith; **Stefania**, whose lies he exposes; **Romano**, who leaves Rome; **Viola**, whose son dies in a car accident; and **Suor Maria**, a centenarian missionary who comes to dinner. The news that his first love, **Elisa**, has died and left a diary that talks of her love for him pushes Jep to remember and to think of writing again. The film ends with the dawn over Rome, after a trip to the island of Giglio.
+**Jep Gambardella** is a journalist and critic of about sixty-five, who wrote one successful novel as a young man and has spent his life in the parties, terraces and palaces of Rome. The film follows him over a period after his 65th birthday. He meets a series of people: **Ramona**, a young stripper, the daughter of an old friend; a cardinal who cares more about cooking than faith; **Stefania**, whose lies he exposes; **Romano**, who leaves Rome; **Viola**, whose troubled son **Andrea** takes his own life; and **Suor Maria**, a centenarian missionary who comes to dinner. The news that his first love, **Elisa**, has died and left a diary that talks of her love for him pushes Jep to remember and to think of writing again. The film ends with the dawn over Rome, after a trip to the island of Giglio.
 
 ### Characters and themes
 
@@ -178,7 +178,7 @@ The setting is the film's first image: a **long shot** (*il campo lungo*) of the
 - **Rome as the real protagonist** (the 2025 question): the timeless city against the empty lives of those who move through it.
 - **Beauty and its search**: the title; where is *la grande bellezza*, in the city, in memory, in art, in faith?
 - **Emptiness and hedonism**: the parties, the talk, the performance.
-- **Death and time**: Elisa, Andrea, Ramona; the question of what is left.
+- **Death and time**: Elisa, Viola's son Andrea, Ramona; the question of what is left.
 - **Religion and authenticity**: the cardinal against Suor Maria.
 - **Women**: the 2025 question; Ramona, Suor Maria, Stefania, Elisa.
 
@@ -209,7 +209,7 @@ The film is built from **a series of parties and encounters** (*la struttura epi
 
 **Plan (three paragraphs).**
 1. *Il cardinale*: una figura mondana, interessata più al cibo che alla fede; è un esempio della società che il film osserva, *l'edonismo*.
-2. *Suor Maria*: la suora centenaria e missionaria, la *santa*; appare poco ma è l'immagine opposta, la semplicità e il sacrificio; un contrasto di *inquadrature* e di tono tra la sua scena e le feste.
+2. *Suor Maria*: la suora centenaria e missionaria, la *santa*; appare poco ma è l'immagine opposta, la semplicità e il sacrificio; un contrasto di *inquadrature* (shots) e di tono tra la sua scena e le feste.
 3. *L'effetto su Jep*: la religione non lo converte, ma lo spinge a guardare la propria vita e prepara il finale, con l'alba su Roma e la musica sacra.
 
 **Why it works.** The introduction states a thesis about the *function* of religion (a mirror), not a description; the plan uses the two figures as a contrast and ends with the effect on the protagonist.
@@ -230,7 +230,7 @@ An old woman, **Olga**, who feels that she has little time left, writes a **lett
 
 ### Characters and themes
 
-**Olga** is the narrator: an old woman who tells the truth about her past and her mistakes. **Marta** is the reader of the diary and the future. **Ilaria** (Galatea Ranzi) is another member of the family; check in your copy how she is related to Olga and Marta before you write about her. **Ernesto** is a man in Olga's life: the film uses him to show the choice between feeling and convention (check what role he plays in your copy).
+**Olga** is the narrator: an old woman who tells the truth about her past and her mistakes. **Marta** is the reader of the diary and the future. **Ilaria** (Galatea Ranzi) is Olga's daughter and Marta's mother: her relationship with Olga is troubled, and she dies before Olga, leaving Marta to be brought up by her grandmother. **Ernesto** is a doctor whom Olga meets during a stay at the spa town of Porretta Terme and with whom she has an affair outside her marriage to **Augusto** (Massimo Ghini), a researcher who studies insects: the film uses him to show the choice between feeling and convention, and the affair has tragic consequences.
 
 - **To follow your heart or to conform** (the 2025 question on the title): Olga made mistakes because she did not follow her heart and obeyed expectations, and others suffered.
 - **Memory and writing**: the letter-diary as a way of passing on experience, atoning and freeing oneself.
@@ -239,7 +239,7 @@ An old woman, **Olga**, who feels that she has little time left, writes a **lett
 
 ### Technique
 
-The central device is the **letter-diary** (*la lettera-diario*), read as a **voice-over** (*la voce fuori campo*) by the older Olga; the images of her youth are **flashbacks** (*i flashback*). The film therefore has two time levels: the old Olga who writes, and the young Olga who lived. The performances of two actresses at different ages show Olga across time. The **setting** of Trieste, a border city, gives the film its atmosphere of the past (check what the film shows of the city). For essays, say that the film is both a memory and an address to Marta: *il film è una forma di testamento*.
+The central device is the **letter-diary** (*la lettera-diario*), read as a **voice-over** (*la voce fuori campo*) by the older Olga; the images of her youth are **flashbacks** (*i flashback*). The film therefore has two time levels: the old Olga who writes, and the young Olga who lived. The performances of two actresses at different ages show Olga across time. The **setting** is Trieste, a border city: Olga spends her last days in a villa on the edge of the city, and it is there that Marta comes back to read the letter. For essays, say that the film is both a memory and an address to Marta: *il film è una forma di testamento*.
 
 :::key Vocabulary for Va' dove ti porta il cuore
 | Italian | English |
@@ -262,14 +262,16 @@ The central device is the **letter-diary** (*la lettera-diario*), read as a **vo
 > **Introduzione.** L'affermazione è giustificata solo in parte. Nel film di Comencini Olga soffre per scelte in cui non ha seguito il proprio cuore, ma queste scelte sono condizionate dalla famiglia e dalla società. Sosterrò che la sua responsabilità è reale, ma che il film la mostra come il prodotto di un mondo di convenzioni.
 
 **Plan (points for, points against, verdict).**
-1. *A favore*: Olga sceglie di conformarsi alle aspettative invece di seguire il cuore, e le conseguenze ricadono su di lei e su altri; la lettera-diario è un'ammissione di colpa e un atto di espiazione.
-2. *Contro*: le aspettative della famiglia e della società limitano le sue possibilità; la giovane Olga è un personaggio di un'epoca; il film chiede comprensione, non condanna.
-3. *Verdetto*: solo in parte giustificata: Olga è responsabile, ma il film mostra anche i limiti che la circondano; la lettera a Marta serve a spezzare la catena.
+1. *A favore* (for): Olga sceglie di conformarsi alle aspettative invece di seguire il cuore, e le conseguenze ricadono (fall back) su di lei e su altri; la lettera-diario è un'ammissione di colpa (admission of guilt) e un atto di espiazione.
+2. *Contro* (against): le aspettative della famiglia e della società limitano le sue possibilità; la giovane Olga è un personaggio di un'epoca; il film chiede comprensione, non condanna.
+3. *Verdetto* (verdict): solo in parte (only partly) giustificata: Olga è responsabile, ma il film mostra anche i limiti che la circondano; la lettera a Marta serve a spezzare la catena (break the chain).
 
 **Why it works.** The verdict has a degree and a reason; the plan makes the *contro* paragraph a real counter-argument, not a token one.
 :::
 
 ## One method for all four films
+
+Every question belongs to a family. The models above give two skeletons, to be adapted and not learned as scripts. They cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): the three-paragraph plan of the *Analizza* and *Esamina* models (a claim, a scene and a term in each paragraph) serves relationship or character, theme, setting and context, title or symbol, technique, and genre or purpose; the plan of points for, points against and a verdict, in the *Valuta* models, serves the statement.
 
 Whichever film you choose, the same four steps build the essay.
 
@@ -396,7 +398,7 @@ A: A model: *In Nuovo cinema paradiso e in Va' dove ti porta il cuore il passato
 - [ ] I can say what the June 2025 report said about each film.
 - [ ] I can analyse at least two themes of the film I have chosen, with a scene from the beginning, the middle and the end.
 - [ ] I can name five film techniques for my film (structure, voice-over or flashback, music, setting, a recurring object).
-- [ ] I can write a thesis and a plan for a question of each family (a theme, a character, a statement, technique, setting).
+- [ ] I can write a thesis and a plan for a question of each of the seven families (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement).
 - [ ] I can write a model introduction in Italian with a thesis and a verdict with a degree for a *Valuta* question.
 - [ ] I can avoid the narrative fault by turning every scene into an argument.
 :::

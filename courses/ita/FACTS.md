@@ -166,6 +166,10 @@ and evaluate; translate an unseen passage from English into Italian.
 - Conducted by a teacher-examiner in a five-week window in April/May; recorded and marked by Pearson. Speaking
   time 16–18 minutes; nothing after the maximum time earns marks. Timing starts with the student's first utterance
   in Task 1. No dictionary or other resource at any time.
+- **Sample instructions (SAMs, Paper 3):** candidates "must not have access to a dictionary, or any other resource,
+  including a mobile phone, during the preparation and examination time"; they must not write on the stimulus; they
+  may refer to their notes during the assessment and "must return their notes and the stimulus at the end of the
+  assessment" (the centre keeps the notes until the end of October).
 - **Card choice:** 12 stimulus cards, one per sub-theme. The invigilator offers two sub-themes (in English, from two
   different themes) by Pearson's sequencing grid; the student picks one and gets that card.
 - **Preparation:** 5 minutes, supervised, just before the test. Notes up to one side of A4, used for reference only

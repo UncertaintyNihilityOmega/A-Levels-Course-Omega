@@ -88,4 +88,12 @@ ok("no guillemets quotation of dialogue except question statements", set(re.find
 for s in [":::why", ":::def" if False else ":::key", ":::recap", "Links checked 8 December 2026.", "Next: [Speaking: the theme discussion (Task 1)](#ita.sp.card)"]:
     has("block", s)
 ok("checklist has 8 items", len(re.findall(r"^- \[ \] I can", T, flags=re.M)) == 8)
+
+# --- reader fixes: facts checked on it.wikipedia and Sorrisi TV; no hedges; the seven families ---
+has("Andrea", "**Andrea** takes his own life")
+has("exam", "primary-school leaving exam (*l'esame di licenza elementare*)")
+has("Ilaria", "**Ilaria** (Galatea Ranzi) is Olga's daughter and Marta's mother")
+has("Ernesto", "Porretta Terme")
+has("seven families", "the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay)")
+ok("no hedge about a copy", "your copy" not in T and "(check " not in T)
 print(f"ok ({n} checks)")

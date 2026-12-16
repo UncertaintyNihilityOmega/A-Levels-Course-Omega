@@ -16,8 +16,8 @@ Q: Report in Italian what the author says: *«La lingua cambia con chi la parla.
 A: *L'autore sostiene che la lingua cambia con chi la parla.* The reporting verb is in the present, so the tense does not move. After a past reporting verb it would: *L'autore ha sostenuto che la lingua cambiava…*
 Q: Join with a relative pronoun: *L'articolo è di una giornalista. Il nome della giornalista è Ygnazia.* (from [Relative pronouns and complex sentences](#ita.g.relatives))
 A: *L'articolo è di una giornalista il cui nome è Ygnazia.* *Il cui* means "whose" and agrees with the thing possessed (*nome*), not with the owner.
-Q: Which grid marks a presentation that summarises only one source, and what is the most it can score? (from [Speaking: the theme discussion (Task 1)](#ita.sp.card))
-A: The AO2 grid (responding to written language in speech). With one source only the answer can score a maximum of 3 marks out of 12.
+Q: Which three grids mark the Task 1 discussion, and how many marks is each worth? (from [Speaking: the theme discussion (Task 1)](#ita.sp.card))
+A: AO4 culture /12, AO3 language /12 and AO1 interaction /6.
 :::
 
 ## What the specification asks
@@ -28,19 +28,19 @@ Task 2 follows Task 1 in the same session. It takes 10 to 11 minutes, is worth 4
 |---|---|---|
 | Time | at most 2 minutes | the rest: about 8–9 minutes |
 | What you do | summarise **at least two named written sources in Italian**: the authors' main points, then your own response | discuss your research as a whole: facts, examples, analysis, conclusions |
-| Examiner | listens; should not interrupt before 2 minutes | asks follow-ups on the presentation, then draws on your RP3 findings |
+| Examiner | listens; should not interrupt before 2 minutes | asks follow-ups on the presentation, then draws on your Form RP3 (the sheet of findings and sources, explained below) |
 | Grid | AO2: responding to written language in speech /12 | AO4 culture /12 · AO3 language /12 · AO1 interaction /6 |
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 236" role="img" aria-label="Plan of the two-minute presentation: part 1, the topic and the names of the two sources, about 73 words in the first 36 seconds; part 2, source 1 with a summary and a reaction, 72 words to about 1:12; part 3, source 2 with a summary and a reaction, 66 words to about 1:45; part 4, your own conclusion, 28 words to the 2:00 limit. Total 239 words.">
+<figure class="fig small"><svg viewBox="0 0 340 236" role="img" aria-label="Plan of the two-minute presentation: part 1, the topic and the names of the two sources, about 73 words in the first 36 seconds; part 2, source 1 with a summary and a reaction, 72 words to about 1:12; part 3, source 2 with a summary and a reaction, 64 words to about 1:45; part 4, your own conclusion, 28 words to the 2:00 limit. Total 237 words.">
 <text class="tl" x="22" y="22">1 Topic and the two sources · 73 words</text>
 <rect class="f1 s-acc" x="22.0" y="28" width="91.2" height="18"/>
 <text class="tl" x="22" y="68">2 Source 1: summary, reaction · 72 words</text>
 <rect class="f2 s-acc sw2" x="113.2" y="74" width="90.0" height="18"/>
-<text class="tl" x="22" y="114">3 Source 2: summary, reaction · 66 words</text>
-<rect class="f1 s-acc" x="203.2" y="120" width="82.5" height="18"/>
+<text class="tl" x="22" y="114">3 Source 2: summary, reaction · 64 words</text>
+<rect class="f1 s-acc" x="203.2" y="120" width="80.0" height="18"/>
 <text class="tl" x="22" y="160">4 Your own conclusion · 28 words</text>
-<rect class="f2 s-acc sw2" x="285.8" y="166" width="35.0" height="18"/>
+<rect class="f2 s-acc sw2" x="283.2" y="166" width="35.0" height="18"/>
 <line class="ax" x1="22" y1="200" x2="322.0" y2="200"/>
 <line class="ax" x1="22.0" y1="200" x2="22.0" y2="204"/>
 <text class="ts tc" x="22.0" y="216">0:00</text>
@@ -52,7 +52,7 @@ Task 2 follows Task 1 in the same session. It takes 10 to 11 minutes, is worth 4
 <text class="ts tc" x="247.0" y="216">1:30</text>
 <line class="ax" x1="322.0" y1="200" x2="322.0" y2="204"/>
 <text class="ts tc" x="322.0" y="216">2:00</text>
-</svg><figcaption>A plan for the two-minute presentation: four parts, about 240 words. Pearson's own example in the 2025 examiners' report runs to about 237 words and is labelled as two minutes. The split is our suggestion, not Pearson's.</figcaption></figure>
+</svg><figcaption>A plan for the two-minute presentation: four parts, 237 words, counted as space-separated words (*l'unione* and *5.000* count as one). Pearson's own example in the 2025 examiners' report runs to about 237 words and is labelled as two minutes. The split is our suggestion, not Pearson's.</figcaption></figure>
 :::
 
 :::exam Where this topic is examined
@@ -137,7 +137,7 @@ These ladders show the method on four topics. They are **illustrations, not sugg
 | *L'immigrazione* | foreign children in Italian schools | *La scuola italiana aiuta davvero i figli degli immigrati a sentirsi italiani?* |
 | *La moda* | the "made in Italy" label | *Il «made in Italy» nella moda è ancora una garanzia di qualità e di lavoro giusto?* |
 
-Pearson's own sample questions show the two shapes: a **statement** (*Il giornalismo italiano su internet non è autorevole.*) and a **question** (*L'Italia può chiudere i porti alle navi delle ong?*). Note what the good questions share: each has a *yes, but* answer, and each needs evidence from Italian sources, so each gives you something to say in the discussion.
+Pearson's own sample questions show the two shapes: a **statement** (*Il giornalismo italiano su internet non è autorevole.*) and a **question** (*L'Italia può chiudere i porti alle navi delle ong?*, where *ong* = NGOs). Note what the good questions share: each has a *yes, but* answer, and each needs evidence from Italian sources, so each gives you something to say in the discussion.
 :::
 
 :::warn Do not choose a title from a list, even this one
@@ -148,7 +148,7 @@ The specification says teachers must not give students a choice of questions or 
 
 You need at least two written sources in Italian that say something different, or at least something you can respond to. Do not choose two articles that say the same thing: you will have nothing to compare and nothing to react to.
 
-**Where to look.** Newspapers and magazines (*Corriere della Sera*, *la Repubblica*, *Il Post*, *Internazionale*, *Focus*), the sites of institutions that publish reports (ISTAT, *Accademia della Crusca*, *Treccani*, *Normattiva* for laws), university and museum pages, and books or essays on your subject. Use the links at the end of this chapter as starting points.
+**Where to look.** Newspapers and magazines (*Corriere della Sera*, *la Repubblica*, *Il Post*, *Internazionale*, *Focus*), the sites of institutions that publish reports (ISTAT, the *Accademia della Crusca* (the academy that watches over the Italian language), *Treccani* (the encyclopedia), *Normattiva* (the official database of laws)), university and museum pages, and books or essays on your subject. Use the links at the end of this chapter as starting points.
 
 :::key Six questions to ask of a source
 1. **Chi?** (who wrote it): name, role, expertise. A linguist writing about language is stronger than an anonymous post.
@@ -251,7 +251,7 @@ The figure above puts this plan against the clock. Reacting after each source, a
 :::eg The same summary at three levels
 Source 1 in the model project is a column by the linguist Tullio De Mauro in *Internazionale*. Here is the summary of source 1 as an examiner might hear it.
 
-**A 4–6 performance.** *Il primo articolo è di De Mauro. Parla degli anglicismi, parole inglesi che sono in italiano. Dice che ci sono molte parole inglesi. Secondo me è un problema perché l'italiano è una bella lingua.*
+**A 1–3 or low 4–6 performance.** *Il primo articolo è di De Mauro. Parla degli anglicismi, parole inglesi che sono in italiano. Dice che ci sono molte parole inglesi. Secondo me è un problema perché l'italiano è una bella lingua.*
 The author is named but not the title or the date, the summary is general (*dice che ci sono molte parole inglesi*) and the response is a general opinion with a reason that has nothing to do with the article: loss of focus on the source. This is the 1–3 or low 4–6 picture.
 
 **A 7–9 performance.** *Il primo articolo, «È irresistibile l'ascesa degli anglismi?», è di Tullio De Mauro. Spiega che oggi entrano molte parole inglesi nell'italiano, più che nel 1980, e che l'Accademia della Crusca ha proposto delle alternative. Penso che sia interessante, perché anch'io uso parole inglesi.*
@@ -264,7 +264,7 @@ The summary gives **three** main points (the 1980 baseline, the old terms, the p
 ### Rules that cost marks
 
 - **Name both sources, and say their titles or enough to identify them.** "In passing" is not enough: the report says that approach led to lower marks.
-- **Keep to two minutes.** The presentation must not exceed two minutes, and the examiner should not interrupt before then, and at two minutes the examiner moves on to follow-up questions. Practise to about 230–240 words.
+- **Keep to two minutes.** The presentation must not exceed two minutes, and the examiner should not interrupt before then, and at two minutes the examiner moves on to follow-up questions. Practise to about 230–240 words (counting each space-separated word as one).
 - **Do not read.** You may look at RP3, but you may not write on it, and whole prepared sentences are a poor basis for the spontaneity grids that mark Part 2. Learn the four-part structure and your three facts per source, not a script. (Your teacher cannot rehearse it with you.)
 - **Always give your own response.** A summary without an opinion loses marks.
 - **Use your sources in Italian.** Quoting a short phrase from the article is fine; reading a paragraph is not a presentation.
@@ -293,7 +293,7 @@ The AO4 grid does not reward the length of your reading but what you do with it:
 
 ## A complete model project
 
-This project is original and chosen to be different from Pearson's published samples. It shows what a full set of Task 2 material looks like. The two sources are real and were read in full; the summaries are accurate paraphrases, not quotations.
+This project is original and chosen to be different from Pearson's published samples. It shows what a full set of Task 2 material looks like. Both sources are real and online; check the details in them yourself before you quote any of them. The summaries are paraphrases, not quotations.
 
 :::eg The research question and RP3
 **Domanda di ricerca (Italian):** *Una legge può proteggere l'italiano dagli anglicismi?*
@@ -311,12 +311,12 @@ This project is original and chosen to be different from Pearson's published sam
 4. Opponents mocked it: the Movimento 5 Stelle called it absurd and pointed to a contradiction, because the government's own ministry has "made in Italy" in its name; +Europa's Benedetto Della Vedova listed "day hospital" and "streaming" (Open).
 5. France and Spain already have similar rules (Open).
 6. De Mauro (2016): the 1980 basic vocabulary of Italian contained only a few anglicisms (*bar, film, sport, tennis, tram, whisky*); many more enter today.
-7. De Mauro: most terms on the list of the Accademia della Crusca's Incipit group were in use for some time (examples: *benchmark*, recorded from 1978; *peer review*, 1980).
+7. De Mauro: most terms on the list of the Accademia della Crusca's Incipit group (the group of Crusca experts that lists new anglicisms and proposes Italian alternatives) were in use for some time (examples: *benchmark*, recorded from 1978; *peer review*, 1980).
 8. De Mauro: a longer but perhaps more productive way than a ban is to improve people's knowledge of foreign languages; he adds that France's 1994 Toubon law had no brilliant results.
 :::
 
-:::eg The two-minute presentation (239 words) with an examiner's comment
-Read this aloud: it takes about two minutes at a clear pace. The comments say what each part does for the AO2 grid.
+:::eg The two-minute presentation (237 words) with an examiner's comment
+Read this aloud: it takes about two minutes at a clear pace (the word counts treat each space-separated word as one). The comments say what each part does for the AO2 grid.
 
 *Vorrei parlare degli anglicismi nella lingua italiana e chiedermi se una legge possa proteggere l'italiano. Mi baso su due articoli. Il primo, intitolato «È irresistibile l'ascesa degli anglismi?», è del linguista Tullio De Mauro ed è uscito su Internazionale il 14 luglio 2016. Il secondo è di Ygnazia Cigna, pubblicato sul sito Open il 31 marzo 2023, e riguarda la proposta di legge di Fabio Rampelli contro le parole straniere nella pubblica amministrazione.*
 **Comment (part 1, 73 words):** topic and question; both sources named with title or description, author, publication and date. This is the opening statement the report asks for.
@@ -325,7 +325,7 @@ Read this aloud: it takes about two minutes at a clear pace. The comments say wh
 **Comment (part 2, 72 words):** the author's main points in order (baseline, old terms, remedy), then a justified reaction.
 
 *Cigna riferisce che la proposta prevede multe da 5.000 a 100.000 euro e vieta sigle e titoli stranieri quando si possono tradurre. Racconta anche le reazioni: per il Movimento 5 Stelle la proposta è assurda, mentre Rampelli risponde che riguarda solo parole non essenziali e traducibili. Io non sono d'accordo con le multe: penso che siano sproporzionate e che sia meglio spiegare che punire.*
-**Comment (part 3, 66 words):** the second source with its main points, both sides of the reaction, and a personal response with a reason (*sproporzionate*, *meglio spiegare che punire*), including a subjunctive after *penso che*.
+**Comment (part 3, 64 words):** the second source with its main points, both sides of the reaction, and a personal response with a reason (*sproporzionate*, *meglio spiegare che punire*), including a subjunctive after *penso che*.
 
 *In conclusione, i due articoli sono complementari: il primo mostra che il problema è anche di cultura, il secondo che la reazione politica rischia di essere solo punitiva.*
 **Comment (part 4, 28 words):** a conclusion that connects the two sources and shows the student's own view.
@@ -342,7 +342,7 @@ The examiner uses findings 4, 5, 7 and 8 from RP3. The candidate speaks Italian;
 
 **Esaminatore:** Forse sì. Hai detto che per De Mauro la via più produttiva è conoscere meglio le lingue straniere. Che cosa intende?
 
-**Candidata:** Se ho capito bene, De Mauro sostiene che il problema non sono le parole straniere in sé, ma il modo in cui le usiamo. Osserva che chi conosce bene una lingua straniera tende a usarla con meno ostentazione: il suo esempio è «summer school», che si diffonde nelle università anche se esiste «scuola estiva». Quindi, se gli italiani conoscessero meglio l'inglese, userebbero le parole inglesi quando servono davvero e non per fare effetto. È una strada più lunga, come dice lui, ma più duratura, perché cambia le abitudini invece di punirle. Capisce quello che voglio dire?
+**Candidata:** Se ho capito bene, De Mauro sostiene che il problema non sono le parole straniere in sé, ma il modo in cui le usiamo. Osserva che molte parole segnalate non sono nuove e che «summer school» si diffonde nelle università anche se esiste «scuola estiva»; per lui chi conosce a fondo una lingua straniera non pensa a esibirla fuori luogo, e il rimedio è conoscere meglio le lingue, non vietare. Penso che, se gli italiani conoscessero meglio l'inglese, userebbero le parole inglesi quando servono davvero e non per fare effetto. È una strada più lunga, come dice lui, ma più duratura, perché cambia le abitudini invece di punirle. Capisce quello che voglio dire?
 
 **Esaminatore:** Capisco. L'articolo di Open dice che esistono regole simili in Francia e in Spagna. Funzionerebbero anche in Italia?
 
@@ -396,7 +396,7 @@ A student gives this opening for the presentation, and loses marks on AO2:
 
 **The slip:** the student names **one** written source and refers to the other only as *alcune informazioni che ho trovato su internet*. The AO2 grid needs at least two named written sources, and the report says responses that refer to a single source can receive a maximum of 3 marks. Naming one source and mentioning another "in passing" is the weakness the examiners describe.
 
-**The fix:** *Mi baso su due articoli. Il primo, intitolato «…», è di… e uscito su il Corriere della Sera il…; il secondo, intitolato «…», è di… e uscito su…* Then summarise **both** with their authors' main points and react to each. (The names in this example are invented; use real, exact references of your own.)
+**The fix:** *Mi baso su due articoli. Il primo, intitolato «…», è di… ed è uscito sul Corriere della Sera il…; il secondo, intitolato «…», è di… ed è uscito su…* Then summarise **both** with their authors' main points and react to each. (The names in this example are invented; use real, exact references of your own.)
 :::
 
 :::board
@@ -423,7 +423,7 @@ A: For example *sostiene, sottolinea, ricorda, osserva, suggerisce, riferisce, s
 :::
 
 :::try Exam practice ★ to ★★★
-Q: [6 marks] ★ A student researches *Le sagre di paese salvano davvero le tradizioni?* Source 1: an article by Marta, "Le sagre e la memoria", in a local culture magazine, 2024. Source 2: an article by Luca, "Sagre o marketing?", on a news site, 2025. (All invented for this exercise.) Write the opening of the presentation (about 40 words) that states the topic and names both sources with author, title, publication type and year.
+Q: [6 marks] ★ A student researches *Le sagre di paese salvano davvero le tradizioni?* Source 1: an article by Marta, "Le sagre e la memoria", in a local culture magazine, 2024. Source 2: an article by Luca, "Sagre o marketing?", on a news site, 2025. (All invented for this exercise.) Write the opening of the presentation (about 60 words) that states the topic and names both sources with author, title, publication type and year.
 H: Use *Mi baso su due articoli. Il primo, intitolato «…», è di…* and say where each was published.
 A: (1) states the topic (*Vorrei parlare delle sagre di paese e chiedermi se salvano le tradizioni*); (1) source 1 title; (1) source 1 author; (1) source 2 title; (1) source 2 author; (1) says where and when each was published. For example *Vorrei parlare delle sagre di paese e chiedermi se salvano davvero le tradizioni. Mi baso su due articoli. Il primo, intitolato «Le sagre e la memoria», è di Marta ed è uscito nel 2024 su una rivista di cultura locale; il secondo, «Sagre o marketing?», è di Luca ed è stato pubblicato nel 2025 su un sito di notizie.*
 Q: [6 marks] ★★ Summarise this invented text in three points and give a justified personal response, in about 60 words. *«Le sagre nascono come feste del raccolto, ma oggi molte sono organizzate per attirare i turisti. Il rischio è che il cibo diventi uno spettacolo e che gli abitanti non partecipino più. Per l'autrice, Marta, bisognerebbe che i comuni sostenessero solo le sagre in cui la comunità cucina e partecipa direttamente.»*

@@ -102,7 +102,7 @@ The five recordings add up to 9 minutes 3 seconds, and the section marks add up 
 
 Every candidate has their own device and controls the recording. The paper's rules are generous: "You will be in charge of the recording", so you may **stop, replay and revisit any passage as often as you wish**, and you may write your answers whenever you wish. Fifty minutes is more than five and a half times the 9 minutes 3 seconds of audio (50 × 60 = 3,000 seconds, and 3,000 ÷ 543 is about 5.5), so the problem is never the length of the audio. It is using the replays without a plan.
 
-Dividing the minutes in the suggested plan below by the length of each recording gives 4.1 to 5.7 minutes for each minute of audio (6 minutes for 1 min 19 s is 4.6, 8 for 1 min 28 s is 5.5, 14 for 2 min 31 s is 5.6, 9 for 1 min 34 s is 5.7, 9 for 2 min 11 s is 4.1). So you can hear every passage about four or five times, **including the time you spend writing**. This is our arithmetic, not a Pearson rule. A good use of those hearings follows.
+Dividing the minutes in the suggested plan above by the length of each recording gives 4.1 to 5.7 minutes for each minute of audio (6 minutes for 1 min 19 s is 4.6, 8 for 1 min 28 s is 5.5, 14 for 2 min 31 s is 5.6, 9 for 1 min 34 s is 5.7, 9 for 2 min 11 s is 4.1; the plan gives 18 minutes to Q4(a) and Q4(b) together, 9 each). So you can hear every passage about four or five times, **including the time you spend writing**. This is our arithmetic, not a Pearson rule. A good use of those hearings follows.
 
 :::steps
 1. **Read the questions first** (30 to 60 seconds). Underline the key word of each question and look at the marks: a 2-mark question needs two separate points. Predict the kind of answer: a number, a reason, a person.
@@ -112,7 +112,13 @@ Dividing the minutes in the suggested plan below by the length of each recording
 5. **Read the question again with your answer next to it.** Is it what was asked? Is it in the right person and tense? Are there as many separate points as marks? Leave nothing blank.
 :::
 
-Try the routine on the short dialogue below, which is an original text made for this course. Read the three questions first, play it once without looking at the transcript (it starts hidden), and then replay only the sentence you need.
+Try the routine on the short dialogue below, which is an original text made for this course. These are the three questions (1 mark each); the answers are in the box after the widget, so cover it until you have listened.
+
+- **(a)** *Quando è l'esame orale?*
+- **(b)** *A che ora comincia l'esame?*
+- **(c)** *Che cosa non si può portare in aula?*
+
+Read the three questions first, play the dialogue once without looking at the transcript (it starts hidden), and then replay only the sentence you need.
 
 :::html
 <div class="widget" data-w="ita-listen" data-title="Esame orale: data, ora, luogo" data-hide="1" data-rate="0.9" data-text="A: Allora, quando è l'esame orale? | B: Il dodici giugno, no, scusa, il tredici giugno, alle nove e mezza. | A: Alle nove e mezza, non alle dieci? | B: No, la scuola ha cambiato l'orario: all'inizio era alle dieci, ma poi hanno spostato tutto. | A: E dove devo andare? | B: Non in palestra, come l'anno scorso: nell'aula magna, al primo piano. | A: Porto anche il documento? | B: Sì, ma non il telefono: i telefoni restano in segreteria."></div>
@@ -197,8 +203,8 @@ Lesson: write the best answers to the question, as many as there are marks, and 
 The reading techniques (skimming, signposts, quantity words, reference words, inference) are taught in [Reading comprehension: strategies and question types](#ita.s.reading). The rules above explain why the mark scheme looks the way it does. Three habits follow.
 
 1. **Answer the question word.** *Perché?* needs a reason, *Chi?* a person, *Dove?* a place, *Come?* a manner.
-2. **Give the whole idea and change the person.** In Q8(d) the report says *avevano paura* (they were afraid) lost a mark because the reason was missing, and in Q8(f) a sentence copied in the first person (*posso andare a prenderlo a scuola*) was ambiguous where *può andare a prendere il figlio a scuola* (he can go and pick his son up from school) was needed: change the verb ending and replace *lo* with the noun.
-3. **At A Level, infer.** In Q9(g) most candidates gave facts about Karim, while the reason was that Franz had realised the problem of the immigrants. When a question starts *Secondo te* (in your opinion), the text supplies evidence, not the answer.
+2. **Give the whole idea and change the person.** In Q8(d) of the 2025 personal story the report says *avevano paura* (they were afraid) lost a mark because the reason was missing, and in Q8(f) a sentence copied in the first person (*posso andare a prenderlo a scuola*) was ambiguous where *può andare a prendere il figlio a scuola* (he can go and pick his son up from school) was needed: change the verb ending and replace *lo* with the noun.
+3. **At A Level, infer.** In Q9(g) of the 2025 extract (a novel passage about a man called Karim and his friend Franz) most candidates gave facts about Karim, while the reason was that Franz had realised the problem of the immigrants. When a question starts *Secondo te* (in your opinion), the text supplies evidence, not the answer.
 
 :::checklist Section B: before and after every reading task
 - [ ] I can read the question words first and underline *perché*, *chi*, *come*, *quanto* and the number of marks.
@@ -257,7 +263,7 @@ The June 2025 report on Paper 1 is the best single guide to what students actual
 | Q1 | A few candidates did not know *le minoranze linguistiche* and picked the wrong option | If one option holds an unknown word, test the other three before you decide |
 | Q2 | The spelling of *ansia* and *attraenti* was too uncertain to count | Check that what you wrote is a real word |
 | Q3 | Answers too limited; confusion over where someone learned discipline (*giocando a basket*, by playing basketball); a wrong verb ending in (d) | Give the how or where when asked; check the person of the verb |
-| Q4(a) | Part (iii) discriminated: some candidates answered (iv) instead | Write the sub-question number beside your notes |
+| Q4(a) | Part (iii) was the question that separated strong from weak candidates: some answered (iv) instead | Write the sub-question number beside your notes |
 | Q4(b) | Most scored full marks, often giving more than was asked; a few missed one point each in (i) and (ii) | Cover every bullet, in order, even briefly |
 | Q5 | One item was missed by candidates who thought most workers were against a four-day week; the right answer was that workers do not want longer days for the same pay | Read the whole completion, not its first words |
 | Q6 | A few ticked a wrong statement (for example that most young Southerners have a degree); a right one said that many Southerners left Italy for good in the past | Find the line in the text for each statement before you tick it |

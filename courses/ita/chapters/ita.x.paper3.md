@@ -158,7 +158,7 @@ The report records vague questions in Task 2 (*Esponimi la tua ricerca*). An exa
 **Student:** *Certo. Se posso, vorrei concentrarmi sul risultato che per me è più importante: [il risultato, con la fonte]. Secondo me questo significa che [la tua conclusione], perché [la ragione]. Lei che cosa ne pensa?*
 (Of course. If I may, I should like to concentrate on the result that is most important for me: [the result, with the source]. In my view this means that [your conclusion], because [the reason]. What do you think?)
 
-In three short sentences the student has narrowed the question and given an argument with a reason (AO4), used *se posso* and the polite conditional *vorrei* (AO3) and asked for the examiner's view (AO1). The formula is yours to reuse; the facts must be real.
+In three short sentences the student has narrowed the question and given an argument with a reason (AO4), used *se posso* and the polite conditional *vorrei* (AO3) and asked for the examiner's view (AO1). The formula is yours to reuse; the facts must be real. The examiner may say *tu* to you; you say *Lei* to the examiner.
 :::
 
 ### What to do if you do not understand
@@ -185,7 +185,7 @@ You cannot practise a conversation alone, but you can practise the three things 
 2. **Use the card widget** below for Task 1. It offers an original card in Pearson's format, runs the 5-minute preparation and the 6 to 7-minute discussion with timers, and shows the examiner's compulsory questions. Prepare on one side of A4, then speak your answers aloud and record them.
 3. **Practise the presentation with a timer.** Two minutes is about 230 to 240 words at a natural pace. Say it until the two source names, authors and dates come out without notes.
 4. **Find an examiner.** A teacher, a friend or a tutor can ask the printed questions in order and then follow-ups. Ask them not to rephrase the compulsory questions, as a real examiner cannot, and to stay on the theme.
-5. **Self-mark** a recording with the grids (the widget at the end of the Task 1 chapter and the Task 2 chapter use the real bands). Mark AO1 honestly: count the questions you asked and when.
+5. **Self-mark** a recording with the grids (the widgets in the Task 1 chapter and the Task 2 chapter use the real bands). Mark AO1 honestly: count the questions you asked and when.
 6. **Add real Italian every week**: a podcast, a news clip, a street interview. The examiner's speed is real speed.
 :::
 
@@ -193,7 +193,7 @@ You cannot practise a conversation alone, but you can practise the three things 
 <div class="widget" data-w="ita-card"></div>
 :::
 
-The self-mark widget that the card mentions is not on this page: it is at the end of [Speaking: the theme discussion (Task 1)](#ita.sp.card).
+To mark a recording, use the `ita-grid` widget in "Self-mark your own recording" in [Speaking: the theme discussion (Task 1)](#ita.sp.card) and the one in "Self-mark Task 2" in [Speaking: the independent research project (Task 2)](#ita.sp.irp).
 
 A schedule that works over the last eight weeks (our suggestion):
 

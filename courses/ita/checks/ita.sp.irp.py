@@ -19,7 +19,7 @@ def has(label, s):
     ok(f"{label}: text not found in chapter: {s!r}", s in T)
 
 def words(s):
-    return len(re.findall(r"[\w'’]+", s))
+    return len(s.split())  # one rule everywhere: space-separated words
 
 # --- the exam facts ---
 ok("task 2 = 12 + 12 + 12 + 6 = 42", 12 + 12 + 12 + 6 == 42)
@@ -35,13 +35,13 @@ has("five-week window", "five-week window in April and May")
 has("one source cap", "One source only: at most 3 marks.")
 
 # --- the presentation: words and timing ---
-a = T.index(":::eg The two-minute presentation (239 words)")
+a = T.index(":::eg The two-minute presentation (237 words)")
 seg = T[a: T.index(":::", a + 10)]
 paras = re.findall(r"^\*((?:Vorrei|De Mauro|Cigna|In conclusione)[^\n]*)\*$", seg, flags=re.M)
 ok("four presentation paragraphs", len(paras) == 4)
 wc = [words(p) for p in paras]
 total = sum(wc)
-ok(f"presentation total {total} words is 239", total == 239)
+ok(f"presentation total {total} words is 237", total == 237)
 spec = importlib.util.spec_from_file_location("figs", root / "data" / "ita.sp.irp-figs.py")
 figs = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(figs)
@@ -60,11 +60,11 @@ for k, w in enumerate(wc, 1):
 has("figure alt names the words", "about 73 words in the first 36 seconds")
 ok("73 words / 2 = 36.5 s ('first 36 seconds')", int(73 / 2) == 36)
 ok("72 words end near 1:12", abs(sum(secs[:2]) - 72.5) < 1)
-ok("66 words end near 1:45", abs(sum(secs[:3]) - 105.5) < 1)
+ok("64 words end near 1:45", abs(sum(secs[:3]) - 104.5) < 1)
 # Pearson's own 2-minute example in the 2025 report (the local copy of the report is in scratch/, not backed up)
 rep = root / "scratch" / "9in0-03-pef-20250814.txt"
 if rep.exists():
-    r = rep.read_text(encoding="utf-8")
+    r = rep.read_text(encoding="utf-8", errors="replace")
     i = r.index("Vorrei parlare di Jasmine")
     j = r.index("(2 minutes)", i)
     ok("Pearson's example is about 237 words", words(r[i:j]) == 237)
@@ -139,4 +139,10 @@ for q in qs:
     ok("one correct option", len(re.findall(r"^\+ ", q, flags=re.M)) == 1)
 ok("widgets", 'data-w="ita-grid" data-task="task2"' in T)
 ok("Next line", "Next: [Paper 1 guide: listening, reading and translation](#ita.x.paper1)" in T)
+# reader fixes: the exam-practice opening model has about 60 words (the stated size), the plan counts agree, De Mauro's column (Internazionale, 14 July 2016)
+op = re.search(r"For example \*(Vorrei parlare delle sagre.*?)\*\n", T, flags=re.S).group(1)
+ok(f"opening model has {words(op)} words, the question says about 60", 55 <= words(op) <= 65 and "(about 60 words)" in T)
+ok("figure label 3 and total agree with the counts", "64 words" in T and "Total 237 words" in T and "(part 3, 64 words)" in T)
+has("De Mauro: not new words, summer school, remedy", "per lui chi conosce a fondo una lingua straniera non pensa a esibirla fuori luogo")
+has("tu/Lei is not here but the warm-up is", "Which three grids mark the Task 1 discussion")
 print("ok")
