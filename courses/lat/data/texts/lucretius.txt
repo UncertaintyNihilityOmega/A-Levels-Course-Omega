@@ -1,0 +1,225 @@
+# Lucretius, De Rerum Natura, checked word for word against the ed. of C. Bailey (Oxford Classical Text, first published 1900); lines 44-49 (repeated at 2.646-651) are from the Perseus text
+1.1	Aeneadum genetrix, hominum divumque voluptas,
+1.2	alma Venus, caeli subter labentia signa
+1.3	quae mare navigerum, quae terras frugiferentes
+1.4	concelebras, per te quoniam genus omne animantum
+1.5	concipitur visitque exortum lumina solis:
+1.6	te, dea, te fugiunt venti, te nubila caeli
+1.7	adventumque tuum, tibi suaves daedala tellus
+1.8	summittit flores, tibi rident aequora ponti
+1.9	placatumque nitet diffuso lumine caelum.
+1.10	nam simul ac species patefactast verna diei
+1.11	et reserata viget genitabilis aura Favoni,
+1.12	aeriae primum volucres te, diva, tuumque
+1.13	significant initum perculsae corda tua vi.
+1.14	et rapidos tranant amnes: ita capta lepore
+1.15	inde ferae pecudes persultant pabula laeta
+1.16	te sequitur cupide quo quamque inducere pergis.
+1.17	denique per maria ac montes fluviosque rapaces
+1.18	frondiferasque domos avium camposque virentes
+1.19	omnibus incutiens blandum per pectora amorem
+1.20	efficis ut cupide generatim saecla propagent.
+1.21	quae quoniam rerum naturam sola gubernas
+1.22	nec sine te quicquam dias in luminis oras
+1.23	exoritur neque fit laetum neque amabile quicquam,
+1.24	te sociam studeo scribendis versibus esse,
+1.25	quos ego de rerum natura pangere conor
+1.26	Memmiadae nostro, quem tu, dea, tempore in omni
+1.27	omnibus ornatum voluisti excellere rebus.
+1.28	quo magis aeternum da dictis, diva, leporem.
+1.29	effice ut interea fera moenera militiai
+1.30	per maria ac terras omnes sopita quiescant;
+1.31	nam tu sola potes tranquilla pace iuvare
+1.32	mortales, quoniam belli fera moenera Mavors
+1.33	armipotens regit, in gremium qui saepe tuum se
+1.34	reicit aeterno devictus vulnere amoris,
+1.35	atque ita suspiciens tereti cervice reposta
+1.36	pascit amore avidos inhians in te, dea, visus
+1.37	eque tuo pendet resupini spiritus ore.
+1.38	hunc tu, diva, tuo recubantem corpore sancto
+1.39	circumfusa super, suaves ex ore loquelas
+1.40	funde petens placidam Romanis, incluta, pacem;
+1.41	nam neque nos agere hoc patriai tempore iniquo
+1.42	possumus aequo animo nec Memmi clara propago
+1.43	talibus in rebus communi desse saluti.
+1.44	omnis enim per se divum natura necessest
+1.45	immortali aevo summa cum pace fruatur
+1.46	semota ab nostris rebus seiunctaque longe;
+1.47	nam privata dolore omni, privata periclis,
+1.48	ipsa suis pollens opibus, nihil indiga nostri,
+1.49	nec bene promeritis capitur nec tangitur ira.
+1.50	quod superest, vacuas aures animumque sagacem
+1.51	semotum a curis adhibe veram ad rationem,
+1.52	ne mea dona tibi studio disposta fideli,
+1.53	intellecta prius quam sint, contempta relinquas.
+1.54	nam tibi de summa caeli ratione deumque
+1.55	disserere incipiam et rerum primordia pandam,
+1.56	unde omnis natura creet res, auctet alatque,
+1.57	quove eadem rursum natura perempta resolvat,
+1.58	quae nos materiem et genitalia corpora rebus
+1.59	reddunda in ratione vocare et semina rerum
+1.60	appellare suemus et haec eadem usurpare
+1.61	corpora prima, quod ex illis sunt omnia primis.
+1.62	humana ante oculos foede cum vita iaceret
+1.63	in terris oppressa gravi sub religione,
+1.64	quae caput a caeli regionibus ostendebat
+1.65	horribili super aspectu mortalibus instans,
+1.66	primum Graius homo mortales tollere contra
+1.67	est oculos ausus primusque obsistere contra;
+1.68	quem neque fama deum nec fulmina nec minitanti
+1.69	murmure compressit caelum, sed eo magis acrem
+1.70	irritat animi virtutem, effringere ut arta
+1.71	naturae primus portarum claustra cupiret.
+1.72	ergo vivida vis animi pervicit et extra
+1.73	processit longe flammantia moenia mundi
+1.74	atque omne immensum peragravit mente animoque,
+1.75	unde refert nobis victor quid possit oriri,
+1.76	quid nequeat, finita potestas denique cuique
+1.77	quanam sit ratione atque alte terminus haerens.
+1.78	quare religio pedibus subiecta vicissim
+1.79	obteritur, nos exaequat victoria caelo.
+1.80	illud in his rebus vereor, ne forte rearis
+1.81	impia te rationis inire elementa viamque
+1.82	indugredi sceleris. quod contra saepius illa
+1.83	religio peperit scelerosa atque impia facta.
+1.84	Aulide quo pacto Triviai virginis aram
+1.85	Iphianassai turparunt sanguine foede
+1.86	ductores Danaum delecti, prima virorum.
+1.87	cui simul infula virgineos circumdata comptus
+1.88	ex utraque pari malarum parte profusast,
+1.89	et maestum simul ante aras adstare parentem
+1.90	sensit et hunc propter ferrum celare ministros
+1.91	aspectuque suo lacrimas effundere cives,
+1.92	muta metu terram genibus summissa petebat.
+1.93	nec miserae prodesse in tali tempore quibat,
+1.94	quod patrio princeps donarat nomine regem;
+1.95	nam sublata virum manibus tremibundaque ad aras
+1.96	deductast, non ut sollemni more sacrorum
+1.97	perfecto posset claro comitari Hymenaeo,
+1.98	sed casta inceste nubendi tempore in ipso
+1.99	hostia concideret mactatu maesta parentis,
+1.100	exitus ut classi felix faustusque daretur.
+1.101	tantum religio potuit suadere malorum.
+1.102	tutemet a nobis iam quovis tempore vatum
+1.103	terriloquis victus dictis desciscere quaeres.
+1.104	quippe etenim quam multa tibi iam fingere possunt
+1.105	somnia, quae vitae rationes vertere possint
+1.106	fortunasque tuas omnes turbare timore!
+1.107	et merito; nam si certam finem esse viderent
+1.108	aerumnarum homines, aliqua ratione valerent
+1.109	religionibus atque minis obsistere vatum.
+1.110	nunc ratio nulla est restandi, nulla facultas,
+1.111	aeternas quoniam poenas in morte timendumst.
+1.112	ignoratur enim quae sit natura animai,
+1.113	nata sit an contra nascentibus insinuetur
+1.114	et simul intereat nobiscum morte dirempta
+1.115	an tenebras Orci visat vastasque lacunas
+1.116	an pecudes alias divinitus insinuet se,
+1.117	Ennius ut noster cecinit, qui primus amoeno
+1.118	detulit ex Helicone perenni fronde coronam,
+1.119	per gentes Italas hominum quae clara clueret;
+1.120	etsi praeterea tamen esse Acherusia templa
+1.121	Ennius aeternis exponit versibus edens,
+1.122	quo neque permanent animae neque corpora nostra,
+1.123	sed quaedam simulacra modis pallentia miris;
+1.124	unde sibi exortam semper florentis Homeri
+1.125	commemorat speciem lacrimas effundere salsas
+1.126	coepisse et rerum naturam expandere dictis.
+1.127	quapropter bene cum superis de rebus habenda
+1.128	nobis est ratio, solis lunaeque meatus
+1.129	qua fiant ratione, et qua vi quaeque gerantur
+1.130	in terris, tum cum primis ratione sagaci
+1.131	unde anima atque animi constet natura videndum,
+1.132	et quae res nobis vigilantibus obvia mentes
+1.133	terrificet morbo adfectis somnoque sepultis,
+1.134	cernere uti videamur eos audireque coram,
+1.135	morte obita quorum tellus amplectitur ossa.
+1.136	nec me animi fallit Graiorum obscura reperta
+1.137	difficile inlustrare Latinis versibus esse,
+1.138	multa novis verbis praesertim cum sit agendum
+1.139	propter egestatem linguae et rerum novitatem;
+1.140	sed tua me virtus tamen et sperata voluptas
+1.141	suavis amicitiae quemvis efferre laborem
+1.142	suadet et inducit noctes vigilare serenas
+1.143	quaerentem dictis quibus et quo carmine demum
+1.144	clara tuae possim praepandere lumina menti,
+1.145	res quibus occultas penitus convisere possis.
+1.146	hunc igitur terrorem animi tenebrasque necessest
+1.147	non radii solis neque lucida tela diei
+1.148	discutiant, sed naturae species ratioque.
+1.149	principium cuius hinc nobis exordia sumet,
+1.150	nullam rem e nilo gigni divinitus umquam.
+1.151	quippe ita formido mortales continet omnes,
+1.152	quod multa in terris fieri caeloque tuentur,
+1.153	quorum operum causas nulla ratione videre
+1.154	possunt ac fieri divino numine rentur.
+1.155	et quo quaeque modo fiant opera sine divum.
+1.156	quas ob res ubi viderimus nil posse creari
+1.157	de nilo, tum quod sequimur iam rectius inde
+1.158	perspiciemus, et unde queat res quaeque creari
+1.159	nam si de nilo fierent, ex omnibus rebus
+1.160	omne genus nasci posset, nil semine egeret.
+1.161	e mare primum homines, e terra posset oriri
+1.162	squamigerum genus et volucres erumpere caelo;
+1.163	armenta atque aliae pecudes, genus omne ferarum,
+1.164	incerto partu culta ac deserta tenerent.
+1.165	nec fructus idem arboribus constare solerent,
+1.166	sed mutarentur, ferre omnes omnia possent.
+1.167	quippe ubi non essent genitalia corpora cuique,
+1.168	qui posset mater rebus consistere certa?
+1.169	at nunc seminibus quia certis quaeque creantur,
+1.170	inde enascitur atque oras in luminis exit,
+1.171	materies ubi inest cuiusque et corpora prima;
+1.172	atque hac re nequeunt ex omnibus omnia gigni,
+1.173	quod certis in rebus inest secreta facultas.
+1.174	praeterea cur vere rosam, frumenta calore,
+1.175	vites autumno fundi suadente videmus,
+1.176	si non, certa suo quia tempore semina rerum
+1.177	cum confluxerunt, patefit quodcumque creatur,
+1.178	dum tempestates adsunt et vivida tellus
+1.179	tuto res teneras effert in luminis oras?
+1.180	quod si de nilo fierent, subito exorerentur
+1.181	incerto spatio atque alienis partibus anni,
+1.182	quippe ubi nulla forent primordia, quae genitali
+1.183	concilio possent arceri tempore iniquo.
+1.184	nec porro augendis rebus spatio foret usus
+1.185	seminis ad coitum, si e nilo crescere possent;
+1.186	nam fierent iuvenes subito ex infantibus parvis
+1.187	e terraque exorta repente arbusta salirent.
+1.188	quorum nil fieri manifestum est, omnia quando
+1.189	paulatim crescunt, ut par est semine certo,
+1.190	crescentesque genus servant; ut noscere possis
+1.191	quidque sua de materia grandescere alique.
+1.192	huc accedit uti sine certis imbribus anni
+1.193	laetificos nequeat fetus summittere tellus
+1.194	nec porro secreta cibo natura animantum
+1.195	propagare genus possit vitamque tueri;
+1.196	ut potius multis communia corpora rebus
+1.197	multa putes esse, ut verbis elementa videmus,
+1.198	quam sine principiis ullam rem exsistere posse.
+1.199	denique cur homines tantos natura parare
+1.200	non potuit, pedibus qui pontum per vada possent
+1.201	transire et magnos manibus divellere montes
+1.202	multaque vivendo vitalia vincere saecla,
+1.203	si non, materies quia rebus reddita certast
+1.204	gignundis, e qua constat quid possit oriri?
+1.205	nil igitur fieri de nilo posse fatendumst,
+1.206	semine quando opus est rebus, quo quaeque creatae
+1.207	aeris in teneras possint proferrier auras.
+1.208	postremo quoniam incultis praestare videmus
+1.209	culta loca et manibus meliores reddere fetus,
+1.210	esse videlicet in terris primordia rerum
+1.211	quae nos fecundas vertentes vomere glebas
+1.212	terraique solum subigentes cimus ad ortus;
+1.213	quod si nulla forent, nostro sine quaeque labore
+1.214	sponte sua multo fieri meliora videres.
+1.215	huc accedit uti quicque in sua corpora rursum
+1.216	dissoluat natura neque ad nilum interimat res.
+1.217	nam siquid mortale e cunctis partibus esset,
+1.218	ex oculis res quaeque repente erepta periret;
+1.219	nulla vi foret usus enim, quae partibus eius
+1.220	discidium parere et nexus exsolvere posset.
+1.221	quod nunc, aeterno quia constant semine quaeque,
+1.222	donec vis obiit, quae res diverberet ictu
+1.223	aut intus penetret per inania dissoluatque,
+1.224	nullius exitium patitur natura videri.

@@ -1,0 +1,236 @@
+# Tibullus, ed. J. P. Postgate (Oxford, 1915)
+1.2.1	adde merum vinoque novos conpesce dolores,
+1.2.2	occupet ut fessi lumina victa sopor,
+1.2.3	neu quisquam multo percussum tempora Baccho
+1.2.4	excitet, infelix dum requiescit amor.
+1.2.5	nam posita est nostrae custodia saeva puellae,
+1.2.6	clauditur et dura ianua firma sera.
+1.2.7	ianua difficilis domini, te verberet imber,
+1.2.8	te Iovis imperio fulmina missa petant.
+1.2.9	ianua, iam pateas uni mihi, victa querelis,
+1.2.10	neu furtim verso cardine aperta sones.
+1.2.11	et mala siqua tibi dixit dementia nostra,
+1.2.12	ignoscas: capiti sint precor illa meo.
+1.2.13	te meminisse decet, quae plurima voce peregi
+1.2.14	supplice, cum posti florida serta darem.
+1.2.15	tu quoque ne timide custodes, Delia, falle,
+1.2.16	audendum est: fortes adiuvat ipsa Venus.
+1.2.17	illa favet, seu quis iuvenis nova limina temptat,
+1.2.18	seu reserat fixo dente puella fores;
+1.2.19	illa docet molli furtim derepere lecto,
+1.2.20	illa pedem nullo ponere posse sono,
+1.2.21	illa viro coram nutus conferre loquaces
+1.2.22	blandaque conpositis abdere verba notis.
+1.2.23	nec docet hoc omnes, sed quos nec inertia tardat
+1.2.24	nec vetat obscura surgere nocte timor.
+1.2.25	en ego cum tenebris tota vagor anxius urbe,
+1.2.27	nec sinit occurrat quisquam, qui corpora ferro
+1.2.28	vulneret aut rapta praemia veste petat.
+1.2.29	quisquis amore tenetur, eat tutusque sacerque
+1.2.30	qualibet: insidias non timuisse decet.
+1.2.31	non mihi pigra nocent hibernae frigora noctis,
+1.2.32	non mihi, cum multa decidit imber aqua.
+1.2.33	non labor hic laedit, reseret modo Delia postes
+1.2.34	et vocet ad digiti me taciturna sonum.
+1.2.35	parcite luminibus, seu vir seu femina fiat
+1.2.36	obvia: celari vult sua furta Venus.
+1.2.37	neu strepitu terrete pedum neu quaerite nomen
+1.2.38	neu prope fulgenti lumina ferte face.
+1.2.39	siquis et inprudens adspexerit, occulat ille
+1.2.40	perque deos omnes se meminisse neget:
+1.2.41	nam fuerit quicumque loquax, is sanguine natam,
+1.2.42	is Venerem e rapido sentiet esse mari.
+1.2.43	nec tamen huic credet coniunx tuus, ut mihi verax
+1.2.44	pollicita est magico saga ministerio.
+1.2.45	hanc ego de caelo ducentem sidera vidi,
+1.2.46	fluminis haec rapidi carmine vertit iter,
+1.2.47	haec cantu finditque solum manesque sepulcris
+1.2.48	elicit et tepido devocat ossa rogo;
+1.2.49	iam tenet infernas magico stridore catervas,
+1.2.50	iam iubet adspersas lacte referre pedem.
+1.2.51	cum libet, haec tristi depellit nubila caelo,
+1.2.52	cum libet, aestivo convocat orbe nives.
+1.2.53	sola tenere malas Medeae dicitur herbas,
+1.2.54	sola feros Hecates perdomuisse canes.
+1.2.55	haec mihi conposuit cantus, quis fallere posses:
+1.2.56	ter cane, ter dictis despue carminibus.
+1.2.57	ille nihil poterit de nobis credere cuiquam,
+1.2.58	non sibi, si in molli viderit ipse toro.
+1.2.59	tu tamen abstineas aliis: nam cetera cernet
+1.2.60	omnia, de me uno sentiet ipse nihil.
+1.2.61	quid, credam? nempe haec eadem se dixit amores
+1.2.62	cantibus aut herbis solvere posse meos,
+1.2.63	et me lustravit taedis, et nocte serena
+1.2.64	concidit ad magicos hostia pulla deos.
+1.2.65	non ego, totus abesset amor, sed mutuus esset,
+1.2.66	orabam, nec te posse carere velim.
+1.2.67	ferreus ille fuit, qui, te cum posset habere,
+1.2.68	maluerit praedas stultus et arma sequi.
+1.2.69	ille licet Cilicum victas agat ante catervas,
+1.2.70	ponat et in capto Martia castra solo,
+1.2.71	totus et argento contextus, totus et auro
+1.2.72	insideat celeri conspiciendus equo,
+1.2.73	ipse boves mea si tecum modo Delia possim
+1.2.74	iungere et in solito pascere monte pecus,
+1.2.75	et te, dum liceat, teneris retinere lacertis,
+1.2.76	mollis et inculta sit mihi somnus humo.
+1.2.77	quid Tyrio recubare toro sine amore secundo
+1.2.78	prodest, cum fletu nox vigilanda venit?
+1.2.79	nam neque tum plumae nec stragula picta soporem
+1.2.80	nec sonitus placidae ducere posset aquae.
+1.2.81	num Veneris magnae violavi numina verbo,
+1.2.82	et mea nunc poenas inpia lingua luit?
+1.2.83	num feror incestus sedes adiisse deorum
+1.2.84	sertaque de sanctis deripuisse focis?
+1.2.85	non ego, si merui, dubitem procumbere templis
+1.2.86	et dare sacratis oscula liminibus,
+1.2.87	non ego tellurem genibus perrepere supplex
+1.2.88	et miserum sancto tundere poste caput.
+1.2.89	at tu, qui laetus rides mala nostra, caveto
+1.2.90	mox tibi: non uni saeviet usque deus.
+1.2.91	vidi ego, qui iuvenum miseros lusisset amores,
+1.2.92	post Veneris vinclis subdere colla senem
+1.2.93	et sibi blanditias tremula conponere voce
+1.2.94	et manibus canas fingere velle comas,
+1.2.95	stare nec ante fores puduit caraeve puellae
+1.2.96	ancillam medio detinuisse foro.
+1.2.97	hunc puer, hunc iuvenis turba circumterit arta,
+1.2.98	despuit in molles et sibi quisque sinus.
+1.2.99	at mihi parce, Venus: semper tibi dedita servit
+1.2.100	mens mea: quid messes uris acerba tuas?
+1.5.1	asper eram et bene discidium me ferre loquebar,
+1.5.2	at mihi nunc longe gloria fortis abest.
+1.5.3	namque agor ut per plana citus sola verbere turben,
+1.5.4	quem celer adsueta versat ab arte puer.
+1.5.5	ure ferum et torque, libeat ne dicere quicquam
+1.5.6	magnificum post haec: horrida verba doma.
+1.5.7	parce tamen, per te furtivi foedera lecti,
+1.5.8	per venerem quaeso conpositumque caput.
+1.5.9	ille ego, cum tristi morbo defessa iaceres,
+1.5.10	te dicor votis eripuisse meis,
+1.5.11	ipseque te circum lustravi sulphure puro,
+1.5.12	carmine cum magico praecinuisset anus;
+1.5.13	ipse procuravi, ne possent saeva nocere
+1.5.14	somnia, ter sancta deveneranda mola;
+1.5.15	ipse ego velatus filo tunicisque solutis
+1.5.16	vota novem Triviae nocte silente dedi.
+1.5.17	omnia persolvi: fruitur nunc alter amore,
+1.5.18	et precibus felix utitur ille meis.
+1.5.19	at mihi felicem vitam, si salva fuisses,
+1.5.20	fingebam demens, sed renuente deo.
+1.5.21	rura colam, frugumque aderit mea Delia custos,
+1.5.22	area dum messes sole calente teret,
+1.5.23	aut mihi servabit plenis in lintribus uvas
+1.5.24	pressaque veloci candida musta pede;
+1.5.25	consuescet numerare pecus, consuescet amantis
+1.5.26	garrulus in dominae ludere verna sinu.
+1.5.27	illa deo sciet agricolae pro vitibus uvam,
+1.5.28	pro segete spicas, pro grege ferre dapem.
+1.5.29	illa regat cunctos, illi sint omnia curae,
+1.5.30	at iuvet in tota me nihil esse domo.
+1.5.31	huc veniet Messalla meus, cui dulcia poma
+1.5.32	Delia selectis detrahat arboribus;
+1.5.33	et tantum venerata virum hunc sedula curet,
+1.5.34	huic paret atque epulas ipsa ministra gerat.
+1.5.35	haec mihi fingebam, quae nunc Eurusque Notusque
+1.5.36	iactat odoratos vota per Armenios.
+1.5.37	saepe ego temptavi curas depellere vino,
+1.5.38	at dolor in lacrimas verterat omne merum.
+1.5.39	saepe aliam tenui, sed iam cum gaudia adirem,
+1.5.40	admonuit dominae deseruitque Venus.
+1.5.41	tunc me discedens devotum femina dixit
+1.5.42	et pudet et narrat scire nefanda meam.
+1.5.43	non facit hoc verbis, facie tenerisque lacertis
+1.5.44	devovet et flavis nostra puella comis.
+1.5.45	talis ad Haemonium Nereis Pelea quondam
+1.5.46	vecta est frenato caerula pisce Thetis.
+1.5.47	haec nocuere mihi, quod adest huic dives amator;
+1.5.48	venit in exitium callida lena meum.
+1.5.49	sanguineas edat illa dapes atque ore cruento
+1.5.50	tristia cum multo pocula felle bibat;
+1.5.51	hanc volitent animae circum sua fata querentes
+1.5.52	semper et e tectis strix violenta canat;
+1.5.53	ipsa fame stimulante furens herbasque sepulcris
+1.5.54	quaerat et a saevis ossa relicta lupis,
+1.5.55	currat et inguinibus nudis ululetque per urbes,
+1.5.56	post agat e triviis aspera turba canum.
+1.5.57	eveniet: dat signa deus; sunt numina amanti,
+1.5.58	saevit et iniusta lege relicta Venus.
+1.5.59	at tu quam primum sagae praecepta rapacis
+1.5.60	desere, nam donis vincitur omnis amor.
+1.5.61	pauper erit praesto semper, te pauper adibit
+1.5.62	primus et in tenero fixus erit latere,
+1.5.63	pauper in angusto fidus comes agmine turbae
+1.5.64	subicietque manus efficietque viam,
+1.5.65	pauper ad occultos furtim deducet amicos
+1.5.66	vinclaque de niveo detrahet ipse pede.
+1.5.67	heu canimus frustra, nec verbis victa patescit
+1.5.68	ianua, sed plena est percutienda manu.
+1.5.69	at tu, qui potior nunc es, mea fata timeto:
+1.5.70	versatur celeri Fors levis orbe rotae.
+1.5.71	non frustra quidam iam nunc in limine perstat
+1.5.72	sedulus ac crebro prospicit ac refugit,
+1.5.73	et simulat transire domum, mox deinde recurrit,
+1.5.74	solus et ante ipsas excreat usque fores.
+1.5.75	nescio quid furtivus amor parat. utere quaeso,
+1.5.76	dum licet: in liquida nat tibi linter aqua.
+2.4.1	hic mihi servitium video dominamque paratam:
+2.4.2	iam mihi, libertas illa paterna, vale.
+2.4.3	servitium sed triste datur, teneorque catenis,
+2.4.4	et numquam misero vincla remittit Amor,
+2.4.5	et seu quid merui seu nil peccavimus, urit.
+2.4.6	uror, io, remove, saeva puella, faces.
+2.4.7	o ego ne possim tales sentire dolores,
+2.4.8	quam mallem in gelidis montibus esse lapis,
+2.4.9	stare vel insanis cautes obnoxia ventis,
+2.4.10	naufraga quam vasti tunderet unda maris!
+2.4.11	nunc et amara dies et noctis amarior umbra est:
+2.4.12	omnia nam tristi tempora felle madent.
+2.4.13	nec prosunt elegi nec carminis auctor Apollo:
+2.4.14	illa cava pretium flagitat usque manu.
+2.4.15	ite procul, Musae, si non prodestis amanti:
+2.4.16	non ego vos, ut sint bella canenda, colo,
+2.4.17	nec refero Solisque vias et qualis, ubi orbem
+2.4.18	complevit, versis Luna recurrit equis.
+2.4.19	ad dominam faciles aditus per carmina quaero:
+2.4.20	ite procul, Musae, si nihil ista valent.
+2.4.21	at mihi per caedem et facinus sunt dona paranda,
+2.4.22	ne iaceam clausam flebilis ante domum:
+2.4.23	aut rapiam suspensa sacris insignia fanis:
+2.4.24	sed Venus ante alios est violanda mihi.
+2.4.25	illa malum facinus suadet dominamque rapacem
+2.4.26	dat mihi: sacrilegas sentiat illa manus.
+2.4.27	o pereat quicumque legit viridesque smaragdos
+2.4.28	et niveam Tyrio murice tingit ovem.
+2.4.29	addit avaritiae causas et Coa puellis
+2.4.30	vestis et e Rubro lucida concha mari.
+2.4.31	haec fecere malas: hinc clavim ianua sensit
+2.4.32	et coepit custos liminis esse canis.
+2.4.33	sed pretium si grande feras, custodia victa est
+2.4.34	nec prohibent claves et canis ipse tacet.
+2.4.35	heu quicumque dedit formam caelestis avarae,
+2.4.36	quale bonum multis attulit ille malis!
+2.4.37	hinc fletus rixaeque sonant, haec denique causa
+2.4.38	fecit ut infamis nunc deus erret Amor.
+2.4.39	at tibi, quae pretio victos excludis amantes,
+2.4.40	eripiant partas ventus et ignis opes:
+2.4.41	quin tua tunc iuvenes spectent incendia laeti,
+2.4.42	nec quisquam flammae sedulus addat aquam.
+2.4.43	seu veniet tibi mors, nec erit qui lugeat ullus
+2.4.44	nec qui det maestas munus in exsequias.
+2.4.45	at bona quae nec avara fuit, centum licet annos
+2.4.46	vixerit, ardentem flebitur ante rogum:
+2.4.47	atque aliquis senior veteres veneratus amores
+2.4.48	annua constructo serta dabit tumulo
+2.4.49	et ‘bene’ discedens dicet ‘placideque quiescas,
+2.4.50	terraque securae sit super ossa levis.’
+2.4.51	vera quidem moneo, sed prosunt quid mihi vera?
+2.4.52	illius est nobis lege colendus amor.
+2.4.53	quin etiam sedes iubeat si vendere avitas,
+2.4.54	ite sub imperium sub titulumque, Lares.
+2.4.55	quidquid habet Circe, quidquid Medea veneni,
+2.4.56	quidquid et herbarum Thessala terra gerit,
+2.4.57	et quod, ubi indomitis gregibus Venus adflat amores,
+2.4.58	hippomanes cupidae stillat ab inguine equae,
+2.4.59	si modo me placido videat Nemesis mea vultu,
+2.4.60	mille alias herbas misceat illa, bibam.

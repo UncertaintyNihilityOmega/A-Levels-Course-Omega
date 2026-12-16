@@ -1,0 +1,277 @@
+# Ovid, Metamorphoses, ed. H. Magnus (Gotha, 1892)
+4.93	callida per tenebras versato cardine Thisbe
+4.94	egreditur fallitque suos, adopertaque vultum
+4.95	pervenit ad tumulum, dictaque sub arbore sedit.
+4.96	audacem faciebat amor. venit ecce recenti
+4.97	caede leaena boum spumantes oblita rictus,
+4.98	depositura sitim vicini fontis in unda.
+4.99	quam procul ad lunae radios Babylonia Thisbe
+4.100	vidit et obscurum timido pede fugit in antrum,
+4.101	dumque fugit, tergo velamina lapsa reliquit.
+4.102	ut lea saeva sitim multa conpescuit unda,
+4.103	dum redit in silvas, inventos forte sine ipsa
+4.104	ore cruentato tenues laniavit amictus.
+7.1	iamque fretum Minyae Pagasaea puppe secabant,
+7.2	perpetuaque trahens inopem sub nocte senectam
+7.3	Phineus visus erat, iuvenesque Aquilone creati
+7.4	virgineas volucres miseri senis ore fugarant,
+7.5	multaque perpessi claro sub Iasone tandem
+7.6	contigerant rapidas limosi Phasidos undas.
+7.7	dumque adeunt regem Phrixeaque vellera poscunt
+7.8	lexque datur Minyis magnorum horrenda laborum,
+7.9	concipit interea validos Aeetias ignes
+7.10	et luctata diu, postquam ratione furorem
+7.11	vincere non poterat, ‘frustra Medea, repugnas:
+7.12	nescio quis deus obstat’ ait; ‘mirumque, nisi hoc est,
+7.13	aut aliquid certe simile huic, quod amare vocatur.
+7.14	nam cur iussa patris nimium mihi dura videntur?
+7.15	sunt quoque dura nimis. cur, quem modo denique vidi,
+7.16	ne pereat, timeo? quae tanti causa timoris?
+7.17	excute virgineo conceptas pectore flammas,
+7.18	si potes, infelix! - si possem, sanior essem.
+7.19	sed trahit invitam nova vis, aliudque cupido,
+7.20	mens aliud suadet. video meliora proboque,
+7.21	deteriora sequor. quid in hospite, regia virgo,
+7.22	ureris et thalamos alieni concipis orbis?
+7.23	haec quoque terra potest, quod ames, dare. vivat an ille
+7.24	occidat, in dis est. vivat tamen! idque precari
+7.25	vel sine amore licet: quid enim commisit Iason?
+7.26	quem, nisi crudelem, non tangat Iasonis aetas
+7.27	et genus et virtus? quem non, ut cetera desint,
+7.28	ore movere potest? certe mea pectora movit.
+7.29	at nisi opem tulero, taurorum adflabitur ore
+7.30	concurretque suae segeti, tellure creatis
+7.31	hostibus, aut avido dabitur fera praeda draconi.
+7.32	hoc ego si patiar, tum me de tigride natam,
+7.33	tum ferrum et scopulos gestare in corde fatebor.
+7.34	cur non et specto pereuntem oculosque videndo
+7.35	conscelero? cur non tauros exhortor in illum
+7.36	terrigenasque feros insopitumque draconem?
+7.37	di meliora velint. quamquam non ista precanda,
+7.38	sed facienda mihi. - prodamne ego regna parentis,
+7.39	atque ope nescio quis servabitur advena nostra,
+7.40	ut per me sospes sine me det lintea ventis
+7.41	virque sit alterius, poenae Medea relinquar?
+7.42	si facere hoc aliamve potest praeponere nobis,
+7.43	occidat ingratus. sed non is vultus in illo,
+7.44	non ea nobilitas animo est, ea gratia formae,
+7.45	ut timeam fraudem meritique oblivia nostri.
+7.46	et dabit ante fidem, cogamque in foedera testes
+7.47	esse deos. quid tuta times? accingere et omnem
+7.48	pelle moram: tibi se semper debebit Iason,
+7.49	te face sollemni iunget sibi, perque Pelasgas
+7.50	servatrix urbes matrum celebrabere turba.
+7.51	ergo ego germanam fratremque patremque deosque
+7.52	et natale solum, ventis ablata, relinquam?
+7.53	nempe pater saevus, nempe est mea barbara tellus,
+7.54	frater adhuc infans: stant mecum vota sororis,
+7.55	maximus intra me deus est. non magna relinquam,
+7.56	magna sequar: titulum servatae pubis Achivae
+7.57	notitiamque loci melioris et oppida, quorum
+7.58	hic quoque fama viget, cultusque artesque locorum;
+7.59	quemque ego cum rebus, quas totus possidet orbis,
+7.60	Aesoniden mutasse velim; quo coniuge felix
+7.61	et dis cara ferar et vertice sidera tangam.
+7.62	quid, quod nescio qui mediis concurrere in undis
+7.63	dicuntur montes, ratibusque inimica Charybdis
+7.64	nunc sorbere fretum, nunc reddere, cinctaque saevis
+7.65	Scylla rapax canibus Siculo latrare profundo?
+7.66	nempe tenens, quod amo, gremioque in Iasonis haerens
+7.67	per freta longa ferar: nihil illum amplexa verebor
+7.68	aut, siquid metuam, metuam de coniuge solo. -
+7.69	coniugiumne vocas speciosaque nomina culpae
+7.70	imponis, Medea, tuae? quin adspice, quantum
+7.71	adgrediare nefas, et, dum licet, effuge crimen.’
+7.72	dixit, et ante oculos rectum pietasque pudorque
+7.73	constiterant, et victa dabat iam terga Cupido.
+7.74	ibat ad antiquas Hecates Perseidos aras,
+7.75	quas nemus umbrosum secretaque silva tegebat.
+7.76	et iam fortis erat pulsusque resederat ardor,
+7.77	cum videt Aesoniden exstinctaque flamma reluxit.
+7.78	erubuere genae, totoque recanduit ore,
+7.79	utque solet ventis alimenta adsumere quaeque
+7.80	parva sub inducta latuit scintilla favilla
+7.81	crescere et in veteres agitata resurgere vires,
+7.82	sic iam lentus amor, iam quem languere putares,
+7.83	ut vidit iuvenem, specie praesentis inarsit.
+7.84	et casu solito formosior Aesone natus
+7.85	illa luce fuit: posses ignoscere amanti.
+7.86	spectat et in vultu veluti tum denique viso
+7.87	lumina fixa tenet nec se mortalia demens
+7.88	ora videre putat, nec se declinat ab illo.
+7.89	ut vero coepitque loqui dextramque prehendit
+7.90	hospes et auxilium submissa voce rogavit
+7.91	promisitque torum, lacrimis ait illa profusis:
+7.92	‘quid faciam, video (non ignorantia veri
+7.93	decipiet, sed amor): servabere munere nostro;
+7.94	servatus promissa dato.’ per sacra triformis
+7.95	ille deae, lucoque foret quod numen in illo,
+7.96	perque patrem soceri cernentem cuncta futuri
+7.97	eventusque suos et tanta pericula iurat.
+7.98	creditus accepit cantatas protinus herbas
+7.99	edidicitque usum, laetusque in tecta recessit.
+7.100	postera depulerat stellas aurora micantes:
+7.101	conveniunt populi sacrum Mavortis in arvum
+7.102	consistuntque iugis. medio rex ipse resedit
+7.103	agmine purpureus sceptroque insignis eburno.
+7.104	ecce adamanteis Vulcanum naribus efflant
+7.105	aeripedes tauri, tactaeque vaporibus herbae
+7.106	ardent; utque solent pleni resonare camini,
+7.107	aut ubi terrena silices fornace soluti
+7.108	concipiunt ignem liquidarum adspergine aquarum,
+7.109	pectora sic intus clausas volventia flammas
+7.110	gutturaque usta sonant. tamen illis Aesone natus
+7.111	obvius it. vertere truces venientis ad ora
+7.112	terribiles vultus praefixaque cornua ferro,
+7.113	pulvereumque solum pede pulsavere bisulco
+7.114	fumificisque locum mugitibus impleverunt.
+7.115	deriguere metu Minyae: subit ille, nec ignes
+7.116	sentit anhelatos (tantum medicamina possunt),
+7.117	pendulaque audaci mulcet palearia dextra,
+7.118	suppositosque iugo pondus grave cogit aratri
+7.119	ducere et insuetum ferro proscindere campum.
+7.120	mirantur Colchi, Minyae clamoribus augent
+7.121	adiciuntque animos. galea tum sumit aena
+7.122	vipereos dentes et aratos spargit in agros.
+7.123	semina mollit humus valido praetincta veneno,
+7.124	et crescunt fiuntque sati nova corpora dentes.
+7.125	utque hominis speciem materna sumit in alvo
+7.126	perque suos intus numeros componitur infans,
+7.127	nec nisi maturus communes exit in auras,
+7.128	sic ubi visceribus gravidae telluris imago
+7.129	effecta est hominis, feto consurgit in arvo,
+7.130	quodque magis mirum est, simul edita concutit arma.
+7.131	quos ubi viderunt praeacutae cuspidis hastas
+7.132	in caput Haemonii iuvenis torquere parantes,
+7.133	demisere metu vultumque animumque Pelasgi.
+7.134	ipsa quoque extimuit, quae tutum fecerat illum;
+7.135	utque peti vidit iuvenem tot ab hostibus unum,
+7.136	palluit et subito sine sanguine frigida sedit;
+7.137	neve parum valeant a se data gramina, carmen
+7.138	auxiliare canit secretasque advocat artes.
+7.139	ille gravem medios silicem iaculatus in hostes
+7.140	a se depulsum Martem convertit in ipsos.
+7.141	terrigenae pereunt per mutua vulnera fratres
+7.142	civilique cadunt acie. gratantur Achivi
+7.143	victoremque tenent avidisque amplexibus haerent.
+7.144	tu quoque victorem complecti, barbara, velles:
+7.145	obstitit incepto pudor. at complexa fuisses,
+7.146	sed te, ne faceres, tenuit reverentia famae.
+7.147	quod licet, adfectu tacito laetaris agisque
+7.148	carminibus grates et dis auctoribus horum.
+7.149	pervigilem superest herbis sopire draconem,
+7.150	qui crista linguisque tribus praesignis et uncis
+7.151	dentibus horrendus custos erat arboris aureae.
+7.152	hunc postquam sparsit Lethaei gramine suci
+7.153	verbaque ter dixit placidos facientia somnos,
+7.154	quae mare turbatum, quae concita flumina sistunt,
+7.155	somnus in ignotos oculos sibi venit, et auro
+7.156	heros Aesonius potitur spolioque superbus
+7.157	muneris auctorem secum, spolia altera, portans
+7.158	victor Iolciacos tetigit cum coniuge portus.
+7.159	Haemoniae matres pro gnatis dona receptis
+7.160	grandaevique ferunt patres congestaque flamma
+7.161	tura liquefaciunt, inductaque cornibus aurum
+7.162	victima vota cadit. sed abest gratantibus Aeson,
+7.163	iam propior leto fessusque senilibus annis.
+7.164	cum sic Aesonides: ‘o cui debere salutem
+7.165	confiteor, coniunx, quamquam mihi cuncta dedisti
+7.166	excessitque fidem meritorum summa tuorum,
+7.167	si tamen hoc possunt (quid enim non carmina possunt?),
+7.168	deme meis annis et demptos adde parenti.’
+7.169	nec tenuit lacrimas. mota est pietate rogantis,
+7.170	dissimilemque animum subiit Aeeta relictus.
+7.171	nec tamen adfectus tales confessa ‘quod’ inquit
+7.172	‘excidit ore tuo, coniunx, scelus? ergo ego cuiquam
+7.173	posse tuae videor spatium transcribere vitae?
+7.174	nec sinat hoc Hecate, nec tu petis aequa. sed isto,
+7.175	quod petis, experiar maius dare munus Iason.
+7.176	arte mea soceri longum temptabimus aevum,
+7.177	non annis renovare tuis: modo diva triformis
+7.178	adiuvet et praesens ingentibus adnuat ausis.’
+7.179	tres aberant noctes, ut cornua tota coirent
+7.180	efficerentque orbem. postquam plenissima fulsit
+7.181	et solida terras spectavit imagine luna,
+7.182	egreditur tectis vestes induta recinctas,
+7.183	nuda pedem, nudos umeris infusa capillos,
+7.184	fertque vagos mediae per muta silentia noctis
+7.185	incomitata gradus. homines volucresque ferasque
+7.186	solverat alta quies: nullo cum murmure saepes,
+7.187	inmotaeque silent frondes, silet umidus aer;
+7.188	sidera sola micant. ad quae sua bracchia tendens
+7.189	ter se convertit, ter sumptis flumine crinem
+7.190	inroravit aquis ternisque ululatibus ora
+7.191	solvit et, in dura submisso poplite terra,
+7.192	‘nox’ ait ‘arcanis fidissima, quaeque diurnis
+7.193	aurea cum luna succeditis ignibus astra,
+7.194	tuque triceps Hecate, quae coeptis conscia nostris
+7.195	adiutrixque venis cantusque artisque magorum,
+7.196	quaeque magos, Tellus, pollentibus instruis herbis,
+7.197	auraeque et venti montesque amnesque lacusque
+7.198	dique omnes nemorum, dique omnes noctis adeste.
+7.199	quorum ope, cum volui, ripis mirantibus amnes
+7.200	in fontes rediere suos, concussaque sisto,
+7.201	stantia concutio cantu freta, nubila pello
+7.202	nubilaque induco, ventos abigoque vocoque,
+7.203	vipereas rumpo verbis et carmine fauces,
+7.204	vivaque saxa sua convulsaque robora terra
+7.205	et silvas moveo, iubeoque tremescere montes
+7.206	et mugire solum manesque exire sepulcris.
+7.207	te quoque, Luna, traho, quamvis Temesaea labores
+7.208	aera tuos minuant; currus quoque carmine nostro
+7.209	pallet avi, pallet nostris Aurora venenis.
+7.210	vos mihi taurorum flammas hebetastis et unco
+7.211	impatiens oneris collum pressistis aratro,
+7.212	vos serpentigenis in se fera bella dedistis
+7.213	custodemque rudem somno sopistis et aurum
+7.214	vindice decepto Graias misistis in urbes.
+7.215	nunc opus est sucis, per quos renovata senectus
+7.216	in florem redeat primosque reconligat annos.
+7.217	et dabitis. neque enim micuerunt sidera frustra,
+7.218	nec frustra volucrum tractus cervice draconum
+7.219	currus adest.’ aderat demissus ab aethere currus.
+7.220	quo simul adscendit frenataque colla draconum
+7.221	permulsit manibusque leves agitavit habenas,
+7.222	sublimis rapitur subiectaque Thessala Tempe
+7.223	despicit et Threces regionibus applicat angues:
+7.224	et quasque Ossa tulit quasque altus Pelion herbas
+7.225	Othrysque Pindusque et Pindo maior Olympus
+7.226	perspicit, et placitas partim radice revellit,
+7.227	partim succidit curvamine falcis aenae.
+8.208	me duce carpe viam.’ pariter praecepta volandi
+8.220	credidit esse deos. et iam Iunonia laeva
+8.221	parte Samos (fuerant Delosque Parosque relictae),
+8.222	dextra Lebinthos erat fecundaque melle Calymne,
+8.223	cum puer audaci coepit gaudere volatu
+8.224	deseruitque ducem caelique cupidine tractus
+8.225	altius egit iter. rapidi vicinia solis
+8.226	mollit odoratas, pennarum vincula, ceras.
+8.227	tabuerant cerae: nudos quatit ille lacertos,
+8.228	remigioque carens non ullas percipit auras,
+8.229	oraque caerulea patrium clamantia nomen
+8.230	excipiuntur aqua: quae nomen traxit ab illo.
+8.231	at pater infelix, nec iam pater, ‘Icare,’ dixit,
+8.232	‘Icare,’ dixit ‘ubi es? qua te regione requiram?’
+8.233	‘Icare’ dicebat: pennas adspexit in undis
+8.234	devovitque suas artes corpusque sepulcro
+8.235	condidit, et tellus a nomine dicta sepulti.
+10.55	nec procul afuerunt telluris margine summae:
+10.56	hic, ne deficeret, metuens avidusque videndi
+10.57	flexit amans oculos; et protinus illa relapsa est,
+10.58	bracchiaque intendens prendique et prendere certans
+10.59	nil nisi cedentes infelix arripit auras.
+10.60	iamque iterum moriens non est de coniuge quicquam
+10.61	questa suo: quid enim nisi se quereretur amatam?
+10.62	supremumque ‘vale,’ quod iam vix auribus ille
+10.63	acciperet, dixit revolutaque rursus eodem est.
+11.110	tollit humo saxum: saxum quoque palluit auro.
+11.111	contigit et glaebam: contactu glaeba potenti
+11.112	massa fit. arentes Cereris decerpsit aristas:
+11.113	aurea messis erat. demptum tenet arbore pomum:
+11.114	Hesperidas donasse putes. si postibus altis
+11.115	admovit digitos, postes radiare videntur.
+11.116	ille etiam liquidis palmas ubi laverat undis,
+11.117	unda fluens palmis Danaen eludere posset.
+11.118	vix spes ipse suas animo capit aurea fingens
+11.119	omnia. gaudenti mensas posuere ministri
+11.120	exstructas dapibus nec tostae frugis egentes.

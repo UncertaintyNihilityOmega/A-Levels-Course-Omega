@@ -3,8 +3,10 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443). Step LEAD (plan and gold chapter) started Dec 16 2026, 08:40 UTC.
-  Next: answer its REQUESTS.md lines, sync, commit, then the Writers (2 at a time) in `status` order.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): LEAD done (78 chapters, 30 packages, 7 widgets; gold
+  chapter lat.g.participles written). Next: WRITE P1 and WRITE P2 (2 Writers at a time, in `status` order); REVIEW when
+  four packages are written.
+  Waiting for the reset at 13:00 UTC Dec 16 (5-hour window 82%, weekly 11%).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
@@ -39,9 +41,7 @@
 Order of work: 20, 11, 12, 18, 19, 13, 14, 15, 16.
 20. **Latin Language and Literature** (`lat`, OCR H443; user request Dec 11 2026): full course from the foundations:
    grammar, unseen translation, prose composition, the prose and verse set texts (2027–2029 cycle), four papers.
-   Set up Dec 11: section under Italian, About page, sketch of 44 chapters.
-   First step LEAD: confirm every exam fact on OCR's specification (so far known only from search results)
-   (starting notes in `courses/lat/COURSE.md`).
+   Plan: `courses/lat/COURSE.md`; exam facts read on OCR's specification 2.0 (June 2026) and the June 2025 papers.
 11. **Engineering** (`eng`).
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
