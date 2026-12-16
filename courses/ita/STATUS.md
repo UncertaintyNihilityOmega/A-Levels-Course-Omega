@@ -1,6 +1,6 @@
 # STATUS: Italian Language and Literature
 
-Last: 2026-12-15 · FIX · READER/ORGANIZER items closed on ita.s.essay (works box, 40 per cent, one chosen-question-number instruction, glosses, Pirandello, spot-error and quiz fixes, hedges), ita.w.study, ita.w.paura (ending stated, Sergio order, seven families), ita.w.pantaloni (first-person narration, four roles, remoto to prossimo), ita.s.toitalian, ita.t4.liberation, and model answers moved from remoto to passato prossimo in ita.t4.regime, war, liberation, republic; check and phone pass
+Last: 2026-12-16 · READER · 32 reader items in batch 7 (ita.w.otherfilms to ita.x.mixed); READER.md covers every chapter except the two mocks
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -27,5 +27,5 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P20: reviewed 2026-12-12
 - P21: reviewed 2026-12-12
 - P22: reviewed 2026-12-12
-- READER: open
+- READER: done 2026-12-16
 - FINAL: open

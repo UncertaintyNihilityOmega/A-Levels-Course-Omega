@@ -13,9 +13,9 @@
 
 :::try Warm-up
 Q: Which Italian tense do you use to write about what happens in a film, in an essay? (from [Writing a critical essay in Italian](#ita.s.essay))
-A: The present: *Guido finge di essere un ispettore*, *Giosuè esce dal nascondiglio*. The film is described as if it were happening now, as for a novel.
+A: The present: *Guido finge di essere un ispettore*, *Giosuè esce dal nascondiglio* (Joshua comes out of his hiding place). The film is described as if it were happening now, as for a novel.
 Q: What do the three steps of a film sentence say? (from [How to study a literary work or a film](#ita.w.study))
-A: What we see or hear, how it is filmed, what it makes us feel or think. For example: *Quando Guido cammina verso il muro, la macchina da presa lo segue mentre fa l'occhiolino a Giosuè: il gesto comico diventa un addio.*
+A: What we see or hear, how it is filmed, what it makes us feel or think. For example: *Quando Guido cammina verso il muro, la macchina da presa lo segue mentre fa l'occhiolino a Giosuè: il gesto comico diventa un addio.* (*l'occhiolino* = the wink; *un addio* = a goodbye; "when Guido walks towards the wall, the camera follows him as he winks at Joshua: the comic gesture becomes a goodbye")
 Q: Complete with the right mood: *Credo che il film (essere) più importante di un semplice racconto di guerra.* (from [The subjunctive (1): present and past](#ita.g.subj1))
 A: *Credo che il film sia più importante di un semplice racconto di guerra.* After a verb of opinion (*credo che*) Italian uses the present subjunctive.
 :::
@@ -91,7 +91,7 @@ The examiners want the film analysed, not a history lecture. One precise sentenc
 
 ## The story in twelve sequences
 
-The film has two parts and a short ending. The table gives the story in twelve sequences, in order. The sequences and their order are confirmed by several summaries (Italian and English Wikipedia, school study guides) and by Pearson's 2025 documents; small details differ between summaries, and where they do I have left the detail out or told you to check the film. The third column says what each sequence is good evidence for.
+The film has two parts and a short ending. The table gives the story in twelve sequences, in order. The sequences and their order are confirmed by several summaries (Italian and English Wikipedia, school study guides) and by Pearson's 2025 documents; small details differ between summaries, and where they do, the table leaves the detail out or tells you to check the film. The third column says what each sequence is good evidence for.
 
 | No. | What happens | Good evidence for |
 |---|---|---|
@@ -109,7 +109,7 @@ The film has two parts and a short ending. The table gives the story in twelve s
 | 12. The morning | The next morning Giosuè comes out of hiding and sees a tank; an American soldier lifts him onto it. On the road he sees his mother among the freed prisoners, runs to her and, in her arms, shouts that they have won. The adult Giosuè's voice closes the story. | the ending; the meaning of the game; the narrator |
 
 :::warn Check the film for the details you plan to use
-Summaries disagree on small points, such as exactly how the loudspeaker message and the record for Dora are arranged, what Dottor Lessing's riddle is, and where exactly the shot is fired. The table above stays at the level that all the sources I could check agree on. Watch the film with the table in front of you and write in the margin the minute at which each sequence starts: an essay that places a scene precisely (*all'inizio del lager*, *nella scena della traduzione*) earns more credit than one that is vague.
+Summaries disagree on small points, such as exactly how the loudspeaker message and the record for Dora are arranged, what Dottor Lessing's riddle is, and where exactly the shot is fired. The table above stays at the level on which the summaries agree. Watch the film with the table in front of you and write in the margin the minute at which each sequence starts: an essay that places a scene precisely (*all'inizio del lager*, *nella scena della traduzione*) earns more credit than one that is vague.
 :::
 
 :::html
@@ -241,7 +241,7 @@ The AO3 range grid rewards "cinematic terminology" used consistently. A film ess
 
 ### Critics: does comedy diminish the horror?
 
-The film divided critics, and a student who knows the argument can use it in an answer on comedy or on the ending. Some reviewers, and the director Mel Brooks among them, were reported as saying that the film trivialised the suffering of the camps; others replied that the film is not about the camp but about the human spirit. The Hungarian writer and Auschwitz survivor Imre Kertész is reported as having said that those who see the film as a comedy have missed its point. These positions are reported by English Wikipedia and are useful as a pair: *per alcuni critici la commedia attenua l'orrore; per altri è il solo modo di raccontarlo a un bambino.* Do not attribute opinions to named critics unless you are sure; "some critics" is safe and enough.
+The film divided critics, and a student who knows the argument can use it in an answer on comedy or on the ending. Some critics said that the film trivialised the suffering of the camps; others replied that the film is not about the camp but about the human spirit, and that its irony does not deny the horror. The two positions are useful as a pair: *per alcuni critici la commedia attenua l'orrore; per altri è il solo modo di raccontarlo a un bambino.* In an essay, write "some critics ... others ..." and argue from scenes of the film, not from named critics.
 
 ## The key sequences at a glance
 
@@ -300,7 +300,7 @@ Final version: *Benché il campo sia un luogo di morte, Guido lo presenta a Gios
 
 ## How to plan a question on this film
 
-Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts.
+Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The six skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, theme, technique and statement have a skeleton each; genre or purpose follows "What the film shows or teaches"; title or symbol follows "Technique"; setting and context follow "A theme" (the place and the period in the first part, the camp and the ending). Structure is a form of technique with a skeleton of its own.
 
 :::key Skeletons for the families of question
 - **A theme** (*Analizza il tema della memoria*, *Esamina il tema della paternità*): (1) the theme in the first part; (2) the theme in the camp; (3) the theme in the ending; the film's final view.
@@ -313,7 +313,7 @@ Every question belongs to a family. Decide which, and use the skeleton. The skel
 
 ## Two full model essays, marked
 
-Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and indicative content is not exhaustive.
+Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg La vita è bella · *Esamina in che modo Benigni usa la commedia per parlare della persecuzione degli ebrei.*
 > **Introduzione.** Ne *La vita è bella* la commedia non nasconde la persecuzione: la rende visibile in un modo nuovo. Benigni usa il riso per smascherare il razzismo e per proteggere un bambino. Mostrerò che la commedia è lo strumento con cui il film trasforma un fatto storico in una domanda morale.
@@ -332,7 +332,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss of the hard parts.** *Smascherare* = to unmask; *la scritta* = the writing, the inscription; *l'ironia drammatica* = dramatic irony; *attenuare* = to soften; *l'occhiolino* = the wink; *pensabile* = something one can think about. No line is quoted: the evidence is scenes (the school lecture, the horse, the translation, the Barcarolle, the wink) that you must check in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -365,11 +365,11 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss.** *Il peso* = the weight; *il prologo* = the prologue; *la rottura* = the break; *la bugia* = the lie; *il divieto* = the ban; *a che fare con* = to do with. One short quotation is used, «Buongiorno principessa!», Guido's greeting to Dora (check the exact form in your copy).
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
-| AO4 | 15 / 20 | Band 13–16. It weighs the statement: two paragraphs for, two against, a verdict with a degree (*solo in parte*) and a conclusion that refines it (the parts are inseparable). The interpretations are justified. Not higher because the case for the first part's importance rests on general claims, not on a precise scene, and the "for" side stays at the level of the emotional impact. |
+| AO4 | 15 / 20 | Band 13–16. It weighs the statement: two paragraphs for, three against, a verdict with a degree (*solo in parte*) and a conclusion that refines it (the parts are inseparable). The interpretations are justified. Not higher because the case for the first part's importance rests on general claims, not on a precise scene, and the "for" side stays at the level of the emotional impact. |
 | AO3 range | 16 / 20 | Band 13–16: a hypothesis (*Se la prima parte mancasse… potrebbe credere*), a concession (*Tuttavia*), a causal *perché*, a relative with *il quale*, a subjunctive (*sia*), a comparison (*più forte*, *più importante*) and terminology (*struttura, simbolo, tragedia, commedia, tono*). Not higher: there is no finite passive (*è giustificata* is only an adjective here) and no future perfect; the film vocabulary is thin (no *montaggio*, *voce fuori campo*). |
 | AO3 accuracy | 9 / 10 | Band 9–10: accurate throughout. |
 | **Total** | **40 / 50** | |
@@ -412,7 +412,7 @@ Find the errors and say what they cost.
 
 **1.** *Penso che il finale è* → *sia*: a verb of opinion takes the subjunctive. It does not stop understanding, but it shows no complex language.
 **2.** *Guido a detto* → *ha detto*: *a* for *ha* is a grammatical spelling error, the same kind of slip that lost marks in the 2025 translation task.
-**3.** *Giosuè pensa che vince* → *vinca* (or *che ha vinto*): after *pensare che* the subjunctive, and the sequence of events is better expressed with the past: *pensa di aver vinto*.
+**3.** *Giosuè pensa che vince* → *vinca* (or *abbia vinto*, or *pensa di aver vinto*): after *pensare che* the subjunctive, and the sequence of events is better expressed with the past: *pensa di aver vinto*.
 
 There is also a fault that no correction of the grammar can fix: the paragraph states that the ending is sad (*molto triste*) without saying why it matters. It stays in the 5–8 band for AO4, and the slips, which would not stop a reader from understanding, keep accuracy in the middle bands. The fix: *Credo che il finale sia doloroso proprio perché Giosuè vince il gioco: la promessa del padre si avvera, ma il prezzo è la morte di Guido, che il bambino ancora non conosce.*
 :::
@@ -444,7 +444,7 @@ A: Indicative content (any arguable thesis that names a role): *Eliseo ha il ruo
 Q: ★★ *Esamina il ruolo della musica nel film.* Plan three paragraphs (one line each) and name a term for each.
 A: Indicative content: (1) Piovani's original score and its role in the comic tone (*colonna sonora*); (2) Offenbach's Barcarolle in the theatre: *musica diegetica* that joins Guido and Dora; (3) the Barcarolle as a record in the camp: the same music, a new context, a bridge between the parts (*contrasto, motivo ricorrente*). Credit any accurate additional use of music if the candidate explains its effect.
 Q: ★★ *Analizza l'importanza del cavallo nel film.* List three things the horse stands for and the scene for each.
-A: Indicative content: prejudice (the insult painted on it); love and freedom (Guido's entrance at the engagement party and the escape with Dora); the continuity between the home of Guido's family and the hostile world, since the horse belongs to the uncle. The best answers say that the same object carries both meanings and so joins comedy and persecution.
+A: Indicative content: prejudice (the insult painted on it); love and freedom (Guido's entrance at the engagement party and the escape with Dora); the dignity of Eliseo and the old Italy, whose horse is defaced (the engagement party). The best answers say that the same object carries both meanings and so joins comedy and persecution.
 Q: ★★ *Spiega perché Guido inventa il gioco del carro armato.* Give three reasons, each with a scene.
 A: Indicative content: to protect Giosuè from fear (the translation of the rules); to keep him quiet and hidden when the danger grows (the hiding at the end); to keep the family's love alive in the camp (the messages to Dora). Analysis: the game is both a lie and an act of love; it also shows how Guido's character in the first part (imagination) is used in the second.
 Q: ★★★ *«Il film ci insegna che l'immaginazione è più forte della realtà.» Valuta fino a che punto questa affermazione è giustificata.* Plan: points for, points against, verdict.
@@ -500,7 +500,7 @@ A: A model: *Nella prima parte le leggi razziali compaiono come scherzo e come i
 - Eliseo
 - Ferruccio
 - Rodolfo
-> Dora boards the train voluntarily to be with her husband and son; the 2025 report counts this among the evidence for love and for injustice (the family is separated).
+> Dora boards the train voluntarily to be with her husband and son; her choice is evidence for love and for injustice (the family is separated).
 ? Which description of Offenbach's Barcarolle in the film is correct?
 + Diegetic music: first heard in the theatre, then as a record in the camp
 - Music that only the audience hears, never the characters
@@ -521,13 +521,13 @@ A: A model: *Nella prima parte le leggi razziali compaiono come scherzo e come i
 - [ ] I can place the film in 1938–1945 with the dated facts that matter, in one precise sentence.
 - [ ] I can analyse at least three themes (injustice, imagination, fatherhood) with scenes from the first part, the second part and the ending.
 - [ ] I can name and use film techniques: voice-over, the two-part structure, music (diegetic), editing, set design, symbol and motif.
-- [ ] I can plan an answer to the six families of question (theme, character, what the film teaches, technique, structure, statement) in ten minutes.
+- [ ] I can plan an answer to the seven families of question (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement) in ten minutes, using the six skeletons.
 - [ ] I can write a 300–350-word essay in Italian with a thesis, A-P-A-C paragraphs and complex language, and mark it against the three grids.
 - [ ] I can avoid the narrative fault by turning every scene into an argument.
 :::
 
 :::recap
-- Paper 2 Section C: two essays of 300–350 words in all (one may be on a film, never two), 50 marks each (AO4 /20, AO3 range /20, AO3 accuracy /10). The essay must be on the film.
+- Paper 2 Section C: two essays of 300–350 words each (at most one on a film), 50 marks each (AO4 /20, AO3 range /20, AO3 accuracy /10). The essay must be on the film.
 - June 2025: *La vita è bella* was the most popular film. Questions: the theme of injustice (*Analizza*) and what the film teaches about human nature (*Esamina*). The report: use the *leggi razziali* and Guido's death; do not just retell.
 - Roberto Benigni, born 1952 near Arezzo; screenplay with Vincenzo Cerami; music Nicola Piovani; December 1997; Cannes Grand Prix 1998; three Oscars on 21 March 1999 (foreign film, best actor, score) from seven nominations.
 - History: racial laws 1938 (5 September, 17 November); the film begins in 1939; deportations from 1943 (Rome, 16 October, 1,259 arrested, 16 returned); 27 January is the Giorno della Memoria.

@@ -39,7 +39,7 @@ Notice what the report rewards: **a clear line on the question**, **the novel's 
 
 **Leonardo Sciascia** was born at Racalmuto, in the province of Agrigento in Sicily, on 8 January 1921, and died in Palermo on 20 November 1989. He began as an elementary-school teacher in his home town (Treccani) and wrote *Le parrocchie di Regalpetra* (1956), an inquiry in story form into the social roots of Sicily's backwardness. *Il giorno della civetta* followed in 1961. Later came *A ciascuno il suo* (1966), *Todo modo* (1974), *L'affaire Moro* (1978) and *Una storia semplice* (1989). In 1979 he was elected to the Chamber of Deputies on the lists of the Partito Radicale.
 
-The novel was written in the summer of 1960. An extract appeared in the review *Mondo Nuovo* on 9 October 1960, and Einaudi, the Turin publisher, brought out the book in 1961 in its series *I coralli*. The English translation of 1963 was called *Mafia Vendetta*; later editions use the title *The Day of the Owl*. The author said that the spark was a real crime: the murder in 1947, at Sciacca, of **Accursio Miraglia**, a Communist trade unionist (secretary of the Camera del Lavoro, the local labour office), shot in a street near his home on **4 January 1947**. The model for Captain Bellodi is said to be **Renato Candida**, a Carabinieri officer in Agrigento from 1955 to 1957, whose book on the Mafia Sciascia reviewed in 1957; the two became friends.
+The novel was written in the summer of 1960. An extract appeared in the review *Mondo Nuovo* on 9 October 1960, and Einaudi, the Turin publisher, brought out the book in 1961 in its series *I coralli*. The English translation of 1963 was called *Mafia Vendetta*; later editions use the title *The Day of the Owl*. The author said that the spark was a real crime: the murder in 1947, at Sciacca, of **Accursio Miraglia**, a Communist trade unionist (secretary of the Camera del Lavoro, the local labour office), shot in a street near his home on **4 January 1947**. The model for Captain Bellodi is said to be **Renato Candida**, a Carabinieri officer (the Carabinieri are the military police force with civilian duties) in Agrigento from 1955 to 1957, whose book on the Mafia Sciascia reviewed in 1957; the two became friends.
 
 :::def Il romanzo giallo / il romanzo poliziesco
 A detective novel: a crime (usually a murder), an investigator, clues, suspects and, by the end, the solution and the punishment of the guilty. In Italian *giallo* ("yellow") comes from the colour of the covers of a famous series of crime paperbacks. Examiners want you to say how *Il giorno della civetta* uses this form and how it breaks it.
@@ -54,7 +54,7 @@ The code of silence of the Mafia and of the society around it: you do not speak 
 :::
 
 :::warn Your own copy is the authority
-The novel is in copyright, so this chapter tells and analyses it in its own words. The plot comes from Pearson's 2025 mark scheme and examiners' report, from reference works and from several study guides, which disagree on small things: the spelling of some names (*Zicchinetta* or *Zecchinetta*, *Pizzuco* or *Pizzucco*), the order of some events, the number of chapters. Where I am not sure, I say so. Read the book, keep your copy open and check every detail, name and order of events that you plan to use. A wrong name or sequence costs credit; a precise reference to an episode is the best evidence you can give.
+The novel is in copyright, so this chapter tells and analyses it in its own words. The plot comes from Pearson's 2025 mark scheme and examiners' report, from reference works and from several study guides, which disagree on small things: the spelling of some names (*Zicchinetta* or *Zecchinetta*, *Pizzuco* or *Pizzucco*), the order of some events, the number of chapters. Where the sources differ, the chapter says so. Read the book, keep your copy open and check every detail, name and order of events that you plan to use. A wrong name or sequence costs credit; a precise reference to an episode is the best evidence you can give.
 :::
 
 ## Sicily and Italy around 1960: the world behind the novel
@@ -64,7 +64,7 @@ The novel is a book of its time, and Sciascia was angry about that time. In 1960
 :::key Dated facts to place the novel
 - **4 January 1947**: Accursio Miraglia, a Communist trade unionist, is shot dead at Sciacca in Sicily. Sciascia named this crime as the origin of the novel.
 - **9 October 1960**: an extract of the novel appears in *Mondo Nuovo*; the book follows in **1961** (Einaudi).
-- **20 December 1962**: law 1720 sets up the first parliamentary Antimafia Commission, officially the commission of inquiry into the Mafia phenomenon in Sicily. It worked until 1976. In other words, the Italian Parliament began to study the Mafia officially only about a year after Sciascia's book.
+- **20 December 1962**: law 1720 sets up the first parliamentary Antimafia Commission, officially the commission of inquiry into the Mafia phenomenon in Sicily. It worked until 1976. In other words, the Italian Parliament began to study the Mafia officially less than two years after Sciascia's book.
 - **1968**: Damiano Damiani directs the film *Il giorno della civetta*, with Franco Nero as Bellodi (the film is not examined).
 - **1982 and 1992**: the Rognoni–La Torre law and the murders of Falcone and Borsellino, the later history of the fight against the Mafia, told in [Theme 3: organised crime and the fight against the mafias](#ita.t3.crime).
 :::
@@ -88,11 +88,11 @@ The table gives the novel in nine stages. The order and the names are confirmed 
 | 5. The informer | **Calogero Dibella**, nicknamed *Parrinieddu*, a small man who lives between the Mafia and the police, talks to Bellodi and gives him the name of **Rosario Pizzuco**. Later Dibella is killed. | fear; the price of speaking; Bellodi's patience |
 | 6. The disappearance | **Paolo Nicolosi**, a vine-pruner, disappears. His wife **Rosa** goes to the Carabinieri and names **Diego Marchica**, nicknamed *Zicchinetta*, a known gunman, as the man her husband saw running away after the shots. Nicolosi is presumed dead. | the witness who is silenced; courage in a woman; the Mafia's reach |
 | 7. The arrests | Marchica, Pizzuco and the older boss **don Mariano Arena** are arrested. Bellodi uses cross-questioning and the bluff of confessions that have not been made. Arena's bank accounts and his links to politicians appear. | the detective method; the Mafia's money and politics |
-| 8. The dialogue | Bellodi and don Mariano Arena face each other. Arena sorts mankind into *uomini, mezz'uomini, ominicchi, pigliainculo* and *quaquaraquà*. Each man recognises an opponent worth respect. | the novel's moral centre; two codes of honour |
+| 8. The dialogue | Bellodi and don Mariano Arena face each other. Arena sorts mankind into five kinds, ranked from the real man to the worthless one: *uomini* (men), *mezz'uomini* (half-men), *ominicchi* (little men), *pigliainculo* (a coarse insult for a man who submits) and *quaquaraquà* (noisy nobodies). Each man recognises an opponent worth respect. | the novel's moral centre; two codes of honour |
 | 9. The collapse | The newspapers print photographs linking Arena to a minister and Parliament debates the affair. Bellodi is in Parma on leave. An alibi, built by respectable people, clears Marchica; the case against Pizzuco and Arena falls; Nicolosi's death is explained as a crime of passion. Bellodi decides in the Parma fog to go back to Sicily. | the defeat of justice; the ending; hope and pessimism |
 
 :::warn The ending needs your own reading
-The summaries agree that the three suspects go free, that Bellodi is away from Sicily and that he decides to go back. They differ on how the alibi is arranged and on the exact words and mood of the last page: two summaries give the last words as a determination to come back to Sicily and "break my head" on it (*Mi ci romperò la testa*), and one adds a bitter *Al diavolo la Sicilia*. Read the final pages twice and write down in your own words what Bellodi decides and why. An essay on the ending must not claim more than the text shows.
+The summaries agree that the three suspects go free, that Bellodi is away from Sicily and that he decides to go back. They differ on how the alibi is arranged. The last page is clear in its mood: Bellodi thinks bitterly *Al diavolo la Sicilia, al diavolo tutto* ("to hell with Sicily, to hell with everything"), yet the novel ends with his words *Mi ci romperò la testa* ("I will break my head on it"), a decision to go back and fight on. Read the final pages twice and write down in your own words what Bellodi decides and why. An essay on the ending must not claim more than the text shows.
 :::
 
 Stages 1 and 2 *establish the silence*; stages 3 to 7 are *the investigation*, each step costing something (an informer, a witness); stages 8 and 9 are *the confrontation and the collapse*. If you can say in one sentence what each of those three phases adds to the novel's argument, you have the shape of almost every essay.
@@ -218,7 +218,7 @@ The AO3 range grid rewards "literary terminology". These are the features you mu
 
 **Language.** The prose is spare and direct, without rhetorical emphasis, but dense: nothing is wasted. Analyse what is *not* said; the omission of commentary is as important as the sentences. Look in your copy at how officials, politicians and ordinary people speak differently, and use one example.
 
-**The title and epigraph.** *Il giorno della civetta* means "the day of the owl". Most of the sources I found say that the title and the epigraph come from Shakespeare's *Henry VI* (*Enrico VI*): «come la civetta quando di giorno compare» ("like the owl when it appears by day"). One summary attributes the line to *Macbeth* instead, so check the epigraph in your edition and name the play only if you are sure. The owl is a night bird, so the image of an owl by day is the image of something that normally hides and now shows itself. Two readings are useful, and the best essays use both. **Sciascia's own gloss**, as study guides report it: the Mafia once worked in secret and now acts openly, in the light, certain of protection. **Pearson's mark scheme (8(b))**: the title refers to the time when the Mafia operates, a hint of the covert and predatory nature of corruption. The two readings point in slightly different directions (open or hidden), and you can say so: the novel shows power that is visible in the square at dawn and still cannot be touched.
+**The title and epigraph.** *Il giorno della civetta* means "the day of the owl". The title and the epigraph come from Shakespeare's *Henry VI*, Part 3 (*Enrico VI*, Act 5, scene 4), where Somerset says that whoever will not fight for the cause should go home to bed and, "like the owl by day", be mocked and wondered at if he dares to appear. The epigraph of the Italian edition is «come la civetta quando di giorno compare» ("like the owl when it appears by day"). The owl is a night bird, so the image of an owl by day is the image of something that normally hides and now shows itself. Two readings are useful, and the best essays use both. **Sciascia's own gloss**, as study guides report it: the Mafia once worked in secret and now acts openly, in the light, certain of protection. **Pearson's mark scheme (8(b))**: the title refers to the time when the Mafia operates, a hint of the covert and predatory nature of corruption. The two readings point in slightly different directions (open or hidden), and you can say so: the novel shows power that is visible in the square at dawn and still cannot be touched.
 
 :::key Analytical vocabulary for this novel
 | Italian | English |
@@ -260,11 +260,11 @@ Use this table to find evidence quickly. "Early", "middle" and "late" are safer 
 
 ## Quotations: collect your own
 
-The novel is in copyright, and a short, exact quotation is a bonus in an essay, not a requirement; the examiners' reports reward precise reference to episodes. If you quote, quote a phrase of a few words copied from **your own edition**, never from memory. Of the lines that I found reproduced in more than one source, these are the only ones used in this chapter, and each one is a short phrase to **check in your copy** before you rely on it:
+The novel is in copyright, and a short, exact quotation is a bonus in an essay, not a requirement; the examiners' reports reward precise reference to episodes. If you quote, quote a phrase of a few words copied from **your own edition**, never from memory. These are the only lines used in this chapter; each is a short phrase that several sources reproduce, and you should **check it in your copy** before you rely on it:
 
 - the epigraph, «come la civetta quando di giorno compare» (see the title above);
-- Arena's list of five kinds of people: *uomini*, *mezz'uomini*, *ominicchi*, *pigliainculo* (a coarse insult) and *quaquaraquà* (a noisy nobody, from the sound of a duck's quack), which begins, in the sources I found, with Arena saying that he has *una certa pratica del mondo* (a certain experience of the world);
-- Bellodi's last words in the summaries: *Mi ci romperò la testa* ("I will break my head on it").
+- Arena's list of five kinds of people: *uomini*, *mezz'uomini*, *ominicchi*, *pigliainculo* (a coarse insult) and *quaquaraquà* (a noisy nobody, from the sound of a duck's quack), which begins with Arena saying that he has *una certa pratica del mondo* (a certain experience of the world);
+- Bellodi's last words, at the end of the novel: *Mi ci romperò la testa* ("I will break my head on it").
 
 Make a table in your notebook with these rows, and write into each a short phrase from your own copy, with chapter and page:
 
@@ -304,7 +304,7 @@ Final version: *Benché Bellodi voglia la giustizia, il caso che aveva risolto v
 
 ## How to plan a question on this novel
 
-Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts.
+Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The five skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, theme, genre or purpose, and statement have a skeleton each; title or symbol, technique, and setting and context follow "How is X created?".
 
 :::key Skeletons for the families of question
 - **A character** (*Analizza il ruolo di… / Esamina la figura di…*): (1) what the character does; (2) what the character shows about a theme (the law, the Mafia, silence); (3) how the character changes the story or another character; link to the context.
@@ -316,24 +316,23 @@ Every question belongs to a family. Decide which, and use the skeleton. The skel
 
 ## Two full model essays, marked
 
-Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and indicative content is not exhaustive.
+Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg Il giorno della civetta · *Analizza il ruolo del dialogo tra il capitano Bellodi e don Mariano Arena nel romanzo.*
-> **Introduzione.** Nel *Giorno della civetta* il dialogo tra il capitano Bellodi e don Mariano Arena occupa il centro del romanzo, perché mette a confronto due idee opposte di ordine: la legge dello Stato e la legge della mafia. Sosterrò che la scena dà un volto al male, mostra un rispetto reciproco che non è complicità e prepara un finale in cui la verità non basta a vincere.
+> **Introduzione.** Nel *Giorno della civetta* il dialogo tra il capitano Bellodi e don Mariano Arena occupa il centro del romanzo, perché mette a confronto due idee opposte di ordine: la legge dello Stato e la legge della mafia. Sosterrò che la scena dà un volto al male, mostra un rispetto reciproco che non è complicità, ne capovolge il modello del giallo e prepara un finale in cui la verità non basta a vincere.
 >
 > Il dialogo ha anzitutto la funzione di dare un volto alla mafia. Fino a quel momento il lettore ne ha visto soltanto gli effetti: silenzio, un informatore ucciso, un uomo scomparso. Quando Arena parla, la mafia ha una filosofia: la sua classificazione degli uomini, dagli *uomini* ai *quaquaraquà*, rivela un codice morale coerente e mostruoso. Poiché il narratore non commenta, il lettore non può respingere Arena come un semplice delinquente.
 >
-> In secondo luogo la scena mette in gioco un rispetto reciproco. Bellodi, che ha arrestato Arena, lo interroga con calma e fermezza, e il boss riconosce in lui un avversario degno, per onestà e coerenza. Ne nasce uno scontro non tra un buono e un cattivo qualunque, ma tra due uomini intelligenti. Se Arena fosse soltanto un criminale rozzo, la vittoria della mafia sembrerebbe meno inquietante.
+> In secondo luogo la scena mette in gioco un rispetto reciproco. Bellodi, che ha arrestato Arena, lo interroga con calma e fermezza, e il boss riconosce in lui un avversario degno, per onestà e coerenza. Se Arena fosse soltanto un criminale rozzo, la vittoria della mafia sembrerebbe meno inquietante.
 >
 > Inoltre la forma del dialogo imita l'interrogatorio finale del romanzo giallo, ma ne capovolge il risultato. Nel giallo classico la conversazione precede la confessione; qui Arena non confessa, e la partita si decide altrove, dove le prove vengono smontate. Il dialogo è dunque il momento in cui Bellodi sembra vincere e, per ironia, quello che precede la sua sconfitta.
 >
 > Infine la scena rende più amaro il finale. Quando Bellodi, a Parma, apprende che un alibi ha liberato gli imputati, il lettore capisce che la decisione di tornare in Sicilia non nasce dall'ingenuità: il capitano sa bene chi ha davanti.
 >
 > **Conclusione.** In conclusione, il dialogo è il cuore morale del romanzo: dà alla mafia un'intelligenza, a Bellodi un avversario degno e al lettore la certezza che la giustizia, per vincere, dovrà fare più che arrestare. Benché la scena si chiuda senza una confessione, il suo effetto resta.
-
 **English gloss of the hard parts.** *Dare un volto* = to give a face to; *coerente* = consistent; *delinquente* = criminal; *rozzo* = crude; *capovolge* = turns upside down; *smontate* = taken apart; *ingenuità* = naivety. The essay uses the five words of Arena's list only in short form (*uomini*, *quaquaraquà*), as words to check in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -342,7 +341,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 | AO3 accuracy | 9 / 10 | Band 9–10: accurate throughout; any slip would not hinder understanding. |
 | **Total** | **41 / 50** | A secure upper-band essay on all three grids. |
 
-**What makes the argument work.** The thesis names three functions, and the four paragraphs follow them in order: the face of evil, the mutual respect, the subverted genre, the effect on the ending. Each paragraph begins with a claim, uses one piece of evidence from the plot and ends on an effect (the A-P-A-C shape from [Writing a critical essay in Italian](#ita.s.essay)).
+**What makes the argument work.** The thesis names four functions, and the four paragraphs follow them in order: the face of evil, the mutual respect, the subverted genre, the effect on the ending. Each paragraph begins with a claim, uses one piece of evidence from the plot and ends on an effect (the A-P-A-C shape from [Writing a critical essay in Italian](#ita.s.essay)).
 :::
 
 :::html
@@ -350,25 +349,26 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 :::
 
 :::eg Il giorno della civetta · *«Bellodi è un eroe sconfitto.» Valuta fino a che punto questa affermazione è giustificata.*
-> **Introduzione.** L'affermazione è giustificata soltanto in parte. Nel romanzo di Sciascia il capitano Bellodi fallisce sul piano giudiziario: gli imputati tornano liberi e lui è allontanato dalla Sicilia. Tuttavia la sua sconfitta non è né totale né definitiva. Sosterrò che l'etichetta descrive il risultato dei fatti, ma non il significato del romanzo.
+> **Introduzione.** L'affermazione è giustificata soltanto in parte. Nel romanzo di Sciascia il capitano Bellodi fallisce sul piano giudiziario: gli imputati tornano liberi e lui è lontano dalla Sicilia. Tuttavia la sua sconfitta non è né totale né definitiva. Sosterrò che l'etichetta descrive il risultato dei fatti, ma non il significato del romanzo.
 >
 > Gli argomenti a favore sono forti. Bellodi arresta Marchica, Pizzuco e don Mariano Arena e ottiene i nomi con un lavoro paziente; ma mentre si trova a Parma, in licenza, un alibi costruito da persone rispettabili smonta l'accusa. L'informatore Dibella viene ucciso, Paolo Nicolosi scompare e la sua morte è attribuita a un delitto passionale: il sistema difende sé stesso con la violenza e con la menzogna. Se Bellodi fosse un eroe vittorioso, il romanzo finirebbe con una condanna; finisce, invece, con la liberazione dei colpevoli.
 >
-> La sconfitta nasce anche dalle pressioni politiche. Le scene di Roma mostrano che uomini potenti vogliono il suo allontanamento e che l'indagine disturba interessi i quali arrivano fino a un ministro. Bellodi, un capitano venuto dal Nord e privo di protezioni, non ha contro la sola mafia, ma uno Stato che dovrebbe sostenerlo.>
+> La sconfitta nasce anche dalle pressioni politiche. Le scene di Roma mostrano che uomini potenti vogliono il suo allontanamento e che l'indagine disturba interessi i quali arrivano fino a un ministro. Bellodi, un capitano venuto dal Nord e privo di protezioni, non ha contro la sola mafia, ma uno Stato che dovrebbe sostenerlo.
+>
 > Eppure il personaggio non è spezzato. Bellodi rifiuta la violenza e le scorciatoie illegali, e perfino don Mariano Arena riconosce in lui un avversario degno: la sua autorità morale esce intatta dal confronto. È una vittoria di altro genere, perché il capitano non vince in tribunale, ma impedisce al lettore di considerare normale ciò che vede.
 >
 > Soprattutto, nelle ultime pagine, a Parma, Bellodi decide di tornare in Sicilia e lo dice con parole di ostinazione. Un eroe sconfitto, nel senso tradizionale, accetterebbe la perdita; Bellodi invece trasforma la sconfitta in un impegno. Se la sua lotta finisse a Parma, l'affermazione sarebbe corretta; ma il finale resta aperto e il verbo della sua promessa è al futuro.
 >
 > **Conclusione.** In conclusione, Bellodi è sconfitto nei fatti, ma non nella coscienza: Sciascia sostituisce l'eroe vittorioso del giallo con un uomo che perde e continua. L'affermazione è dunque vera per i risultati, ma falsa per il senso del libro.
 
-**English gloss.** *Allontanato* = removed (from a post); *in licenza* = on leave; *smonta* = takes apart; *delitto passionale* = crime of passion; *scorciatoie* = shortcuts; *spezzato* = broken; *ostinazione* = stubbornness. The essay gives no direct quotation: its evidence is episodes (the arrests, the alibi, Dibella, Nicolosi, the scenes in Rome, the end in Parma) that you must check in your copy; the *crime of passion* explanation is one that the summaries give for Nicolosi's death.
+**English gloss.** *Allontanamento* = removal (from a post); *in licenza* = on leave; *smonta* = takes apart; *delitto passionale* = crime of passion; *scorciatoie* = shortcuts; *spezzato* = broken; *ostinazione* = stubbornness. The essay gives no direct quotation: its evidence is episodes (the arrests, the alibi, Dibella, Nicolosi, the scenes in Rome, the end in Parma) that you must check in your copy; the *crime of passion* explanation is one that the summaries give for Nicolosi's death.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
 | AO4 | 16 / 20 | Band 13–16, at its top. It weighs the statement: two paragraphs in favour, two against, a verdict with a degree (*soltanto in parte*) and a refined conclusion (true for results, false for meaning). Interpretations are justified by episodes. Not higher because the evidence is not located in the book (no *all'inizio / nel finale* anchors for several points) and the paragraph on Bellodi's moral authority rests on a single detail. |
-| AO3 range | 16 / 20 | Band 13–16: a hypothesis (*Se… fosse… finirebbe*), a concession (*Tuttavia*, *Eppure*), a relative with *i quali*, a passive (*è allontanato*, *viene ucciso*, *è attribuita*), a conditional (*accetterebbe*) and terminology (*imputati, alibi, informatore, giallo, Stato*). Not higher: no future perfect and no reported speech. |
+| AO3 range | 16 / 20 | Band 13–16: a hypothesis (*Se… fosse… finirebbe*), a concession (*Tuttavia*, *Eppure*), a relative with *i quali*, a passive (*viene ucciso*, *è attribuita*), a conditional (*accetterebbe*) and terminology (*imputati, alibi, informatore, giallo, Stato*). Not higher: no future perfect and no reported speech. |
 | AO3 accuracy | 9 / 10 | Band 9–10: accurate throughout. |
 | **Total** | **41 / 50** | |
 :::
@@ -444,7 +444,7 @@ A: Indicative content: (1) the alternation of narrative and dialogue and the ano
 Q: ★★ *Analizza il tema della legalità nel romanzo.* List four episodes in order and say what each shows.
 A: Indicative content, in the order of the novel: Bellodi's arrival and refusal of the town's silence (law against omertà); the questioning of Dibella and of Rosa Nicolosi (patient, non-violent method); the arrests (the law succeeds on paper); the alibi and the releases (the law is defeated by the system). The best answers conclude that the novel defends the rule of law while showing how fragile it is.
 Q: ★★ *Spiega perché la mafia, nel romanzo, ha bisogno della politica.* Give three reasons, each with an episode.
-A: Indicative content: protection from investigation (the scenes in Rome); a way to move or silence the investigator (the pressure to remove Bellodi); a source of money and contracts (the victim Colasberna is killed over pressure connected with contracts, as the summaries say). Analysis: the Mafia is shown as part of the State's power, not outside it.
+A: Indicative content: protection from investigation (the scenes in Rome); a way to move or silence the investigator (the pressure to remove Bellodi); a way to make the arrests fall (the press photographs linking Arena to a minister and the debate in Parliament, after which the case against the suspects collapses). Analysis: the Mafia is shown as part of the State's power, not outside it.
 Q: ★★★ *«Il romanzo mostra una Sicilia che non vuole cambiare.» Valuta fino a che punto questa affermazione è giustificata.* Plan: points for, points against, verdict.
 A: Indicative content: For: the silence of the bus driver, the conductor and the street seller; the town that tolerates the Mafia; the anonymous gossip. Against: Rosa Nicolosi speaks; Dibella talks; Colasberna refused to pay; the problem reaches Rome, so it is national, not only Sicilian; Bellodi's decision to return shows that change is still wanted. Verdict: *in parte giustificata*: fear and habit are strong, but the novel shows people who do want change and are crushed.
 Q: ★★★ *Esamina il significato del titolo e dell'epigrafe.* Write the introduction (about 45 words).
@@ -459,7 +459,7 @@ H: Define *pessimista*: the guilty win, or there is no hope at all?
 H: Use the end: the case collapses and the captain chooses to go back.
 A: Indicative content: a thesis such as *è pessimista sui risultati, non sulla volontà*. For: the alibi, the releases, Dibella's and Nicolosi's fates, political protection, the omertà. Against: Rosa Nicolosi's speech, Dibella's choice to talk, Bellodi's decision to return, the novel itself as an act of denunciation. A top-band answer defines the term, weighs both sides, and ends with a verdict with a degree.
 Q: ★★★ Compare in four sentences the Mafia that you meet in the novel with the Mafia of Theme 3 (the maxi-trial and the murders of 1992), and say what the novel gains by showing it in 1960.
-A: A model: *Nel romanzo del 1960 la mafia vive nel silenzio e nella protezione politica, e lo Stato nega che esista; trent'anni dopo, con il maxiprocesso e le stragi del 1992, la mafia è un nemico che lo Stato combatte apertamente. Il libro di Sciascia anticipa questa svolta perché descrive i meccanismi, l'omertà, la complicità, che le inchieste successive avrebbero dimostrato. Per questo il suo valore è civile oltre che letterario. Il lettore capisce che la giustizia comincia quando la società smette di tacere.*
+A: A model: *Nel romanzo del 1960 la mafia vive nel silenzio e nella protezione politica, e lo Stato nega che esista; più di vent'anni dopo, con il maxiprocesso e le stragi del 1992, la mafia è un nemico che lo Stato combatte apertamente. Il libro di Sciascia anticipa questa svolta perché descrive i meccanismi, l'omertà, la complicità, che le inchieste successive avrebbero dimostrato. Per questo il suo valore è civile oltre che letterario. Il lettore capisce che la giustizia comincia quando la società smette di tacere.*
 :::
 
 :::quiz
@@ -475,12 +475,12 @@ A: A model: *Nel romanzo del 1960 la mafia vive nel silenzio e nella protezione 
 - A historical novel on the Risorgimento
 - A comic novel about a Sicilian town
 > The examiners' report and the mark scheme say it is ostensibly a detective novel but more: the investigation succeeds and justice does not.
-? What does the title *Il giorno della civetta* refer to, according to the sources?
-+ An image from Shakespeare's *Henry VI* of an owl, a night bird, seen by day
+? What does the title *Il giorno della civetta* refer to?
++ An owl, a night bird, appearing by day (the epigraph, from Shakespeare's *Henry VI*)
 - A real day in 1947 when an owl was seen at Sciacca
 - A Sicilian proverb about hunting
 - The name of the town where the murder takes place
-> The epigraph and the title come, in most sources, from a line about an owl appearing by day; check the edition.
+> The epigraph and the title come from a line of Shakespeare's *Henry VI* about an owl appearing by day.
 ? What does the code of omertà make impossible in the novel?
 + Collecting witnesses' evidence, so that the guilty can be tried
 - The arrival of the Carabinieri
@@ -520,7 +520,7 @@ A: A model: *Nel romanzo del 1960 la mafia vive nel silenzio e nella protezione 
 - [ ] I can analyse at least three themes (omertà, corruption and political protection, justice and the individual) with episodes from the beginning, middle and end.
 - [ ] I can explain how the novel uses and breaks the detective-novel form, and say why that matters.
 - [ ] I can name and use the narrative techniques: the impersonal narrator, dialogue and anonymity, irony, the three places, the title and epigraph.
-- [ ] I can plan an answer to the five families of question (character, theme, genre, how is X created, statement) in ten minutes.
+- [ ] I can plan an answer to the seven families of question (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement) in ten minutes, using the five skeletons.
 - [ ] I can write a 300–350-word essay in Italian with a thesis, A-P-A-C paragraphs and complex language, and mark it against the three grids.
 :::
 

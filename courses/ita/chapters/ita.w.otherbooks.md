@@ -41,7 +41,7 @@ Each work in Section B has a choice of two questions, (a) or (b), set and answer
 :::
 
 :::warn Your own copy is the authority
-These guides retell and analyse in their own words. The books are in copyright (Pirandello's play is in the public domain in Italy, but quote only short lines anyway). Plot details come from Pearson's 2025 papers, from reference works and from several summaries, which differ on small points. Where I could not confirm a detail, I say so and tell you to check your copy. Read the book, keep it open, and write the chapter or page beside every episode you plan to use.
+These guides retell and analyse in their own words. The books are in copyright (Pirandello's play is in the public domain in Italy, but quote only short lines anyway). Plot details come from Pearson's 2025 papers, from reference works and from several summaries, which differ on small points. Where a detail could not be confirmed, the chapter says so and tells you to check your copy. Read the book, keep it open, and write the chapter or page beside every episode you plan to use.
 :::
 
 ## *Marcovaldo* (Italo Calvino, 1963)
@@ -123,7 +123,7 @@ A fragmented or non-linear narrative: the story is not told in the order in whic
 
 The novel is set in an unnamed country after a war. The summaries give the following sequence, but they differ in details, so check your copy.
 
-1. **Part One.** At night, a car reaches the old farm of **Manuel Roca** at **Mato Rujo**. Three men are inside it (the summaries I found name Salinas, el Gurre and Tito). They come for revenge for something Roca is held responsible for in the war (the summaries differ; check why). Roca and his son are killed. His young daughter **Nina**, whom the father told to hide in a trapdoor, sees and hears it. One of the three, **Tito**, finds her and spares her: he does not tell the others (the 2025 mark scheme says that "Tito spares Nina at the beginning").
+1. **Part One.** At night, a car reaches the old farm of **Manuel Roca** at **Mato Rujo**. Three men are inside it (the summaries name Salinas, el Gurre and Tito). They come for revenge for something Roca is held responsible for in the war (the summaries differ; check why). Roca and his son are killed. His young daughter **Nina**, whom the father told to hide in a trapdoor, sees and hears it. One of the three, **Tito**, finds her and spares her: he does not tell the others (the 2025 mark scheme says that "Tito spares Nina at the beginning").
 2. **Part Two.** Many years later Nina, now a woman, finds Tito, an old man. They talk, and the conversation takes them back through the past up to the event that marked both. At the end, according to the 2025 mark scheme, Nina decides not to kill Tito but to make peace with him; some summaries add that they then go to a hotel and spend the night together. Read the last pages twice and write down exactly what Nina does and says.
 
 ### The characters
@@ -163,7 +163,7 @@ Do not tell the story from start to end: the exam rewards the *effect* of the st
 
 ### The author and the book
 
-**Natalia Ginzburg** was born Natalia Levi in Palermo on 14 July 1916 and died in Rome on 8 October 1991 (Italian Wikipedia; some references give the 7th, the night of her death). Her family moved to Turin in 1919, when her father, the histologist Giuseppe Levi, took a post at the university. In 1938 she married the anti-Fascist Leone Ginzburg, who was sent into internal exile in Pizzoli, in Abruzzo, from 1940 to 1943 (she and the children went with him), and died in 1944 after torture in prison. She worked for Einaudi, and in 1983 she was elected to the Chamber of Deputies as an independent.
+**Natalia Ginzburg** was born Natalia Levi in Palermo on 14 July 1916 and died in Rome on 8 October 1991 (Treccani). Her family moved to Turin in 1919, when her father, the histologist Giuseppe Levi, took a post at the university. In 1938 she married the anti-Fascist Leone Ginzburg, who was sent into internal exile in Pizzoli, in Abruzzo, from 1940 to 1943 (she and the children went with him), and died in 1944 after torture in prison. She worked for Einaudi, and in 1983 she was elected to the Chamber of Deputies as an independent.
 
 *Lessico famigliare* ("family lexicon") was published by Einaudi in 1963 and won the Premio Strega, Italy's best-known literary prize, in the same year. It is usually called an autobiographical novel or a family chronicle, and Ginzburg herself says it is not an autobiography but a book about the people of her life. It covers roughly the 1920s to the early 1950s. English titles are *Family Sayings* (1967) and *Family Lexicon* (2017).
 
@@ -250,7 +250,7 @@ A coming-of-age novel: it follows a young character's growth towards adulthood t
 
 ### Technique
 
-The novel mixes **high and popular culture**: the sources note references to rock (the Red Hot Chili Peppers, the Sex Pistols, the Clash) and to books and writers (Tondelli, Leopardi, Salinger, Kerouac), which mark it as a typical product of postmodern taste. The book is full of **youth language and pop references**, which give the sense of a real generation; check in your copy how the narrator speaks and whether he addresses the reader. The **title** is the first example of the technique: a piece of music news used as a symbol of leaving a group, that is, a conformist world. Useful terms: *il romanzo di formazione*, *il linguaggio giovanile*, *la cultura pop*, *il riferimento musicale*, *la ribellione*, *l'amore platonico*.
+The novel mixes **high and popular culture**: the sources note references to rock (the Red Hot Chili Peppers, the Sex Pistols, the Clash) and to books and writers (Tondelli, Leopardi, Salinger, Kerouac), which mark it as a typical product of postmodern taste (playing with high and popular culture). The book is full of **youth language and pop references**, which give the sense of a real generation; check in your copy how the narrator speaks and whether he addresses the reader. The **title** is the first example of the technique: a piece of music news used as a symbol of leaving a group, that is, a conformist world. Useful terms: *il romanzo di formazione*, *il linguaggio giovanile*, *la cultura pop*, *il riferimento musicale*, *la ribellione*, *l'amore platonico*.
 
 ### Two typical questions
 
@@ -281,19 +281,19 @@ Theatre about theatre: a play that shows its own making (rehearsal, actors, dire
 
 ### The story and the structure
 
-The play begins on a bare stage during a rehearsal of another Pirandello play, *Il giuoco delle parti*. The **Capocomico** (the director-manager of the company) is working with the actors when **six characters** appear. They say that their author created them and then abandoned the drama he had begun, and they ask the director to stage it. The summaries and the text give the following sequence:
+The play begins on a bare stage during a rehearsal of another Pirandello play, *Il giuoco delle parti* (*The Rules of the Game*). The **Capocomico** (the director-manager of the company) is working with the actors when **six characters** appear. They say that their author created them and then abandoned the drama he had begun, and they ask the director to stage it. The summaries and the text give the following sequence:
 
 1. **The arrival.** The six characters enter in a strange, faint light; the stage direction of the 1921 text says that the light seems to come from them and is a trace of their "fantastic" reality. The Father explains that they are "in search of an author".
 2. **Their story.** The **Father** and **Mother** separated; the Mother had three children with another man (the **Stepdaughter**, the **Boy** and the **Child**, who do not all speak); the Father and the Stepdaughter met in the shop of **Madama Pace**, a dressmaker who procures girls, where the Mother's arrival stopped a disaster.
 3. **The rehearsal of the scene.** The actors try to play the scene; the characters object that they are imitating badly; the director lets the characters play it themselves. Madama Pace is made to enter by the Father's props (a stage direction: she comes in by the door at the back).
 4. **The garden.** The family now lives with the Father; the **Son** rejects them. The Child drowns in a fountain and the Boy shoots himself behind the trees (the 1921 stage direction records a revolver shot).
-5. **The end.** The director ends the rehearsal; the 1921 text finishes with the director's complaint that they have made him lose a day (the exact line is *«E mi hanno fatto perdere una giornata!»*; check it in your edition). In the 1925 version, as Italian Wikipedia reports, a green light throws the shadows of four of the characters on the director, who flees; the editions differ, so say which you are using.
+5. **The end.** The director ends the rehearsal; the 1921 text finishes with the director's complaint that they have made him lose a day (the line is *«E mi hanno fatto perdere una giornata!»*, "and they have made me lose a day"; check it in your edition). In the 1925 version, as Italian Wikipedia reports, a green light throws the shadows of four of the characters on the director, who flees; the editions differ, so say which you are using.
 
-Editions divide the play differently: one reference work says it has no acts, only two apparently random interruptions, while the 1921 text has the director calling for the curtain at the end of a first act and announcing a second. Check how your edition divides it, and use the divisions of your own copy when you locate evidence.
+The play has no printed acts or scenes: two interruptions split it into three parts (the 1921 text has the director call for the curtain at the end of what he calls a first act and then announce a second). Check how your edition shows the divisions, and use them when you locate evidence.
 
 ### The characters
 
-**The Father** is the philosopher of the play: he explains that a character has a life of its own and cannot be changed, and that one can be a "character" in the sense of a fixed role (*«E che si nasce anche personaggi!»* in the 1921 text). **The Stepdaughter** is the most passionate figure: she accuses the Father and insists on playing her scene. **The Mother** is silent suffering. **The Son** is the one who refuses the drama. **The Boy and the Child** are mute figures whose deaths end the drama. **Madama Pace** is the woman who appears by stage magic. **The Capocomico** and **the actors** represent the theatre as a trade, with rules and illusions.
+**The Father** is the philosopher of the play: he explains that a character has a life of its own and cannot be changed, and that one can be a "character" in the sense of a fixed role (*«E che si nasce anche personaggi!»*, "one is even born a character", in the 1921 text). **The Stepdaughter** is the most passionate figure: she accuses the Father and insists on playing her scene. **The Mother** is silent suffering. **The Son** is the one who refuses the drama. **The Boy and the Child** are mute figures whose deaths end the drama. **Madama Pace** is the woman who appears by stage magic. **The Capocomico** and **the actors** represent the theatre as a trade, with rules and illusions.
 
 ### The themes
 
@@ -306,7 +306,7 @@ Editions divide the play differently: one reference work says it has no acts, on
 
 ### Technique
 
-**The stage directions** are the 2025 question 6(a) and a favourite topic. The mark scheme gives three functions: they give instructions on the attitudes and emotions of the characters and show their inner tensions; they create the atmosphere of "theatre in the theatre" and the duality of reality and fiction (they introduce a metatheatrical element); and they manage time and space, marking the transition between "real" life and the drama on the stage. Examples to find in your copy: the bare stage at the start, the faint light of the characters' entrance, Madama Pace's entrance, the revolver shot and (in the 1925 edition) the green light of the end. The **play within the play** and the **metatheatre** put the audience inside the question "what is real?". The **interruptions** and the repeated *«Sipario!»* of the director break the illusion on purpose. **Dialogue as argument**: the Father's long speeches develop the ideas; the Stepdaughter's replies make them concrete. Useful terms: *il metateatro*, *la didascalia*, *il teatro nel teatro*, *la quarta parete*, *l'illusione*, *la finzione*, *il personaggio*.
+**The stage directions** are the 2025 question 6(a) and a favourite topic. The mark scheme gives three functions: they give instructions on the attitudes and emotions of the characters and show their inner tensions; they create the atmosphere of "theatre in the theatre" and the duality of reality and fiction (they introduce a metatheatrical element); and they manage time and space, marking the transition between "real" life and the drama on the stage. Examples to find in your copy: the bare stage at the start, the faint light of the characters' entrance, Madama Pace's entrance, the revolver shot and (in the 1925 edition) the green light of the end. The **play within the play** and the **metatheatre** put the audience inside the question "what is real?". The **interruptions** and the repeated *«Sipario!»* ("Curtain!") of the director break the illusion on purpose. **Dialogue as argument**: the Father's long speeches develop the ideas; the Stepdaughter's replies make them concrete. Useful terms: *il metateatro*, *la didascalia*, *il teatro nel teatro*, *la quarta parete* (the fourth wall), *l'illusione*, *la finzione*, *il personaggio*.
 
 ### Two typical questions
 
@@ -340,6 +340,8 @@ Do not retell the family story: the examiners say answers on the play were "very
 - **A theme** (*Analizza il tema di… / Esamina l'importanza di…*): the theme at the start, the turning point and the end; the work's final view.
 - **Form or technique** (*Esamina lo stile / la struttura / la funzione delle didascalie*): name the technique; its effect on the reader or audience; its link to a theme.
 - **A statement** (*Valuta fino a che punto…*): points for; points against; a verdict with a degree (*in parte, in gran parte, solo in minima parte*).
+
+The four skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, theme, form or technique, and statement have a skeleton each; title or symbol follows "Form or technique" (what the title or motif does and how); setting and context, and genre or purpose, follow "A theme".
 :::
 
 ## Spot the error and the weak paragraph
@@ -376,7 +378,7 @@ Student's paragraph:
 :::
 
 :::eg Choose your work in ten minutes
-Read the table and ask three questions: *Which form do I enjoy (stories, a short novel, a family memoir, a teenage novel, a play)? Which themes can I argue about (nature and the city, revenge, memory, adolescence, reality and illusion)? How much can I read, and how closely?*
+Read the five guides above and ask three questions: *Which form do I enjoy (stories, a short novel, a family memoir, a teenage novel, a play)? Which themes can I argue about (nature and the city, revenge, memory, adolescence, reality and illusion)? How much can I read, and how closely?*
 
 - If you like short episodes and a clear pattern: *Marcovaldo* (20 stories, easy to revise one by one).
 - If you like a short, intense plot and structure: *Senza sangue* (two parts, a few characters, a question of form).

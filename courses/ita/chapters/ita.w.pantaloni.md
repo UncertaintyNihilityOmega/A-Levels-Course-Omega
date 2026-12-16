@@ -190,7 +190,7 @@ Eight themes is too many to learn equally. Choose **three**, for example gender 
 
 ## Form and narrative technique
 
-**Point of view.** Annetta is the narrator: she tells her own story in the first person (*io*), so we know only what she sees, feels and understands. The reader sees the village through her eyes, so the injustice is *felt*, not argued. The story is told simply and directly, in a young person's voice, and some critics find it simple, even didactic. In an essay you can evaluate this: the simplicity makes the violence clear and the story accessible, but it also leaves less room for ambiguity in the adult characters.
+**Point of view.** The narration follows Annetta closely, so we know only what she sees, feels and understands (on the first page of your copy, note whether the voice says *io* or *lei*: the analysis below holds either way). The reader sees the village through her eyes, so the injustice is *felt*, not argued. The story is told simply and directly, in a young person's voice, and some critics find it simple, even didactic. In an essay you can evaluate this: the simplicity makes the violence clear and the story accessible, but it also leaves less room for ambiguity in the adult characters.
 
 **Structure.** The book is short and moves in clear steps: the three attempts to be free, the punishment, the house of the aunt and uncle, the climax and the ending. It reads like a series of *experiments* followed by a *trial*. This progression gives the novel the shape of a *romanzo di formazione*, a growth by failure.
 

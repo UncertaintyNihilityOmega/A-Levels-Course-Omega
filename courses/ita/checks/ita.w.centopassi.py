@@ -134,7 +134,7 @@ ok("totals 41 and 40", tot == [41, 40])
 # --- quotations: only the three checked lines (and the stems); the coarse title is not in guillemets ---
 quotes = set(re.findall(r"«([^»]+)»", T))
 stems = {"La ribellione di Peppino è…", "Il vero nemico di Peppino non è la mafia ma il silenzio.", "Con la sua morte Peppino ottiene più di quanto ottiene in vita.", "Peppino è un eroe."}
-ok("short quotations are exactly the three checked lines (plus the stems)", quotes - stems == {"Cento passi ci sono da casa nostra, cento passi!", "La mafia uccide, il silenzio pure!", "Non ci vuole niente a distruggere la bellezza."})
+ok("short quotations are exactly the four checked lines (it.wikipedia for the Mafiopoli line) (plus the stems)", quotes - stems == {"Cento passi ci sono da casa nostra, cento passi!", "La mafia uccide, il silenzio pure!", "Non ci vuole niente a distruggere la bellezza.", "sentiamo l'inno nazionale di Mafiopoli"})
 has("check against audio", "check it against the Italian audio or subtitles")
 
 # --- the June 2025 stems are not answered ---

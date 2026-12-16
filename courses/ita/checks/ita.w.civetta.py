@@ -49,12 +49,11 @@ has("law date", "**20 December 1962**")
 ok("Commission 1962 to 1976 is 14 years", 1976 - 1962 == 14)
 has("film", "Damiano Damiani, 1968")
 has("film year in key", "**1968**")
-ok("book to commission is about a year (1961 -> 1962)", 1962 - 1961 == 1)
-has("about a year", "only about a year after")
+ok("book (1961) to commission (Dec 1962) is less than two years", 1962 - 1961 < 2)
+has("less than two years", "less than two years after")
 has("17 chapters", "17 chapters")
 has("title", "«come la civetta quando di giorno compare»")
 has("Henry VI", "Shakespeare's *Henry VI*")
-has("Macbeth caveat", "attributes the line to *Macbeth*")
 has("Miraglia named", "Accursio Miraglia")
 
 # --- the story: nine stages, in the table ---
@@ -106,7 +105,7 @@ print("essay 1:", w1, "words; essay 2:", w2, "words")
 for s in ["Se Arena fosse", "sembrerebbe", "benché la scena si chiuda", "Poiché", "Sosterrò", "in cui", "vengono smontate"]:
     ok(f"essay 1 feature: {s}", s.lower() in E1.lower())
 ok("essay 1 passive appears once (vengono smontate)", E1.count("vengono smontate") == 1)
-for s in ["Se Bellodi fosse", "finirebbe", "Tuttavia", "Eppure", "i quali", "accetterebbe", "è allontanato", "viene ucciso", "è attribuita"]:
+for s in ["Se Bellodi fosse", "finirebbe", "Tuttavia", "Eppure", "i quali", "accetterebbe", "viene ucciso", "è attribuita"]:
     ok(f"essay 2 feature: {s}", s in E2)
 rows = re.findall(r"^\| (AO4(?: critical and analytical response)?|AO3 range(?: of structures and vocabulary)?|AO3 accuracy) \| (\d+) / (\d+) \|", T, flags=re.M)
 ok("six grid rows", len(rows) == 6)

@@ -88,17 +88,17 @@ The examiners want the film analysed, not a history lecture. One precise sentenc
 
 ## The story in twelve sequences
 
-The table gives the story of the film in twelve sequences, in order. The sequences are confirmed by English and Italian summaries, by Pearson's 2025 documents and by film guides; small details differ between summaries, and where they do I have left the detail out or told you to check the film. The third column says what each sequence is good evidence for.
+The table gives the story of the film in twelve sequences, in order. The sequences are confirmed by English and Italian summaries, by Pearson's 2025 documents and by film guides; small details differ between summaries, and where they do, the table leaves the detail out or tells you to check the film. The third column says what each sequence is good evidence for.
 
 | No. | What happens | Good evidence for |
 |---|---|---|
 | 1. The car | Peppino, as a boy, sings a Domenico Modugno song in a car on the way to a family gathering. The family is well regarded in Cinisi. | the child's view of the Mafia as normal; the opening tone |
 | 2. The bomb | His uncle Cesare Manzella, a Mafia boss, is killed by a car bomb. For Peppino, the childhood world ends. | violence; the end of innocence; the Mafia within the family |
 | 3. The painter | After his uncle's death the boy Peppino meets the painter Stefano Venuti, a communist (check the film for what they say at their first meeting). Later Stefano takes Peppino under his wing. | the second family; politics; the generational break |
-| 4. The airport | Peppino and his comrades protest against the seizure of farmland for an airport. They are arrested and his father pays to get him out. | the Mafia and public works; the father's power; first rebellion |
+| 4. The airport | Peppino and his comrades protest against the seizure of farmland for an airport. They are arrested and his father pays to get him out. Looking down at the airport, Peppino says that it takes nothing to destroy beauty, and that people must be taught to defend it (the beauty scene of theme 6). | the Mafia and public works; the father's power; first rebellion |
 | 5. The article | Peppino writes an article whose title says that the Mafia is a mountain of excrement (*una montagna di merda*). Stefano thinks it too dangerous; they split. | courage; the break with the old teacher; the first open denunciation |
 | 6. The break with the father | The article leads to a bitter quarrel with Luigi. Peppino leaves home (the summaries say he is thrown out); his mother Felicia brings him books and food in secret. | family against family; the mother's role; tradition and modernity |
-| 7. Radio Aut | With his friends Peppino founds a free radio. On air he mocks Cinisi and its boss, whom he calls Tano Seduto, and denounces his part in drug trafficking. | the media as a weapon; satire; modernity |
+| 7. Radio Aut | With his friends Peppino founds a free radio. On air he mocks Cinisi and its boss, Gaetano (Tano) Badalamenti, whom he calls *Tano Seduto* ("Tano the Seated"), and denounces his part in drug trafficking. In the street, at night, Peppino also makes his brother Giovanni count the steps from their house to the boss's: *«Cento passi ci sono da casa nostra, cento passi!»* (the hundred-steps scene that gives the film its title; note its minute when you watch the film). | the media as a weapon; satire; modernity |
 | 8. The father's journey | Luigi goes to the United States to ask his relatives for help. He returns and soon after is hit by a car while walking home from his restaurant. At the funeral Peppino does not acknowledge the Mafia men. The film leaves open whether it was an accident. | the father as victim and as accomplice; ambiguity; isolation |
 | 9. Isolation and the election | Peppino is increasingly alone; he becomes a candidate for a small party of the left in the local election and goes on with the radio. | political courage; isolation; the limits of rebellion |
 | 10. The night | Men follow Peppino in a car. They drag him out at a railway crossing, beat him and place him on the line with an explosive charge. | the murder; the Mafia's methods |
@@ -143,7 +143,7 @@ The details above come from several summaries, and the film's order may differ s
 
 **Peppino Impastato** (Luigi Lo Cascio) is the centre of the film. He is a young man of Cinisi, born into a Mafia family, who chooses another side. Three things make him a strong subject for an essay. First, he **changes**: the boy who sings in the car in the first sequence becomes a political activist and then a radio voice who names the boss. Second, his change comes from **choices**: he breaks with his father, he writes the article, he founds the radio and he goes on after he is thrown out of the house. Third, he is both **admirable and costly**: his courage endangers his family and ends in his death, which is why the question on the 2025 paper could ask whether it is courageous but futile.
 
-**Luigi Impastato** (Luigi Maria Burruano), Peppino's father, is the most important adult. He is a man who lives in the Mafia's world and does not break away from it; Treccani says the real Luigi was seriously involved with it. In the film he is neither a boss nor a stranger: he tries to protect his son and the family by the old methods, and when he fails he turns to relatives in America. His death, which the film leaves open, is the end of the generation that kept the peace by silence. A good answer on the family says that Luigi is both a *victim* of the system and one of the reasons it continues.
+**Luigi Impastato** (Luigi Maria Burruano), Peppino's father, is the most important adult. He is a man who lives in the Mafia's world and does not break away from it; Treccani says the real Luigi was seriously involved with it. In the film he is neither a boss nor a stranger: he runs a restaurant in Cinisi, tries to protect his son and the family by the old methods, and when he fails he turns to relatives in America. His death, which the film leaves open, is the end of the generation that kept the peace by silence. A good answer on the family says that Luigi is both a *victim* of the system and one of the reasons it continues.
 
 **Felicia Bartolotta** (Lucia Sardo) is Peppino's mother. She is a quiet and practical woman who brings food and books to her son in secret and who, after his death, becomes the key figure in the battle for the truth. Treccani says that she worked tirelessly to have the Mafia motive recognised, and that her house became the *Casa Memoria Felicia e Peppino Impastato*. She died on 7 December 2004 at the age of 88 (Il Post). In the film she is evidence for the idea that the opposition to the Mafia is also found inside the family, in the women.
 
@@ -212,7 +212,7 @@ The AO3 range grid rewards "cinematic terminology" used consistently. A film ess
 
 **Radio and voice.** The radio is the film's technical and symbolic centre. A voice without a face crosses the walls of the town. The sound of the microphone, the mock news and the satirical programme *Onda pazza* (as Italian sources describe it) are the film's way of showing modernity; and the first scene of the radio is the point where the film moves from a story of a family to a story of a town.
 
-**Music.** The film begins with a song by Domenico Modugno sung by the child. Italian Wikipedia reports that Modugno's *Nel blu dipinto di blu*, the national song of optimism, is also used in a scene on the radio in which it is mocked, and that Modugno's family and his lyricist asked for the scene to be changed. **Check the film** before using this: the point is that a national symbol is used with two different tones (a child's innocence, a satirical sneer). Distinguish music the characters hear (*diegetica*) from music that only the audience hears (*extradiegetica*) and say which it is.
+**Music.** The film begins with a song by Domenico Modugno sung by the child. The song is *Nel blu dipinto di blu*, the national song of optimism. Italian Wikipedia reports that in a scene on the radio its chorus is introduced with the words *«sentiamo l'inno nazionale di Mafiopoli»* ("we hear the national anthem of Mafiopoli"), and that Modugno's family and the lyricist Franco Migliacci asked for the film to be withdrawn or the scene cut. The point for an essay is that a national symbol is used with two different tones (a child's innocence, a satirical sneer). Distinguish music the characters hear (*diegetica*) from music that only the audience hears (*extradiegetica*) and say which it is.
 
 **Editing and structure (*il montaggio*, *la struttura*).** The film is built in a linear story, with a break between the family drama and the public one. The scenes of the search for Peppino and of the first explanations by the authorities put the film's argument about information into its structure. Where there are two scenes shown close together, name the contrast.
 
@@ -235,7 +235,7 @@ The AO3 range grid rewards "cinematic terminology" used consistently. A film ess
 | l'omertà, la complicità, l'ingiustizia | the code of silence, complicity, injustice |
 | la ribellione, il coraggio, il sacrificio | rebellion, courage, sacrifice |
 | la tradizione, la modernità, il conflitto generazionale | tradition, modernity, the conflict of generations |
-| il boss, il mandante, il sequestro di persona | the boss, the instigator, abduction |
+| il boss, il mandante, l'omicidio, il delitto | the boss, the instigator, the murder, the crime |
 | il depistaggio | misdirection of an inquiry |
 | il processo, la condanna, l'ergastolo | trial, conviction, life imprisonment |
 :::
@@ -294,7 +294,7 @@ Final version: *Benché sappia di rischiare la vita, Peppino parla alla radio co
 
 ## How to plan a question on this film
 
-Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts.
+Every question belongs to a family. Decide which, and use the skeleton. The skeletons give three lines of argument, to be adapted; they are not scripts. The six skeletons cover the seven families of question taught in [Writing a critical essay in Italian](#ita.s.essay): relationship or character, theme, setting and context, technique and statement have a skeleton each; title or symbol (the hundred steps) follows "Setting and context"; genre or purpose (a film that tells a true story) follows "A theme or a conflict". The ending has a skeleton of its own.
 
 :::key Skeletons for the families of question
 - **A statement about the hero** (*«La ribellione di Peppino è…» Valuta fino a che punto…*): (1) points that justify (what he achieves, what is true of him); (2) points that limit (the cost, what he does not achieve); (3) a verdict with a degree (*in gran parte*, *solo in parte*), with the legacy as the last argument.
@@ -307,7 +307,7 @@ Every question belongs to a family. Decide which, and use the skeleton. The skel
 
 ## Two full model essays, marked
 
-Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks are **my reading** of Pearson's grids, not an official mark: examiners use best fit, and indicative content is not exhaustive.
+Both essays are original, between 300 and 350 words, and answer questions that are **not** the June 2025 questions. The marks here are estimates made with Pearson's grids, not official marks: examiners use best fit, and indicative content is not exhaustive.
 
 :::eg I cento passi · *Spiega come Giordana usa la radio per raccontare la ribellione di Peppino.*
 > **Introduzione.** Ne *I cento passi* la radio non è soltanto un luogo del racconto: è il mezzo con cui Peppino trasforma la protesta in una voce pubblica. Spiegherò che Giordana usa la radio per mostrare la modernità, la satira come arma e il prezzo del coraggio.
@@ -324,9 +324,9 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 >
 > **Conclusione.** In conclusione, la radio è il luogo in cui Giordana racconta insieme la modernità, il coraggio e il limite della ribellione. Peppino perde la vita, ma la sua voce, che il film continua, resta una forma di resistenza che nessun silenzio ha cancellato.
 
-**English gloss of the hard parts.** *Il microfono* = the microphone; *prendere in giro* = to make fun of; *toglie… il rispetto* = takes away the respect; *consapevole* = aware; *la versione ufficiale* = the official version; *cacciare di casa* = to throw out of the house. No line is quoted: the evidence is scenes (Radio Aut, the satire, the break with the father, the explanation of the carabinieri, the funeral) that you must check in your copy.
+**English gloss of the hard parts.** *Tano Seduto* = "Tano the Seated", Peppino's nickname for the boss; *il microfono* = the microphone; *prendere in giro* = to make fun of; *toglie… il rispetto* = takes away the respect; *consapevole* = aware; *la versione ufficiale* = the official version; *cacciare di casa* = to throw out of the house. No line is quoted: the evidence is scenes (Radio Aut, the satire, the break with the father, the explanation of the carabinieri, the funeral) that you must check in your copy.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -357,7 +357,7 @@ Both essays are original, between 300 and 350 words, and answer questions that a
 
 **English gloss.** *Fare finta di non vedere* = to pretend not to see; *la minaccia* = the threat; *ricorre alla forza* = resorts to force; *provocare* = to cause, to provoke; *la paura* = fear. No line is quoted; the slogan is paraphrased (*la frase di Peppino, secondo cui…*), because it must be checked in your copy before it goes inside quotation marks.
 
-**Marking (my reading of Pearson's grids).**
+**Marking (an estimate with Pearson's grids).**
 
 | Grid | Mark | Band and why |
 |---|---|---|
@@ -405,7 +405,6 @@ Find the errors and say what they cost.
 **1.** *Credo che la radio è* → *sia*: a verb of opinion takes the subjunctive. It does not stop understanding, but it shows no complex language.
 **2.** *Peppino a detto* → *ha detto*: *a* for *ha* is a grammatical spelling error, the same kind of slip that lost marks in the 2025 translation task.
 **3.** *un mezzo moderna* → *moderno*: the adjective agrees with *mezzo* (masculine). A gender slip of this kind does not hinder meaning, but it is a lost mark for accuracy.
-**4.** *i giovani lo ascoltano* → *la ascoltano*: the pronoun refers to *la radio* (feminine).
 
 There is also a fault that no correction of the grammar can fix: the paragraph says that the radio is important (*molto importante*) without saying why. It stays in the 5–8 band for AO4, and the slips, which would not stop a reader from understanding, keep accuracy in the middle bands. The fix: *Credo che la radio sia importante perché permette a Peppino di trasformare una protesta privata in una voce pubblica.*
 :::
@@ -425,7 +424,7 @@ Q: Complete with the right mood: *Benché Peppino (avere) paura, continua a parl
 A: *Benché Peppino abbia paura, continua a parlare.* *Benché* takes the subjunctive.
 Q: Which is a thesis and which is only a fact? (a) *Il film è ambientato a Cinisi.* (b) *Ambientando il film a Cinisi, Giordana mostra che la mafia è vicina come un vicino di casa.*
 A: (a) is a fact; (b) is arguable, because it says what the setting does.
-Q: Put into the passive: *Il boss uccide Peppino.* (Say it in the style of the film's own story, with the authority named: *dalla mafia*.)
+Q: Put into the passive: *La mafia uccide Peppino.*
 A: *Peppino viene ucciso dalla mafia.* (or *è ucciso*).
 Q: Why should you not write *il film è bellissimo* in an essay?
 A: It is a judgement with no argument: the examiners reward analysis supported by evidence, not opinions about whether you liked the film.
@@ -514,19 +513,19 @@ A: A model: *Luigi rappresenta il padre biologico, legato alla tradizione e al s
 - [ ] I can place the film in 1948–2002 with the dated facts that matter (1978, 1984, 2001, 2002), in one precise sentence.
 - [ ] I can analyse at least three themes (rebellion, family and generations, silence) with scenes from the beginning, the middle and the end.
 - [ ] I can name and use film techniques: reconstruction, dialect, radio and voice, music (diegetic), editing, symbol and motif.
-- [ ] I can plan an answer to the six families of question (a statement about the hero, a conflict, a character, technique, setting, the ending) in ten minutes.
+- [ ] I can plan an answer to the seven families of question (relationship or character, theme, setting and context, title or symbol, technique, genre or purpose, statement) in ten minutes, using the six skeletons.
 - [ ] I can write a 300–350-word essay in Italian with a thesis, A-P-A-C paragraphs and complex language, and mark it against the three grids.
 - [ ] I can avoid the narrative fault by turning every scene into an argument.
 :::
 
 :::recap
-- Paper 2 Section C: two essays of 300–350 words in all (one may be on a film, never two), 50 marks each (AO4 /20, AO3 range /20, AO3 accuracy /10). The essay must be on the film.
+- Paper 2 Section C: two essays of 300–350 words each (at most one on a film), 50 marks each (AO4 /20, AO3 range /20, AO3 accuracy /10). The essay must be on the film.
 - June 2025: *I cento passi* was popular once again. Questions: a quotation on Peppino's rebellion, courageous but futile (*Valuta fino a che punto*), and the conflict between modernity and tradition (*Analizza*). The report: the best answers use the legacy and the generational conflict; many were overly narrative.
 - Marco Tullio Giordana, born Milan 1950; screenplay Claudio Fava, Giordana and Monica Zapelli; released 1 September 2000; Venice 2000 best screenplay; four David di Donatello in 2001 (best actor Lo Cascio).
 - History: Peppino born in Cinisi on 5 January 1948; Radio Aut 1977; killed on 9 May 1978, the day Moro is found; ruling of 1984 recognises the Mafia origin; Palazzolo 30 years (5 March 2001); Badalamenti life (11 April 2002).
 - Story: the child and the bomb; Stefano Venuti; the airport; the article; the break with the father; Radio Aut; the father's death; the election; the night; the carabinieri's version; the funeral.
 - Themes: rebellion and courage, family and generations, modernity and tradition, Mafia and silence, truth and the media, beauty and culture, sacrifice and memory.
-- Technique: reconstruction, dialect, radio and voice, music (the Modugno song, to be checked in the film), editing, the hundred steps, the microphone, the railway line.
+- Technique: reconstruction, dialect, radio and voice, music (the Modugno song, used twice with two tones), editing, the hundred steps, the microphone, the railway line.
 - Method: claim, proof, analysis, link; a verdict with a degree for *Valuta*; locate the scene; never retell.
 :::
 
