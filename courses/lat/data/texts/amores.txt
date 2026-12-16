@@ -1,0 +1,5 @@
+# Ovid, Amores, ed. R. Ehwald (Leipzig, 1907)
+1.9.1	militat omnis amans, et habet sua castra cupido;
+1.9.2	Attice, crede mihi, militat omnis amans.
+1.9.3	quae bello est habilis, Veneri quoque convenit aetas.
+1.9.4	turpe senex miles, turpe senilis amor.
