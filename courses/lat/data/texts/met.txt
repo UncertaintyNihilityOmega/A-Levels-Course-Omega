@@ -60,6 +60,9 @@
 3.46	nec mora, Phoenicas, sive illi tela parabant,
 3.47	sive fugam, sive ipse timor prohibebat utrumque,
 3.51	quae mora sit sociis, miratur Agenore natus,
+3.90	donec Agenorides coniectum in guttura ferrum
+3.91	usque sequens pressit, dum retro quercus eunti
+3.92	obstitit, et fixa est pariter cum robore cervix.
 3.103	vipereos dentes, populi incrementa futuri.
 3.104	paret et, ut presso sulcum patefecit aratro,
 3.105	spargit humi iussos, mortalia semina, dentes.
@@ -111,6 +114,7 @@
 5.521	dummodo reddat eam: neque enim praedone marito
 5.522	filia digna tua est, si iam mea filia non est.’
 5.665	cum iacerent, ‘quoniam’ dixit ‘certamine vobis
+5.666	supplicium meruisse parum est maledictaque culpae
 6.700	hac ope debueram thalamos petiisse, socerque
 6.701	non orandus erat, vi sed faciendus Erechtheus.’
 7.1	iamque fretum Minyae Pagasaea puppe secabant,

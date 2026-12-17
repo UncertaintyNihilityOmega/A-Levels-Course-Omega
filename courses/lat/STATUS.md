@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-17 · WRITE P8 · lat.g.conditionals (9,680 words, 31 marks) and lat.g.gerund (8,134 words, 35 marks); no widget; both pass check and phone. Reviewer: lat-clause widget would fit after the seven-step table in conditionals; fixed typo 33.24.9 in data/texts/livy.txt; verify the one-line story contexts and the Annals 14.35 translation; chapters are long (tables included).
+Last: 2026-12-17 · WRITE P7 · lat.g.purpose 7460 words, lat.g.commands 8063, lat.g.time 8474; widget lat-clause (40 sentences, sets ut/cum/indirect/time/all, built by data/lat_clause_build.py, probed clean, logic and DOM tests); reviewer: see P7 Writer's notes (data/texts not hand-edited: cuts used for sollemnis, Vlixis, aduentus; story context of Livy 21.40.10, 22.49.10, 3.9.10, 8.30.12, Seneca 58.31, Ovid 7.83-91)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -11,7 +11,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P4: reviewed 2026-12-17
 - P5: written 2026-12-17
 - P6: written 2026-12-17
-- P7: writing 2026-12-17
+- P7: written 2026-12-17
 - P8: written 2026-12-17
 - P9: open
 - P10: open
