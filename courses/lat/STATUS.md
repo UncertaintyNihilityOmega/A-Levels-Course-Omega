@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-17 · WRITE P6 · lat.g.infinitives (9,096 words), lat.g.subjforms (6,798), lat.g.mainsubj (6,679); checks and phone pass; no new widget: lat-verb (data-mood=subj, build and quiz) used twice in subjforms, probes clean; rules 11 and 12 applied. Notes for the reviewer in packages/P6.md: perfect subjunctive printed with A&G long i (lat-verb has short forms); package ref Aeneid 4.13 is not a deliberative (replaced); passive-form answers in the present-infinitive drill; infinitives chapter slightly over 9,000 words.
+Last: 2026-12-17 · WRITE P5 · lat.g.passive 7390 words, lat.g.deponents 6972, lat.g.caseuses 7498 (gold lat.g.participles untouched); no new widget, lat-verb data-voice=pass used in passive (probe clean); reviewer: compare 30 deponents with AS list, see P5 Writer's notes (June 2025 case examples not named, Nepos 2.3 Karthagine, livy 1.60.2 praenomina edited by hand)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,7 +9,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: reviewed 2026-12-17
 - P3: reviewed 2026-12-17
 - P4: reviewed 2026-12-17
-- P5: writing 2026-12-17
+- P5: written 2026-12-17
 - P6: written 2026-12-17
 - P7: open
 - P8: open

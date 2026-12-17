@@ -3,14 +3,15 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): LEAD done (78 chapters, 30 packages, 7 widgets; gold
-  chapter lat.g.participles written). P1 to P4 written (all 12 Foundations chapters; 13 of 78 chapters).
-  Next: REVIEW P1, P2, P3, P4 (Specialist) and, beside it, WRITE P5 (then P6).
-  For that review: judge whether P1 (3,900 to 4,150 words a chapter; COURSE.md asks 5,000 or more for grammar) needs more
-  depth; check the "June 2025" remarks in the package notes of P2, P3 and P4 against the real papers and examiners'
-  reports, and put the confirmed ones in FACTS.md (the Writers left them out of the chapters because FACTS.md does not
-  have them).
-  Waiting for the reset at 23:10 UTC Dec 16 (5-hour window 86%, weekly 23%).
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P6 written (19 of 78 chapters, 6 of 30
+  packages), P1 to P4 reviewed. REVIEW.md has 20 open items.
+  Next: FIX + WRITE P7 (first the 20 items, starting with the three `lat.f.cases` items marked (gap)) and, beside it,
+  WRITE P8; then REVIEW P5, P6, P7, P8.
+  For that review: the perfect subjunctive has long ī in `lat.g.subjforms` and short i in the `lat-verb` widget and
+  `data/latlib.py` (choose one); does OCR accept the passive infinitive (*captus est* → *capī*) for "give the present
+  infinitive"; compare the 30 deponents of `lat.g.deponents` with the AS list; check the June 2025 case examples in
+  the P5 notes (*cives*, *spatio*, *ceteris*) against the papers; look at the three figures of P6 in dark and on the phone.
+  Waiting for the reset at 11:50 UTC Dec 17 (5-hour window 82%, weekly 34%).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
