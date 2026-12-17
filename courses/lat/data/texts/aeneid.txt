@@ -15,8 +15,11 @@
 1.320	nuda genu, nodoque sinus collecta fluentis.
 1.321	ac prior, ‘heus’ inquit ‘iuvenes, monstrate mearum’
 1.364	‘Pygmalionis opes pelago; dux femina facti.’
+1.439	infert se saeptus nebula, mirabile dictu,
 1.460	‘quae regio in terris nostri non plena laboris?’
 1.462	‘sunt lacrimae rerum et mentem mortalia tangunt.’
+1.527	‘non nos aut ferro Libycos populare penatis
+1.528	venimus, aut raptas ad litora vertere praedas;’
 1.575	‘atque utinam rex ipse noto compulsus eodem
 1.576	adforet Aeneas! equidem per litora certos’
 1.589	os umerosque deo similis; namque ipsa decoram
@@ -486,6 +489,9 @@
 4.627	nunc, olim, quocumque dabunt se tempore vires.
 4.628	litora litoribus contraria, fluctibus undas
 4.629	imprecor, arma armis; pugnent ipsique nepotesque.’
+4.669	non aliter, quam si immissis ruat hostibus omnis
+4.670	Karthago aut antiqua Tyros, flammaeque furentes
+4.671	culmina perque hominum volvantur perque deorum.
 5.354	‘et te lapsorum miseret, quae munera Niso’
 5.384	‘quae finis standi? quo me decet usque teneri?’
 6.90	‘natus et ipse dea; nec Teucris addita Iuno’

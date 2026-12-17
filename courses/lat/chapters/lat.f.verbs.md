@@ -458,6 +458,9 @@ A: (a) 'On a certain headland Hannibal shows them Italy and the plains around th
 
 Q: [5 marks] ★★★ Name the person, number, tense and conjugation of each form, one mark each: *monebimus*, *regent*, *capiebant*, *audiunt*, *portabis*.
 A: *monebimus* 1st plural future, 2nd **1**; *regent* 3rd plural future, 3rd **1**; *capiebant* 3rd plural imperfect, 3rd in *-iō* **1**; *audiunt* 3rd plural present, 4th **1**; *portabis* 2nd singular future, 1st **1**.
+
+Q: [2 marks] ★★ A translation begins 'Mago comes to the river and then he crossed it.' Both verbs are historic presents. What will an examiner say?
+A: Each tense would be right by itself, because a historic present may be translated by a present or a past. **1** The mixture is the fault: it counts once, as a slight error. Choose one and keep it. **1**
 :::
 
 :::try Stretch for A*

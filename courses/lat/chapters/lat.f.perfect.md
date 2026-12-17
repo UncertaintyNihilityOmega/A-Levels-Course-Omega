@@ -301,6 +301,12 @@ Many 3rd conjugation verbs and several 2nd conjugation verbs add *-s-* to the ro
 
 Ovid uses one of these in his story of King Midas, who has been granted the wish that everything he touches turns to gold. He tries it on the ears of wheat: *arentes Cereris decerpsit aristas* (*Metamorphoses* 11.112), 'he plucked the dry ears of Ceres' (*decerpsit* is the *-s-* perfect of *dēcerpō*, a compound of *carpō*; *Cerēs* is the goddess of grain, so her name stands for the grain; *arista* 'ear of corn'). English: *rector*, *diction*, *conduct*, *script*, *mission*, *gesture*, *tractor*, *risible* ('laughable').
 
+:::try Ten verbs, third part
+Q: Give the perfect (the *-ī* form, the third part) of *amō, dēleō, habeō, teneō, mittō, dīcō, gerō, trahō, vīvō, iubeō*.
+H: Group 1 adds *-v-*, group 2 adds *-u-*, group 3 adds *-s-*; the groups are in the three tables above.
+A: *amāvī, dēlēvī, habuī, tenuī, mīsī, dīxī, gessī, trāxī, vīxī, iussī*.
+:::
+
 ### 4. The perfect stem is made by doubling the first syllable
 
 This is the oldest way, and it is found in short, common verbs. The first consonant is repeated with a vowel, usually *e*: *cadō* gives *cecidī*, *dō* gives *dedī*, *currō* gives *cucurrī*.
@@ -383,7 +389,7 @@ In the infinitive, *amāvisse* becomes *amāsse*, and *audīvisse* becomes *aud�
 **2. The poetic third plural -ēre.** Instead of *-ērunt*, poets and historians often write **-ēre**: *tenuēre* for *tenuērunt*, *vēnēre* for *vēnērunt*. Virgil begins the story of Carthage with it: *urbs antiqua fuit, Tyrii tenuere coloni* (*Aeneid* 1.12), 'there was an ancient city; settlers from Tyre held it'. Ovid's Pyramus and Thisbe, who can talk only through a crack in the wall between their houses, say goodnight, and the next morning *ad solitum coiere locum* (*Metamorphoses* 4.83), 'they met at the usual place'. *coiere* is *coiērunt* from *coeō* ('I come together'), and *ad solitum locum* is 'to the usual place'. Poets use it constantly, so you must recognise it in the verse unseen and in the verse set texts.
 
 :::warn Tell -ere (perfect) from -ere (infinitive)
-Without macrons *tenuere* looks like an infinitive such as *tenēre*. The test is the **stem**. The present infinitive is built on the present stem: *tenēre*, *fallere*, *coīre*. A word that carries the perfect stem plus *-ere* is a perfect: *tenuēre* (*tenu-*), *fefellēre* (*fefell-*), *coiēre* (*coi-*). Look for the *-u-*, the doubling or the *-s-* before the ending, and check that the subject is plural.
+Without macrons *tenuere* looks like an infinitive such as *tenēre*. The test is the **stem**. The present infinitive is built on the present stem: *tenēre*, *fallere*, *coīre*. A word that carries the perfect stem plus *-ere* is a perfect: *tenuēre* (*tenu-*), *fefellēre* (*fefell-*), *coiēre* (*coi-*). Look for the *-u-*, the doubling or the *-s-* before the ending, and check that the subject is plural. The Ovid passage of Paper 1 in June 2025 had *venere* 'they came', and some candidates took it for an infinitive. The infinitive of *veniō* is *venīre*, so *venere* can only be *vēnēre*, the same as *vēnērunt*.
 :::
 
 ## The fourth part: '(having been) -ed'

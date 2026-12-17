@@ -76,10 +76,10 @@ eq('answers: nautarum, agrī', [noun('nauta', 'nautae', 'f')['pl', 'gen'], AG['s
 # ---- every word of every made-up sentence is in the chapter's lexicon
 FORMS = set()
 for nom, gen, g in ent + [('puella', 'puellae', 'f'), ('rēgīna', 'rēgīnae', 'f'), ('nauta', 'nautae', 'f'), ('servus', 'servī', 'm'), ('dominus', 'dominī', 'm'), ('fīlius', 'fīliī', 'm'), ('villa', 'villae', 'f'),
-                          ('agricola', 'agricolae', 'f'), ('vir', 'virī', 'm'), ('Līvia', 'Līviae', 'f')]:
+                          ('agricola', 'agricolae', 'f'), ('vir', 'virī', 'm'), ('Līvia', 'Līviae', 'f'), ('gladius', 'gladiī', 'm')]:
     FORMS |= {strip(f) for f in noun(nom, gen, g, voc='fīlī' if nom == 'fīlius' else None).values()}
 FORMS |= {'fili', 'deus', 'deum', 'dei', 'deo', 'di', 'dis', 'deos', 'deorum', 'dii', 'diis', 'deis'}
-SMALL = set('et cum ad non est sunt videt vident portat portant dat dant laudat laudant venit veniunt timet vocat servant dedere'.split())
+SMALL = set('et cum ad non est sunt videt vident portat portant dat dant laudat laudant venit veniunt timet timent vocat vocant vulnerat vulnerant servant dedere in per'.split())
 livy = strip(' '.join(text('livy').values()))
 sent = []
 for q in re.findall(r'(?<![*\w])\*(?!\*)([^*\n]+?)\*(?!\*)', md):
@@ -94,7 +94,26 @@ assert {('nom', 'pl'), ('gen', 'sg')} <= {(c, n) for (n, c), f in noun('puer', '
 assert strip(AG['sg', 'gen']) == 'agri' and PU['sg', 'gen'] == 'puerī' and AG['sg', 'gen'] == 'agrī' and 'ageri' not in strip(' '.join(AG.values()))
 assert noun('factum', 'factī', 'n')['pl', 'nom'] == 'facta' and strip(noun('factum', 'factī', 'n')['sg', 'gen']) == 'facti'
 
-n = quotes(md, 'livy', 'aeneid', ours=['dominus servo donum dat', 'pueri agri dona portant.', 'regina agricolae filio equum dat.', 'nautae cum pueris ad insulam veniunt.', 'agricola equum ad villam portat.',
+# worked example: from the dictionary entry to every form
+CASES = ('nom', 'acc', 'gen', 'dat', 'abl')
+for nom, gen, g in (('templum', 'templī', 'n'), ('magister', 'magistrī', 'm')):
+    t = noun(nom, gen, g)
+    for num in ('sg', 'pl'):
+        has(md, ', '.join(t[num, c] for c in CASES))
+assert noun('templum', 'templī', 'n')['sg', 'nom'] == noun('templum', 'templī', 'n')['sg', 'acc'] and noun('magister', 'magistrī', 'm')['sg', 'gen'] == 'magistrī'
+assert noun('magister', 'magistrī', 'm')['pl', 'acc'] == 'magistrōs'
+# practice: genitive, dative, ablative plural of three nouns
+has(md, 'dōnōrum, dōnīs, dōnīs', 'īnsulārum, īnsulīs, īnsulīs', 'animōrum, animīs, animīs')
+eq('plural gen, dat, abl', [[noun(n, gg, g)['pl', c] for c in ('gen', 'dat', 'abl')] for n, gg, g in (('dōnum', 'dōnī', 'n'), ('īnsula', 'īnsulae', 'f'), ('animus', 'animī', 'm'))],
+   [['dōnōrum', 'dōnīs', 'dōnīs'], ['īnsulārum', 'īnsulīs', 'īnsulīs'], ['animōrum', 'animīs', 'animīs']])
+# the reading: case claims
+assert noun('ager', 'agrī', 'm')['pl', 'abl'] == 'agrīs' and noun('gladius', 'gladiī', 'm')['pl', 'abl'] == 'gladiīs' and noun('equus', 'equī', 'm')['pl', 'dat'] == 'equīs'
+assert noun('templum', 'templī', 'n')['sg', 'gen'] == 'templī' and noun('agricola', 'agricolae', 'm')['pl', 'nom'] == 'agricolae'
+assert noun('lupus', 'lupī', 'm')['pl', 'acc'] == 'lupōs' and noun('agricola', 'agricolae', 'm')['pl', 'acc'] == 'agricolās' and noun('ager', 'agrī', 'm')['pl', 'acc'] == 'agrōs'
+n = quotes(md, 'livy', 'aeneid', ours=[
+    'agricolae et filii in agris sunt.', 'pueri equis aquam dant.', 'lupi per agros ad equos veniunt.', 'equi lupos vident et timent.',
+    'pueri agricolas vocant; agricolae gladiis lupos vulnerant.', 'agricolae dis templi dona dant et filios laudant.',
+    'pueri equis agricolarum aquam dant.', 'agricola gladio pueri lupum vulnerat.', 'dona in templo sunt.','dominus servo donum dat', 'pueri agri dona portant.', 'regina agricolae filio equum dat.', 'nautae cum pueris ad insulam veniunt.', 'agricola equum ad villam portat.',
     'nautae aquam ad insulam portant.', 'amicus nautae dona agricolis dat.', 'fili, ad villam venit equus.', 'agricola equum puerorum videt.', 'di insulam nautis dant.', 'dominus agri servum vocat',
     'filius reginae equum timet', 'agricola nautae equum dat et cum filio ad villam venit.', 'amici nautarum equum reginae laudant.'])
 assert n >= 2, n

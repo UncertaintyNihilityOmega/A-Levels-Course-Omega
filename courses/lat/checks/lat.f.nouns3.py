@@ -113,4 +113,10 @@ n = quotes(md, 'livy', 'met', 'aeneid', ours=[
     'milites regis pontem tenebant', 'cives vocem consulis audient', 'senex puerum manu tenet.',
     'regina cives in urbe vocabat.', 'cives urbem noctu relinquent.', 'urbem et mare videbimus.', 'rex rem bene gerit'])
 assert n >= 5, n
+
+# June 2025 nouns: accusative and ablative singular of day, night, summer, winter; pecora; vires
+eq('diem, diē ...', [(noun(a, g, gd)['sg', 'acc'], noun(a, g, gd)['sg', 'abl']) for a, g, gd in (('diēs', 'diēī', 'm'), ('nox', 'noctis', 'f'), ('aestās', 'aestātis', 'f'), ('hiems', 'hiemis', 'f'))],
+   [('diem', 'diē'), ('noctem', 'nocte'), ('aestātem', 'aestāte'), ('hiemem', 'hieme')])
+has(md, 'diem, diē', 'noctem, nocte', 'aestātem, aestāte', 'hiemem, hieme', 'pecora', 'vīrēs')
+assert noun('pecus', 'pecoris', 'n')['pl', 'nom'] == 'pecora'
 print(f'ok: {n} Roman phrases checked, {wordcount(md)} words in the file')

@@ -13,8 +13,27 @@
 1.198	struxerit insidias notus feritate Lycaon?’
 1.251	rex superum trepidare vetat subolemque priori
 1.252	dissimilem populo promittit origine mira.
+1.254	sed timuit, ne forte sacer tot ab ignibus aether
+1.255	conciperet flammas longusque ardesceret axis:
+1.256	esse quoque in fatis reminiscitur, adfore tempus,
 1.344	flumina subsidunt collesque exire videntur,
+1.358	quis tibi, si sine me fatis erepta fuisses,
+1.359	nunc animus, miseranda, foret? quo sola timorem
+1.360	ferre modo posses? quo consolante doleres?
+1.361	namque ego (crede mihi) si te quoque pontus haberet,
+1.362	te sequerer, coniunx, et me quoque pontus haberet.
+1.505	nympha, mane! sic agna lupum, sic cerva leonem,
+1.506	sic aquilam penna fugiunt trepidante columbae,
+1.507	hostes quaeque suos: amor est mihi causa sequendi.
+1.585	luget ut amissam. nescit, vitane fruatur,
+1.586	an sit apud manes; sed quam non invenit usquam.
+1.587	esse putat nusquam atque animo peiora veretur.
+1.592	‘dum calet et medio sol est altissimus orbe.
 1.597	ne fuge me!’ - fugiebat enim. iam pascua Lernae
+1.622	paelice donata non protinus exuit omnem
+1.623	diva metum timuitque Iovem et fuit anxia furti,
+1.624	donec Arestoridae servandam tradidit Argo.
+1.625	centum luminibus cinctum caput Argus habebat:
 1.639	venit et ad ripas, ubi ludere saepe solebat,
 1.640	inachidas ripas; novaque ut conspexit in unda
 1.641	cornua, pertimuit seque exsternata refugit.
@@ -23,19 +42,31 @@
 1.644	et patitur tangi seque admirantibus offert.
 1.645	decerptas senior porrexerat Inachus herbas:
 1.651	‘me miserum!’ exclamat pater Inachus inque gementis
+1.696	falleret et posset credi Latonia, si non
+1.697	corneus huic arcus, si non foret aureus illi.
 2.89	nate, cave, dum resque sinit, tua corrige vota.
+2.177	quamvis tardus eras et te tua plaustra tenebant.
 2.183	iam cognosse genus piget et valuisse rogando,
+2.444	et timuit primo, ne Iuppiter esset in illa.
 2.446	sensit abesse dolos numerumque accessit ad harum.
 2.447	heu quam difficile est crimen non prodere vultu!
 2.448	vix oculos attollit humo, nec, ut ante solebat,
 2.612	paenitet heu sero poenae crudelis amantem,
 2.661	iam mihi subduci facies humana videtur,
 2.779	nec fruitur somno, vigilacibus excita curis,
+3.3	cum pater ignarus Cadmo perquirere raptam
+3.4	imperat et poenam, si non invenerit, addit
+3.5	exilium, facto pius et sceleratus eodem.
+3.46	nec mora, Phoenicas, sive illi tela parabant,
+3.47	sive fugam, sive ipse timor prohibebat utrumque,
+3.51	quae mora sit sociis, miratur Agenore natus,
 3.103	vipereos dentes, populi incrementa futuri.
 3.104	paret et, ut presso sulcum patefecit aratro,
 3.105	spargit humi iussos, mortalia semina, dentes.
 3.173	dumque ibi perluitur solita Titania lympha,
+3.348	fatidicus vates ‘si se non noverit’ inquit.
 3.421	et dignos Baccho, dignos et Apolline crines
+3.431	atque oculos idem, qui decipit, incitat error.
 3.463	iste ego sum: sensi, nec me mea fallit imago.
 3.464	uror amore mei, flammas moveoque feroque.
 3.465	quid faciam? roger, anne rogem? quid deinde rogabo?
@@ -62,8 +93,26 @@
 4.102	ut lea saeva sitim multa conpescuit unda,
 4.103	dum redit in silvas, inventos forte sine ipsa
 4.104	ore cruentato tenues laniavit amictus.
+4.316	cum puerum vidit visumque optavit habere.
 4.678	ut stetit, ‘o’ dixit ‘non istis digna catenis,
 4.765	postquam epulis functi generosi munere Bacchi
+5.414	agnovitque deam. ‘nec longius ibitis!’ inquit,
+5.415	‘non potes invitae Cereris gener esse: roganda,
+5.416	non rapienda fuit. quodsi componere magnis
+5.417	parva mihi fas est, et me dilexit Anapis:
+5.418	exorata tamen, nec, ut haec, exterrita nupsi.’
+5.514	‘pro’ que ‘meo veni supplex tibi, Iuppiter’ inquit,
+5.515	‘sanguine proque tuo. si nulla est gratia matris,
+5.516	nata patrem moveat, neu sit tibi cura, precamur,
+5.517	vilior illius, quod nostro est edita partu.
+5.518	en quaesita diu tandem mihi nata reperta est,
+5.519	si reperire vocas amittere certius, aut si
+5.520	scire, ubi sit, reperire vocas. quod rapta, feremus,
+5.521	dummodo reddat eam: neque enim praedone marito
+5.522	filia digna tua est, si iam mea filia non est.’
+5.665	cum iacerent, ‘quoniam’ dixit ‘certamine vobis
+6.700	hac ope debueram thalamos petiisse, socerque
+6.701	non orandus erat, vi sed faciendus Erechtheus.’
 7.1	iamque fretum Minyae Pagasaea puppe secabant,
 7.2	perpetuaque trahens inopem sub nocte senectam
 7.3	Phineus visus erat, iuvenesque Aquilone creati
@@ -291,8 +340,18 @@
 7.225	Othrysque Pindusque et Pindo maior Olympus
 7.226	perspicit, et placitas partim radice revellit,
 7.227	partim succidit curvamine falcis aenae.
+7.242	has ubi verbenis silvaque incinxit agresti.
+7.246	tum super invergens liquidi carchesia vini
+7.247	alteraque invergens tepidi carchesia lactis
+7.248	verba simul fudit terrenaque numina civit
+7.249	umbrarumque rogat rapta cum coniuge regem,
+7.250	ne properent artus anima fraudare senili.
+7.251	quos ubi placavit precibusque et murmure longo,
 7.543	degenerat palmas veterumque oblitus honorum
 7.563	quo propior quisque est servitque fidelius aegro,
+8.44	‘laeter,’ ait ‘doleamne geri lacrimabile bellum,
+8.45	in dubio est. doleo, quod Minos hostis amanti est:
+8.46	sed nisi bella forent, numquam mihi cognitus esset.
 8.203	instruit et natum ‘medio’ que ‘ut limite curras,
 8.204	Icare,’ ait ‘moneo, ne, si demissior ibis,
 8.205	unda gravet pennas, si celsior, ignis adurat.
@@ -322,6 +381,8 @@
 8.502	idque ego passa forem! vixisti munere nostro:
 8.506	et cupio et nequeo. quid agam? modo vulnera fratrum
 9.6	turpe fuit vinci, quam contendisse decorum est,
+9.29	verbaque tot reddit: ‘melior mihi dextera lingua.
+9.30	dummodo pugnando superem, tu vince loquendo,’
 9.475	quam nolim rata sit! cur haec ego somnia vidi?
 10.55	nec procul afuerunt telluris margine summae:
 10.56	hic, ne deficeret, metuens avidusque videndi
@@ -335,6 +396,7 @@
 10.341	ire libet procul hinc patriaeque relinquere fines,
 10.362	flere vetat siccatque genas atque oscula iungit.
 10.442	utque domum rediit, ‘gaude mea’ dixit ‘alumna:
+10.739	excutiunt idem, qui praestant nomina, venti.’
 11.110	tollit humo saxum: saxum quoque palluit auro.
 11.111	contigit et glaebam: contactu glaeba potenti
 11.112	massa fit. arentes Cereris decerpsit aristas:
@@ -351,7 +413,14 @@
 11.663	nubilus Aegaeo deprendit in aequore navem
 12.126	viderat et frustra fuerat gavisus Achilles:
 12.455	nec tu credideris tantum cecinisse futura
+13.21	atque ego, si virtus in me dubitabilis esset,
+13.22	nobilitate potens essem, Telamone creatus,
+13.382	mota manus procerum est, et quid facundia posset,
+13.383	re patuit, fortisque viri tulit arma disertus.
 13.825	nil mihi credideris: praesens potes ipse videre,
+15.68	et rerum causas et, quid natura, docebat,
+15.69	quid deus, unde nives, quae fulminis esset origo,
+15.70	Iuppiter an venti discussa nube tonarent,
 15.234	tempus edax rerum, tuque, invidiosa vetustas,
 15.235	omnia destruitis, vitiataque dentibus aevi
 15.236	paulatim lenta consumitis omnia morte.

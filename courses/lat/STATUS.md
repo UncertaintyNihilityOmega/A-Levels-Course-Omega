@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-17 · WRITE P5 · lat.g.passive 7390 words, lat.g.deponents 6972, lat.g.caseuses 7498 (gold lat.g.participles untouched); no new widget, lat-verb data-voice=pass used in passive (probe clean); reviewer: compare 30 deponents with AS list, see P5 Writer's notes (June 2025 case examples not named, Nepos 2.3 Karthagine, livy 1.60.2 praenomina edited by hand)
+Last: 2026-12-17 · WRITE P8 · lat.g.conditionals (9,680 words, 31 marks) and lat.g.gerund (8,134 words, 35 marks); no widget; both pass check and phone. Reviewer: lat-clause widget would fit after the seven-step table in conditionals; fixed typo 33.24.9 in data/texts/livy.txt; verify the one-line story contexts and the Annals 14.35 translation; chapters are long (tables included).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -11,8 +11,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P4: reviewed 2026-12-17
 - P5: written 2026-12-17
 - P6: written 2026-12-17
-- P7: open
-- P8: open
+- P7: writing 2026-12-17
+- P8: written 2026-12-17
 - P9: open
 - P10: open
 - P11: open

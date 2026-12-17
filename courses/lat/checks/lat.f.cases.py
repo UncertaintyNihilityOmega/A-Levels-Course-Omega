@@ -26,6 +26,11 @@ for case, c in (('Nominative', 'nom'), ('Vocative', 'voc'), ('Accusative', 'acc'
     row = next(r for r in R if r[0] == case and len(r) == 3)
     eq(case, [S['sg', c], P['sg', c]], row[1:])
 
+# the plural table: subject and object plural of servus and puella
+for job, c in (('Subject, plural', 'nom'), ('Object, plural', 'acc')):
+    row = next(r for r in R if r[0] == job and len(r) == 3)
+    eq(job, [S['pl', c], P['pl', c]], [re.sub(r" '.*", '', x) for x in row[1:]])
+
 # readings of the ambiguous endings used in the chapter
 eq('puellae', FORMS['puellae'], {('nom', 'pl'), ('gen', 'sg'), ('dat', 'sg')} | {('voc', 'pl')})
 assert FORMS['servo'] == {('dat', 'sg'), ('abl', 'sg')} and FORMS['servi'] == {('gen', 'sg'), ('nom', 'pl'), ('voc', 'pl')} - {('voc', 'pl')} | {('voc', 'pl')}
@@ -52,6 +57,9 @@ for v in VERBS:
 assert all(v.endswith('nt') for v in 'vident amant vocant laudant portant timent dant vulnerant veniunt sunt monstrant'.split())
 
 n = quotes(md, 'livy', 'aeneid', ours=[
+    'nauta cum servo per viam ad villam venit.', 'servus gladium nautae portat.', 'dominus amicum videt et filium vocat.', 'filius domini gladium timet.',
+    'nauta filio domini donum dat.', 'filius nautam laudat et servos vocat.', 'servi donum ad villam portant.',
+    'dominus amico equum dat.', 'nauta cum filio reginae in villam venit.', 'servus gladio domini equum vulnerat.',
     'vident, amant, vocant, laudant, portant, timent, dant, vulnerant, veniunt', 'dominus servo donum dat', 'amicus servi puellam laudat.', 'nauta servo donum portat.',
     'amicus puellae servum videt.', 'dominus puellae donum dat.', 'servus nautae gladium portat.', 'regina nautae donum dat.', 'nauta gladio equum vulnerat.',
     'nautae cum servo ad villam veniunt.', 'regina filium domini laudat.', 'gladium nautae servus portat et ad reginam venit.',

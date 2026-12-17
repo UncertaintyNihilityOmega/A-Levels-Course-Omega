@@ -117,7 +117,18 @@ One noun, *servus*, in the six singular cases (macrons added, as in every table 
 | Dative | servō | puellae |
 | Ablative | servō | puellā |
 
-Notice that the table is not neat. *servō* is both dative and ablative, and *puellae* is both genitive and dative. A form can have more than one job. The next chapters, and above all [Nouns (1)](#lat.f.nouns), show all the endings and how to choose between the possible jobs.
+### Two plural forms to know now
+
+The sentences in this chapter also use two plural forms. Learn them now; [Nouns (1)](#lat.f.nouns) gives the rest.
+
+| Job | *servus* | *puella* |
+|---|---|---|
+| Subject, plural | servī 'slaves' | puellae 'girls' |
+| Object, plural | servōs 'slaves' | puellās 'girls' |
+
+*servi* can now be 'of the slave' or 'the slaves', and *puellae* can be 'of the girl', 'to the girl' or 'the girls'. Look at the verb: **-t** means one doer, **-nt** means more than one. *servi dominum timent* is 'the slaves fear the master', because *timent* needs a plural subject. *amicus servi venit* is 'the slave's friend is coming', because *venit* is singular and *amicus* is already the subject. *dominus servos vocat* is 'the master calls the slaves'.
+
+Notice that the singular table is not neat. *servō* is both dative and ablative, and *puellae* is both genitive and dative. A form can have more than one job. The next chapters, and above all [Nouns (1)](#lat.f.nouns), show all the endings and how to choose between the possible jobs.
 
 ### The nominative: the doer
 
@@ -213,6 +224,60 @@ The ending alone does not decide. The verb, the other endings and the sense do. 
 In English the first noun is nearly always the subject. In Latin it often is, but writers put the object first to stress it, and a student who reads *servum puella videt* as 'the slave sees the girl' has made the most common mistake in first-year Latin. Always find the ending first.
 :::
 
+:::eg A short story, case by case
+Seven sentences make a small story. In each one, find the verb first, then the subject, then place every other ending.
+
+**1.** *nauta cum servo per viam ad villam venit.*
+
+1. Verb: *venit* 'comes'. One doer.
+2. Subject: *nauta* 'sailor', nominative.
+3. *cum servo*: *cum* + ablative, 'with the slave' (company). *per viam*: *per* + accusative, 'along the road'. *ad villam*: *ad* + accusative, 'to the house'.
+4. 'The sailor comes along the road to the house with a slave.'
+
+**2.** *servus gladium nautae portat.*
+
+1. Verb: *portat* 'carries'.
+2. Subject: *servus*, nominative. Object: *gladium*, which ends in **-m**.
+3. *nautae* is genitive and goes with *gladium*: 'of the sailor'.
+4. 'The slave carries the sailor's sword.'
+
+**3.** *dominus amicum videt et filium vocat.*
+
+1. Verbs: *videt* 'sees' and *vocat* 'calls'. *et* joins them.
+2. Subject of both: *dominus*, nominative.
+3. Objects: *amicum* and *filium*, both accusative (**-m**).
+4. 'The master sees his friend and calls his son.'
+
+**4.** *filius domini gladium timet.*
+
+1. Verb: *timet* 'fears'. One doer.
+2. Subject: *filius*, nominative. Object: *gladium*, accusative.
+3. *domini* is genitive singular, 'of the master'. It goes with *filius*, because *timet* is singular and *filius* is already the subject.
+4. 'The master's son is afraid of the sword.'
+
+**5.** *nauta filio domini donum dat.*
+
+1. Verb: *dat* 'gives'.
+2. Subject: *nauta*. Object: *donum* 'present'.
+3. *filio* is dative: the receiver. *domini* is genitive: 'of the master'.
+4. 'The sailor gives the master's son a present.'
+
+**6.** *filius nautam laudat et servos vocat.*
+
+1. Verbs: *laudat* 'praises' and *vocat* 'calls'.
+2. Subject of both: *filius*, nominative.
+3. Objects: *nautam* (accusative singular) and *servos* (accusative plural).
+4. 'The son praises the sailor and calls the slaves.'
+
+**7.** *servi donum ad villam portant.*
+
+1. Verb: *portant* 'carry'. It ends in **-nt**, so the subject is plural.
+2. Subject: *servi*, nominative plural. Object: *donum*. *ad villam*: 'to the house'.
+3. 'The slaves carry the present to the house.'
+
+Sentence 5 has *filio domini*: one person receives (dative *filio*), and *domini* (genitive) says whose son he is.
+:::
+
 ## Word order in real Latin
 
 If the endings decide the jobs, what does order do? It shows **emphasis** and **style**. Three habits help you read:
@@ -263,6 +328,23 @@ Q: What is the Latin for 'to the house' after *venit*?
 A: *ad villam venit*: *ad* with the accusative.
 :::
 
+:::try Name the case
+Q: Name the case of the first word, say how you know, and translate. (a) *amici reginam laudant.*
+A: Nominative plural: *laudant* needs a plural subject and *reginam* is the object. 'The friends praise the queen.'
+
+Q: Same task: (b) *amici servus venit.*
+A: Genitive singular: *servus* is the subject of the singular *venit*. 'The friend's slave is coming.'
+
+Q: Same task: (c) *gladio servum vulnerat.*
+A: Ablative: the thing he does it with. 'He wounds the slave with a sword.'
+
+Q: Same task: (d) *amico gladium dat.*
+A: Dative: the person who receives. 'He gives a sword to his friend.'
+
+Q: Same task: (e) *villam dominus laudat.*
+A: Accusative: it ends in *-m* and *dominus* is the subject. 'The master praises the house.'
+:::
+
 :::try Short sentences
 Q: Translate: *regina filium vocat.*
 A: 'The queen calls her son.' *regina* is nominative; *filium* ends in -m.
@@ -292,6 +374,18 @@ A: *equus nautam videt.* Other orders are right too: *nautam equus videt.*
 
 Q: Put into Latin: 'The queen praises the master's son.' (*rēgīna*, *dominus*, *fīlius*, *laudat*)
 A: *regina filium domini laudat.* (*domini* is genitive after *filium*.)
+
+Q: Put into Latin: 'The slaves fear the queen.'
+A: *servi reginam timent.* Cases: *servi* nominative plural, *reginam* accusative singular.
+
+Q: Put into Latin: 'The master gives a horse to his friend.'
+A: *dominus amico equum dat.* Cases: *dominus* nominative, *amico* dative (the receiver), *equum* accusative.
+
+Q: Put into Latin: 'The sailor comes into the house with the queen's son.'
+A: *nauta cum filio reginae in villam venit.* Cases: *nauta* nominative; *filio* ablative after *cum* (company); *reginae* genitive; *villam* accusative after *in* 'into'.
+
+Q: Put into Latin: 'The slave wounds the horse with the master's sword.'
+A: *servus gladio domini equum vulnerat.* Cases: *servus* nominative, *gladio* ablative (no *cum*: a tool, not company), *domini* genitive, *equum* accusative.
 :::
 
 :::try Exam practice ★ to ★★★

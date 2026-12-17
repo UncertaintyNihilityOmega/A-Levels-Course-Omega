@@ -173,6 +173,26 @@ Two nouns have forms you must learn by heart.
 
 A few nouns break the rule. *humus* 'ground' and tree names such as *fāgus* 'beech' are feminine, though they end in *-us*, and *vulgus* 'the crowd' is neuter. Learn the gender with the entry.
 
+:::eg From the dictionary entry to every form
+Two entries, and every form that each gives. The method is the same: take the genitive, cut off *-ī*, and the stem is left. The nominative and the gender then tell you which model to follow.
+
+**1.** *templum, templī* (n) 'temple'
+
+1. The genitive *templī* minus *-ī* gives the stem **templ-**.
+2. *-um* and (n) say that it goes like *bellum*: neuter, so the nominative and accusative are the same, and the plural of both ends in *-a*.
+3. Singular, in the order nominative, accusative, genitive, dative, ablative: *templum, templum, templī, templō, templō*.
+4. Plural, in the same order: *templa, templa, templōrum, templīs, templīs*.
+
+**2.** *magister, magistrī* (m) 'teacher'
+
+1. The genitive *magistrī* minus *-ī* gives the stem **magistr-**, without the *e*.
+2. The stem has lost the *e*, so it goes like *ager*, not like *puer*.
+3. Singular: *magister, magistrum, magistrī, magistrō, magistrō*.
+4. Plural: *magistrī, magistrōs, magistrōrum, magistrīs, magistrīs*.
+
+The genitive is the part of the entry that does the work: from it alone you can tell whether the *e* stays.
+:::
+
 ## Which ending is it?
 
 Here is the problem, in one table. Each ending is shown as you will see it in the exam: **without macrons**.
@@ -343,6 +363,33 @@ A student translates *pueri servum vident* as 'He sees the boy's slave', saying 
 **The fix:** 'The boys see the slave.' *pueri* is nominative plural; *servum* is accusative singular. Always read the verb ending before you decide on a noun.
 :::
 
+## Reading: wolves in the fields
+
+Here are six short sentences that use only what this chapter has taught. Read them as a story, using the endings and the verbs.
+
+*agricolae et filii in agris sunt.*\
+*pueri equis aquam dant.*\
+*lupi per agros ad equos veniunt.*\
+*equi lupos vident et timent.*\
+*pueri agricolas vocant; agricolae gladiis lupos vulnerant.*\
+*agricolae dis templi dona dant et filios laudant.*
+
+:::try Four questions
+Q: Find two dative plurals and say who receives.
+A: *equis* (the horses receive the water) and *dis* (the gods receive the gifts).
+
+Q: Find two ablative plurals and say what job each does.
+A: *agris*, place where, after *in* ('in the fields'); *gladiis*, the tool ('with swords').
+
+Q: What case is *templi*, and which word does it go with?
+A: Genitive singular, with *dis*: 'the gods of the temple'.
+
+Q: Why can *agricolae* in the last sentence not be genitive or dative?
+A: *dant* and *laudant* are plural and need a plural subject, and *dis* is already the receiver.
+:::
+
+Our translation: 'The farmers and their sons are in the fields. The boys give water to the horses. Wolves come through the fields to the horses. The horses see the wolves and are afraid. The boys call the farmers; the farmers wound the wolves with swords. The farmers give gifts to the gods of the temple and praise their sons.'
+
 ## Practice
 
 :::try Forms
@@ -360,6 +407,9 @@ A: *bella* is neuter plural (nominative or accusative). *puella* is feminine sin
 
 Q: Give the genitive singular and say the stem of *ager* and *puer*.
 A: *agrī*, stem *agr-*; *puerī*, stem *puer-*.
+
+Q: Give the genitive, dative and ablative plural of *dōnum*, *īnsula*, *animus*.
+A: *dōnōrum, dōnīs, dōnīs*; *īnsulārum, īnsulīs, īnsulīs*; *animōrum, animīs, animīs*.
 :::
 
 :::try Short sentences
@@ -387,6 +437,15 @@ A: *agricola equum puerorum videt.* (Or *puerorum equum*: the genitive may stand
 
 Q: Put into Latin: 'The gods give the island to the sailors.' (*deus*, *īnsula*, *nauta*, *dat*)
 A: *di insulam nautis dant.* (The plural of *dat* 'gives' is *dant*.)
+
+Q: Put into Latin: 'The boys give water to the farmers' horses.' (*puer*, *aqua*, *agricola*, *equus*, *dat*)
+A: *pueri equis agricolarum aquam dant.*
+
+Q: Put into Latin: 'The farmer wounds the wolf with the boy's sword.' (*agricola*, *lupus*, *puer*, *gladius*, *vulnerō*)
+A: *agricola gladio pueri lupum vulnerat.* (*gladio* is ablative, the tool: no *cum*.)
+
+Q: Put into Latin: 'The gifts are in the temple.' (*dōnum*, *templum*, *sum*)
+A: *dona in templo sunt.* (*in* + ablative: place where.)
 :::
 
 :::try Exam practice ★ to ★★★

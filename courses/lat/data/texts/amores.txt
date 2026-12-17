@@ -1,5 +1,10 @@
 # Ovid, Amores, ed. R. Ehwald (Leipzig, 1907)
+1.4.31	quae tu reddideris ego primus pocula sumam,
+1.4.32	et, qua tu biberis, hac ego parte bibam.
+1.4.33	si tibi forte dabit, quod praegustaverit ipse,
+1.4.34	reice libatos illius ore cibos.
 1.9.1	militat omnis amans, et habet sua castra cupido;
 1.9.2	Attice, crede mihi, militat omnis amans.
 1.9.3	quae bello est habilis, Veneri quoque convenit aetas.
 1.9.4	turpe senex miles, turpe senilis amor.
+1.15.14	quamvis ingenio non valet, arte valet.

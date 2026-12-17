@@ -74,6 +74,17 @@ has(md, 'mēnsa', 'cōnsul', 'īnferō', 'amant', 'amandus', 'nihil')
 letters = 'A B C D E F G H I K L M N O P Q R S T V X Y Z'.split(); eq('letters of the alphabet', len(letters), 23); assert not {'J', 'U', 'W'} & set(letters)
 assert '**23 letters**' in md
 
+# words with a tail, the practice answers, and the two lines read aloud
+for w, want in (('virum', 'VI-rum'), ('virumque', 'vi-RUM-que'), ('puellam', 'pu-EL-lam'), ('puellamque', 'pu-el-LAM-que'), ('dominumque', 'do-mi-NUM-que'), ('terrāsque', 'ter-RĀS-que'),
+                ('videtne', 'vi-DET-ne'), ('nātūra', 'nā-TŪ-ra'), ('īnsula', 'ĪN-su-la'), ('fortūna', 'for-TŪ-na'), ('incola', 'IN-co-la'), ('audīre', 'au-DĪ-re')):
+    eq(f'stress of {w}', show(w)[0], want)
+for w, h in (('dominumque', 'H'), ('terrāsque', 'H'), ('videtne', 'H'), ('nātūra', 'H'), ('īnsula', 'L'), ('fortūna', 'H'), ('magister', 'H'), ('incola', 'L'), ('audīre', 'H')):
+    P_, W_, S_ = syllabify(w); eq(f'weight of second-last of {w}', W_[-2], h)
+for w, want in (('Iūlius', 'IŪ-li-us'), ('amīcōs', 'a-MĪ-cōs'), ('vocat', 'VO-cat'), ('Rōmam', 'RŌ-mam'), ('petit', 'PE-tit'), ('canō', 'CA-nō'), ('prīmus', 'PRĪ-mus'), ('ōrīs', 'Ō-rīs'), ('arma', 'AR-ma')):
+    eq(f'stress of {w}', show(w)[0].lower(), want.lower())
+eq('stress of eīs (two syllables)', [len(syllabify('eīs')[0]), syllabify('eīs')[2]], [2, 0]); eq('stress of Trōiae (first)', syllabify('Trōiae')[2], 0)
+has(md, '**IŪ**-li-us a-**MĪ**-cōs **VO**-cat et **RŌ**-mam cum **E**-īs **PE**-tit', '**TRŌ**-iae quī **PRĪ**-mus ab **Ō**-rīs', '**vi-RUM-que**', '**pu-el-LAM-que**', 'do-mi-**NUM**-que')
+
 n = quotes(md, 'aeneid', 'livy', ours=['Julius amicos uocat et Romam cum eis petit', 'Iulius amicos vocat et Romam cum eis petit'])
 assert n >= 1, n
 print(f'ok: {len(WORDS)} words divided by rule, {n} Roman phrases checked, {wordcount(md)} words in the file')

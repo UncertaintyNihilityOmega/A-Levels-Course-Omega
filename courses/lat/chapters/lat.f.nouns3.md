@@ -289,7 +289,7 @@ Four nouns with unusual forms are in the specification. They are all in Allen an
 | Dative | bovī | bōbus (būbus) | (vī) | vīribus |
 | Ablative | bove | bōbus (būbus) | vī | vīribus |
 
-The singular genitive and dative of *vīs* are very rare and are in brackets. The plural *vīrēs* means 'strength' or 'forces', not 'force'. Do not confuse it with three words that look alike without macrons: **virī**, the nominative plural of *vir* ('men'); **vīs** the noun, 'force'; and **vīs** the verb, 'you want' (from *volō*, see [Irregular verbs](#lat.f.irregular)). Without macrons *viribus* ('by strength') is easy to read as a form of *vir* ('man'). But the dative and ablative plural of *vir* is *viris* ('to, by the men'), so look at the ending.
+The singular genitive and dative of *vīs* are very rare and are in brackets. The plural *vīrēs* means 'strength' or 'forces', not 'force'. Do not confuse it with three words that look alike without macrons: **virī**, the nominative plural of *vir* ('men'); **vīs** the noun, 'force'; and **vīs** the verb, 'you want' (from *volō*, see [Irregular verbs](#lat.f.irregular)). Without macrons *viribus* ('by strength') is easy to read as a form of *vir* ('man'). But the dative and ablative plural of *vir* is *viris* ('to, by the men'), so look at the ending. In the June 2025 composition (Paper 2) candidates had to write 'to conserve his strength', and few knew that 'strength' is the plural *vīrēs*.
 
 **Iuppiter** 'Jupiter, the king of the gods':
 
@@ -413,6 +413,7 @@ Both are straightforward third declension forms. Note that *milites* and *cives*
 - **Ambiguous endings:** *-ēs* (nominative or accusative plural), *-ibus* (dative or ablative), *-ūs* in the 4th declension (genitive singular, nominative plural, accusative plural). Use the verb and the other words to choose, and say why.
 - **Translation (Papers 1, 3 and 4):** a wrong case is a major error. A wrong number where it matters is also major. Always find the stem from the genitive, never from the nominative alone.
 - **Paper 2, composition:** correct endings come first. Check the genitive plural and the neuter plural.
+- **Composition (Paper 2, June 2025):** the passage needed *pecora*, the neuter plural of *pecus, pecoris* 'herd, flock', and the words for 'day', 'night', 'summer' and 'winter'. Both caught candidates. Be sure of *diēs, diēī* (m), *nox, noctis* (f), *aestās, aestātis* (f) and *hiems, hiemis* (f).
 :::
 
 ## Practice
@@ -432,6 +433,9 @@ A: *rēgum* · *manū* · *cīvibus* · *diēs* · *urbis*.
 
 Q: Give the genitive and ablative plural of *diēs* and *rēs*. Is the *e* of the ending long or short?
 A: *diērum, diēbus* and *rērum, rēbus*. The *ē* is long in every plural case of the 5th declension.
+
+Q: Give the accusative singular and the ablative singular of *diēs, diēī* (m), *nox, noctis* (f), *aestās, aestātis* (f) and *hiems, hiemis* (f).
+A: *diem, diē*; *noctem, nocte*; *aestātem, aestāte*; *hiemem, hieme*.
 :::
 
 :::try Short sentences

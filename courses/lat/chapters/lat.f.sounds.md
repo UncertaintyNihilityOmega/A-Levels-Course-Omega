@@ -215,6 +215,8 @@ Now *oppidum* ('town'): **op-pi-dum**. The *pp* is a double consonant, so one *p
 Say *amīcus* with the stress on the first syllable (*Á-mi-cus*) and a Roman would not understand you, any more than an English speaker understands 'photógraph'. Rhythm is part of the sound of Latin. Say each word you learn once with the right stress.
 :::
 
+**Words with a tail.** Three little words are never written alone. They are joined to the end of another word: *-que* 'and', *-ne* (it makes a question) and *-ve* 'or'. The new, longer word follows the same rule, so the stress can move. *virum* is **VI-rum**, but *virumque* 'and the man' is **vi-RUM-que**; *puellam* is **pu-EL-lam**, but *puellamque* 'and the girl' is **pu-el-LAM-que**.
+
 ## How the exam prints Latin
 
 Every exam paper prints Latin the same way, and so does this course unless the chapter is about sounds. Learn the habits now, because they change how a word looks.
@@ -256,6 +258,22 @@ A student answers: "*magister* is divided **ma-gi-ster**, so the second-last syl
 **The fix:** apply the steps in order. First vowels, then the consonants between them (two or more: split), then weight, then stress. A student who gets the division right nearly always gets the stress right.
 :::
 
+:::eg Read two lines aloud
+Every word is divided, and the stressed syllable is in capitals.
+
+**Prose** (ours, with macrons): *Iūlius amīcōs vocat et Rōmam cum eīs petit* 'Julius calls his friends and makes for Rome with them'.
+
+**IŪ**-li-us a-**MĪ**-cōs **VO**-cat et **RŌ**-mam cum **E**-īs **PE**-tit.
+
+**Verse**, *Aeneid* 1.1:
+
+**AR**-ma vi-**RUM**-que **CA**-nō **TRŌ**-iae quī **PRĪ**-mus ab **Ō**-rīs.
+
+Watch four sounds: the *I* of *Iūlius* is 'y', *v* is 'w', *c* is always 'k', and *ae* is 'eye'. Words of one syllable (*et*, *cum*, *quī*, *ab*) carry no stress mark of their own: they lean on the word next to them.
+
+Read each line three times: slowly by syllables, then by words, then as one sentence.
+:::
+
 ## Practice
 
 :::try Letters and sounds
@@ -287,6 +305,12 @@ A: Long before *ns*: *mēnsa*. Short before *nt*: *amant*.
 
 Q: Divide, weigh and stress: *Rōmānus*, *oppidum*, *puer*.
 A: *Rō-MĀ-nus* (the second-last is long, so stressed). *OP-pi-dum* (second-last is light, so the stress goes back). *PU-er* (two syllables: the first).
+
+Q: Divide and stress *dominumque* 'and the master', *terrāsque* 'and the lands' and *videtne?* 'does he see?'.
+A: do-mi-**NUM**-que, ter-**RĀS**-que, vi-**DET**-ne: in each the second-last syllable is closed, so it is heavy.
+
+Q: Divide, weigh the second-last syllable and stress: *nātūra* 'nature', *īnsula* 'island', *fortūna* 'luck', *magister* 'teacher', *incola* 'inhabitant', *audīre* 'to hear'.
+A: *nā-TŪ-ra* (heavy), *ĪN-su-la* (light), *for-TŪ-na* (heavy), *ma-GIS-ter* (heavy), *IN-co-la* (light), *au-DĪ-re* (heavy).
 
 Q: Is the syllable *ter* in *terra* heavy or light, and does its vowel change length?
 A: Heavy, because it is closed by *r*. The vowel stays short: it is the syllable that is heavy, not the vowel that is long.

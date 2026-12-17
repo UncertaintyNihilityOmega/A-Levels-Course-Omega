@@ -257,7 +257,7 @@ When *quam* joins two adjectives that describe the same person or thing, both ar
 | *multō ante* | long before | the difference in time |
 | *annō post* | a year later | the difference in time |
 
-*paulō post* is very common: Livy writes it for 'a little later' (Livy 27.16.4), and Tacitus writes *haud multo post* (*Annals* 6.26), 'not long after', with *haud* 'not' making the phrase negative. The pattern in every case is an **ablative of measure + a comparative or a word such as *ante* or *post***.
+*paulō post* is very common: Livy writes it for 'a little later' (Livy 27.16.4), and Tacitus writes *haud multo post* (*Annals* 6.26), 'not long after', with *haud* 'not' making the phrase negative. The pattern in every case is an **ablative of measure + a comparative or a word such as *ante* or *post***. Use it yourself: in the June 2025 composition the examiners praised *haud multo post* as a translation of 'shortly afterwards' (*paulo post* was right too).
 
 *multō* and *longē* also strengthen a superlative: *multō optimus* 'by far the best'. Livy's *longe primus* above is the same idea.
 

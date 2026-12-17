@@ -143,4 +143,14 @@ n = quotes(md, 'livy', 'nepos-hannibal', 'aeneid', 'met', ours=['servi in agro l
     'hostes in silvam fugerunt et ibi manserunt.', 'agricola frumentum servis dederat.', 'cum nuntius venerit, rex rem audiet.',
     'milites ad flumen venerunt. nuntius iam venerat et regem monuerat. cum rex venerit, pontem aedificabimus.'])
 assert n >= 12, n
+
+# ten verbs, third part: from the tables of principal parts in the chapter
+TEN = 'amō dēleō habeō teneō mittō dīcō gerō trahō vīvō iubeō'.split()
+third = {}
+for r in R:
+    for cell in r:
+        parts = cell.split(', ')
+        if len(parts) == 4 and parts[0] in TEN: third.setdefault(parts[0], parts[2])
+eq('ten verbs, third part', [third[v] for v in TEN], 'amāvī, dēlēvī, habuī, tenuī, mīsī, dīxī, gessī, trāxī, vīxī, iussī'.split(', '))
+has(md, 'amāvī, dēlēvī, habuī, tenuī, mīsī, dīxī, gessī, trāxī, vīxī, iussī', 'vēnēre')
 print(f'ok: {n} Roman phrases checked, {wordcount(md)} words in the file')
