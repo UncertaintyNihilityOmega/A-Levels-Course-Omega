@@ -206,7 +206,7 @@
     function personRow(labelText, onpick) {
       const lab = W.uid('lat-verb-p');
       const wrap = mk('div');
-      wrap.appendChild(mk('span', 'w-lab', { id: lab }, labelText));
+      const l = mk('span', 'w-lab', { id: lab }, labelText); l.style.cssText = 'display:block;margin-top:10px'; wrap.appendChild(l);
       const row = mk('div', 'w-tabs', { role: 'group', 'aria-labelledby': lab });
       row.style.cssText = 'flex-wrap:wrap;margin:4px 0';
       const btns = PERSON_BTN.map(function (txt, i) {

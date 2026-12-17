@@ -121,6 +121,12 @@ of relevant points, very well supported by precise examples, cogent conclusions 
 - Short questions in Papers 3 and 4 need no Latin quotation or style unless asked: answer in your own words.
 - Essay: leave enough time; clear argument; evidence from the Latin **and** the English parts.
 
+### Words and forms that caught candidates, June 2025 (from the reports and mark schemes; paraphrase, do not quote)
+- **Paper 1, Ovid (*ex Ponto* 3.2):** *venere* (= *venerunt*, "they came") was taken for an infinitive; *gentis* ("of our people") was taken as "gentle" by some; *ignoscite* ("forgive!") was often unknown, confused with *ignoro* (AS list) or connected with *ignis*; the ablative in *qua … urbe* was missed. Historic presents: present or past is right; a mixture counts once, as a slight error.
+- **Paper 2 Section A (Sallust):** *alii alios accusantes* rarely understood; *habetur* ("was regarded"); *sententia* taken as "sentence" or "wisdom". In a case question the case name and the translation offered must fit each other.
+- **Paper 2 Section B (composition on Severus in Britain):** "around fifty thousand men were killed by their own side" was the hardest phrase: *quinquaginta* does not change, *milia* is followed by a genitive (mark scheme: *circa quinquaginta milia militum a suis … necata sunt*; masculine agreement also accepted). Few knew *vires* "strength" against *vis* "force" (*ut vires servaret*); *meliorem* for *maiorem* ("the greater part"); *eorum* where the reflexive *suus* was needed ("their territory": it belongs to the subject of the *ut* clause); the perfect stem of *relinquo*, the ablative plural *agris* and the neuter plural *pecora* were hit-and-miss; words for days, nights, summer, winter (*dies, nox, aestas, hiems*); *inimici* for *hostes*; *reddidit* for "returned"; *a* wrongly added before *morbo*. *haud multo post* for "shortly afterwards" was praised; *paulo post* is also in the mark scheme.
+- **Paper 3 (Cicero, *pro Caelio*):** a few translated *num tibi … videatur* as "surely this would seem …": *num* expects "no". Small words such as *eius* were often left out.
+
 ## 5. Set texts, exam years 2027, 2028 and 2029 (fifth cycle) [S 2c]
 One text from each group. Printed by OCR from the Bloomsbury editions in brackets.
 

@@ -37,7 +37,7 @@ def tab3(name, a):
 tab3('fortis, forte', adj3('fortis', 'forte', 'fortis')); tab3('ingēns, ingentis', adj3('ingēns', 'ingēns', 'ingentis'))
 D = adj3('dīves', 'dīves', 'dīvitis', abl='e', istem=False); Pa = adj3('pauper', 'pauper', 'pauperis', abl='e', istem=False); V = adj3('vetus', 'vetus', 'veteris', abl='e', istem=False)
 t = after(['Form', 'dīves, dīvitis', 'pauper, pauperis', 'vetus, veteris'], 5)
-for r, (num, c, g) in zip(t, (('sg', 'gen', 'm'), ('sg', 'acc', 'm'), ('sg', 'abl', 'm'), ('pl', 'nom', 'n'), ('pl', 'gen', 'm'))): eq(f'consonant stems {num} {c}', [D[num, c, g], Pa[num, c, g], V[num, c, g]], r[1:])
+for r, (num, c, g) in zip(t, (('sg', 'gen', 'm'), ('sg', 'acc', 'm'), ('sg', 'abl', 'm'), ('pl', 'nom', 'n'), ('pl', 'gen', 'm'))): eq(f'consonant stems {num} {c}', ['(dītia, rare)', '(not used)', V[num, c, g]] if (num, g) == ('pl', 'n') else [D[num, c, g], Pa[num, c, g], V[num, c, g]], r[1:])   # A&G 119, 121: no regular neuter plural for dīves, pauper
 assert adj3('ingēns', 'ingēns', 'ingentis')['sg', 'abl', 'm'] == 'ingentī' and D['sg', 'abl', 'm'] == 'dīvite' and V['sg', 'abl', 'm'] == 'vetere'
 
 # ---- the -īus words, typed in full from Allen and Greenough (not from the chapter)

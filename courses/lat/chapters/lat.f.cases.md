@@ -90,7 +90,7 @@ English has kept a few cases in its pronouns, and you use them without thinking.
 | object | me · him · her · us · them · whom | *servum* (accusative) |
 
 :::note Why "case"?
-The Latin word *casus* means 'a falling'. Roman grammarians pictured the subject form, the nominative, as the word standing upright, and all the other forms as the same word falling away from it. The Greek word for this was *ptōsis*, 'a fall'. Our word "case" comes from *casus*. The idea is old, and so is the order of the cases in this chapter.
+The Latin word *casus* means 'a falling'. Roman grammarians pictured the subject form, the nominative, as the word standing upright, and all the other forms as the same word falling away from it. The Greek word for this was *ptōsis*, 'a fall'. Our word "case" comes from *casus*. The idea is old. The order of the cases in this chapter is not: British schoolbooks have used it since the nineteenth century, while the Romans (and many American books) put the genitive second.
 :::
 
 ## The six cases
@@ -129,7 +129,7 @@ The accusative is the object: *servus puellam vocat* 'the slave calls the girl'.
 
 ### The genitive: of
 
-The genitive says whose or of what: *amicus servi* 'the slave's friend', *filius reginae* 'the queen's son'. In English we write "of" or "'s". In Latin the genitive often follows the noun it describes. It is the case of the line that you will meet again and again in Virgil: *sunt lacrimae rerum* (*Aeneid* 1.462), where Aeneas stands in a temple at Carthage and looks at paintings of the Trojan War. *sunt* 'there are', *lacrimae* 'tears', *rerum* 'of things': 'there are tears of things'. *rerum* is genitive plural of *rēs* 'thing', and it is the only word in the sentence that tells us what the tears are for.
+The genitive says whose or of what: *amicus servi* 'the slave's friend', *filius reginae* 'the queen's son'. In English we write "of" or "'s". In Latin the genitive often follows the noun it describes. It is the case to see in one of Virgil's most famous lines: *sunt lacrimae rerum* (*Aeneid* 1.462), where Aeneas stands in a temple at Carthage and looks at paintings of the Trojan War. *sunt* 'there are', *lacrimae* 'tears', *rerum* 'of things': 'there are tears of things'. *rerum* is genitive plural of *rēs* 'thing', and it is the only word in the sentence that tells us what the tears are for.
 
 ### The dative: to or for
 
@@ -153,7 +153,7 @@ If you can swap "with" for "by means of", the word is a tool and the Latin has n
 
 ### The vocative: calling
 
-The vocative is for speaking **to** someone. It is nearly always the same as the nominative; only masculine nouns in *-us* change it, to *-e*: *servus* becomes *serve*. A voice and a comma set it off: *serve, dominus venit* 'slave, the master is coming'. The best-known one in Livy is a name: after the battle of Cannae, a cavalry officer tells Hannibal off:
+The vocative is for speaking **to** someone. It is nearly always the same as the nominative; only masculine nouns in *-us* change it, to *-e*: *servus* becomes *serve*. Nouns in *-ius* have *-ī* instead: *fīlius* 'son' becomes *fīlī*. A voice and a comma set it off: *serve, dominus venit* 'slave, the master is coming'. The best-known one in Livy is a name: after the battle of Cannae, a cavalry officer tells Hannibal off:
 
 > **Livy 22.51.4**\
 > vincere scis, Hannibal, victoria uti nescis
@@ -231,7 +231,7 @@ Once Romulus has killed his brother Remus, Livy says:
 Virgil does the same with a short line: *dux femina facti* (Aeneid 1.364). *dux* 'leader' and *femina* 'woman' are both nominative, and *facti* is genitive, 'of the deed': 'a woman was the leader of the deed.'
 
 :::exam Cases in the exam
-- **Translation, every paper:** a **wrong case** is usually a **major** error (FACTS). It makes the wrong person do the action, so it is worth finding the endings before you write.
+- **Translation, every paper:** a **wrong case** is usually a **major** error. It makes the wrong person do the action, so it is worth finding the endings before you write.
 - **Paper 2, grammar:** "State and explain the case" is a regular question (four of them, 2 marks each, in 2025). One mark for the case, one for the reason: "dative, because it is the person to whom the gift is given". A wrong case name with a right explanation can still earn one mark.
 - **Short questions:** "Who did what to whom?" can be answered by the endings, so read them before the English introduction tempts you to guess.
 :::
@@ -247,7 +247,7 @@ A student translates *dominum servus videt* as 'The master sees the slave.'
 ## Practice
 
 :::try Warm-up forms
-Q: Name the case of the underlined job in each English sentence. (a) The *sailor* sees the horse. (b) The sailor sees the *horse*. (c) The sailor gives the horse *to the queen*. (d) The sailor sees the *queen's* horse. (e) The sailor strikes the horse *with a sword*.
+Q: Which Latin case would the words in italics need? (a) The *sailor* sees the horse. (b) The sailor sees the *horse*. (c) The sailor gives the horse *to the queen*. (d) The sailor sees the *queen's* horse. (e) The sailor strikes the horse *with a sword*.
 A: (a) nominative (subject). (b) accusative (object). (c) dative (receiver). (d) genitive (owner). (e) ablative (means).
 
 Q: Which of these is the object in *equus nautam timet*: *equus* or *nautam*?
@@ -365,12 +365,12 @@ A: *dux* and *femina*, with *est* understood: 'a woman (was) the leader'. Latin 
 - *villa*
 > A place to which uses *ad* and the accusative.
 
-? Why does Latin have no word for 'the'?
-- It is a mistake
-- It uses the genitive
-+ The ending says the job, and 'a' or 'the' is chosen from the story
-- It uses the dative
-> Latin has no articles.
+? How do you know whether *puella* means 'a girl' or 'the girl'?
+- from its ending
+- from its place in the sentence
++ from the story: Latin has no word for 'a' or 'the'
+- from the verb
+> Latin has no articles. Choose 'the' if the girl is already known in the story, 'a' if she is new.
 :::
 
 :::checklist What you can now do

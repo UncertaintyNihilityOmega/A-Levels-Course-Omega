@@ -1,4 +1,11 @@
 # Caesar, Gallic War (Perseus text)
 1.1.1	Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur.
 1.1.3	horum omnium fortissimi sunt Belgae, propterea quod a cultu atque humanitate provinciae longissime absunt, minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important,
+1.26.1	ita ancipiti proelio diu atque acriter pugnatum est. diutius cum sustinere nostrorum impetus non possent, alteri se, ut coeperant, in montem receperunt, alteri ad impedimenta et carros suos se contulerunt.
+1.26.2	nam hoc toto proelio, cum ab hora septima ad vesperum pugnatum sit, aversum hostem videre nemo potuit.
+1.50.2	ubi ne tum quidem eos prodire intellexit, circiter meridiem exercitum in castra reduxit. tum demum Ariovistus partem suarum copiarum, quae castra minora oppugnaret, misit. acriter utrimque usque ad vesperum pugnatum est. solis occasu suas copias Ariovistus multis et inlatis et acceptis vulneribus in castra reduxit.
+1.52.4	relictis pilis comminus gladiis pugnatum est. at Germani celeriter ex consuetudine sua phalange facta impetus gladiorum exceperunt.
+2.12.3	castris munitis vineas agere quaeque ad oppugnandum usui erant comparare coepit.
+4.1.5	hi rursus in vicem anno post in armis sunt, illi domi remanent.
+4.13.6	quos sibi Caesar oblatos gavisus illos retineri iussit; ipse omnes copias castris eduxit equitatumque, quod recenti proelio perterritum esse existimabat, agmen subsequi iussit.
 8.50.1	ipse hibernis peractis contra consuetudinem in Italiam quam maximis itineribus est profectus, ut municipia et colonias appellaret, quibus M. antoni quaestoris sui, commendaverat sacerdoti petitionem.

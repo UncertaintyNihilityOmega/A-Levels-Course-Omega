@@ -151,7 +151,7 @@ Build the forms yourself. The widget below is the one from [Verbs (1)](#lat.f.ve
 <div class="widget" data-w="lat-verb" data-verbs="amo,moneo,rego,capio,audio" data-tenses="perf,plup,futp" data-voice="act" data-mood="ind"></div>
 :::
 
-Try *capiō* in the perfect, 3rd plural, and then *regō* in the future perfect, 3rd plural: *cēpērunt* and *rēxerint* differ by one tense sign. Then compare the 3rd plural of the pluperfect of *audiō*.
+Try *capiō* in the perfect, 3rd plural, and then *regō* in the future perfect, 3rd plural: in *cēpērunt* and *rēxerint* only the letters between the stem and *-nt* tell you the tense. Then compare the 3rd plural of the pluperfect of *audiō*.
 
 ### How to recognise a perfect
 
@@ -160,7 +160,7 @@ The six perfect endings are unlike the present endings, so a perfect is easy to 
 :::warn Three traps
 1. **Present or perfect?** *regit* is 'he rules' and *rēxit* is 'he ruled': different stems, so no trouble. But some verbs have the same letters in both tenses and differ only by a macron, which the exam does not print: *venit* 'he comes' and *vēnit* 'he came', *legit* 'he reads' and *lēgit* 'he read', *fugit* and *fūgit*. When a form could be either, let the **other verbs** decide: in a story told in the past, a bare *-it* is usually a perfect. Livy also tells stories in the historic present, so be consistent and let the sense decide.
 2. **-erunt, -erant, -erint.** One letter apart, and three tenses: *amaverunt* 'they loved' (perfect), *amaverant* 'they had loved' (pluperfect), *amaverint* 'they will have loved' (future perfect). Underline the vowel before the last *-nt* before you translate.
-3. **The stem is not the present stem.** *fecit* is 'he made' and not a form of *fecere*; there is no such verb. Look the form up under the first principal part, and you can only do that if you know the third.
+3. **The stem is not the present stem.** *fecit* is 'he made', but there is no infinitive *fecere* 'to make': the infinitive is *facere*. Look the form up under the first principal part, and you can only do that if you know the third.
 :::
 
 ## The pluperfect: 'had'
@@ -193,10 +193,10 @@ A tense formed from the perfect stem and *-erō, -eris, -erit, -erimus, -eritis,
 Latin is more careful than English here. In English we say "when he arrives, I will leave" and "if you finish, tell me", with a present tense inside the *when* and *if* clause, even though the arrival and the finishing are in the future. Latin says, more logically, "when he **will have arrived**" and "if you **will have finished**". So the rule for translating is:
 
 :::key Translating the future perfect
-Into English, the future perfect after *cum* ('when'), *ubi* ('when'), *postquam* ('after'), *si* ('if'), *simul ac* ('as soon as'), *quī* ('who') is nearly always a **present** or a **present perfect**: *cum dux venerit*, 'when the general arrives' or 'when the general has arrived'. Use "will have" only when English can bear it ('by tomorrow you will have finished').
+Into English, the future perfect after *cum* ('when'), *ubi* ('when'), *si* ('if'), *simul ac* ('as soon as'), *quī* ('who') is nearly always a **present** or a **present perfect**: *cum dux venerit*, 'when the general arrives' or 'when the general has arrived'. Use "will have" only when English can bear it ('by tomorrow you will have finished').
 :::
 
-Virgil's Dido uses it three times in the course of a single book. When she asks Anna to plead with Aeneas for a short delay, she says that she will repay the favour when he has given it:
+Virgil uses it again and again in *Aeneid* 4, where everyone talks about what will happen next. When Dido asks her sister Anna to plead with Aeneas for a short delay, she says that she will repay the favour when he has given it:
 
 > **Virgil, *Aeneid* 4.435–436**\
 > extremam hanc oro veniam - miserere sororis -\
@@ -206,7 +206,7 @@ Virgil's Dido uses it three times in the course of a single book. When she asks 
 
 Our translation: 'I beg this last favour (take pity on your sister): when he has given it to me, I shall repay it, heaped up, with my death.' *dederit* is from *dō, dare, dedī, datus*: perfect stem *ded-*, then *-erit*. In English, 'when he has given' sounds natural; 'when he will have given' sounds stiff. Both are correct, and the second shows the examiner that you spotted the tense.
 
-Four more lines of the *Aeneid* show the same translation. Each has a future perfect after *cum*, *ubi* or *si*.
+Three more examples from the same book show the same translation. Each has a future perfect after *cum*, *ubi* or *si*.
 
 | Latin (Virgil, *Aeneid*) | Our translation |
 |---|---|
@@ -233,7 +233,7 @@ The way in is always the same: first cut off the ending (you have only 18), then
 
 ## Six ways to make a perfect stem
 
-A Latin verb does not tell you its perfect stem, but the stems fall into a small number of groups. (Some books call the first five "the five ways" and treat the sixth, no change, as a footnote. We give it its own group because beginners find it the hardest to see.) Learn them by group, with the verbs of each group together. Almost every verb of the AS vocabulary list is in one of the tables below. The first column shows the four parts; the second gives the meaning. A verb with no fourth part is listed with three.
+A Latin verb does not tell you its perfect stem, but the stems fall into a small number of groups. (Some books call the first five "the five ways" and treat the sixth, no change, as a footnote. We give it its own group because beginners find it the hardest to see.) Learn them by group, with the verbs of each group together. The tables below give 68 of the commonest verbs, and nearly every other verb you meet fits one of the six groups. The first column shows the four parts; the second gives the meaning. A verb with no fourth part is listed with three.
 
 ### 1. The perfect stem adds -v-
 
@@ -254,7 +254,7 @@ The great majority of 1st conjugation verbs and all regular 4th conjugation verb
 | quaerō, quaerere, quaesīvī, quaesītus | I look for, ask |
 | cognōscō, cognōscere, cognōvī, cognitus | I get to know, learn |
 
-*cognōscō* is a good reminder that *-v-* does not belong only to the 1st conjugation. The perfect *cognōvī*, literally 'I have got to know', is the Latin way of saying 'I know'. English words from this group: *portable*, *vocal*, *prepare*, *necrosis*, *delete*, *audible*, *science*, *petition*, *inquest*, *cognition*.
+*cognōscō* is a good reminder that *-v-* does not belong only to the 1st conjugation. The perfect *cognōvī*, literally 'I have got to know', is the Latin way of saying 'I know'. English words from this group: *portable*, *vocal*, *prepare*, *internecine*, *delete*, *audible*, *science*, *petition*, *inquest*, *cognition*.
 
 ### 2. The perfect stem adds -u-
 
@@ -289,17 +289,17 @@ Many 3rd conjugation verbs and several 2nd conjugation verbs add *-s-* to the ro
 | scrībō, scrībere, scrīpsī, scrīptus | I write |
 | mittō, mittere, mīsī, missus | I send |
 | gerō, gerere, gessī, gestus | I carry on, wage, do |
-| trahō, trahere, trāxī, tractus | I drag, draw |
+| trahō, trahere, trāxī, trāctus | I drag, draw |
 | iubeō, iubēre, iussī, iussus | I order |
 | maneō, manēre, mānsī, mānsūrus | I stay, remain |
 | rīdeō, rīdēre, rīsī, rīsus | I laugh |
 | premō, premere, pressī, pressus | I press, push hard |
 | claudō, claudere, clausī, clausus | I shut |
-| vīvō, vīvere, vīxī, victūrus | I live |
+| vīvō, vīvere, vīxī, vīctūrus | I live |
 | carpō, carpere, carpsī, carptus | I pluck, seize |
 | haereō, haerēre, haesī, haesūrus | I stick, cling |
 
-Ovid uses one of these in his story of King Midas, who has been granted the wish that everything he touches turns to gold. He tries it on the ears of wheat: *arentes Cereris decerpsit aristas* (*Metamorphoses* 11.112), 'he plucked the dry ears of Ceres' (*decerpsit* is the *-s-* perfect of *dēcerpō*, a compound of *carpō*; *Cerēs* is the goddess of grain, so her name stands for the grain; *arista* 'ear of corn'). English: *rector*, *diction*, *conduct*, *script*, *mission*, *gesture*, *tractor*, *rise*.
+Ovid uses one of these in his story of King Midas, who has been granted the wish that everything he touches turns to gold. He tries it on the ears of wheat: *arentes Cereris decerpsit aristas* (*Metamorphoses* 11.112), 'he plucked the dry ears of Ceres' (*decerpsit* is the *-s-* perfect of *dēcerpō*, a compound of *carpō*; *Cerēs* is the goddess of grain, so her name stands for the grain; *arista* 'ear of corn'). English: *rector*, *diction*, *conduct*, *script*, *mission*, *gesture*, *tractor*, *risible* ('laughable').
 
 ### 4. The perfect stem is made by doubling the first syllable
 
@@ -319,11 +319,11 @@ This is the oldest way, and it is found in short, common verbs. The first conson
 | canō, canere, cecinī, cantus | I sing |
 | poscō, poscere, poposcī | I demand |
 
-Two things to remember. First, *cadō* and *caedō* differ in the perfect only by a long vowel (*cecidī* 'I fell', *cecīdī* 'I cut'), which the exam does not print, so context decides. Second, **compounds drop the doubling**. *concidō* ('I fall down') has the perfect *concidī*; *repellō* ('I drive back') has *reppulī*; *cōnsistō* ('I take my stand') has *cōnstitī*. The doubled stem survives in a compound only in *dēdī* and a few others. When Livy writes that a Gaul *iam in summo constiterat* (5.47.4), 'had already taken his stand at the top', the form *constiterat* is the pluperfect of *cōnsistō*: you will not find it under *stō*. English: *data*, *station*, *current*, *cascade*, *tact*, *pulse*, *fallacy*, *cantor*.
+Two things to remember. First, *cadō* and *caedō* differ in the perfect only by a long vowel (*cecidī* 'I fell', *cecīdī* 'I cut'), which the exam does not print, so context decides. Second, **compounds drop the doubling**. *concidō* ('I fall down') has the perfect *concidī*; *repellō* ('I drive back') has *reppulī*; *cōnsistō* ('I take my stand') has *cōnstitī*. The doubling survives mainly in the compounds of *dō*: *reddō* ('I give back') has *reddidī*, *trādō* ('I hand over') has *trādidī*. When Livy writes that a Gaul *iam in summo constiterat* (5.47.4), 'had already taken his stand at the top', the form *constiterat* is the pluperfect of *cōnsistō*: you will not find it under *stō*. English: *data*, *station*, *current*, *cascade*, *tact*, *pulse*, *fallacy*, *cantor*.
 
 ### 5. The perfect stem lengthens the vowel
 
-In this group the stem vowel of the present is made long in the perfect: *veniō* gives *vēnī*, *capiō* gives *cēpī*, *faciō* gives *fēcī*. Sometimes the vowel changes too: *agō* gives *ēgī*, *vincō* gives *vīcī*. The change is invisible without macrons, so the perfect looks like the present: *venit*, *legit*, *vincit* may be either.
+In this group the stem vowel of the present is made long in the perfect: *veniō* gives *vēnī*, *capiō* gives *cēpī*, *faciō* gives *fēcī*. Sometimes the vowel itself changes (*agō* gives *ēgī*), or an *n* drops out (*vincō* gives *vīcī*). Then you can see the perfect even without macrons: *capit* and *cepit*, *vincit* and *vicit*. Where only the length changes, you cannot: *venit*, *legit* and *fugit* may be present or perfect.
 
 | Principal parts | Meaning |
 |---|---|
@@ -340,7 +340,7 @@ In this group the stem vowel of the present is made long in the perfect: *veniō
 | frangō, frangere, frēgī, frāctus | I break |
 | rumpō, rumpere, rūpī, ruptus | I burst, break |
 
-Livy has one of the group in a famous sentence of the Roman debate about whether to send Hannibal to Spain: *maior pars meliorem vicit* (21.4.1), 'the larger part overcame the better'. Without the macron *vicit* could be present, 'overcomes', but *-iebantur* in the same sentence is imperfect and the story is told in the past. English: *advent*, *captive*, *factory*, *vision*, *action*, *lecture*, *victory*, *fugitive*, *eject*, *session*, *fracture*, *rupture*.
+Livy has one of the group in a famous sentence about the debate at Carthage on whether to send the young Hannibal to Spain: *maior pars meliorem vicit* (21.4.1), 'the larger part overcame the better'. *vicit* has lost the *n* of the present *vincit*, so it can only be the perfect. English: *advent*, *captive*, *factory*, *vision*, *action*, *lecture*, *victory*, *fugitive*, *eject*, *session*, *fracture*, *rupture*.
 
 ### 6. The perfect stem is the present stem
 
@@ -355,7 +355,7 @@ A few verbs make no change at all: the perfect is the present with *-ī* in plac
 | incendō, incendere, incendī, incēnsus | I set on fire |
 | prehendō, prehendere, prehendī, prehēnsus | I seize |
 
-Here the present *dēfendit* ('he defends') and the perfect *dēfendit* ('he defended') are the same word, because the stem does not change and the long vowel of the ending is not even shown in the 3rd singular. Only the story tells you which. The 1st person is easier: *dēfendō* is present and *dēfendī* is perfect. English: *defend*, *convert*, *ascend*, *bibulous*, *incendiary*.
+Here the present *dēfendit* ('he defends') and the perfect *dēfendit* ('he defended') are the same word, because the stem does not change and both tenses end in *-it*. Only the story tells you which. The 1st person is easier: *dēfendō* is present and *dēfendī* is perfect. English: *defend*, *convert*, *ascend*, *bibulous*, *incendiary*.
 
 :::key Spotting the group
 Learn the patterns, not each verb alone. Ask of any new verb: does its third part end in *-vī* (group 1), *-uī* (group 2), *-sī* or *-xī* (group 3), repeat its first letter (group 4), lengthen its vowel (group 5) or just end in *-ī* with the stem unchanged (group 6)? That covers all 68 verbs in the tables, and the same six patterns cover nearly every verb you will meet in Livy and Ovid.
@@ -380,7 +380,7 @@ A Roman did not always say the full form. Two kinds of shortening are common in 
 
 In the infinitive, *amāvisse* becomes *amāsse*, and *audīvisse* becomes *audīsse*. Nepos writes of Hannibal's three victories over the same Roman general, at the Rhône, the Po and the Trebia, *quem ipse primo apud Rhodanum, iterum apud Padum, tertio apud Trebiam fugarat* (*Hannibal* 6.1), 'whom he himself had put to flight first on the Rhône, again at the Po, a third time at the Trebia'. *fugarat* is *fugāverat* with the middle dropped: the pluperfect of *fugō* ('I put to flight').
 
-**2. The poetic third plural -ēre.** Instead of *-ērunt*, poets and historians often write **-ēre**: *tenuēre* for *tenuērunt*, *vēnēre* for *vēnērunt*. Virgil begins the story of Carthage with it: *urbs antiqua fuit, Tyrii tenuere coloni* (*Aeneid* 1.12), 'there was an ancient city; settlers from Tyre held it'. Ovid's Pyramus and Thisbe, who have talked each night through a crack in the wall, agree to run away together, and the next morning *ad solitum coiere locum* (*Metamorphoses* 4.83), 'they met at the usual place'. *coiere* is *coiērunt* from *coeō* ('I come together'), and *ad solitum locum* is 'to the usual place'. Poets use it constantly, so you must recognise it in the verse unseen and in the verse set texts.
+**2. The poetic third plural -ēre.** Instead of *-ērunt*, poets and historians often write **-ēre**: *tenuēre* for *tenuērunt*, *vēnēre* for *vēnērunt*. Virgil begins the story of Carthage with it: *urbs antiqua fuit, Tyrii tenuere coloni* (*Aeneid* 1.12), 'there was an ancient city; settlers from Tyre held it'. Ovid's Pyramus and Thisbe, who can talk only through a crack in the wall between their houses, say goodnight, and the next morning *ad solitum coiere locum* (*Metamorphoses* 4.83), 'they met at the usual place'. *coiere* is *coiērunt* from *coeō* ('I come together'), and *ad solitum locum* is 'to the usual place'. Poets use it constantly, so you must recognise it in the verse unseen and in the verse set texts.
 
 :::warn Tell -ere (perfect) from -ere (infinitive)
 Without macrons *tenuere* looks like an infinitive such as *tenēre*. The test is the **stem**. The present infinitive is built on the present stem: *tenēre*, *fallere*, *coīre*. A word that carries the perfect stem plus *-ere* is a perfect: *tenuēre* (*tenu-*), *fefellēre* (*fefell-*), *coiēre* (*coi-*). Look for the *-u-*, the doubling or the *-s-* before the ending, and check that the subject is plural.
@@ -388,9 +388,9 @@ Without macrons *tenuere* looks like an infinitive such as *tenēre*. The test i
 
 ## The fourth part: '(having been) -ed'
 
-The fourth principal part always ends in *-us* (or, for some verbs, *-ūrus* instead). It is a perfect passive participle, an adjective made from a verb: *captus* '(having been) taken', *scrīptus* '(having been) written', *vīsus* '(having been) seen'. It agrees with a noun like *bonus*: *captus, capta, captum*. You met it in [Participles](#lat.g.participles), and it will build the passive perfect in [The passive voice](#lat.g.passive) (*captus est* 'he was captured').
+The fourth principal part always ends in *-us* (or, for some verbs, *-ūrus* instead). It is a perfect passive participle, an adjective made from a verb: *captus* '(having been) taken', *scrīptus* '(having been) written', *vīsus* '(having been) seen'. It agrees with a noun like *bonus*: *captus, capta, captum*. You will meet it properly in [Participles](#lat.g.participles), and it will build the passive perfect in [The passive voice](#lat.g.passive) (*captus est* 'he was captured').
 
-For the moment the fourth part has two jobs. It lets you **recognise a verb** when it turns up as a participle (*ictus*, *relictus*, *missus*), and it gives you English: capture, invention, victory, vision, mission, factory, scripture. The notation *-ūrus* in a fourth part (*mānsūrus*) means that the verb has no perfect passive participle in use, and the form shown is the future participle, 'about to stay'. A few verbs have no fourth part at all (*timeō, timēre, timuī*).
+For the moment the fourth part has two jobs. It lets you **recognise a verb** when it turns up as a participle (*victus* 'beaten', *relictus* 'left behind', *missus* 'sent'), and it gives you English: capture, invention, victory, vision, mission, factory, scripture. The notation *-ūrus* in a fourth part (*mānsūrus*) means that the verb has no perfect passive participle in use, and the form shown is the future participle, 'about to stay'. A few verbs have no fourth part at all (*timeō, timēre, timuī*).
 
 ## Livy: the geese of Juno
 
@@ -399,11 +399,11 @@ It is 390 BC, by the traditional date. The Gauls have captured Rome except for t
 > **Livy 5.47.3–4 (the end of a long sentence)**\
 > <sup>1</sup> anseres non fefellere, quibus sacris Iunonis in summa inopia cibi tamen abstinebatur. quae res saluti fuit;
 
-**Words.** *ānser, ānseris* goose (*anseres* is the plural, nominative or accusative) · *fallō, fallere, fefellī, falsus* I deceive, I escape the notice of · *sacer, sacra* sacred (*quibus sacris* '(geese) sacred to whom') · *Iūnō, Iūnōnis* Juno · *summa inopia* the greatest want · *cibus* food · *tamen* nevertheless · *abstineō* I keep off (*abstinebatur* 'they were spared', an imperfect passive: [The passive voice](#lat.g.passive)) · *quae rēs* this fact, this thing · *salūs, salūtis* safety · *fuit* he, she, it was.
+**Words.** *ānser, ānseris* goose (*anseres* is the plural, nominative or accusative) · *fallō, fallere, fefellī, falsus* I deceive, I escape the notice of · *sacer, sacra* sacred · *Iūnō, Iūnōnis* Juno (*quibus sacris Iunonis* 'from which, as birds sacred to Juno') · *summa inopia* the greatest want · *cibus* food · *tamen* nevertheless · *abstineō* I keep away from, + ablative (*abstinebatur* 'people were keeping away', so 'they were spared', an imperfect passive: [The passive voice](#lat.g.passive)) · *quae rēs* this fact, this thing · *salūs, salūtis* safety · *fuit* he, she, it was.
 
 :::eg Three verbs in one line
 1. *fefellere.* It looks like an infinitive, but the stem is the doubled *fefell-* of *fallō*, so it is the poetic perfect *fefellērunt*: 3rd person plural. The subject is not stated: it is the Gauls from the sentence before. *non fefellere* literally 'they did not deceive', and with *anseres* as the object it means 'they did not escape the notice of the geese'.
-2. *abstinebatur.* An imperfect, and the passive ending *-batur* tells us it is a scene, not an event: for years the geese **were being spared**, in a siege of terrible hunger.
+2. *abstinebatur.* An imperfect, and the passive ending *-batur* tells us it is a scene, not an event: all through the siege the geese **were being spared**, in spite of terrible hunger.
 3. *fuit.* The perfect of *sum* (*sum, esse, fuī*, 'I am'). 'This fact **was** (the cause of) safety.' An event, finished at once.
 
 Our translation: 'The Gauls did not escape the notice of the geese, which were sacred to Juno and were still being spared in spite of the great shortage of food. This fact brought safety.'
@@ -413,7 +413,7 @@ Livy sets one perfect (the geese noticed, a single moment) against one imperfect
 
 ## Nepos: Hannibal sets out
 
-For a longer run of perfects, read how Hannibal, aged twenty-five, prepares to march. Nepos puts one perfect after another, almost always in the form *-it*. (*Hannibal* is a set text for 2027, 2028 and 2029; the chapters on it assume this chapter.)
+For a longer run of perfects, read how Hannibal, not yet thirty, divides his armies and marches for Italy. Nepos puts one perfect after another, almost always in the form *-it*. (*Hannibal* is a set text for 2027, 2028 and 2029; the chapters on it assume this chapter.)
 
 > **Nepos, *Hannibal* 3.3**\
 > <sup>1</sup> ex his unum in Africam misit, alterum cum Hasdrubale fratre in Hispania reliquit, tertium in Italiam secum duxit.
@@ -441,7 +441,7 @@ Examiners divide a Latin passage into sections of 5 marks. Here are two, numbere
 1. *ex his … duxit*: 'Of these armies he sent one to Africa, left another with his brother Hasdrubal in Spain and took the third with him into Italy.' **5/5**
 2. *ut saltum … dimisit*: 'When he had crossed the Pyrenean pass, he fought with all the inhabitants wherever he made his way: he let nobody go unless he was beaten.' **5/5**
 
-Every verb is a perfect, and every one is translated as a past tense. *ex his* is 'of these' (*hīs* is the ablative plural of *hic* 'this': [Pronouns](#lat.f.pronouns)). *neminem nisi victum* has *victum* agreeing with *neminem*: 'nobody unless defeated'. An English reader would accept 'he did not release anyone who had not been defeated'. A 'slight' error such as 'crossed' for 'had crossed' would still earn 5.
+Every verb is a perfect, and every one is translated as a past tense. *ex his* is 'of these' (*hīs* is the ablative plural of *hic* 'this': [Pronouns](#lat.f.pronouns)). *neminem nisi victum* has *victum* agreeing with *neminem*: 'nobody unless defeated'. An English reader would accept 'he did not release anyone who had not been defeated'. 'When he crossed' is just as good as 'when he had crossed': *transiit* is a perfect, and English may choose.
 :::
 
 :::eg Spot the error: a future perfect read as a perfect
@@ -456,7 +456,7 @@ A student translates Dido's lines (*Aeneid* 4.435–436), *quam mihi cum dederit
 
 ## Ovid: one pair of lovers, three tenses
 
-Ovid's Pyramus and Thisbe live in neighbouring houses in Babylon, and their parents forbid them to marry. They have whispered to each other through a crack in the party wall for a long time. One night they resolve to meet outside the walls. The poet moves from two pluperfects (what the sun had already done) to a perfect (what the lovers did) in three lines.
+Ovid's Pyramus and Thisbe live in neighbouring houses in Babylon, and their parents forbid them to marry. They have whispered to each other through a crack in the party wall for a long time. One day they decide to slip out at night and meet outside the city. The poet moves from two pluperfects (what the sun had already done) to a perfect (what the lovers did) in three lines.
 
 > **Ovid, *Metamorphoses* 4.81–84**\
 > postera nocturnos Aurora removerat ignes,\
@@ -474,11 +474,11 @@ Ovid's Pyramus and Thisbe live in neighbouring houses in Babylon, and their pare
 Our translation: 'The next Dawn had put out the night's fires, and the sun had dried the frosty grass with its rays. They met at the usual place. Then in a low whisper, having first complained a great deal, they decide to slip out at the silent time of night.' (*ut nocte silenti* begins a clause that you will meet in [Purpose clauses](#lat.g.purpose).) The perfect participle *questi* ('having complained') comes from a deponent verb: [Deponent verbs](#lat.g.deponents).
 :::
 
-Medea gives one more example of the pluperfect inside a perfect, in a single line of Book 7. Jason has faced the fire-breathing bulls and has survived, thanks to her magic. She watches him, and she is afraid: *ipsa quoque extimuit, quae tutum fecerat illum* (*Metamorphoses* 7.134), 'she herself also took fright, who had made him safe'. (*extimescō, extimescere, extimuī* 'I take fright', *tūtus* 'safe'.) *extimuit* is the event, taking fright now; *fecerat* is the past that lies behind it, the spell she had cast for him. The word order puts the two close together.
+Medea gives one more example of the pluperfect inside a perfect, in a single line of Book 7. Jason has survived the fire-breathing bulls, thanks to her magic, but now warriors have sprung from the dragon's teeth and turn their spears on him. She watches, and she is afraid: *ipsa quoque extimuit, quae tutum fecerat illum* (*Metamorphoses* 7.134), 'she herself also took fright, who had made him safe'. (*extimescō, extimescere, extimuī* 'I take fright', *tūtus* 'safe'.) *extimuit* is the event, taking fright now; *fecerat* is the past that lies behind it, the spell she had cast for him. The word order puts the two close together.
 
 ## Writing Latin: composition
 
-In Paper 2 Section B you put an English paragraph into Latin. The past tenses decide most of the marks for accuracy: choose them well, form them right, and the paragraph reads like a story. Work in five steps.
+In Paper 2 Section B you put an English paragraph into Latin. The paragraph is a story, so most of its verbs are past. In June 2025 one sentence needed the perfect of *relinquō, relinquere, relīquī* ('I leave behind'), and the examiners were surprised how many candidates could not form the stem. Work in five steps.
 
 :::steps
 1. Read the English verb and decide which Latin tense it needs. 'Did', 'has done' or any single past event is the **perfect**. 'Was doing' or 'used to' is the **imperfect**. 'Had done' is the **pluperfect**. 'When he has done' or 'if you have done', in the future, is the **future perfect**.
@@ -495,15 +495,15 @@ Translate: 'The messenger came to the camp and warned the general. The soldiers 
 2. 'Had already left': the pluperfect, from *discēdō, discēdere, discessī*: stem *discess-*, 3rd plural *discesserant*. So: *milites iam discesserant.*
 3. 'When the general has heard the news': the future perfect of *audiō*, stem *audīv-*, 3rd singular *audiverit* (with *cum*). 'He will send help': the future of *mittō*, *mittet*. So: *cum dux rem audiverit, auxilium mittet.*
 
-The whole paragraph: *nuntius ad castra venit et ducem monuit. milites iam discesserant. cum dux rem audiverit, auxilium mittet.* Many students write *cum dux rem audit* ('when the general hears'), with a present: this is the English habit, and it puts a wrong tense into your Latin. The future perfect is also the choice that earns style credit.
+The whole paragraph: *nuntius ad castra venit et ducem monuit. milites iam discesserant. cum dux rem audiverit, auxilium mittet.* Many students write *cum dux rem audit* ('when the general hears'), with a present: this is the English habit, and it puts a wrong tense into your Latin.
 :::
 
 ## What the papers ask
 
 :::exam The perfect system in the papers
 - **Translation (Papers 1, 3 and 4):** a wrong tense is a major error, except one past tense for another (*venit* 'had come' for 'came'), which is usually slight. So the difference between a perfect and a pluperfect matters less than that between a past tense and a future one. Check every verb ending in *-erit* or *-erint* before you decide.
-- **Paper 2, grammar:** "which parts of the verb?" wants the tense, person and number, for example "perfect, 3rd person plural". "Give the present infinitive" wants the first part of the verb: from *rexerunt* the answer is *regere*, which you can only find if you know that *rēx-* belongs to *regō*. One wrong letter loses the mark.
-- **Paper 2, composition:** the right principal part earns the accuracy mark, and the choice of a pluperfect or a future perfect where English has a simple tense is a style improvement.
+- **Paper 2, grammar:** "which parts of the verb?" wants the tense, person and number, for example "perfect, 3rd person plural". "Give the present infinitive" wants the second principal part: from *rexerunt* the answer is *regere*, which you can only find if you know that *rēx-* belongs to *regō*. One wrong letter loses the mark.
+- **Paper 2, composition:** the right principal part and the right tense are both matters of accuracy. Use a pluperfect or a future perfect where Latin needs one, even if the English has a simple tense.
 - **Papers 3 and 4:** a perfect after an imperfect often marks the moment the action changes. Say so, and translate what you quote.
 :::
 
@@ -560,9 +560,9 @@ A: (a) Perfect, 3rd person plural. **1** (b) *fefellērunt*. **1** (c) The stem 
 Q: [2 marks] ★ Give the full principal parts of the verb in *senatus legatos misit* (*senātus* 'senate', *lēgātus* 'envoy'), and the meaning of the verb.
 A: *mittō, mittere, mīsī, missus*. **1** 'I send'. **1**
 
-Q: [5 marks] ★★ Nepos describes the third meeting with the same Roman commander: *tertio idem Scipio cum collega Tiberio Longo apud Trebiam adversus eum venit. cum iis manum conseruit, utrosque profligavit* (*Hannibal* 4.2). Translate. (*tertiō* 'for the third time', *īdem* 'the same man', *collēga* 'colleague', *Tiberius Longus* 'Tiberius Longus', *apud* 'at, beside', *Trebia* 'the river Trebia', *adversus* 'against', *cum iīs* 'with them', *manum cōnserō* 'I join battle', *utrōsque* 'both', *profligō* 'I rout')
+Q: [5 marks] ★★ Nepos describes the third meeting with the same Roman commander: *tertio idem Scipio cum collega Tiberio Longo apud Trebiam adversus eum venit. cum iis manum conseruit, utrosque profligavit* (*Hannibal* 4.2). Translate. (*tertiō* 'for the third time', *īdem* 'the same man', *collēga* 'colleague', *Tiberius Longus* 'Tiberius Longus', *apud* 'at, beside', *Trebia* 'the river Trebia', *adversus* 'against', *cum iīs* 'with them', *manum cōnserō* 'I join battle', *utrōsque* 'both', *prōflīgō* 'I rout')
 H: There are three main verbs, all perfect, all 3rd singular.
-A: 'For a third time the same Scipio, with his colleague Tiberius Longus, came against him on the Trebia. He joined battle with them and routed both.' **5/5** *venit* is a perfect here, because the other two verbs, *conseruit* and *profligavit*, are plainly perfect from their stems (*conseru-* and *profligāv-*). Keep the past throughout.
+A: 'For a third time the same Scipio, with his colleague Tiberius Longus, came against him on the Trebia. He joined battle with them and routed both.' **5/5** *venit* is a perfect here, because the other two verbs, *conseruit* and *profligavit*, are plainly perfect from their stems (*conseru-* and *prōflīgāv-*). Keep the past throughout.
 
 Q: [5 marks] ★★ Nepos 4.1 is two sentences, one with pluperfects and one with historic presents: *conflixerat apud Rhodanum cum Publio Cornelio Scipione consule eumque pepulerat. cum hoc eodem Clastidii apud Padum decernit sauciumque inde ac fugatum dimittit.* Translate. (*Clastidium* 'the town of Clastidium', *Padus* 'the river Po', *dēcernō* 'I fight it out', *sauciō* 'I wound', *inde* 'from there', *ac* 'and', *fugō* 'I put to flight', *dīmittō* 'I send away', *cum hoc eōdem* 'with this same man')
 H: The first sentence is what had happened; the second is what happens next.
@@ -570,12 +570,12 @@ A: 'He had fought on the Rhône with the consul Publius Cornelius Scipio and had
 
 Q: [5 marks] ★★ Put into Latin: 'When the messenger has come, the king will hear the news.' (*nūntius*, *rēx, rēgis*, *rēs* 'news', *veniō, venīre, vēnī*, *audiō, audīre, audīvī*)
 H: What tense does Latin use for 'has come' in the future?
-A: *cum nuntius venerit, rex rem audiet.* **5/5** Stem *vēn-* plus *-erit* is the future perfect. The main verb is the future *audiet*, 4th conjugation, with *-ie-*. *cum nuntius venit* would be 'when the messenger comes' with a present, which is acceptable in a different sentence but loses the style mark here.
+A: *cum nuntius venerit, rex rem audiet.* **5/5** Stem *vēn-* plus *-erit* is the future perfect. The main verb is the future *audiet*, 4th conjugation, with *-ie-*. *cum nuntius venit* copies the English present and is a wrong tense here: the coming is still in the future.
 
 Q: [10 marks] ★★★ After Hannibal's army has reached Italy, Nepos summarises Cannae. Translate: *hinc in Apuliam pervenit. ibi obviam ei venerunt duo consules, Gaius Terentius et Lucius Aemilius. utriusque exercitus uno proelio fugavit, Paulum consulem occidit et aliquot praeterea consulares, in eis Gnaeum Servilium Geminum, qui superiore anno fuerat consul* (*Hannibal* 4.4). (*hinc* 'from here', *Apūlia* 'Apulia', *perveniō* 'I arrive', *ibi* 'there', *obviam ei* 'to meet him', *duo* 'two', *Gāius Terentius* and *Lūcius Aemilius* 'Gaius Terentius and Lucius Aemilius', *uterque, utriusque* 'each of the two', *exercitus* 'army', *ūnō proeliō* 'in one battle', *fugō* 'I rout', *Paulus* 'Paulus', *occīdō, occīdere, occīdī* 'I kill', *aliquot* 'several', *praetereā* 'besides', *cōnsulāris* 'a man who has been consul', *in eīs* 'among them', *Gnaeus Servilius Geminus* 'Gnaeus Servilius Geminus', *superior annus* 'the year before')
 H: Count the perfects in the first section: *pervenit* and *venerunt*. Which ending marks the pluperfect at the end?
 A: Section 1 (*hinc … Aemilius*): 'From here he came to Apulia. There two consuls, Gaius Terentius and Lucius Aemilius, came to meet him.' **5** (Both verbs are perfects. *pervenit* is stem *pervēn-* + *-it*; *venerunt* is *vēn-* + *-erunt*.)
-Section 2 (*utriusque … consul*): 'He routed the armies of both in a single battle, killed the consul Paulus and several other former consuls besides, among them Gnaeus Servilius Geminus, who had been consul the year before.' **5** (*fugavit* and *occidit* are perfect; *fuerat* is a pluperfect, 'had been', because the consulship lay before the battle.) Reading *occidit* as the present 'falls' or *fuerat* as the simple perfect is allowed only as a slight error if the sense is kept; reading *occidit* as 'cut down' is accurate too.
+Section 2 (*utriusque … consul*): 'He routed the armies of both in a single battle, killed the consul Paulus and several other former consuls besides, among them Gnaeus Servilius Geminus, who had been consul the year before.' **5** (*fugavit* and *occidit* are perfect; *fuerat* is a pluperfect, 'had been', because the consulship lay before the battle.) 'Was consul' for *fuerat consul* is one past tense for another, so a slight error. 'Cut down' for *occidit* is accurate too. Taking it as 'fell' (*occidō* with a short *i*, 'I fall, I die') is major: *Paulum* is its object, so someone killed him.
 
 Q: [4 marks] ★★★ A student translates the following three Latin forms from three different stories. Say whether each translation is acceptable, and why. (a) *venerint* as 'they came'. (b) *tenuere* as 'to hold'. (c) *amarunt* as 'they will love'.
 A: (a) No. **1** *-erint* is the future perfect: 'they will have come', which in many sentences is rendered 'they have come'. (b) No. **1** It is the poetic perfect *tenuērunt*, 'they held', and the stem *tenu-* shows that it is not the infinitive *tenēre*. (c) No. **1** *amārunt* is the shortened *amāvērunt*, 'they loved'. **1** (All three are wrong tenses and so major errors.)
@@ -591,7 +591,7 @@ H: Which of the two verbs is the earlier event?
 A: *ut venere* ('when they had come') is the earlier event, a perfect (*-ēre* for *-ērunt*: *vēnērunt*); *vident* is the later one, and the poet uses a historic present to bring the reader into the moment. If both were perfect, 'they came and saw', the discovery would be one more item in a list. The perfect after *ut* sets the time ('as soon as they came'), and the present gives the picture.
 
 Q: Without macrons, read this made-up passage and name the tense of every verb, then translate: *milites ad flumen venerunt. nuntius iam venerat et regem monuerat. cum rex venerit, pontem aedificabimus.* (*flūmen* 'river', *pōns, pontis* 'bridge', *aedificō* 'I build')
-H: Three words end in *-erunt, -erat* and *-erit*, and one in *-erant*.
+H: Look at the letters after the stem: *-erunt*, *-erat* (twice), *-erit* and *-bimus*.
 A: *venerunt* perfect 3rd plural 'came'; *venerat* pluperfect 3rd singular 'had come'; *monuerat* pluperfect 3rd singular 'had warned'; *venerit* future perfect 3rd singular 'has come, will have come'; *aedificabimus* future, 1st plural, 'we shall build'. 'The soldiers came to the river. The messenger had already come and had warned the king. When the king has come, we shall build a bridge.'
 :::
 
@@ -638,9 +638,9 @@ A: *venerunt* perfect 3rd plural 'came'; *venerat* pluperfect 3rd singular 'had 
 - perfect, future perfect, pluperfect
 > Learn them together. The vowel before the *-nt* is the clue.
 
-? Why is *fecit* not a form of *fecere*?
-- because *fecere* is a poetic form
-+ because there is no verb *fecere*; *fecit* is from the third part of *faciō, facere, fēcī, factus*
+? A student meets *fecit* and looks for an infinitive *fecere*. What is wrong?
+- *fecit* is a noun
++ the infinitive is *facere*; *fecit* is from the third part of *faciō, facere, fēcī, factus*
 - because *-it* is always a present ending
 - because *facio* has no perfect
 > You look a perfect up under the first principal part. That is why you must know the third part.

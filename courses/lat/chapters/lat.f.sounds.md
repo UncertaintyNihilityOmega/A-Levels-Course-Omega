@@ -64,7 +64,7 @@ A **diphthong** is two vowels said as one syllable, gliding from the first to th
 | eu | 'eh' then 'oo', run together; rare | *heu* 'alas' |
 | ui | 'oo' then 'ee', run together; rare | *huic* 'to this', *cui* 'to whom' |
 
-Two warnings. First, if the two vowels are not a diphthong, each is its own syllable: *deus* 'god' is **DE-us** (two syllables, not 'dyoos'), and *fīlius* 'son' is **FĪ-li-us**. Second, when *oe* are two separate sounds, books print a macron over the second vowel: *poēta* 'poet' is **po-Ē-ta**.
+Two warnings. First, if the two vowels are not a diphthong, each is its own syllable: *deus* 'god' is **DE-us** (two syllables, not 'dyoos'), and *fīlius* 'son' is **FĪ-li-us**. Second, in a few words *oe* is two separate sounds: *poēta* 'poet' is **po-Ē-ta**. The macron on the *ē* shows you, because a diphthong never carries one.
 
 :::warn Do not say *ae* as two vowels
 *puellae* is **pu-EL-lai**, not 'pu-el-lay-ee'. The ending *-ae* is one of the commonest in Latin and you will say it hundreds of times. It is one sound, like 'eye'.
@@ -89,7 +89,7 @@ Most consonants are what you expect: **b d f l m n p t**. These are the ones to 
 
 Also: **gu** before a vowel after *n* is 'gw' (*sanguis* 'blood' = SAN-gwis), and **su** is 'sw' in a few words (*suādeō* 'I advise'). The pairs **ph, th, ch** in Greek words were said as *p, t, k* with a puff of breath (*theātrum* 'theatre', *chorus*). Many students simply say 'f', 'th' and 'k'; nobody will mind.
 
-**Double consonants are said twice.** Hold the sound as in English 'unnamed' or 'book-keeper', where you can hear both. *anna* ('Anna') is **AN-na**, not 'ana'. *puella* has a doubled *l*, and this will matter in a moment, because a doubled consonant makes the syllable before it heavy.
+**Double consonants are said twice.** Hold the sound as in English 'unnamed' or 'book-keeper', where you can hear both. The name *Anna* is **AN-na**, with both *n*s heard. *puella* has a doubled *l*, and this will matter in a moment, because a doubled consonant makes the syllable before it heavy.
 
 ### The consonant i and the letter v
 
@@ -136,7 +136,7 @@ Learn it with the word. Every dictionary entry in this course carries its macron
 3. A vowel before **ns** or **nf** is long: *mēnsa* 'table', *cōnsul* 'consul', *īnferō* 'I bring in'.
 4. A vowel before **nt** or **nd** is short: *amant* 'they love', *amandus* 'to be loved'.
 
-Past that, a vowel in a syllable closed by two consonants (*terra*, *est*) is still said short but the syllable is heavy, as you will see in the next section.
+Before any other two consonants there is no rule: the vowel is short in *terra* 'land' and *est* 'is', but long in *nūllus* 'no, none'. The dictionary tells you. Two consonants do not make a vowel long. They make the **syllable** heavy, as you will see in the next section.
 
 :::eg Can you hear the difference?
 Say each pair aloud, then say what the length changes.
@@ -221,7 +221,7 @@ Every exam paper prints Latin the same way, and so does this course unless the c
 
 - **No macrons.** The student reads the length from the word and the sentence, as a Roman did.
 - **v for the consonant u** (*venit*, *servus*), and **i** never *j* (*iam*, *Iuppiter*).
-- **Accusative plurals end in -es**, not *-is*: *omnes* ('all'), not *omnis*. (Many editions print *-is*. OCR changes it, and so do we. The chapter [How to study a prose set text](#lat.p.study) tells you what to do when your copy differs.)
+- **Accusative plurals end in -es**, not *-is*: *omnes* ('all'), not *omnis*. (The accusative is a form you meet in the next chapter; for now, just know the spelling. Many editions print *-is*. OCR changes it, and so do we. The chapter [How to study a prose set text](#lat.p.study) tells you what to do when your copy differs.)
 - **No capital** at the start of a sentence or a line of verse. Capitals are for names only: *Romulus*, *Roma*, *Tiberis* ('the Tiber').
 - Single quotation marks for speech.
 - Names such as *Publius Licinius* are printed in full, never as *P. Licinius*.
@@ -234,18 +234,18 @@ Here is the first line of Virgil's *Aeneid*, as the exam prints it, and then wit
 > **The same line with macrons**\
 > arma virumque canō, Trōiae quī prīmus ab ōrīs
 
-*arma virumque canō* means 'I sing of weapons and a man'. *Trōiae*, 'of Troy', is the long *ō* in the first line of the poem. Even a single line of verse has more macrons than an exam candidate ever sees, and you will not miss them. Learn the long vowels of the words you know, and in verse the metre will tell you the rest.
+*arma virumque canō* means 'I sing of weapons and a man'. *Trōiae* is 'of Troy', *quī prīmus* 'who first' and *ab ōrīs* 'from the shores'. Even a single line of verse has more macrons than an exam candidate ever sees, and you will not miss them. Learn the long vowels of the words you know, and in verse the metre will tell you the rest.
 
-Two short Roman sayings to say aloud. Livy tells how the Gauls demanded payment in gold from the Romans, and then added a sword to the weights: *vae victis* (Livy 5.48.9), 'woe to the conquered'. And when the Trojans doubt the wooden horse, Laocoon says *timeo Danaos* (Virgil, *Aeneid* 2.49), 'I fear the Greeks'.
+Two short Roman sayings to say aloud. Livy tells how the Gauls demanded payment in gold from the Romans, and then added a sword to the weights: *vae victis* (Livy 5.48.9), 'woe to the conquered'. And when the Trojans argue about the wooden horse, the priest Laocoon says *timeo Danaos* (Virgil, *Aeneid* 2.49), 'I fear the Greeks'.
 
 | Say | Aloud | Meaning |
 |---|---|---|
 | *vae victis* | WYE WIK-tees | 'woe to the conquered' |
 | *timeo Danaos* | TI-meh-oh DA-na-ohs | 'I fear the Greeks' |
-| *veni vidi vici* | WEH-nee WEE-dee WEE-kee | 'I came, I saw, I conquered' (Julius Caesar's message after a quick victory; Suetonius, *Divus Iulius* 37) |
+| *veni vidi vici* | WEH-nee WEE-dee WEE-kee | 'I came, I saw, I conquered' (words on a board carried in one of Julius Caesar's triumphs; Suetonius, *Divus Iulius* 37) |
 
 :::note Church, English and other pronunciations
-Other ways of saying Latin are older and still in use. **Church Latin**, as in a Mass or a choir piece, says *c* as 'ch' before *e* and *i* and *v* as 'v', so *veni vidi vici* becomes 'VEH-nee VEE-dee VEE-chee'. **Traditional English Latin** said *Caesar* as 'SEE-zer' and *Cicero* as 'SIS-er-oh'. All of them are real, and all are old. The classical sounds are the ones that fit the spelling: each letter has one sound, so the words you must recognise on the page are easiest to remember with them. Nothing in the exam depends on your choice.
+Other ways of saying Latin are still in use. **Church Latin**, as in a Mass or a choir piece, says *c* as 'ch' before *e* and *i* and *v* as 'v', so *veni vidi vici* becomes 'VEH-nee VEE-dee VEE-chee'. **Traditional English Latin** said *Caesar* as 'SEE-zer' and *Cicero* as 'SIS-er-oh'. All of them are real traditions. The classical sounds are the ones that fit the spelling: each letter has one sound, so the words you must recognise on the page are easiest to remember with them. Nothing in the exam depends on your choice.
 :::
 
 :::eg Spot the error: the stress of one word
@@ -306,8 +306,8 @@ A: The printed form is the same for both, so it cannot tell you. **1** The rest 
 Q: [3 marks] ★★ An old book prints *Julius amicos uocat et Romam cum eis petit* ('Julius calls his friends and makes for Rome with them'). Rewrite it as the exam would print it.
 A: *Iulius amicos vocat et Romam cum eis petit.* **j** becomes **i**: *Iulius*. **1** **u** for the consonant becomes **v**: *vocat*. **1** The capitals stay on the two names *Iulius* and *Romam*, and no other word has one. **1**
 
-Q: [4 marks] ★★ Explain what is wrong with each, and give the right form: (a) *mālum* is stressed on the second syllable because it has a macron; (b) 'amīcus' has two syllables.
-A: (a) Wrong: it is a word of two syllables, so the stress is on the first, **MĀ-lum**. **1** The macron says only that the vowel is long, not that it is stressed. **1** (b) Wrong: it has three, *a-mī-cus*, one for each vowel. **1** The stress is on the second-last, *mī*, which is heavy. **1**
+Q: [4 marks] ★★ Explain what is wrong with each, and give the right form: (a) *Rōmānus* is stressed on *Rō*, because *Rō* has a macron; (b) 'amīcus' has two syllables.
+A: (a) Wrong: the second-last syllable, *mā*, is heavy, so the stress is on it, **Rō-MĀ-nus**. **1** The macron on *Rō* says only that the vowel is long, not that it is stressed. **1** (b) Wrong: it has three, *a-mī-cus*, one for each vowel. **1** The stress is on the second-last, *mī*, which is heavy. **1**
 
 Q: [4 marks] ★★★ For each of *aurum* 'gold', *terra* 'land', *via* 'road' and *fīlia* 'daughter', say whether the first syllable is heavy or light, and give the reason from the rules.
 H: Look for a diphthong, a long vowel, and the consonants after the first vowel.

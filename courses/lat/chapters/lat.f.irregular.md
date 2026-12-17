@@ -66,9 +66,9 @@ Several verbs are made of a prefix and *sum*, and are conjugated exactly like it
 | prōsum, prōdesse, prōfuī | I am of use to, I benefit (+ dative) |
 | possum, posse, potuī | I am able, I can |
 
-*prōsum* is the odd one: the *prō-* becomes *prōd-* before a vowel, so you have *prōsum, prōdes, prōdest, prōsumus, prōdestis, prōsunt* and *prōderam, prōderō*. *absum* keeps the *abs-* before *s-* (*absum, absunt*) and *ab-* before *e-* (*abes, abest*).
+*prōsum* is the odd one: the *prō-* becomes *prōd-* before a vowel, so you have *prōsum, prōdes, prōdest, prōsumus, prōdestis, prōsunt* and *prōderam, prōderō*. *absum* has *ab-* all through the present system (*absum, abes, aberam*) but *ā-* in the perfect (*āfuī*).
 
-Look for them in a story: Ovid has the aged Aeson sit out the party in the middle of his own rescue, *sed abest gratantibus Aeson* (*Metamorphoses* 7.162), 'but Aeson is not among those who are rejoicing'; and Medea's dragon car is ready on cue, *aderat demissus ab aethere currus* (7.219), 'the chariot was there, sent down from the sky'. Nepos says of Hannibal in Spain: *equitatui omni praefuit* (*Hannibal* 3.1), 'he was in command of the whole cavalry'. *praesum* takes the **dative**: *equitatui* ('cavalry', *equitātus, -ūs*) is dative singular, with *omni* ('all').
+Look for them in a story. All Thessaly celebrates the return of Jason and his crew, but Jason's father Aeson is too old and ill to come: *sed abest gratantibus Aeson* (*Metamorphoses* 7.162), 'but Aeson is not among those who are rejoicing'; and Medea's dragon car is ready on cue, *aderat demissus ab aethere currus* (7.219), 'the chariot was there, sent down from the sky'. Nepos says of Hannibal in Spain: *equitatui omni praefuit* (*Hannibal* 3.1), 'he was in command of the whole cavalry'. *praesum* takes the **dative**: *equitatui* ('cavalry', *equitātus, -ūs*) is dative singular, with *omni* ('all').
 
 :::def Dative of the possessor
 The dative used with a part of *sum* to say who has something: *mihi est* 'I have', literally 'there is to me'. The thing owned is the subject of the verb.
@@ -150,7 +150,7 @@ Every compound has the same forms with its prefix in front. The perfect is usual
 | redeō, redīre, rediī, reditum | I return |
 | trānseō, trānsīre, trānsiī, trānsitum | I cross, I go over |
 
-Ovid has *coiere* at the Pyramus and Thisbe rendezvous (*Metamorphoses* 4.83, the poetic perfect of *coeō* that you met in [Verbs (2)](#lat.f.perfect)), and the crossing of the Pyrenees in Nepos (*Hannibal* 3.3, *transiit*) is the same kind of compound. Ovid's warrior who grows from the dragon's teeth *nec nisi maturus communes exit in auras* (*Metamorphoses* 7.127), 'does not come out into the common air until he is full grown', and *exit* is the present.
+Ovid has *coiere* at the Pyramus and Thisbe rendezvous (*Metamorphoses* 4.83, the poetic perfect of *coeō* that you met in [Verbs (2)](#lat.f.perfect)), and the crossing of the Pyrenees in Nepos (*Hannibal* 3.3, *transiit*) is the same kind of compound. Ovid compares the warriors who grow from the dragon's teeth to a baby in the womb, which *nec nisi maturus communes exit in auras* (*Metamorphoses* 7.127), 'does not come out into the air we all share until it is full grown'. *exit* is the present.
 
 :::note An impersonal passive
 Virgil has *itur in antiquam silvam, stabula alta ferarum* (*Aeneid* 6.179): 'they go into an ancient wood, the deep lairs of wild beasts'. *itur* is literally 'it is gone': the passive of a verb that takes no object, with no subject. Latin uses it to say 'there is a going', and in English we turn it into 'they go' or 'one goes'. The passive is taught in [The passive voice](#lat.g.passive).
@@ -178,9 +178,9 @@ Virgil has *itur in antiquam silvam, stabula alta ferarum* (*Aeneid* 6.179): 'th
 | you (more than one) | tulistis | tulerātis | tuleritis |
 | they | tulērunt | tulerant | tulerint |
 
-The imperative is **fer** and **ferte** (not *fere*), and the infinitive is **ferre** (the *-rr-* is an old *-sr-*). The passive infinitive is *ferrī*, and *fertur* is 'he is carried'. Do not mistake the passive infinitive *ferrī* for the genitive of *ferrum* ('iron'), which is *ferrī* too.
+The imperative is **fer** and **ferte** (not *fere*), and the infinitive is **ferre** (from an older *fer-se*). The passive infinitive is *ferrī*, and *fertur* is 'he is carried'. Do not mistake the passive infinitive *ferrī* for the genitive of *ferrum* ('iron'), which is *ferrī* too.
 
-Mercury, in Virgil's fourth book, says of Jupiter *ipse haec ferre iubet celeres mandata per auras* (*Aeneid* 4.270), 'he himself orders me to carry these commands through the swift air'; Dido, bitter, says of the same messenger *interpres divum fert horrida iussa per auras* (4.378), 'the interpreter of the gods brings terrible orders through the air'. The first is the infinitive *ferre* with *iubet* ('he orders'), the second is the present *fert*. Laocoon, warning the Trojans against the wooden horse, says *timeo Danaos et dona ferentes* (2.49), 'I fear the Greeks even when they bring gifts', with the present participle *ferentes* ([Participles](#lat.g.participles)). And one line of Ovid's Alcyone episode has the perfect: Ceyx, drowned, says *nil opis, Alcyone, nobis tua vota tulerunt* (*Metamorphoses* 11.661), 'your prayers have brought me no help, Alcyone'.
+Mercury, in Virgil's fourth book, says of Jupiter *ipse haec ferre iubet celeres mandata per auras* (*Aeneid* 4.270), 'he himself orders me to carry these commands through the swift air'; Dido, bitter, says of the same messenger *interpres divum fert horrida iussa per auras* (4.378), 'the interpreter of the gods brings terrible orders through the air'. The first is the infinitive *ferre* with *iubet* ('he orders'), the second is the present *fert*. Laocoon, warning the Trojans against the wooden horse, says *timeo Danaos et dona ferentes* (2.49), 'I fear the Greeks even when they bring gifts', with the present participle *ferentes* ([Participles](#lat.g.participles)). And one line of Ovid's story of Alcyone has the perfect. Her husband Ceyx has drowned, and the dream god Morpheus comes to her in his shape and says *nil opis, Alcyone, nobis tua vota tulerunt* (*Metamorphoses* 11.661), 'your prayers have brought me no help, Alcyone'.
 
 ### Compounds of ferō
 
@@ -257,7 +257,7 @@ These three verbs are a family. *nōlō* is *ne-volō* ('I do not want') and *m�
 | you (more than one) | māluistis | māluerātis | mālueritis |
 | they | māluērunt | māluerant | māluerint |
 
-Learn the present by its **middle three forms**, the ones that differ from every other verb: *vīs, vult, vultis*; *nōn vīs, nōn vult, nōn vultis*; *māvīs, māvult, māvultis*. The other three forms of each are regular enough to guess.
+Learn the present by its **three odd forms** ('you', 'he' and 'you' plural), the ones that differ from every other verb: *vīs, vult, vultis*; *nōn vīs, nōn vult, nōn vultis*; *māvīs, māvult, māvultis*. The other three forms of each are regular enough to guess.
 
 :::warn *vīs* the verb and *vīs* the noun
 *vīs* is 'you want' (the verb *volō*, 2nd person singular) and also 'force, violence' (the noun *vīs, vīs*, f, which you met in [Nouns (2)](#lat.f.nouns3)). Both are printed *vis* in the exam. The test is the sentence: a noun has a verb of its own to go with it, and a verb needs a subject, usually *tū* or nothing. In Ovid's *sed trahit invitam nova vis* (*Metamorphoses* 7.19), *trahit* is the verb, so *vis* is the noun and the subject: 'a strange force drags me unwilling'.
@@ -269,7 +269,7 @@ Dido's thought, when she supposes her own wish: *quis me autem, fac velle, sinet
 
 ### Commands with nōlī
 
-*nōlō* has two commands, **nōlī** (to one person) and **nōlīte** (to several), used with an infinitive to say 'do not ...': literally 'be unwilling to ...'. It is the usual way of giving a negative command. In Livy a wounded consul rallies his men: *nolite expectare, dum stantes vos fugiant* (7.24.6), 'do not wait for them to run away from you while you stand'. In Ovid the ghost of Ceyx says to his wife *falso tibi me promittere noli* (*Metamorphoses* 11.662), 'do not make false promises to yourself about me'. The way to handle a *nōlī* sentence is to turn it into 'do not' and then put the infinitive after it: *nolite expectare* is 'do not wait', *noli promittere* is 'do not promise'. [Commands](#lat.g.commands) gives it its full treatment.
+*nōlō* has two commands, **nōlī** (to one person) and **nōlīte** (to several), used with an infinitive to say 'do not ...': literally 'be unwilling to ...'. It is the usual way of giving a negative command. In Livy a wounded consul rallies his men: *nolite expectare, dum stantes vos fugiant* (7.24.6), 'do not wait for them to run away from you while you stand'. In Ovid the dream in the shape of Ceyx says to his wife *falso tibi me promittere noli* (*Metamorphoses* 11.662), 'do not make false promises to yourself about me'. The way to handle a *nōlī* sentence is to turn it into 'do not' and then put the infinitive after it: *nolite expectare* is 'do not wait', *noli promittere* is 'do not promise'. [Commands](#lat.g.commands) gives it its full treatment.
 
 ## fīō: 'I become, I am made'
 
@@ -322,7 +322,7 @@ An infinitive that completes the sense of a verb such as *possum*, *volō*, *nō
 | *nolumus manere* | 'we do not want to stay' |
 | *mavult scribere* | 'he prefers to write' |
 
-The infinitive has no subject of its own here and no accusative. When the subjects differ ('I want him to go'), Latin has a different construction, taught in [Infinitives and the indirect statement](#lat.g.infinitives). Livy reports what the soldiers said of Hasdrubal: *neque Hasdrubal alium quemquam praeficere malle* (21.4.4), 'and that Hasdrubal preferred to put no one else in command'. *malle* depends on a verb of saying, but the form of *mālō* is the one in the table, and *praeficere* ('to put in charge') is its prolative infinitive.
+The infinitive has no subject of its own here and no accusative. When the subjects differ ('I want him to go'), Latin has a different construction, taught in [Infinitives and the indirect statement](#lat.g.infinitives). Livy says of the young Hannibal and his general: *neque Hasdrubal alium quemquam praeficere malle* (21.4.4), 'and there was no one else whom Hasdrubal preferred to put in command'. *praeficere* ('to put in charge') is the prolative infinitive with *malle*. But *malle* is an infinitive too, where you expect 'preferred': Livy sometimes uses an infinitive as the main verb of a lively description. This is the **historic infinitive**, taught in [Infinitives and the indirect statement](#lat.g.infinitives).
 
 ## Livy: a victory that was not used
 
@@ -331,24 +331,24 @@ In 216 BC Hannibal has destroyed a Roman army at Cannae. His cavalry commander M
 > **Livy 22.51.4 (the end of the sentence)**\
 > <sup>1</sup> tum Maharbal: 'non omnia nimirum eidem di dedere: vincere scis, Hannibal, victoria uti nescis.' mora eius diei satis creditur saluti fuisse urbi atque imperio.
 
-**Words.** *tum* then · *nīmīrum* doubtless, surely · *omnia* all things · *īdem, eīdem* the same man (here dative: 'to the same man') · *dī* gods · *dedēre* poetic *dedērunt*, 'they gave' · *vincō, vincere* I conquer · *sciō, scīre* I know (how to) · *victōria* victory · *ūtor, ūtī* I use, + ablative · *nesciō, nescīre* I do not know (how to) · *mora* delay · *eius* of that · *diēs, diēī* day · *satis* enough · *crēditur* it is believed · *salūs, salūtis* safety · *fuisse* to have been · *urbs, urbis* city · *imperium* empire, power.
+**Words.** *tum* then · *nīmīrum* doubtless, surely · *omnia* all things · *īdem, eīdem* the same man (here dative: 'to the same man') · *dī* gods · *dedēre* poetic *dedērunt*, 'they gave' · *vincō, vincere* I conquer · *sciō, scīre* I know (how to) · *victōria* victory · *ūtor, ūtī* I use, + ablative · *nesciō, nescīre* I do not know (how to) · *mora* delay · *eius* of that · *diēs, diēī* day · *satis* enough, quite · *crēditur* it is believed (*satis crēditur* 'it is widely believed') · *salūs, salūtis* safety · *fuisse* to have been · *urbs, urbis* city · *imperium* empire, power.
 
-:::eg Seven irregular forms
+:::eg Seven forms to explain
 1. *dedere.* A trap. It looks like an infinitive, but the stem *ded-* is the perfect stem of *dō*, so it is the poetic perfect *dedērunt* ([Verbs (2)](#lat.f.perfect)): 'they gave'. The subject is *di* ('gods') and the object *omnia*.
 2. *scis.* The 2nd person singular of *sciō* ('I know'): 'you know (how)'. *nescis* is its opposite: 'you do not know (how)'. Both are followed by an infinitive, the prolative infinitive of the last section: *vincere scis* is 'you know how to win'.
 3. *uti.* The infinitive of the deponent verb *ūtor* ('I use'), taking the ablative: *victoria uti* is 'to use victory' ([Deponent verbs](#lat.g.deponents)).
 4. *fuisse.* The perfect infinitive of *sum* (*fu-* + *-isse*): 'to have been'.
 5. *saluti fuisse.* A dative of purpose: 'to have been for safety', that is 'to have been the safety (of the city)'.
-6. *creditur.* The passive of *crēdō*: 'it is believed', followed by an infinitive: 'the delay ... is believed to have been the safety'.
+6. *creditur.* The passive of *crēdō*: 'it is believed', followed by an infinitive: 'the delay ... is widely believed to have been the safety'. Do not forget *satis*.
 7. *eidem.* The dative of *īdem*, 'the same': 'to the same man', so *non omnia eidem* is 'not everything to the same man'.
 
-Our translation: 'Then Maharbal said: "Surely the gods have not given everything to the same man. You know how to win, Hannibal; you do not know how to use a victory." The delay of that one day is believed to have been the safety of the city and of the empire.'
+Our translation: 'Then Maharbal said: "Surely the gods have not given everything to the same man. You know how to win, Hannibal; you do not know how to use a victory." The delay of that day is widely believed to have been the safety of the city and of the empire.'
 :::
 
 :::eg A model translation, marked
 Examiners give 5 marks for a section. This passage is one section, 24 words long, and the translation is ours.
 
-*tum Maharbal … imperio*: 'Then Maharbal said: "Surely the gods have not given everything to the same man. You know how to conquer, Hannibal, but you do not know how to use victory." The delay of that day is believed to have saved the city and the empire.' **5/5**
+*tum Maharbal … imperio*: 'Then Maharbal said: "Surely the gods have not given everything to the same man. You know how to conquer, Hannibal, but you do not know how to use victory." The delay of that day is widely believed to have saved the city and the empire.' **5/5**
 
 The three verbs that the passage tests are *dedere* (a perfect, so 'have given' or 'gave'), *scis* and *nescis* (present, 'you know how to ... you do not know how to ...') and *creditur* (present passive, 'is believed'). *eidem* is 'to the same man' and *non omnia* 'not everything', which is not the same as 'nothing'. 'Gave' for *dedere* would be a slight difference from 'have given', since both are past tenses.
 :::
@@ -356,7 +356,7 @@ The three verbs that the passage tests are *dedere* (a perfect, so 'have given' 
 :::eg Spot the error: a perfect read as a present
 A student translates the same sentence:
 
-'Then Maharbal said: "Surely the gods **do not give** everything to the same man. You know how to conquer, Hannibal, but you do not know how to use victory." The delay of that day is believed to have saved the city and the empire.'
+'Then Maharbal said: "Surely the gods **do not give** everything to the same man. You know how to conquer, Hannibal, but you do not know how to use victory." The delay of that day is widely believed to have saved the city and the empire.'
 
 **What is wrong:** *dedere* is the poetic perfect *dedērunt* ('they gave'), not a present. The stem is the perfect stem *ded-*, and the present of *dō* would be *dant*. A present for a perfect is a wrong tense, which is a major error. **Mark: 4/5.** Everything else is accurate, and one major error leaves a section at 4 at most.
 
@@ -480,10 +480,10 @@ A: 'When he too had been killed, the army handed the supreme command to him (Han
 Q: [4 marks] ★★ Put into Latin, using *possum*: 'The soldiers were not able to cross the river; they preferred to wait.' (*mīles*, *flūmen* 'river', *trānseō, trānsīre*, *exspectō* 'I wait')
 A: *milites flumen transire non poterant; exspectare malebant.* **4/4** One mark each for the imperfect *poterant*, the infinitive *transire*, the imperfect *malebant* and the infinitive *exspectare*. A perfect in the second clause (*maluerunt*) is also good.
 
-Q: [10 marks] ★★★ Mercury, sent by Jupiter, warns Aeneas to leave Carthage at once. Translate his words: *nate dea, potes hoc sub casu ducere somnos, nec quae te circum stent deinde pericula, cernis,* (Virgil, *Aeneid* 4.560–561) and *ipse haec ferre iubet celeres mandata per auras: quid struis, aut qua spe Libycis teris otia terris?* (4.270–271). (*nāte dea* 'son of a goddess', *sub casū* 'in this danger', *dūcō somnōs* 'I draw out sleep, I go on sleeping', *nec* 'and not', *quae … pericula* 'what dangers', *circum stent* 'are standing around' (a subjunctive in an indirect question), *dēinde* 'next, in future', *cernō* 'I see', *iubeō* 'I order', *celer* 'swift', *mandātum* 'command', *aura* 'breeze', *struō* 'I plan', *quā spē* 'with what hope', *Libycus* 'Libyan', *terō* 'I wear away, I waste', *ōtium* 'idleness')
+Q: [10 marks] ★★★ Mercury, sent by Jupiter, warns Aeneas to leave Carthage at once. Translate his words: *nate dea, potes hoc sub casu ducere somnos, nec quae te circum stent deinde pericula, cernis,* (Virgil, *Aeneid* 4.560–561) and *ipse haec ferre iubet celeres mandata per auras: quid struis, aut qua spe Libycis teris otia terris?* (4.270–271). (*nāte dea* 'son of a goddess', *sub casū* 'in this danger', *dūcō somnōs* 'I draw out sleep, I go on sleeping', *nec* 'and not', *quae … pericula* 'what dangers', *circum stent* 'are standing around' (a subjunctive in an indirect question), *deinde* 'next, in future', *cernō* 'I see', *iubeō* 'I order', *celer* 'swift', *mandātum* 'command', *aura* 'breeze', *struō* 'I plan', *quā spē* 'with what hope', *Libycus* 'Libyan', *terō* 'I wear away, I waste', *ōtium* 'idleness')
 H: Which two verbs in this question are irregular? *potes* and *ferre*.
 A: Section 1 (4.560–561): 'Son of a goddess, can you go on sleeping in this danger, and do you not see what perils will be standing around you hereafter?' **5** (*potes* is the present of *possum* with the prolative infinitive *ducere*; *cernis* is regular.)
-Section 2 (4.270–271): 'He himself orders me to carry these commands through the swift air: what are you planning, or with what hope are you wasting your time in Libyan lands?' **5** (*ferre* is the infinitive of *ferō*, depending on *iubet*; *mandata* is its object; *ipse* is Jupiter. The infinitive has *me* in the sense, because the speaker is Mercury.) A student who leaves out *celeres* or writes 'orders them to carry' makes a slight or a major error depending on the sense kept; one who takes *ferre* as the noun *ferrī* ('iron') makes a major one.
+Section 2 (4.270–271): 'He himself orders me to carry these commands through the swift air: what are you planning, or with what hope are you wasting your time in Libyan lands?' **5** (*ferre* is the infinitive of *ferō*, depending on *iubet*; *mandata* is its object; *ipse* is Jupiter. The infinitive has *me* in the sense, because the speaker is Mercury.) A student who leaves out *celeres* or writes 'orders them to carry' makes an error: a word left out, or the wrong person given the order, is major.
 
 Q: [6 marks] ★★★ A student is asked for the tense and person of each of these, and gives the meaning in brackets. Mark each answer and correct it. (a) *it* ('he went'); (b) *tulerunt* ('they carry'); (c) *volumus* ('we are willing').
 A: (a) Wrong. **1** *it* is the present of *eō*, 'he goes'; the perfect is *iit*. **1** (b) Wrong. **1** *tulerunt* is the perfect 3rd plural of *ferō*, 'they carried'; the present is *ferunt*. **1** (c) Right. **1** *volumus* is the present 1st plural of *volō*, 'we want, we are willing'. **1**
@@ -492,7 +492,7 @@ A: (a) Wrong. **1** *it* is the present of *eō*, 'he goes'; the perfect is *iit
 :::try Stretch for A*
 Q: Medea's line *video meliora proboque, deteriora sequor* (*Metamorphoses* 7.20–21) has become a proverb. What does the grammar of the three verbs add to the sense?
 H: Which of the three verbs is a deponent, and what does the form of a deponent suggest?
-A: *video* and *probo* are active and share the object *meliora*: she **sees** and **approves** the better. *sequor* is a deponent: passive in form and active in meaning. That is the verb she uses for the worse course, as though she were carried along by it. The two neuter adjectives *meliora* and *deteriora* are the ends of the line, and the verbs sit in between, so the contrast is also the layout of the line.
+A: *video* and *probo* are active and share the object *meliora*: she **sees** and **approves** the better. *sequor* is a deponent: passive in form and active in meaning. That is the verb she uses for the worse course, as though she were carried along by it. The order helps too. *meliora* stands between its two verbs, safe at the end of one line; *deteriora* opens the next line, and the short *sequor* follows at once, so the fall from better to worse is also a fall from line to line.
 
 Q: *vīs* appears in two different senses in these two examples. Say, with the grammar, which is which: (a) *quid vis?* ('what ...?') and (b) *vi hostes pepulit.* (*quid* 'what', *hostis* 'enemy', *pellō, pepulī* 'I drive')
 H: One of them has an ablative singular.

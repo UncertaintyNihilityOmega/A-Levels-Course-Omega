@@ -5,7 +5,7 @@
 @summary The endings of Latin nouns of the first and second declensions: how to decline puella, servus, puer, ager, vir and bellum, how to read any form and list every case it could be, the genders, and thirty nouns to learn first.
 
 :::why
-A Latin noun is a small machine: the front of the word holds its meaning and the end holds its job. Once you know the endings of the first two declensions you can read the nouns in most of the sentences of the exam's first lines, because the commonest nouns of Livy and Ovid belong to them. You will also meet the thing that makes Latin hard in the first month: one ending that can mean several things. This chapter teaches you to list the possibilities, and then choose.
+A Latin noun is a small machine: the front of the word holds its meaning and the end holds its job. Once you know the endings of the first two declensions you can read a large share of the nouns on any page of Latin, because many of the commonest nouns of Livy and Ovid belong to them. You will also meet the thing that makes Latin hard in the first month: one ending that can mean several things. This chapter teaches you to list the possibilities, and then choose.
 :::
 
 **Before you start:** you need the six cases and the method for finding the subject and object from [What cases do](#lat.f.cases).
@@ -145,7 +145,7 @@ Livy gives us the neuter plural in a sentence of Maharbal to Hannibal (see [What
 > **Livy 22.51.4**\
 > non omnia nimirum eidem di dedere
 
-*nōn* 'not', *omnia* 'all things', *nimīrum* 'clearly, surely', *eidem* 'to the same man', *dī* 'the gods', *dedēre* 'they gave'. *omnia* is neuter plural, accusative, and *di* is the nominative plural of *deus*. 'Clearly the gods have not given everything to the same man.'
+*nōn* 'not', *omnia* 'all things', *nīmīrum* 'clearly, surely', *eidem* 'to the same man', *dī* 'the gods', *dedēre* 'they gave'. *omnia* is neuter plural, accusative, and *di* is the nominative plural of *deus*. 'Clearly the gods have not given everything to the same man.'
 
 ### The god and the son
 
@@ -160,7 +160,7 @@ Two nouns have forms you must learn by heart.
 | Dative | deō | dīs (also deīs, diīs) |
 | Ablative | deō | dīs (also deīs, diīs) |
 
-*deus* 'god' has the vocative *deus* and the short plural forms *dī* and *dīs*. The short forms *dī* and *dīs* are the ones to learn first; *deī* and *deīs* also exist. *fīlius* 'son' has a vocative *fīlī* (see above) and a plural in *-iī*: *fīliī, fīliōs, fīliōrum, fīliīs*.
+*deus* 'god' has the vocative *deus* (found only in late Latin: classical writers avoid it) and the short plural forms *dī* and *dīs*. The short forms *dī* and *dīs* are the ones to learn first; *deī* and *deīs* also exist. *fīlius* 'son' has a vocative *fīlī* (see above) and a plural in *-iī*: *fīliī, fīliōs, fīliōrum, fīliīs*.
 
 ### Gender
 
@@ -226,7 +226,7 @@ Livy's sentence goes on with a different rite for Hercules, *Graeco Herculi*, 'i
 :::warn Three traps with the endings
 - **-a** is a feminine singular nominative (*puella*) **and** a neuter plural (*bella*). Check the dictionary entry.
 - **pueri** is a genitive singular **or** a nominative plural. The verb decides.
-- **agri** has no *e*: *ager, agrī*. Never write *ageri* or *puerī* for 'of the field'. The genitive of *puer* keeps the *e*, the genitive of *ager* loses it.
+- **agri** has no *e*: *ager, agrī*. Never write *ageri* for 'of the field', or *puri* for 'of the boy'. The genitive of *puer* keeps the *e*, the genitive of *ager* loses it.
 :::
 
 ### Practise it with the widget
@@ -245,7 +245,7 @@ Sometimes two nouns stand side by side and name the same person or thing: 'Livia
 Two nouns (or noun phrases) that refer to the same person or thing and stand in the same case, one explaining the other: *Livia, regina* 'Livia, the queen'.
 :::
 
-Livy writes *urbs Roma* (25.6.11), literally 'the city Rome', and uses *Romulus rex* for 'King Romulus' (1.10.6). The two nouns are both in the nominative, or both in the accusative: *Liviam reginam videt* 'he sees Livia the queen'. Apposition needs no word like 'the' or 'of'. In Virgil's line *dux femina facti* (*Aeneid* 1.364), *dux* 'leader' and *femina* 'woman' are two nominatives side by side, and *facti*, genitive singular of *factum* 'deed', depends on *dux*: 'a woman (was) the leader of the deed'. The woman is Dido.
+Livy writes *urbs Roma* (25.6.11), literally 'the city Rome', and uses *Romulus rex* for 'King Romulus' (1.10.6). The two nouns are both in the nominative, or both in the accusative: *Liviam reginam videt* 'he sees Livia the queen'. Apposition needs no word like 'the' or 'of'. Two nominatives side by side are not always in apposition. The second may say what the first **was**, with the verb 'to be' left out. In Virgil's line *dux femina facti* (*Aeneid* 1.364), *dux* 'leader' and *femina* 'woman' are both nominative, and *facti*, genitive singular of *factum* 'deed', depends on *dux*: 'a woman (was) the leader of the deed'. The woman is Dido.
 
 ## Thirty nouns to learn first
 
@@ -331,8 +331,8 @@ To put an English noun into Latin, ask what job it does, then choose the case, t
 
 :::exam Nouns in the four papers
 - **Papers 1 to 4, translation:** a wrong case is usually a major error, and wrong number can be one. List the possible readings of an ending, then choose with the verb.
-- **Paper 2, grammar:** "State and explain the case" is worth 2 marks (one for the case, one for the reason). Write the case and the job: "genitive, 'of the field', because it goes with *dominus*".
-- **Paper 2, composition:** the commonest slips are the wrong ending for the declension, or *-a* where the noun is masculine or plural. Check gender and number of every noun and of what agrees with it.
+- **Paper 2, grammar:** "State and explain the case" is worth 2 marks (one for the case, one for the reason). Write the case and the job. For *agri* in *dominus agri*: "genitive, because it means 'of the field' and goes with *dominus*".
+- **Paper 2, composition:** simple forms lose marks. In the June 2025 composition the examiners were surprised how often *agris*, the ablative plural of *ager* ('in the fields'), was wrong. Check gender and number of every noun and of what agrees with it.
 :::
 
 :::eg Spot the error: one word, two cases
@@ -386,7 +386,7 @@ Q: Put into Latin: 'The farmer sees the boys' horse.' (*puer*, *equus*, *agricol
 A: *agricola equum puerorum videt.* (Or *puerorum equum*: the genitive may stand before the noun.)
 
 Q: Put into Latin: 'The gods give the island to the sailors.' (*deus*, *īnsula*, *nauta*, *dat*)
-A: *di insulam nautis dant.* (*dare* is irregular; the plural verb is *dant*.)
+A: *di insulam nautis dant.* (The plural of *dat* 'gives' is *dant*.)
 :::
 
 :::try Exam practice ★ to ★★★
@@ -401,12 +401,12 @@ H: Count the plurals.
 A: *puellae* is nominative plural ('the girls') and *dona* is neuter plural. **1** The verb *portant* is plural, which fits either. **1** The endings alone allow both 'the girls carry gifts' and 'gifts carry the girls'. **1** The sense decides: girls carry gifts, so *puellae* is the subject. **1**
 
 Q: [5 marks] ★★ Translate: *agricola nautae equum dat et cum filio ad villam venit.*
-A: 'The farmer gives the sailor a horse and comes to the house with his son.' Subject *agricola* with *dat* **1**; *nautae* dative: 'to the sailor' **1**; *equum* object **1**; *cum filio*: 'with his son' **1**; *ad villam venit* **1**. *nautae* could also be a genitive, 'the sailor's horse', and that is fine here: the sense is nearly the same.
+A: 'The farmer gives the sailor a horse and comes to the house with his son.' Subject *agricola* with *dat* **1**; *nautae* dative: 'to the sailor' **1**; *equum* object **1**; *cum filio*: 'with his son' **1**; *ad villam venit* **1**. *nautae* could also be a genitive ('the sailor's horse'), but *dat* 'gives' needs someone who receives, and no other word can be that person.
 
 Q: [5 marks] ★★★ Put into Latin: 'The sailors' friends praise the queen's horse.' (*nauta*, *amīcus*, *rēgīna*, *equus*, *laudō*)
 A: *amici nautarum equum reginae laudant.* Plural subject *amici* **1**; genitive plural *nautarum* **1**; object *equum* **1**; genitive singular *reginae* **1**; plural verb *laudant* **1**.
 
-Q: [5 marks] ★★★ Translate this sentence of Livy (22.51.4): *non omnia nimirum eidem di dedere.* (*nimīrum* 'clearly', *eidem* 'to the same man', *dedēre* 'they gave', a form of *dō*)
+Q: [5 marks] ★★★ Translate this sentence of Livy (22.51.4): *non omnia nimirum eidem di dedere.* (*nīmīrum* 'clearly', *eidem* 'to the same man', *dedēre* 'they gave', a form of *dō*)
 A: 'Clearly the gods have not given everything to the same man.' *di* nominative plural, the subject **1**; *omnia* neuter plural, 'everything' **1**; *non … nimirum* 'clearly not' **1**; *eidem* 'to the same man' **1**; *dedere* 'gave' (or 'have given') **1**. Making *di* singular ('the god') is a major error; so is making *omnia* the subject.
 :::
 

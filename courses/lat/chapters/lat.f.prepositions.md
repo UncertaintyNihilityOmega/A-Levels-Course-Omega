@@ -59,7 +59,7 @@ A Latin preposition has no ending of its own. What it does is **choose the case*
 Livy shows the whole rule in one story. When Horatius had held the bridge, he *in Tiberim desiluit* (Livy 2.10.11), 'jumped down **into** the Tiber': *Tiberim* is accusative, because he moved. When Remus is killed in the crowd, *ibi in turba ictus Remus cecidit* (Livy 1.7.2), 'there, **in** the crowd, Remus was struck and fell': *turba* is ablative, because the crowd is where it happened. A student who does not read the case tells the reader whether Horatius stood in the river or fell into it. The same pair works with *sub*: Tibullus has *ite sub imperium sub titulumque, Lares* (Tibullus 2.4.54), 'go **under** the command, **under** the title, household gods': the verb is a verb of going, so *sub* takes the accusative (*imperium* 'command', *titulus* 'title', *Lārēs* 'household gods'). Livy's *sub dicione vestra sumus* (Livy 5.27.14) means 'we are **under** your control' with the ablative, because the speakers are already there.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 350 350" role="img" aria-label="A box labelled domus, house, with arrows. ad plus accusative: an arrow that stops before the wall, to. in plus accusative: an arrow that crosses the wall and ends inside, into. in plus ablative: a dot inside the box, in. ex plus ablative: an arrow from inside to outside, out of. ab plus ablative: an arrow that starts at the wall and moves away. sub plus accusative: an arrow that ends under the box, to under. sub plus ablative: a dot under the box, under. Below, a small box inside a dashed ring: circum plus accusative, around, and an arrow passing straight through both, per plus accusative, through."><rect class="f1 s-acc sw2" x="125" y="70" width="110" height="100" rx="4"/><text class="tl" x="180" y="90" text-anchor="middle">domus 'house'</text><path class="ln" d="M14 100H105" marker-end="url(#ah)"/><text class="tl" x="14" y="90">ad + acc: to</text><path class="ln" d="M14 140H175" marker-end="url(#ah)"/><text class="tl" x="14" y="162">in + acc: into</text><circle class="f2 s-acc sw2" cx="210" cy="140" r="4"/><text class="tl" x="230" y="162" text-anchor="end">in + abl: in</text><path class="ln" d="M200 110H320" marker-end="url(#ah)"/><text class="tl" x="244" y="100">ex + abl: out</text><path class="ln" d="M245 150H335" marker-end="url(#ah)"/><text class="tl" x="244" y="170">ab + abl: away</text><path class="ln" d="M14 200H108" marker-end="url(#ah)"/><text class="tl" x="14" y="222">sub + acc: to under</text><circle class="f2 s-acc sw2" cx="150" cy="195" r="4"/><text class="tl" x="162" y="202">sub + abl: under</text><text class="tl" x="175" y="258">circum + acc: around</text><rect class="ln-m thin dash" x="175" y="268" width="110" height="68" rx="8" fill="none"/><rect class="f1 s-acc sw2" x="195" y="282" width="70" height="40" rx="4"/><path class="ln" d="M14 302H330" marker-end="url(#ah)"/><text class="tl" x="14" y="292">per + acc: through</text></svg><figcaption>Where the box is a house, arrows show movement and dots show rest. The accusative prepositions (ad, in, sub, circum, per) move towards, round or through; the ablative ones (ex, ab) move away; in and sub with the ablative stay put. In the lower picture the small box is any object.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 350 350" role="img" aria-label="A box labelled domus, house, with arrows. ad plus accusative: an arrow that stops before the wall, to. in plus accusative: an arrow that crosses the wall and ends inside, into. in plus ablative: a dot inside the box, in. ex plus ablative: an arrow from inside to outside, out of. ab plus ablative: an arrow that starts at the wall and moves away. sub plus accusative: an arrow that ends under the box, to under. sub plus ablative: a dot under the box, under. Below, a small box inside a dashed ring: circum plus accusative, around, and an arrow passing straight through both, per plus accusative, through."><rect class="f1 s-acc sw2" x="125" y="70" width="110" height="100" rx="4"/><text class="tl" x="180" y="90" text-anchor="middle">domus 'house'</text><path class="ln" d="M14 100H105" marker-end="url(#ah)"/><text class="tl" x="14" y="90">ad + acc: to</text><path class="ln" d="M14 140H175" marker-end="url(#ah)"/><text class="tl" x="14" y="162">in + acc: into</text><circle class="f2 s-acc sw2" cx="210" cy="140" r="4"/><text class="tl" x="230" y="162" text-anchor="end">in + abl: in</text><path class="ln" d="M200 110H320" marker-end="url(#ah)"/><text class="tl" x="244" y="100">ex + abl: out</text><path class="ln" d="M245 150H335" marker-end="url(#ah)"/><text class="tl" x="244" y="170">ab + abl: away</text><path class="ln" d="M14 200H108" marker-end="url(#ah)"/><text class="tl" x="14" y="222">sub + acc: to under</text><circle class="f2 s-acc sw2" cx="150" cy="195" r="4"/><text class="tl" x="162" y="202">sub + abl: under</text><text class="tl" x="175" y="258">circum + acc: around</text><rect class="ln-m thin dash" x="175" y="268" width="110" height="68" rx="8" fill="none"/><rect class="f1 s-acc sw2" x="195" y="282" width="70" height="40" rx="4"/><path class="ln" d="M14 302H330" marker-end="url(#ah)"/><text class="tl" x="14" y="292">per + acc: through</text></svg><figcaption>The box is a house. Arrows show movement and dots show rest. The accusative prepositions (ad, in, sub, circum, per) move towards, round or through; the ablative ones (ex, ab) move away; in and sub with the ablative stay put. In the lower picture the small box is any object.</figcaption></figure>
 :::
 
 ### Towns, *domus* and *rūs*: no preposition at all
@@ -131,7 +131,7 @@ Roman soldiers were counted, so Roman writers count. Three kinds of number matte
 | 900 | CM | *nōngentī* |
 | 1000 | M | *mīlle* |
 
-Numbers between are made by joining the two words: *vīgintī ūnus* or *ūnus et vīgintī* '21'. Nepos tells us that Hannibal was *quinque et viginti annis natus* (Nepos, *Hannibal* 3.2), 'twenty-five years old' (*annīs nātus* 'born of years'), and Cicero counts the estates of Roscius's father: *fundos decem et tres* (Cicero, *pro Roscio* 20), 'thirteen farms' (*fundus* 'farm').
+Numbers between are made by joining the two words: *vīgintī ūnus* or *ūnus et vīgintī* '21'. Nepos tells us that Hannibal became commander when he was *minor quinque et viginti annis natus* (Nepos, *Hannibal* 3.2), 'less than twenty-five years old' (*minor* 'less', *annīs nātus* 'born … years ago'), and Cicero counts the estates of Roscius's father: *fundos decem et tres* (Cicero, *pro Roscio* 20), 'thirteen farms' (*fundus* 'farm').
 
 ### Which numbers change their endings
 
@@ -157,7 +157,7 @@ Numbers between are made by joining the two words: *vīgintī ūnus* or *ūnus e
 | Dative | tribus | tribus |
 | Ablative | tribus | tribus |
 
-A thousand and a number of thousands are different constructions, and mixing them is a frequent mistake. *mille milites* (or *mille militum*) is 'a thousand soldiers'. 'Fifty thousand soldiers' is *quīnquāgintā mīlia mīlitum*: the noun *mīlia* is the number and *mīlitum* is a genitive, 'of soldiers'. Tacitus counts the army of Suetonius Paulinus in just this way: *decem ferme milia armatorum erant* (Tacitus, *Annals* 14.34), 'there were about ten thousand armed men' (*ferme* 'about', *armātus* 'armed man'). Nepos writes of Hannibal's flight after Zama that he reached Hadrumetum *quod abest ab Zama circiter milia passuum trecenta* (Nepos, *Hannibal* 6.3), 'which is about three hundred thousand paces away from Zama' (*passus* 'a pace', so *mīlia passuum* are 'miles', and the real distance is about 300 Roman miles). When the Latin says a number of *mīlia*, the **genitive** is the thing counted.
+A thousand and a number of thousands are different constructions, and mixing them is a frequent mistake. *mille milites* (or *mille militum*) is 'a thousand soldiers'. 'Fifty thousand soldiers' is *quīnquāgintā mīlia mīlitum*: the noun *mīlia* is the number and *mīlitum* is a genitive, 'of soldiers'. Tacitus counts the army of Suetonius Paulinus in just this way: *decem ferme milia armatorum erant* (Tacitus, *Annals* 14.34), 'there were about ten thousand armed men' (*ferme* 'about', *armātus* 'armed man'). Nepos writes of Hannibal's flight after Zama that he reached Hadrumetum *quod abest ab Zama circiter milia passuum trecenta* (Nepos, *Hannibal* 6.3), 'which is about three hundred thousand paces away from Zama' (*passus* 'a pace', so *mīlia passuum* 'thousands of paces' are 'miles': he says 300 miles, far more than the real distance). When the Latin says a number of *mīlia*, the **genitive** is the thing counted.
 
 ### Ordinals 1st–10th
 
@@ -174,7 +174,7 @@ A thousand and a number of thousands are different constructions, and mixing the
 | 9th | *nōnus* |
 | 10th | *decimus* |
 
-All ordinals decline like *bonus* and agree with the noun. 'The fourteenth legion' is *quarta decima legio* (Tacitus, *Annals* 14.34), with both words in the feminine to match *legio*. Nepos ends the life of Hannibal by saying he died *anno … septuagesimo* (13.1), 'in the seventieth year'. For 'once, twice, three times' Latin has the adverbs *semel*, *bis*, *ter*, *quater*: Ovid's Medea works her magic over Aeson with *verbaque ter dixit placidos facientia somnos* (Ovid, *Metamorphoses* 7.153), 'and three times she spoke the words that bring peaceful sleep'.
+All ordinals decline like *bonus* and agree with the noun. 'The fourteenth legion' is *quarta decima legio* (Tacitus, *Annals* 14.34), with both words in the feminine to match *legio*. Nepos ends the life of Hannibal by saying he died *anno … septuagesimo* (13.1), 'in the seventieth year'. For 'once, twice, three times' Latin has the adverbs *semel*, *bis*, *ter*, *quater*: Ovid's Jason, helped by Medea's herbs, puts the dragon that guards the Golden Fleece to sleep: *verbaque ter dixit placidos facientia somnos* (Ovid, *Metamorphoses* 7.153), 'and three times he spoke the words that bring peaceful sleep'.
 
 ### Roman numerals
 
@@ -188,7 +188,7 @@ Roman numerals use seven letters: **I** 1, **V** 5, **X** 10, **L** 50, **C** 10
 | 1999 | MCMXCIX | M + (M − C) + (C − X) + (X − I) |
 | 2027 | MMXXVII | M + M + X + X + V + I + I |
 
-Roman numerals in a Latin text are rarely written out in words. Inscriptions and editions use them for legions (XIV) and years.
+In the texts you will read, numbers are nearly always printed as words. You meet Roman numerals on Roman inscriptions, for legions (XIV) and years, and in the numbering of books.
 
 ## Questions
 
@@ -216,7 +216,7 @@ A Latin statement and a Latin question have the same word order. What makes a qu
 The word that carries *-ne* is the word the question is about. Dido cannot believe that Aeneas is leaving: *mene fugis?* (Virgil, *Aeneid* 4.314), 'is it **me** you are running away from?'. Cicero asks about the fathers of country families: *nonne optatissimum sibi putant esse filios suos* (Cicero, *pro Roscio* 43), 'do they not think it the most desirable thing that their sons ...?', expecting the jury to say yes. And in her bitterness Dido asks three times what Aeneas has done that was human: *num fletu ingemuit nostro? num lumina flexit? num lacrimas victus dedit?* (Virgil, *Aeneid* 4.369–370), 'surely he did not groan at my weeping? surely he did not turn his eyes? surely he was not beaten into giving me a tear?' (*fletus* 'weeping', *ingemō* 'I groan', *lūmen* 'eye', *flectō* 'I turn', *victus* 'beaten'). Each *num* is a question that she answers for herself: no.
 
 :::warn *num* is not always 'surely not'
-In a **reported** question *num* means only 'whether'. Hannibal tells a boy to run round all the doors and report *num eodem modo undique obsideretur* (Nepos, *Hannibal* 12.4), 'whether he was being besieged in the same way on all sides'. The Roman is not expecting no. Test: is there a verb of asking, saying or telling before the question, so that the question is part of a longer sentence? If yes, *num* is 'whether'.
+In a **reported** question *num* means only 'whether'. Hannibal tells a boy to run round all the doors and report *num eodem modo undique obsideretur* (Nepos, *Hannibal* 12.4), 'whether he was being besieged in the same way on all sides'. Hannibal is not expecting 'no': he wants to know. Test: is there a verb of asking, saying or telling before the question, so that the question is part of a longer sentence? If yes, *num* is 'whether'.
 :::
 
 ### Questions with two parts: *utrum … an*
@@ -239,7 +239,7 @@ The form of the verb used to give a direct order. It has two forms: the **singul
 1. **Singular** = the present stem alone: *portā!* (*portāre*), *monē!* (*monēre*), *rege!* (*regere*), *audī!* (*audīre*), *cape!* (*capere*). In other words, it is the present infinitive without *-re*.
 2. **Plural** = the singular + *-te*: *portāte, monēte, regite, audīte, capite*. In the third conjugation the stem vowel is *-i-*: *regite*, not *regete*.
 3. Four verbs lose the final *-e*: ***dīc*** 'say!', ***dūc*** 'lead!', ***fac*** 'make!', ***fer*** 'carry!' (plural *dīcite, dūcite, facite, ferte*).
-4. *sum* has *es!* and *este!*; *eō* has ***ī!*** 'go!' and *ite!*
+4. *sum* has *es!* and *este!*; *eō* has ***ī!*** 'go!' and *īte!*
 :::
 
 | Verb | Singular | Plural |
@@ -295,7 +295,7 @@ Two negatives in Latin **cancel**, as in careful English: *nōn nūllī* is 'not
 
 The words that never come first are the ones that students leave out in an unseen translation. They tell you where a sentence starts as well: the word before *autem* or *enim* is the **first** word of the clause. Nepos writes *hic autem velut hereditate relictum odium paternum erga Romanos sic conservavit* (Nepos, *Hannibal* 1.3): *hic* is first and *autem* is second, 'but he kept his father's hatred of the Romans, as though it had been left to him as an inheritance'. Nepos writes *vidit autem vir omnium callidissimus* (9.2), 'but that most cunning of men saw'. Tacitus does it differently: *igitur accepto patrum consulto* (Tacitus, *Annals* 14.60), 'then, when the senate's decree had been received'.
 
-Livy's Hannibal is described by pairs of joined things: *nullo labore aut corpus fatigari aut animus vinci poterat* (Livy 21.4.5), 'neither body could be tired nor spirit conquered by any toil', an *aut … aut* of two alternatives that cannot both be true; *vestitus nihil inter aequales excellens; arma atque equi conspiciebantur* (21.4.8), 'in his dress he was in no way outstanding among his fellows; his arms and horses were what one noticed', with *atque* joining two nouns; and *equitum peditumque* (21.4.8), 'of horsemen and of foot soldiers'. Nepos tells us of the war between Hannibal's host Prusias and Eumenes that it was fought *et mari et terra* (Nepos, *Hannibal* 10.2), 'both by sea and by land'.
+Livy's Hannibal is described by pairs of joined things: *nullo labore aut corpus fatigari aut animus vinci poterat* (Livy 21.4.5), 'neither body could be tired nor spirit conquered by any toil', where *aut … aut* after the negative *nullo* becomes 'neither … nor' in English; *vestitus nihil inter aequales excellens; arma atque equi conspiciebantur* (21.4.8), 'in his dress he was in no way outstanding among his fellows; his arms and horses were what one noticed', with *atque* joining two nouns; and *equitum peditumque* (21.4.8), 'of horsemen and of foot soldiers'. Nepos tells us of the war between Hannibal's host Prusias and Eumenes that it was fought *et mari et terra* (Nepos, *Hannibal* 10.2), 'both by sea and by land'.
 
 :::exam Small words in the marking
 OCR's mark schemes treat the omission of *sed*, *tamen* and *igitur* as slight errors and say that leaving out *autem* is ignored. Leaving out **any other word**, including *enim*, *nam* or *quoque*, is a major error. *non*, *haud* and *nec* in particular must never go missing: a missing negative reverses the sense.
@@ -311,7 +311,7 @@ Hannibal has chosen a field on the plain by the river Trebia for an ambush. He n
 > <sup>3</sup> cum quibus ad me vigilia prima venias;
 > <sup>4</sup> nunc corpora curare tempus est.’
 
-**Words.** *hic* here · *erit* will be · *locus* place · *Mago, Magonis* Mago · *frāter* brother · *ait* he says · *teneō* I hold · *dēligō, dēligere* I choose · *centēnī* a hundred each · *vir* man · *omnis* all · *pedes, peditis* foot soldier · *atque* and · *eques, equitis* horseman · *vigilia* watch of the night · *veniō* I come · *nunc* now · *corpus, corporis (n)* body · *cūrō* I look after · *tempus* time.
+**Words.** *hic* this · *erit* will be · *locus* place · *Mago, Magonis* Mago · *frāter* brother · *ait* he says · *teneō* I hold · *dēligō, dēligere* I choose · *centēnī* a hundred each · *vir* man · *omnis* all · *pedes, peditis* foot soldier · *atque* and · *eques, equitis* horseman · *vigilia* watch of the night · *veniō* I come · *nunc* now · *corpus, corporis (n)* body · *cūrō* I look after · *tempus* time.
 
 Our translation: '"This will be the place," he said to his brother Mago, "for you to hold. Choose a hundred men each from all the infantry and cavalry, and come to me with them at the first watch. Now it is time to look after our bodies (to eat and rest)."'
 
@@ -359,7 +359,7 @@ Our translation: 'He instructs his son: "Icarus," he says, "I warn you to fly by
 **How it works.**
 - *curras* in *ut limite curras* is a subjunctive after *moneo*, and *ne … gravet … adurat* are subjunctives too: warnings are given with *ne*. They are taught in [Indirect commands and questions](#lat.g.commands).
 - *demissior* and *celsior* are the comparatives of [Adverbs and comparison](#lat.f.comparison): 'too low', 'too high'.
-- *inter utrumque vola* is the preposition + accusative, then an imperative. It sums up the whole lesson in three words, and the line has no verb apart from the command.
+- *inter utrumque vola* is the preposition + accusative, then an imperative. It sums up the whole lesson in three words.
 - *nec … iubeo* is a negative statement ('and I do not order'), not an imperative. Sailors steer by Boötes, the Great Bear and Orion, and Daedalus tells his son not to: Icarus is to steer by his father.
 - *me duce* is an ablative absolute with no participle ([Participles](#lat.g.participles)). *carpe* is the imperative of *carpō*: in the last four words he gives, as a father does, a final order.
 
@@ -436,7 +436,7 @@ Q: Put into Latin: 'Do not go to the river.' (*flūmen* 'river', *eō, īre* 'I 
 A: *noli ad flumen ire.* *nōlī* + infinitive.
 
 Q: Put into Latin: 'Is the girl in the house or in the garden?' (*puella* 'girl', *domus, domūs (f)* 'house')
-A: *puella in domo an in horto est?* or *utrum puella in domo an in horto est?* The *an* question has two parts, each with *in* + ablative.
+A: *puella in domo an in horto est?* or *utrum puella in domo an in horto est?* The *an* question has two parts, each with *in* + ablative. For 'at home' *domi* would be the usual Latin; here the house is a building, so *in domo* is right too.
 :::
 
 :::try Exam practice ★ to ★★★

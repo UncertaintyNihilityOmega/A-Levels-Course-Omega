@@ -1,8 +1,49 @@
 # Ovid, Metamorphoses, ed. H. Magnus (Gotha, 1892)
+1.188	perdendum est mortale genus: per flumina iuro
+1.189	infera, sub terras Stygio labentia luco!
+1.190	cuncta prius temptata: sed inmedicabile corpus
+1.191	ense recidendum est, ne pars sincera trahatur.
+1.192	sunt mihi semidei, sunt rustica numina, nymphae
+1.193	faunique satyrique et monticolae silvani:
+1.194	quos quoniam caeli nondum dignamur honore,
+1.195	quas dedimus certe terras habitare sinamus.
+1.196	an satis, o superi, tutos fore creditis illos,
+1.197	cum mihi, qui fulmen, qui vos habeoque regoque,
+1.198	struxerit insidias notus feritate Lycaon?’
+1.251	rex superum trepidare vetat subolemque priori
+1.252	dissimilem populo promittit origine mira.
+1.344	flumina subsidunt collesque exire videntur,
+1.597	ne fuge me!’ - fugiebat enim. iam pascua Lernae
+1.639	venit et ad ripas, ubi ludere saepe solebat,
+1.640	inachidas ripas; novaque ut conspexit in unda
+1.641	cornua, pertimuit seque exsternata refugit.
+1.642	naides ignorant, ignorat et Inachus ipse,
+1.643	quae sit; at illa patrem sequitur sequiturque sorores
+1.644	et patitur tangi seque admirantibus offert.
+1.645	decerptas senior porrexerat Inachus herbas:
+1.651	‘me miserum!’ exclamat pater Inachus inque gementis
+2.89	nate, cave, dum resque sinit, tua corrige vota.
+2.183	iam cognosse genus piget et valuisse rogando,
+2.446	sensit abesse dolos numerumque accessit ad harum.
+2.447	heu quam difficile est crimen non prodere vultu!
+2.448	vix oculos attollit humo, nec, ut ante solebat,
+2.612	paenitet heu sero poenae crudelis amantem,
+2.661	iam mihi subduci facies humana videtur,
+2.779	nec fruitur somno, vigilacibus excita curis,
+3.105	spargit humi iussos, mortalia semina, dentes.
+3.173	dumque ibi perluitur solita Titania lympha,
+3.421	et dignos Baccho, dignos et Apolline crines
+3.465	quid faciam? roger, anne rogem? quid deinde rogabo?
+4.1	at non Alcithoe Minyeias orgia censet
+4.2	accipienda dei, sed adhuc temeraria Bacchum
+4.3	progeniem negat esse Iovis, sociasque sorores
+4.4	inpietatis habet. festum celebrare sacerdos
 4.81	postera nocturnos Aurora removerat ignes,
 4.82	solque pruinosas radiis siccaverat herbas:
 4.83	ad solitum coiere locum. tum murmure parvo
 4.84	multa prius questi, statuunt, ut nocte silenti
+4.91	pacta placent. et lux, tarde discedere visa,
+4.92	praecipitatur aquis, et aquis nox exit ab isdem.
 4.93	callida per tenebras versato cardine Thisbe
 4.94	egreditur fallitque suos, adopertaque vultum
 4.95	pervenit ad tumulum, dictaque sub arbore sedit.
@@ -15,6 +56,8 @@
 4.102	ut lea saeva sitim multa conpescuit unda,
 4.103	dum redit in silvas, inventos forte sine ipsa
 4.104	ore cruentato tenues laniavit amictus.
+4.678	ut stetit, ‘o’ dixit ‘non istis digna catenis,
+4.765	postquam epulis functi generosi munere Bacchi
 7.1	iamque fretum Minyae Pagasaea puppe secabant,
 7.2	perpetuaque trahens inopem sub nocte senectam
 7.3	Phineus visus erat, iuvenesque Aquilone creati
@@ -237,11 +280,12 @@
 7.220	quo simul adscendit frenataque colla draconum
 7.221	permulsit manibusque leves agitavit habenas,
 7.222	sublimis rapitur subiectaque Thessala Tempe
-7.223	despicit et Threces regionibus applicat angues:
+7.223	despicit et certis regionibus applicat angues:
 7.224	et quasque Ossa tulit quasque altus Pelion herbas
 7.225	Othrysque Pindusque et Pindo maior Olympus
 7.226	perspicit, et placitas partim radice revellit,
 7.227	partim succidit curvamine falcis aenae.
+7.543	degenerat palmas veterumque oblitus honorum
 7.563	quo propior quisque est servitque fidelius aegro,
 8.203	instruit et natum ‘medio’ que ‘ut limite curras,
 8.204	Icare,’ ait ‘moneo, ne, si demissior ibis,
@@ -268,6 +312,9 @@
 8.234	devovitque suas artes corpusque sepulcro
 8.235	condidit, et tellus a nomine dicta sepulti.
 8.282	misit aprum, quanto maiores herbida tauros
+8.506	et cupio et nequeo. quid agam? modo vulnera fratrum
+9.6	turpe fuit vinci, quam contendisse decorum est,
+9.475	quam nolim rata sit! cur haec ego somnia vidi?
 10.55	nec procul afuerunt telluris margine summae:
 10.56	hic, ne deficeret, metuens avidusque videndi
 10.57	flexit amans oculos; et protinus illa relapsa est,
@@ -277,6 +324,8 @@
 10.61	questa suo: quid enim nisi se quereretur amatam?
 10.62	supremumque ‘vale,’ quod iam vix auribus ille
 10.63	acciperet, dixit revolutaque rursus eodem est.
+10.341	ire libet procul hinc patriaeque relinquere fines,
+10.362	flere vetat siccatque genas atque oscula iungit.
 11.110	tollit humo saxum: saxum quoque palluit auro.
 11.111	contigit et glaebam: contactu glaeba potenti
 11.112	massa fit. arentes Cereris decerpsit aristas:
@@ -291,6 +340,9 @@
 11.661	nil opis, Alcyone, nobis tua vota tulerunt:
 11.662	occidimus! falso tibi me promittere noli!
 11.663	nubilus Aegaeo deprendit in aequore navem
+12.126	viderat et frustra fuerat gavisus Achilles:
+12.455	nec tu credideris tantum cecinisse futura
+13.825	nil mihi credideris: praesens potes ipse videre,
 15.234	tempus edax rerum, tuque, invidiosa vetustas,
 15.235	omnia destruitis, vitiataque dentibus aevi
 15.236	paulatim lenta consumitis omnia morte.

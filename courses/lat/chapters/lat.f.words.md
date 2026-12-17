@@ -67,7 +67,7 @@ Italian is much closer. The Latin *aqua* is *acqua*, *nox* is *notte*, *octō* i
 
 ## Compound verbs: prefixes
 
-Most Latin verbs have a **prefix**. In the passages you will read, perhaps one verb in three has one.
+A great many Latin verbs have a **prefix**. You will meet several in every passage you read.
 
 :::def Prefix
 A short word, most often a preposition, put on the front of a verb (or noun or adjective) to change its meaning. *dūcō* 'I lead' becomes *redūcō* 'I lead back'.
@@ -94,7 +94,7 @@ Learn the prefixes one by one. They add a direction or an idea to the root, and 
 | *dis-, dī-* | apart | *dimissis* 'having been sent away' (Livy 21.54.4); English *dismiss* |
 
 :::warn Two *in-*
-*in-* on a **verb** means 'in, into, on, against' (*ingredior* 'I enter'). *in-* on an **adjective** (or a noun made from one) means **'not'**: *incrēdibilis* 'unbelievable' (Nepos 6.3), *inhūmānus* 'inhuman' (Livy 21.4.9), *īnfēlīx* 'unlucky' (Ovid 7.18), *inermis* 'unarmed'. The test is the part of speech. A negative *in-* never goes on a verb.
+*in-* on a **verb** means 'in, into, on, against' (*ingredior* 'I enter'). *in-* on an **adjective** (or a noun made from one) means **'not'**: *incrēdibilis* 'unbelievable' (Nepos 6.3), *inhūmānus* 'inhuman' (Livy 21.4.9), *īnfēlīx* 'unlucky' (Ovid 7.18), *inermis* 'unarmed'. The test is the part of speech. A negative *in-* hardly ever goes on a verb (*ignōscō* 'I forgive', below, is the one to know).
 :::
 
 :::warn The prefix is a hint, not a guarantee
@@ -247,7 +247,7 @@ Four kinds of word defeat a clever guess.
 | *fāmōsus* | famous | much talked of: famous, or notorious |
 | *invidia* | invidious | envy, ill will, unpopularity |
 
-**2. A look-alike that is not a relative.** *gentis* is the genitive of *gēns* 'clan, people', not the English 'gentle'. *ignōscō* 'I forgive' has nothing to do with *ignis* 'fire': it is *in-* + *nōscō* 'I get to know', literally 'I do not know (the fault)'. These mistakes are easy to make in a hurry, and they change a sentence completely: a student who reads *ignoscere* as 'to set on fire' has said that the speaker will burn someone. Cicero has *possim aliquo modo ignoscere* (Cicero, *pro Roscio* 56), 'I could in some way forgive'.
+**2. A look-alike.** *gentis* is the genitive of *gēns* 'clan, people', not 'gentle' (the English word is a distant cousin, through *gentīlis* 'of good family', but the meaning has gone far away). *ignōscō* 'I forgive' has nothing to do with *ignis* 'fire': it is *in-* + *nōscō* 'I get to know', literally 'I do not know (the fault)'. Both words were in the Ovid passage of Paper 1 in June 2025, and both caught candidates: some took *gentis* as 'gentle' in a sentence about human sacrifice, and quite a few connected *ignoscite* with *ignis*, although a priestess talking to the two young men she must sacrifice has a reason to ask for forgiveness. The examiners' point is the rule of this section: guess, then check that the guess makes sense in the story. Cicero has *possim aliquo modo ignoscere* (Cicero, *pro Roscio* 56), 'I could in some way forgive'.
 
 **3. The same spelling, a different word.** Without macrons, some pairs look identical.
 
@@ -315,7 +315,7 @@ You do not have to make new words in Paper 2. You must use the right ones. The f
 - **There is no dictionary.** "Do not use: a dictionary" is printed on every paper. The glosses under the passage are all you will get.
 - **Examiners' advice** (paraphrased from June 2025): learn the AS list and the GCSE words first; use the English introduction; do not skip a small word; check that a guess makes sense in the story.
 - **Marking:** one wrong word that is close in meaning is a slight error; a wrong meaning that changes the sense is major. A guess from a word family is a good way of getting a word that is *close*, and an English cousin that leads you the wrong way is a way of getting a word that is *far*.
-- **Paper 2, comprehension:** questions often test whether you noticed a prefix: 'what does *transgressos* tell you about the Numidians?' (they crossed). Say what the prefix adds.
+- **Paper 2, comprehension:** the answer to a question may sit in a prefix. If you were asked what the Numidians had done, *transgressos* (*trāns-*) tells you that they had **crossed** the river.
 :::
 
 ## Practice
@@ -332,8 +332,8 @@ A: 'Snatched up'. *ad-* + *rapiō* is *arripiō*, with the *a* → *i* change, a
 Q: (3) *Gallum … umbone ictum deturbat* (Livy 5.47.4). He … the Gaul down with his shield. What is *deturbat*? (*dē-* + *turbō* 'I throw into confusion')
 A: 'Hurls down'. *dē-* 'down' + *turbō*. English *disturb*.
 
-Q: (4) *prolapsi* (Livy 5.47.5), of men on a steep slope. Guess it. (*prō-* + *lābor* 'I slip')
-A: 'Having slipped forward'. A perfect participle of a deponent, so active in meaning. English *prolapse*.
+Q: (4) *cuius casus prolapsi* (Livy 5.47.5), 'the fall of this man, who had …': the Gaul at the top of the cliff. What is *prolapsi*? (*prō-* + *lābor* 'I slip')
+A: 'Slipped forward'. A perfect participle of a deponent, so active in meaning; it is genitive singular, agreeing with *cuius* 'of this man'. English *prolapse*.
 
 Q: (5) *ita sicut erat armatus in Tiberim desiluit* (Livy 2.10.11). Armed as he was, he … into the Tiber. What is *desiluit*? (*dē-* + *saliō* 'I jump')
 A: 'Jumped down'. *dē-* + *saliō* with *a* → *i*. English *salient* (jumping out).
@@ -372,7 +372,7 @@ Q: (16) *neque Hasdrubal alium quemquam praeficere malle* (Livy 21.4.4). What is
 A: 'To put in charge' (literally 'make before'). *prae-* + *faciō* with *a* → *i*. The English *prefect* is a person 'put in front'.
 
 Q: (17) *Alpicos conantes prohibere transitu concidit* (Nepos, *Hannibal* 3.4). The Alpine tribes who tried to … him from passing he … . Guess *prohibere* and *concidit*. (*prō-* + *habeō*; *con-* + *caedō*)
-A: *prohibere* 'to keep off, to prevent' (literally 'to hold forward'; *e* → *i* in the root). *concidit* 'cut down, destroyed' (*con-* 'completely', *caedō* with *ae* → *ī*). English *prohibit*.
+A: *prohibere* 'to keep off, to prevent' (literally 'to hold forward'; *habeō* with *a* → *i*). *concidit* 'cut down, destroyed' (*con-* 'completely', *caedō* with *ae* → *ī*). English *prohibit*.
 
 Q: (18) *cum eodem conflixit* (Nepos, *Hannibal* 6.3). He … with the same man. What is *conflixit*? (*con-* + *flīgō* 'I strike')
 A: 'Clashed with, fought'. *con-* 'together' + *flīgō*. English *conflict*.
@@ -402,16 +402,16 @@ Q: (26) *placitas partim radice revellit* (Ovid, *Metamorphoses* 7.226). Some of
 A: 'Tears up, pulls out'. *re-* 'back, away' + *vellō*. English *convulsion* is from the same root.
 
 Q: (27) *partim succidit curvamine falcis aenae* (Ovid, *Metamorphoses* 7.227). Some she … with the curve of a bronze sickle. What is *succidit*? (*sub-* + *caedō*)
-A: 'Cuts from below, reaps'. *sub-* 'from below' + *caedō* with *ae* → *i*. The noun *falx* 'sickle' tells you it is *caedō*, not *cadō*.
+A: 'Cuts from below, reaps'. *sub-* 'from below' + *caedō* with *ae* → *ī*. The noun *falx* 'sickle' tells you it is *caedō*, not *cadō*.
 
-Q: (28) *despicit et Threces regionibus applicat angues* (Ovid, *Metamorphoses* 7.223). She looks … and … her snakes to the Thracian regions. Guess *despicit* and *applicat*. (*dē-* + *speciō*; *ad-* + *plicō* 'I fold')
+Q: (28) *despicit et certis regionibus applicat angues* (Ovid, *Metamorphoses* 7.223). Medea, flying over Thessaly in her chariot, looks … and … her snakes to the places she has fixed on. Guess *despicit* and *applicat*. (*dē-* + *speciō*; *ad-* + *plicō* 'I fold')
 A: *despicit* 'looks down on, looks over'. *applicat* 'brings to' (literally 'folds to'): *ad-* + *plicō*. English *despise* (looks down on) and *apply*.
 
 Q: (29) *exturbat Octaviam* (Tacitus, *Annals* 14.60). He … Octavia. What is *exturbat*? (*ex-* + *turbō*)
 A: 'Drives out'. *ex-* 'out' + *turbō*: the same root as *deturbat* in item 3, with a different prefix. English *perturb*.
 
 Q: (30) *ad hunc interficiundum talem iniit rationem* (Nepos, *Hannibal* 10.3). To … this man he entered on such a plan. What is *interficiundum*? (*inter-* + *faciō*)
-A: 'Killing' (a gerund, 'for killing'). *inter-* + *faciō* with *a* → *i*: literally 'to do away with'.
+A: 'Killing' (a gerundive agreeing with *hunc*: *ad hunc interficiundum* 'for killing this man', [Gerunds, gerundives and the supine](#lat.g.gerund)). *inter-* + *faciō* with *a* → *i*: literally 'to do away with'.
 :::
 
 :::try Exam practice ★ to ★★★
@@ -426,9 +426,9 @@ A: The prefix *prō-* 'forward' **1** shows that he set out towards Rome **1**. 
 
 Q: [5 marks] ★★ Translate, using the families to help: *Hannibal anno quarto, postquam domo profugerat, Lucio Cornelio Quinto Minucio consulibus, cum quinque navibus Africam accessit* (Nepos, *Hannibal* 8.1). (*profugiō, profugere, profūgī* 'I flee', *domō* 'from home', *cōnsul* 'consul', *nāvis* 'ship', *Africa* 'Africa', *accēdō, accēdere, accessī* 'I approach')
 H: Break down *profugerat* and *accessit* before you start.
-A: 'In the fourth year after he had fled from home, when Lucius Cornelius and Quintus Minucius were consuls, Hannibal approached Africa with five ships.' **5/5**. *profugerat* is *prō-* + *fugiō* in the pluperfect, 'had fled'. *accessit* is *ad-* + *cēdō* with the *d* assimilated. *consulibus* is an ablative absolute with no participle, the dating formula you met in [Participles](#lat.g.participles). Missing *quinque navibus* is a major error: 4/5 at most.
+A: 'In the fourth year after he had fled from home, when Lucius Cornelius and Quintus Minucius were consuls, Hannibal approached Africa with five ships.' **5/5**. *profugerat* is *prō-* + *fugiō* in the pluperfect, 'had fled'. *accessit* is *ad-* + *cēdō* with the *d* assimilated. *consulibus* is an ablative absolute with no participle, the usual way of giving the year ([Participles](#lat.g.participles) explains it). Missing *quinque navibus* is a major error: 4/5 at most.
 
-Q: [6 marks] ★★★ For each of these Latin words, give a family or a suffix and a meaning, then say whether its English cousin would help or mislead: *perfidia*, *inhūmānus*, *crīmen*. (*fīdēs* 'trust')
+Q: [6 marks] ★★★ For each of these Latin words, give a family or a suffix and a meaning, then say whether its English cousin would help or mislead: *perfidia*, *inhūmānus*, *crīmen*. (*fidēs* 'trust')
 A: *perfidia*: *per-* (here 'against') + *fid-* 'trust' + *-ia* 'quality': 'treachery'. **1** English *perfidy* helps. **1** *inhūmānus*: *in-* 'not' + *hūmānus* 'human' (an adjective, so the *in-* is negative): 'inhuman, savage'. **1** English *inhuman* helps. **1** *crīmen*: 'charge, accusation'. **1** English *crime* can mislead; the Latin word is the charge itself. **1**
 :::
 

@@ -170,7 +170,7 @@ Stem, then the link vowel (**-ā-** for 1st, **-ē-** for 2nd and 3rd, **-iē-**
 | you (more than one) | amābātis | you were loving, you used to love |
 | they | amābant | they were loving, they used to love |
 
-The English has to do more work here, and the imperfect is the tense where students lose marks by always writing "was -ing". Choose from five:
+The English has to do more work here, and the imperfect is the tense where students lose marks by always writing "was -ing". Choose from six:
 
 | English | Use it when | *puella cantabat* |
 |---|---|---|
@@ -209,7 +209,7 @@ The **future** is the most irregular of the three, because the verbs split into 
 | you (more than one) | amābitis | you will love |
 | they | amābunt | they will love |
 
-In careful British English "I shall, we shall; you, he, they will". Today "will" is usual everywhere, and OCR accepts both.
+In careful British English "I shall, we shall; you, he, they will". Today "will" is usual everywhere, and both are right in a translation.
 
 The danger is that two groups use the same letters for different jobs:
 
@@ -243,7 +243,7 @@ Build one yourself. The widget makes every form of the five model verbs in front
 <div class="widget" data-w="lat-verb" data-verbs="amo,moneo,rego,capio,audio" data-tenses="pres,impf,fut" data-voice="act" data-mood="ind"></div>
 :::
 
-Try *regō* in the future, 3rd plural (*regent*), and then *moneō* in the present, 3rd plural (*monent*). The two look the same except for the first vowel. Then switch to "What is it?" and keep the macrons switched off, as in the exam.
+Try *regō* in the future, 3rd plural (*regent*), and then *moneō* in the present, 3rd plural (*monent*). Both end in *-ent*, but one is future and the other is present: only the conjugation tells you. Then switch to "What is it?" and keep the macrons switched off, as in the exam.
 
 Here are the four other verbs in all three tenses. The 1st conjugation is in the tables above.
 
@@ -283,10 +283,10 @@ Here are the four other verbs in all three tenses. The 1st conjugation is in the
 | you (more than one) | audītis | audiēbātis | audiētis |
 | they | audiunt | audiēbant | audient |
 
-Three patterns will save you time. The imperfect is always the same shape: stem, long vowel (**ā, ē, iē**), **-ba-**, and the endings. The 3rd and 4th conjugation futures are the **-am, -ēs, -et** group, so *regēs* and *audiēs* are future even though 'rule' and 'hear' are not 2nd conjugation verbs. The short *i* of *audit*, in the 3rd singular, is short, but *audīs, audīmus, audītis* have the long *ī*. In the exam they are written alike.
+Three patterns will save you time. The imperfect is always the same shape: stem, long vowel (**ā, ē, iē**), **-ba-**, and the endings. The 3rd and 4th conjugation futures are the **-am, -ēs, -et** group, so *regēs* and *audiēs* are future, although they look like the 2nd conjugation present *monēs*. In the 4th conjugation present, *audit* has a short *i*, but *audīs, audīmus, audītis* have a long *ī*. The exam prints no macrons, so there you see only *i*.
 
 :::note If you know Italian
-Italian *amo, ami, ama, amiamo, amate, amano* are *amō, amās, amat, amāmus, amātis, amant* worn smooth. The Italian imperfect *amavo* is *amābam* with the *-m* gone, and the Italian future (*amerò*) comes from a different Latin idea altogether, so do not expect *amābō* to explain it. Compare your Italian in [The present tense](#ita.f.present) and [Talking about the past](#ita.f.past).
+Italian *amo, ama, amate* are *amō, amat, amātis* worn smooth (*amiamo* has an ending from another set of forms). The Italian imperfect *amava* 'he loved' is *amābat* with the *-t* gone and *b* softened to *v*, and the Italian future (*amerò*) comes from a different Latin idea altogether, so do not expect *amābō* to explain it. Compare your Italian in [The present tense](#ita.f.present) and [Talking about the past](#ita.f.past).
 :::
 
 ## Livy and the historic present
@@ -300,7 +300,7 @@ It is the autumn of 218 BC, and Hannibal has led his army up into the Alps. Livy
 
 *promunturium* headland · *quīdam* a certain · *ostentō* I show, point out · *subiectus* lying below · *Alpīnī montēs* the Alpine mountains · *Circumpadānus* around the river Po · *campus* plain.
 
-*ostentat* is the 3rd singular of a 1st conjugation verb, and it has two objects, *Italiam* and *campos*, with *subiectos* ('lying below') describing the plains. Our translation: 'On a certain headland Hannibal shows his men Italy, and the plains around the Po that lie below the Alps.' A student who writes 'shows' keeps Livy's vividness. One who writes 'showed' is also fine, because a past tense for a historic present is a slight difference at most, so long as the whole stretch is consistent.
+*ostentat* is the 3rd singular of a 1st conjugation verb, and it has two objects, *Italiam* and *campos*, with *subiectos* ('lying below') describing the plains. Our translation: 'On a certain headland Hannibal shows his men Italy, and the plains around the Po that lie below the Alps.' A student who writes 'shows' keeps Livy's vividness. One who writes 'showed' is just as right. OCR's mark schemes accept the present or the past, so long as the whole stretch is consistent; a mixture counts once, as a slight error.
 
 A few months later, before the battle of the Trebia in the same year, Hannibal plans an ambush. His brother Mago arrives, and Livy uses three tenses in as many short clauses. Read for the verbs first and then for the subjects.
 
@@ -324,7 +324,7 @@ Examiners give 5 marks for a section of a passage. Here is the shortened Livy 21
 
 'Soon Mago was there with the picked men. "I see the strength of the men," said Hannibal. … Mago will show the place.' **5/5**
 
-Every verb has the right person and tense. *virorum* is not forgotten, *robora* is the object of *cerno*, and *cum delectis* is 'with the picked men' (the ablative after *cum*, as in [What cases do](#lat.f.cases)). 'Says' for *inquit* would be a slight difference, not an error.
+Every verb has the right person and tense. *virorum* is not forgotten, *robora* is the object of *cerno*, and *cum delectis* is 'with the picked men' (the ablative after *cum*, as in [What cases do](#lat.f.cases)). 'Says' for *inquit* is also right by itself, but after 'was there' the past fits better.
 :::
 
 :::eg Spot the error: one tense, one mark
@@ -362,7 +362,7 @@ The same poet shows the imperfect in a story. The Babylonian girl Thisbe has sli
 
 ## Writing Latin: composition
 
-In Paper 2 Section B you translate an English paragraph into Latin. Verb forms are the first thing the examiners look at, and they need the right person and tense before anything else. Work in five steps.
+In Paper 2 Section B you translate an English paragraph into Latin. Every sentence stands or falls by its verb, so get the person and the tense right before anything else. Work in five steps.
 
 :::steps
 1. Find the English verb and decide the tense. 'was waiting' or 'used to wait' is the imperfect, 'will wait' the future, 'waits' or 'is waiting' the present.

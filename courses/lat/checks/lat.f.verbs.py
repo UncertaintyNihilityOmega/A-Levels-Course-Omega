@@ -79,7 +79,7 @@ assert F('3io', 'faciō', 'facere', ('imp', 'ind', 'act'), 2) == 'faciēbat'
 # the Roman Latin, word for word
 n = quotes(md, 'livy', 'amores', 'caesar-bg', 'met', ours=[
     'ego amo, tu non amas', 'pueri lupum spectant, sed lupus pueros non timet.', 'agricola in agro laborabat.', 'servi dominum exspectabant, et equi aquam bibebant.',
-    'olim poeta in urbe habitabat.', 'amo, ami, ama, amiamo, amate, amano', 'servi agricolae aquam ad agrum portabant.', 'nauta lupum non timebat.',
+    'olim poeta in urbe habitabat.', 'servi agricolae aquam ad agrum portabant.', 'nauta lupum non timebat.',
     'servus dominum audiet, sed puer dormiet.', 'amat, monet, regit, capit, audit', 'amant, monent, regunt, capiunt, audiunt'])
 assert n >= 8, n
 print(f'ok: {n} Roman phrases checked, {wordcount(md)} words in the file')

@@ -8,7 +8,7 @@
 A pronoun is a small word that carries a big job: it points back to something already named. In a Latin sentence a single *eum* or *quibus* can tell you who did what to whom, and a wrong guess about it changes the story. Pronouns also build Latin's long sentences: the relative *quī* joins one clause to another, and Livy and Nepos use it again and again to start a new sentence ('and this ...'). Two points need special care: the choice between *suus* and *eius* ('his own' or 'his'), which matters whenever you write Latin, and the case of *quī*, which comes from its own clause and not from the word it refers to. This chapter gives you the forms, one at a time, and the habits for reading and writing them.
 :::
 
-**Before you start:** you need the cases and the three declensions ([What cases do](#lat.f.cases), [Nouns (1)](#lat.f.nouns), [Nouns (2)](#lat.f.nouns3)), adjectives ([Adjectives and agreement](#lat.f.adjectives)) and the verb forms of [Verbs (2)](#lat.f.perfect) and [Irregular verbs](#lat.f.irregular).
+**Before you start:** you need the cases and the five declensions ([What cases do](#lat.f.cases), [Nouns (1)](#lat.f.nouns), [Nouns (2)](#lat.f.nouns3)), adjectives ([Adjectives and agreement](#lat.f.adjectives)) and the verb forms of [Verbs (2)](#lat.f.perfect) and [Irregular verbs](#lat.f.irregular).
 
 **The Latin here:** a sentence with a reference, such as (Nepos, *Hannibal* 2.5), is by that Roman writer. A sentence without one was made up for practice. All translations are ours.
 
@@ -41,7 +41,7 @@ Latin has seven kinds. You will meet each below.
 | Interrogative | *quis? quid?* | 'who?', 'what?' |
 | Indefinite | *aliquis, quīdam, quisque, nēmō, nihil* | 'someone', 'a certain', 'each', 'nobody', 'nothing' |
 
-Most of them can also be used as **adjectives** that agree with a noun: *hic puer* 'this boy', *ille rex* 'that king', *quis rex?* 'which king?'. The pronoun and the adjective are the same word, with the same endings. The only difference is that, as a pronoun, it stands alone and takes its gender from what it replaces (*hic* 'this man', *haec* 'this woman', *hoc* 'this thing').
+Most of them can also be used as **adjectives** that agree with a noun: *hic puer* 'this boy', *ille rex* 'that king', *qui rex?* 'which king?'. The pronoun and the adjective are the same word, with nearly the same endings (the few differences, such as *quis* and *quī*, are pointed out below). The only difference is that, as a pronoun, it stands alone and takes its gender from what it replaces (*hic* 'this man', *haec* 'this woman', *hoc* 'this thing').
 
 ## I, you, we: ego, tū, nōs, vōs
 
@@ -64,7 +64,7 @@ Four points to learn.
 
 The possessive adjectives, 'my', 'your', 'our', are made from them and agree like adjectives: **meus, tuus, noster, vester**, declined like *bonus* and *miser* (*noster, nostra, nostrum*; the vocative of *meus* is *mī*). *pater meus* 'my father', *patris mei* 'of my father'. Hannibal begins his speech *pater meus inquit Hamilcar puerulo me* (2.3), 'my father Hamilcar, when I was a small boy' (*puerulo me* is a pair of ablatives, 'with me a little boy', an ablative absolute with no participle: [Participles](#lat.g.participles)).
 
-Dido, in her last plea, has the dative of *ego* next to a dative adjective: *aliud mihi iam miserae nihil ipsa reliqui* (4.315): 'I have left myself nothing else, poor me'. *mihi* is dative ('for myself'), and *miserae* is the dative feminine singular of *miser*, agreeing with it. The ending shows that Dido is a woman.
+Dido, pleading with Aeneas, has the dative of *ego* next to a dative adjective: *aliud mihi iam miserae nihil ipsa reliqui* (4.315): 'I have left myself nothing else, poor me'. *mihi* is dative ('for myself'), and *miserae* is the dative feminine singular of *miser*, agreeing with it. The ending shows that Dido is a woman.
 
 ## Himself and his own: sē and suus
 
@@ -83,7 +83,7 @@ The forms are the same for singular and plural and for every gender. The adjecti
 A pronoun or adjective that refers back to the subject of its own clause: *sē* 'himself', *suus* 'his own'. It is never the subject itself.
 :::
 
-Virgil's Dido, remembering her dead husband, says of him *ille meos, primus qui me sibi iunxit, amores abstulit; ille habeat secum servetque sepulchro* (*Aeneid* 4.28–29): 'he who first joined me to himself has taken my love away: let him keep it with him and guard it in the tomb'. *sibi* is 'to himself' (the subject of *iunxit* is *qui*, that is, *ille*, her husband), and *secum* is 'with himself', the subject of *habeat* being *ille* again. Winds, in a simile, *eruere inter se certant* (4.443): 'they struggle with one another', literally 'among themselves'. And Dido's loneliness is *sola sibi, semper longam incomitata videtur* (4.467): 'she seems to herself always to be left alone, going a long way unaccompanied'.
+Virgil's Dido, remembering her dead husband, says of him *ille meos, primus qui me sibi iunxit, amores abstulit; ille habeat secum servetque sepulchro* (*Aeneid* 4.28–29): 'he who first joined me to himself has taken my love away: let him keep it with him and guard it in the tomb'. *sibi* is 'to himself' (the subject of *iunxit* is *qui*, that is, *ille*, her husband), and *secum* is 'with himself', the subject of *habeat* being *ille* again. Winds attack an old oak in a simile: *eruere inter se certant* (4.443), 'they compete with one another to tear it up', literally 'among themselves'. And Dido's loneliness is *sola sibi, semper longam incomitata videtur* (4.467): 'she seems to herself always to be left alone, going a long way unaccompanied'.
 
 ### suus or eius?
 
@@ -124,12 +124,12 @@ When you translate 'his' or 'their' into Latin, stop and ask: **does it belong t
 | Dative | eīs | eīs | eīs |
 | Ablative | eīs | eīs | eīs |
 
-The nominative plural masculine and the dative and ablative plural can be written *iī* and *iīs*. The exam prints them without macrons, so *eis* can be *eīs* (dative or ablative) and *ei* can be *eī* (dative singular).
+The nominative plural masculine and the dative and ablative plural can be written *iī* and *iīs*. The exam prints them without macrons, so *eis* can be *eīs* (dative or ablative) and *ei* can be 'to him, to her, to it' (dative singular) or 'they' (nominative plural). The verb decides.
 
 Two uses.
 
 1. **As a pronoun: 'he, she, it, they', in any case but the nominative, where the verb alone is enough.** *eum* is 'him', *ei* is 'to him', *cum iis* is 'with them'. Nepos writes *ibi obviam ei venerunt duo consules* (4.4), 'there two consuls came to meet him' (*obviam* 'to meet' takes the dative *ei*), *adversus eum venit* (4.2), 'he came against him', and *cum iis manum conseruit* (4.2), 'he joined battle with them'. Hannibal is *eum* each time, and the Romans are *iis*.
-2. **As an adjective: 'that', 'this'.** Livy ends the Maharbal story with *mora eius diei satis creditur saluti fuisse* (22.51.4): 'the delay of that day is believed to have been enough for safety' (*eius diei* 'of that day'). The pronoun *id* may stand for a whole fact or idea: *id Karthaginem delatum publice comprobatum est* (3.1), 'this, when it was reported to Carthage, was officially approved'.
+2. **As an adjective: 'that', 'this'.** Livy ends the Maharbal story with *mora eius diei satis creditur saluti fuisse* (22.51.4): 'the delay of that day is widely believed to have been the saving (of the city)' (*eius diei* 'of that day'). The pronoun *id* may stand for a whole fact or idea: *id Karthaginem delatum publice comprobatum est* (3.1), 'this, when it was reported to Carthage, was officially approved'.
 
 *is* also has the sense 'such' when it is followed by *ut* ('that'): Medea says of Jason *sed non is vultus in illo, non ea nobilitas animo est, ea gratia formae, ut timeam fraudem* (*Metamorphoses* 7.43–45): 'but there is not such a face in him, nor such nobility in his spirit, nor such charm in his looks, that I should fear deceit'. *is vultus* is 'such a face', and *ut timeam* gives the result ([Purpose and result](#lat.g.purpose)).
 
@@ -179,12 +179,12 @@ These three tell you how near or far something is, in space, time or in the spea
 
 As a pair, *hic ... ille* means 'this one ... that one', or 'the latter ... the former': *Scipio et Hannibal ad bellum venerunt: hic exercitum Poenum, ille Romanum duxit* ('Scipio and Hannibal came to the war: the latter led the Carthaginian army, the former the Roman'). *hic* picks Hannibal, the name nearest to it, and *ille* picks Scipio, who was named first.
 
-*Hic* looks for what is close: when Dido first sees the stranger she cries *quis novus hic nostris successit sedibus hospes* (*Aeneid* 4.10), 'what strange guest is this who has come to our home?'; and she says of the effect he has had on her *solus hic inflexit sensus* (4.22), 'this man alone has bent my feelings'. It is often a pointing word and a link: *his dictis incensum animum inflammavit amore* (4.54), 'with these words said, she set her kindled heart on fire with love' (an ablative absolute: *his dictis*). *ille* is the more distant or the more vivid person: *illum absens absentem auditque videtque* (4.83), 'absent, she hears and sees him, absent too'. Horatius at the bridge is simply *neque ille minus obstinatus* (Livy 2.10.10), 'and he, no less determined': Livy uses *ille* to pick the hero out again. And in Ovid's Orpheus, *flexit amans oculos; et protinus illa relapsa est* (*Metamorphoses* 10.57), 'the lover turned his eyes; and at once she slipped back': *illa* is Eurydice, 'that woman' we have been hearing about.
+*Hic* looks for what is close: when Dido first sees the stranger she cries *quis novus hic nostris successit sedibus hospes* (*Aeneid* 4.10), 'what strange guest is this who has come to our home?'; and she says of the effect he has had on her *solus hic inflexit sensus* (4.22), 'this man alone has bent my feelings'. It is often a pointing word and a link: *his dictis incensum animum inflammavit amore* (4.54), 'with these words Anna fanned Dido's burning heart into a blaze of love' (an ablative absolute: *his dictis*). *ille* is the more distant or the more vivid person: *illum absens absentem auditque videtque* (4.83), 'absent, she hears and sees him, absent too'. Horatius at the bridge is simply *neque ille minus obstinatus* (Livy 2.10.10), 'and he, no less determined': Livy uses *ille* to pick the hero out again. And in Ovid's Orpheus, *flexit amans oculos; et protinus illa relapsa est* (*Metamorphoses* 10.57), 'the lover turned his eyes; and at once she slipped back': *illa* is Eurydice, 'that woman' we have been hearing about.
 
 *iste* belongs to the one addressed. Juno, planning with Venus how to bring Dido and Aeneas together, says *mecum erit iste labor* (4.115), 'this task of yours will be shared with me'. Medea, arguing with herself about whether to help Jason, says *di meliora velint, quamquam non ista precanda* (*Metamorphoses* 7.37), 'may the gods grant better things, though those things are not to be prayed for' (*sed facienda mihi*, 'but done by me'): *ista* points to the business she has just been discussing with herself.
 
 :::warn hoc and haec are often neuter plural nouns
-*hoc* is 'this' (neuter singular) and *haec* is 'these things' (neuter plural) as well as 'this woman' (feminine singular). Livy says *dum haec Veis agebantur* (5.47.1), 'while these things were being done at Veii': *haec* is the subject of *agebantur* (plural) and has no noun with it: it stands for the whole situation. Test: if the verb is plural and *haec* has no feminine plural noun near, it is 'these things'. *hoc* in the ablative is *hōc* with a long vowel: *hoc quoque interfecto* (3.1) is 'when this one also had been killed', an ablative absolute with the masculine *hōc*.
+*hoc* is 'this' (neuter singular) and *haec* is 'these things' (neuter plural) as well as 'this woman' (feminine singular). Livy says *dum haec Veis agebantur* (5.47.1), 'while these things were being done at Veii': *haec* is the subject of *agebantur* (plural) and has no noun with it: it stands for the whole situation. Test: if the verb is plural and *haec* has no feminine plural noun near, it is 'these things'. *hoc* in the ablative is *hōc* with a long vowel: *hoc quoque interfecto* (Nepos 3.1) is 'when this one also had been killed', an ablative absolute with the masculine *hōc*.
 :::
 
 ## Himself, in person, and the same: ipse and īdem
@@ -208,7 +208,7 @@ As a pair, *hic ... ille* means 'this one ... that one', or 'the latter ... the 
 
 The plural is regular, like *bonus*: *ipsī, ipsae, ipsa; ipsōs, ipsās, ipsa; ipsōrum, ipsārum, ipsōrum; ipsīs*.
 
-*ipse* agrees with the word it emphasises, so it also shows the person: Virgil introduces Dido at the feast with *ipsa, tenens dextra pateram, pulcherrima Dido* (4.60), 'Dido herself, the loveliest, holding a bowl in her right hand'. Hannibal threatens Antiochus: *te ipsum frustraberis* (2.6), 'you will deceive yourself': *te ipsum* is the accusative. And in the same line of Nepos where Scipio has been defeated three times, *quem ipse primo apud Rhodanum ... fugarat* (6.1), 'whom he himself had put to flight first on the Rhône': *ipse* is nominative, Hannibal in person.
+*ipse* agrees with the word it emphasises, so it also shows the person: Virgil shows Dido sacrificing at the altar with *ipsa, tenens dextra pateram, pulcherrima Dido* (4.60), 'Dido herself, the loveliest, holding a bowl in her right hand'. Hannibal threatens Antiochus: *te ipsum frustraberis* (2.6), 'you will deceive yourself': *te ipsum* is the accusative. And in the same line of Nepos where Scipio has been defeated three times, *quem ipse primo apud Rhodanum ... fugarat* (6.1), 'whom he himself had put to flight first on the Rhône': *ipse* is nominative, Hannibal in person.
 
 :::warn ipse is not sē
 *sē* points back to the subject and is the object (or a case other than the nominative): 'he sees himself'. *ipse* is an add-on, in the same case as its noun: 'he himself sees'. They can stand together: *ipse se vidit* is 'he saw himself in person'.
@@ -277,7 +277,7 @@ A pronoun (*quī, quae, quod*) that introduces a subordinate clause and refers b
 | *Gallum, **qui** iam in summo constiterat* (5.47.4) | *Gallum* | masc. sing. | nominative: subject of *constiterat* | 'who had already taken his stand at the top' |
 | *saxa, **quibus** adhaerebant* (5.47.5) | *saxa* | neut. pl. | **dative**: *adhaereō* takes the dative | 'the rocks to which they were clinging' |
 | *Scipionis, **quem** ipse ... fugarat* (Nepos 6.1) | *Scipionis* | masc. sing. | accusative: object of *fugarat* | 'whom he himself had put to flight' |
-| *Alpes, **quas** nemo umquam cum exercitu ante eum praeter Herculem Graium transierat* (3.4) | *Alpes* | fem. pl. | accusative: object of *transierat* | 'which nobody had ever crossed with an army before him, except the Greek Hercules' |
+| *Alpes … **quas** nemo umquam cum exercitu ante eum praeter Herculem Graium transierat* (3.4) | *Alpes* | fem. pl. | accusative: object of *transierat* | 'which nobody had ever crossed with an army before him, except the Greek Hercules' |
 
 Look at the third row. *saxa* is accusative (it is the object of *amplexos*), but *quibus* is **dative**, because inside its own clause the verb *adhaereo* needs a dative. The case of the antecedent decides nothing. A student who writes 'the rocks which (subject) were clinging' has taken *quibus* for a nominative, and *quibus* is never nominative.
 :::
@@ -360,7 +360,7 @@ Examples, all real:
 
 ## Reading Dido's plea
 
-Aeneas has told Dido that he must leave, and she makes her last appeal. The words are full of pronouns, which is why it is a good test of everything in this chapter.
+Dido has found out that Aeneas is leaving in secret, and she begs him to stay. The words are full of pronouns, which is why it is a good test of everything in this chapter.
 
 > **Virgil, *Aeneid* 4.315–319**\
 > quando aliud mihi iam miserae nihil ipsa reliqui,\

@@ -55,7 +55,7 @@ Because an adverb never changes, it is the easiest kind of word to read. The dif
 :::
 
 :::warn Short *e* and long *ē*
-The ending of *lātē* is long. The adverbs from *bonus* and *malus* are irregular and have a **short** *e*: *bene* 'well' and *male* 'badly'. You cannot hear this in a Roman prose sentence, but a poet can tell the difference, and it matters when you scan.
+The ending of *lātē* is long. The adverbs from *bonus* and *malus* are irregular and have a **short** *e*: *bene* 'well' and *male* 'badly'. The exam does not print the difference, but it matters when you scan a line of verse.
 :::
 
 ### Adverbs that are the neuter of an adjective
@@ -142,7 +142,7 @@ A comparative is a third-declension adjective, but it has no i-stem features. Th
 | Ablative | altiōre | altiōre | altiōribus | altiōribus |
 
 :::warn *-ōr-* is the clue
-When you see *-ōr-* after the stem you are not in the nominative singular: *maiōrem* (from *maior*) and *meliōrem* (from *melior*) are accusatives, *maiōrēs* are plural. A common slip is to read *meliōrem* as a nominative because it ends like *-or*. Look for the *-em*. Note also that *maiōrēs* used alone means 'ancestors' (the 'greater ones' of the past), and *minōrēs* means 'descendants'.
+When you see *-ōr-* after the stem you are not in the nominative singular: *maiōrem* (from *maior*) and *meliōrem* (from *melior*) are accusatives, *maiōrēs* are plural. Do not confuse the two words: *maiōrem* is 'greater', *meliōrem* is 'better'. In the June 2025 composition ('the greater part of their territory') some candidates wrote *meliorem* for *maiorem*. Note also that *maiōrēs* used alone means 'ancestors' (the 'greater ones' of the past), and *minōrēs* means 'descendants'.
 :::
 
 ### What a comparative and a superlative mean
@@ -165,7 +165,7 @@ Nepos ends his life of Hannibal: *sic vir fortissimus, multis variisque perfunct
 2. There is no genitive of a group, so it cannot mean 'the bravest of …'. It means 'very brave'.
 3. Our translation: 'So a very brave man, after going through many and varied toils, came to rest in his seventieth year.' *perfunctus* is a deponent perfect participle, active in meaning ([Participles](#lat.g.participles)).
 
-If an English translation said 'the bravest man', it would also be accepted, because the Latin is a general praise. But 'the bravest of the men' would have no Latin to support it.
+'This bravest of men' is another good English version of the same praise. But 'the bravest of the soldiers' would have no Latin to support it.
 :::
 
 ### Adjectives that cannot take *-ior*
@@ -221,7 +221,7 @@ Once you have a comparative you usually want a 'than'. Latin has two ways, and y
 
 The first way is a safe default for writing Latin, because it works in every case. The second way is shorter, and Roman poets like it. Ovid describes the mountains that Medea searches for herbs: *Othrysque Pindusque et Pindo maior Olympus* (Ovid, *Metamorphoses* 7.225), 'Othrys and Pindus and Olympus, greater than Pindus'. *Olympus* is nominative, so the ablative *Pindo* means 'than Pindus'. In the same book, Ovid says of Jason *casu solito formosior* (7.84): *solito* is a perfect participle used as a noun in the ablative, 'than usual', so by some chance the son of Aeson 'was more handsome than usual' on the day when Medea saw him. Virgil's Anna calls her sister Dido *luce magis dilecta sorori* (Virgil, *Aeneid* 4.31), 'dearer than the light to your sister': *luce* is the ablative of comparison and *magis dilecta* is the 'more' form for a participle.
 
-With *quam* the case after it is the same as before it. Cicero, defending Sextus Roscius, tells the accuser Erucius *non tu in isto artificio accusatorio callidior es quam hic in suo* (Cicero, *pro Roscio* 49), 'in that trade of accusing you are not cleverer than this man is in his own (farming)'. The two nominatives are *tu* and *hic*. Notice what the case does for the meaning. *puer matrem magis amat quam sororem* means 'the boy loves his mother more than he loves his sister' (*sororem* is accusative, so the sister is loved). *puer matrem magis amat quam soror* means 'the boy loves his mother more than his sister does' (*soror* is nominative, so the sister is doing the loving). The reader chooses the meaning from one letter.
+With *quam* the case after it is the same as before it. Cicero, defending Sextus Roscius, tells the accuser Erucius *non tu in isto artificio accusatorio callidior es quam hic in suo* (Cicero, *pro Roscio* 49), 'in that trade of accusing you are not cleverer than this man is in his own (farming)'. The two nominatives are *tu* and *hic*. Notice what the case does for the meaning. *puer matrem magis amat quam sororem* means 'the boy loves his mother more than he loves his sister' (*sororem* is accusative, so the sister is loved). *puer matrem magis amat quam soror* means 'the boy loves his mother more than his sister does' (*soror* is nominative, so the sister is doing the loving). The whole difference is in one ending.
 
 :::warn *quam* with an adjective
 When *quam* joins two adjectives that describe the same person or thing, both are in the comparative and the sense is 'rather … than'. Livy says of the dictator's triumph that it was *clarior quam gratior* (Livy 5.23.6), 'more famous than popular'. English says 'more famous than popular' with one 'more'. Latin repeats the comparative on both adjectives, so look for two comparatives joined by *quam*.
@@ -241,7 +241,7 @@ When *quam* joins two adjectives that describe the same person or thing, both ar
 | as … as possible | *quam celerrime* 'as quickly as possible' | a superlative follows |
 | whom, which | *puella quam video* 'the girl whom I see' | it agrees with a feminine singular noun in the accusative |
 
-*quam* with a superlative means 'as … as possible' and is very common in Livy and Caesar. Livy tells us that Hasdrubal rescued *quam plurimos poterat* (Livy 27.19.1), 'as many as he could' (*possum* 'I am able'; *poterat* is the imperfect). Caesar hurried back to Italy *quam maximis itineribus* (Caesar, *Gallic War* 8.50.1), 'by the longest marches possible', a fine way of saying 'by forced marches'. If *possum* is added, the sense is the same: *quam celerrime poterat* 'as quickly as he could'.
+*quam* with a superlative means 'as … as possible' and is very common in Livy and Caesar. Livy tells us that Hasdrubal rescued *quam plurimos poterat* (Livy 27.19.1), 'as many as he could' (*possum* 'I am able'; *poterat* is the imperfect). In the last book of the *Gallic War*, which Caesar's officer Hirtius wrote, Caesar hurries to Italy *quam maximis itineribus* (Hirtius, *Gallic War* 8.50.1), 'by the longest marches possible', a fine way of saying 'by forced marches'. If *possum* is added, the sense is the same: *quam celerrime poterat* 'as quickly as he could'.
 
 ## How much more? The ablative of measure
 
@@ -263,7 +263,7 @@ When *quam* joins two adjectives that describe the same person or thing, both ar
 
 :::key *quō … eō* and *eō*
 - **The more … the more:** *quō … eō* (or *hoc*) + two comparatives. Livy has a speaker warn that you know the strength of the Etruscans better the closer you are: *quo propior es Tuscis, hoc magis scis* (Livy 1.23.8), 'the nearer you are to the Etruscans, the better you know'.
-- ***eō* alone with a comparative** is 'all the more': *eo acrius pugnant* (Livy 1.27.9), 'they fought all the more fiercely'.
+- ***eō* alone with a comparative** is 'all the more': *eo acrius pugnant* (Livy 1.27.9), 'they fight all the more fiercely'.
 - ***quō* + comparative in a purpose clause**: Nepos closes his book by saying that he will set out the Roman generals *quo facilius collatis utrorumque factis, qui viri praeferendi sint, possit iudicari* (Nepos, *Hannibal* 13.4): 'so that, when the deeds of both are compared, it may be more easily judged which men are to be preferred'. The comparative in *quo facilius* is 'so that … the more easily' and replaces *ut*. It is taught in [Purpose and result](#lat.g.purpose).
 :::
 
@@ -292,9 +292,9 @@ An adverb can be compared. The English 'quickly, more quickly, most quickly' bec
 | *saepe* | *saepius* | *saepissimē* | often |
 | *prope* | *propius* | *proximē* | near |
 
-*minimē* often means just 'not at all', in a polite refusal. *potius* 'rather' and *potissimum* 'above all' go with the verb *possum* and are common in Livy and Nepos. *magis* 'more' (the comparative of *magnopere*) is the word that makes a comparative of an adjective that cannot take *-ior*, as above.
+*minimē* often means just 'not at all', in a polite refusal. *potius* 'rather' and *potissimum* 'above all' are adverbs of the same kind (they come from *potis* 'able', the word inside *possum*). *magis* 'more' (the comparative of *magnopere*) is the word that makes a comparative of an adjective that cannot take *-ior*, as above.
 
-Real sentences show how short these are. Caesar says that the Belgae *longissime absunt* from the culture of the Roman province (Caesar, *Gallic War* 1.1.3), 'live furthest away', and that traders visit them *minime … saepe*, 'least often'. Nepos says that when Hannibal learned that every exit was blocked, he realised *neque sibi diutius vitam esse retinendam* (Nepos, *Hannibal* 12.5), 'that his life was not to be kept any longer': *diutius* is 'longer'. When Hannibal's ships press the enemy *acrius* (Nepos, *Hannibal* 11.5), they press 'harder'. When Cicero says he will not keep the court any longer, he says *ne diutius teneam, iudices* (Cicero, *pro Roscio* 21): 'so as not to keep you longer, members of the jury'.
+Real sentences show how short these are. Caesar says that the Belgae *longissime absunt* from the culture of the Roman province (Caesar, *Gallic War* 1.1.3), 'live furthest away', and that traders visit them *minime … saepe*, 'least often'. Nepos says that when Hannibal learned that every exit was blocked, he realised *neque sibi diutius vitam esse retinendam* (Nepos, *Hannibal* 12.5), 'that his life was not to be kept any longer': *diutius* is 'longer'. When the ships of Pergamum press Hannibal's side *acrius* (Nepos, *Hannibal* 11.5), they press 'harder' (and he answers with jars full of snakes). When Cicero says he will not keep the court any longer, he says *ne diutius teneam, iudices* (Cicero, *pro Roscio* 21): 'so as not to keep you longer, members of the jury'.
 
 :::warn *facilius* is two words
 *facilius* can be the neuter nominative or accusative of the adjective, 'easier', **or** the comparative adverb, 'more easily'. Test by asking what is being described. *facilius est vincere* 'it is easier to win' has a neuter subject (the infinitive) and *est*, so it is an adjective. *facilius pugnat* 'he fights more easily' has a verb of action, so it is an adverb. Nepos writes *faciliora sibi cetera fore arbitrabatur* (*Hannibal* 10.3): *faciliora* is the neuter **plural** adjective, 'he thought that the rest would be easier for him' (*cētera* 'the rest').
@@ -311,7 +311,7 @@ When Hannibal arrives in Spain, Livy sums up the miracle of his character. The p
 > <sup>4</sup> neque milites alio duce plus confidere aut audere.
 > <sup>5</sup> plurimum audaciae ad pericula capessenda plurimum consilii inter ipsa pericula erat.
 
-**Words.** *numquam* never · *ingenium* character · *idem* the same · *rēs, reī (f)* thing, task · *parendum, imperandum* for obeying, for commanding · *habilis* suited, handy · *itaque* and so · *haud* not · *discernō* I tell apart · *utrum … an* whether … or · *imperātor* general · *exercitus* army · *cārus* dear · *praeficiō* I put in charge · *mālō, malle* I prefer · *ubi* when · *dux, ducis* leader · *confīdō* I trust · *audeō* I dare · *audācia* boldness · *capessō* I take on · *cōnsilium* judgement.
+**Words.** *numquam* never · *ingenium* character · *idem* the same · *rēs, reī (f)* thing, task · *parendum, imperandum* for obeying, for commanding · *habilis* suited, handy · *itaque* and so · *haud* not · *discernō* I tell apart · *utrum … an* whether … or · *imperātor* general · *exercitus* army · *cārus* dear · *praeficiō* I put in charge · *mālō, malle* I prefer · *ubi* when · *dux, ducis* leader · *cōnfīdō* I trust · *audeō* I dare · *audācia* boldness · *capessō* I take on · *cōnsilium* judgement.
 
 Our translation: 'Never was one and the same nature more suited to jobs as different as obeying and commanding. And so you could not easily tell whether he was dearer to the general or to the army: neither did Hasdrubal prefer to put anyone else in charge when something had to be done bravely and energetically, nor did the soldiers trust more, or dare more, with another leader. He had the most boldness in taking on danger, and the most judgement in the midst of the dangers themselves.'
 
@@ -326,7 +326,7 @@ What the comparison does:
 :::eg A model translation, marked
 The five numbered sections of the passage are the five-mark sections of an exam translation. The translation above earns **5/5** in every section, because every word is covered and the construction of each comparative is right. Total **25/25**.
 
-If a student had written 'He had a great deal of boldness' for section 5, the superlative would be lost. *plurimum* is a different word from *multum*, so this is a major error and the mark falls to 4/5.
+If a student had written 'He had some boldness' for section 5, the superlative would be lost. That changes the sense, so it is a major error and the mark falls to 4/5. 'Very great boldness' would be as good as 'the most boldness', because a superlative alone can mean 'very'.
 :::
 
 :::eg Spot the error: a 'than' that is not there
@@ -465,7 +465,7 @@ Section 2 (*quo … opprimi*): 'And so Hannibal wanted him crushed all the more.
 'Eumenes was much' for *plus valebat* is a major error (the comparison is lost): 4 at most in section 1.
 
 Q: [6 marks] ★★★ Explain the difference in meaning between *clarior quam gratior* (said of Camillus's triumph) and *clarior quam Marcus* (said of a person). (*clārus* 'famous', *grātus* 'welcome')
-A: In *clarior quam gratior* **1** two adjectives of the same noun are compared with each other **1**: 'more famous than popular', a statement about two qualities of one thing. **1** In *clarior quam Marcus* **1** the comparison is between two things (the triumph and Marcus) **1**, 'more famous than Marcus'. **1**
+A: In *clarior quam gratior* **1** two adjectives of the same noun are compared with each other **1**: 'more famous than popular', a statement about two qualities of one thing. **1** In *clarior quam Marcus* **1** the comparison is between two people in one quality (this man and Marcus) **1**, 'more famous than Marcus'. **1**
 :::
 
 :::try Stretch for A*
@@ -522,7 +522,7 @@ A: 'Arruns dies before his father, leaving his wife pregnant.' (1) *prior* is th
 > The *-ōrem* ending is the accusative singular masculine or feminine.
 
 ? In *horum omnium fortissimi sunt Belgae*, what is *horum omnium*?
-- a genitive after *fortissimi*, naming the group
+- a genitive of the owner: the Belgae belong to all these
 - an ablative of comparison
 + a genitive of the group from which the bravest are picked
 - a dative of the people

@@ -33,6 +33,8 @@ dates, text lengths and the syllabus are in FACTS.md: grep it, quote from it.
 8. Essay course in the linter: no `[M1]` marks. Marks in answers are bold numbers (**1**, **5/5**); `Q: [n marks]` matches the sum.
 9. Our own marks are estimates: use the fixed marking note. Never print a mark for a student answer without saying what earned or lost it.
 10. Meanings of Latin words in single quotes ('gate'); quoted English (a mark scheme, a rule, a student's phrase) in double quotes.
+11. **The story round a quotation must be true** (from REVIEW P1–P4, where this was the commonest fault): before you write who speaks, to whom and when, read at least ten lines before and after the line in the text. Never cut a quotation so that its meaning changes (*minor quinque et viginti annis natus* is not 'twenty-five years old'), show every cut with `…`, and translate every word you print.
+12. **Claims about examiners, markers or "common mistakes" come from FACTS.md or are not made.** Style credit in the composition is for subordination, linking, word order and choice of words, never for a correct tense. Never write the name of a course file (FACTS, COURSE) in a chapter.
 
 ## Spelling, macrons, print
 - **v** for consonantal u, **i** never j (*iam*, *Iuppiter*), accusative plural **-es** (never -is), no capital at the start of a Latin sentence or verse line, capitals for names only, praenomina in full: as

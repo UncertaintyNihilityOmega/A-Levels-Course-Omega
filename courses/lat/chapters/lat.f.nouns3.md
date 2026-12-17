@@ -85,7 +85,7 @@ The endings are the same for both words. Only the nominative singular, which dif
 
 :::warn Look-alikes
 - **-ēs** is the nominative **and** the accusative plural: *rēgēs* can be 'the kings' (subject) or 'the kings' (object). The verb and the rest of the sentence decide. In the exam, accusative plurals are printed **-es**, never *-īs* (OCR's spelling), so you will not see an older *rēgīs*. [Prose set texts: how to study them](#lat.p.study) says more.
-- **-ibus** is the dative **and** the ablative plural, in every declension except the 1st and 2nd. *rēgibus* is 'to the kings' or 'by, with, from the kings'.
+- **-ibus** is the dative **and** the ablative plural, in the 3rd and the 4th declension (the 5th has *-ēbus*). *rēgibus* is 'to the kings' or 'by, with, from the kings'.
 - **-is** is the genitive singular. *rēgis* is 'of the king'. The 2nd declension dative plural *-īs* (*servīs*) is a different ending with a long vowel.
 - **-a** is the nominative and accusative plural of a neuter noun (*nōmina*, 'names'). A 1st declension word like *puella* is feminine singular. Context and the dictionary entry decide.
 :::
@@ -142,7 +142,7 @@ Here is the declension of two i-stems, a masculine/feminine pair and a neuter pa
 Neuter i-stems differ from other neuters in three places: **ablative -ī**, nominative and accusative plural **-ia**, genitive plural **-ium**. Some feminine i-stems such as *nāvis* ('ship') also have an accusative in *-im* and an ablative in *-ī* (*nāvim*, *nāvī*), and you will see them in poetry. Treat *-em* and *-e* as the norm.
 
 :::note If you know Italian
-Italian nouns come from the Latin accusative: *il re* (*rēgem* 'king'), *la città* (*cīvitātem* 'state, city'), *il nome* (*nōmen* 'name'). See [Nouns, articles and adjectives](#ita.f.nouns).
+Most Italian nouns come from the Latin accusative: *il monte* (*montem* 'mountain'), *la città* (*cīvitātem* 'state, city'), *il nome* (*nōmen* 'name'). See [Nouns, articles and adjectives](#ita.f.nouns).
 :::
 
 ## Gender in the third declension
@@ -197,7 +197,7 @@ Thirty-one nouns to learn from this chapter, with an English word each:
 
 ## The fourth declension
 
-The 4th declension has the genitive in **-ūs**. Most of its nouns are masculine (*exercitus* 'army', *senātus* 'senate', *portus* 'harbour', *metus* 'fear', *impetus* 'attack'). A few are feminine, above all **manus** 'hand', and one is neuter, **cornū** 'horn'.
+The 4th declension has the genitive in **-ūs**. Most of its nouns are masculine (*exercitus* 'army', *senātus* 'senate', *portus* 'harbour', *metus* 'fear', *impetus* 'attack'). A few are feminine, above all **manus** 'hand', and very few are neuter: the model is **cornū** 'horn'.
 
 | Case | manus singular | manus plural | cornū singular | cornū plural |
 |---|---|---|---|---|
@@ -207,7 +207,7 @@ The 4th declension has the genitive in **-ūs**. Most of its nouns are masculine
 | Dative | manuī | manibus | cornū | cornibus |
 | Ablative | manū | manibus | cornū | cornibus |
 
-Look at the singular: **-us, -um, -ūs, -uī, -ū**. The *u* is the mark of the 4th declension. The nominative, genitive singular, nominative plural and accusative plural of *manus* are all spelled *manus* without macrons. The exam prints no macrons, so a single *manus* can be 'the hand' (nominative or accusative), 'of the hand' or 'the hands'. Always check the rest of the sentence.
+Look at the singular: **-us, -um, -ūs, -uī, -ū**. The *u* is the mark of the 4th declension. The nominative, genitive singular, nominative plural and accusative plural of *manus* are all spelled *manus* without macrons. The exam prints no macrons, so a single *manus* can be 'the hand' (subject), 'of the hand' or 'the hands' (subject or object). It can never be 'the hand' as an object: that is *manum*. Always check the rest of the sentence.
 
 *domus* ('house, home') is a feminine noun that mixes 4th and 2nd declension forms. The forms below are given as in Allen and Greenough's grammar.
 
@@ -346,7 +346,7 @@ In the last book of the *Metamorphoses* the philosopher Pythagoras speaks of cha
 > omnia destruitis, vitiataque dentibus aevi\
 > paulatim lenta consumitis omnia morte.
 
-*tempus, temporis (n)* time · *edāx, edācis* greedy, devouring · *rēs, reī (f)* thing · *tūque* and you · *invidiōsus* envious · *vetustās, vetustātis (f)* old age · *omnia* everything · *dēstruō, dēstruere* I destroy · *vītiō, vītiātus* I spoil · *dēns, dentis (m)* tooth · *aevum* age, time · *paulātim* little by little · *lentus* slow · *cōnsūmō, cōnsūmere* I consume · *mors, mortis (f)* death.
+*tempus, temporis (n)* time · *edāx, edācis* greedy, devouring · *rēs, reī (f)* thing · *tūque* and you · *invidiōsus* envious · *vetustās, vetustātis (f)* old age · *omnia* everything · *dēstruō, dēstruere* I destroy · *vitiō, vitiātus* I spoil · *dēns, dentis (m)* tooth · *aevum* age, time · *paulātim* little by little · *lentus* slow · *cōnsūmō, cōnsūmere* I consume · *mors, mortis (f)* death.
 
 :::eg Reading the nouns
 1. *tempus* is a neuter 3rd declension noun ('time'). It is addressed, so it stands as a vocative, which is the same as the nominative here. *edax rerum* is 'devourer of things': *rerum* is **genitive plural** of *rēs* (5th declension), 'of things', and it depends on *edax*.
@@ -379,9 +379,9 @@ The third declension is the language of power. In the underworld Aeneas's father
 > hae tibi erunt artes; pacisque imponere morem,\
 > parcere subiectis, et debellare superbos.'
 
-*tū* you · *regō, regere* I rule · *imperium* command, power · *populus* people · *Rōmānus* Roman · *meminī, mementō* remember (a command) · *haec* these · *tibi* for you · *erunt* will be · *ars, artis (f)* art, skill · *pāx, pācis (f)* peace · *impōnō, impōnere* I impose · *mōs, mōris (m)* custom, way · *parcō, parcere* I spare · *subiectī* the conquered · *dēbellō, dēbellāre* I crush in war · *superbus* proud.
+*tū* you · *regō, regere* I rule · *imperium* command, power · *populus* people · *Rōmānus* Roman · *meminī, mementō* remember (a command) · *hae* these · *tibi* for you · *erunt* will be · *ars, artis (f)* art, skill · *pāx, pācis (f)* peace · *impōnō, impōnere* I impose · *mōs, mōris (m)* custom, way · *parcō, parcere* I spare · *subiectī* the conquered · *dēbellō, dēbellāre* I crush in war · *superbus* proud.
 
-The nouns are an exercise in the third declension. *artes* is nominative plural (the subject of *erunt*): *-ēs* from *ars, artis*, an i-stem (one syllable, rt). *pacis* is the genitive singular of *pāx*, and *morem* is the accusative singular of *mōs*, so *pacisque … morem* is 'the way of peace'. Our translation: 'You, Roman, remember to rule the nations with power. These will be your arts: to impose the way of peace, to spare the conquered and to crush the proud.' The infinitives (*regere*, *imponere*, *parcere*, *debellare*) are taught in [Infinitives and the indirect statement](#lat.g.infinitives).
+The nouns are an exercise in the third declension. *artes* is nominative plural (the subject of *erunt*): *-ēs* from *ars, artis*, an i-stem (one syllable, rt). *pacis* is the genitive singular of *pāx*, and *morem* is the accusative singular of *mōs*, so *pacisque … morem* is 'the way of peace'. (Many modern editions print the dative *pacique*, 'to put order on peace'. The editors disagree because the ancient copies do.) Our translation: 'You, Roman, remember to rule the nations with power. These will be your arts: to impose the way of peace, to spare the conquered and to crush the proud.' The infinitives (*regere*, *imponere*, *parcere*, *debellare*) are taught in [Infinitives and the indirect statement](#lat.g.infinitives).
 
 Earlier in the same poem Jupiter promises the Romans *imperium sine fine dedi* (Virgil, *Aeneid* 1.279), 'I have given power without end'. *imperium* is a neuter object, *fine* is the ablative of *finis* ('end'), and *dedi* ('I gave') is a past tense that you will learn in [Verbs (2)](#lat.f.perfect).
 
@@ -430,7 +430,7 @@ A: *cīvibus* dative or ablative plural · *urbem* accusative singular · *rēru
 Q: Put into Latin: 'of the kings', 'by the hand', 'to the citizens', 'the days' (object), 'of the city'.
 A: *rēgum* · *manū* · *cīvibus* · *diēs* · *urbis*.
 
-Q: Decline *diēs* and *rēs* in the genitive and ablative plural. What is the vowel before *-ērum* and *-ēbus*?
+Q: Give the genitive and ablative plural of *diēs* and *rēs*. Is the *e* of the ending long or short?
 A: *diērum, diēbus* and *rērum, rēbus*. The *ē* is long in every plural case of the 5th declension.
 :::
 
@@ -491,7 +491,7 @@ A: Two subjects joined by *tuque* ('and you') make a plural verb: 'you two destr
 
 Q: Aeneid 6.852 says *pacisque imponere morem*. *pacis* might look like a plural. Why is it not?
 H: Think of the ending of *pāx, pācis*.
-A: The nominative plural of *pāx* would be *pacēs*. *pacis* is the genitive singular, 'of peace'. In the exam, where the line has no macrons, *-is* after the stem always points to the genitive singular of a 3rd declension noun. It depends on *morem*: the way (custom) of peace.
+A: The nominative plural of *pāx* would be *pācēs*. *pacis* is the genitive singular, 'of peace'. When you know that a noun is 3rd declension, like *pāx, pācis*, its form in *-is* is the genitive singular. (The *-is* of *servis* or *puellis* is a different ending: dative or ablative plural of the 2nd and 1st.) It depends on *morem*: the way (custom) of peace.
 :::
 
 :::quiz Check yourself

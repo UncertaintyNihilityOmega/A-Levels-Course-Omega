@@ -1,16 +1,16 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-16 · WRITE P4 · lat.f.comparison (6,919 words), lat.f.prepositions (6,618, one hand SVG, generator data/lat_prep_fig.py), lat.f.words (6,415); no widgets; check and phone pass. Notes for the reviewer: the package's June 2025 claims (haud multo post, num, fifty thousand men, gentis/ignosco) are not in FACTS.md, so they are taught as traps without naming the paper; new source lines fetched (Livy 21.4, 21.54, 27.19, 1.23, 5.23, 1.34; Caesar 1.1.3, 8.50.1; Catilina 1.1; Ovid Met 8.203-210, 7.158-165; Cicero Rosc. 74); Writer's notes appended to packages/P4.md.
+Last: 2026-12-17 · REVIEW P1, P2, P3, P4 · 20 items; fixed about 110 errors of fact, context, vowel length and wording in the 12 chapters, the lat-verb label layout, met 7.223; June 2025 claims confirmed and put in FACTS 4; COURSE rules 11 and 12 added
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-16
-- P1: written 2026-12-16
-- P2: written 2026-12-16
-- P3: written 2026-12-16
-- P4: written 2026-12-16
-- P5: open
-- P6: open
+- P1: reviewed 2026-12-17
+- P2: reviewed 2026-12-17
+- P3: reviewed 2026-12-17
+- P4: reviewed 2026-12-17
+- P5: writing 2026-12-17
+- P6: writing 2026-12-17
 - P7: open
 - P8: open
 - P9: open

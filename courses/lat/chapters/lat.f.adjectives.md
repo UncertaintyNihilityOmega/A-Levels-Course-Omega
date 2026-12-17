@@ -5,7 +5,7 @@
 @summary How Latin describing words match their nouns in case, number and gender, not in ending: the three kinds of adjective, the odd words with -īus, adjectives used as nouns, and the freedom of Latin word order, with real lines of Livy, Virgil and Ovid.
 
 :::why
-In English an adjective never changes: 'a good girl', 'good girls', 'of a good girl'. In Latin it changes to match its noun, and that is how you see which noun it describes, even when the two words are far apart. Roman poets and historians rely on this: in the line you will read below, three adjectives each wait a whole phrase before their noun. If you match endings by sight you will often be wrong, because an adjective and its noun can belong to different declensions and look quite different. Match **case, number and gender** instead, and you will read these sentences, and translate them without a wrong construction, which is a major error in the marking.
+In English an adjective never changes: 'a good girl', 'good girls', 'of a good girl'. In Latin it changes to match its noun, and that is how you see which noun it describes, even when the two words are far apart. Roman poets and historians rely on this: in a line of Ovid that you will read below, the word for 'dark' comes near the start and the cave that is dark comes last. If you match endings by sight you will often be wrong, because an adjective and its noun can belong to different declensions and look quite different. Match **case, number and gender** instead, and you will read these sentences, and translate them without a wrong construction, which is a major error in the marking.
 :::
 
 **Before you start:** you need the five declensions ([Nouns (1)](#lat.f.nouns) and [Nouns (2)](#lat.f.nouns3)) and the verb forms of the last two chapters ([Verbs (1)](#lat.f.verbs)).
@@ -140,17 +140,17 @@ In the plural it has *ācrēs* (m, f), *ācria* (n), *ācrium*, *ācribus*, *āc
 - **Ablative singular: -ī**, not *-e*. *a forti milite* ('by a brave soldier'): the noun *milite* has *-e*, the adjective *forti* has *-ī*. The endings differ, and that is correct. (Poets sometimes write *-e*, and a participle used as a verb in an ablative absolute always has *-e*: see [Participles and the ablative absolute](#lat.g.participles).)
 - **Neuter plural: -ia** (*omnia bella*, *ingentia vitia*). A 3rd declension neuter noun has *-a* and an i-stem neuter has *-ia*.
 - **Genitive plural: -ium** (*fortium*).
-- Common ones to learn: *omnis, omne* 'all, every', *gravis, grave* 'heavy, serious', *facilis, facile* 'easy', *audāx, audācis* 'bold', *sapiēns, sapientis* 'wise', *fēlix, fēlīcis* 'lucky', *ācer, ācris, ācre* 'keen, fierce'.
+- Common ones to learn: *omnis, omne* 'all, every', *gravis, grave* 'heavy, serious', *facilis, facile* 'easy', *audāx, audācis* 'bold', *sapiēns, sapientis* 'wise', *fēlīx, fēlīcis* 'lucky', *ācer, ācris, ācre* 'keen, fierce'.
 :::
 
-A few adjectives of the 3rd declension are **not** i-stems, and for these three the specification names them directly: **dīves** 'rich', **pauper** 'poor' and **vetus** 'old'. They have a one-ending nominative. They are consonant stems: **ablative -e**, **genitive plural -um** and neuter plural **-a**.
+A few adjectives of the 3rd declension are **not** i-stems, and for these three the specification names them directly: **dīves** 'rich', **pauper** 'poor' and **vetus** 'old'. They have a one-ending nominative. They are consonant stems: **ablative -e** and **genitive plural -um**. Of the three, only *vetus* is common in the neuter plural: *vetera*, with **-a** and no *i*.
 
 | Form | dīves, dīvitis | pauper, pauperis | vetus, veteris |
 |---|---|---|---|
 | Genitive singular | dīvitis | pauperis | veteris |
 | Accusative singular (m, f) | dīvitem | pauperem | veterem |
 | Ablative singular | dīvite | paupere | vetere |
-| Nominative plural (n) | dīvita | paupera | vetera |
+| Nominative plural (n) | (dītia, rare) | (not used) | vetera |
 | Genitive plural | dīvitum | pauperum | veterum |
 
 The rest of each is as in the nouns: *-ī* for the dative, *-ibus* for the dative and ablative plural. *dīves* can also be used as a noun, 'a rich man'. English 'pauper' and 'veteran' come from these words. The comparative of *dīves* is in [Adverbs and comparison](#lat.f.comparison).
@@ -272,11 +272,11 @@ Ovid gives a different case. Thisbe has seen a lioness approach and runs:
 > quam procul ad lunae radios Babylonia Thisbe\
 > vidit et obscurum timido pede fugit in antrum,
 
-*quam* whom (the lioness of the lines before) · *prōcul* from far off · *lūna* moon · *radius* ray · *Babylōnius* of Babylon · *vidit* saw · *obscūrus* dark · *timidus* fearful · *pēs, pedis (m)* foot · *fugit* fled · *antrum* cave.
+*quam* whom (the lioness of the lines before) · *procul* from far off · *lūna* moon · *radius* ray · *Babylōnius* of Babylon · *vidit* saw · *obscūrus* dark · *timidus* fearful · *pēs, pedis (m)* foot · *fugit* fled · *antrum* cave.
 
 :::eg Untangling the adjectives
-1. *Babylonia* is nominative singular feminine. It must go with *Thisbe*, the only feminine nominative: 'Babylonian Thisbe'. Ovid puts it a whole phrase before its noun (*ad lunae radios* is between them) and keeps the name until the end of the line.
-2. *obscurum* is accusative singular neuter, and *antrum* is a neuter noun in the accusative after *in*: 'a dark cave'. The adjective comes first, and the noun waits at the end of the line, past three other words.
+1. *Babylonia* is nominative singular feminine. It goes with *Thisbe*, the only feminine nominative, which stands next to it: 'Babylonian Thisbe'. Subject and adjective fill the end of the line, and the verb *vidit* waits for the next.
+2. *obscurum* is accusative singular neuter, and *antrum* is a neuter noun in the accusative after *in*: 'a dark cave'. The adjective comes first, and the noun waits at the end of the line, past four other words.
 3. *timido* is ablative singular and goes with *pede*: 'with a fearful foot'. It stands right after *obscurum*, but the two do not belong together: *obscurum* is accusative, *timido* ablative. The ending *-o* is the ablative of masculine and neuter alike, so it cannot tell you the gender: *pes* is masculine.
 4. Translation: 'Whom Babylonian Thisbe saw from far off by the moon's rays, and with fearful foot she fled into a dark cave.' (*vidit* and *fugit* are the past tense you will learn in [Verbs (2)](#lat.f.perfect).)
 :::
@@ -291,11 +291,11 @@ Latin often uses an adjective where English uses a noun and 'of'. *medius* ('mid
 |---|---|---|
 | *in medio monte* | on the middle mountain | on the middle of the mountain |
 | *summus mons* | the highest mountain | the top of the mountain |
-| *ima urbs* | the bottom city | the bottom of the city |
+| *imus mons* | the lowest mountain | the foot of the mountain |
 | *prima nocte* | in the first night | at the beginning of the night |
 | *reliquum exercitum* | the rest army | the rest of the army |
 
-*summus* can mean the part or the highest degree, and the context chooses. Livy says the Gauls climbed in such silence that they reached the top: *tanto silentio in summum evasere* (Livy 5.47.3), with *summum* a neuter noun, 'the very top', after *in* ('to'). Earlier in the same chapter *in summa inopia cibi* ('in the greatest shortage of food') has *summus* meaning 'greatest'. (*evasere* is a shortened form of *evaserunt*, 'they climbed up'. It is a past tense: [Verbs (2)](#lat.f.perfect).)
+*summus* can mean the part or the highest degree, and the context chooses. Livy says the Gauls climbed in such silence that they reached the top: *tanto silentio in summum evasere* (Livy 5.47.3), with *summum* a neuter noun, 'the very top', after *in* ('to'). A few words later *in summa inopia cibi* ('in the greatest shortage of food', 5.47.4) has *summus* meaning 'greatest'. (*evasere* is another form of *evaserunt*, 'they climbed up'. It is a past tense: [Verbs (2)](#lat.f.perfect).)
 
 :::note If you know Italian
 Italian adjectives agree in the same way: *buono, buona, buoni, buone*. Italian *il povero* ('the poor man') and *i ricchi* ('the rich') are the same adjectives as nouns that you have just seen. See [Nouns, articles and adjectives](#ita.f.nouns).
@@ -308,7 +308,7 @@ Thirty adjectives to learn, with an English word each:
 | bonus, bona, bonum | good | bonus |
 | malus, mala, malum | bad | malice |
 | magnus, magna, magnum | great, large | magnify |
-| parvus, parva, parvum | small | parvenu |
+| parvus, parva, parvum | small | parvovirus |
 | longus, longa, longum | long | longitude |
 | altus, alta, altum | high, deep | altitude |
 | multus, multa, multum | much, many | multiple |
@@ -333,7 +333,7 @@ Thirty adjectives to learn, with an English word each:
 | dīves, dīvitis | rich | (none) |
 | pauper, pauperis | poor | pauper |
 | vetus, veteris | old | veteran |
-| fēlix, fēlīcis | lucky, happy | felicity |
+| fēlīx, fēlīcis | lucky, happy | felicity |
 | similis, simile | like | similar |
 
 Practise on the widget: it gives you a form with its dictionary entry and asks for every case and number it could be.
@@ -342,7 +342,7 @@ Practise on the widget: it gives you a form with its dictionary entry and asks f
 <div class="widget" data-w="lat-endings" data-set="adj"></div>
 :::
 
-Try *bona* (it is nominative singular feminine, **and** nominative and accusative plural neuter) and then *fortium*.
+Think first of a form such as *bona*: alone it could be nominative singular feminine, nominative or accusative plural neuter, or, since the exam prints no macrons, the ablative *bonā*. The noun beside it cuts the list down: that is why the widget always shows the two together.
 
 ## Writing Latin: composition
 
@@ -522,7 +522,7 @@ A: *partem*: 'the better part'. *meliorem* is accusative singular feminine, beca
 - An adjective agrees with its noun in **case, number and gender**, not in ending.
 - *bonus, bona, bonum* (1st and 2nd); *miser* keeps its *e*, *pulcher* drops it (*pulchra*).
 - 3rd declension adjectives: three endings (*ācer, ācris, ācre*), two (*fortis, forte*), one (*ingēns, ingentis*). Ablative **-ī**, neuter plural **-ia**, genitive plural **-ium**.
-- *dīves, pauper, vetus*: ablative **-e**, genitive plural **-um**, neuter plural **-a**.
+- *dīves, pauper, vetus*: ablative **-e**, genitive plural **-um**; neuter plural *vetera*.
 - *ūnus, nūllus, ūllus, sōlus, tōtus, alter, uter, neuter, alius*: genitive **-īus**, dative **-ī**.
 - *alii … alios*: 'some … others', nominative then accusative.
 - An adjective with no noun is a noun: masculine plural = people, neuter plural = things.
