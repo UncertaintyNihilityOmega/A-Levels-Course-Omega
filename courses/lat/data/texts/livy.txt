@@ -28,6 +28,7 @@
 2.28.6	citant nominatim iuniores. cum ad nomen nemo responderet, circumfusa multitudo in contionis modum negare ultra decipi plebem posse;
 2.32.5	pavor ingens in urbe, metuque mutuo suspensa erant omnia. timere relicta ab suis plebes violentiam patrum; timere patres residem in urbe plebem, incerti, manere eam an abire mallent.
 2.49.10	intervallum deinde haud magnum populationibus fuit, dum et Veientes accito ex Etruria exercitu praesidium Cremerae oppugnant, et Romanae legiones ab L. Aemilio consule adductae comminus cum Etruscis dimicant acie. quamquam vix derigendi aciem spatium Veientibus fuit;
+3.15.1	accipiunt civitatem placidiorem consules C. Claudius, Appi filius, et P. Valerius Publicola. nihil novi novus annus attulerat; legis ferendae aut accipiendae cura civitatem tenebat.
 3.25.4	cum Verginius maxime ex tribunis de lege ageret, duum mensum spatium consulibus datum est ad inspiciendam legem, ut, cum edocuissent populum, quid fraudis occultae ferretur, sinerent deinde suffragium inire. hoc intervalli datum res tranquillas in urbe fecit.
 3.26.9	ibi ab legatis, seu fossam fodiens palae innixus seu cum araret, operi certe, id quod constat, agresti intentus, salute data in vicem redditaque rogatus, ut, quod bene verteret ipsi reique publicae, togatus mandata senatus audiret, admiratus rogitansque ‘satin salve?’ togam propere e tugurio proferre uxorem Raciliam iubet.
 3.26.10	qua simul absterso pulvere ac sudore velatus processit, dictatorem eum legati gratulantes consalutant, in urbem vocant, qui terror sit in exercitu, exponunt.
@@ -65,6 +66,7 @@
 21.35.4	nono die in iugum Alpium perventum est per invia pleraque et errores, quos aut ducentium fraus aut, ubi fides iis non esset, temere initae valles a coniectantibus iter faciebant.
 21.35.8	praegressus signa Hannibal in promunturio quodam, unde longe ac late prospectus erat, consistere iussis militibus Italiam ostentat subiectosque Alpinis montibus Circumpadanos campos,
 21.44.6	‘ne transieris Hiberum; ne quid rei tibi sit cum Saguntinis.’ ad Hiberum est Saguntum? ‘nusquam te vestigio moveris!’
+21.44.7	parum est, quod veterrimas provincias meas Siciliam ac Sardiniam ademisti? adimis etiam Hispanias? et, inde si decessero, in Africam transcendes. transcendes autem? transcendisse dico; duos consules huius anni, unum in Africam, alterum in Hispaniam miserunt. nihil usquam nobis relictum est, nisi quod armis vindicarimus.
 21.45.4	ibi Hannibal castra habebat; revocatoque propere Maharbale atque equitibus, cum instare certamen cerneret, nihil umquam satis dictum praemonitumque ad cohortandos milites ratus, vocatis ad contionem certa praemia pronuntiat, in quorum spem pugnarent:
 21.45.5	agrum sese daturum esse in Italia Africa Hispania, ubi quisque velit, immunem ipsi, qui accepisset, liberisque; qui pecuniam quam agrum maluisset, ei se argento satisfacturum;
 21.54.1	erat in medio rivus praealtis utrimque clausus ripis et circa obsitus palustribus herbis et, quibus inculta ferme vestiuntur, virgultis vepribusque. quem ubi equites quoque tegendo satis latebrosum locum circumvectus ipse oculis perlustravit, ‘hic erit locus,’ Magoni fratri ait ‘quem teneas.

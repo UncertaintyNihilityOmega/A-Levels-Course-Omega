@@ -5,6 +5,7 @@
 1.23	id metuens, veterisque memor Saturnia belli,
 1.34	vix e conspectu Siculae telluris in altum
 1.35	vela dabant laeti, et spumas salis aere ruebant,
+1.55	illi indignantes magno cum murmure montis
 1.71	‘sunt mihi bis septem praestanti corpore nymphae,
 1.72	quarum quae forma pulcherrima Deiopea,’
 1.142	sic ait, et dicto citius tumida aequora placat,
@@ -501,6 +502,7 @@
 9.212	te superesse velim; tua vita dignior aetas.’
 9.598	‘non pudet obsidione iterum valloque teneri,’
 10.503	Turno tempus erit, magno cum optaverit emptum
+10.513	proxima quaeque metit gladio latumque per agmen
 10.617	‘nunc pereat Teucrisque pio det sanguine poenas.’
 11.111	‘oratis? equidem et vivis concedere vellem.’
 11.332	‘ire placet pacisque manu praetendere ramos,’

@@ -1,4 +1,5 @@
 # Ovid, Metamorphoses, ed. H. Magnus (Gotha, 1892)
+1.132	vela dabat ventis (nec adhuc bene noverat illos)
 1.188	perdendum est mortale genus: per flumina iuro
 1.189	infera, sub terras Stygio labentia luco!
 1.190	cuncta prius temptata: sed inmedicabile corpus
@@ -33,7 +34,10 @@
 3.105	spargit humi iussos, mortalia semina, dentes.
 3.173	dumque ibi perluitur solita Titania lympha,
 3.421	et dignos Baccho, dignos et Apolline crines
+3.463	iste ego sum: sensi, nec me mea fallit imago.
+3.464	uror amore mei, flammas moveoque feroque.
 3.465	quid faciam? roger, anne rogem? quid deinde rogabo?
+3.466	quod cupio mecum est: inopem me copia fecit.
 4.1	at non Alcithoe Minyeias orgia censet
 4.2	accipienda dei, sed adhuc temeraria Bacchum
 4.3	progeniem negat esse Iovis, sociasque sorores
@@ -312,6 +316,8 @@
 8.234	devovitque suas artes corpusque sepulcro
 8.235	condidit, et tellus a nomine dicta sepulti.
 8.282	misit aprum, quanto maiores herbida tauros
+8.501	o utinam primis arsisses ignibus infans,
+8.502	idque ego passa forem! vixisti munere nostro:
 8.506	et cupio et nequeo. quid agam? modo vulnera fratrum
 9.6	turpe fuit vinci, quam contendisse decorum est,
 9.475	quam nolim rata sit! cur haec ego somnia vidi?
@@ -326,6 +332,7 @@
 10.63	acciperet, dixit revolutaque rursus eodem est.
 10.341	ire libet procul hinc patriaeque relinquere fines,
 10.362	flere vetat siccatque genas atque oscula iungit.
+10.442	utque domum rediit, ‘gaude mea’ dixit ‘alumna:
 11.110	tollit humo saxum: saxum quoque palluit auro.
 11.111	contigit et glaebam: contactu glaeba potenti
 11.112	massa fit. arentes Cereris decerpsit aristas:

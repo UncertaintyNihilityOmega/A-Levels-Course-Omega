@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-17 · REVIEW P1, P2, P3, P4 · 20 items; fixed about 110 errors of fact, context, vowel length and wording in the 12 chapters, the lat-verb label layout, met 7.223; June 2025 claims confirmed and put in FACTS 4; COURSE rules 11 and 12 added
+Last: 2026-12-17 · WRITE P6 · lat.g.infinitives (9,096 words), lat.g.subjforms (6,798), lat.g.mainsubj (6,679); checks and phone pass; no new widget: lat-verb (data-mood=subj, build and quiz) used twice in subjforms, probes clean; rules 11 and 12 applied. Notes for the reviewer in packages/P6.md: perfect subjunctive printed with A&G long i (lat-verb has short forms); package ref Aeneid 4.13 is not a deliberative (replaced); passive-form answers in the present-infinitive drill; infinitives chapter slightly over 9,000 words.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -10,7 +10,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P3: reviewed 2026-12-17
 - P4: reviewed 2026-12-17
 - P5: writing 2026-12-17
-- P6: writing 2026-12-17
+- P6: written 2026-12-17
 - P7: open
 - P8: open
 - P9: open
