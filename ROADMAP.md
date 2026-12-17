@@ -3,15 +3,17 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P6 written (19 of 78 chapters, 6 of 30
-  packages), P1 to P4 reviewed. REVIEW.md has 20 open items.
-  Next: FIX + WRITE P7 (first the 20 items, starting with the three `lat.f.cases` items marked (gap)) and, beside it,
-  WRITE P8; then REVIEW P5, P6, P7, P8.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P8 written (24 of 78 chapters, 8 of 30
+  packages), P1 to P4 reviewed and their 20 items closed. REVIEW.md has no open items.
+  Next: REVIEW P5, P6, P7, P8 and, beside it, WRITE P9 and WRITE P10.
   For that review: the perfect subjunctive has long ī in `lat.g.subjforms` and short i in the `lat-verb` widget and
   `data/latlib.py` (choose one); does OCR accept the passive infinitive (*captus est* → *capī*) for "give the present
   infinitive"; compare the 30 deponents of `lat.g.deponents` with the AS list; check the June 2025 case examples in
-  the P5 notes (*cives*, *spatio*, *ceteris*) against the papers; look at the three figures of P6 in dark and on the phone.
-  Waiting for the reset at 11:50 UTC Dec 17 (5-hour window 82%, weekly 34%).
+  the P5 notes (*cives*, *spatio*, *ceteris*) against the papers; look at the three figures of P6 in dark and on the phone;
+  the story contexts listed in the P7 and P8 notes; P7 notes say *quam ut* is not a 2025 exam event, the P7 plan says it
+  was a June 2025 stumbling block (settle it on the report); `lat-clause` still says "Right. Next question." after the
+  last question, and it could also go in `lat.g.conditionals` after the seven-step table.
+  Waiting for the reset at 18:00 UTC Dec 17 (5-hour window 90%, weekly 46%).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"

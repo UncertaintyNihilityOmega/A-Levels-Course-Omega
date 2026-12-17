@@ -48,7 +48,8 @@ awake (Windows: Sleep "Never" when plugged in).
   to the meter's %; launch only if the sum is 99 or less (usage log, Dec 9–11: a theme Writer costs about 22–25 points
   of the 5-hour window, a review about 20, a grammar Writer about 16;
   Dec 15: a Reader batch about 13, a FIX round of 35–55 items about 10;
-  Dec 16: a REVIEW FINAL about 14, the Latin LEAD 37, so start a LEAD only at 60% or less).
+  Dec 16: a REVIEW FINAL about 14, the Latin LEAD 37, so start a LEAD only at 60% or less;
+  Dec 17: a Latin grammar Writer about 25, FIX of 20 items + WRITE about 33).
 - Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the
