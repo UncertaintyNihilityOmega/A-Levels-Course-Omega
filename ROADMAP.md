@@ -3,17 +3,12 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P11 written (30 of 78 chapters, 11 of 30
-  packages), P1 to P8 reviewed, REVIEW.md has no open items. Being written (run of Dec 18, 11:17 UTC): P12, P13.
-  Next: REVIEW P9, P10, P11, P12 when P12 is done.
-  Also for that review (P11): macrons the metre forces (*dōnec*, *videō* Met 7.20, *mihī* Tr 3.4.25, *Arīona*,
-  *āmissās*, *ālās* Met 8.201); Fasti 2.91 changed *vocans* → *vocalis*; principal parts of the 80 words typed from
-  memory; the Amores 1.9.10 translation; `lat-scan` not yet seen in dark.
-  For that review: P10 changed source text in `data/texts/livy.txt` (*hostis* → *hostes* in 2.10.5, *priuatim*,
-  a repaired 22.49.11; check against the edition: *-īs* accusative plurals are Livy's own spelling); *scelus* /
-  *foedus* in 1.9.13 and *advenit* / *adveniat* in 22.49.10; the Cannae slight/major marks are estimates; the pressed
-  word in `lat-transmark` shows only an underline in dark mode (judge whether it is clear enough); P9 dates (Livy 10.19
-  in 296 BC, Clusium about 390 BC, Fabius 217 BC) and the *cum* + accusative and infinitive reading of Livy 1.35.3.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P13 written (35 of 78 chapters, 13 of 30
+  packages), P1 to P11 and P13 reviewed, REVIEW.md has no open items. Being written (run of Dec 18, 11:17 UTC): P14.
+  Next: WRITE P15, P16, then REVIEW P12, P14, P15, P16.
+  For that review (P12): the composition marks are the Writer's estimates (FACTS has no OCR grid for composition);
+  `lat.s.composition2` is short (5,550 words: judge its depth); the rest is at the end of `packages/P12.md`. Still to
+  confirm in `lat.l.rome`: numbers of senators, quaestors and praetors, minimum ages for praetor and consul.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
