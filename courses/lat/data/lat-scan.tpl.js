@@ -170,7 +170,7 @@
           const k = q[1], s = ln.syl[k], m = ls.marks[k];
           const cell = mk('span'); cell.style.cssText = 'display:inline-flex;flex-direction:column;align-items:center;margin:0 1px';
           const b = mk('button', 'btn btn-sec btn-sm', { type: 'button', 'data-syl': li + '-' + k, 'aria-label': 'Syllable ' + (k + 1) + ', ' + s.t + ': ' + (m === null ? 'not marked' : MARK_NAME[m]) + (ls.hinted[k] ? ', set by a hint' : ''), tabindex: ls.cur === k ? '0' : '-1' }, m === null ? '?' : MARK_TXT[m]);
-          b.style.cssText = 'min-width:34px;padding:4px 6px' + (item.result && item.result.lines[li] && ls.checked && !markOk(ln, ls, k) ? ';border:2px solid var(--red)' : '');
+          b.style.cssText = 'min-width:34px;padding:4px 6px;justify-content:center;text-align:center' + (item.result && item.result.lines[li] && ls.checked && !markOk(ln, ls, k) ? ';border:2px solid var(--red)' : '');
           b.onclick = function () { ls.cur = k; setMark(ls, k, cycle(ls.marks[k])); item.result = null; focusKey = li + '-' + k; render(); };
           b.onkeydown = function (ev) { keyOn(ev, ls, li, k); };
           const t = mk('span', null, null, s.t); t.style.cssText = 'font-style:italic;font-size:.95em';

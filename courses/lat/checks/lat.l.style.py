@@ -5,8 +5,8 @@ ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / 'data'
 from latlib import *
 md = chapter('lat.l.style')
 
-# 1. Roman Latin: every italic phrase of four words or more and every passage line is in a source; the golden line is ours
-OURS = ['pulchra magnam videt puella villam']
+# 1. Roman Latin: every italic phrase of four words or more and every passage line is in a source; no Latin of ours
+OURS = []
 nq = quotes(md, 'roscius', 'nepos-hannibal', 'annals', 'aeneid', 'tibullus', 'lucretius', 'met', 'livy', 'tristia', 'apuleius', ours=OURS)
 assert nq >= 40, nq
 
@@ -27,10 +27,10 @@ assert 'dedit verba' in N['5.2'] and 'callidissimo imperatori' in N['5.2'] and '
 assert 'stabat pro litore' in T['14.30'] and 'veste ferali' in T['14.30'] and 'muliebre et fanaticum agmen' in T['14.30'] and 'haerentibus membris' in T['14.30']
 
 # 3. the lines scanned: the chapter's claims about spondees and dactyls (assert_scan; the sixth foot is always - x)
-assert_scan('tāntae mōlis erat Rōmānam condere gentem', 'SDSSD', 'hex')
+assert_scan('tantae mōlis erat Rōmānam condere gentem', 'SDSSD', 'hex')
 assert_scan('scīlicet is superīs labor est, ea cūra quiētōs', 'DDDDD', 'hex')
 assert_scan('sollicitat. neque tē teneō, neque dicta refellō', 'DDDDD', 'hex')
-assert 'tāntae mōlis erat Rōmānam condere gentem' in md and 'scīlicet is superīs labor est, ea cūra quiētōs' in md and 'sollicitat. neque tē teneō, neque dicta refellō' in md
+assert 'tantae mōlis erat Rōmānam condere gentem' in md and 'scīlicet is superīs labor est, ea cūra quiētōs' in md and 'sollicitat. neque tē teneō, neque dicta refellō' in md
 eq('spondees in 1.33 (first five feet)', 'SDSSD'.count('S'), 3)
 eq('dactyls in 4.379', 'DDDDD'.count('D'), 5)
 for s in ('three spondees in the first five feet', 'all dactyls in the first five feet', 'The line scans SDSSD', 'Both lines scan DDDDD'): assert s in md, s

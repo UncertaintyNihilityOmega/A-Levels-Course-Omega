@@ -33,7 +33,7 @@ The pattern of long and short syllables that a line of verse is built on. **Scan
 :::
 
 :::def Foot
-One repeated unit of the pattern. In the lines in this course a foot is one of three things: a **dactyl** (– ˘ ˘, a long syllable then two short ones, like the name "Wednesday"), a **spondee** (– –, two long syllables) or, at the end of a line, a long syllable followed by one that may be either (a spondee or a **trochee**, – ˘).
+One repeated unit of the pattern. In the lines in this course a foot is one of three things: a **dactyl** (– ˘ ˘, a long syllable then two short ones, with the rhythm of the English word "merrily"), a **spondee** (– –, two long syllables) or, at the end of a line, a long syllable followed by one that may be either (a spondee or a **trochee**, – ˘).
 :::
 
 The word **hexameter** means "six measures": a line of six feet. It is the line of Virgil's *Aeneid*, Lucretius, Ovid's *Metamorphoses* and the first line of each of Ovid's and Tibullus's couplets. The **pentameter**, taught below, is the second line of the elegiac couplet. Those two lines are all you need for OCR.
@@ -71,7 +71,7 @@ You cannot hear a vowel from a page, but the endings of nouns and verbs have fix
 | 2nd declension *-ī, -ō, -ōs, -īs, -ōrum* | long | *servī, servō, servōs, servīs, servōrum* |
 | 3rd declension accusative *-em*, ablative *-e*, genitive *-is*, genitive plural *-um* | short | *rēgem, rēge, rēgis, rēgum* |
 | 3rd declension nominative and accusative plural *-ēs*, dative *-ī* | long | *rēgēs, rēgī* |
-| 4th declension *-ūs, -ū* | long | *manūs, manū* |
+| 4th declension *-ūs* (genitive singular, and nominative and accusative plural) and *-ū*; the nominative singular *-us* is short | long | *manūs, manū* |
 | Verbs in the present: *-ō*, and the endings *-ās, -ēs, -īs* (you) and *-āmus, -ēmus, -īmus, -ātis, -ētis, -ītis* (we, you) | long | *amō, amās, monēs, audīs, amāmus* |
 | Verbs: the endings *-t* and *-nt* (he, she, it, they), and the 3rd conjugation *-is, -imus, -itis* | short | *amat, monet, regit*, *amant*, *regis, regimus* |
 | Imperfect *-bat, -bant* of the 1st and 2nd conjugations: the vowel before *b* | long | *amābat, monēbant* |
@@ -83,63 +83,63 @@ You cannot hear a vowel from a page, but the endings of nouns and verbs have fix
 A final *-ō* is long in the verb *amō*, although Ovid and later poets sometimes shorten it in verbs. When a final *-ō* seems to want to be short, the metre will tell you.
 
 :::warn The same letters, a different length
-*puella* and *puellā* look alike without macrons, and the exam gives none. In verse the metre can tell you which you have: Ovid's *caerulea* in *oraque caerulea patrium clamantia nomen* (*Metamorphoses* 8.229) must be the ablative *caeruleā*, because the line will not scan with a short *-a* there, and *aqua* at the start of the next line is its noun. This is the use of metre that you meet again in the chapter on unseen Ovid.
+*puella* and *puellā* look alike without macrons, and the exam gives none. In verse the metre can tell you which you have: Ovid's *caerulea* in *oraque caerulea patrium clamantia nomen* (*Metamorphoses* 8.229) must be the ablative *caeruleā*, because the line will not scan with a short *-a* there, and *aqua* in the next line is its noun. This is the use of metre that you meet again in the chapter on unseen Ovid.
 :::
 
 ## The hexameter
 
 :::html
-<figure class="fig"><svg viewBox="0 0 640 164" role="img" aria-label="The pattern of a hexameter: six boxes, foot 1 to foot 6. Feet 1 to 4 are a long syllable followed by two short ones or by one long one. Foot 5 is nearly always long, short, short. Foot 6 is long and then either. Below the boxes, the line arma virumque cano Troiae qui primus ab oris is cut into syllables: ar ma vi, rum que ca, no Tro, iae qui, pri mus ab, o ris, and marked long short short, long short short, long long, long long, long short short, long either.">
-<rect class="f1 s-acc sw2" x="8" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="56" y="40" text-anchor="middle">foot 1</text>
-<text class="tl" x="56" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="56" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="112" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="160" y="40" text-anchor="middle">foot 2</text>
-<text class="tl" x="160" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="160" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="216" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="264" y="40" text-anchor="middle">foot 3</text>
-<text class="tl" x="264" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="264" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="320" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="368" y="40" text-anchor="middle">foot 4</text>
-<text class="tl" x="368" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="368" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="424" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="472" y="40" text-anchor="middle">foot 5</text>
-<text class="tl" x="472" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="472" y="74" text-anchor="middle">usually</text>
-<rect class="f1 s-acc sw2" x="528" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="576" y="40" text-anchor="middle">foot 6</text>
-<text class="tl" x="576" y="57" text-anchor="middle">– ×</text>
-<text class="tl" x="576" y="74" text-anchor="middle">last two</text>
-<text class="tl" x="56" y="120" text-anchor="middle">ar ma vi</text>
-<path class="ln-m thin dash" d="M56 88 V104"/>
-<text class="tl" x="160" y="120" text-anchor="middle">rum que ca</text>
-<path class="ln-m thin dash" d="M160 88 V104"/>
-<text class="tl" x="264" y="120" text-anchor="middle">nō Trō</text>
-<path class="ln-m thin dash" d="M264 88 V104"/>
-<text class="tl" x="368" y="120" text-anchor="middle">iae quī</text>
-<path class="ln-m thin dash" d="M368 88 V104"/>
-<text class="tl" x="472" y="120" text-anchor="middle">pri mus ab</text>
-<path class="ln-m thin dash" d="M472 88 V104"/>
-<text class="tl" x="576" y="120" text-anchor="middle">ō ris</text>
-<path class="ln-m thin dash" d="M576 88 V104"/>
-<text class="tl" x="56" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="160" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="264" y="146" text-anchor="middle">– –</text>
-<text class="tl" x="368" y="146" text-anchor="middle">– –</text>
-<text class="tl" x="472" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="576" y="146" text-anchor="middle">– ×</text>
-</svg><figcaption>The six feet of a hexameter. The top row is the pattern, the middle row is the first line of the Aeneid cut into syllables, and the bottom row says how each syllable counts.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 284" role="img" aria-label="The pattern of a hexameter: six boxes in two rows, feet 1 to 3 above feet 4 to 6. Feet 1 to 4 are a long syllable followed by two short ones or by one long one. Foot 5 is nearly always long, short, short. Foot 6 is long and then either. Below the boxes, the line arma virumque cano Troiae qui primus ab oris is cut into syllables: ar ma vi, rum que ca, no Tro, iae qui, pri mus ab, o ris, and marked long short short, long short short, long long, long long, long short short, long either.">
+<rect class="f1 s-acc sw2" x="8" y="8" width="102" height="64" rx="6"/>
+<text class="tl" x="59" y="26" text-anchor="middle">foot 1</text>
+<text class="tl" x="59" y="43" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="59" y="60" text-anchor="middle">or – –</text>
+<text class="tl" x="59" y="102" text-anchor="middle">ar ma vi</text>
+<text class="tl" x="59" y="126" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M59 74 V88"/>
+<rect class="f1 s-acc sw2" x="119" y="8" width="102" height="64" rx="6"/>
+<text class="tl" x="170" y="26" text-anchor="middle">foot 2</text>
+<text class="tl" x="170" y="43" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="170" y="60" text-anchor="middle">or – –</text>
+<text class="tl" x="170" y="102" text-anchor="middle">rum que ca</text>
+<text class="tl" x="170" y="126" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M170 74 V88"/>
+<rect class="f1 s-acc sw2" x="230" y="8" width="102" height="64" rx="6"/>
+<text class="tl" x="281" y="26" text-anchor="middle">foot 3</text>
+<text class="tl" x="281" y="43" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="281" y="60" text-anchor="middle">or – –</text>
+<text class="tl" x="281" y="102" text-anchor="middle">nō Trō</text>
+<text class="tl" x="281" y="126" text-anchor="middle">– –</text>
+<path class="ln-m thin dash" d="M281 74 V88"/>
+<rect class="f1 s-acc sw2" x="8" y="154" width="102" height="64" rx="6"/>
+<text class="tl" x="59" y="172" text-anchor="middle">foot 4</text>
+<text class="tl" x="59" y="189" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="59" y="206" text-anchor="middle">or – –</text>
+<text class="tl" x="59" y="248" text-anchor="middle">iae quī</text>
+<text class="tl" x="59" y="272" text-anchor="middle">– –</text>
+<path class="ln-m thin dash" d="M59 220 V234"/>
+<rect class="f1 s-acc sw2" x="119" y="154" width="102" height="64" rx="6"/>
+<text class="tl" x="170" y="172" text-anchor="middle">foot 5</text>
+<text class="tl" x="170" y="189" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="170" y="206" text-anchor="middle">usually</text>
+<text class="tl" x="170" y="248" text-anchor="middle">prī mus ab</text>
+<text class="tl" x="170" y="272" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M170 220 V234"/>
+<rect class="f1 s-acc sw2" x="230" y="154" width="102" height="64" rx="6"/>
+<text class="tl" x="281" y="172" text-anchor="middle">foot 6</text>
+<text class="tl" x="281" y="189" text-anchor="middle">– ×</text>
+<text class="tl" x="281" y="206" text-anchor="middle">last two</text>
+<text class="tl" x="281" y="248" text-anchor="middle">ō ris</text>
+<text class="tl" x="281" y="272" text-anchor="middle">– ×</text>
+<path class="ln-m thin dash" d="M281 220 V234"/>
+</svg><figcaption>The six feet of a hexameter, read along the top row and then the bottom row. Each box is the pattern. Under it is that foot of the first line of the Aeneid, cut into syllables, and how each syllable counts.</figcaption></figure>
 :::
 
 :::key The hexameter
 - Six feet. Feet 1 to 4 are each a **dactyl** (– ˘ ˘) or a **spondee** (– –).
 - Foot 5 is almost always a dactyl.
 - Foot 6 is two syllables: a long one and one that may be either (– ×).
-- So every hexameter **ends – ˘ ˘ – ×**, and the last five syllables of nearly every line are the same shape.
+- So nearly every hexameter **ends – ˘ ˘ – ×**: its last five syllables have the same shape.
 - A line therefore has between 12 syllables (all spondees) and 17 (all dactyls). **Syllables = 17 − the number of spondees in feet 1 to 5.**
 :::
 
@@ -205,7 +205,7 @@ When a syllable is open to doubt, a stop + liquid or a final *-ō*, the counting
 1. **Elide.** *virumque cano*: *-que* before *c-* is not elided. *Troiae qui*: *-ae* before *q-*, a consonant, does not elide. *primus ab*: *-us* ends in *s*. None.
 2. **Cut and count.** ar-ma vi-rum-que ca-nō Trō-iae quī prī-mus ab ō-ris: 15 syllables. 17 − 15 = **2 spondees**.
 3. **Ends.** *ō-ris* is foot 6 (– ×), and *prī-mus ab* is foot 5 (– ˘ ˘): *prī* is long by nature, *mus* is a short vowel before *a* of *ab*, and *ab* is a short vowel before *o* of *oris*.
-4. **Sure syllables.** *ar* is long by position (*rm*). *rum* is long by position (*m* + *q* = *mq*, two consonants). *nō* is long (the ablative of *canō* has a long *ō*). *Trō* is long by nature. *iae* is a diphthong (long). The *i* of *Troiae* is a consonant: *Tro-jae*.
+4. **Sure syllables.** *ar* is long by position (*rm*). *rum* is long by position (*m* + *q* = *mq*, two consonants). *nō* is long (*canō* is 'I sing', and the *-ō* of the first person is long). *Trō* is long by nature. *iae* is a diphthong (long). The *i* of *Troiae* is a consonant: *Tro-jae*.
 5. **Fit.** Working from the left: *ar-ma vi* is a dactyl (– ˘ ˘), *rum-que ca* a dactyl, *nō Trō* a spondee, *iae quī* a spondee, *prī-mus ab* a dactyl. That is two spondees, as counted.
 
 ārmă vĭ|rūmquĕ că|nō Trō|iāe quī | prīmŭs ăb | ōris ×
@@ -225,7 +225,7 @@ When a syllable is open to doubt, a stop + liquid or a final *-ō*, the counting
 | Trō | – | long vowel |
 | iae | – | diphthong |
 | quī | – | long vowel |
-| pri | – | long vowel |
+| prī | – | long vowel |
 | mus | ˘ | short vowel before one consonant |
 | ab | ˘ | short vowel before a vowel |
 | ō | – | long vowel |
@@ -278,51 +278,51 @@ Two lines: a hexameter, then a pentameter. The pair usually holds one complete t
 :::
 
 :::html
-<figure class="fig"><svg viewBox="0 0 584 164" role="img" aria-label="The pattern of a pentameter: six boxes. Feet 1 and 2 are long short short or long long. Foot 3 is one long syllable, and a heavy bar after it marks the word break in the middle of the line. Feet 4 and 5 are always long short short. Foot 6 is the last syllable, marked with a cross. Below the boxes, the line tempora si fuerint nubila solus eris is cut into syllables: tem po ra, si fu e, rint, nu bi la, so lus e, ris.">
-<rect class="f1 s-acc sw2" x="8" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="56" y="40" text-anchor="middle">foot 1</text>
-<text class="tl" x="56" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="56" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="112" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="160" y="40" text-anchor="middle">foot 2</text>
-<text class="tl" x="160" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="160" y="74" text-anchor="middle">or – –</text>
-<rect class="f1 s-acc sw2" x="216" y="22" width="60" height="64" rx="6"/>
-<text class="tl" x="246" y="40" text-anchor="middle">foot 3</text>
-<text class="tl" x="246" y="57" text-anchor="middle">–</text>
-<text class="tl" x="246" y="74" text-anchor="middle">long</text>
-<rect class="f1 s-acc sw2" x="308" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="356" y="40" text-anchor="middle">foot 4</text>
-<text class="tl" x="356" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="356" y="74" text-anchor="middle">always</text>
-<rect class="f1 s-acc sw2" x="412" y="22" width="96" height="64" rx="6"/>
-<text class="tl" x="460" y="40" text-anchor="middle">foot 5</text>
-<text class="tl" x="460" y="57" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="460" y="74" text-anchor="middle">always</text>
-<rect class="f1 s-acc sw2" x="516" y="22" width="60" height="64" rx="6"/>
-<text class="tl" x="546" y="40" text-anchor="middle">foot 6</text>
-<text class="tl" x="546" y="57" text-anchor="middle">×</text>
-<text class="tl" x="546" y="74" text-anchor="middle">last</text>
-<text class="tl" x="56" y="120" text-anchor="middle">tem po ra</text>
-<path class="ln-m thin dash" d="M56 88 V104"/>
-<text class="tl" x="160" y="120" text-anchor="middle">sī fu e</text>
-<path class="ln-m thin dash" d="M160 88 V104"/>
-<text class="tl" x="246" y="120" text-anchor="middle">rint</text>
-<path class="ln-m thin dash" d="M246 88 V104"/>
-<text class="tl" x="356" y="120" text-anchor="middle">nū bi la</text>
-<path class="ln-m thin dash" d="M356 88 V104"/>
-<text class="tl" x="460" y="120" text-anchor="middle">sō lus e</text>
-<path class="ln-m thin dash" d="M460 88 V104"/>
-<text class="tl" x="546" y="120" text-anchor="middle">ris</text>
-<path class="ln-m thin dash" d="M546 88 V104"/>
-<text class="tl" x="56" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="160" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="246" y="146" text-anchor="middle">–</text>
-<text class="tl" x="356" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="460" y="146" text-anchor="middle">– ˘ ˘</text>
-<text class="tl" x="546" y="146" text-anchor="middle">×</text>
-<path class="ln thick" d="M292 14 V94"/>
-</svg><figcaption>The pentameter is two halves: two feet and a long syllable, then a break, then two dactyls and a last syllable. The middle row is a line of Ovid.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 284" role="img" aria-label="The pattern of a pentameter: six boxes in two rows, one row for each half of the line. Feet 1 and 2 are long short short or long long. Foot 3 is one long syllable, and a heavy bar after it marks the word break in the middle of the line. Feet 4 and 5 are always long short short. Foot 6 is the last syllable, marked with a cross. Below the boxes, the line tempora si fuerint nubila solus eris is cut into syllables: tem po ra, si fu e, rint, nu bi la, so lus e, ris.">
+<rect class="f1 s-acc sw2" x="8" y="8" width="102" height="64" rx="6"/>
+<text class="tl" x="59" y="26" text-anchor="middle">foot 1</text>
+<text class="tl" x="59" y="43" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="59" y="60" text-anchor="middle">or – –</text>
+<text class="tl" x="59" y="102" text-anchor="middle">tem po ra</text>
+<text class="tl" x="59" y="126" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M59 74 V88"/>
+<rect class="f1 s-acc sw2" x="119" y="8" width="102" height="64" rx="6"/>
+<text class="tl" x="170" y="26" text-anchor="middle">foot 2</text>
+<text class="tl" x="170" y="43" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="170" y="60" text-anchor="middle">or – –</text>
+<text class="tl" x="170" y="102" text-anchor="middle">sī fu e</text>
+<text class="tl" x="170" y="126" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M170 74 V88"/>
+<rect class="f1 s-acc sw2" x="230" y="8" width="66" height="64" rx="6"/>
+<text class="tl" x="263" y="26" text-anchor="middle">foot 3</text>
+<text class="tl" x="263" y="43" text-anchor="middle">–</text>
+<text class="tl" x="263" y="60" text-anchor="middle">long</text>
+<text class="tl" x="263" y="102" text-anchor="middle">rint</text>
+<text class="tl" x="263" y="126" text-anchor="middle">–</text>
+<path class="ln-m thin dash" d="M263 74 V88"/>
+<rect class="f1 s-acc sw2" x="8" y="154" width="102" height="64" rx="6"/>
+<text class="tl" x="59" y="172" text-anchor="middle">foot 4</text>
+<text class="tl" x="59" y="189" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="59" y="206" text-anchor="middle">always</text>
+<text class="tl" x="59" y="248" text-anchor="middle">nū bi la</text>
+<text class="tl" x="59" y="272" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M59 220 V234"/>
+<rect class="f1 s-acc sw2" x="119" y="154" width="102" height="64" rx="6"/>
+<text class="tl" x="170" y="172" text-anchor="middle">foot 5</text>
+<text class="tl" x="170" y="189" text-anchor="middle">– ˘ ˘</text>
+<text class="tl" x="170" y="206" text-anchor="middle">always</text>
+<text class="tl" x="170" y="248" text-anchor="middle">sō lus e</text>
+<text class="tl" x="170" y="272" text-anchor="middle">– ˘ ˘</text>
+<path class="ln-m thin dash" d="M170 220 V234"/>
+<rect class="f1 s-acc sw2" x="230" y="154" width="66" height="64" rx="6"/>
+<text class="tl" x="263" y="172" text-anchor="middle">foot 6</text>
+<text class="tl" x="263" y="189" text-anchor="middle">×</text>
+<text class="tl" x="263" y="206" text-anchor="middle">last</text>
+<text class="tl" x="263" y="248" text-anchor="middle">ris</text>
+<text class="tl" x="263" y="272" text-anchor="middle">×</text>
+<path class="ln-m thin dash" d="M263 220 V234"/>
+<path class="ln thick" d="M310 2 V132"/>
+</svg><figcaption>The pentameter is two halves, one to a row: two feet and a long syllable, then a break (the heavy bar), then two dactyls and a last syllable. Under the boxes is a line of Ovid.</figcaption></figure>
 :::
 
 :::key The pentameter
@@ -446,7 +446,7 @@ Here are four lines and a careful point about each.
 
 **Crowding.** *litora, multum ille et terris iactatus et alto* (*Aeneid* 1.3, 'to its shores, a man much tossed about on land and on the deep') has two elisions side by side (*multum ille*, *ille et*). A fair point: "The elisions press the words into each other, so the line is tossed about as Aeneas is."
 
-**Where the sense and the line part.** *mens aliud suadet. video meliora proboque, / deteriora sequor* (Ovid, *Metamorphoses* 7.20–21, Medea) has one half of the sentence in the whole of the first line and the other half at the start of the next. *dēteriōra* opens the second line, filling the first foot and most of the second, and the line has 17 syllables, so no spondee. A fair point: "The line-end separates what Medea sees (*video meliora proboque*) from what she does (*deteriora sequor*), and the worse things come first in the next line."
+**Where the sense and the line part.** *mens aliud suadet. video meliora proboque, / deteriora sequor* (Ovid, *Metamorphoses* 7.20–21, Medea) puts the two halves of Medea's confession on either side of a line-end: *video meliora proboque* closes the first line and *deteriora sequor* opens the next. *dēteriōra* opens the second line, filling the first foot and most of the second, and the line has 17 syllables, so no spondee. A fair point: "The line-end separates what Medea sees (*video meliora proboque*) from what she does (*deteriora sequor*), and the worse things come first in the next line."
 
 :::warn Weak and strong
 **Weak:** "The metre is dactylic." (It is always dactylic: you have said nothing.) **Weak:** "Spondees are slow." (It is a rule; which lines, and why here?) **Better:** "The spondees slow the line." **Best:** the five-part point above, with the Latin, a translation, a number and the link to the question.
@@ -526,13 +526,13 @@ A: lītŏră | mūl(tum) īl(le) | ēt tēr|rīs iāc|tātŭs ĕt | ālto ×. 14
 
 :::try Six couplets
 Q: Scan *neu quisquam multo percussum tempora Baccho / excitet, infelix dum requiescit amor* (Tibullus 1.2.3–4). *neu* 'and let not', *quisquam* 'anyone', *percussus* 'struck', *tempora* 'temples', *Bacchus* 'the god of wine, wine', *excitō* 'I wake', *īnfēlix* 'unhappy', *requiēscō* 'I rest', *amor* 'love'.
-A: nēu quīs|quām mūl|tō pēr|cūssūm | tēmpŏră | Bāccho ×, and ēxcĭtĕt | īnfē|līx || dūm rĕquĭ|ēscĭt ă|mor ×. Four spondees in the first line; 13 syllables in each. In the pentameter 14 − 13 = 1 spondee.
+A: nēu quīs|quām mūl|tō pēr|cūssūm | tēmpŏră | Bāccho ×, and ēxcĭtĕt | īnfē|līx || dūm rĕquĭ|ēscĭt ă|mor ×. Four spondees in the first line; 13 syllables in each. In the pentameter 14 − 13 = 1 spondee. 'And let no one wake me when my temples have been struck by much wine, while my unhappy love is resting.'
 
 Q: Scan *sit procul omne nefas; ut ameris, amabilis esto: / quod tibi non facies solave forma dabit* (Ovid, *Ars Amatoria* 2.107–108). *procul* 'far off', *nefās* 'wrong', *amō* 'I love', *amābilis* 'lovable', *estō* 'be!', *faciēs* 'looks', *sōlus* 'alone', *fōrma* 'beauty'.
-A: sīt prŏcŭl | ōmnĕ nĕ|fās ŭt ă|mērĭs ă|mābĭlĭs | ēsto ×, and quōd tĭbĭ | nōn făcĭ|ēs || sōlăvĕ | fōrmă dă|bit ×. The hexameter has 17 syllables and no spondee; the pentameter has 14 and no spondee. *procul* has short vowels.
+A: sīt prŏcŭl | ōmnĕ nĕ|fās ŭt ă|mērĭs ă|mābĭlĭs | ēsto ×, and quōd tĭbĭ | nōn făcĭ|ēs || sōlăvĕ | fōrmă dă|bit ×. The hexameter has 17 syllables and no spondee; the pentameter has 14 and no spondee. *procul* has short vowels. 'Let every wrong be far away; to be loved, be lovable: looks or beauty alone will not give you that.'
 
 Q: Scan *crede mihi, bene qui latuit bene vixit, et intra / fortunam debet quisque manere suam* (Ovid, *Tristia* 3.4.25–26). *crēdō* 'I believe', *latuī* 'I have lived hidden', *vīvō, vīxī* 'I live', *intrā* 'within', *fortūna* 'fortune', *dēbeō* 'I ought', *quisque* 'everyone', *maneō* 'I stay', *suus* 'his own'.
-A: crēdĕ mĭ|hī bĕnĕ | quī lătŭ|īt bĕnĕ | vīxĭt ĕt | īntra ×, and fōrtū|nām dē|bēt || quīsquĕ mă|nērĕ sŭ|am ×. The hexameter has 17 syllables, so *hi* must be long to start foot 2. The pentameter has 12 syllables and two spondees.
+A: crēdĕ mĭ|hī bĕnĕ | quī lătŭ|īt bĕnĕ | vīxĭt ĕt | īntra ×, and fōrtū|nām dē|bēt || quīsquĕ mă|nērĕ sŭ|am ×. The hexameter has 17 syllables, so *hi* must be long to start foot 2. The pentameter has 12 syllables and two spondees. 'Believe me, the man who has lived well hidden has lived well, and everyone ought to stay within his own fortune.'
 
 Q: Scan *quae bello est habilis, Veneri quoque convenit aetas, / turpe senex miles, turpe senilis amor* (Ovid, *Amores* 1.9.3–4). *bellum* 'war', *habilis* 'fit', *Venus, Veneris* 'Venus', *quoque* 'also', *conveniō* 'it suits', *aetās* 'age', *turpis* 'shameful', *senex* 'old man', *mīles* 'soldier', *senīlis* 'of an old man'. 'The age that is fit for war suits Venus too. An old soldier is a disgrace, and an old man's love is a disgrace.'
 A: quāe bēl|lō (e)st hăbĭ|līs Vĕnĕ|rī quŏquĕ | cōnvĕnĭt | āetas ×, and tūrpĕ sĕ|nēx mī|lēs || tūrpĕ sĕ|nīlĭs ă|mor ×. Prodelision: *bello est* is *bellost*.

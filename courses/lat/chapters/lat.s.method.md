@@ -238,9 +238,9 @@ The introduction tells you the story, not the Latin. Never copy a phrase from it
 
 **Glosses.** The words printed under the passage are the ones the examiners think you cannot be expected to know. Use every one: a glossed word that you do not use is a gift thrown away. But glosses are given for the form in the passage. If the gloss is *respergo* 'I sprinkle', you must still decide whether the passage has *respergerent* (3rd plural imperfect subjunctive) or something else.
 
-**Names.** Names of people and places are glossed too, and they are the only words with a capital letter, apart from the start of the passage. They are easy to see and easy to forget. A name has case endings, so it tells you the same things as any noun. In the wolf passage *Larentiae uxori* is dative: a woman called Larentia, and 'to his wife'. In the Horatius passage in the next chapter *Sp. Larcium ac T. Herminium* are two men in the accusative, in apposition with *duos*, which is the object of *tenuit*. When a name is not glossed, it is a name you are expected to know, such as *Romulus*, *Hannibal* or *Tiberis*.
+**Names.** Names of people and places are glossed too, and they are the only words with a capital letter. They are easy to see and easy to forget. A name has case endings, so it tells you the same things as any noun. In the wolf passage *Larentiae uxori* is dative: a woman called Larentia, and 'to his wife'. In the Horatius passage in the next chapter *Spurium Larcium ac Titum Herminium* are two men in the accusative, in apposition with *duos*, which is the object of *tenuit*. When a name is not glossed, it is a name you are expected to know, such as *Romulus*, *Hannibal* or *Tiberis*.
 
-**Praenomina.** The Romans' first names are printed in full, so *Publio Licinio* is two names in the dative. Letters such as *Sp.* and *T.* stand for *Spurius* and *Titus*.
+**Praenomina.** The Romans' first names are printed in full, so *Publio Licinio* is two names in the dative. Other editions shorten them to letters: *Sp.* and *T.* stand for *Spurius* and *Titus*.
 
 ## Three readings before you write
 
@@ -338,7 +338,7 @@ A section is marked on how much of the sense you give, in correct English. The m
 | *rem aperit* (Livy 1.5.6) | 'he opens the thing' | 'he reveals the matter' |
 | *lambentem pueros* | 'licking the boys' | 'found her licking the boys' |
 
-1. **Choose a tense and keep it.** Livy tells past stories in the present tense (*vadit* 'goes') or the past (*vadit* 'went'), and either is right in English. A mixture is a slight error and counts once.
+1. **Choose a tense and keep it.** Livy often tells a past story in the present tense. You may translate such a verb by a present (*vadit* 'goes') or by a past (*vadit* 'went'): either is right. A mixture is a slight error and counts once.
 2. **Turn participles into clauses when the English needs it.** 'Having been struck, he fell' is awkward; 'struck, he fell' or 'he was struck and fell' is better. See [Participles and the ablative absolute](#lat.g.participles).
 3. **Put the verb after the subject.** Latin puts the verb last; English does not. 'The consul the lines of the enemy broke' is Latin order, and it is wrong in English.
 4. **Replace the dull word 'thing'.** *res* means 'thing', but English wants 'matter', 'event', 'affair', 'situation', 'state', 'power', 'fortune', 'property' or 'cause', whichever fits. The same goes for 'make', 'do' and 'get'.
@@ -456,7 +456,7 @@ Q: [5 marks] ★ A dictator urges his horsemen at the Battle of Lake Regillus, w
 H: Find the main verb, then the participle that agrees with the subject, then the ablative absolute.
 A: 'Then the dictator flew to the cavalry, begging them, now that the infantry was tired, to come down from their horses and take up the fight.' **5/5**. *advolat* is a historic present: 'flies' or 'flew'. *obtestans* agrees with *dictator*. *fesso … pedite* is an ablative absolute in the singular for a whole group ('the foot-soldiers'). *ut descendant … capessant* is an indirect command after *obtestans*. Rendering *pedite* as 'the infantry' or 'the foot soldiers' is fine. 'The dictator was tired' for *fesso … pedite* is a major error: the infantry are tired, not the dictator.
 
-Q: [5 marks] ★★ The Romans of Fidenae have been tricked into a chase. Translate: *haerens in tergo Romanus, priusquam fores portarum obicerentur, velut agmine uno inrumpit* (Livy 1.14.11). (*haereō* 'I cling', *tergum* 'back', *fōrēs* 'doors', *porta* 'gate', *obiciō* 'I throw in front, close', *agmen* 'column', *inrumpō* 'I burst in')
+Q: [5 marks] ★★ The men of Fidenae have been tricked into an ambush and are running back to their town with the Romans behind them. Translate: *haerens in tergo Romanus, priusquam fores portarum obicerentur, velut agmine uno inrumpit* (Livy 1.14.11). (*haereō* 'I cling', *tergum* 'back', *fōrēs* 'doors', *porta* 'gate', *obiciō* 'I throw in front, close', *agmen* 'column', *inrumpō* 'I burst in')
 A: 'Clinging to their backs, the Roman burst in, as if in one column, before the doors of the gates could be shut.' **5/5**. Every word is in it: *haerens* with *Romanus*, *priusquam* with the imperfect subjunctive *obicerentur* ('before … could be shut'), *velut* 'as if', *inrumpit* in the historic present. 'Bursts in' and 'burst in' are both right. A student who writes 'the Roman clung to the gates' for *haerens in tergo* has the wrong noun: major, so 4 at most.
 
 Q: [10 marks] ★★ Romulus has invited neighbouring peoples to a festival, planning to seize their young women. Translate: *iam Sabinorum omnis multitudo cum liberis ac coniugibus venit. invitati hospitaliter per domos cum situm moeniaque et frequentem tectis urbem vidissent, mirantur tam brevi rem Romanam crevisse* (Livy 1.9.9). (*Sabīnī* 'the Sabines', *multitūdō* 'crowd', *līberī* 'children', *coniunx* 'wife', *invītō* 'I invite', *hospitāliter* 'as guests', *domus* 'house', *situs* 'site', *moenia* 'walls', *frequēns* 'crowded', *tectum* 'roof, building', *mīror* 'I am amazed', *brevis* 'short', *crēscō, crēscere, crēvī* 'I grow')
@@ -466,8 +466,8 @@ Section 2 (*cum … crevisse*): 'When they had seen the site, the walls and the 
 *venit* may be 'came' or 'comes': it is a perfect or a present, and either is accepted if you keep one tense. *invitati* is a participle with the subject 'they': turning it into a second main verb, as in 'they were welcomed', is allowed. Making *mirantur* into 'they admired the Roman state, which grew' gives a wrong construction: a major error, so 4 at most.
 
 Q: [15 marks] ★★★ The war over the abducted women has reached its climax. Translate: *tum Sabinae mulieres, quarum ex iniuria bellum ortum erat, crinibus passis scissaque veste victo malis muliebri pavore ausae se inter tela volantia inferre, ex transverso impetu facto dirimere infestas acies* (Livy 1.13.1). (*iniūria* 'wrong', *bellum* 'war', *orior, orīrī, ortus sum* 'I arise', *crīnis* 'hair', *pandō, pandere, pandī, passus* 'I spread out, let down', *scindō, scindere, scidī, scissus* 'I tear', *vestis* 'dress', *vincō, vincere, vīcī, victus* 'I conquer', *malum* 'trouble', *muliebris* 'of women', *pavor* 'fear', *audeō, audēre, ausus sum* 'I dare', *tēlum* 'missile', *volō, volāre* 'I fly', *īnferō* 'I carry in', *ex trānsversō* 'from the side', *impetus* 'charge', *dīrimō, dīrimere* 'I break up', *īnfestus* 'hostile', *aciēs* 'battle line')
-H: There are five participles. Which one agrees with *mulieres*, and which four are in ablative absolutes?
-H: *ausae* is a deponent perfect participle: how do you translate it when it governs an infinitive?
+H: There are six participles. Which one agrees with *mulieres*, which one with *tela*, and which four are in ablative absolutes?
+H: *ausae* is the perfect participle of a semi-deponent verb: how do you translate it when it governs an infinitive?
 A: Section 1 (*tum … erat*): 'Then the Sabine women, from whose wrong the war had arisen,' **5**
 Section 2 (*crinibus … inferre*): 'with their hair let down and their clothes torn, their womanly fear overcome by their sufferings, dared to throw themselves between the flying missiles' **5**
 Section 3 (*ex transverso … acies*): 'and, charging in from the side, to break up the hostile lines.' **5**
@@ -532,7 +532,7 @@ A: 'When the two had taken their stand between the lines, with so many people ar
 > It is accusative singular, so it cannot agree with the plural *pueros*. The she-wolf is licking the boys.
 
 ? Which of these is a slight error?
-+ 'He came' for *venit* 'he had come'
++ 'he had come' for *venit* 'he came'
 - 'to the city' for *in urbe*
 - 'the king' for *regis* 'of the king'
 - leaving out *rem Romanam*

@@ -85,6 +85,7 @@ def split_cluster(cons):
     if len(cons) <= 1: return [], cons
     if len(cons) == 2 and cons[0].unit in MUTE and cons[1].unit in 'lr': return [], cons
     if cons[-1].unit in ('x', 'z'): return cons, []
+    if len(cons) > 2 and cons[-1].unit == 'qu': return cons[:-1], cons[-1:]      # post-quam, not pos-tquam
     return cons[:1], cons[1:]
 
 def syllables(wt):

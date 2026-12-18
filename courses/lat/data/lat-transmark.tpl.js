@@ -134,6 +134,8 @@
       b.style.textDecoration = on ? 'underline wavy' : 'none';
       b.style.borderStyle = on ? 'double' : 'solid';
       b.style.borderWidth = on ? '3px' : '1px';
+      b.style.borderColor = on ? 'var(--sc)' : '';
+      b.style.background = on ? 'color-mix(in srgb, var(--sc) 24%, var(--card))' : '';
     }
     function paintMarks() { markBtns.forEach(function (b, k) { b.setAttribute('aria-pressed', mark === [5, 4, 3, 2, 1, 0][k] ? 'true' : 'false'); }); }
     function buildRuns(focusKey, focusKind) {

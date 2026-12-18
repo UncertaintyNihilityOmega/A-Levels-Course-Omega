@@ -39,7 +39,7 @@
     { id: 'tacitus', name: 'Tacitus', set: 'prose', from: 56, to: 120, fAbout: true, tAbout: true, work: 'Annals', w0: 110, w1: 119, wDate: 'the 110s AD',
       bio: 'A senator who was consul in AD 97.',
       about: 'A history of the emperors from AD 14 to 68. Book 14, your set text, tells of Nero, Agrippina, Boudica\'s revolt and the death of Octavia.',
-      setIn: 'Book 14 covers the years AD 59 to 62, which Tacitus writes about about fifty years later.' },
+      setIn: 'Book 14 covers the years AD 59 to 62, which Tacitus writes about some fifty years later.' },
     { id: 'apuleius', name: 'Apuleius', set: 'prose', from: 125, to: null, fAbout: true, work: 'Metamorphoses (The Golden Ass)', w0: 150, w1: 180, wAbout: true, wDate: 'later in the second century AD',
       bio: 'Born about AD 125 at Madauros in north Africa. The chart does not give the year of his death.',
       about: 'A novel in eleven books about a man turned into a donkey. In Book 6 an old woman tells a captive girl the story of Cupid and Psyche.',
@@ -253,7 +253,7 @@
         }
         const lx = it.left ? x1 - 5 : x2 + 5, anchor = it.left ? 'end' : 'start';
         const isSel = selA && it.on && kind !== 'event' ? true : false;
-        g.appendChild(sv('text', { x: lx, y: yy + 9, 'text-anchor': anchor, fill: isSel ? 'var(--ink)' : 'var(--ink-2)', 'font-weight': isSel ? '700' : '400' }, it.label));
+        g.appendChild(sv('text', { x: lx, y: yy + 9, 'text-anchor': anchor, fill: isSel ? 'var(--ink)' : 'var(--ink-2)', 'font-weight': isSel ? '700' : '400', stroke: 'var(--card)', 'stroke-width': '3', 'stroke-linejoin': 'round', 'paint-order': 'stroke' }, it.label));
         svg.appendChild(g);
       }
       lives.forEach(function (it) { bar(it, rows[0], !!it.a.fAbout, !!it.a.tAbout || it.a.to == null, false, 'life'); });
@@ -272,14 +272,14 @@
         rows.push({ y: a.from, kind: 'Life', text: a.name + ': ' + lifeText(a), on: !selA || selA.id === a.id, in: selA ? (a.from <= lifeEnd(selA) && lifeEnd(a) >= selA.from) : false });
         if (a.w0 != null) rows.push({ y: a.w0, kind: 'Work', text: a.work + ' (' + a.name + '): ' + a.wDate, on: !selA || selA.id === a.id, in: selA ? (a.w1 >= selA.from && a.w0 <= lifeEnd(selA)) : false });
       });
-      EVENTS.forEach(function (e) { rows.push({ y: e.a, kind: 'Event', text: (e.a === e.b ? '' : fmtRange(e.a, e.b) + ': ') + e.t, on: true, in: selA ? (e.b >= selA.from && e.a <= lifeEnd(selA)) : false }); });
+      EVENTS.forEach(function (e) { rows.push({ y: e.a, when: fmtRange(e.a, e.b), kind: 'Event', text: e.t, on: true, in: selA ? (e.b >= selA.from && e.a <= lifeEnd(selA)) : false }); });
       rows.sort(function (p, q) { return p.y - q.y; });
       const ol = mk('ol', null, { 'aria-label': 'Dates in order, earliest first' });
       ol.style.cssText = 'list-style:none;margin:8px 0;padding:0;border-left:3px solid var(--rule)';
       rows.forEach(function (r) {
         const li = mk('li');
-        li.style.cssText = 'margin:0;padding:4px 8px;font-size:0.92em;' + (r.in ? 'border-left:4px solid var(--sc);margin-left:-3px;background:var(--card);' : '') + (selA && !r.in && r.kind !== 'Life' ? 'opacity:0.75;' : '');
-        const b = mk('strong', null, null, r.kind + ' · ' + fmtYear(r.y) + (r.in ? ' · overlaps his life' : ''));
+        li.style.cssText = 'margin:0;padding:4px 8px;font-size:0.92em;' + (r.in ? 'border-left:4px solid var(--sc);margin-left:-3px;background:var(--card);' : '') + (selA && !r.in ? 'opacity:0.75;' : '');
+        const b = mk('strong', null, null, r.kind + ' · ' + (r.when || fmtYear(r.y)) + (r.in ? ' · overlaps his life' : ''));
         li.appendChild(b); li.appendChild(mk('span', null, null, ' ' + r.text));
         ol.appendChild(li);
       });
@@ -294,7 +294,7 @@
       }
       const p1 = mk('p'); p1.appendChild(mk('strong', null, null, a.name + ' (' + lifeText(a) + '). ')); p1.appendChild(document.createTextNode(a.bio));
       box.appendChild(p1);
-      box.appendChild(mk('p', null, null, 'Work: ' + a.work + ', written ' + a.wDate + '. ' + a.about));
+      box.appendChild(mk('p', null, null, 'Work: ' + a.work + ', written ' + a.wDate.replace(/^written /, '') + '. ' + a.about));
       box.appendChild(mk('p', null, null, 'When the story is set: ' + a.setIn));
       const ev = eventsDuring(a);
       box.appendChild(mk('p', null, null, ev.length ? 'Events he lived through (' + ev.length + '):' : 'No event on this chart falls in the part of his life that the chart can show.'));
@@ -322,8 +322,9 @@
       const narrow = w > 0 && w < 520;
       const holder = mk('div'); holder.style.cssText = 'margin:8px 0;overflow:hidden';
       if (narrow) holder.appendChild(verticalList()); else holder.appendChild(chart(w > 0 ? w : 600));
-      area.appendChild(holder);
-      area.appendChild(explain(sel ? authorById(sel) : null));
+      const said = explain(sel ? authorById(sel) : null);
+      // on a phone the list is long, so the facts about the chosen author come first
+      if (narrow) { area.appendChild(said); area.appendChild(holder); } else { area.appendChild(holder); area.appendChild(said); }
       area.appendChild(mk('p', 'w-note', null, 'A date marked "about" has a soft edge on the chart: the evidence does not fix the year. Try each author in turn and notice which events he lived through.'));
     }
     // ---------- put in order

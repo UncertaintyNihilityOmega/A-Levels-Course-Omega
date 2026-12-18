@@ -80,7 +80,7 @@ A relative pronoun at the start of a sentence that refers back to what has just 
 
 **9. The third plural in *-ere*.** *amisere* is *amiserunt*, 'they lost'. Livy writes *convenere* (Livy 1.9.7), *necavere* (Livy 1.11.7), *accepere* (Livy 1.60.2), *constitere* (Livy 7.10.9) and *oppressere* (Livy 22.49.12), and so on. They are all perfects. **Do:** whenever a word ends in *-ere* and a plural subject is in the clause, ask whether it is the perfect. In 2025 a candidate who saw *venere* as an infinitive lost marks.
 
-**10. Word order for suspense.** Livy delays the verb. The consul Paullus is spoken to in a speech that begins *L. Aemili … quem unum insontem culpae cladis hodiernae dei respicere debent, cape hunc equum* (Livy 22.49.7), with *inquit* 'he said' left out here: 'Lucius Aemilius, you whom, alone innocent of the guilt of today's disaster, the gods ought to regard, take this horse.' The command *cape* waits behind a clause full of cases. **Do:** read to the end of the sentence first, because the verb in the right place tells you what has been waiting. Then rebuild it.
+**10. Word order for suspense.** Livy delays the verb. The consul Paullus is spoken to in a speech that begins *Luci Aemili … quem unum insontem culpae cladis hodiernae dei respicere debent, cape hunc equum* (Livy 22.49.7), with *inquit* 'he said' left out here: 'Lucius Aemilius, you whom, alone innocent of the guilt of today's disaster, the gods ought to regard, take this horse.' The command *cape* waits behind a clause full of cases. **Do:** read to the end of the sentence first, because the verb in the right place tells you what has been waiting. Then rebuild it.
 
 **11. Abstract nouns where English wants a verb or an adjective.** *defixerat pavor cum admiratione Gallos* (Livy 7.10.12): 'fear with wonder had fixed the Gauls to the spot'. English prefers 'the Gauls were rooted to the spot with fear and amazement'. Likewise *ipso miraculo audaciae obstupefecit hostes* (Livy 2.10.5), 'by the very marvel of his boldness he astonished the enemy'. **Do:** keep the meaning and change the grammar. Make the noun a verb, an adjective or an 'in' phrase. But if the literal version reads naturally, keep it.
 
@@ -112,7 +112,7 @@ A mark scheme gives credit for the sense of every word, and Livy's words belong 
 
 **Places and routes.** *pōns, pontis* (m) bridge · *flūmen, flūminis* (n) river · *mūrus* (m) wall · *porta* (f) gate · *arx, arcis* (f) citadel · *collis, collis* (m) hill · *iter, itineris* (n) road, march · *ager, agrī* (m) field, territory. English: pontoon, flume, mural, port, itinerary, agriculture.
 
-**Signposts of the story.** *dēinde* then · *tandem* at last · *subitō* suddenly · *repente* suddenly · *mox* soon · *forte* by chance · *iam* now, already · *simul* at the same time. English: subito (in music), simultaneous.
+**Signposts of the story.** *deinde* then · *tandem* at last · *subitō* suddenly · *repente* suddenly · *mox* soon · *forte* by chance · *iam* now, already · *simul* at the same time. English: subito (in music), simultaneous.
 
 Ten families of eight is 80 words. They are the words that Livy uses most when he narrates a war, and a passage that contains none of them is rare. Learn a family a day: say the Latin, cover the English, say it back.
 
@@ -130,7 +130,7 @@ Here is the passage in eight sections of 5 marks, with the words you would find 
 > <sup>5</sup> si transitum pontem a tergo reliquissent, iam plus hostium in Palatio Capitolioque quam in Ianiculo fore. …
 > <sup>6</sup> vadit inde in primum aditum pontis, insignisque inter conspecta cedentium pugnae terga
 > <sup>7</sup> obversis comminus ad ineundum proelium armis ipso miraculo audaciae obstupefecit hostes.
-> <sup>8</sup> duos tamen cum eo pudor tenuit, Sp. Larcium ac T. Herminium, ambos claros genere factisque.
+> <sup>8</sup> duos tamen cum eo pudor tenuit, Spurium Larcium ac Titum Herminium, ambos claros genere factisque.
 
 The passage has 103 words, and the sections run from 8 to 17 words. A real paper has about 12 words to a section, but yours will not always.
 
@@ -172,7 +172,9 @@ A bridge, an enemy coming down a hill, panicking Romans, a man who stands in the
 
 ### Section 6
 
-*Verbs:* *vadit* is the main verb, a historic present. *Nouns:* *aditum* is accusative after *in* (motion towards); *insignis* is nominative, with the subject (Horatius); *terga* is the object of the preposition *inter*; *cedentium* is a genitive plural participle, 'of those retreating'; *conspecta* agrees with *terga*. *Links:* *insignis* and *vadit* belong together: 'conspicuous, he goes'. **English:** 'He goes then to the first approach of the bridge and, conspicuous among the backs of those retreating from the fight which could be seen,'
+*Verbs:* *vadit* is the main verb, a historic present. *Nouns:* *aditum* is accusative after *in* (motion towards); *insignis* is nominative, with the subject (Horatius); *terga* is the object of the preposition *inter*; *cedentium* is a genitive plural participle, 'of those retreating'; *conspecta* agrees with *terga*. *Links:* *insignis* and *vadit* belong together: 'conspicuous, he goes'. **English:** 'He goes then to the first approach of the bridge and, conspicuous among the visible backs of the men retreating from the fight,'
+
+*Watch:* *conspecta* ('seen, in full view') goes with *terga*, not with *pugnae*: it is the backs that can be seen.
 
 ### Section 7
 
@@ -180,16 +182,16 @@ A bridge, an enemy coming down a hill, panicking Romans, a man who stands in the
 
 ### Section 8
 
-*Verbs:* *tenuit*, perfect. *Nouns:* *duos* is the object; *Sp. Larcium ac T. Herminium* are in apposition to it, in the accusative; *ambos* agrees with *duos*; *claros* too; *genere factisque* are ablatives of respect, 'in birth and in deeds'; *pudor* is the subject. *Links:* *tamen* contrasts with the army that ran. **English:** 'But two men shame held back with him, Spurius Larcius and Titus Herminius, both distinguished in birth and in deeds.'
+*Verbs:* *tenuit*, perfect. *Nouns:* *duos* is the object; *Spurium Larcium ac Titum Herminium* are in apposition to it, in the accusative; *ambos* agrees with *duos*; *claros* too; *genere factisque* are ablatives of respect, 'in birth and in deeds'; *pudor* is the subject. *Links:* *tamen* contrasts with the army that ran. **English:** 'But two men shame held back with him, Spurius Larcius and Titus Herminius, both distinguished in birth and in deeds.'
 
-**Our translation of the passage** (sections 1–8 run on): 'The wooden bridge almost gave the enemy a way in, if there had not been one man, Horatius Cocles; who, posted by chance on guard at the bridge, when he had seen the Janiculum taken by a sudden attack and the enemy hurrying down from it, and the panic-stricken crowd of his own men abandoning their arms and ranks, catching hold of them one by one, and standing in their way and appealing to the good faith of gods and men, kept declaring that they fled in vain, now that their post was abandoned; that if they left the crossing, the bridge, behind them, there would soon be more of the enemy on the Palatine and the Capitol than on the Janiculum. He goes then to the first approach of the bridge and, conspicuous among the backs of those retreating from the fight which could be seen, with his weapons turned towards them at close quarters, ready for the fight, he astonished the enemy by the very marvel of his boldness. But two men shame held back with him, Spurius Larcius and Titus Herminius, both distinguished in birth and in deeds.'
+**Our translation of the passage** (sections 1–8 run on): 'The wooden bridge almost gave the enemy a way in, if there had not been one man, Horatius Cocles; who, posted by chance on guard at the bridge, when he had seen the Janiculum taken by a sudden attack and the enemy hurrying down from it, and the panic-stricken crowd of his own men abandoning their arms and ranks, catching hold of them one by one, and standing in their way and appealing to the good faith of gods and men, kept declaring that they fled in vain, now that their post was abandoned; that if they left the crossing, the bridge, behind them, there would soon be more of the enemy on the Palatine and the Capitol than on the Janiculum. He goes then to the first approach of the bridge and, conspicuous among the visible backs of the men retreating from the fight, with his weapons turned towards them at close quarters, ready for the fight, he astonished the enemy by the very marvel of his boldness. But two men shame held back with him, Spurius Larcius and Titus Herminius, both distinguished in birth and in deeds.'
 
 :::eg What the mark scheme gives in section 6
 Here is the section with the English, and the marks for three different versions. The section is *vadit inde in primum aditum pontis, insignisque inter conspecta cedentium pugnae terga*.
 
-1. 'He goes then to the first approach to the bridge and, conspicuous among the backs of those retreating from the fight, which could be seen' is accurate: **5/5**.
-2. 'He went then to the entrance of the bridge, and, conspicuous among the backs of the retreating soldiers' leaves out *conspecta* and *pugnae* and uses a past for a present: the past is slight, but the two omissions are words left out. **3/5**, because two words are missing and the tense is a third slip.
-3. 'He goes from there into the first part of the bridge, standing out among the retreating backs, which fight' makes *pugnae* a verb ('which fight'): a wrong construction, major. **4/5**, with the other slips counted as slight.
+1. 'He goes then to the first approach of the bridge and, conspicuous among the visible backs of the men retreating from the fight' is accurate: **5/5**.
+2. 'He went then to the entrance of the bridge, and, conspicuous among the backs of the retreating soldiers' leaves out *conspecta* and *pugnae*. 'Went' for *vadit* is no error, because a historic present may become a past. But two words left out are two major errors: **3/5**.
+3. 'He goes then to the first approach of the bridge, conspicuous among the visible backs of the men retreating, and fights' makes *pugnae* a verb ('and fights'): a wrong construction, so a major error. It is the only one: **4/5**.
 :::
 
 ## Passage 2: Manlius and the Gaul (guided)
@@ -254,23 +256,23 @@ H: *pavor cum admiratione* is habit 11: an abstract noun that wants a verb.
 A: 'Fear and amazement had rooted the Gauls to the spot; the Romans, delighted, went forward from their post to meet their soldier and, congratulating and praising him, led him to the dictator.' **5/5**. *gratulantes laudantesque* (present participles with *Romani*) can be 'with congratulations and praise'. *perducunt* can be 'lead' or 'led'. *defixerat* is a pluperfect and so is best 'had rooted' or 'had left stuck'.
 :::
 
-**Our translation of the passage:** 'When the two had taken their stand between the armies, with so many people around them hanging in hope and fear, the Gaul, like a mass looming from above, with his shield thrust out in his left hand, brought down against the weapons of his advancing enemy an empty slashing stroke of his sword with a huge noise; the Roman, with his sword point raised, when he had struck the lowest part of the Gaul's shield with his own shield and with his whole body had got in close, under the danger of a wound, and slipped in between the Gaul's body and weapons, with one or two thrusts one after another pierced his belly and groin and stretched the enemy out as he fell over a huge space. Then he left the body of the fallen man untouched by any other mistreatment, took only one torque from it, and put it, spattered with blood, round his own neck. Fear and amazement had rooted the Gauls to the spot; the Romans, delighted, went forward from their post to meet their soldier and, congratulating and praising him, led him to the dictator.'
+**Our translation of the passage:** 'When the two had taken their stand between the armies, with so many people around them hanging in hope and fear, the Gaul, like a mass looming from above, with his shield thrust out in his left hand, brought down against the weapons of his advancing enemy an empty slashing stroke of his sword with a huge noise; the Roman, with his sword point raised, when he had struck the lowest part of the Gaul's shield with his own shield and with his whole body had got in close, inside the range of a wound, and slipped in between the Gaul's body and weapons, with one or two thrusts one after another pierced his belly and groin and stretched the enemy out as he fell over a huge space. Then he left the body of the fallen man untouched by any other mistreatment, took only one torque from it, and put it, spattered with blood, round his own neck. Fear and amazement had rooted the Gauls to the spot; the Romans, delighted, went forward from their post to meet their soldier and, congratulating and praising him, led him to the dictator.'
 
-Notice that Livy tells the fight in two long sentences, one for the buildup and one for the kill, and uses a pluperfect subjunctive for each step before the main action. A gap in the Latin does the work of a camera.
+Notice the shape of the fight. The Gaul gets one long, heavy build-up and one useless stroke (*deiecit*). The Roman gets two quick steps, each in the pluperfect subjunctive after one *cum* (*perculisset*, *insinuasset*), and then two main verbs that finish the duel (*hausit*, *porrexit*).
 
 ## Passage 3: Paullus at Cannae (exam length)
 
 Now translate a passage at the length and with the difficulty of a real Section A. The Second Punic War: at Cannae in southern Italy in 216 BC, Hannibal's army has surrounded and destroyed the Roman army. One of the two Roman consuls, Lucius Aemilius Paullus, was wounded by a sling-stone at the start of the battle. He now sits on a rock, covered in blood. A military tribune, Gnaeus Cornelius Lentulus, rides past. The other consul was Gaius Terentius Varro.
 
 > **Livy 22.49.6–11**\
-> <sup>1</sup> Cn. Lentulus tribunus militum cum praetervehens equo sedentem in saxo cruore oppletum consulem vidisset,
-> <sup>2</sup> ‘L. Aemili,’ inquit ‘quem unum insontem culpae cladis hodiernae dei respicere debent,
+> <sup>1</sup> Gnaeus Lentulus tribunus militum cum praetervehens equo sedentem in saxo cruore oppletum consulem vidisset,
+> <sup>2</sup> ‘Luci Aemili,’ inquit ‘quem unum insontem culpae cladis hodiernae dei respicere debent,
 > <sup>3</sup> cape hunc equum, dum et tibi virium aliquid superest et comes ego te tollere possum ac protegere.
 > <sup>4</sup> ne funestam hanc pugnam morte consulis feceris; etiam sine hoc lacrimarum satis luctusque est.’
-> <sup>5</sup> ad ea consul: ‘tu quidem, Cn. Corneli, macte virtute esto;
+> <sup>5</sup> ad ea consul: ‘tu quidem, Gnaee Corneli, macte virtute esto;
 > <sup>6</sup> sed cave frustra miserando exiguum tempus e manibus hostium evadendi absumas.
 > <sup>7</sup> abi, nuntia publice patribus, urbem Romanam muniant ac, priusquam victor hostis advenit, praesidiis firment;
-> <sup>8</sup> privatim Q. Fabio, L. Aemilium praeceptorum eius memorem et vixisse adhuc et mori.
+> <sup>8</sup> privatim Quinto Fabio, Lucium Aemilium praeceptorum eius memorem et vixisse adhuc et mori.
 > <sup>9</sup> me in hac strage militum meorum patere expirare, ne aut reus iterum e consulatu sim
 > <sup>10</sup> aut accusator collegae existam, ut alieno crimine innocentiam meam protegam.’
 
@@ -283,11 +285,11 @@ Take 50 minutes, write on alternate lines, and use the method of the last chapte
 :::try Translate Paullus at Cannae (50 marks)
 Q: [50 marks] ★★★ Translate the passage Livy 22.49.6–11 above into English. It is in ten sections of 5 marks.
 H: Read the introduction, then the whole passage once. This is a speech inside a speech: Lentulus speaks to Paullus, then Paullus answers. Mark where each speech starts.
-H: Verbs first. *cape* and *esto* are imperatives; *muniant* and *firment* are jussive subjunctives after *nuntia*; *vixisse* and *mori* are infinitives of an indirect statement after *nuntia* with *L. Aemilium* as subject.
+H: Verbs first. *cape* and *esto* are imperatives; *muniant* and *firment* are jussive subjunctives after *nuntia*; *vixisse* and *mori* are infinitives of an indirect statement after *nuntia* with *Lucium Aemilium* as subject.
 H: *ne … feceris* is a prohibition (perfect subjunctive).
 H: In section 9 *ne … sim* and in section 10 *ut … protegam* are the two clauses of Paullus's reason. *aut … aut* join *reus* and *accusator*.
-A: Section 1 (*Cn. Lentulus … vidisset*): 'When the military tribune Gnaeus Lentulus, riding past on his horse, saw the consul sitting on a rock, covered with blood,' **5**
-Section 2 (*‘L. Aemili … debent*): 'he said, "Lucius Aemilius, you whom alone, innocent of the guilt of today's disaster, the gods ought to regard with favour,' **5**
+A: Section 1 (*Gnaeus Lentulus … vidisset*): 'When the military tribune Gnaeus Lentulus, riding past on his horse, saw the consul sitting on a rock, covered with blood,' **5**
+Section 2 (*‘Luci Aemili … debent*): 'he said, "Lucius Aemilius, you whom alone, innocent of the guilt of today's disaster, the gods ought to regard with favour,' **5**
 Section 3 (*cape … protegere*): 'take this horse, while you have some strength left and I, as your companion, can lift you up and protect you.' **5**
 Section 4 (*ne … est*): 'Do not make this battle more deadly by the death of a consul: even without this there are tears and grief enough."' **5**
 Section 5 (*ad ea … esto*): 'To this the consul replied: "You indeed, Gnaeus Cornelius, deserve praise for your courage;' **5**
@@ -300,18 +302,18 @@ Section 10 (*aut … protegam*): 'or become the accuser of my colleague, so as t
 
 ### The mark scheme in detail
 
-Here are the slight and major errors for each section. The marks are our estimates with OCR's grid: a section with one slight error is still a 5, and a major error keeps it at 4 or below.
+Here are the slight and major errors for each section, and where it helps the versions that are right ("accept"). The marks are our estimates with OCR's grid: a section with one slight error is still a 5, and a major error keeps it at 4 or below.
 
-- *Section 1.* Slight: 'tribune' for 'military tribune'; *vidisset* as 'saw' or 'had seen'; 'bloodstained' for *cruore oppletum*. Major: *sedentem* given to Lentulus (it is the consul who sits); *praetervehens* as 'carried past' (passive) or 'carrying'; *cum* as 'with'; *saxo* as another noun; *oppletum* ignored.
-- *Section 2.* Slight: 'alone' for *unum* may be 'only'; 'of this day' for *hodiernae*. Major: *quem* made the subject ('who'); *insontem* as 'guilty'; *respicere debent* as 'must look back at' with the gods as the object (they are the subject).
-- *Section 3.* Slight: *dum* as 'while' or 'as long as'. Major: *cape* as a statement ('he takes'); *comes* as an adjective; *tollere* as 'to carry off' without any 'lift'; leaving out *ac protegere*.
+- *Section 1.* Accept: 'saw' or 'had seen' for *vidisset*. Slight: 'bloodstained' for *cruore oppletum*. Major: *militum* left out ('a tribune'); *sedentem* given to Lentulus (it is the consul who sits); *praetervehens* as 'carried past' (passive) or 'carrying'; *cum* as 'with'; *saxo* as another noun; *oppletum* ignored.
+- *Section 2.* Accept: 'alone' or 'only' for *unum*. Slight: 'recent' for *hodiernae*; 'look back at' for *respicere*. Major: *quem* made the subject ('who'); *insontem* as 'guilty'; the gods made the object of *respicere debent* (they are the subject).
+- *Section 3.* Accept: 'while' or 'as long as' for *dum*. Slight: 'friend' for *comes*. Major: *cape* as a statement ('he takes'); *comes* as an adjective; *tollere* as 'to carry off' without any 'lift'; leaving out *ac protegere*.
 - *Section 4.* Slight: 'sad' for *funestam*. Major: *ne … feceris* as a purpose ('so that you do not make'); a statement ('you do not'); *sine hoc* as 'without him' (it is 'without this', the consul's death).
-- *Section 5.* Slight: 'well done' or 'good for you' for *macte … esto*, which is a formula of praise. Major: *ad ea consul* made into 'the consul added to this' with the consul as the person spoken to; *esto* ('be') made a statement ('he is'); *quidem* is a small word, but if *tu* is left out too the section is damaged.
-- *Section 6.* Slight: 'wasting' for *absumas* is close enough. Major: *miserando* taken as an adjective with *tempus* ('the pitiable time') instead of 'by pitying'; *frustra* left out; *evadendi* made a participle with *manibus*; *cave* made a statement.
+- *Section 5.* Accept: 'well done for your courage' for *macte virtute esto*, which is a formula of praise. Slight: 'strength' for *virtute*. Major: *ad ea consul* made into 'the consul added to this' with the consul as the person spoken to; *esto* ('be') made a statement ('he is'); *quidem* is a small word, but if *tu* is left out too the section is damaged.
+- *Section 6.* Accept: 'waste' or 'use up' for *absumas*. Slight: 'moment' for *tempus*. Major: *miserando* taken as an adjective with *tempus* ('the pitiable time') instead of 'by pitying'; *frustra* left out; *evadendi* made a participle with *manibus*; *cave* made a statement.
 - *Section 7.* Slight: *publice* as 'in public' or 'on behalf of the state'. Major: *muniant* and *firment* as indicatives ('they fortify'); *urbem Romanam* as the subject of *muniant*; *priusquam … advenit* as 'after'; *nuntia* as a noun.
 - *Section 8.* Slight: 'teachings' for *praeceptorum*. Major: *vixisse* as 'to live' (it is perfect); *mori* as 'to have died' (it is present: he is dying); *Fabio* as the subject; *memorem* with the wrong noun.
-- *Section 9.* Slight: 'allow me' for *patere*. Major: *patere* made a statement ('he allows'); *expirare* as 'to breathe in'; *ne … sim* as a statement ('that I am not'); *iterum* left out.
-- *Section 10.* Slight: 'become' for *existam*. Major: *alieno crimine* as 'in a foreign crime'; *ut … protegam* as a result ('so that I defend'); *accusator* as 'accused'.
+- *Section 9.* Accept: 'allow me to' or 'let me' for *patere*. Slight: 'killing' for *strage*. Major: *patere* made a statement ('he allows'); *expirare* as 'to breathe in'; *ne … sim* as a statement ('that I am not'); *iterum* left out.
+- *Section 10.* Accept: 'become' or 'stand out as' for *existam*. Slight: 'partner' for *collegae*. Major: *alieno crimine* as 'in a foreign crime'; *ut … protegam* as a result ('so that I defend'); *accusator* as 'accused'.
 
 **Total: 50.** One slight error in a section costs nothing. One major error costs one mark (a 4). Two in a short section are likely to limit it to 3, as the 2025 reports say.
 
@@ -319,12 +321,12 @@ Here are the slight and major errors for each section. The marks are our estimat
 
 ## Two student translations of one section
 
-The best way to learn the scale is to mark real attempts. Here are two students' versions of section 8: *privatim Q. Fabio, L. Aemilium praeceptorum eius memorem et vixisse adhuc et mori.*
+The best way to learn the scale is to mark real attempts. Here are two students' versions of section 8: *privatim Quinto Fabio, Lucium Aemilium praeceptorum eius memorem et vixisse adhuc et mori.*
 
 :::eg Student A: 5/5
 'and privately (tell) Quintus Fabius that Lucius Aemilius, mindful of his teachings, has lived until now and is dying.'
 
-**Marking (an estimate with OCR's grid):** **5/5**. The construction is right: an indirect statement after *nuntia* in the previous section, with *L. Aemilium* the subject, *vixisse* as 'has lived' (perfect) and *mori* as 'is dying' (present). *eius* is 'his': it belongs with *praeceptorum*, and *memorem* is 'mindful'. The only fault is 'teachings' for *praeceptorum*: the word is close to 'instructions', so it is a **slight** error, and one slight error is allowed.
+**Marking (an estimate with OCR's grid):** **5/5**. The construction is right: an indirect statement after *nuntia* in the previous section, with *Lucium Aemilium* the subject, *vixisse* as 'has lived' (perfect) and *mori* as 'is dying' (present). *eius* is 'his': it belongs with *praeceptorum*, and *memorem* is 'mindful'. The only fault is 'teachings' for *praeceptorum*: the word is close to 'instructions', so it is a **slight** error, and one slight error is allowed.
 :::
 
 :::eg Student B: 2/5
@@ -332,8 +334,8 @@ The best way to learn the scale is to mark real attempts. Here are two students'
 
 **Marking (an estimate with OCR's grid):** **2/5**. Four things are wrong, and all four are major.
 
-- *Q. Fabio* is dative, 'to Quintus Fabius', and the student has made it a plain name with a comma, so the statement has lost the person it is told to. **Major.**
-- *L. Aemilium … vixisse … mori* is an accusative and infinitive, 'that Lucius Aemilius has lived and is dying'. The student has made *Aemilium* a plain name and *vixisse* and *mori* finite verbs, so the construction is wrong. **Major.**
+- *Quinto Fabio* is dative, 'to Quintus Fabius', and the student has made it a plain name with a comma, so the statement has lost the person it is told to. **Major.**
+- *Lucium Aemilium … vixisse … mori* is an accusative and infinitive, 'that Lucius Aemilius has lived and is dying'. The student has made *Aemilium* a plain name and *vixisse* and *mori* finite verbs, so the construction is wrong. **Major.**
 - *praeceptorum eius* 'of his instructions' has become 'them', with nothing for 'them' to refer to. A change of sense and a word lost. **Major.**
 - *adhuc* 'up to now' is left out, and *vixisse* ('has lived') is given as a present, 'lives'. A wrong tense and a word left out. **Major.**
 
@@ -409,10 +411,10 @@ Section 4 (*simul … sustinuit*): 'at the same moment a shout from the Romans, 
 :::
 
 :::try Stretch for A*
-Q: [10 marks] ★★★ Horatius speaks to the fleeing Romans, and his speech is told in Livy's reported speech. Translate and say what the infinitives are doing: *itaque monere, praedicere, ut pontem ferro, igni, quacumque vi possint, interrumpant; se impetum hostium, quantum corpore uno posset obsisti, excepturum* (Livy 2.10.4). (*moneō* 'I warn', *praedīcō, praedīcere* 'I tell in advance', *ferrum* 'iron', *ignis* 'fire', *quācumque* 'by whatever', *interrumpō, interrumpere* 'I break down', *impetus* 'attack', *quantum* 'as far as', *obsistō, obsistere* 'I resist', *excipiō, excipere, excēpī* 'I take (a blow)')
+Q: [10 marks] ★★★ Horatius speaks to the fleeing Romans, and his speech is told in Livy's reported speech. Translate and say what the infinitives are doing: *itaque monere, praedicere, ut pontem ferro, igni, quacumque vi possint, interrumpant; se impetum hostium, quantum corpore uno posset obsisti, excepturum* (Livy 2.10.4). (*moneō* 'I warn', *praedīcō, praedīcere* 'I give notice, I instruct', *ferrum* 'iron', *ignis* 'fire', *quācumque* 'by whatever', *interrumpō, interrumpere* 'I break down', *impetus* 'attack', *quantum* 'as far as', *obsistō, obsistere* 'I resist', *excipiō, excipere, excēpī* 'I take (a blow)')
 H: *monere, praedicere* are historic infinitives (habit 2). Who is the subject?
 H: *se … excepturum* is an indirect statement with *esse* left out: the future infinitive. *se* is Horatius.
-A: Section 1 (*itaque … interrumpant*): 'And so he warned them and told them in advance to break down the bridge with iron, with fire, by whatever force they could;' **5**
+A: Section 1 (*itaque … interrumpant*): 'And so he warned them and instructed them to break down the bridge with iron, with fire, by whatever force they could;' **5**
 Section 2 (*se … excepturum*): 'he himself would take the enemy's attack, as far as it could be withstood by one body.' **5**
 *monere* and *praedicere* are the main verbs of the sentence, with Horatius as the subject understood. The two infinitives make a single burst of orders: Livy uses the historic infinitive for hurry. The second sentence is indirect speech, put in the future infinitive *excepturum (esse)*, and *quantum … posset obsisti* is an impersonal passive: 'as far as resistance could be made'. Putting *monere* as 'to warn' without a past tense is a major error.
 

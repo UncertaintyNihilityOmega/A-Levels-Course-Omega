@@ -408,7 +408,7 @@
    {
     "id": "h6",
     "ref": "Livy 2.10.6, section 8 of the Horatius passage",
-    "la": "duos tamen cum eo pudor tenuit, Sp. Larcium ac T. Herminium, ambos claros genere factisque.",
+    "la": "duos tamen cum eo pudor tenuit, Spurium Larcium ac Titum Herminium, ambos claros genere factisque.",
     "words": "pudor shame · teneō, tenuī I hold · ambō both · clārus distinguished · genus birth · factum deed",
     "tokens": [
      "Two",
@@ -558,7 +558,7 @@
    {
     "id": "c2",
     "ref": "Livy 22.49.7, section 2 of the Cannae passage",
-    "la": "‘L. Aemili,’ inquit ‘quem unum insontem culpae cladis hodiernae dei respicere debent,",
+    "la": "‘Luci Aemili,’ inquit ‘quem unum insontem culpae cladis hodiernae dei respicere debent,",
     "words": "inquit he said · īnsōns innocent · culpa guilt · clādēs disaster · hodiernus of today · respiciō I look on (with favour) · dēbeō I ought",
     "tokens": [
      "'Lucius",
@@ -813,7 +813,7 @@
    {
     "id": "c5",
     "ref": "Livy 22.49.10, section 8 of the Cannae passage",
-    "la": "privatim Q. Fabio, L. Aemilium praeceptorum eius memorem et vixisse adhuc et mori.",
+    "la": "privatim Quinto Fabio, Lucium Aemilium praeceptorum eius memorem et vixisse adhuc et mori.",
     "words": "prīvātim privately · praeceptum instruction · memor mindful (+ genitive) · vīvō, vīxī I live · adhūc up to now",
     "tokens": [
      "and",
@@ -864,7 +864,7 @@
        2,
        4
       ],
-      "why": "*Q. Fabio* is dative. Correct."
+      "why": "*Quinto Fabio* is dative. Correct."
      },
      {
       "span": [

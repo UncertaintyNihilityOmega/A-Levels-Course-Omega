@@ -47,8 +47,8 @@ n = quotes(md, 'livy', 'roscius', 'nepos-hannibal', 'annals', 'met', 'ars', 'sen
     'ego, qui litteras Graecas numquam didicissem, tamen carmen Homeri legere conabar', 'erat pons quem hostes delere conabantur.', 'quae cum audivisset, consul duces arcessivit.', 'legatos misit qui pacem peterent.',
     'dux milites in vicum misit ut eum incenderent. sunt qui dicant milites vicum incendisse. incolae arma non habebant et fugerunt.',
     'dux milites in vicum misit qui eum incenderent. sunt qui dicant eum a militibus incensum esse. incolae, qui arma non haberent, fugerunt.', 'incolae, qui arma non haberent', 'qui arma non habebant',
-    'puella cui librum dedit.', 'legatos misit qui peterent', 'ut qui timidus esset', 'nemo est qui non rideat', 'legatos misit ut ne bellum gererent', 'rex quos in urbe invenit interfecit.',
-    'nemo erat qui regem defenderet.', 'quo cognito dux castra movit.', 'exploratores praemisit qui viam monstrarent.', 'dux, qui hostes numquam viderat, tamen fortiter pugnabat.', 'virum misit qui reginae nuntiaret',
+    'puella cui librum dedit.', 'legatos misit qui peterent', 'ut qui timidus esset', 'nemo est qui non rideat', 'rex quos in urbe invenit interfecit.',
+    'nemo erat qui regem defenderet.', 'quo cognito dux castra movit.', 'exploratores praemisit qui viam monstrarent.', 'dux, qui hostes numquam viderat, tamen fortiter pugnabat.', 'virum misit qui reginae nuntiaret', 'milites misit ne hostes pontem caperent',
     'sunt qui credant eum ibi fuisse.', 'mulier quam amavit abiit.'])
 assert n >= 40, n
 print(f'ok: {n} Roman phrases checked, {wordcount(md)} words in the file')

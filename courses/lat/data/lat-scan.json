@@ -5217,14 +5217,14 @@
    "metre": "hex",
    "syl": [
     {
-     "t": "pos",
+     "t": "post",
      "w": "L",
      "why": "long by position: the vowel is followed by two consonants (s + t + qu)",
      "foot": 0,
      "kind": "pos"
     },
     {
-     "t": "tquam",
+     "t": "quam",
      "w": "L",
      "why": "long by position: the vowel is followed by two consonants (m + p + r)",
      "foot": 0,

@@ -141,7 +141,7 @@ An ABBA order: two pairs repeated in reverse, like a cross (Greek *chi*). It bal
 
 **Translation.** *videō* 'I see', *meliōra* 'the better things', *probō* 'I approve', *dēteriōra* 'the worse things', *sequor* 'I follow'. 'I see the better and approve it, I follow the worse.'
 
-**What it does.** The order is verb, object | object, verb: *video meliora* then *deteriora sequor*. The verbs are at the two outside places and the objects meet in the middle at the break between the lines, where *meliora* and *deteriora* face each other. The crossed shape makes the contrast between the better and the worse the centre of the sentence. The words cannot be pushed together without losing the meaning.
+**What it does.** The order is verb, object | object, verb: *video meliora* then *deteriora sequor*. The verbs *video* and *sequor* are at the two outside places, and the objects *meliora* and *deteriora* face each other across the break between the lines, with only *proboque* between them. The crossed shape makes the contrast between the better and the worse the centre of the sentence.
 
 **Weak.** "This is a chiasmus."
 
@@ -150,7 +150,7 @@ An ABBA order: two pairs repeated in reverse, like a cross (Greek *chi*). It bal
 
 A second chiasmus: Lucretius 1.18, *frondiferasque domos avium camposque virentes* ('the leafy homes of birds and the green fields'), is adjective-noun, noun-adjective. Here it only makes the picture neat and rich, because nothing is in conflict. That is a fair point to make: the same device does different work in different places.
 
-**The golden line.** Latin poets of the Augustan age enjoyed a special pattern in the hexameter: two adjectives, a verb, then two nouns, with each adjective belonging to the noun in the same position (A B verb A B). It is called a *golden line*. A made-up sentence with that shape is *pulchra magnam videt puella villam* ('the beautiful girl sees the great house': *pulchra* goes with *puella*, *magnam* goes with *villam*). It is a pattern that shows off skill. When you see one in a real poem, do not say only "golden line": say what the pattern frames. The verb in the middle holds the whole picture together, as if the scene were laid out for you.
+**The golden line.** Latin poets of the Augustan age enjoyed a special pattern in the hexameter: two adjectives, a verb, then two nouns, with each adjective belonging to the noun in the same position (A B verb A B). It is called a *golden line*. Virgil uses one when Dido rides out to the hunt in all her splendour: *aurea purpuream subnectit fibula vestem* (Aeneid 4.139, 'a golden brooch fastens her purple dress'; *aureus* 'golden', *purpureus* 'purple', *subnectō* 'I fasten', *fībula* 'brooch', *vestis* 'dress'). *aurea* goes with *fibula*, and *purpuream* goes with *vestem*. It is a pattern that shows off skill. When you see one, do not say only "golden line": say what the pattern frames. Here the two rich colours come first, gold and purple, before we know what they belong to, and the verb *subnectit* ('fastens') sits in the middle and holds the line together as the brooch holds the dress.
 
 :::warn Order is not always a device
 Latin word order is free, but it is not random. Normal prose keeps the verb last and the subject first. Say "unusual" only when the order differs from that: a verb at the start, an adjective far from its noun, a word moved to the front for emphasis. Check with the English too: if you could translate it in the same order and it would sound normal, there is nothing to say.
@@ -237,7 +237,7 @@ A **simile** compares two things with a word like "as" or "like" (Latin *qualis*
 
 **Translation.** *tristis* 'sad, bitter', *dō* 'I give', *teneō* 'I hold', *catēna* 'chain', *numquam* 'never', *miser* 'wretched', *vinclum* 'bond', *remittō* 'I loosen', *Amor* 'Love'. 'But a bitter slavery is given to me, and I am held in chains, and Love never loosens the bonds for the wretched man.'
 
-**What it does.** Love is not like a slave-owner, it is one: *servitium* ('slavery'), *catenis* ('chains'), *vincla* ('bonds') and *miseri* ('the wretched one') all belong to the same picture, and *Amor* is the master with the key. It is a **sustained metaphor**. The image runs through the lines, so every word colours the next. Roman love elegy often says that the lover is a slave of the girl, so Tibullus is also being conventional, and the strong comment can say so.
+**What it does.** Love is not like a slave-owner, it is one: *servitium* ('slavery'), *catenis* ('chains'), *vincla* ('bonds') and *misero* ('for the wretched man') all belong to the same picture, and *Amor* is the master with the key. It is a **sustained metaphor**. The image runs through the lines, so every word colours the next. Roman love elegy often says that the lover is a slave of the girl, so Tibullus is also being conventional, and the strong comment can say so.
 
 **Weak.** "Tibullus uses a metaphor of slavery."
 
@@ -252,7 +252,7 @@ A **simile** compares two things with a word like "as" or "like" (Latin *qualis*
 
 **Hyperbole.** Exaggeration. Dido, when Aeneas will not stay, cries that he is not the child of a goddess: *sed duris genuit te cautibus horrens Caucasus, Hyrcanaeque admorunt ubera tigres* (4.366–367), 'but bristling Caucasus bore you on hard cliffs, and Hyrcanian tigers offered you their teats'. She does not believe it, but it is how she feels: he is made of stone and has the milk of wild beasts. Hyperbole is a way for a speaker in pain to say that what the other does is beyond human.
 
-**Litotes.** Saying a thing by denying its opposite, usually to understate. Cicero ends the long list of losses in Rosc. 30 with *qui libere dicat, qui cum fide defendat, id quod in hac causa satis est non deest profecto* ('what is enough in this case is certainly not lacking'). *non deest* is 'is not lacking', that is, 'is here'. The understatement does the opposite of boasting: it lets the young advocate say he is there without saying he is brave.
+**Litotes.** Saying a thing by denying its opposite, usually to understate. Cicero ends the long list of losses in Rosc. 30 with *qui libere dicat, qui cum fide defendat, id quod in hac causa satis est non deest profecto* ('someone to speak freely, someone to defend him loyally, which is enough in this case, is certainly not lacking'). *non deest* is 'is not lacking', that is, 'is here'. The understatement does the opposite of boasting: it lets the young advocate say he is there without saying he is brave.
 
 ## 6. Voice: how the speaker talks to us
 
@@ -321,7 +321,7 @@ A long sentence whose meaning is held back until the end, built from clauses and
 The metre is a pattern of long and short syllables, and a poet's choices within it can matter. The dactyl (long, short, short) is quick and light. The spondee (long, long) is slow and heavy. Do not say that a metre is "fast" or "slow" unless the Latin gives you a reason.
 
 > **Aeneid 1.33**\
-> tāntae mōlis erat Rōmānam condere gentem
+> tantae mōlis erat Rōmānam condere gentem
 
 The line scans SDSSD (spondee, dactyl, spondee, spondee, dactyl) with a final spondee, three spondees in the first five feet. 'Such a burden it was to found the Roman people.' The three spondees slow the line, as the labour that it names was slow. This is a good comment because the sense of the line is "so great a burden".
 

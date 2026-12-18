@@ -3,7 +3,7 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 W, DY = 340, 20
 # (depth, tag, text, gap before the line)
-L = [(0, 'main clause', 'Numitor', 0), (1, '', 'inter primum tumultum', 0), (1, 'stmt', 'hostis invasisse urbem', 0), (1, 'part', 'atque adortos regiam dictitans,', 0),
+L = [(0, 'main clause', 'Numitor', 0), (1, '', 'inter primum tumultum', 0), (1, 'stmt', 'hostes invasisse urbem', 0), (1, 'part', 'atque adortos regiam dictitans,', 0),
      (2, 'cum', 'cum pubem Albanam in arcem', 0), (2, '', 'praesidio armisque', 0), (2, '', 'obtinendam avocasset,', 0),
      (1, 'post', 'postquam iuvenes perpetrata caede', 10), (1, '', 'pergere ad se gratulantes vidit,', 0), (1, 'abl', 'extemplo advocato concilio', 10),
      (1, 'obj1', 'scelera in se fratris,', 10), (1, 'obj2', 'originem nepotum,', 0), (2, 'how', 'ut geniti, ut educati,', 0), (2, '', 'ut cogniti essent,', 0),
