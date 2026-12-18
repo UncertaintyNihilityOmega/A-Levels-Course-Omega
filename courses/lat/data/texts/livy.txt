@@ -61,6 +61,7 @@
 1.60.2	liberatorem urbis laeta castra accepere, exactique inde liberi regis. duo patrem secuti sunt, qui exulatum Caere in Etruscos ierunt. Sextus Tarquinius Gabios tamquam in suum regnum profectus ab ultoribus veterum simultatium, quas sibi ipse caedibus rapinisque conciverat, est interfectus. Lucius Tarquinius Superbus regnavit annos quinque
 1.60.3	et viginti. regnatum Romae ab condita urbe ad liberatam annos ducentos quadraginta quattuor.
 2.4.7	consules ad deprehendendos legatos coniuratosque profecti domo sine tumultu rem omnem oppressere; litterarum in primis habita cura, ne interciderent. proditoribus extemplo in vincla coniectis de legatis paululum addubitatum est, et quamquam visi sunt commisisse, ut hostium loco essent, ius tamen gentium valuit.
+2.10.1	cum hostes adessent, pro se quisque in urbem ex agris demigrant, urbem ipsam saepiunt praesidiis. alia muris, alia Tiberi obiecto videbantur tuta;
 2.10.2	pons sublicius iter paene hostibus dedit, ni unus vir fuisset, Horatius Cocles; id munimentum illo die fortuna urbis Romanae habuit.
 2.10.3	qui positus forte in statione pontis, cum captum repentino impetu Ianiculum atque inde citatos decurrere hostes vidisset trepidamque turbam suorum arma ordinesque relinquere, reprehensans singulos,
 2.10.4	obsistens obtestansque deum et hominum fidem testabatur nequiquam deserto praesidio eos fugere; si transitum pontem a tergo reliquissent, iam plus hostium in Palatio Capitolioque quam in Ianiculo fore. itaque monere, praedicere, ut pontem ferro, igni, quacumque vi possint, interrumpant; se impetum hostium, quantum corpore uno posset obsisti, excepturum.
@@ -71,6 +72,34 @@
 2.10.9	cunctati aliquamdiu sunt, dum alius alium, ut proelium incipiant, circumspectant. pudor deinde commovit aciem, et clamore sublato undique in unum hostem tela coniciunt.
 2.10.10	quae cum in obiecto cuncta scuto haesissent, neque ille minus obstinatus ingenti pontem obtineret gradu, iam impetu conabantur detrudere virum, cum simul fragor rupti pontis, simul clamor Romanorum alacritate perfecti operis sublatus, pavore subito impetum sustinuit.
 2.10.11	tum Cocles ‘Tiberine pater’ inquit, ‘te sancte precor, haec arma et hunc militem propitio flumine accipias.’ ita sicut erat armatus in Tiberim desiluit multisque superincidentibus telis incolumis ad suos tranavit rem ausus plus famae habituram ad posteros quam fidei. grata erga tantam virtutem civitas fuit:
+2.10.12	statua in comitio posita; agri quantum uno die circumaravit datum. privata quoque inter publicos honores studia eminebant;
+2.10.13	nam in magna inopia pro domesticis copiis unusquisque aliquid fraudans se ipse victu suo contulit.
+2.11.1	Porsinna primo conatu repulsus consiliis ab oppugnanda urbe ad obsidendam versis,
+2.11.2	praesidio in Ianiculo locato ipse in plano ripisque Tiberis castra posuit navibus undique accitis et ad custodiam, ne quid Romam frumenti subvehi sineret, et ut praedatum milites trans flumen per occasiones aliis atque aliis locis traiceret;
+2.11.3	brevique adeo infestum omnem Romanum agrum reddidit, ut non cetera solum ex agris sed pecus quoque omne in urbem compelleretur, neque quisquam extra portas propellere auderet.
+2.11.4	hoc tantum licentiae Etruscis non metu magis quam consilio concessum. namque Valerius consul, intentus in occasionem multos simul et effusos inproviso adoriundi, in parvis rebus neglegens ultor gravem se ad maiora vindicem servabat.
+2.11.5	itaque ut eliceret praedatores, edicit suis, postero die frequentes porta Esquilina, quae aversissima ab hoste erat, expellerent pecus, scituros id hostes ratus, quod in obsidione et fame servitia infida transfugerent.
+2.11.6	et sciere perfugae indicio, multoque plures, ut in spem universae praedae, flumen traiciunt.
+2.11.7	P. Valerius inde T. Herminium cum modicis copiis ad secundum lapidem Gabina via occultum considere iubet, Sp. Larcium cum expedita iuventute ad portam Collinam stare, donec hostis praetereat, inde se obicere, ne sit ad flumen reditus.
+2.11.8	consulum alter T. Lucretius porta Naevia cum aliquot manipulis militum egressus, ipse Valerius Caelio monte cohortes delectas educit.
+2.11.9	hique primi apparuere hosti; Herminius ubi tumultum sensit, consurgit ex insidiis versisque in Lucretium Etruscis terga caedit; dextra laevaque, hinc a porta Collina, illinc ab Naevia, redditus clamor:
+2.11.10	ita caesi in medio praedatores neque ad pugnam viribus pares et ad fugam saeptis omnibus viis. finisque ille tam effuse vagandi Etruscis fuit.
+2.12.1	obsidio erat nihilo minus et frumenti cum summa caritate inopia,) sedendoque expugnaturum se urbem spem Porsinna habebat,
+2.12.2	cum C. Mucius, adulescens nobilis, cui indignum videbatur populum Romanum servientem, cum sub regibus esset, nullo bello nec ab hostibus ullis obsessum esse, liberum eundem populum ab iisdem Etruscis obsideri,
+2.12.3	quorum saepe exercitus fuderit -; itaque magno audacique aliquo facinore eam indignitatem vindicandam ratus primo sua sponte penetrare in hostium castra constituit;
+2.12.4	dein metuens, ne, si consulum iniussu et ignaris omnibus iret, forte deprehensus a custodibus Romanis retraheretur ut transfuga, fortuna tum urbis crimen adfirmante, senatum adit.
+2.12.5	‘transire Tiberim’ inquit, ‘patres, et intrare, si possim, castra hostium volo, non praedo nec populationum in vicem ultor: maius, si di iuvant, in animo est facinus.’ adprobant patres. abdito intra vestem ferro proficiscitur.
+2.12.6	ubi eo venit, in confertissima turba prope regium tribunal constitit.
+2.12.7	ibi cum stipendium militibus forte daretur, et scriba cum rege sedens pari fere ornatu multa ageret eumque milites vulgo adirent: timens sciscitari, uter Porsinna esset, ne ignorando regem semet ipse aperiret, quis esset, quo temere traxit fortuna facinus, scribam pro rege obtruncat.
+2.12.8	vadentem inde, qua per trepidam turbam cruento mucrone sibi ipse fecerat viam, cum concursu ad clamorem facto conprehensum regii satellites retraxissent, ante tribunal regis destitutus, tum quoque inter tantas fortunae minas metuendus magis quam metuens ‘Romanus sum’ inquit ‘civis;
+2.12.9	C. Mucium vocant. hostis hostem occidere volui, nec ad mortem minus animi est, quam fuit ad caedem:
+2.12.10	et facere et pati fortia Romanum est. nec unus in te ego hos animos gessi; longus post me ordo est idem petentium decus. proinde in hoc discrimen, si iuvat, accingere, ut in singulas horas capite dimices tuo, ferrum hostemque in vestibulo habeas regiae.
+2.12.11	hoc tibi iuventus Romana indicimus bellum. nullam aciem, nullum proelium timueris; uni tibi et cum singulis res erit.’
+2.12.12	cum rex simul ira infensus periculoque conterritus circumdari ignes minitabundus iuberet,
+2.12.13	nisi expromeret propere, quas insidiarum sibi minas per ambages iaceret, ‘en tibi’ inquit, ‘ut sentias, quam vile corpus sit iis, qui magnam gloriam vident,’ dextramque accenso ad sacrificium foculo inicit. quam cum velut alienato ab sensu torreret animo, prope attonitus miraculo rex cum ab sede sua prosiluisset amoverique ab altaribus iuvenem iussisset,
+2.12.14	‘tu vero abi’ inquit, ‘in te magis quam in me hostilia ausus. iuberem macte virtute esse, si pro mea patria ista virtus staret; nunc iure belli liberum te intactum inviolatumque hinc dimitto.’
+2.12.15	tunc Mucius quasi remunerans meritum ‘quando quidem’ inquit ‘est apud te virtuti honos, ut beneficio tuleris a me, quod minis nequisti: trecenti coniuravimus principes iuventutis Romanae, ut in te hac via grassaremur.
+2.12.16	mea prima sors fuit; ceteri, ut cuiusque exciderit primi, quoad te opportunum fortuna dederit, suo quisque tempore aderunt.’
 2.13.1	Mucium dimissum, cui postea Scaevolae a clade dextrae manus cognomen inditum, legati a Porsinna Romam secuti sunt;
 2.13.2	adeo moverat eum et primi periculi casus, a quo nihil se praeter errorem insidiatoris texisset, et subeunda dimicatio totiens, quot coniurati superessent, ut pacis condiciones ultro ferret Romanis.
 2.13.3	iactatum in condicionibus nequiquam de Tarquiniis in regnum restituendis, magis quia id negare ipse nequiverat Tarquiniis, quam quod negatum iri sibi ab Romanis ignoraret.

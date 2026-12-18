@@ -441,6 +441,30 @@
 8.233	‘Icare’ dicebat: pennas adspexit in undis
 8.234	devovitque suas artes corpusque sepulcro
 8.235	condidit, et tellus a nomine dicta sepulti.
+8.236	hunc miseri tumulo ponentem corpora nati
+8.237	garrula limoso prospexit ab elice perdix
+8.238	et plausit pennis testataque gaudia cantu est:
+8.239	unica tunc volucris nec visa prioribus annis,
+8.240	factaque nuper avis, longum tibi, Daedale, crimen.
+8.241	namque huic tradiderat, fatorum ignara, docendam
+8.242	progeniem germana suam, natalibus actis
+8.243	bis puerum senis, animi ad praecepta capacis.
+8.244	ille etiam medio spinas in pisce notatas
+8.245	traxit in exemplum ferroque incidit acuto
+8.246	perpetuos dentes et serrae repperit usum.
+8.247	primus et ex uno duo ferrea bracchia nodo
+8.248	vinxit, ut aequali spatio distantibus illis
+8.249	altera pars staret, pars altera duceret orbem.
+8.250	Daedalus invidit sacraque ex arce Minervae
+8.251	praecipitem misit, lapsum mentitus. at illum
+8.252	quae favet ingeniis excepit Pallas avemque
+8.253	reddidit et medio velavit in aere pennis.
+8.254	sed vigor ingenii quondam velocis in alas
+8.255	inque pedes abiit: nomen quod et ante remansit.
+8.256	non tamen haec alte volucris sua corpora tollit,
+8.257	nec facit in ramis altoque cacumine nidos:
+8.258	propter humum volitat ponitque in saepibus ova
+8.259	antiquique memor metuit sublimia casus.
 8.282	misit aprum, quanto maiores herbida tauros
 8.501	o utinam primis arsisses ignibus infans,
 8.502	idque ego passa forem! vixisti munere nostro:

@@ -3,12 +3,16 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P13 written (35 of 78 chapters, 13 of 30
-  packages), P1 to P11 and P13 reviewed, REVIEW.md has no open items. Being written (run of Dec 18, 11:17 UTC): P14.
-  Next: WRITE P15, P16, then REVIEW P12, P14, P15, P16.
-  For that review (P12): the composition marks are the Writer's estimates (FACTS has no OCR grid for composition);
-  `lat.s.composition2` is short (5,550 words: judge its depth); the rest is at the end of `packages/P12.md`. Still to
-  confirm in `lat.l.rome`: numbers of senators, quaestors and praetors, minimum ages for praetor and consul.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P14 written (37 of 78 chapters, 14 of 30
+  packages), P1 to P11 and P13 reviewed, REVIEW.md has no open items. Waiting for the reset at 15:40 UTC Dec 18
+  (5-hour window 95%, weekly 72%). Next: WRITE P15, P16, then REVIEW P12, P14, P15, P16.
+  For that review:
+  - P12: the composition marks are the Writer's estimates (FACTS has no OCR grid for composition);
+    `lat.s.composition2` is short (5,550 words: judge its depth); the rest is at the end of `packages/P12.md`;
+  - P14: the Level 1 and 2 descriptors are our own reading (not in FACTS); `lat-point` not yet seen in dark; Livy
+    2.11–2.12 in `data/texts/livy.txt` was fetched with scanning errors (one fixed, 2.12.15 *honos*): compare the
+    lines the chapters use with another edition;
+  - `lat.l.rome`: confirm the numbers of senators, quaestors and praetors, and the minimum ages for praetor and consul.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"

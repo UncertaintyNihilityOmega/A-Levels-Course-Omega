@@ -29,7 +29,23 @@
 1.619	‘atque equidem Teucrum memini Sidona venire’
 2.1	conticuere omnes, intentique ora tenebant.
 2.2	inde toro pater Aeneas sic orsus ab alto:
+2.40	primus ibi ante omnes, magna comitante caterva,
+2.41	Laocoon ardens summa decurrit ab arce,
+2.42	et procul: ‘o miseri, quae tanta insania, cives?
+2.43	creditis avectos hostes? aut ulla putatis
+2.44	dona carere dolis Danaum? sic notus Ulixes?
+2.45	aut hoc inclusi ligno occultantur Achivi,
+2.46	aut haec in nostros fabricata est machina muros
+2.47	inspectura domos venturaque desuper urbi,
+2.48	aut aliquis latet error; equo ne credite, Teucri.
 2.49	‘quicquid id est, timeo Danaos et dona ferentes.’
+2.50	sic fatus, validis ingentem viribus hastam
+2.51	in latus inque feri curvam compagibus alvum
+2.52	contorsit: stetit illa tremens, uteroque recusso
+2.53	insonuere cavae gemitumque dedere cavernae.
+2.54	et, si fata deum, si mens non laeva fuisset,
+2.55	impulerat ferro Argolicas foedare latebras,
+2.56	Troiaque, nunc stares, Priamique arx alta, maneres.
 2.110	‘fecissentque utinam! saepe illos aspera ponti’
 2.158	‘fas odisse viros, atque omnia ferre sub auras,’
 2.353	‘incensae; moriamur et in media arma ruamus.’
