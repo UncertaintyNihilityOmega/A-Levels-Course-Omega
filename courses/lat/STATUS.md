@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-18 · WRITE P13 · lat.l.rome (7,920 words), lat.l.style (9,874 words); widget lat-timeline (chart + phone list + Put in order, 3 rounds); notes at end of packages/P13.md: dates beyond FACTS 8 to confirm, golden-line example is ours, Livy has no work marker
+Last: 2026-12-18 · WRITE P12 · lat.s.comprehension (7560 words; Caesar 5.44.1-6 worked; Pliny 6.20.5-10 as a 50-mark paper; one SVG), lat.s.composition (7771 words; 12 constructions, 60 sentences with answers), lat.s.composition2 (5550 words; five style moves, Mucius draft to final, Cloelia 149 words with model and two marked scripts); no widget; all checks ok and phone ok. Reviewer: see Writer's notes in packages/P12.md (consuleremus label, Cloelia oratio obliqua Latin, Pliny mark points).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,7 +16,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: written 2026-12-18
 - P10: written 2026-12-18
 - P11: written 2026-12-18
-- P12: writing 2026-12-18
+- P12: written 2026-12-18
 - P13: written 2026-12-18
 - P14: open
 - P15: open

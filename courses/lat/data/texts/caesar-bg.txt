@@ -23,6 +23,19 @@
 5.6.3	id factum ex suis hospitibus Caesar cognoverat. ille omnibus primo precibus petere contendit ut in Gallia relinqueretur, partim quod insuetus navigandi mare timeret, partim quod religionibus impediri sese diceret.
 5.22.5	interdicit atque imperat Cassivellauno, ne Mandubracio neu Trinobantibus noceat.
 5.31.1	consurgitur ex consilio; comprehendunt utrumque et orant, ne sua dissensione et pertinacia rem in summum periculum deducant:
+5.44.1	erant in ea legione fortissimi viri, centuriones, qui primis ordinibus appropinquarent, Titus Pullo et Lucius Vorenus.
+5.44.2	hi perpetuas inter se controversias habebant, quinam anteferretur, omnibusque annis de locis summis simultatibus contendebant.
+5.44.3	ex his Pullo, cum acerrime ad munitiones pugnaretur, "quid dubitas," inquit, "Vorene? aut quem locum tuae probandae virtutis exspectas?
+5.44.4	hic dies de nostris controversiis iudicabit." haec cum dixisset, procedit extra munitiones quaque pars hostium confertissima est visa irrumpit.
+5.44.5	ne Vorenus quidem tum sese vallo continet, sed omnium veritus existimationem subsequitur.
+5.44.6	mediocri spatio relicto Pullo pilum in hostes immittit atque unum ex multitudine procurrentem traicit; quo percusso et exanimato hunc scutis protegunt, in hostem tela universi coniciunt neque dant regrediendi facultatem.
+5.44.7	transfigitur scutum Pulloni et verutum in balteo defigitur.
+5.44.8	avertit hic casus vaginam et gladium educere conanti dextram moratur manum, impeditumque hostes circumsistunt.
+5.44.9	succurrit inimicus illi Vorenus et laboranti subvenit.
+5.44.10	ad hunc se confestim a Pullone omnis multitudo convertit:
+5.44.11	illum veruto arbitrantur occisum. gladio comminus rem gerit Vorenus atque uno interfecto reliquos paulum propellit;
 5.44.12	dum cupidius instat, in locum deiectus inferiorem concidit. huic rursus circumvento fert subsidium Pullo,
+5.44.13	atque ambo incolumes compluribus interfectis summa cum laude sese intra munitiones recipiunt.
+5.44.14	sic fortuna in contentione et certamine utrumque versavit, ut alter alteri inimicus auxilio salutique esset, neque diiudicari posset, uter utri virtute anteferendus videretur.
 6.4.1	cognito eius adventu Acco, qui princeps eius consili fuerat, iubet in oppida multitudinem convenire. conantibus, priusquam id effici posset, adesse Romanos nuntiatur.
 8.50.1	ipse hibernis peractis contra consuetudinem in Italiam quam maximis itineribus est profectus, ut municipia et colonias appellaret, quibus M. antoni quaestoris sui, commendaverat sacerdoti petitionem.
