@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-18 · WRITE P11 · lat.s.scansion 8609 words and lat.s.unseenverse 10704 words, both check ok and phone ok; widget lat-scan (hex1/hex2/pent/met, 30 items, 40 lines, probed clean, logic and DOM tests); all scanned lines computed by data/lat_scan_lib.py and verified against data/texts; reviewer: see P11 Writer's notes (vowel lengths forced by the metre, 80 words, slight/major lists, Fasti 2.91 vocans corrected to vocalis in data/texts)
+Last: 2026-12-18 · WRITE P13 · lat.l.rome (7,920 words), lat.l.style (9,874 words); widget lat-timeline (chart + phone list + Put in order, 3 rounds); notes at end of packages/P13.md: dates beyond FACTS 8 to confirm, golden-line example is ours, Livy has no work marker
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,8 +16,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: written 2026-12-18
 - P10: written 2026-12-18
 - P11: written 2026-12-18
-- P12: open
-- P13: open
+- P12: writing 2026-12-18
+- P13: written 2026-12-18
 - P14: open
 - P15: open
 - P16: open

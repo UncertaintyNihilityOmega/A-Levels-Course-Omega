@@ -18,7 +18,7 @@
 2.1.205	fas prohibet Latio quemquam de sanguine natum
 2.1.206	Caesaribus salvis barbara vincla pati.
 2.1.207	perdiderint cum me duo crimina, carmen et error,
-2.1.208	alterius facti culpa silenda milli'.
+2.1.208	alterius facti culpa silenda mihi.
 3.4.21	quid fuit, ut tutas agitaret Daedalus alas,
 3.4.22	Icarus inmensas nomine signet aquas?
 3.4.23	nempe quod hic alte, demissius ille volabat;
