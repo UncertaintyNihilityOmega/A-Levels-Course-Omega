@@ -1,8 +1,11 @@
 # Virgil, Aeneid, ed. J. B. Greenough (Boston, 1881)
 1.1	arma virumque cano, Troiae qui primus ab oris
+1.2	Italiam, fato profugus, Laviniaque venit
+1.3	litora, multum ille et terris iactatus et alto
 1.12	urbs antiqua fuit, Tyrii tenuere coloni,
 1.13	Karthago, Italiam contra Tiberinaque longe
 1.23	id metuens, veterisque memor Saturnia belli,
+1.33	tantae molis erat Romanam condere gentem!
 1.34	vix e conspectu Siculae telluris in altum
 1.35	vela dabant laeti, et spumas salis aere ruebant,
 1.55	illi indignantes magno cum murmure montis
@@ -24,6 +27,8 @@
 1.576	adforet Aeneas! equidem per litora certos’
 1.589	os umerosque deo similis; namque ipsa decoram
 1.619	‘atque equidem Teucrum memini Sidona venire’
+2.1	conticuere omnes, intentique ora tenebant.
+2.2	inde toro pater Aeneas sic orsus ab alto:
 2.49	‘quicquid id est, timeo Danaos et dona ferentes.’
 2.110	‘fecissentque utinam! saepe illos aspera ponti’
 2.158	‘fas odisse viros, atque omnia ferre sub auras,’

@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-18 · FIX · lat.g.conditionals: lat-clause got a si branch (root option, moods-and-tenses question, five leaves) and set si (10 sentences: 6 Roman, 4 ours; 50 in all); built, logic and DOM tests, probe clean; widget inserted after the key box; P7 notes and check updated
+Last: 2026-12-18 · WRITE P11 · lat.s.scansion 8609 words and lat.s.unseenverse 10704 words, both check ok and phone ok; widget lat-scan (hex1/hex2/pent/met, 30 items, 40 lines, probed clean, logic and DOM tests); all scanned lines computed by data/lat_scan_lib.py and verified against data/texts; reviewer: see P11 Writer's notes (vowel lengths forced by the metre, 80 words, slight/major lists, Fasti 2.91 vocans corrected to vocalis in data/texts)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -15,7 +15,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P8: reviewed 2026-12-18
 - P9: written 2026-12-18
 - P10: written 2026-12-18
-- P11: writing 2026-12-18
+- P11: written 2026-12-18
 - P12: open
 - P13: open
 - P14: open

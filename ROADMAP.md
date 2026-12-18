@@ -4,9 +4,12 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P10 written (28 of 78 chapters, 10 of 30
-  packages), P1 to P8 reviewed. Running (run of Dec 18, from 04:40 UTC, preview server on 5115): FIX of the one
-  open item (`lat-clause` *si* branch in `lat.g.conditionals`) + WRITE P11.
-  Next: WRITE P12, then REVIEW P9, P10, P11, P12.
+  packages; P11 too: 30 chapters, 11 packages), P1 to P8 reviewed, REVIEW.md has no open items.
+  Next: WRITE P12, then REVIEW P9, P10, P11, P12. Waiting for the reset at 09:30 UTC Dec 18 (5-hour window 100%,
+  weekly 59%).
+  Also for that review (P11): macrons the metre forces (*dōnec*, *videō* Met 7.20, *mihī* Tr 3.4.25, *Arīona*,
+  *āmissās*, *ālās* Met 8.201); Fasti 2.91 changed *vocans* → *vocalis*; principal parts of the 80 words typed from
+  memory; the Amores 1.9.10 translation; `lat-scan` not yet seen in dark.
   For that review: P10 changed source text in `data/texts/livy.txt` (*hostis* → *hostes* in 2.10.5, *priuatim*,
   a repaired 22.49.11; check against the edition: *-īs* accusative plurals are Livy's own spelling); *scelus* /
   *foedus* in 1.9.13 and *advenit* / *adveniat* in 22.49.10; the Cannae slight/major marks are estimates; the pressed

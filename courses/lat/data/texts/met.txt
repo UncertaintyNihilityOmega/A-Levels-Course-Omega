@@ -47,6 +47,14 @@
 2.89	nate, cave, dum resque sinit, tua corrige vota.
 2.177	quamvis tardus eras et te tua plaustra tenebant.
 2.183	iam cognosse genus piget et valuisse rogando,
+2.275	sustulit oppressos collo tenus arida vultus
+2.276	opposuitque manum fronti magnoque tremore
+2.277	omnia concutiens paulum subsedit et infra
+2.278	quam solet esse fuit, siccaque ita voce locuta est:
+2.279	‘si placet hoc, meruique, quid o tua fulmina cessant,
+2.280	summe deum? liceat periturae viribus ignis
+2.281	igne perire tuo clademque auctore levare.
+2.282	vix equidem fauces haec ipsa in verba resolvo’
 2.444	et timuit primo, ne Iuppiter esset in illa.
 2.446	sensit abesse dolos numerumque accessit ad harum.
 2.447	heu quam difficile est crimen non prodere vultu!
@@ -73,6 +81,15 @@
 3.348	fatidicus vates ‘si se non noverit’ inquit.
 3.421	et dignos Baccho, dignos et Apolline crines
 3.431	atque oculos idem, qui decipit, incitat error.
+3.452	hic totiens ad me resupino nititur ore.
+3.453	posse putes tangi: minimum est, quod amantibus obstat.
+3.454	quisquis es, huc exi! quid me, puer unice, fallis,
+3.455	quove petitus abis? certe nec forma nec aetas
+3.456	est mea quam fugias, et amarunt me quoque nymphae.
+3.457	spem mihi nescio quam vultu promittis amico,
+3.458	cumque ego porrexi tibi bracchia, porrigis ultro:
+3.459	cum risi, adrides; lacrimas quoque saepe notavi
+3.460	me lacrimante tuas, nutu quoque signa remittis,
 3.463	iste ego sum: sensi, nec me mea fallit imago.
 3.464	uror amore mei, flammas moveoque feroque.
 3.465	quid faciam? roger, anne rogem? quid deinde rogabo?
@@ -120,6 +137,16 @@
 5.666	supplicium meruisse parum est maledictaque culpae
 6.24	quod tamen ipsa negat, tantaque offensa magistra
 6.25	‘certet’ ait ‘mecum: nihil est, quod victa recusem.’
+6.331	‘non hac, o iuvenis, montanum numen in ara est:
+6.332	illa suam vocat hanc, cui quondam regia coniunx
+6.333	orbem interdixit, quam vix erratica Delos
+6.334	orantem accepit, tum cum levis insula nabat.
+6.335	illic incumbens cum Palladis arbore palmae
+6.336	edidit invita geminos Latona noverca.
+6.337	hinc quoque Iunonem fugisse puerpera fertur
+6.338	inque suo portasse sinu, duo numina, natos.
+6.339	iamque Chimaeriferae, cum sol gravis ureret arva,
+6.340	finibus in Lyciae longo dea fessa labore
 6.700	hac ope debueram thalamos petiisse, socerque
 6.701	non orandus erat, vi sed faciendus Erechtheus.’
 7.1	iamque fretum Minyae Pagasaea puppe secabant,
@@ -361,6 +388,26 @@
 8.44	‘laeter,’ ait ‘doleamne geri lacrimabile bellum,
 8.45	in dubio est. doleo, quod Minos hostis amanti est:
 8.46	sed nisi bella forent, numquam mihi cognitus esset.
+8.183	Daedalus interea Creten longumque perosus
+8.184	exsilium tactusque loci natalis amore
+8.185	clausus erat pelago. ‘terras licet’ inquit ‘et undas
+8.186	obstruat: at caelum certe patet; ibimus illac.
+8.187	omnia possideat, non possidet aera Minos.’
+8.188	dixit et ignotas animum dimittit in artes
+8.189	naturamque novat. nam ponit in ordine pennas,
+8.190	a minima coeptas, longam breviore sequenti,
+8.191	ut clivo crevisse putes. sic rustica quondam
+8.192	fistula disparibus paulatim surgit avenis.
+8.193	tum lino medias et ceris adligat imas,
+8.194	atque ita compositas parvo curvamine flectit,
+8.195	ut veras imitetur aves. puer Icarus una
+8.196	stabat et, ignarus sua se tractare pericla,
+8.197	ore renidenti modo, quas vaga moverat aura,
+8.198	captabat plumas, flavam modo pollice ceram
+8.199	mollibat lusuque suo mirabile patris
+8.200	impediebat opus. postquam manus ultima coepto
+8.201	imposita est, geminas opifex libravit in alas
+8.202	ipse suum corpus motaque pependit in aura.
 8.203	instruit et natum ‘medio’ que ‘ut limite curras,
 8.204	Icare,’ ait ‘moneo, ne, si demissior ibis,
 8.205	unda gravet pennas, si celsior, ignis adurat.
@@ -369,6 +416,15 @@
 8.208	me duce carpe viam.’ pariter praecepta volandi
 8.209	tradit et ignotas umeris accommodat alas.
 8.210	inter opus monitusque genae maduere seniles,
+8.211	et patriae tremuere manus. dedit oscula nato
+8.212	non iterum repetenda suo, pennisque levatus
+8.213	ante volat comitique timet, velut ales, ab alto
+8.214	quae teneram prolem produxit in aera nido,
+8.215	hortaturque sequi damnosasque erudit artes
+8.216	et movet ipse suas et nati respicit alas.
+8.217	hos aliquis tremula dum captat harundine pisces,
+8.218	aut pastor baculo stivave innixus arator
+8.219	vidit et obstipuit, quique aethera carpere possent
 8.220	credidit esse deos. et iam Iunonia laeva
 8.221	parte Samos (fuerant Delosque Parosque relictae),
 8.222	dextra Lebinthos erat fecundaque melle Calymne,

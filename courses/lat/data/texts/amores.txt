@@ -7,4 +7,46 @@
 1.9.2	Attice, crede mihi, militat omnis amans.
 1.9.3	quae bello est habilis, Veneri quoque convenit aetas.
 1.9.4	turpe senex miles, turpe senilis amor.
+1.9.5	quos petiere duces animos in milite forti,
+1.9.6	hos petit in socio bella puella viro.
+1.9.7	pervigilant ambo; terra requiescit uterque -
+1.9.8	ille fores dominae servat, at ille ducis.
+1.9.9	militis officium longa est via; mitte puellam,
+1.9.10	strenuus exempto fine sequetur amans.
+1.9.11	ibit in adversos montes duplicataque nimbo
+1.9.12	flumina, congestas exteret ille nives,
+1.9.13	nec freta pressurus tumidos causabitur Euros
+1.9.14	aptaque verrendis sidera quaeret aquis.
+1.9.15	quis nisi vel miles vel amans et frigora noctis
+1.9.16	et denso mixtas perferet imbre nives?
+1.9.17	mittitur infestos alter speculator in hostes;
+1.9.18	in rivale oculos alter, ut hoste, tenet.
+1.9.19	ille graves urbes, hic durae limen amicae
+1.9.20	obsidet; hic portas frangit, at ille fores.
+1.9.21	saepe soporatos invadere profuit hostes
+1.9.22	caedere et armata vulgus inerme manu.
+1.9.23	sic fera Threicii ceciderunt agmina Rhesi,
+1.9.24	et dominum capti deseruistis equi.
+1.9.25	nempe maritorum somnis utuntur amantes,
+1.9.26	et sua sopitis hostibus arma movent.
+1.9.27	custodum transire manus vigilumque catervas
+1.9.28	militis et miseri semper amantis opus.
+1.9.29	Mars dubius nec certa Venus; victique resurgunt,
+1.9.30	quosque neges umquam posse iacere, cadunt.
+1.9.31	ergo desidiam quicumque vocabat amorem,
+1.9.32	desinat. ingenii est experientis amor.
+1.9.33	ardet in abducta Briseide magnus Achilles -
+1.9.34	dum licet, Argeas frangite, Troes, opes!
+1.9.35	Hector ab Andromaches conplexibus ibat ad arma,
+1.9.36	et, galeam capiti quae daret, uxor erat.
+1.9.37	summa ducum, Atrides, visa Priameide fertur
+1.9.38	maenadis effusis obstipuisse comis.
+1.9.39	Mars quoque deprensus fabrilia vincula sensit;
+1.9.40	notior in caelo fabula nulla fuit.
+1.9.41	ipse ego segnis eram discinctaque in otia natus;
+1.9.42	mollierant animos lectus et umbra meos.
+1.9.43	inpulit ignavum formosae cura puellae
+1.9.44	iussit et in castris aera merere suis.
+1.9.45	inde vides agilem nocturnaque bella gerentem.
+1.9.46	qui nolet fieri desidiosus, amet!
 1.15.14	quamvis ingenio non valet, arte valet.

@@ -3,5 +3,29 @@
 1.3.50	ultima sed iussae nox erat illa fugae.
 1.3.61	denique ‘quid propero? Scythia est, quo mittimur,’ inquam,
 1.5.51	pars etiam quaedam mecum moriatur oportet,
+1.9.1	detur inoffenso vitae tibi tangere metam,
+1.9.2	qui legis hoc nobis non inimicus opus.
+1.9.3	atque utinam pro te possent mea vota valere,
+1.9.4	quae pro me duros non tetigere deos!
+1.9.5	donec eris sospes, multos numerabis amicos:
+1.9.6	tempora si fuerint nubila, solus eris.
+1.9.7	aspicis, ut veniant ad candida tecta columbae,
+1.9.8	accipiat nullas sordida turris aves.
+1.9.9	horrea formicae tendunt ad inania numquam:
+1.9.10	nullus ad amissas ibit amicus opes.
 1.11.39	iactor in indomito brumali luce profundo
 2.1.137	quippe relegatus, non exul, dicor in illo,
+2.1.205	fas prohibet Latio quemquam de sanguine natum
+2.1.206	Caesaribus salvis barbara vincla pati.
+2.1.207	perdiderint cum me duo crimina, carmen et error,
+2.1.208	alterius facti culpa silenda milli'.
+3.4.21	quid fuit, ut tutas agitaret Daedalus alas,
+3.4.22	Icarus inmensas nomine signet aquas?
+3.4.23	nempe quod hic alte, demissius ille volabat;
+3.4.24	nam pennas ambo non habuere suas.
+3.4.25	crede mihi, bene qui latuit bene vixit, et intra
+3.4.26	fortunam debet quisque manere suam.
+3.4.27	non foret Eumedes orbus, si filius eius
+3.4.28	stultus Achilleos non adamasset equos;
+3.4.29	nec natum in flamma vidisset, in arbore natas,
+3.4.30	cepisset genitor si Phaëthonta Merops.
