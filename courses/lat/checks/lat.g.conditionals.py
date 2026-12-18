@@ -75,3 +75,17 @@ assert n >= 40, n
 assert wordcount(md) > 5500, wordcount(md)
 has(md, 'tam … quam', 'tantus … quantus', 'ut … sic')
 print(f'ok: {n} Roman phrases checked, {wordcount(md)} words in the file')
+
+# the lat-clause widget set "si": the forms in our four sentences by rule, and the set's size (the chapter embeds data-set="si" once)
+import json
+W = json.loads((ROOT / 'data' / 'lat-clause.json').read_text(encoding='utf-8'))
+assert len(W['sets']['si']) == 10 and md.count('data-w="lat-clause" data-set="si"') == 1
+mitt = verb(3, 'relinquō', 'relinquere', 'relīqu', 'relict'); dico = verb(3, 'dīcō', 'dicere', 'dīx', 'dict'); cred = verb(3, 'crēdō', 'crēdere', 'crēdid', 'crēdit')
+adsum_plup = S['splup'][2].replace('fuisset', 'adfuisset'); serv = verb(1, 'servō', 'servāre', 'servāv', 'servāt')
+tene = verb(2, 'teneō', 'tenēre', 'tenu', 'tent')
+ours = {'s7': f"si nuntius {strip(venio['futp','ind','act'][2])}, consul urbem {strip(mitt['fut','ind','act'][2])}.",
+        's8': f"si quis hoc {strip(dico['pres','subj','act'][2])}, ei non {strip(cred['pres','subj','act'][0])}.",
+        's9': f"nisi consul {strip(adsum_plup)}, milites urbem non {strip(serv['plup','subj','act'][5])}.",
+        's10': f"si dux nobiscum mansisset, nunc urbem {strip(tene['imp','subj','act'][3])}."}
+for k, want in ours.items():
+    eq('widget ' + k, W['sentences'][k]['la'], want)

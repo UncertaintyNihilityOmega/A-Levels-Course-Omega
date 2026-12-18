@@ -1,11 +1,11 @@
 /* Widget lat-clause (package P7): a key for naming a Latin subordinate clause. A sentence stays on top; questions come one at a time until the clause has its name.
    TEMPLATE: data/lat_clause_build.py fills in DATA and writes widgets/lat-clause.js. Edit this file, not the generated one.
-   Attributes: data-set="ut" (also cum, indirect, time, all; default all) · data-start="3" (the sentence to open at, counted from 1).
-   Used in lat.g.purpose (ut), lat.g.commands (indirect), lat.g.time (cum, time); later packages may reuse it (data-set="all"). */
+   Attributes: data-set="ut" (also cum, indirect, time, si, all; default all) · data-start="3" (the sentence to open at, counted from 1).
+   Used in lat.g.purpose (ut), lat.g.commands (indirect), lat.g.time (cum, time), lat.g.conditionals (si); later packages may reuse it (data-set="all"). */
 (function () {
   'use strict';
   const DATA = /*DATA*/null;
-  const SET_TITLE = { ut: 'purpose, result and other ut clauses', cum: 'cum clauses', indirect: 'indirect commands, questions, fear and prevention', time: 'time, cause and concession', all: 'every kind of clause' };
+  const SET_TITLE = { ut: 'purpose, result and other ut clauses', cum: 'cum clauses', indirect: 'indirect commands, questions, fear and prevention', time: 'time, cause and concession', si: 'conditions (si, nisi, sin)', all: 'every kind of clause' };
 
   function pick(opts, name) { if (!opts) return undefined; return opts[name] !== undefined ? opts[name] : opts['data-' + name]; }
   function parseOpts(opts) {
@@ -50,7 +50,7 @@
     const cfg = parseOpts(opts);
     const frame = W.frame(el, 'Name the clause', 'One question at a time: ' + SET_TITLE[cfg.set]);
     const body = frame.body;
-    if (cfg.bad.length) body.appendChild(mk('p', 'w-err', { role: 'alert' }, 'Not understood in the data attributes: ' + cfg.bad.join(', ') + '. Sets: ut, cum, indirect, time, all. Showing all.'));
+    if (cfg.bad.length) body.appendChild(mk('p', 'w-err', { role: 'alert' }, 'Not understood in the data attributes: ' + cfg.bad.join(', ') + '. Sets: ut, cum, indirect, time, si, all. Showing all.'));
     const area = mk('div');
     body.appendChild(area);
     let idx = cfg.start, run = newRun(cfg.ids[idx]), fb = '', focus = 'none', lastOpt = '';

@@ -3,17 +3,15 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P8 written (24 of 78 chapters, 8 of 30
-  packages), P1 to P4 reviewed and their 20 items closed. REVIEW.md has no open items.
-  Next: REVIEW P5, P6, P7, P8 and, beside it, WRITE P9 and WRITE P10.
-  For that review: the perfect subjunctive has long ī in `lat.g.subjforms` and short i in the `lat-verb` widget and
-  `data/latlib.py` (choose one); does OCR accept the passive infinitive (*captus est* → *capī*) for "give the present
-  infinitive"; compare the 30 deponents of `lat.g.deponents` with the AS list; check the June 2025 case examples in
-  the P5 notes (*cives*, *spatio*, *ceteris*) against the papers; look at the three figures of P6 in dark and on the phone;
-  the story contexts listed in the P7 and P8 notes; P7 notes say *quam ut* is not a 2025 exam event, the P7 plan says it
-  was a June 2025 stumbling block (settle it on the report); `lat-clause` still says "Right. Next question." after the
-  last question, and it could also go in `lat.g.conditionals` after the seven-step table.
-  Run of Dec 18 (from 04:40 UTC, preview server on 5115): REVIEW P5–P8, WRITE P9 and WRITE P10 running.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P10 written (28 of 78 chapters, 10 of 30
+  packages), P1 to P8 reviewed. Running (run of Dec 18, from 04:40 UTC, preview server on 5115): FIX of the one
+  open item (`lat-clause` *si* branch in `lat.g.conditionals`) + WRITE P11.
+  Next: WRITE P12, then REVIEW P9, P10, P11, P12.
+  For that review: P10 changed source text in `data/texts/livy.txt` (*hostis* → *hostes* in 2.10.5, *priuatim*,
+  a repaired 22.49.11; check against the edition: *-īs* accusative plurals are Livy's own spelling); *scelus* /
+  *foedus* in 1.9.13 and *advenit* / *adveniat* in 22.49.10; the Cannae slight/major marks are estimates; the pressed
+  word in `lat-transmark` shows only an underline in dark mode (judge whether it is clear enough); P9 dates (Livy 10.19
+  in 296 BC, Clusium about 390 BC, Fabius 217 BC) and the *cum* + accusative and infinitive reading of Livy 1.35.3.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"

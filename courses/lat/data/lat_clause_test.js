@@ -21,5 +21,5 @@ const bad = c.parseOpts({ 'data-set': 'nonsense', 'data-start': 'x' }); assert(b
 assert.strictEqual(c.parseOpts({ 'data-start': '3', 'data-set': 'time' }).start, 2);
 assert.strictEqual(c.parseOpts({ 'data-start': '99', 'data-set': 'time' }).start, 0);
 assert.strictEqual(c.parseOpts(null).set, 'all'); assert.strictEqual(c.parseOpts(undefined).ids.length, Object.keys(c.DATA.sentences).length);
-['ut', 'cum', 'indirect', 'time'].forEach(function (k) { const ids = c.DATA.sets[k]; assert(ids.length >= 8 && ids.length <= 10, k); });
+['ut', 'cum', 'indirect', 'time', 'si'].forEach(function (k) { const ids = c.DATA.sets[k]; assert(ids.length >= 8 && ids.length <= 10, k); });
 console.log('ok: ' + Object.keys(c.DATA.sentences).length + ' sentences, ' + n + ' wrong turns checked');

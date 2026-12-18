@@ -122,6 +122,12 @@ Steps 1 to 4 use the indicative. Steps 5 to 7 use the subjunctive, and the subju
 | Mixed | one of each | one of each | see below |
 :::
 
+Name the condition in each sentence, one question at a time.
+
+:::html
+<div class="widget" data-w="lat-clause" data-set="si"></div>
+:::
+
 Four verb forms are the whole skill: the indicative, the present subjunctive, the imperfect subjunctive and the pluperfect subjunctive. Take any "if" sentence you meet and say aloud which row of the table it belongs to, before you translate it.
 
 ## Open conditions

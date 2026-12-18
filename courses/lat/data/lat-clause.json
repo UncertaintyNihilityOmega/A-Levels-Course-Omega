@@ -81,11 +81,58 @@
      "no": "The clause does not open with quamquam, etsi, quamvis or licet."
     },
     {
+     "id": "si",
+     "t": "si, nisi or sin",
+     "tr": "opens with si, nisi or sin",
+     "to": "n_si",
+     "no": "The clause does not open with si, nisi or sin."
+    },
+    {
      "id": "rel",
      "t": "a relative word (qui, quae, quod)",
      "tr": "opens with a relative word",
      "to": "n_rel",
      "no": "The clause does not open with a relative word."
+    }
+   ]
+  },
+  "n_si": {
+   "q": "What are the moods and tenses of the two verbs, the one in the \"if\" clause and the one in the conclusion?",
+   "opts": [
+    {
+     "id": "open",
+     "t": "indicative in the \"if\" clause (any tense, future and future perfect included); the conclusion is indicative or a command",
+     "tr": "indicative: open",
+     "to": "L_si_open",
+     "no": "The \"if\" verb is subjunctive, and an open condition has an indicative there."
+    },
+    {
+     "id": "ideal",
+     "t": "present (or perfect) subjunctive in both clauses",
+     "tr": "present subjunctive twice",
+     "to": "L_si_ideal",
+     "no": "The verbs are not both present subjunctive: an ideal condition has no past-tense subjunctive and no indicative."
+    },
+    {
+     "id": "now",
+     "t": "imperfect subjunctive in both clauses",
+     "tr": "imperfect subjunctive twice",
+     "to": "L_si_now",
+     "no": "The verbs are not both imperfect subjunctive."
+    },
+    {
+     "id": "past",
+     "t": "pluperfect subjunctive in both clauses",
+     "tr": "pluperfect subjunctive twice",
+     "to": "L_si_past",
+     "no": "The verbs are not both pluperfect subjunctive."
+    },
+    {
+     "id": "mixed",
+     "t": "a different tense in each clause (for example pluperfect in the \"if\" clause, imperfect in the conclusion)",
+     "tr": "two different tenses",
+     "to": "L_si_mixed",
+     "no": "Both verbs are in the same tense, and a mixed condition has a different tense in each clause."
     }
    ]
   },
@@ -545,6 +592,26 @@
   "L_relpurpose": {
    "name": "relative clause of purpose",
    "gloss": "qui + subjunctive: \"who was to, to do …\""
+  },
+  "L_si_open": {
+   "name": "open condition (indicative)",
+   "gloss": "the speaker does not say whether the \"if\" is true; a future \"if\" uses the future or future perfect, which English translates with a present"
+  },
+  "L_si_ideal": {
+   "name": "ideal condition (present or perfect subjunctive)",
+   "gloss": "\"if … were to …, … would …\": imagined, not expected"
+  },
+  "L_si_now": {
+   "name": "unreal condition, present time (imperfect subjunctive)",
+   "gloss": "\"if … were …, … would …\": false now"
+  },
+  "L_si_past": {
+   "name": "unreal condition, past time (pluperfect subjunctive)",
+   "gloss": "\"if … had …, … would have …\": false in the past"
+  },
+  "L_si_mixed": {
+   "name": "mixed condition",
+   "gloss": "the \"if\" and the conclusion are in different tenses, so they speak of different times: \"if … had …, … would now …\""
   }
  },
  "sentences": {
@@ -1177,6 +1244,156 @@
    "why": "quamquam + the indicative erant: it states a fact.",
    "name": null,
    "leaf": "L_conc_ind"
+  },
+  "s1": {
+   "la": "si adfinitatis inter vos, si conubii piget, in nos vertite iras",
+   "ref": "Livy 1.13.3",
+   "focus": "si adfinitatis inter vos, si conubii piget",
+   "words": "adfīnitās relationship by marriage · cōnūbium marriage · piget it disgusts (+ genitive of what disgusts) · vertō I turn · īra anger",
+   "path": [
+    "si",
+    "open"
+   ],
+   "lit": "if of the family tie between you, if of the marriage it disgusts you, turn your anger on us",
+   "nat": "If you are disgusted by the family tie and the marriages between you, turn your anger on us.",
+   "why": "piget is indicative and the conclusion vertite is a command: the Sabine women leave open whether the men are really disgusted.",
+   "name": null,
+   "leaf": "L_si_open"
+  },
+  "s2": {
+   "la": "si tu is es, cui nuptam esse me arbitror, et virum et regem appello",
+   "ref": "Livy 1.47.3",
+   "focus": "si tu is es, cui nuptam esse me arbitror",
+   "words": "is the man · nūptus married · arbitror I think · vir husband · rēx king · appellō I call",
+   "path": [
+    "si",
+    "open"
+   ],
+   "lit": "if you are that man to whom I think I am married, I call you both husband and king",
+   "nat": "If you are the man I think I am married to, I call you both husband and king.",
+   "why": "es and appello are both indicative: Tullia leaves open whether he is the man, and his actions will answer.",
+   "name": null,
+   "leaf": "L_si_open"
+  },
+  "s3": {
+   "la": "quod bellum, si prima satis prospera fuissent, haud dubie ad Romanos pervenisset",
+   "ref": "Livy 8.3.6",
+   "focus": "si prima satis prospera fuissent",
+   "words": "quod bellum and that war · prīma the first events · satis enough · prosperus successful · haud dubiē without doubt · perveniō, pervēnī I reach",
+   "path": [
+    "si",
+    "past"
+   ],
+   "lit": "which war, if the first things had been successful enough, would without doubt have reached the Romans",
+   "nat": "And that war would undoubtedly have reached the Romans, if the first events had been successful enough.",
+   "why": "fuissent and pervenisset are both pluperfect subjunctive: the first events were not successful enough, and the war never came.",
+   "name": null,
+   "leaf": "L_si_past"
+  },
+  "s4": {
+   "la": "falleret et posset credi Latonia, si non corneus huic arcus, si non foret aureus illi",
+   "ref": "Ovid, Metamorphoses 1.696–697",
+   "focus": "si non corneus huic arcus, si non foret aureus illi",
+   "words": "fallō I deceive · crēdō I believe · Lātōnia daughter of Latona (Diana) · corneus of horn · arcus bow · aureus golden · foret = esset",
+   "path": [
+    "si",
+    "now"
+   ],
+   "lit": "she would deceive and could be believed to be Latona's daughter, if the bow of the one were not of horn, if that of the other were not golden",
+   "nat": "She would deceive, and might be taken for Latona's daughter, if the bow of one were not horn and that of the other were not gold.",
+   "why": "falleret, posset and foret are all imperfect subjunctive, and the bows do differ: the \"if\" is false now.",
+   "name": null,
+   "leaf": "L_si_now"
+  },
+  "s5": {
+   "la": "atque ego, si virtus in me dubitabilis esset, nobilitate potens essem",
+   "ref": "Ovid, Metamorphoses 13.21–22",
+   "focus": "si virtus in me dubitabilis esset",
+   "words": "virtūs courage · dubitābilis open to doubt · nōbilitās noble birth · potēns powerful",
+   "path": [
+    "si",
+    "now"
+   ],
+   "lit": "and I, if courage in me were open to doubt, would be powerful by noble birth",
+   "nat": "And I, if my courage were in doubt, would be strong in my noble birth.",
+   "why": "esset and essem are both imperfect subjunctive: Ajax is sure that his courage is not in doubt.",
+   "name": null,
+   "leaf": "L_si_now"
+  },
+  "s6": {
+   "la": "si cum hac exceptione detur sapientia, ut illam inclusam teneam nec enuntiem, reiciam",
+   "ref": "Seneca, Letters 6.4",
+   "focus": "si cum hac exceptione detur sapientia, ut illam inclusam teneam nec enuntiem",
+   "words": "exceptiō condition · dō, dare I give · sapientia wisdom · inclūdō, inclūsus I shut in · teneō I keep · ēnūntiō I tell out · rēiciō I reject",
+   "path": [
+    "si",
+    "ideal"
+   ],
+   "lit": "if wisdom were given with this condition, that I should keep it shut up and not tell it out, I should reject it",
+   "nat": "If wisdom were offered me on the condition that I keep it shut up and tell nobody, I should refuse it.",
+   "why": "detur and reiciam are both present subjunctive: Seneca imagines an offer that he does not expect to be made. (reiciam looks like a future, but the mood of the \"if\" decides.)",
+   "name": null,
+   "leaf": "L_si_ideal"
+  },
+  "s7": {
+   "la": "si nuntius venerit, consul urbem relinquet.",
+   "ref": "",
+   "focus": "si nuntius venerit",
+   "words": "nūntius messenger · veniō I come · cōnsul consul · urbs city · relinquō I leave",
+   "path": [
+    "si",
+    "open"
+   ],
+   "lit": "if the messenger shall have come, the consul will leave the city",
+   "nat": "If the messenger comes, the consul will leave the city.",
+   "why": "venerit is a future perfect indicative, and the conclusion relinquet is a future indicative: an open condition about the future, where English says \"comes\".",
+   "name": null,
+   "leaf": "L_si_open"
+  },
+  "s8": {
+   "la": "si quis hoc dicat, ei non credam.",
+   "ref": "",
+   "focus": "si quis hoc dicat",
+   "words": "quis anyone · dīcō I say · crēdō I believe (+ dative)",
+   "path": [
+    "si",
+    "ideal"
+   ],
+   "lit": "if anyone should say this, I should not believe him",
+   "nat": "If anyone were to say this, I should not believe him.",
+   "why": "dicat and credam are both present subjunctive: \"were to … would\", an imagined case.",
+   "name": null,
+   "leaf": "L_si_ideal"
+  },
+  "s9": {
+   "la": "nisi consul adfuisset, milites urbem non servavissent.",
+   "ref": "",
+   "focus": "nisi consul adfuisset",
+   "words": "nisi unless, if … not · cōnsul consul · adsum, adfuī I am present · mīles soldier · urbs city · servō I save",
+   "path": [
+    "si",
+    "past"
+   ],
+   "lit": "unless the consul had been present, the soldiers would not have saved the city",
+   "nat": "If the consul had not been there, the soldiers would not have saved the city.",
+   "why": "adfuisset and servavissent are both pluperfect subjunctive, so this is unreal about the past: the consul was there, and the soldiers did save the city.",
+   "name": null,
+   "leaf": "L_si_past"
+  },
+  "s10": {
+   "la": "si dux nobiscum mansisset, nunc urbem teneremus.",
+   "ref": "",
+   "focus": "si dux nobiscum mansisset",
+   "words": "dux general · nōbīscum with us · maneō, mānsī I stay · nunc now · urbs city · teneō I hold",
+   "path": [
+    "si",
+    "mixed"
+   ],
+   "lit": "if the general had stayed with us, we should now be holding the city",
+   "nat": "If the general had stayed with us, we should be holding the city now.",
+   "why": "mansisset is pluperfect (the past) and teneremus is imperfect (now): the \"if\" is about the past and the result about the present, so the condition is mixed.",
+   "name": null,
+   "leaf": "L_si_mixed"
   }
  },
  "sets": {
@@ -1232,7 +1449,17 @@
    "t7",
    "t8",
    "t9",
-   "t10"
+   "t10",
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9",
+   "s10"
   ],
   "indirect": [
    "i1",
@@ -1269,6 +1496,18 @@
    "t8",
    "t9",
    "t10"
+  ],
+  "si": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9",
+   "s10"
   ]
  }
 }

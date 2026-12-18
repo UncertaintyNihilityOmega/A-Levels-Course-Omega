@@ -21,7 +21,14 @@ TREE = {
    ('post', 'postquam, posteaquam, ubi (when) or simul atque', 'opens with postquam or ubi', 'L_post', 'The clause does not open with postquam, ubi or simul atque.'),
    ('cause', 'quod, quia or quoniam', 'opens with quod or quia', 'n_cause', 'The clause does not open with quod, quia or quoniam.'),
    ('conc', 'quamquam, etsi, quamvis or licet', 'opens with quamquam, quamvis or licet', 'n_conc', 'The clause does not open with quamquam, etsi, quamvis or licet.'),
+   ('si', 'si, nisi or sin', 'opens with si, nisi or sin', 'n_si', 'The clause does not open with si, nisi or sin.'),
    ('rel', 'a relative word (qui, quae, quod)', 'opens with a relative word', 'n_rel', 'The clause does not open with a relative word.')]),
+ 'n_si': ('What are the moods and tenses of the two verbs, the one in the "if" clause and the one in the conclusion?', [
+   ('open', 'indicative in the "if" clause (any tense, future and future perfect included); the conclusion is indicative or a command', 'indicative: open', 'L_si_open', 'The "if" verb is subjunctive, and an open condition has an indicative there.'),
+   ('ideal', 'present (or perfect) subjunctive in both clauses', 'present subjunctive twice', 'L_si_ideal', 'The verbs are not both present subjunctive: an ideal condition has no past-tense subjunctive and no indicative.'),
+   ('now', 'imperfect subjunctive in both clauses', 'imperfect subjunctive twice', 'L_si_now', 'The verbs are not both imperfect subjunctive.'),
+   ('past', 'pluperfect subjunctive in both clauses', 'pluperfect subjunctive twice', 'L_si_past', 'The verbs are not both pluperfect subjunctive.'),
+   ('mixed', 'a different tense in each clause (for example pluperfect in the "if" clause, imperfect in the conclusion)', 'two different tenses', 'L_si_mixed', 'Both verbs are in the same tense, and a mixed condition has a different tense in each clause.')]),
  'n_ut': ('What is the mood of the verb?', [
    ('ind', 'indicative', 'verb indicative', 'L_utind', 'The verb is not indicative: it ends in a subjunctive ending such as -et, -ret, -at, -erit.'),
    ('subj', 'subjunctive', 'verb subjunctive', 'n_ut2', 'The verb is indicative, so this is not a subjunctive clause.')]),
@@ -109,6 +116,11 @@ LEAVES = {
  'L_conc_ind': ('concessive clause with the indicative', 'quamquam or etsi + indicative: "although", a fact'),
  'L_conc_subj': ('concessive clause with the subjunctive', 'quamvis or licet + subjunctive: "however much, although"'),
  'L_relpurpose': ('relative clause of purpose', 'qui + subjunctive: "who was to, to do …"'),
+ 'L_si_open': ('open condition (indicative)', 'the speaker does not say whether the "if" is true; a future "if" uses the future or future perfect, which English translates with a present'),
+ 'L_si_ideal': ('ideal condition (present or perfect subjunctive)', '"if … were to …, … would …": imagined, not expected'),
+ 'L_si_now': ('unreal condition, present time (imperfect subjunctive)', '"if … were …, … would …": false now'),
+ 'L_si_past': ('unreal condition, past time (pluperfect subjunctive)', '"if … had …, … would have …": false in the past'),
+ 'L_si_mixed': ('mixed condition', 'the "if" and the conclusion are in different tenses, so they speak of different times: "if … had …, … would now …"'),
 }
 
 # ---- the sentences: id, sets, Latin, reference ('' = ours), clause in bold, words, path of right answers, literal, natural, why [, name override]
@@ -230,6 +242,43 @@ add('t9', 'time all', 'sis licet antiquo Nireus adamatus Homero', 'Ovid, Ars Ama
     'conc subj', 'although you be Nireus, loved by old Homer', 'Even though you were Nireus, loved by old Homer,', 'licet + the subjunctive sis: "although", with an assumption.')
 add('t10', 'time all', 'quamquam hostes multi erant, milites non fugerunt.', '', 'quamquam hostes multi erant', 'quamquam although · hostis enemy · multī many · mīles soldier · fugiō, fūgī I flee',
     'conc ind', 'although the enemy were many, the soldiers did not flee', 'Although the enemy were many, the soldiers did not flee.', 'quamquam + the indicative erant: it states a fact.')
+# set si (conditions)
+add('s1', 'si all', 'si adfinitatis inter vos, si conubii piget, in nos vertite iras', 'Livy 1.13.3', 'si adfinitatis inter vos, si conubii piget',
+    'adfīnitās relationship by marriage · cōnūbium marriage · piget it disgusts (+ genitive of what disgusts) · vertō I turn · īra anger',
+    'si open', 'if of the family tie between you, if of the marriage it disgusts you, turn your anger on us', 'If you are disgusted by the family tie and the marriages between you, turn your anger on us.',
+    'piget is indicative and the conclusion vertite is a command: the Sabine women leave open whether the men are really disgusted.')
+add('s2', 'si all', 'si tu is es, cui nuptam esse me arbitror, et virum et regem appello', 'Livy 1.47.3', 'si tu is es, cui nuptam esse me arbitror',
+    'is the man · nūptus married · arbitror I think · vir husband · rēx king · appellō I call',
+    'si open', 'if you are that man to whom I think I am married, I call you both husband and king', 'If you are the man I think I am married to, I call you both husband and king.',
+    'es and appello are both indicative: Tullia leaves open whether he is the man, and his actions will answer.')
+add('s3', 'si all', 'quod bellum, si prima satis prospera fuissent, haud dubie ad Romanos pervenisset', 'Livy 8.3.6', 'si prima satis prospera fuissent',
+    'quod bellum and that war · prīma the first events · satis enough · prosperus successful · haud dubiē without doubt · perveniō, pervēnī I reach',
+    'si past', 'which war, if the first things had been successful enough, would without doubt have reached the Romans', 'And that war would undoubtedly have reached the Romans, if the first events had been successful enough.',
+    'fuissent and pervenisset are both pluperfect subjunctive: the first events were not successful enough, and the war never came.')
+add('s4', 'si all', 'falleret et posset credi Latonia, si non corneus huic arcus, si non foret aureus illi', 'Ovid, Metamorphoses 1.696–697', 'si non corneus huic arcus, si non foret aureus illi',
+    'fallō I deceive · crēdō I believe · Lātōnia daughter of Latona (Diana) · corneus of horn · arcus bow · aureus golden · foret = esset',
+    'si now', 'she would deceive and could be believed to be Latona\'s daughter, if the bow of the one were not of horn, if that of the other were not golden', 'She would deceive, and might be taken for Latona\'s daughter, if the bow of one were not horn and that of the other were not gold.',
+    'falleret, posset and foret are all imperfect subjunctive, and the bows do differ: the "if" is false now.')
+add('s5', 'si all', 'atque ego, si virtus in me dubitabilis esset, nobilitate potens essem', 'Ovid, Metamorphoses 13.21–22', 'si virtus in me dubitabilis esset',
+    'virtūs courage · dubitābilis open to doubt · nōbilitās noble birth · potēns powerful',
+    'si now', 'and I, if courage in me were open to doubt, would be powerful by noble birth', 'And I, if my courage were in doubt, would be strong in my noble birth.',
+    'esset and essem are both imperfect subjunctive: Ajax is sure that his courage is not in doubt.')
+add('s6', 'si all', 'si cum hac exceptione detur sapientia, ut illam inclusam teneam nec enuntiem, reiciam', 'Seneca, Letters 6.4', 'si cum hac exceptione detur sapientia, ut illam inclusam teneam nec enuntiem',
+    'exceptiō condition · dō, dare I give · sapientia wisdom · inclūdō, inclūsus I shut in · teneō I keep · ēnūntiō I tell out · rēiciō I reject',
+    'si ideal', 'if wisdom were given with this condition, that I should keep it shut up and not tell it out, I should reject it', 'If wisdom were offered me on the condition that I keep it shut up and tell nobody, I should refuse it.',
+    'detur and reiciam are both present subjunctive: Seneca imagines an offer that he does not expect to be made. (reiciam looks like a future, but the mood of the "if" decides.)')
+add('s7', 'si all', 'si nuntius venerit, consul urbem relinquet.', '', 'si nuntius venerit', 'nūntius messenger · veniō I come · cōnsul consul · urbs city · relinquō I leave',
+    'si open', 'if the messenger shall have come, the consul will leave the city', 'If the messenger comes, the consul will leave the city.',
+    'venerit is a future perfect indicative, and the conclusion relinquet is a future indicative: an open condition about the future, where English says "comes".')
+add('s8', 'si all', 'si quis hoc dicat, ei non credam.', '', 'si quis hoc dicat', 'quis anyone · dīcō I say · crēdō I believe (+ dative)',
+    'si ideal', 'if anyone should say this, I should not believe him', 'If anyone were to say this, I should not believe him.',
+    'dicat and credam are both present subjunctive: "were to … would", an imagined case.')
+add('s9', 'si all', 'nisi consul adfuisset, milites urbem non servavissent.', '', 'nisi consul adfuisset', 'nisi unless, if … not · cōnsul consul · adsum, adfuī I am present · mīles soldier · urbs city · servō I save',
+    'si past', 'unless the consul had been present, the soldiers would not have saved the city', 'If the consul had not been there, the soldiers would not have saved the city.',
+    'adfuisset and servavissent are both pluperfect subjunctive, so this is unreal about the past: the consul was there, and the soldiers did save the city.')
+add('s10', 'si all', 'si dux nobiscum mansisset, nunc urbem teneremus.', '', 'si dux nobiscum mansisset', 'dux general · nōbīscum with us · maneō, mānsī I stay · nunc now · urbs city · teneō I hold',
+    'si mixed', 'if the general had stayed with us, we should now be holding the city', 'If the general had stayed with us, we should be holding the city now.',
+    'mansisset is pluperfect (the past) and teneremus is imperfect (now): the "if" is about the past and the result about the present, so the condition is mixed.')
 
 # ---- build checks
 leaf_ids = set(LEAVES)

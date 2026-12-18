@@ -23,7 +23,7 @@ function walk(n, f) { f(n); n.children.forEach(function (c) { walk(c, f); }); }
 function find(b, p) { const o = []; walk(b, function (n) { if (p(n)) o.push(n); }); return o; }
 function mount(opts) { let body; W.frame = function () { body = new N('div'); return { root: body, body: body }; }; W.registered['lat-clause'](new N('div'), opts); return body; }
 let clicks = 0;
-['ut', 'cum', 'indirect', 'time', 'all', 'bogus', undefined].forEach(function (set) {
+['ut', 'cum', 'indirect', 'time', 'si', 'all', 'bogus', undefined].forEach(function (set) {
   const o = set ? { 'data-set': set } : {}; const cfg = core.parseOpts(o); const body = mount(o);
   assert(/Sentence 1 of/.test(body.textContent), 'first screen');
   cfg.ids.forEach(function (id, k) {
