@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-18 · REVIEW P5, P6, P7, P8 · 1 open item (lat-clause si branch for lat.g.conditionals). Fixed: perfect subjunctive short i per A&G 184 (subjforms, mainsubj; widget/latlib already right); present-infinitive answers = dictionary infinitive per June 2025 mark scheme (infinitives); 4 AS-list deponents added (adipiscor, minor, polliceor, suspicor); June 2025 case/agendum/quam ut facts verified from paper+MS+report into FACTS 4, caseuses, gerund, purpose; Livy 22.49.10 context and Met 7.86 viso in time; time-line fugit label; lat-clause end state and set summary; COURSE rule 13
+Last: 2026-12-18 · WRITE P9 · lat.g.relatives (9.5k words, 1 figure: indented diagram of Livy 1.6.1) and lat.g.oratio (8.8k words); both check ok and phone ok; no widgets planned. Reviewer: see Writer's notes in packages/P9.md (Caesar used for the textbook cases of command/question/unreal condition; Livy 1.35.3 cum + acc.-inf. reading; 10.19 dated 296 BC)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -13,7 +13,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P6: reviewed 2026-12-18
 - P7: reviewed 2026-12-18
 - P8: reviewed 2026-12-18
-- P9: writing 2026-12-18
+- P9: written 2026-12-18
 - P10: writing 2026-12-18
 - P11: open
 - P12: open

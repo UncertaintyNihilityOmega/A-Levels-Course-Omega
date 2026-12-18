@@ -67,6 +67,9 @@
 3.104	paret et, ut presso sulcum patefecit aratro,
 3.105	spargit humi iussos, mortalia semina, dentes.
 3.173	dumque ibi perluitur solita Titania lympha,
+3.344	vim tulit. enixa est utero pulcherrima pleno
+3.345	infantem, nymphis iam tunc qui posset amari,
+3.346	narcissumque vocat. de quo consultus, an esset
 3.348	fatidicus vates ‘si se non noverit’ inquit.
 3.421	et dignos Baccho, dignos et Apolline crines
 3.431	atque oculos idem, qui decipit, incitat error.
@@ -115,6 +118,8 @@
 5.522	filia digna tua est, si iam mea filia non est.’
 5.665	cum iacerent, ‘quoniam’ dixit ‘certamine vobis
 5.666	supplicium meruisse parum est maledictaque culpae
+6.24	quod tamen ipsa negat, tantaque offensa magistra
+6.25	‘certet’ ait ‘mecum: nihil est, quod victa recusem.’
 6.700	hac ope debueram thalamos petiisse, socerque
 6.701	non orandus erat, vi sed faciendus Erechtheus.’
 7.1	iamque fretum Minyae Pagasaea puppe secabant,
@@ -384,6 +389,10 @@
 8.501	o utinam primis arsisses ignibus infans,
 8.502	idque ego passa forem! vixisti munere nostro:
 8.506	et cupio et nequeo. quid agam? modo vulnera fratrum
+8.728	talibus adloquitur: ‘sunt, o fortissime, quorum
+8.729	forma semel mota est et in hoc renovamine mansit,
+8.730	sunt, quibus in plures ius est transire figuras,
+8.731	ut tibi, complexi terram maris incola, Proteu.
 9.6	turpe fuit vinci, quam contendisse decorum est,
 9.29	verbaque tot reddit: ‘melior mihi dextera lingua.
 9.30	dummodo pugnando superem, tu vince loquendo,’
@@ -428,3 +437,5 @@
 15.234	tempus edax rerum, tuque, invidiosa vetustas,
 15.235	omnia destruitis, vitiataque dentibus aevi
 15.236	paulatim lenta consumitis omnia morte.
+15.322	clitorio quicumque sitim de fonte levavit,
+15.323	vina fugit gaudetque meris abstemius undis,

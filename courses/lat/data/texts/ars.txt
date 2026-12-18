@@ -15,6 +15,11 @@
 2.230	si rota defuerit, tu pede carpe viam.
 2.275	carmina laudantur, sed munera magna petuntur:
 2.276	dummodo sit dives, barbarus ipse placet.
+2.413	sed lateri ne parce tuo: pax omnis in uno est;
+2.414	concubitu prior est infitianda venus.
+2.415	sunt, qui praecipiant herbas, satureia, nocentes
+2.416	sumere; iudiciis ista venena meis;
+2.435	sunt quibus ingrate timida indulgentia servit,
 2.436	et, si nulla subest aemula, languet amor.
 2.719	cum loca reppereris, quae tangi femina gaudet,
 2.720	non obstet, tangas quo minus illa, pudor.

@@ -1,8 +1,16 @@
 # Caesar, Gallic War (Perseus text)
 1.1.1	Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur.
 1.1.3	horum omnium fortissimi sunt Belgae, propterea quod a cultu atque humanitate provinciae longissime absunt, minimeque ad eos mercatores saepe commeant atque ea quae ad effeminandos animos pertinent important,
+1.13.3	is ita cum Caesare egit: si pacem populus Romanus cum Helvetiis faceret, in eam partem ituros atque ibi futuros Helvetios ubi eos Caesar constituisset atque esse voluisset;
+1.13.4	sin bello persequi perseveraret, reminisceretur et veteris incommodi populi Romani et pristinae virtutis Helvetiorum. quod improviso unum pagum adortus esset, cum ii qui flumen transissent suis auxilium ferre non possent, ne ob eam rem aut suae magnopere virtuti tribueret aut ipsos despiceret. se ita a patribus maioribusque suis didicisse, ut magis virtute contenderent quam dolo aut insidiis niterentur.
+1.13.5	quare ne committeret ut is locus ubi constitissent ex calamitate populi Romani et internecione exercitus nomen caperet aut memoriam proderet.
+1.14.1	his Caesar ita respondit: eo sibi minus dubitationis dari, quod eas res quas legati Helvetii commemorassent memoria teneret, atque eo gravius ferre quo minus merito populi Romani accidissent;
+1.14.2	qui si alicuius iniuriae sibi conscius fuisset, non fuisse difficile cavere; sed eo deceptum, quod neque commissum a se intellegeret quare timeret neque sine causa timendum putaret.
+1.14.3	quod si veteris contumeliae oblivisci vellet, num etiam recentium iniuriarum, quod eo invito iter per provinciam per vim temptassent, quod Haeduos, quod Ambarros, quod Allobrogas vexassent, memoriam deponere posse?
 1.26.1	ita ancipiti proelio diu atque acriter pugnatum est. diutius cum sustinere nostrorum impetus non possent, alteri se, ut coeperant, in montem receperunt, alteri ad impedimenta et carros suos se contulerunt.
 1.26.2	nam hoc toto proelio, cum ab hora septima ad vesperum pugnatum sit, aversum hostem videre nemo potuit.
+1.34.2	ei legationi Ariovistus respondit: si quid ipsi a Caesare opus esset, sese ad eum venturum fuisse; si quid ille se velit, illum ad se venire oportere.
+1.44.8	quid sibi vellet? cur in suas possessiones veniret? provinciam suam hanc esse Galliam, sicut illam nostram. ut ipsi concedi non oporteret, si in nostros fines impetum faceret, sic item nos esse iniquos, quod in suo iure se interpellaremus.
 1.50.2	ubi ne tum quidem eos prodire intellexit, circiter meridiem exercitum in castra reduxit. tum demum Ariovistus partem suarum copiarum, quae castra minora oppugnaret, misit. acriter utrimque usque ad vesperum pugnatum est. solis occasu suas copias Ariovistus multis et inlatis et acceptis vulneribus in castra reduxit.
 1.52.4	relictis pilis comminus gladiis pugnatum est. at Germani celeriter ex consuetudine sua phalange facta impetus gladiorum exceperunt.
 2.12.3	castris munitis vineas agere quaeque ad oppugnandum usui erant comparare coepit.

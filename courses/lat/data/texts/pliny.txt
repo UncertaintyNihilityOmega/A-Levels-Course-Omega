@@ -1,2 +1,4 @@
 # Pliny, Letters (Perseus text)
 1.12.12	ego tamen tamquam et iuvenis et firmissimi mortem doleo, doleo autem - licet me imbecillum putes - meo nomine. amisi enim, amisi vitae meae testem rectorem magistrum. in summa dicam, quod recenti dolore contubernali meo Calvisio dixi: 'vereor ne neglegentius vivam.'
+1.16.6	legit mihi nuper epistulas; uxoris esse dicebat. Plautum vel Terentium metro solutum legi credidi. quae sive uxoris sunt ut affirmat, sive ipsius ut negat, pari gloria dignus, qui aut illa componat, aut uxorem quam virginem accepit, tam doctam politamque reddiderit.
+1.17.1	est adhuc curae hominibus fides et officium, sunt qui defunctorum quoque amicos agant. Titinius Capito ab imperatore nostro impetravit, ut sibi liceret statuam L. Silani in foro ponere.
