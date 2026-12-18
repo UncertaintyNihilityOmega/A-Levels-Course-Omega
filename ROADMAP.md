@@ -3,10 +3,9 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P10 written (28 of 78 chapters, 10 of 30
-  packages; P11 too: 30 chapters, 11 packages), P1 to P8 reviewed, REVIEW.md has no open items.
-  Next: WRITE P12, then REVIEW P9, P10, P11, P12. Waiting for the reset at 09:30 UTC Dec 18 (5-hour window 100%,
-  weekly 59%).
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P11 written (30 of 78 chapters, 11 of 30
+  packages), P1 to P8 reviewed, REVIEW.md has no open items. Being written (run of Dec 18, 11:17 UTC): P12, P13.
+  Next: REVIEW P9, P10, P11, P12 when P12 is done.
   Also for that review (P11): macrons the metre forces (*dōnec*, *videō* Met 7.20, *mihī* Tr 3.4.25, *Arīona*,
   *āmissās*, *ālās* Met 8.201); Fasti 2.91 changed *vocans* → *vocalis*; principal parts of the 80 words typed from
   memory; the Amores 1.9.10 translation; `lat-scan` not yet seen in dark.
