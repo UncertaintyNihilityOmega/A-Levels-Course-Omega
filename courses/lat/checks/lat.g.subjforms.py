@@ -38,8 +38,9 @@ for i, (k, key) in enumerate((('amō', 'act'), ('amō', 'pass'), ('regō', 'act'
     eq(f'imperfect {k} {key}', V[k]['imp', 'subj', key], col(rs, i))
     inf = V[k]['inf', 'pres', 'act']; ends = 'm s t mus tis nt'.split() if key == 'act' else 'r ris tur mur minī ntur'.split()
     eq('imperfect = infinitive + endings', [strip(inf + e) for e in ends], [strip(x) for x in V[k]['imp', 'subj', key]])
-# perfect: A&G has long ī in -erīs, -erīmus, -erītis (typed); passive participle + sim
-AG_PERF = {'amāv': ['amāverim', 'amāverīs', 'amāverit', 'amāverīmus', 'amāverītis', 'amāverint'], 'cēp': ['cēperim', 'cēperīs', 'cēperit', 'cēperīmus', 'cēperītis', 'cēperint']}
+# perfect: A&G §184 (p. 93) prints short i in -eris, -erimus, -eritis (typed); passive participle + sim
+AG_PERF = {'amāv': ['amāverim', 'amāveris', 'amāverit', 'amāverimus', 'amāveritis', 'amāverint'], 'cēp': ['cēperim', 'cēperis', 'cēperit', 'cēperimus', 'cēperitis', 'cēperint']}
+eq('perfect subjunctive = latlib', AG_PERF['amāv'], V['amō']['perf', 'subj', 'act'])
 HDR = ('Person', 'amō: active', 'amō: passive', 'capiō: active', 'capiō: passive')
 perf_t = table(*HDR, n=0); plup_t = table(*HDR, n=1)
 for i, k, st in ((1, 'amō', 'amāv'), (3, 'capiō', 'cēp')):

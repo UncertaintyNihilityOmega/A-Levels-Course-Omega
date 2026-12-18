@@ -108,18 +108,18 @@ This is the easiest of all. Take the **present active infinitive** and add the p
 
 ### The perfect subjunctive
 
-Take the **perfect stem** (third principal part, without *-ī*), add **-erim, -erīs, -erit, -erīmus, -erītis, -erint**. The passive is the perfect participle plus the present subjunctive of *sum*: **sim, sīs, sit, sīmus, sītis, sint**.
+Take the **perfect stem** (third principal part, without *-ī*), add **-erim, -eris, -erit, -erimus, -eritis, -erint**. The passive is the perfect participle plus the present subjunctive of *sum*: **sim, sīs, sit, sīmus, sītis, sint**.
 
 | Person | amō: active | amō: passive | capiō: active | capiō: passive |
 |---|---|---|---|---|
 | I | amāverim | amātus sim | cēperim | captus sim |
-| you (one) | amāverīs | amātus sīs | cēperīs | captus sīs |
+| you (one) | amāveris | amātus sīs | cēperis | captus sīs |
 | he, she, it | amāverit | amātus sit | cēperit | captus sit |
-| we | amāverīmus | amātī sīmus | cēperīmus | captī sīmus |
-| you (more than one) | amāverītis | amātī sītis | cēperītis | captī sītis |
+| we | amāverimus | amātī sīmus | cēperimus | captī sīmus |
+| you (more than one) | amāveritis | amātī sītis | cēperitis | captī sītis |
 | they | amāverint | amātī sint | cēperint | captī sint |
 
-Allen and Greenough mark the *-ī-* of *-erīs, -erīmus, -erītis* as long in the perfect subjunctive. Poets often shorten it. In the exam there are no macrons, so the forms look the same as the future perfect, which has a short *i*: see the look-alikes below.
+Allen and Greenough print a short *i* in *-eris, -erimus, -eritis*, as in the future perfect. The older long *ī* (*amāverīs*) is sometimes found in poets, where the metre shows it. So the perfect subjunctive and the future perfect active look the same in every person except the first singular (*amāverim*, *amāverō*): see the look-alikes below.
 
 ### The pluperfect subjunctive
 
@@ -224,7 +224,7 @@ Because there are so many forms, some look the same. Here are the pairs to know.
 | *amēs, amet, amētis* | 1st conjugation subjunctive | 2nd conjugation indicative *monēs, monet, monētis* | the **stem**: *am-* is 1st, *mon-* is 2nd |
 | *regēs* | future indicative 'you will rule' | 1st conjugation subjunctive (*amēs*) | the stem again |
 
-The two exact matches within one verb are **regam / capiam / audiam** (future indicative against present subjunctive in the first person singular) and **amāverit, amāverint, amāverimus, amāveritis** (future perfect against perfect subjunctive), plus *amāveris* in the 2nd person singular once the long *ī* is not printed. Everything else is a match of **endings** only, which the stem sorts out.
+The two exact matches within one verb are **regam / capiam / audiam** (future indicative against present subjunctive in the first person singular) and **amāveris, amāverit, amāverimus, amāveritis, amāverint** (future perfect against perfect subjunctive: five persons out of six). Everything else is a match of **endings** only, which the stem sorts out.
 :::
 
 One more pair is not identical but only one vowel apart. A student reading quickly turns the subjunctive into the indicative:

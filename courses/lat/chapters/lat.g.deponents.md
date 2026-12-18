@@ -161,7 +161,7 @@ A few deponent participles are also used as true passives: *adeptus* 'gained', *
 
 ## Thirty deponents to learn
 
-These are the deponents you most often meet. Learn the three principal parts of each one, in order, and the English word.
+These are the deponents you most often meet. Learn the three principal parts of each one, in order, and the English word. Every deponent on OCR's AS Defined Vocabulary List, the word list the A Level expects you to know, is here (with the compounds of *gradior* below the tables, and *videor* 'I seem' from [The passive](#lat.g.passive)). Eight are not on that list but are common in Livy and Ovid: *arbitror, fateor, reor, fruor, fungor, īrāscor, gradior, experior*.
 
 ### First conjugation
 
@@ -172,6 +172,8 @@ These are the deponents you most often meet. Learn the three principal parts of 
 | mīror, mīrārī, mīrātus sum | I wonder at, I admire | admire |
 | moror, morārī, morātus sum | I delay | moratorium |
 | precor, precārī, precātus sum | I pray | precarious |
+| minor, minārī, minātus sum | I threaten | menace |
+| suspicor, suspicārī, suspicātus sum | I suspect | suspicion |
 | arbitror, arbitrārī, arbitrātus sum | I think, I judge | arbitrate |
 
 ### Second conjugation
@@ -179,9 +181,9 @@ These are the deponents you most often meet. Learn the three principal parts of 
 | Principal parts | Meaning | English word |
 |---|---|---|
 | vereor, verērī, veritus sum | I fear, I respect | revere |
+| polliceor, pollicērī, pollicitus sum | I promise | — |
 | fateor, fatērī, fassus sum | I admit | confess |
 | reor, rērī, ratus sum | I think, I reckon | rate |
-| mereor, merērī, meritus sum | I deserve | merit |
 
 ### Third conjugation
 
@@ -195,11 +197,10 @@ These are the deponents you most often meet. Learn the three principal parts of 
 | oblīvīscor, oblīvīscī, oblītus sum | I forget | oblivion |
 | lābor, lābī, lāpsus sum | I slip, I glide | lapse |
 | queror, querī, questus sum | I complain | querulous |
-| amplector, amplectī, amplexus sum | I embrace | — |
+| adipīscor, adipīscī, adeptus sum | I obtain | adept |
 | fruor, fruī, frūctus sum | I enjoy | fruition |
 | fungor, fungī, fūnctus sum | I perform | function |
 | īrāscor, īrāscī, īrātus sum | I am angry | irate |
-| nītor, nītī, nīsus sum | I strive, I lean on | — |
 
 ### Third conjugation in -iō
 
@@ -218,7 +219,6 @@ These are the deponents you most often meet. Learn the three principal parts of 
 | orior, orīrī, ortus sum | I rise, I arise | origin |
 | potior, potīrī, potītus sum | I get possession of | potent |
 | experior, experīrī, expertus sum | I try, I test | experience |
-| ōrdior, ōrdīrī, ōrsus sum | I begin | exordium |
 
 *orior* and *potior* are 4th conjugation in the infinitive, but some forms follow the 3rd conjugation: *oritur*, *potitur* (short *-i-*), as in *heros Aesonius potitur spolioque superbus* (Ovid, *Metamorphoses* 7.156), 'the hero, son of Aeson, takes possession of the spoil (the golden fleece) and, proud of it, ...'. Medea's charm has put the dragon to sleep, and Jason takes the fleece. *potitur* is 3rd singular present, and *spolio* is an ablative: see the next section.
 
@@ -229,7 +229,7 @@ Several deponents do not take an accusative object. They take the **ablative**, 
 :::key Deponents with the ablative
 **ūtor** 'I use', **fruor** 'I enjoy', **fungor** 'I perform', **potior** 'I get possession of', **vescor** 'I feed on'. They take the ablative, not the accusative. A helpful idea is that Latin says "I use *with* a sword", "I enjoy *by means of* the peace".
 
-Also: **īrāscor** 'I am angry with' takes the dative, and **oblīvīscor** 'I forget' takes the genitive (or the accusative). **meminī** 'I remember' does the same.
+Also: **īrāscor** 'I am angry with' and **minor** 'I threaten' take the dative (*minor* threatens a person in the dative with a thing in the accusative), **potior** can also take the genitive (*rērum potīrī* 'to gain power'), and **oblīvīscor** 'I forget' takes the genitive (or the accusative). **meminī** 'I remember' does the same.
 :::
 
 | Verb | Case | Example |

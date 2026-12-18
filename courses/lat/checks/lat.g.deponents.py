@@ -36,17 +36,16 @@ eq('forms of sequor', [s['part', 'perf'], s['part', 'fut'], s['gerundive']], ['s
 has(md, 'sequuntur', 'sequitur', 'sequētur')
 eq('sequitur sequetur sequuntur', [s['pres', 'ind', 'pass'][2], s['fut', 'ind', 'pass'][2], s['pres', 'ind', 'pass'][5]], ['sequitur', 'sequētur', 'sequuntur'])
 
-# the thirty deponents: typed here from Allen and Greenough, compared with the five tables
+# the thirty deponents: typed here from Allen and Greenough; every deponent of OCR's AS Defined Vocabulary List is among them (or videor / the gradior compounds), compared with the five tables
 THIRTY = [
  [('hortor, hortārī, hortātus sum', 'I encourage'), ('cōnor, cōnārī, cōnātus sum', 'I try'), ('mīror, mīrārī, mīrātus sum', 'I wonder at, I admire'), ('moror, morārī, morātus sum', 'I delay'),
-  ('precor, precārī, precātus sum', 'I pray'), ('arbitror, arbitrārī, arbitrātus sum', 'I think, I judge')],
- [('vereor, verērī, veritus sum', 'I fear, I respect'), ('fateor, fatērī, fassus sum', 'I admit'), ('reor, rērī, ratus sum', 'I think, I reckon'), ('mereor, merērī, meritus sum', 'I deserve')],
+  ('precor, precārī, precātus sum', 'I pray'), ('minor, minārī, minātus sum', 'I threaten'), ('suspicor, suspicārī, suspicātus sum', 'I suspect'), ('arbitror, arbitrārī, arbitrātus sum', 'I think, I judge')],
+ [('vereor, verērī, veritus sum', 'I fear, I respect'), ('polliceor, pollicērī, pollicitus sum', 'I promise'), ('fateor, fatērī, fassus sum', 'I admit'), ('reor, rērī, ratus sum', 'I think, I reckon')],
  [('sequor, sequī, secūtus sum', 'I follow'), ('loquor, loquī, locūtus sum', 'I speak'), ('proficīscor, proficīscī, profectus sum', 'I set out'), ('ūtor, ūtī, ūsus sum', 'I use'),
   ('nāscor, nāscī, nātus sum', 'I am born'), ('oblīvīscor, oblīvīscī, oblītus sum', 'I forget'), ('lābor, lābī, lāpsus sum', 'I slip, I glide'), ('queror, querī, questus sum', 'I complain'),
-  ('amplector, amplectī, amplexus sum', 'I embrace'), ('fruor, fruī, frūctus sum', 'I enjoy'), ('fungor, fungī, fūnctus sum', 'I perform'), ('īrāscor, īrāscī, īrātus sum', 'I am angry'),
-  ('nītor, nītī, nīsus sum', 'I strive, I lean on')],
+  ('adipīscor, adipīscī, adeptus sum', 'I obtain'), ('fruor, fruī, frūctus sum', 'I enjoy'), ('fungor, fungī, fūnctus sum', 'I perform'), ('īrāscor, īrāscī, īrātus sum', 'I am angry')],
  [('patior, patī, passus sum', 'I suffer, I allow'), ('gradior, gradī, gressus sum', 'I step, I walk'), ('morior, morī, mortuus sum', 'I die')],
- [('orior, orīrī, ortus sum', 'I rise, I arise'), ('potior, potīrī, potītus sum', 'I get possession of'), ('experior, experīrī, expertus sum', 'I try, I test'), ('ōrdior, ōrdīrī, ōrsus sum', 'I begin')]]
+ [('orior, orīrī, ortus sum', 'I rise, I arise'), ('potior, potīrī, potītus sum', 'I get possession of'), ('experior, experīrī, expertus sum', 'I try, I test')]]
 assert sum(len(g) for g in THIRTY) == 30
 for k, g in enumerate(THIRTY):
     t = after(['Principal parts', 'Meaning', 'English word'], len(g), k)
@@ -58,6 +57,9 @@ for k, g in enumerate(THIRTY):
         a_, b_, c_ = [x.strip() for x in entry.split(',')]; assert b_.endswith(END[k]) and c_.endswith('us sum'), entry
 for k, g in enumerate(THIRTY):
     for entry, _ in g: has(md, entry)
+AS_DEP = 'adipīscor cōnor hortor lābor loquor minor mīror morior moror nāscor oblīvīscor orior patior polliceor potior precor proficīscor queror sequor suspicor ūtor vereor'.split()
+assert set(AS_DEP) <= {e.split(',')[0] for g in THIRTY for e, _ in g}
+has(md, 'ingredior', 'ēgredior', 'aggredior', 'regredior', 'prōgredior')
 
 # semi-deponents (after the five tables) and the defective verbs
 SD = [('audeō, audēre, ausus sum', 'I dare'), ('gaudeō, gaudēre, gāvīsus sum', 'I rejoice'), ('soleō, solēre, solitus sum', 'I am accustomed'), ('fīdō, fīdere, fīsus sum', 'I trust')]

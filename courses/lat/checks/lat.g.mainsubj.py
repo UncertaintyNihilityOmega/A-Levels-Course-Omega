@@ -34,7 +34,7 @@ chk = (('moriamur', mor, ('pres', 'subj', 'pass'), 3), ('ruamus', ru, ('pres', '
        ('dicam', di, ('pres', 'subj', 'act'), 0), ('dicat', di, ('pres', 'subj', 'act'), 2), ('dixeris', di, ('perf', 'subj', 'act'), 1), ('dixerit', di, ('perf', 'subj', 'act'), 2), ('rogem', ro, ('pres', 'subj', 'act'), 0),
        ('roger', ro, ('pres', 'subj', 'pass'), 0), ('prodam', pr, ('pres', 'subj', 'act'), 0), ('relinquar', rel, ('pres', 'subj', 'pass'), 0), ('crederet', cr, ('imp', 'subj', 'act'), 2), ('crederes', cr, ('imp', 'subj', 'act'), 1),
        ('credideris', cr, ('perf', 'subj', 'act'), 1), ('discerneres', dis, ('imp', 'subj', 'act'), 1), ('putares', pu, ('imp', 'subj', 'act'), 1), ('haberem', hab, ('imp', 'subj', 'act'), 0), ('habuissem', hab, ('plup', 'subj', 'act'), 0),
-       ('ceciderīs', cad, ('perf', 'subj', 'act'), 1), ('ceciderītis', cad, ('perf', 'subj', 'act'), 4), ('cucurreritis', cu, ('perf', 'subj', 'act'), 4), ('abieris', ab, ('perf', 'subj', 'act'), 1),
+       ('cecideris', cad, ('perf', 'subj', 'act'), 1), ('cecideritis', cad, ('perf', 'subj', 'act'), 4), ('cucurreritis', cu, ('perf', 'subj', 'act'), 4), ('abieris', ab, ('perf', 'subj', 'act'), 1),
        ('arsisses', ar, ('plup', 'subj', 'act'), 1), ('vivat', vi, ('pres', 'subj', 'act'), 2), ('fugeritis', verb('3io', 'fugiō', 'fugere', 'fūg', 'fugit'), ('perf', 'subj', 'act'), 4),
        ('fugiamus', verb('3io', 'fugiō', 'fugere', 'fūg', 'fugit'), ('pres', 'subj', 'act'), 3), ('fugeris', verb('3io', 'fugiō', 'fugere', 'fūg', 'fugit'), ('perf', 'subj', 'act'), 1), ('dubitaret', verb(1, 'dubitō', 'dubitāre'), ('imp', 'subj', 'act'), 2))
 for form, spec, key, i in chk: eq(form, sub(spec, key, i), strip(form))
@@ -44,8 +44,8 @@ for k, want in IRR.items(): assert strip(k) == strip(want)
 eq('adesset', strip('adesse' + 't'), 'adesset'); eq('adfuisset', strip('adfuisse' + 't'), 'adfuisset'); eq('posset', strip('posse' + 't'), 'posset'); eq('vellet/forem', strip('foret'), 'foret'); eq('forem', 'forem', 'forem')
 eq('pereat/pereant: eō compounds', ['per' + 'eat', 'per' + 'eant'], ['pereat', 'pereant']); eq('possit/adsit', strip('adsit'), 'adsit')
 eq('viveret', sub(vi, ('imp', 'subj', 'act'), 2), 'viveret'); eq('fecissent', sub(fa, ('plup', 'subj', 'act'), 5), 'fecissent'); eq('abeat: eō compound', 'ab' + 'eat', 'abeat')
-has(md, 'eāmus, vincāmus, audiāmus, sīmus · adesset, posset', 'ceciderīs, ceciderītis · dīxerīs, dīxerītis', 'faciat, faciant · sit, sint · pereat, pereant')
-eq('vincāmus', vin['pres', 'subj', 'act'][3], 'vincāmus'); eq('audiāmus', au['pres', 'subj', 'act'][3], 'audiāmus'); eq('dīxerīs', strip(di['perf', 'subj', 'act'][1]), strip('dīxerīs'))
+has(md, 'eāmus, vincāmus, audiāmus, sīmus · adesset, posset', 'cecideris, cecideritis · dīxeris, dīxeritis', 'faciat, faciant · sit, sint · pereat, pereant')
+eq('vincāmus', vin['pres', 'subj', 'act'][3], 'vincāmus'); eq('audiāmus', au['pres', 'subj', 'act'][3], 'audiāmus'); eq('dīxerīs', strip(di['perf', 'subj', 'act'][1]), strip('dīxeris'))
 
 OURS = ['eamus ad portum', 'noli abire, pater', 'ne fugeritis, milites', 'utinam pater domi esset', 'dicat aliquis hoc non verum esse', 'utinam fratrem haberem', 'utinam fratrem habuissem',
         'utinam diu vivat', 'nolite currere, pueri', 'ne cucurreritis, pueri', 'utinam pater viveret', 'ne abieris, mater', 'milites, ne fugiamus! nolite hostes timere', 'milites, ne fugiamus! nolite hostes timere. utinam dux noster adesset!',

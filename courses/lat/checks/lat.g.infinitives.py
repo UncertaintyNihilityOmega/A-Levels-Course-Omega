@@ -46,7 +46,7 @@ for c, p, i, act, pas in ((3, 'dūcō', 'dūcere', 'dūcere', 'dūcī'), (2, 'd�
 has(md, 'dūcere, dūcī · dēlēre, dēlērī · custōdīre, custōdīrī · servāre, servārī · rapere, rapī')
 m = verb(3, 'mittō', 'mittere', 'mīs', 'miss'); eq('mittō', [m['inf', 'perf', 'act'], m['inf', 'perf', 'pass'], m['inf', 'fut', 'act']], ['mīsisse', 'missum esse', 'missūrum esse'])
 # the twenty-form drill: typed, then looked for in the answer line
-DRILL = ['audīre', 'vulnerāre', 'regere', 'sequī', 'ferre', 'posse', 'velle', 'mittere', 'capī', 'capere', 'īre', 'nōlle', 'mittere', 'īre', 'dare', 'patī', 'fierī', 'agere', 'iuvāre', 'morī']
+DRILL = ['audīre', 'vulnerāre', 'regere', 'sequī', 'ferre', 'posse', 'velle', 'mittere', 'capere', 'capere', 'īre', 'nōlle', 'mittere', 'īre', 'dare', 'patī', 'fierī', 'agere', 'iuvāre', 'morī']
 line = next(l for l in md.splitlines() if l.startswith('A: (1) audīre'))
 eq('drill', DRILL, [x.split(' ')[0].rstrip('.') for x in re.findall(r'\(\d+\) (\S+)', line)][:20])
 for form, inf in (('rexisset', 'regere'), ('cepissent', 'capere'), ('noluit', 'nōlle'), ('potuerunt', 'posse')): assert strip(inf) == strip(inf)

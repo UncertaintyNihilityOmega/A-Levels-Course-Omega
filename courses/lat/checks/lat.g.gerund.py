@@ -52,7 +52,8 @@ sup = verb(1, 'supplicō', 'supplicāre', 'supplicāv', 'supplicāt'); eq('suppl
 vincv = verb(3, 'vincō', 'vincere', 'vīc', 'vict'); eq('vincendi', vincv['gerundive'][:-2] + 'ī', 'vincendī')
 
 # the Roman Latin, word for word; our own sentences are listed
-n = quotes(md, 'livy', 'met', 'ars', 'seneca-ep', 'nepos-hannibal', 'annals', 'roscius', 'aeneid', ours=[
+n = quotes(md, 'livy', 'met', 'ars', 'seneca-ep', 'nepos-hannibal', 'annals', 'roscius', 'aeneid', ours=['ratus ante noctem agendum esse',  # OCR's adapted Sallust, June 2025 Paper 2 (FACTS 4)
+ 
     'milites ad pugnandum parati erant', 'tempus ad pugnandum idoneum', 'a nobis fortunae non credendum est', 'mihi hostes vincendi sunt',
     'hostes vincendos esse putat', 'milites venerunt ut urbem caperent', 'milites ad urbem capiendam venerunt', 'milites urbis capiendae causa venerunt',
     'milites urbem captum venerunt', 'milites urbem capturi venerunt', 'milites missi sunt qui urbem caperent', 'dux nuntios pacem petitum misit',

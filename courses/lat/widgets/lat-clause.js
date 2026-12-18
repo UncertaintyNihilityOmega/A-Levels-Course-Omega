@@ -55,6 +55,13 @@
     const area = mk('div');
     body.appendChild(area);
     let idx = cfg.start, run = newRun(cfg.ids[idx]), fb = '', focus = 'none', lastOpt = '';
+    const scores = {}; // sentence position -> wrong turns, once finished
+    function setLine() {
+      const n = cfg.ids.length, done = Object.keys(scores).length;
+      const clean = Object.keys(scores).filter(function (k) { return scores[k] === 0; }).length;
+      return done === n ? 'Set finished: all ' + n + ' sentences named, ' + clean + ' of them with no wrong turns. Start the set again or go back to any sentence.'
+        : 'Sentences finished in this set: ' + done + ' of ' + n + '.';
+    }
 
     function btn(label, onclick, extra) {
       const b = mk('button', 'btn btn-sec' + (extra || ''), { type: 'button' }, label);
@@ -101,6 +108,7 @@
         res.appendChild(mk('p', null, null, 'Natural English: ' + s.nat));
         res.appendChild(mk('p', 'w-note', null, 'Why: ' + s.why));
         res.appendChild(mk('p', 'w-lab', null, run.wrongs === 0 ? 'No wrong turns.' : 'Wrong turns: ' + run.wrongs + '.'));
+        res.appendChild(mk('p', 'w-lab', null, setLine()));
         area.appendChild(res);
       }
       area.appendChild(mk('p', 'w-lab', null, run.trail.length ? 'Your answers so far: ' + trailText(run) : 'Your answers so far: none yet.'));
@@ -111,7 +119,8 @@
       row.appendChild(bBack);
       row.appendChild(btn('Start this sentence again', function () { restart(run); fb = ''; focus = 'first'; render(); }));
       row.appendChild(btn('Previous sentence', function () { go(-1); }));
-      const bNext = btn('Next sentence', function () { go(1); }, run.done ? ' btn-primary' : ''); bNext.setAttribute('data-role', 'next');
+      const lastOne = idx === set.length - 1;
+      const bNext = btn(lastOne && run.done ? 'Start the set again' : 'Next sentence', function () { go(1); }, run.done ? ' btn-primary' : ''); bNext.setAttribute('data-role', 'next');
       row.appendChild(bNext);
       area.appendChild(row);
       area.appendChild(mk('p', 'w-note', null, 'Try: say the first word of the bold clause, read the verb ending, then answer. A wrong turn costs nothing: read why and try again.'));
@@ -123,11 +132,20 @@
     }
     function pick1(optId) {
       const r = choose(run, optId);
-      if (r.ok) { fb = ''; focus = run.done ? 'next' : 'first'; render(); W.say(el, run.done ? 'Finished. ' + (run.s.name || run.leaf.name) : 'Right. Next question.'); }
+      if (r.ok) {
+        fb = ''; focus = run.done ? 'next' : 'first';
+        if (run.done) scores[idx] = run.wrongs;
+        render();
+        W.say(el, run.done ? 'Finished: ' + (run.s.name || run.leaf.name) + '. ' + setLine()
+          : 'Right. Question ' + (run.trail.length + 1) + ': ' + DATA.tree[run.node].q);
+      }
       else { fb = r.msg; lastOpt = optId; focus = 'same'; render(); W.say(el, 'Not this one. ' + r.msg); }
     }
     function go(d) {
+      const again = d > 0 && idx === cfg.ids.length - 1 && run.done;
+      if (again) Object.keys(scores).forEach(function (k) { delete scores[k]; });
       idx = (idx + d + cfg.ids.length) % cfg.ids.length; run = newRun(cfg.ids[idx]); fb = ''; focus = 'first'; render();
+      W.say(el, (again ? 'The set starts again. ' : '') + 'Sentence ' + (idx + 1) + ' of ' + cfg.ids.length + '.');
     }
     render();
   });

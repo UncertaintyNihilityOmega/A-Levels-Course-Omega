@@ -111,7 +111,7 @@ Take one sentence and change the verbs one step at a time. New words: *pugnō* '
 
 Steps 1 to 4 use the indicative. Steps 5 to 7 use the subjunctive, and the subjunctive moves **back in time** as the "if" becomes more unreal: present, imperfect, pluperfect. Watch the English too. The words **would** and **would have** in the English conclusion are your signal that the Latin is subjunctive.
 
-:::key The seven conditions at a glance
+:::key The kinds of condition at a glance
 | Type | The "if" clause | The conclusion | English signal |
 |---|---|---|---|
 | Open, present or past | indicative, any tense | indicative | plain tenses |

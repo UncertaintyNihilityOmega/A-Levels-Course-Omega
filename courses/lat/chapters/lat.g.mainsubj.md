@@ -303,7 +303,7 @@ Q: Give the present subjunctive, 1st person plural, of *eō* ('I go'), *vincō* 
 A: eāmus, vincāmus, audiāmus, sīmus · adesset, posset.
 
 Q: Give the 2nd person singular and plural of the perfect subjunctive of *cadō, cadere, cecidī* ('I fall') and *dīcō, dīcere, dīxī* ('I say').
-A: ceciderīs, ceciderītis · dīxerīs, dīxerītis. In prose these are the forms of *ne* commands: *ne ceciderīs*.
+A: cecideris, cecideritis · dīxeris, dīxeritis. In prose these are the forms of *ne* commands: *ne cecideris*.
 
 Q: Put the wish into the right tense: 'if only I had a brother' (a fact: I have none), 'if only I had had a brother' (a fact: I never had one), 'may he live long'. Use *habeō, habēre, habuī* ('I have') and *vīvō, vīvere, vīxī* ('I live').
 A: *utinam fratrem haberem* (imperfect, not so now); *utinam fratrem habuissem* (pluperfect, not so then); *utinam diu vivat* (present, still possible).

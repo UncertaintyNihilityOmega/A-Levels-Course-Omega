@@ -13,7 +13,7 @@
   the story contexts listed in the P7 and P8 notes; P7 notes say *quam ut* is not a 2025 exam event, the P7 plan says it
   was a June 2025 stumbling block (settle it on the report); `lat-clause` still says "Right. Next question." after the
   last question, and it could also go in `lat.g.conditionals` after the seven-step table.
-  Waiting for the reset at 18:00 UTC Dec 17 (5-hour window 90%, weekly 46%).
+  Run of Dec 18 (from 04:40 UTC, preview server on 5115): REVIEW P5–P8, WRITE P9 and WRITE P10 running.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"

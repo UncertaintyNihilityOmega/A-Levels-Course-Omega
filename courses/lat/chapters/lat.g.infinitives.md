@@ -421,7 +421,7 @@ Translate: 'The messenger says that the enemy have crossed the river and will at
 :::
 
 :::exam Infinitives in the four papers
-- **Paper 2, grammar: "Give the present infinitive."** A form such as *potuerunt* or *cepisset* must go back to *posse* and *capere*, and one wrong letter loses the mark. Learn the principal parts and the irregular verbs. Match the voice of the form you are given: *captus est* is passive, so its present infinitive is *capī*, and a deponent such as *locutus est* gives *loquī*.
+- **Paper 2, grammar: "Give the present infinitive."** A form such as *potuerunt* or *cepisset* must go back to *posse* and *capere*, and one wrong letter loses the mark. Learn the principal parts and the irregular verbs. The answer is the infinitive of the dictionary entry, even when the form you are given is passive: *captus est* gives *capere*. In June 2025 the mark scheme wanted *disponere* for the participle *dispositis*, and also accepted the passive *disponi*; the dictionary form is the safe answer. A deponent has only the passive-looking infinitive: *locutus est* gives *loquī*.
 - **Papers 1, 3 and 4, translation:** a wrong tense in the infinitive is a major error. Put the infinitive's time right in relation to the main verb.
 - **Paper 2, comprehension:** when a passage reports speech or thought, find the verb of saying first, so that you know who says what before you answer.
 - **Paper 2, composition:** *sē* and the future infinitive after *spērō*, *prōmittō*, *iūrō*; *negō* for 'say not'.
@@ -441,11 +441,11 @@ Q: Give the three infinitives (present, perfect, future) of *sum*, and the infin
 A: esse, fuisse, futūrum esse (or fore) · posse · nōlle.
 
 Q: Give the present infinitive of the verb in each form. (a) *fecerant* (b) *vidistis* (c) *locuti sumus* (d) *potest* (e) *iit* (f) *tulerat* (g) *passa est* (h) *volunt* (i) *reductus erat* (j) *cecidit* (from *cadō*).
-A: (a) facere (b) vidēre (c) loquī (d) posse (e) īre (f) ferre (g) patī (h) velle (i) redūcī (the verb is passive) (j) cadere. Note (j): *cecidit* can also be from *caedō* 'I cut', whose perfect is *cecīdī*: the macron is not printed, so the sentence has to decide.
+A: (a) facere (b) vidēre (c) loquī (d) posse (e) īre (f) ferre (g) patī (h) velle (i) redūcere (the form is passive, but the answer is the dictionary infinitive) (j) cadere. Note (j): *cecidit* can also be from *caedō* 'I cut', whose perfect is *cecīdī*: the macron is not printed, so the sentence has to decide.
 
 Q: Twenty forms back to the present infinitive. (1) *audiverunt* (2) *vulneravit* (3) *rexisset* (4) *sequentes* (5) *ferebant* (6) *potuerunt* (7) *vult* (8) *misit* (9) *captus est* (10) *cepissent* (11) *ierat* (12) *noluit* (13) *mittebant* (14) *eamus* (15) *dedit* (16) *passus est* (17) *fiet* (18) *egit* (from *agō*) (19) *iuvit* (20) *moritur*
 H: Work back through the dictionary entry, not through the endings.
-A: (1) audīre (2) vulnerāre (3) regere (4) sequī (5) ferre (6) posse (7) velle (8) mittere (9) capī (10) capere (11) īre (12) nōlle (13) mittere (14) īre (15) dare (16) patī (17) fierī (18) agere (19) iuvāre (20) morī. A few traps: *captus est* is passive, so its present infinitive is the passive *capī*; *egit* is from *agō* (*ēgī*), not *egeō* ('I need'); *sequentes* is a present participle of a deponent; *moritur* is the present of *morior*, a deponent, so its infinitive is *morī*, not *morere*.
+A: (1) audīre (2) vulnerāre (3) regere (4) sequī (5) ferre (6) posse (7) velle (8) mittere (9) capere (10) capere (11) īre (12) nōlle (13) mittere (14) īre (15) dare (16) patī (17) fierī (18) agere (19) iuvāre (20) morī. A few traps: *captus est* is passive, but the answer is still the dictionary infinitive *capere* (*capī* is not wrong, but it is not the safe answer); *egit* is from *agō* (*ēgī*), not *egeō* ('I need'); *sequentes* is a present participle of a deponent; *moritur* is the present of *morior*, a deponent, so its infinitive is *morī*, not *morere*.
 :::
 
 :::try Short sentences

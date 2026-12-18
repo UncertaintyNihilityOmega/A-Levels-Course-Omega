@@ -60,7 +60,8 @@ assert 'facilius' in md and 'possit' in md
 for w in ('tam', 'ita', 'sic', 'adeo', 'tantus', 'talis', 'tot'): assert w in strip(md)
 
 # the Roman sentences: every 4-word phrase in italics and every passage line is in data/texts, or listed as ours
-OURS = [
+OURS = ['tam infirma ut ambulare vix possent', 'infirmiora quam ut ambulare possent',  # OCR's 2025 composition mark scheme (FACTS 4), not Roman
+ 
     'consul urbem reliquit ut exercitum duceret.', 'tanta erat tempestas ut nemo ex urbe exiret.', 'rex milites mittit ne hostes urbem capiant.', 'ne hostes urbem capiant',
     'consul urbem reliquit ut exercitum duceret', 'consul tacuit ne hostes audirent.', 'legatos misit qui pacem peterent', 'milites ad urbem capiendam venerunt', 'legati qui pacem petebant',
     'tam celeriter currebat ut nemo eum videret.', 'ita pugnaverunt ut hostes fugerent.', 'adeo timebant ut urbem relinquerent.', 'tanta erat tempestas ut nemo exiret.',
