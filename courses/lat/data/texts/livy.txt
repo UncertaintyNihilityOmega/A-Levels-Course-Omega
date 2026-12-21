@@ -84,9 +84,9 @@
 2.11.8	consulum alter T. Lucretius porta Naevia cum aliquot manipulis militum egressus, ipse Valerius Caelio monte cohortes delectas educit.
 2.11.9	hique primi apparuere hosti; Herminius ubi tumultum sensit, consurgit ex insidiis versisque in Lucretium Etruscis terga caedit; dextra laevaque, hinc a porta Collina, illinc ab Naevia, redditus clamor:
 2.11.10	ita caesi in medio praedatores neque ad pugnam viribus pares et ad fugam saeptis omnibus viis. finisque ille tam effuse vagandi Etruscis fuit.
-2.12.1	obsidio erat nihilo minus et frumenti cum summa caritate inopia,) sedendoque expugnaturum se urbem spem Porsinna habebat,
+2.12.1	obsidio erat nihilo minus et frumenti cum summa caritate inopia, sedendoque expugnaturum se urbem spem Porsinna habebat,
 2.12.2	cum C. Mucius, adulescens nobilis, cui indignum videbatur populum Romanum servientem, cum sub regibus esset, nullo bello nec ab hostibus ullis obsessum esse, liberum eundem populum ab iisdem Etruscis obsideri,
-2.12.3	quorum saepe exercitus fuderit -; itaque magno audacique aliquo facinore eam indignitatem vindicandam ratus primo sua sponte penetrare in hostium castra constituit;
+2.12.3	quorum saepe exercitus fuderit, – itaque magno audacique aliquo facinore eam indignitatem vindicandam ratus primo sua sponte penetrare in hostium castra constituit;
 2.12.4	dein metuens, ne, si consulum iniussu et ignaris omnibus iret, forte deprehensus a custodibus Romanis retraheretur ut transfuga, fortuna tum urbis crimen adfirmante, senatum adit.
 2.12.5	‘transire Tiberim’ inquit, ‘patres, et intrare, si possim, castra hostium volo, non praedo nec populationum in vicem ultor: maius, si di iuvant, in animo est facinus.’ adprobant patres. abdito intra vestem ferro proficiscitur.
 2.12.6	ubi eo venit, in confertissima turba prope regium tribunal constitit.
@@ -241,6 +241,7 @@
 21.4.7	id, quod gerendis rebus superesset, quieti datum; ea neque molli strato neque silentio accersita; multi saepe militari sagulo opertum humi iacentem inter custodias stationesque militum conspexerunt.
 21.4.8	vestitus nihil inter aequales excellens; arma atque equi conspiciebantur. equitum peditumque idem longe primus erat; princeps in proelium ibat, ultimus conserto proelio excedebat.
 21.4.9	has tantas viri virtutes ingentia vitia aequabant: inhumana crudelitas, perfidia plus quam Punica, nihil veri, nihil sancti, nullus deum metus, nullum ius iurandum, nulla religio.
+21.4.10	cum hac indole virtutum atque vitiorum triennio sub Hasdrubale imperatore meruit nulla re, quae agenda videndaque magno futuro duci esset, praetermissa.
 21.10.3	non cum adsensu audientium egit, per deos foederum arbitros ac testis senatum obtestans, ne Romanum cum Saguntino suscitarent bellum; monuisse, praedixisse se, ne Hamilcaris progeniem ad exercitum mitterent; non manes, non stirpem eius conquiescere viri, nec umquam, donec sanguinis nominisque Barcini quisquam supersit, quietura Romana foedera.
 21.10.6	utrum hostem an vos an fortunam utriusque populi ignoratis? legatos ab sociis et pro sociis venientes bonus imperator vester in castra non admisit, ius gentium sustulit; hi tamen, unde ne hostium quidem legati arcentur, pulsi ad vos venerunt; res ex foedere repetunt; publica fraus absit, auctorem culpae et reum criminis deposcunt.
 21.10.7	quo lenius agunt, segnius incipiunt, eo, cum coeperint, vereor ne perseverantius saeviant. Aegates insulas Erycemque ante oculos proponite, quae terra marique per quattuor et viginti annos passi sitis.
@@ -264,6 +265,17 @@
 21.54.3	nunc corpora curare tempus est.’ ita praetorium missum. mox cum delectis Mago aderat. ‘robora virorum cerno’ inquit Hannibal; ‘sed uti numero etiam, non animis modo valeatis, singuli vobis novenos ex turmis manipulisque vestri similes eligite. Mago locum monstrabit, quem insideatis: hostem caecum ad has belli artes habetis.’ ita mille equitibus Magoni,
 21.54.4	mille peditibus dimissis Hannibal prima luce Numidas equites transgressos Trebiam flumen obequitare iubet hostium portis iaculandoque in stationes elicere ad pugnam hostem, iniecto deinde certamine cedendo sensim citra flumen pertrahere.
 21.54.5	haec mandata Numidis; ceteris ducibus peditum equitumque praeceptum, ut prandere omnes iuberent, armatos deinde instratisque equis signum expectare.
+22.2.1	dum consul placandis Romae dis habendoque dilectu dat operam, Hannibal profectus ex hibernis, quia iam Flaminium consulem Arretium pervenisse fama erat,
+22.2.2	cum aliud longius, ceterum commodius ostenderetur iter, propiorem viam per paludes petit, qua fluvius Arnus per eos dies solito magis inundaverat.
+22.2.3	Hispanos et Afros et omne veterani robur exercitus admixtis ipsorum inpedimentis, necubi consistere coactis necessaria ad usus deessent, primos ire iussit,
+22.2.4	sequi Gallos, ut id agminis medium esset, novissimos ire equites, Magonem inde cum expeditis Numidis cogere agmen, maxime Gallos, si taedio laboris longaeque viae, ut est mollis ad talia gens, dilaberentur aut subsisterent, cohibentem.
+22.2.5	primi, qua modo praeirent duces, per praealtas fluvii ac profundas voragines hausti paene limo inmergentesque se tamen signa sequebantur.
+22.2.6	Galli neque sustinere se prolapsi neque adsurgere ex voraginibus poterant neque aut corpora animis aut animos spe sustinebant, alii fessa aegre trahentes membra,
+22.2.7	alii, ubi semel victis taedio animis procubuissent, inter iumenta et ipsa iacentia passim morientes; maximeque omnium vigiliae conficiebant per quadriduum iam et tres noctes toleratae.
+22.2.8	cum omnia obtinentibus aquis nihil, ubi in sicco fessa sternerent corpora,
+22.2.9	inveniri posset, cumulatis in aqua sarcinis insuper incumbebant aut iumentorum itinere toto prostratorum passim acervi tantum, quod extaret aqua, quaerentibus ad quietem parvi temporis necessarium cubile dabant.
+22.2.10	ipse Hannibal, aeger oculis ex verna primum intemperie variante calores frigoraque, elephanto qui unus superfuerat,
+22.2.11	quo altius ab aqua extaret, vectus, vigiliis tamen et nocturno umore palustrique caelo gravante caput, et quia medendi nec locus nec tempus erat, altero oculo capitur.
 22.4.7	Romanus clamore prius undique orto quam satis cerneret, se circumventum esse sensit, et ante in frontem lateraque pugnari coeptum est, quam satis instrueretur acies aut expediri arma stringique gladii possent.
 22.7.1	haec est nobilis ad Trasumennum pugna atque inter paucas memorata populi Romani clades. quindecim milia Romanorum in acie caesa;
 22.7.6	Romae ad primum nuntium cladis eius cum ingenti terrore ac tumultu concursus in forum populi est factus.
@@ -271,6 +283,21 @@
 22.11.4	edictoque proposito, ut, quibus oppida castellaque immunita essent, ut ii commigrarent in loca tuta, ex agris quoque demigrarent omnes regionis eius,
 22.11.5	qua iturus Hannibal esset, tectis prius incensis ac frugibus corruptis, ne cuius rei copia esset, ipse via Flaminia profectus obviam consuli exercituique cum ad Tiberim circa Ocriculum prospexisset agmen consulemque cum equitibus ad se progredientem, viatorem misit, qui consuli nuntiaret, ut sine lictoribus ad dictatorem veniret.
 22.11.6	qui cum dicto paruisset congressusque eorum ingentem speciem dictaturae apud cives sociosque vetustate iam prope oblitos eius imperii fecisset, litterae ab urbe allatae sunt, naves onerarias commeatum ab ostia in Hispaniam ad exercitum portantes a classe Punica circa portum Cosanum captas esse.
+22.16.1	postero die Poeni, quod viae inter bina castra erat, agmine conplevere.
+22.16.2	cum Romani sub ipso constitissent vallo haud dubie aequiore loco, successit tamen Poenus cum expeditis equitibusque ad lacessendum hostem. carptim Poeni et procursando recipiendoque sese pugnavere; restitit suo loco Romana acies.
+22.16.3	lenta pugna et ex dictatoris magis quam Hannibalis fuit voluntate, ducenti ab Romanis, octingenti hostium cecidere.
+22.16.4	inclusus inde videri Hannibal via ad Casilinum obsessa, cum Capua et Samnium et tantum ab tergo divitum sociorum Romanis commeatus subveheret, Poenus inter Formiana saxa ac Literni arenas stagnaque et per horridas silvas hibernaturus esset.
+22.16.5	nec Hannibalem fefellit suis se artibus peti. itaque cum per Casilinum euadere non posset petendique montes et iugum Calliculae superandum esset, necubi Romanus inclusum vallibus agmen adgrederetur,
+22.16.6	ludibrium oculorum specie terribile ad frustrandum hostem commentus principio noctis furtim succedere ad montes statuit. fallacis consilii talis apparatus fuit:
+22.16.7	faces undique ex agris collectae fascesque virgarum atque aridi sarmenti praeligantur cornibus boum, quos domitos indomitosque multos inter ceteram agrestem praedam agebat;
+22.16.8	ad duo milia ferme boum effecta; Hasdrubalique negotium datum, ut nocte id armentum accensis cornibus ad montis ageret, maxime, si posset, super saltus ab hoste insessos.
+22.17.1	primis tenebris silentio mota castra; boves aliquanto ante signa acti.
+22.17.2	ubi ad radices montium viasque angustas ventum est, signum extemplo datur, ut accensis cornibus armenta in adversos concitentur montes; et metus ipse relucentis flammae a capite calorque iam ad vivum ad imaque cornua veniens velut stimulatos furore agebat boves.
+22.17.3	quo repente discursu haud secus quam silvis montibusque accensis omnia circa virgulta uisa ardere, capitumque irrita quassatio excitans flammam hominum passim discurrentium speciem praebebat.
+22.17.4	qui ad transitum saltus insidendum locati erant, ubi in summis montibus ac super se quosdam ignes conspexere, circumventos se esse rati praesidio excessere; qua minime densae micabant lammae, velut tutissimum iter petentes summa montium iuga, tamen in quosdam boves palatos a suis gregibus inciderunt. et primo cum procul cernerent, veluti flammas spirantium miraculo attoniti constiterunt;
+22.17.5	deinde ut humana apparuit fraus,
+22.17.6	tum vero, insidias rati esse, cum maiore tumultu concitant se in fugam. levi quoque armaturae hostium incurrere; ceterum nox aequato timore neutros pugnam incipientis ad lucem tenuit.
+22.17.7	interea toto agmine Hannibal transducto per saltum et quibusdam in ipso saltu hostium oppressis in agro Allifano posuit castra.
 22.49.6	Gnaeus Lentulus tribunus militum cum praetervehens equo sedentem in saxo cruore oppletum consulem vidisset,
 22.49.7	‘Luci Aemili,’ inquit ‘quem unum insontem culpae cladis hodiernae dei respicere debent, cape hunc equum, dum et tibi virium aliquid superest et comes ego te tollere possum ac protegere.
 22.49.8	ne funestam hanc pugnam morte consulis feceris; etiam sine hoc lacrimarum satis luctusque est.’ ad ea consul:
@@ -299,10 +326,29 @@
 31.30.2	deploraverunt vastationem populationemque miserabilem agrorum: neque id se queri, quod hostilia ab hoste passi forent; esse enim quaedam belli iura, quae ut facere, ita pati sit fas:
 31.30.3	sata exuri, dirui tecta, praedas hominum pecorumque agi misera magis quam indigna patienti esse;
 33.24.9	mille adscribi iussi, dum ne quis in eo numero esset, qui post Publium Cornelium et Tiberium Sempronium consules hostis fuisset.
+35.19.1	Hannibal non adhibitus est in consilium, propter conloquia cum Villio suspectus regi et in nullo postea honore habitus. primo eam contumeliam tacitus tulit;
+35.19.2	deinde melius esse ratus et percunctari causam repentinae alienationis et purgare se, tempore apto quaesita simpliciter iracundiae causa auditaque ‘pater Hamilcar’ inquit,
+35.19.3	‘antioche, parvum admodum me, cum sacrificaret, altaribus admotum iureiurando adegit numquam amicum fore populi Romani.
+35.19.4	sub hoc sacramento sex et triginta annos militavi; hoc me in pace patria mea expulit; hoc patria extorrem in tuam regiam adduxit; hoc duce, si tu spem meam destitueris, ubicumque vires, ubi arma esse sciam, inveniam, toto orbe terrarum quaerens, aliquos Romanis hostis.
+35.19.5	itaque si quibus tuorum meis criminibus apud te crescere libet, aliam materiam crescendi ex me quaerant.
+35.19.6	odi odioque sum Romanis. id me verum dicere pater Hamilcar et dii testes sunt. proinde cum de bello Romano cogitabis, inter primos amicos Hannibalem habeto; si qua res te ad pacem compellet, in id consilium alium, cum quo deliberes, quaerito.’
+35.19.7	non movit modo talis oratio regem, sed etiam reconciliavit Hannibali. ex consilio ita discessum est, ut bellum gereretur.
 35.25.4	quam ab Roma revertissent legati, ut, quid senatui placeret, scirent, post reditum legatorum et Sicyonem concilium edixerunt et legatos ad T. Quinctium miserunt, qui consilium ab eo peterent.
 36.36.4	locaverant aedem faciendam ex senatus consulto M. Livius C. Claudius censores M. Cornelio P. Sempronio consulibus; tredecim annis postquam locata erat, dedicavit eam M. Iunius Brutus, ludique ob dedicationem eius facti, quos primos scenicos fuisse Antias Valerius est auctor, Megalesia appellatos.
 38.11.9	‘quae urbes, qui agri, qui homines Aetolorum iuris aliquando fuerunt, qui eorum T. Quinctio Cn. Domitio consulibus postve eos consules aut armis subacti aut voluntate in dicionem populi Romani venerunt, ne quem eorum Aetoli recepisse velint; Oeniadae cum urbe agrisque Acarnanum sunto.’ his legibus foedus ictum cum Aetolis est.
 38.33.11	sexaginta tres postero die comprehensi, a quibus praetor vim arcuerat, non quia salvos vellet, sed quia perire causa indicta nolebat, obiecti multitudini iratae, cum aversis auribus pauca locuti essent, damnati omnes et traditi sunt ad supplicium.
 39.40.9	et exercuerunt eum et ipse exercuit eas; nec facile dixeris, utrum magis presserit eum nobilitas, an ille agitaverit nobilitatem.
+39.51.1	ad Prusiam regem legatus T. Quinctius Flamininus venit, quem suspectum Romanis et receptus post fugam Antiochi Hannibal et bellum adversus Eumenem motum faciebat.
+39.51.2	ibi seu quia a Flaminino inter cetera obiectum Prusiae erat hominem omnium, qui viverent, infestissimum populo Romano apud eum esse, qui patriae suae primum, deinde fractis eius opibus Antiocho regi auctor belli adversus populum Romanum fuisset;
+39.51.3	seu quia ipse Prusias, ut gratificaretur praesenti Flaminino Romanisque, per se necandi aut tradendi eius in potestatem consilium cepit; a primo colloquio Flaminini milites extemplo ad domum Hannibalis custodiendam missi sunt.
+39.51.4	semper talem exitum vitae suae Hannibal prospexerat animo et Romanorum inexpiabile odium in se cernens, et fidei regum nihil sane confisus: Prusiae vero levitatem etiam expertus erat; Flaminini quoque adventum velut fatalem sibi horruerat.
+39.51.5	ad omnia undique infesta ut iter semper aliquod praeparatum fugae haberet, septem exitus domo fecerat, et ex iis quosdam occultos, ne custodia saepirentur.
+39.51.6	sed grave imperium regum nihil inexploratum, quod vestigari volunt, efficit. totius circuitum domus ita custodiis complexi sunt, ut nemo inde elabi posset.
+39.51.7	Hannibal, postquam est nuntiatum milites regios in vestibulo esse, postico, quod devium maxime atque occultissimi exitus erat,
+39.51.8	fugere conatus, ut id quoque occursu militum obsaeptum sensit et omnia circa clausa custodiis dispositis esse venenum, quod multo ante praeparatum ad tales habebat casus, poposcit.
+39.51.9	‘liberemus’ inquit ‘diuturna cura populum Romanum, quando mortem senis exspectare longum censent.
+39.51.10	nec magnam nec memorabilem ex inermi proditoque Flamininus victoriam feret. mores quidem populi Romani quantum mutaverint, vel hic dies argumento erit.
+39.51.11	horum patres Pyrrho regi, hosti armato, exercitum in Italia habenti, ut a veneno caveret praedixerunt: hi legatum consularem, qui auctor esset Prusiae per scelus occidendi hospitis, miserunt.’
+39.51.12	exsecratus deinde in caput regnumque Prusiae, et hospitales deos violatae ab eo fidei testes invocans, poculum exhausit. hic vitae exitus fuit Hannibalis.
 40.35.13	rebellatricem confecisse. paucae civitates, ut quidem ego audio, quas vicina maxime hiberna premebant, in ius dicionemque venerunt; ulteriores in armis sunt. quae cum ita sint,
 40.35.14	ego iam hinc praedico, patres conscripti, me exercitu eo, qui nunc est, rem publicam administraturun: si deducat secum Flaccus legiones, loca pacata me ad hibernacula lecturum neque novum militem ferocissimo hosti obiecturum.’

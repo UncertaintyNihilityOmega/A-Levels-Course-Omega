@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-21 · WRITE P15 · lat.p.study (8,833 words) and lat.p.roscius (8,273 words); no new widget: lat-timeline (prose; prose+cicero) and lat-point (prose, start 2) probed clean; 3 hand SVG figures (data/p15_figs.py); roscius.txt gained sections 1-4, 33-36, 70-71 (accusative plurals changed by hand); plan corrections and facts beyond FACTS (proof structure 37-82/83-121/122-142, 1.48 km mile, scholarly doubts) in the Writer's notes of packages/P15.md
+Last: 2026-12-21 · REVIEW P12, P14, P15, P16 · 1 item (composition2 needs a second full passage and a whole marked script); fixed: composition style-mark rule from OCR 2022/2023 mark schemes (FACTS 3), Level 1-2 descriptors from OCR's 2023 grids (FACTS 4), lat-point wrong-name message, proof division 83-123/124-142 (text, figure, check), 18 hunc = client with note (Roscius 76 and 124 saved), DECRETVM typo, Livy 2.12 punctuation, consuleremus label; COURSE rule on set-text length and pronoun reference
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,12 +16,12 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: reviewed 2026-12-18
 - P10: reviewed 2026-12-18
 - P11: reviewed 2026-12-18
-- P12: written 2026-12-18
+- P12: reviewed 2026-12-21
 - P13: reviewed 2026-12-18
-- P14: written 2026-12-18
-- P15: written 2026-12-21
-- P16: written 2026-12-21
-- P17: open
+- P14: reviewed 2026-12-21
+- P15: reviewed 2026-12-21
+- P16: reviewed 2026-12-21
+- P17: writing 2026-12-21
 - P18: open
 - P19: open
 - P20: open

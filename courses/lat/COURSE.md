@@ -64,6 +64,9 @@ dates, text lengths and the syllabus are in FACTS.md: grep it, quote from it.
 - Word help: a `**Words.**` paragraph, `*word* meaning · *word* meaning`, grouped by section. No four-column vocabulary tables (too wide on phones). Tables have at most 5 short columns.
 - **Set-text chapters print all the prescribed Latin**, passage by passage (40–90 words or 8–16 lines), each with: words → our translation → "What it says" → "How it works" (3–6 style points in the five-step pattern) → questions from families 1–3 with answers.
   The reader must be able to learn the text from the chapter alone.
+  Length: a set-text chapter on 800–1,200 Latin words may run to 14,000–17,000 words, because every line is taught (P16 was reviewed and kept). Stay inside it by
+  keeping each passage to that pattern, 2–4 questions a passage, and never repeating the background chapter or the method of `lat.l.commentary`: link them.
+  Where a pronoun's reference is not obvious (*hic* the client, *iste* the opponent, a *hunc* that could be either), say in the translation or a note whom it means.
 - **The passage plans and the summaries of the English parts in packages P15–P26 are a guide, not a source.** Before you write, check every division, line or chapter number, quoted word and style point in the plan against the Latin in data/texts, and every event of a part read in English against a full text (the Latin or a public-domain translation from the link list). Where the plan is wrong, follow the text and say so in the Writer's notes.
 - Each set-text chapter has at least: two 5-mark translations marked by section, six short questions, one full 15-mark question with a Level 3 answer and a Level 5 answer, a spot-the-weak-paragraph, quiz, checklist, recap.
 

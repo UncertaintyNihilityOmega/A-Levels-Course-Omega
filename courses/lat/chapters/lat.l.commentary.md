@@ -54,10 +54,10 @@ The examiners place an answer in a level and then choose a mark inside it. They 
 | 5 | 13–15 | a range of perceptive points, each well developed; examples well chosen, accurate and exact; convincing conclusions; a line of reasoning that runs through the whole answer |
 | 4 | 10–12 | relevant points, with good development |
 | 3 | 7–9 | reasonable points, with some development |
-| 2 | 4–6 | fewer points, or points that are named but not developed |
-| 1 | 1–3 | one or two comments, often only about the story |
+| 2 | 4–6 | limited engagement with the question; limited points with little development and a weak conclusion; few examples from the passage |
+| 1 | 1–3 | very limited engagement; points of little relevance, with little evidence from the passage |
 
-The descriptors for Levels 5, 4 and 3 follow the mark scheme. The lines for Levels 2 and 1 are only our reading of the numbers. Notice what the top descriptor says: "a line of reasoning". A Level 5 answer is not a list of nice remarks. Each point helps to answer the question, and the last sentence says the answer.
+The descriptors are our paraphrase of OCR's grid (Levels 1 and 2 as worded in the June 2023 mark scheme; June 2025 has the same levels and marks). Notice what the top descriptor says: "a line of reasoning". A Level 5 answer is not a list of nice remarks. Each point helps to answer the question, and the last sentence says the answer.
 
 :::exam What the examiners asked for in June 2025
 These are the points of the examiners' advice for the 15-mark questions, in our words.

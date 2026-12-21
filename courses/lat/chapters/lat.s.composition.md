@@ -42,7 +42,7 @@ Translating a passage of English into Latin prose. It is marked for accuracy sec
 | Marks | 9 sections of 5 = 45, and up to 5 more for style, 50 in all |
 | Help given | names, and a few words, with their parts in brackets |
 | Not allowed | a dictionary |
-| Style marks | one for each good feature (subordination, connection, word order, word choice); the same kind of improvement counts once |
+| Style marks | one for each good feature (subordination, connection, word order, word choice); the same kind of improvement counts once, but different methods of subordination and different connecting words each count |
 
 **Accuracy comes first.** The examiners' advice is to write accurate, standard Latin and not to copy English idiom word for word. Style marks are extra, and they never rescue a section with wrong grammar. You can only score style marks with sentences that are correct anyway. Style is the subject of [Prose composition (2)](#lat.s.composition2). In this chapter you learn to write every sentence right.
 

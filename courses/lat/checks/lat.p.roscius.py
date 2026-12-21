@@ -14,7 +14,7 @@ km = 56 * 1.48; eq('km', round(km), 83); eq('km an hour', round(km / 10, 1), 8.3
 eq('age at trial', 106 - 80, 26); eq('years to consulship', 80 - 63, 17)
 eq('farms left', 13 - 3, 10)
 # the speech: the parts tile sections 1-154 exactly
-parts = [(1, 14), (15, 29), (30, 36), (37, 82), (83, 121), (122, 142), (143, 154)]
+parts = [(1, 14), (15, 29), (30, 36), (37, 82), (83, 123), (124, 142), (143, 154)]
 for (a, b), (c, d) in zip(parts, parts[1:]): eq(f'{b}+1', b + 1, c)
 eq('first', parts[0][0], 1); eq('last', parts[-1][1], 154); has(md, '154 sections')
 # the bars of the figure: the x positions of the parts follow section numbers (scale 220/154 from x = 112)

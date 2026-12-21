@@ -32,7 +32,7 @@ has(md, '56 × 1.48 km, about 83 km', '5.6 Roman miles an hour', 'about 8 km an 
 eq('thirteen estates', 10 + 3, 13); eq('left after Capito', 13 - 3, 10); has(md, '10 + 3 = 13', '13 − 3 = 10')
 
 # the decree heading is in the text and printed
-assert 'dECRETVM DECVRIONVM' in T['25']; has(md, 'DECRETVM DECVRIONVM')
+assert 'DECRETVM DECVRIONVM' in T['25']; has(md, 'DECRETVM DECVRIONVM')
 
 n = quotes(md, 'roscius', ours=['dixit se venturum esse'])
 assert n >= 100, n

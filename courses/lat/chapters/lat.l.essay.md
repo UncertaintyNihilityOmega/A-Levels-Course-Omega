@@ -62,8 +62,10 @@ An essay of exact facts with no argument does well on AO2 and badly on AO3. An e
 | 5 | 17–20 | very detailed knowledge and thorough understanding of text and context; a wide range of relevant points, very well supported by exact examples; cogent conclusions |
 | 4 | 13–16 | detailed, sound knowledge; a range of points, well supported |
 | 3 | 9–12 | some knowledge; some relevant points |
-| 2 | 5–8 | fewer points, thinly supported (our reading of the numbers) |
-| 1 | 1–4 | one or two comments (our reading of the numbers) |
+| 2 | 5–8 | limited knowledge; a limited response with some points, narrow in scope, only now and then supported by examples or simply asserted; a limited conclusion |
+| 1 | 1–4 | very limited knowledge; little or no engagement with the question, points of little relevance |
+
+(Levels 1 and 2 as worded in OCR's June 2023 mark scheme; the levels and marks are the same in June 2025.)
 
 The mark schemes set two **ceilings**, and both are easy to avoid.
 

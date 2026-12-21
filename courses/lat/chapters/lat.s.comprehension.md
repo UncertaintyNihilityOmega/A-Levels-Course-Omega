@@ -373,7 +373,7 @@ Q: [3 marks] Give the present infinitive of (a) *egressi* (part 5), (b) *agebant
 A: (a) *egredī* **1**, from the deponent *egredior*. (b) *agere* **1**: the infinitive of the dictionary entry, even though the form is passive. (c) *rumpere* **1**.
 
 Q: [2 marks] Explain why (a) *debeam* (part 1) and (b) *consuleremus* (part 7) are subjunctive.
-A: (a) Indirect question after *dubito*: 'whether I ought to call it …' **1**. (b) Result clause after *committo ut*: 'that we should look to our own safety' **1**.
+A: (a) Indirect question after *dubito*: 'whether I ought to call it …' **1**. (b) Result clause after *committo ut* (a noun clause of result: *committo ut* 'I let it happen that'): 'that we should look to our own safety' **1**.
 
 Q: [2 marks] Which part of the verb are (a) *quassatis* (part 3) and (b) *resorberi* (part 6)?
 A: (a) Perfect participle (passive), ablative plural neuter, in an ablative absolute with *tectis* **1**. (b) Present infinitive passive **1**.

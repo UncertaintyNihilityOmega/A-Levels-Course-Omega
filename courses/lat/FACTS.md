@@ -72,6 +72,12 @@ If a chapter needs a fact that is not here, verify it, use it in that chapter on
   The specification says at least 100 words of English; the 2025 paper printed **149** (space-separated). Names and a few words are given with their parts.
   **9 sections of 5 = 45**, plus up to **5 marks for style**, one for each good feature (subordination, connection, word order, word choice);
   the same type of improvement counts once.
+  Mark schemes of June 2022 and June 2023 (read 21 Dec 2026), same wording: each section is marked on the 5-mark translation grid (5 accurate, one slight error
+  allowed; 4 mostly correct; 3 more than half right; 2 less than half right; 1 little recognisable relation to the English; 0), by the proportion of sense;
+  "major" or "slight" matters only between 5 and 4; fundamental errors of construction are always major. Style: up to 5, "each type of improvement (e.g.
+  promotion of subject to first word; *igitur* as 2nd word) should be rewarded once only", **except** that different methods of subordination each count,
+  and so do different connecting words (*enim, itaque*); "especially apt" wording earns a mark; a deserving feature may be rewarded even where a slight
+  error occurs.
 - Paper versus specification: no conflict. The specification's order (A comprehension, B composition) is the paper's.
 
 ### Papers 3 and 4: one question from each section (75 marks)
@@ -103,6 +109,9 @@ Omitting *autem* is ignored. A successful paraphrase of a construction is not an
 
 **15-mark question (AO3):** L5 13–15 · L4 10–12 · L3 7–9 · L2 4–6 · L1 1–3. Level 5: a range of perceptive points, very well developed, convincing conclusions, examples well
 selected, accurate and precise, a sustained line of reasoning. Level 4: relevant points, good development. Level 3: reasonable points, some development. Best fit.
+Levels 2 and 1 (H443/03 mark scheme June 2023, read 21 Dec 2026): L2 limited engagement, limited points with little development, a weak conclusion, few
+examples; L1 very limited engagement, points of little relevance with little evidence. Essay L2: limited knowledge; some points, narrow in scope, occasionally
+supported or unsupported assertions, a limited conclusion; L1: very limited knowledge, little or no engagement, points of little relevance.
 
 **20-mark essay (AO2 10 + AO3 10):** L5 17–20 · L4 13–16 · L3 9–12 · L2 5–8 · L1 1–4. Level 5: very detailed knowledge and thorough understanding of text and context (AO2); a wide range
 of relevant points, very well supported by precise examples, cogent conclusions (AO3). Level 4: detailed, sound, a range, well supported. Level 3: some knowledge, some relevant points.

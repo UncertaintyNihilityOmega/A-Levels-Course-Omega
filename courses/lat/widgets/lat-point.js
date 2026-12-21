@@ -27,7 +27,7 @@
   function rate(n, e, l) {
     if (n == null || e == null || l == null) return { key: 'open', words: 'Choose a name, an explanation and a link, and the point will be rated here.' };
     if (e === 0) return { key: 'wrong', words: 'This says something about the effect that the Latin does not support: Level 1 to 2. Go back to the translation and ask what the phrase really says.' };
-    if (n === 0) return { key: 'badname', words: 'The explanation may be useful, but the feature you named is not in this phrase: Level 2 to 3. A wrong name shows that you have not seen what the Latin does.' };
+    if (n === 0) return { key: 'badname', words: (e === 2 && l === 2) ? 'The explanation and the link are good, but the feature you named is not in this phrase: Level 2 to 3. A wrong name shows that you have not seen what the Latin does.' : 'The feature you named is not in this phrase: Level 2 at best. A wrong name shows that you have not seen what the Latin does; the explanation and the link need work too.' };
     if (e === 1) return { key: 'generic', words: 'This names the feature but says only something general about what it does: Level 2 to 3. Say what it does in this passage (the picture, the pace, the mood, the argument).' };
     if (l === 0) return { key: 'offlink', words: 'This explains the Latin but answers a different question: Level 3. Tie the explanation to the question, in its own words.' };
     if (l === 1) return { key: 'weaklink', words: 'A good explanation, but the link is vague or only repeats the story: Level 3 to 4. Say how the effect answers the question.' };

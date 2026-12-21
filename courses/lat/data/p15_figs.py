@@ -58,7 +58,7 @@ def family():
 def speech():
     f = Fig(340, 236); X0, K = 112, 220 / 154
     xs = lambda a: X0 + (a - 1) * K; xe = lambda b: X0 + b * K
-    for lab, a, b in (('E', 1, 14), ('N', 15, 29), ('', 30, 36), ('A1', 37, 82), ('A2', 83, 121), ('A3', 122, 142), ('P', 143, 154)):
+    for lab, a, b in (('E', 1, 14), ('N', 15, 29), ('', 30, 36), ('A1', 37, 82), ('A2', 83, 123), ('A3', 124, 142), ('P', 143, 154)):
         f.rect(round(xs(a), 1), 28, round(xe(b) - xs(a), 1), 26, 'f2 s-acc sw2', 2)
         if lab: f.text(round((xs(a) + xe(b)) / 2, 1), 46, lab, 'middle')
     f.text(8, 46, 'The speech')
@@ -66,9 +66,9 @@ def speech():
     for name, y, rs in rows:
         f.text(8, y + 11, name)
         for a, b in rs: f.rect(round(xs(a), 1), y, max(round(xe(b) - xs(a), 1), 3), 14, 'f1 s-acc sw2' if 'Latin' in name else 'fa s-acc sw2', 2)
-    for i, t in enumerate(('E opening 1\u201314 \u00b7 N story 15\u201329', 'A1 the charge 37\u201382 \u00b7 A2 the Roscii 83\u2013121', 'A3 Chrysogonus 122\u2013142 \u00b7 P ending 143\u2013154', 'Sections 30\u201336: the turn and the plan')):
+    for i, t in enumerate(('E opening 1\u201314 \u00b7 N story 15\u201329', 'A1 the charge 37\u201382 \u00b7 A2 the Roscii 83\u2013123', 'A3 Chrysogonus 124\u2013142 \u00b7 P ending 143\u2013154', 'Sections 30\u201336: the turn and the plan')):
         f.text(8, 168 + 20 * i, t)
-    return f, f.svg('A bar for the whole speech, sections 1 to 154: the opening 1 to 14, the story 15 to 29, a turn and plan 30 to 36, the charge 37 to 82, the Roscii 83 to 121, Chrysogonus 122 to 142 and the ending 143 to 154. Under it three bars: Group 1 Latin 5 to 29; Group 2 Latin 29 to 32 and 37 to 57; Group 2 English 35 to 36 and 58 to 78.',
+    return f, f.svg('A bar for the whole speech, sections 1 to 154: the opening 1 to 14, the story 15 to 29, a turn and plan 30 to 36, the charge 37 to 82, the Roscii 83 to 123, Chrysogonus 124 to 142 and the ending 143 to 154. Under it three bars: Group 1 Latin 5 to 29; Group 2 Latin 29 to 32 and 37 to 57; Group 2 English 35 to 36 and 58 to 78.',
         'The speech in sections, and which sections each group reads. The bars follow the section numbers, not the length in words.', 'fig small')
 if __name__ == '__main__':
     import sys

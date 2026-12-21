@@ -29,7 +29,7 @@ A: A relative pronoun at the start of a sentence that links it to the one before
 The June 2025 paper printed **149 words** of English, divided into **9 sections of 5 marks = 45**, and gave up to **5 more marks for the style** of the translation. The specification asks for at least 100 words. A few words and the names are given with their parts. You write on your own, with no dictionary.
 
 :::def Style (in prose composition)
-The quality of the Latin beyond its accuracy: how a translation is built from subordinate clauses and participles, how sentences are joined, how words are ordered and which words are chosen. It earns up to 5 extra marks in Section B, one for each good feature, and the same kind of feature counts once.
+The quality of the Latin beyond its accuracy: how a translation is built from subordinate clauses and participles, how sentences are joined, how words are ordered and which words are chosen. It earns up to 5 extra marks in Section B, one for each good feature, and the same kind of feature counts once (different methods of subordination and different connecting words are separate kinds).
 :::
 
 :::def Historic infinitive
@@ -43,10 +43,10 @@ A present infinitive used in place of an imperfect or perfect indicative in a st
 | word order | verb last; the important word first; the name early |
 | word choice | an idiom in place of a copy of the English; a strong verb; *nec* in place of *et non* |
 
-Each good feature earns a mark, and **the same kind of improvement counts once**. Two ablative absolutes earn one subordination mark between them, not two. So you aim for **one clean example of each kind**, not a hundred of the same.
+Each good feature earns a mark, and **the same kind of improvement counts once**. Two ablative absolutes earn one mark between them, not two. OCR's mark schemes (2022 and 2023) name two exceptions: **different methods of subordination** each count (an ablative absolute, a *cum* clause, a participle agreeing with the subject), and so do **different connecting words** (*igitur*, *tamen*, *enim*, a connecting relative). Wording that is especially apt for the story can also earn a mark. So you aim for **one clean example of each kind**, not a hundred of the same.
 
 :::warn Accuracy first
-OCR's examiners advise accurate, standard Latin. A style feature on top of a wrong sentence earns nothing. A short, correct sentence with *tamen* in it earns more than a fancy sentence with a wrong ending. Each of the moves below is a **choice**: if you are not sure of a form, use the plain version.
+OCR's examiners advise accurate, standard Latin. A style feature whose own grammar is wrong earns nothing (a slight error elsewhere in the section does not cancel a good feature, but a broken construction does). A short, correct sentence with *tamen* in it earns more than a fancy sentence with a wrong ending. Each of the moves below is a **choice**: if you are not sure of a form, use the plain version.
 :::
 
 :::tip A plan for 75 minutes
@@ -175,13 +175,13 @@ It is correct. Every sentence would earn its marks. It earns no style marks, bec
 :::key The style features in the finished version
 | Kind | Where | Counts |
 |---|---|---|
-| subordination | *petita … abdito* (ablative absolutes), *cum … venisset*, *nesciens*, *comprehensum* | once |
-| connection | *autem*, the connecting relative *quem* | once |
+| subordination | *petita … abdito* (ablative absolutes), *cum … venisset*, *nesciens*, *comprehensum* | once for each method: up to 3 |
+| connection | *autem*, the connecting relative *quem* | once for each word: up to 2 |
 | word order | verb last in each clause; the name *Porsinna* first | once |
 | word choice | *alium pro rege* ('another in place of the king') for 'the wrong man'; *interfecit* for 'killed' | once |
 | variety | the gerundive of purpose *ad regem occidendum* | once |
 
-That is five different kinds, so up to 5 style marks. Our version has a lot of features, because we put them there to teach. A real script gets its marks from fewer. **Do not add a feature that you are not sure of.**
+That is more than enough for the 5 style marks, which is the most a script can earn. Our version has a lot of features, because we put them there to teach. A real script gets its marks from fewer. **Do not add a feature that you are not sure of.**
 :::
 
 Check each change against the seven checks of the previous chapter. *quem … comprehensum* agrees with Mucius; *nesciens* is a present participle with an indirect question (*uter rex esset*); *abdito* agrees with *gladio*, which is not the subject or object of *profectus est*; *profectus est* is deponent.
@@ -250,10 +250,10 @@ A: A model, with the accepted alternatives, and the style features marked. **Sec
 **Section 7.** *mox tamen virtutem eius mirari coepit, promisitque se eam intactam domum remissurum esse, si Romani eam reddidissent.* *eius* is 'of her', not the king's own, so not *suam*. The promise needs a future infinitive. **5**
 **Section 8.** *Romani fidem servaverunt, rex autem, virginem honorare cupiens, nonnullos obsides eam eligere iussit.* *iubeo* takes the accusative and the infinitive. **5**
 **Section 9.** *illa pueros electos secum domum duxit.* *electos* agrees with the object *pueros*, and so saves a second main verb. Also correct: *pueros elegit et secum domum duxit*. **5**
-**Style.** Subordination: *pace facta*, *custodibus deceptis*, *quibus auditis*, *virginem honorare cupiens* (one mark for the kind). Connection: *inter quos*, *tamen*, *autem* (one mark). Word order: the verb last in each clause, and *mox tamen* with the short word first (one mark). Word choice: *foedus pro rupto habiturum* in place of a word-for-word copy of 'regard as broken' (one mark). Variety: the gerundive of purpose *ad Cloeliam repetendam* (one mark). Five kinds, so five style marks. **5**
+**Style.** Subordination: the ablative absolutes *pace facta*, *custodibus deceptis*, *quibus auditis* (one method), and the participle *virginem honorare cupiens* (another). Connection: *inter quos*, *tamen*, *autem* (different words, each may count). Word order: the verb last in each clause. Word choice: *foedus pro rupto habiturum* in place of a word-for-word copy of 'regard as broken'. The gerundive of purpose *ad Cloeliam repetendam*. Far more than five features, and 5 is the most the style marks give. **5**
 :::
 
-The model is ours: there can be other correct versions, and the real mark scheme lists them for a real paper. Mark your own script section by section. Give a section 5 only when you can find no wrong ending, tense or case in it. Then count your style features: one for each kind.
+The model is ours: there can be other correct versions, and the real mark scheme lists them for a real paper. Mark your own script section by section. Give a section 5 only when you can find no wrong ending, tense or case in it. Then count your style features: one for each kind, one for each different method of subordination and each different connecting word, and never more than 5.
 
 :::eg Two scripts for section 7, with marks
 **The English.** 'Soon, however, he began to admire her courage, and promised that he would send her home untouched if the Romans returned her.'
@@ -288,7 +288,7 @@ A script for section 3 and part of section 4 reads: *Cloelia custodibus deceptis
 - **Subordination:** *custodibus deceptis* and *hostibus … iacientibus*, two ablative absolutes. They count once.
 - **Connection:** the connecting relative *quae*, 'and they'. One feature.
 
-So the script earns two kinds of style feature, if the Latin round them is correct. It would not earn a third mark by adding another ablative absolute: for a different kind, add something of a different kind, such as an idiom (word choice) or a gerundive of purpose (variety).
+So the script earns two style features, if the Latin round them is correct. It would not earn a third mark by adding another ablative absolute. A different method of subordination would count (a *cum* clause, a participle agreeing with the subject), and so would something of a different kind, such as an idiom (word choice).
 :::
 
 ## A ten-minute check
@@ -357,7 +357,7 @@ A: *circiter triginta milia militum ab hostibus interfecta sunt.* **5** (*interf
 Q: [5 marks] ★★ 'The old man hoped to recover his strength before winter.' (*senex, senis* · *vīrēs, vīrium* (f pl) strength · *recuperō, recuperāre, recuperāvī* I recover · *hiems, hiemis* (f) winter · *ante* + accusative) Our marks: 1 each for *se*, the future infinitive, the right word for strength, *ante hiemem*, and the verb *sperabat* (or *speravit*).
 A: *senex se vires ante hiemem recuperaturum esse sperabat.* **5**. *vires* is the plural of *vis*, 'strength'. *sperabat recuperare* is a major error.
 
-Q: [5 marks] ★★★ 'The general, who had been warned by a scout, led his army back to the camp, because he feared that the enemy would attack at night.' (*dux* · *explōrātor* · *moneō* · *redūcō, redūcere, redūxī, reductus* · *exercitus* · *castra* · *timeō* · *hostis* · *oppugnō, oppugnāre* · *nox, noctis* (f)) Our marks: 1 each for the participle or relative clause with agent *ab explorators*; *reduxit*; *in castra*; the fearing clause with *ne* and the right tense; *nocte*.
+Q: [5 marks] ★★★ 'The general, who had been warned by a scout, led his army back to the camp, because he feared that the enemy would attack at night.' (*dux* · *explōrātor* · *moneō* · *redūcō, redūcere, redūxī, reductus* · *exercitus* · *castra* · *timeō* · *hostis* · *oppugnō, oppugnāre* · *nox, noctis* (f)) Our marks: 1 each for the participle or relative clause with agent *ab exploratore*; *reduxit*; *in castra*; the fearing clause with *ne* and the right tense; *nocte*.
 A: *dux ab exploratore monitus exercitum in castra reduxit, quod timebat ne hostes nocte oppugnarent.* **5**. *monitus* is passive and agrees with *dux*; the doer is *ab exploratore* ('by', a person). After *timebat* the fearing clause has the imperfect subjunctive.
 :::
 
@@ -374,9 +374,9 @@ A: *rex timebat ut filius senatoribus crederet, amicosque suos eum curare iussit
 ? How many style marks can a script earn?
 - 1
 - 4
-+ up to 5, for each different good feature, with the same kind counting once
++ up to 5, one for each different good feature
 - 9
-> The mark scheme gives up to 5 style marks, and the same type of improvement counts once.
+> The mark scheme gives up to 5 style marks. The same type of improvement counts once, but different methods of subordination and different connecting words each count.
 
 ? Which style move turns two main verbs into one?
 - word order
@@ -411,7 +411,7 @@ A: *rex timebat ut filius senatoribus crederet, amicosque suos eum curare iussit
 + get every sentence correct first, then add one clean example of each kind
 - use only the historic infinitive
 - leave all style until the first line
-> Accuracy first. A style feature on a wrong sentence earns nothing.
+> Accuracy first. A style feature whose own grammar is wrong earns nothing.
 :::
 
 :::checklist What you can now do
@@ -427,8 +427,8 @@ A: *rex timebat ut filius senatoribus crederet, amicosque suos eum curare iussit
 :::
 
 :::recap
-- Section B: 149 words in 2025, 9 sections of 5 = 45, plus up to 5 marks for style. The same kind of improvement counts once.
-- Accuracy first. A style feature on a wrong sentence earns nothing.
+- Section B: 149 words in 2025, 9 sections of 5 = 45, plus up to 5 marks for style. The same kind of improvement counts once; different methods of subordination and different connecting words each count.
+- Accuracy first. A style feature whose own grammar is wrong earns nothing.
 - Five moves: **subordinate** (participle, ablative absolute, *cum*), **connect** (relative, *igitur*, *tamen*, *nam*, *autem*), **order** (verb last, emphasis first, name early), **choose** (idiom, strong verb, *nec*), **vary** (historic infinitive, gerundive of purpose, *quam ut*).
 - Work in two passes: a correct plain draft, then one clean feature of each kind.
 - Pitfalls: *spero* + future infinitive; *vires* ('strength') not *vis*; *maiorem* not *meliorem*; *suus* for the subject's own, *eius* for someone else's; *quinquaginta milia* + genitive.
