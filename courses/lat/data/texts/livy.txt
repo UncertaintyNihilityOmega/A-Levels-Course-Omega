@@ -318,14 +318,103 @@
 27.19.1	Hasdrubal, iam antequam dimicaret pecunia rapta elephantisque praemissis, quam plurimos poterat de fuga excipiens praeter Tagum flumen ad Pyrenaeum tendit.
 27.24.7	C. Hostilium cum cetero exercitu placuit totam provinciam peragrare et cavere, ne qua occasio novare cupientibus res daretur.
 27.42.1	nondum Hannibal e castris exierat, cum pugnantium clamorem audivit. itaque excitus tumultu raptim ad hostem copias agit.
+30.19.1	Mago proximae silentio noctis profectus, quantum pati viae per vulnus poterat itineribus extentis, ad mare in Ligures Ingaunos pervenit.
+30.19.2	ibi eum legati ab Carthagine paucis ante diebus in sinum Gallicum adpulsis navibus adierunt iubentes primo quoque tempore in Africam traicere;
+30.19.3	id et fratrem eius Hannibalem - nam ad eum quoque isse legatos eadem iubentes - facturum; non in eo esse Carthaginiensium res, ut Galliam atque Italiam armis obtineant.
+30.19.4	Mago non imperio modo senatus periculoque patriae motus, sed metuens etiam, ne victor hostis moranti instaret, Liguresque ipsi, relinqui Italiam a Poenis cernentes, ad eos, quorum mox in potestate futuri essent,
+30.19.5	deficerent, simul sperans leniorem in navigatione quam in via iactationem vulneris fore et curationi omnia commodiora, impositis copiis in naves profectus, vixdum superata Sardinia ex vulnere moritur. naves quoque aliquot Poenorum disiectae in alto a classe Romana, quae circa Sardiniam erat, capiuntur.
+30.19.6	haec terra marique in parte Italiae qua iacet ad Alpes, gesta. consul C. Servilius nulla memorabili re in provincia Etruria Galliaque -
+30.19.7	nam eo quoque processerat - gesta, patre C. Servilio et C. lutatio ex servitute post sextum decimum annum receptis, qui ad vicum Tannetum a Bois capti fuerant,
+30.19.8	hinc patre, hinc Catulo lateri circumdatis privato magis quam publico decore insignis Romam rediit.
+30.19.9	latum ad populum est, ne C. Servilio fraudi esset, quod patre, qui sella curuli sedisset, vivo, cum id ignoraret, tribunus plebis atque aedilis plebis fuisset, contra quam sanctum legibus erat. hac rogatione perlata in provinciam rediit.
+30.19.10	ad Cn. Servilium consulem qui in Bruttiis erat, Consentia, Aufugum, Bergae, Besidiae, Ocriculum, Lymphaeum, Argentanum, Clampetia multique ignobiles populi, senescere Punicum bellum cernentes, defecere.
+30.19.11	idem consul cum Hannibale in agro Crotoniensi acie conflixit. obscura eius pugnae fama est. Valerius Antias quinque milia hostium caesa ait; quae tanta res est, ut aut impudenter ficta sit aut neglegenter praetermissa.
+30.19.12	nihil certe ultra rei in Italia ab Hannibale gestum; nam ad eum quoque legati ab Carthagine vocantes in Africam iis forte diebus, quibus ad Magonem, venerunt.
 30.30.16	quodsi in secundis rebus bonam quoque mentem darent dei, non ea solum, quae evenissent, sed etiam ea, quae evenire possent, reputaremus. ut omnium obliviscaris aliorum, satis ego documenti in omnes casus sum,
 30.30.17	quem, modo castris inter Anienem atque urbem vestram positis signa inferentem ac iam prope scandentem moenia Romana, hic cernas duobus fratribus, fortissimis viris, clarissimis imperatoribus orbatum ante moenia prope obsessae patriae, quibus terrui vestram urbem, ea pro mea deprecantem.
 30.30.18	maximae cuique fortunae minime credendum est. in bonis tuis rebus, nostris dubiis, tibi ampla ac speciosa danti est pax, nobis petentibus magis necessaria quam honesta.
 30.31.3	ceterum ut tibi curae est sentire cives tuos, quanto per te onere leventur, sic mihi laborandum est, ne, si quae tum pepigerunt, hodie subtracta ex condicionibus pacis praemia perfidiae habeant.
+30.37.1	postero die revocatis legatis et cum multa castigatione perfidiae monitis, ut tot cladibus edocti tandem deos et ius iurandum esse crederent, condiciones pacis dictae, ut liberi legibus suis viverent;
+30.37.2	quas urbes quosque agros quibusque finibus ante bellum tenuissent, tenerent, populandique finem eo die Romanus faceret;
+30.37.3	perfugas fugitivosque et captivos omnes redderent Romanis et naves rostratas praeter decem triremes traderent elephantosque, quos haberent, domitos, neque domarent alios;
+30.37.4	bellum neve in Africa neve extra Africam iniussu populi Romani gererent;
+30.37.5	Masinissae res redderent foedusque cum eo facerent; frumentum stipendiumque auxiliis, donec ab Roma legati redissent, praestarent. decem milia talentum argenti, discripta pensionibus aequis in annos quinquaginta, solverent; obsides centum arbitratu Scipionis darent,
+30.37.6	ne minores quattuordecim annis neu triginta maiores. indutias ita se daturum, si per priores indutias naves onerariae captae, quaeque fuissent in navibus, restituerentur; aliter nec indutias nec spem pacis ullam esse.
+30.37.7	has condiciones legati cum domum referre iussi in contione ederent, et Gisgo ad dissuadendam pacem processisset audireturque a multitudine inquieta eadem et inbelli,
+30.37.8	indignatus Hannibal dici ea in tali tempore 57S audirique, arreptum Gisgonem manu sua ex superiore loco detraxit. quae insueta liberae civitati species cum fremitum populi movisset, perturbatus militaris vir urbana libertate
+30.37.9	‘novem’ inquit ‘annorum a vobis profectus post sextum et tricesimum annum redii. militares artes, quas me a puero fortuna nunc privata nunc publica docuit, probe videor scire;
+30.37.10	urbis ac fori iura, leges, mores vos me oportet doceatis.’ excusata inprudentia de pace multis verbis disseruit, quam nec iniqua et necessaria esset.
+30.37.11	id omnium maxime difficile erat, quod ex navibus per indutias captis nihil praeter ipsas comparebat naves; nec inquisitio erat facilis, adversantibus paci qui arguerentur.
+30.37.12	placuit naves reddi et homines utique inquiri; cetera, quae abessent, aestimanda Scipioni permitti, atque ita pecunia luere is Carthaginienses.
+30.37.13	sunt, qui Hannibalem ex acie ad mare pervenisse, inde praeparata nave ad regem Antiochum extemplo profectum tradant, postulantique ante omnia Scipioni, ut Hannibal sibi traderetur, responsum esse Hannibalem in Africa non esse.
 31.10.4	vicinae urbis audita clades spatium colonis dedit ad claudendas portas praesidiaque per muros disponenda, ut obsiderentur tamen prius quam expugnarentur nuntiosque mitterent ad praetorem Romanum.
+31.11.1	his litteris recitatis decreverunt, ut C. Aurelius consul exercitum, cui in Etruriam ad conveniendum diem edixerat,
+31.11.2	Arimini eadem die adesse iuberet et aut ipse, si per commodum rei publicae posset, ad opprimendum Gallicum tumultum proficisceretur aut Q. Minucio praetori scriberet,
+31.11.3	ut, cum ad eum legiones ex Etruria venissent, missis in vicem earum quinque milibus sociorum, quae interim Etruriae praesidio essent, proficisceretur ipse ad coloniam liberandam obsidione.
+31.11.4	legatos item mittendos in Africam censuerunt, eosdem Carthaginem, eosdem in Numidiam ad Masinissam:
+31.11.5	Carthaginem, ut nuntiarent civem eorum Hamilcarem relictum in Gallia - haud satis scire ex Hasdrubalis prius, an ex Magonis postea exercitu -
+31.11.6	bellum contra foedus facere, exercitus Gallorum Ligurumque excivisse ad arma contra populum Romanum; eum, si pax placeret, revocandum illis et dedendum populo Romano esse.
+31.11.7	simul nuntiare iussi perfugas eis non omnis redditos esse, ac magnam partem eorum palam Carthagini obversari dici; quos comprehendi conquirique debere, ut eis ex foedere restituantur.
+31.11.8	haec ad Carthaginienses mandata. Masinissae gratulari iussi, quod non patrium modo recuperasset regnum, sed parte florentissima Syphacis finium adiecta etiam auxisset.
+31.11.9	nuntiare praeterea iussi bellum cum rege Philippo susceptum,
+31.11.10	quod Carthaginienses auxiliis iuvisset iniuriasque inferendo sociis populi Romani flagrante bello Italia coegisset classes exercitusque in Graeciam mitti et distinendo copias causa in primis fuisset serius in Africam traiciendi; peterentque, ut ad id bellum mitteret auxilia Numidarum equitum.
+31.11.11	dona ampla data, quae ferrent regi,
+31.11.12	vasa aurea argenteaque, toga purpurea et palmata tunica cum eburneo scipione et toga praetexta cum curuli sella; iussique polliceri, si quid eis ad firmandum augendumque regnum opus esse indicasset, enixe id populum Romanum merito eius praestaturum.
+31.11.13	Verminae quoque, Syphacis filii, legati per eos dies senatum adierunt excusantes errorem adulescentiamque et culpam omnem in fraudem Carthaginiensium avertentes:
+31.11.14	et Masinissam Romanis ex hoste amicum factum; Verminam quoque adnisurum, ne officiis in populum Romanum aut a Masinissa aut ab ullo alio vincatur; petere, ut rex sociusque et amicus ab senatu appellaretur.
+31.11.15	responsum legatis est, et patrem eius Syphacem sine causa ex socio et amico hostem repente populi Romani factum, et eum ipsum rudimentum adulescentiae bello lacessentem Romanos posuisse.
+31.11.16	itaque pacem illi prius petendam ab populo Romano esse, quam ut rex sociusque et amicus appelletur; nominis eius honorem pro magnis erga se regum meritis dare populum Romanum consuesse.
+31.11.17	legatos Romanos in Africa fore, quibus mandaturum senatum, ut Verminae pacis dent leges, liberum arbitrium eius populo Romano permittenti; si quid ad eas addi, demi mutarive vellet, rursus ab senatu ei postulandum fore.
+31.11.18	legati cum iis mandatis in Africam missi C. Terentius Varro, Sp. Lucretius, Cn. Octavius. quinqueremes singulis datae.
 31.30.2	deploraverunt vastationem populationemque miserabilem agrorum: neque id se queri, quod hostilia ab hoste passi forent; esse enim quaedam belli iura, quae ut facere, ita pati sit fas:
 31.30.3	sata exuri, dirui tecta, praedas hominum pecorumque agi misera magis quam indigna patienti esse;
 33.24.9	mille adscribi iussi, dum ne quis in eo numero esset, qui post Publium Cornelium et Tiberium Sempronium consules hostis fuisset.
+33.45.1	haec cum ab tam gravibus auctoribus, tum qui omnia per se ipsos explorata adferrent,
+33.45.2	audirentur, maior res, quod ad Antiochum attineret, maturanda magis, quoniam rex quacumque de causa in Syriam concessisset, de tyranno consultatio visa est.
+33.45.3	cum diu disceptatum esset, utrum satis iam causae videretur, cur decerneretur bellum, an permitterent T. Quinctio, quod ad Nabim Lacedaemonium attineret, faceret, quod e re publica censeret esse permiserunt,
+33.45.4	eam rem esse rati, quae maturata dilatave non ita magni momenti ad summam rem publicam esset;
+33.45.5	magis id animadvertendum esse, quid Hannibal et Carthaginienses, si cum Antiocho bellum motum foret, acturi essent.
+33.45.6	adversae Hannibali factionis homines principibus Romanis, hospitibus quisque suis, identidem scribebant nuntios litterasque ab Hannibale ad Antiochum missas et ab rege ad eum clam legatos venisse;
+33.45.7	ut feras quasdam nulla mitescere arte, sic inmitem et inplacabilem eius viri animum esse; marcescere otii situ queri civitatem et inertia sopiri nec sine armorum sonitu excitari posse.
+33.45.8	haec probabilia memoria prioris belli per unum illum non magis gesti quam moti faciebat. irritaverat etiam recenti facto multorum potentium animos.
+33.46.1	iudicum ordo Carthagine ea tempestate dominabatur, eo maxime, quod iidem perpetui iudices erant.
+33.46.2	res, fama vitaque omnium in illorum potestate erat. qui unum eius ordinis offendisset, omnis adversos habebat, nec accusator apud infensos iudices deerat.
+33.46.3	horum in tam inpotenti regno - neque enim civiliter nimiis opibus utebantur - praetor factus Hannibal vocari ad se quaestorem iussit.
+33.46.4	quaestor id pro nihilo habuit; nam et adversae factionis erat et, quia ex quaestura in iudices, potentissimum ordinem, referebatur, iam pro futuris mox opibus animos gerebat.
+33.46.5	enimvero indignum id ratus Hannibal viatorem ad prendendum quaestorem misit subductumque in contionem non ipsum magis quam ordinem iudicum, prae quorum superbia atque opibus nec leges quicquam essent nec magistratus,
+33.46.6	accusavit. et ut secundis auribus accipi orationem animadvertit et infimorum quoque libertati gravem esse superbiam eorum, legem extemplo promulgavit pertulitque,
+33.46.7	ut in singulos annos iudices legerentur, neu quis biennium continuum iudex esset. ceterum quantam eo facto ad plebem inierat gratiam, tantum magnae partis principum offenderat animos.
+33.46.8	adiecit et aliud, quo bono publico sibi proprias simultates irritavit.
+33.46.9	vectigalia publica partim neglegentia dilabebantur, partim praedae ac divisui et principum quibusdam et magistratibus erant, et pecunia, quae in stipendium Romanis suo quoque anno penderetur, deerat, tributumque grave privatis inminere videbatur.
+33.47.1	Hannibal postquam, vectigalia quanta terrestria maritimaque essent et in quas res erogarentur, animadvertit, et quid eorum ordinarii rei publicae usus consumerent,
+33.47.2	quantum peculatus averteret, omnibus residuis pecuniis exactis, tributo privatis remisso satis locupletem rem publicam fore ad vectigal praestandum Romanis pronuntiavit in contione et praestitit promissum.
+33.47.3	tum vero ii, quos paverat per aliquot annos publicus peculatus, velut bonis ereptis, non furtorum manubiis extortis infensi et irati Romanos in Hannibalem, et ipsos causam odii quaerentis, instigabant.
+33.47.4	ita diu repugnante P. Scipione Africano, qui parum ex dignitate populi Romani esse ducebat subscribere odiis accusatorum Hannibalis
+33.47.5	et factionibus Carthaginiensium inserere publicam auctoritatem nec satis habere bello vicisse Hannibalem, nisi velut accusatores calumniam in eum iurarent ac nomen deferrent,
+33.47.6	tandem pervicerunt, ut legati Carthaginem mitterentur, qui ad senatum eorum arguerent Hannibalem cum Antiocho rege consilia belli faciendi inire.
+33.47.7	legati tres missi, Cn. Servilius, M. Claudius Marcellus, Q. Terentius Culleo. qui cum Carthaginem venissent, ex consilio inimicorum Hannibalis quaerentibus causam adventus dici iusserunt,
+33.47.8	venisse se ad controversias quae cum Masinissa rege Numidarum Carthaginiensibus essent, dirimendas.
+33.47.9	id creditum vulgo; unum Hannibalem se peti ab Romanis non fallebat et ita pacem Carthaginiensibus datam esse, ut inexpiabile bellum adversus se unum maneret.
+33.47.10	itaque cedere tempori et fortunae statuit; et praeparatis iam ante omnibus ad fugam, obversatus eo die in foro avertendae suspicionis causa, primis tenebris vestitu forensi ad portam cum duobus comitibus ignaris consilii est egressus.
+33.48.1	cum equi, quo in loco iusserat, praesto fuissent, nocte Byzacium - ita regionem quandam agri vocant - transgressus, postero die ad mare inter Acyllam et Thapsum ad suam turrem pervenit.
+33.48.2	ibi eum parata instructaque remigio excepit navis. ita Africa Hannibal excessit, saepius patriae quam suum eventum miseratus.
+33.48.3	eodem die in Cercinam insulam traiecit. ubi cum in portu naves aliquot Phoenicum onerarias cum mercibus invenisset et ad egressum eum e nave concursus salutantium esset factus, percunctantibus legatum se Tyrum missum dici iussit.
+33.48.4	veritus tamen, ne qua earum navis nocte profecta Thapsum aut Hadrumetum nuntiaret se Cercinae visum, sacrificio apparari iusso magistros navium mercatoresque invitari iussit et vela cum antemnis ex navibus conrogari, ut umbraclum -
+33.48.5	media aestas forte erat - cenantibus in litore fieret.
+33.48.6	quanto res et tempus patiebatur apparatu celebratae eius diei epulae sunt; multoque vino in serum noctis convivium productum.
+33.48.7	Hannibal, cum primum fallendi eos, qui in portu erant, tempus habuit, navem solvit.
+33.48.8	ceteri sopiti cum postero die tandem ex somno pleni crapulae surrexissent, ad id quod serum erat, aliquot horas referendis in naves collocandisque et aptandis armamentis absumpserunt.
+33.48.9	Carthagine et multitudinis adsuetae domum Hannibalis frequentare concursus ad vestibulum aedium est factus.
+33.48.10	ut non comparere eum vulgatum est, in forum turba convenit principem civitatis quaerentium;
+33.48.11	et alii fugam conscisse, id quod erat, alii fraude Romanorum interfectum, idque magis vulgo fremebant, variosque vultus cerneres ut in civitate aliorum alias partes foventium et factionibus discordi; visum deinde Cercinae eum tandem allatum est.
+33.49.1	et Romani legati cum in senatu exposuissent compertum patribus Romanis esse, et Philippum regem ante ab Hannibale maxime accensum bellum populo Romano fecisse,
+33.49.2	et nunc litteras nuntiosque ab eo ad Antiochum et Aetolos missos, consiliaque inita inpellendae ad defectionem Carthaginis, nec alio eum quam ad Antiochum regem profectum; haud quieturum eum, antequam bellum toto orbe terrarum concisset;
+33.49.3	id ei non debere impune esse, si satisfacere Carthaginienses populo Romano vellent nihil eorum sua voluntate nec publico consilio factum esse:
+33.49.4	Carthaginienses responderunt, quidquid aecum censuissent Romani, facturos esse.
+33.49.5	Hannibal prospero cursu Tyrum pervenit exceptusque a conditoribus Carthaginis, ut ab altera patria, vir tam clarus omni genere honorum, paucos moratus dies Antiochiam navigat.
+33.49.6	ibi profectum iam regem in Asiam cum audisset filiumque eius sollemne ludorum ad Daphnen celebrantem convenisset, comiter ab eo exceptus nullam moram navigandi fecit.
+33.49.7	Ephesi regem est consecutus, fluctuantem adhuc animo incertumque de Romano bello;
+33.49.8	sed haud parvum momentum ad animum eius moliendum adventus Hannibalis fecit. Aetolorum quoque eodem tempore alienati ab societate Romana animi sunt, quorum legatos Pharsalum et Leucadem et quasdam alias civitates ex primo foedere repetentis senatus ad T. Quinctium reiecit.
 35.19.1	Hannibal non adhibitus est in consilium, propter conloquia cum Villio suspectus regi et in nullo postea honore habitus. primo eam contumeliam tacitus tulit;
 35.19.2	deinde melius esse ratus et percunctari causam repentinae alienationis et purgare se, tempore apto quaesita simpliciter iracundiae causa auditaque ‘pater Hamilcar’ inquit,
 35.19.3	‘antioche, parvum admodum me, cum sacrificaret, altaribus admotum iureiurando adegit numquam amicum fore populi Romani.
@@ -334,9 +423,65 @@
 35.19.6	odi odioque sum Romanis. id me verum dicere pater Hamilcar et dii testes sunt. proinde cum de bello Romano cogitabis, inter primos amicos Hannibalem habeto; si qua res te ad pacem compellet, in id consilium alium, cum quo deliberes, quaerito.’
 35.19.7	non movit modo talis oratio regem, sed etiam reconciliavit Hannibali. ex consilio ita discessum est, ut bellum gereretur.
 35.25.4	quam ab Roma revertissent legati, ut, quid senatui placeret, scirent, post reditum legatorum et Sicyonem concilium edixerunt et legatos ad T. Quinctium miserunt, qui consilium ab eo peterent.
+35.42.1	intentis in apparatum novi belli Romanis ne ab Antiocho quidem cessabatur.
+35.42.2	tres eum civitates tenebant, Zmyrna et Alexandria Troas et Lampsacus, quas neque vi expugnare ad eam diem poterat neque condicionibus in amicitiam perlicere, neque ab tergo relinquere traiciens ipse in Europam volebat.
+35.42.3	tenuit eum et de Hannibale deliberatio. et primo naves apertae, quas cum eo missurus in Africam fuerat,
+35.42.4	moratae sunt; deinde, an omnino mittendus esset, consultatio mota est, maxime a Thoante Aetolo, qui omnibus in Graecia tumultu completis Demetriadem adferebat in potestate esse et,
+35.42.5	quibus mendaciis de rege, multiplicando verbis copias eius, erexerat multorum in Graecia animos, isdem et regis spem inflabat: omnium votis eum accersi, concursum ad littora futurum, unde classem regiam prospexissent.
+35.42.6	hic idem ausus de Hannibale est movere sententiam prope iam certam regis. nam neque dimittendam partem navium a classe regia censebat,
+35.42.7	neque, si mittendae naves forent, minus quemquam ei classi quam Hannibalem praeficiendum:
+35.42.8	exulem illum et Poenum esse, cui mille in dies nova consilia vel fortuna sua vel ingenium possit facere,
+35.42.9	et ipsam eam gloriam belli, qua velut dote Hannibal concilietur, nimiam in praefecto regio esse. regem conspici, regem unum ducem, unum imperatorem videri debere.
+35.42.10	si classem, si exercitum amittat Hannibal, idem damni fore, ac si per alium ducem amittantur;
+35.42.11	si quid prospere eveniat, Hannibalis eam, non Antiochi gloriam fore; si vero universo bello vincendi Romanos fortuna detur, quam spem esse sub rege victurum Hannibalem, uni subiectum,
+35.42.12	qui patriam prope non tulerit? non ita se a iuventa eum gessisse, spe animoque complexum orbis terrarum imperium, ut in senectute dominum laturus videatur.
+35.42.13	nihil opus esse regi duce Hannibale; comite et consiliario eodem ad bellum uti posse.
+35.42.14	modicum fructum ex ingenio tali neque gravem neque inutilem fore; si summa petantur, et dantem et accipientem praegravatura.
 36.36.4	locaverant aedem faciendam ex senatus consulto M. Livius C. Claudius censores M. Cornelio P. Sempronio consulibus; tredecim annis postquam locata erat, dedicavit eam M. Iunius Brutus, ludique ob dedicationem eius facti, quos primos scenicos fuisse Antias Valerius est auctor, Megalesia appellatos.
+37.23.1	in confinio Lyciae et Pamphyliae Phaselis est; prominet penitus in altum conspiciturque prima terrarum Rhodum a Cilicia petentibus et procul navium praebet prospectum. eo maxime, ut in obvio classi hostium essent, electus locus est;
+37.23.2	ceterum, quod non providerunt, et loco gravi et tempore anni - medium enim aestatis erat -, ad hoc insolito odore ingruere morbi vulgo, maxime in remiges, coeperunt.
+37.23.3	cuius pestilentiae metu profecti cum praeterveherentur Pamphylium sinum, ad Eurymedontem amnem appulsa classe audiunt ab Aspendiis ad Sidam hostis esse.
+37.23.4	tardius navigaverant regii adverso tempore etesiarum, quod velut statum favoniis ventis est. Rhodiorum duae et triginta quadriremes et quattuor triremes fuere;
+37.23.5	regia classis septem et triginta maioris formae navium erat; in quibus tres hepteres, quattuor hexeres habebat. praeter has decem triremes erant. et hi adesse hostis ex specula quadam cognoverunt.
+37.23.6	utraque classis postero die luce prima, tamquam eo die pugnatura, e portu movit; et postquam superavere Rhodii promunturium, quod ab Sida prominet in altum, extemplo et conspecti ab hostibus sunt et ipsi eos viderunt.
+37.23.7	ab regiis sinistro cornu, quod ab alto obiectum erat, Hannibal, dextro Apollonius, purpuratorum unus, praeerat; et iam in frontem derectas habebant naves.
+37.23.8	Rhodii longo agmine veniebant; prima praetoria navis Eudami erat; cogebat agmen Chariclitus; Pamphilidas mediae classi praeerat.
+37.23.9	Eudamus postquam hostium aciem instructam et paratam ad concurrendum vidit, et ipse in altum evehitur, et deinceps quae sequebantur servantes ordinem in frontem derigere iubet.
+37.23.10	ea res primo tumultum praebuit; nam nec sic in altum evectus erat, ut ordo omnium navium ad terram explicari posset, et festinans ipse praepropere cum quinque solis navibus Hannibali occurrit; ceteri quia in frontem derigere iussi erant,
+37.23.11	non sequebantur. extremo agmini loci nihil ad terram relicti erat; trepidantibusque iis inter se iam in dextro cornu adversus Hannibalem pugnabatur.
+37.24.1	sed momento temporis et navium virtus et usus maritimae rei terrorem omnem Rhodiis dempsit.
+37.24.2	nam et in altum celeriter evectae naves locum post se quaeque venienti ad terram dedere, et si qua concurrerat rostro cum hostium nave, aut proram lacerabat, aut remos detergebat, aut libero inter ordines discursu praetervecta in puppim impetum dabat.
+37.24.3	maxime exterruit hepteris regia a multo minore Rhodia nave uno ictu demersa;
+37.24.4	itaque iam haud dubie dextrum cornu hostium in fugam inclinabat. Eudamum in alto multitudine navium maxime Hannibal, ceteris omnibus longe praestantem, urgebat, et circumvenisset, ni signo sublato ex praetoria nave, quo dispersam classem in unum colligi mos erat, omnes quae in dextro cornu vicerant naves ad opem ferendam suis concurrissent.
+37.24.5	tum et Hannibal quaeque circa eum naves erant capessunt fugam; nec insequi Rhodii ex magna parte aegris et ob id celerius fessis remigibus potuerunt.
+37.24.6	cum in alto, ubi substiterant, cibo reficerent vires, contemplatus Eudamus hostis claudas mutilatasque naves apertis navibus remulco trahentis, viginti paulo amplius integras abscedentis, e turri praetoriae navis silentio facto ‘exsurgite’ inquit ‘et egregium spectaculum capessite oculis.’
+37.24.7	consurrexere omnes, contemplatique trepidationem fugamque hostium ac prope una voce omnes, ut sequerentur, exclamaverunt.
+37.24.8	ipsius Eudami multis ictibus vulnerata navis erat; Pamphilidam et Chariclitum insequi, quoad putarent tutum,
+37.24.9	iussit. aliquamdiu secuti sunt; postquam terrae appropinquabat Hannibal, veriti, ne includerentur vento in hostium ora, ad Eudamum revecti hepterem captam, quae primo concursu icta erat, aegre Phaselidem pertraxerunt.
+37.24.10	inde Rhodum non tam victoria laeti, quam alius alium accusantes, quod, cum potuisset, non omnis submersa aut capta classis hostium foret, redierunt.
+37.24.11	Hannibal, ictus uno proelio adverso, ne tum quidem praetervehi Lyciam audebat, cum coniungi veteri regiae classi quam primum cuperet;
+37.24.12	et ne id ei facere liberum esset, Rhodii Chariclitum cum viginti navibus rostratis ad Patara et Megisten portum miserunt.
+37.24.13	Eudamum cum septem navibus maximis ex ea classe, cui praefuerat, Samum redire ad Romanos iusserunt, ut, quantum consilio, quantum auctoritate valeret, compelleret Romanos ad Patara expugnanda.
 38.11.9	‘quae urbes, qui agri, qui homines Aetolorum iuris aliquando fuerunt, qui eorum T. Quinctio Cn. Domitio consulibus postve eos consules aut armis subacti aut voluntate in dicionem populi Romani venerunt, ne quem eorum Aetoli recepisse velint; Oeniadae cum urbe agrisque Acarnanum sunto.’ his legibus foedus ictum cum Aetolis est.
 38.33.11	sexaginta tres postero die comprehensi, a quibus praetor vim arcuerat, non quia salvos vellet, sed quia perire causa indicta nolebat, obiecti multitudini iratae, cum aversis auribus pauca locuti essent, damnati omnes et traditi sunt ad supplicium.
+38.38.1	ibi ex decem legatorum sententia foedus in haec verba fere cum Antiocho conscriptum est:
+38.38.2	‘amicitia regi Antiocho cum populo Romano his legibus et condicionibus esto: ne quem exercitum, qui cum populo Romano sociisve bellum gesturus erit, rex per fines regni sui eorumve, qui sub dicione eius erunt, transire sinito, neu commeatu neu qua alia ope iuvato;
+38.38.3	idem Romani sociique Antiocho et iis, qui sub imperio eius erunt, praestent. belli gerendi ius Antiocho ne esto cum iis, qui insulas colunt, neve in Europam transeundi.
+38.38.4	excedito urbibus agris vicis castellis cis Taurum montem usque ad Halyn amnem, et a valle tauri usque ad iuga, qua in Lycaoniam vergit.
+38.38.5	ne qua praeter arma efferto ex iis oppidis agris castellisque, quibus excedat; si qua extulit, quo quaeque oportebit, recte restituito.
+38.38.6	ne militem neu quem alium ex regno Eumenis recipito. si qui earum urbium cives, quae regno abscedunt, cum rege Antiocho intraque fines regni eius sunt, Apameam omnes ante diem certam redeunto;
+38.38.7	qui ex regno Antiochi apud Romanos sociosque sunt, iis ius abeundi manendique esto; servos seu fugitivos seu bello captos, seu quis liber captus aut transfuga erit, reddito Romanis sociisque.
+38.38.8	elephantos tradito omnis neque alios parato. tradito et naves longas armamentaque earum, neu plures quam decem naves tectas neve plures quam * naves actuarias, quarum nulla plus quam triginta remis agatur, habeto, neve monerem ex belli causa,
+38.38.9	quod ipse illaturus erit. ne navigato citra Calycadnum neu Sarpedonium promunturia, extra quam si qua navis pecuniam in stipendium aut legatos aut obsides portabit.
+38.38.10	milites mercede conducendi ex iis gentibus, quae sub dicione populi Romani sunt, Antiocho regi ius ne esto, ne voluntarios quidem recipiendi.
+38.38.11	Rhodiorum sociorumve quae aedes aedificiaque intra fines regni Antiochi sunt, quo iure ante bellum fuerunt, eo Rhodiorum sociorumve sunto;
+38.38.12	si quae pecuniae debentur, earum exactio esto; si quid ablatum est, id conquirendi cognoscendi repetendique item ius esto. si quas urbes, quas tradi oportet, ii tenent, quibus Antiochus dedit, et ex iis praesidia deducito,
+38.38.13	utique recte tradantur, curato. argenti probi talenta Attica duodecim milia dato intra duodecim annos pensionibus aequis - talentum ne minus pondo octoginta Romanis ponderibus pendat - et tritici quingenta quadraginta milia modium.
+38.38.14	Eumeni regi talenta trecenta quinquaginta intra quinquennium dato, et pro frumento, quod aestimatione fit, talenta centum viginti septem.
+38.38.15	obsides Romanis viginti dato et triennio mutato, ne minores octonum denum annorum neu maiores quinum quadragenum.
+38.38.16	si qui sociorum populi Romani ultro bellum inferent Antiocho, vim vi arcendi ius esto, dum ne quam urbem aut belli iure teneat aut in amicitiam accipiat.
+38.38.17	controversias inter se iure ac iudicio disceptanto, aut, si utrisque placebit, bello.’
+38.38.18	de Hannibale Poeno et Aetolo Thoante et Mnasilocho Acarnane et Chalcidensibus Eubulida et Philone dedendis in hoc quoque foedere adscriptum est, et ut, si quid postea addi demi mutarive placuisset, ut id salvo foedere fieret.
 39.40.9	et exercuerunt eum et ipse exercuit eas; nec facile dixeris, utrum magis presserit eum nobilitas, an ille agitaverit nobilitatem.
 39.51.1	ad Prusiam regem legatus T. Quinctius Flamininus venit, quem suspectum Romanis et receptus post fugam Antiochi Hannibal et bellum adversus Eumenem motum faciebat.
 39.51.2	ibi seu quia a Flaminino inter cetera obiectum Prusiae erat hominem omnium, qui viverent, infestissimum populo Romano apud eum esse, qui patriae suae primum, deinde fractis eius opibus Antiocho regi auctor belli adversus populum Romanum fuisset;

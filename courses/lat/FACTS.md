@@ -165,7 +165,7 @@ Petronius *Satyricon* 79–83, 88, 111–112; Group 3 Virgil *Aeneid* 7.373–60
 | File | Edition | Prescribed words | Split used by the chapters |
 |---|---|---|---|
 | roscius.txt | A. C. Clark, Oxford 1908 | Group 1: 2021; Group 2: 2001 | G1 5–14 (828), 15–29 (1193); G2 29–32 + 37–45 (844), 46–57 (1157) |
-| nepos-hannibal.txt | Fleckeisen and Halm, Leipzig 1886 | 2079 | 1–6 (860), 7–13 (1219) |
+| nepos-hannibal.txt | Fleckeisen and Halm, Leipzig 1886 | 1990 (to 13.1 *… Marco Baebio Tamphilo*; 13.2–13.4, 89 words, are not set) | 1–6 (860), 7–13.1 (1130) |
 | annals.txt | C. D. Fisher, Oxford 1906 | 1896 | 14.29–37 (1086), 14.59–65 (810) |
 | apuleius.txt | S. Gaselee, London 1915 | 1999 | 6.7–13 (954), 6.14–21 (1045) |
 | aeneid.txt | J. B. Greenough, Boston 1881 | G3 229 lines; G4 226 lines | as prescribed |

@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-21 · REVIEW P12, P14, P15, P16 · 1 item (composition2 needs a second full passage and a whole marked script); fixed: composition style-mark rule from OCR 2022/2023 mark schemes (FACTS 3), Level 1-2 descriptors from OCR's 2023 grids (FACTS 4), lat-point wrong-name message, proof division 83-123/124-142 (text, figure, check), 18 hunc = client with note (Roscius 76 and 124 saved), DECRETVM typo, Livy 2.12 punctuation, consuleremus label; COURSE rule on set-text length and pronoun reference
+Last: 2026-12-21 · WRITE P17 · lat.p.nepos1 (1-6, 860 words, 14 passages) and lat.p.nepos2 (7-13, 1219 words, 17 passages); no widgets; check and phone pass. Reviewer: (1) OCR's end '... Baebio Tamphilo' closes 13.1 in our text (1,990 words up to there vs FACTS 2,079): chapter prints all of 13 with a note, REQUESTS.md line added; (2) plan corrections (no direct speech in 12; Clastidium for Ticinus; Fabius/oxen after Cannae is Nepos' error; Mago died 203 in Livy) are in the package Writer's notes; (3) check vowel lengths in the hand-typed Words lists; (4) Level 3/5 marks and ring claims are our estimates.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -21,7 +21,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P14: reviewed 2026-12-21
 - P15: reviewed 2026-12-21
 - P16: reviewed 2026-12-21
-- P17: writing 2026-12-21
+- P17: written 2026-12-21
 - P18: open
 - P19: open
 - P20: open

@@ -8,3 +8,5 @@ Engine bugs, new block types, design changes, or anything that needs another cou
   lat.g.participles, "Short sentences", the answer on *victuri* now accepts *vīvō* as well as *vincō*.
 - [x] 2026-12-17 · (Organizer) lat.f.nouns reading passage said "seven short sentences" (it has six); lat.f.cases wording of one answer · found when checking the FIX round
   Organizer: both corrected.
+- [x] 2026-12-21 · (P17 Writer) FACTS 5 gives Nepos 1–13 (… Baebio Tamphilo) as 2,079 words, but in our Leipzig text those words close 13.1 (1,990 words up to there); 13.2–13.4 are 89 more · please confirm where the set Latin ends; lat.p.nepos2 prints all of 13 and has a note
+  Organizer: the set Latin ends at the last *Baebio Tamphilo*, the end of 13.1 (OCR names it as the end: nothing after it is set). FACTS 5 now counts 1,990 words (7–13.1: 1,130). The chapter keeps 13.2–13.4 as a short passage marked "not set"; REVIEW.md item for the next FIX Writer.
