@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-18 · WRITE P14 · lat.l.commentary (9,799 words; full Livy 22.51 question, L3 8/15 and L5 14/15 marked) and lat.l.essay (9,008 words; Livy 2.10-13 worked essay 18/20, Ovid Met 8 skeleton); widget lat-point (3 sets x 4 passages, probes clean light/dark/phone/bad attributes, node DOM test 620 clicks). Reviewer: see Writer's notes in packages/P14.md (Level 2 and 1 descriptors are ours; ceilings quoted as in the facts; aeneid.txt 2.40-43 normalised; Livy 2.10-2.13 and Met 8.236-259 saved).
+Last: 2026-12-21 · WRITE P15 · lat.p.study (8,833 words) and lat.p.roscius (8,273 words); no new widget: lat-timeline (prose; prose+cicero) and lat-point (prose, start 2) probed clean; 3 hand SVG figures (data/p15_figs.py); roscius.txt gained sections 1-4, 33-36, 70-71 (accusative plurals changed by hand); plan corrections and facts beyond FACTS (proof structure 37-82/83-121/122-142, 1.48 km mile, scholarly doubts) in the Writer's notes of packages/P15.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -19,8 +19,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P12: written 2026-12-18
 - P13: reviewed 2026-12-18
 - P14: written 2026-12-18
-- P15: open
-- P16: open
+- P15: written 2026-12-21
+- P16: written 2026-12-21
 - P17: open
 - P18: open
 - P19: open
