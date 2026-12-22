@@ -10,3 +10,4 @@ Engine bugs, new block types, design changes, or anything that needs another cou
   Organizer: both corrected.
 - [x] 2026-12-21 · (P17 Writer) FACTS 5 gives Nepos 1–13 (… Baebio Tamphilo) as 2,079 words, but in our Leipzig text those words close 13.1 (1,990 words up to there); 13.2–13.4 are 89 more · please confirm where the set Latin ends; lat.p.nepos2 prints all of 13 and has a note
   Organizer: the set Latin ends at the last *Baebio Tamphilo*, the end of 13.1 (OCR names it as the end: nothing after it is set). FACTS 5 now counts 1,990 words (7–13.1: 1,130). The chapter keeps 13.2–13.4 as a short passage marked "not set"; REVIEW.md item for the next FIX Writer.
+- [ ] 2026-12-23 · (REVIEW P17-P21) `widget … --probe` passes a widget that shows its own "Not understood in the data attributes" message (lat-point data-start="0" in lat.v.study passed light, dark and phone) · could the probe fail on that message?

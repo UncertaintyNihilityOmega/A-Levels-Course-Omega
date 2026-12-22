@@ -104,9 +104,9 @@ eq('older than forty: maior, comparative of magnus', ['magnus', 'maior', 'maximu
 
 # --- principal parts and word lists printed as typed
 for p in ['queror, querī, questus sum', 'ordior, ordīrī, orsus sum', 'obsideō, -ēre, obsēdī, obsessus', 'adimō, -ere, adēmī, ademptus', 'possideō, -ēre, -sēdī, -sessus', 'dīripiō, -ere, -ripuī, -reptus',
-          'cōnfingō, -ere, cōnfīnxī', 'mālō, malle, māluī', 'īnsuō, -ere, īnsuī, īnsūtus', 'suscipiō, -ere, suscēpī, susceptus', 'impellō, -ere, impulī, impulsus', 'succurrō, -ere, succurrī', 'exsistō, -ere, exstitī',
+          'cōnfingō, -ere, cōnfīnxī', 'mālō, mālle, māluī', 'īnsuō, -ere, īnsuī, īnsūtus', 'suscipiō, -ere, suscēpī, susceptus', 'impellō, -ere, impulī, impulsus', 'succurrō, -ere, succurrī', 'exsistō, -ere, exstitī',
           'prōscrībō, -ere, prōscrīpsī, prōscrīptus', 'referō, -ferre, rettulī', 'expellō, -ere, expulī, expulsus', 'arguō, -ere, arguī', 'laedō, -ere, laesī', 'offerō, offerre, obtulī', 'ūtor, ūtī, ūsus sum',
-          'obiciō, -ere, obiēcī', 'cōnferō, -ferre, contulī', 'corrumpō, -ere, corrūpī, corruptus', 'indūcō, -ere, indūxī, indūctus', 'colō, -ere, coluī, cultus', 'disiungō, -ere, disiūnxī, disiūnctus',
+          'obiciō, -ere, obiēcī', 'cōnferō, -ferre, contulī', 'corrumpō, -ere, corrūpī, corruptus', 'indūcō, -ere, indūxī, inductus', 'colō, -ere, coluī, cultus', 'disiungō, -ere, disiūnxī, disiūnctus',
           'coniungō, -ere, coniūnxī, coniūnctus', 'dīluō, -ere, dīluī', 'relēgō, -āre, -āvī', 'patior, patī, passus sum', 'soleō, -ēre, solitus sum', 'fruor, fruī', 'complector, -ī, complexus sum', 'tueor, tuērī', 'concēdō, -ere, concessī']:
     assert p in md, f'principal parts not printed as typed: {p}'
 assert 'tribulis' not in md

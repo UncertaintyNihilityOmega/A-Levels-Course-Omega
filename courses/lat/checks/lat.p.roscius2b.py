@@ -101,11 +101,11 @@ eq('comparative of utilis, certus, cautus: -ior, -ius', ['utilior', 'certior', '
 
 # --- principal parts and word lists printed as typed
 for p in ['nāscor, nāscī, nātus sum', 'accēdō, -ere, accessī', 'prōferō, -ferre, prōtulī', 'referō, -ferre', 'exīstimō', 'relinquō, -ere, relīquī', 'augeō, -ēre, auxī', 'cōnsūmō, -ere, cōnsūmpsī', 'ignōscō, -ere, ignōvī', 'fateor, -ērī, fassus sum',
-          'oblīviscor, oblīviscī, oblītus sum', 'dēpōnō, -ere, dēposuī', 'arcessō, -ere, arcessīvī', 'mittō, -ere, mīsī, missus', 'conveniō, -īre, convēnī', 'reperiō, -īre, repperī', 'ēiciō, -ere, ēiēcī', 'vincō, -ere, vīcī',
+          'oblīvīscor, oblīvīscī, oblītus sum', 'dēpōnō, -ere, dēposuī', 'arcessō, -ere, arcessīvī', 'mittō, -ere, mīsī, missus', 'conveniō, -īre, convēnī', 'reperiō, -īre, repperī', 'ēiciō, -ere, ēiēcī', 'vincō, -ere, vīcī',
           'concēdō, -ere, concessī', 'adferō, adferre, attulī', 'fingō, -ere, fīnxī', 'inlūdō, -ere, inlūsī', 'abūtor, abūtī, abūsus sum', 'cōnor, -ārī, cōnātus sum', 'absolvō, -ere, absolvī', 'patior, patī, passus sum',
           'committō, -ere, commīsī', 'adfīgō, -ere, adfīxī', 'cōnfingō, -ere, cōnfīnxī, cōnfictus', 'effingō, -ere, effīnxī, effictus', 'exprimō, -ere, expressī, expressus', 'alō, -ere, aluī', 'colō, -ere, coluī, cultus']:
     assert p in md, f'principal parts not printed as typed: {p}'
-assert 'tribūlis, -is' in md   # our text has the accusative plural tribulis (-is) in 47
+assert 'tribūlis, -is' in md and 'vel tribules vel' in md   # accusative plural printed -es, as OCR prints it (roscius.txt 47)
 
 # --- every Latin phrase of four or more words is Cicero's or ours
 ours = ['peto ut me audiatis']

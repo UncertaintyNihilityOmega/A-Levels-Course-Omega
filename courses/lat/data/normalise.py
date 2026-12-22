@@ -13,7 +13,7 @@ ES = {  # text: {reference: [words that are accusative plural, as the edition pr
  'lucretius': {'1.3': ['frugiferentis'], '1.7': ['suavis'], '1.12': ['volucris'], '1.14': ['amnis'], '1.17': ['montis', 'rapacis'],
    '1.18': ['virentis'], '1.30': ['omnis'], '1.32': ['mortalis'], '1.39': ['suavis'], '1.50': ['auris'], '1.66': ['mortalis'],
    '1.91': ['civis'], '1.106': ['omnis'], '1.119': ['gentis'], '1.151': ['mortalis', 'omnis'], '1.201': ['montis'], '1.209': ['melioris']},
- 'roscius': {'5': ['talis'], '7': ['omnis'], '20': ['tris'], '21': ['omnis'], '25': ['nobilis'], '30': ['testis'], '53': ['omnis']},
+ 'roscius': {'5': ['talis'], '7': ['omnis'], '20': ['tris'], '21': ['omnis'], '25': ['nobilis'], '30': ['testis'], '47': ['tribulis'], '53': ['omnis']},
  'annals': {'14.29': ['navisque'], '14.31': ['omnis'], '14.33': ['hostis', 'comitantis'], '14.34': ['testis'],
    '14.36': ['inanis', 'imbellis', 'inermis'], '14.37': ['hostis'], '14.64': ['omnis']},
 }
