@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-21 · WRITE P17 · lat.p.nepos1 (1-6, 860 words, 14 passages) and lat.p.nepos2 (7-13, 1219 words, 17 passages); no widgets; check and phone pass. Reviewer: (1) OCR's end '... Baebio Tamphilo' closes 13.1 in our text (1,990 words up to there vs FACTS 2,079): chapter prints all of 13 with a note, REQUESTS.md line added; (2) plan corrections (no direct speech in 12; Clastidium for Ticinus; Fabius/oxen after Cannae is Nepos' error; Mago died 203 in Livy) are in the package Writer's notes; (3) check vowel lengths in the hand-typed Words lists; (4) Level 3/5 marks and ring claims are our estimates.
+Last: 2026-12-23 · WRITE P19 · lat.p.tacitus1 (19 passages, 1,086 words, 23,984 words in file), lat.p.tacitus2 (13 passages, 810 words, 19,335), lat.p.tacitus3 (13 English chapters, theme bank, 905-word L5 essay, 10,087); no widgets; reviewer: Writer's notes in packages/P19.md (facts added beyond FACTS, 14.59 damaged text, 60 ends without main verb, annals.txt extended with English parts)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -22,8 +22,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P15: reviewed 2026-12-21
 - P16: reviewed 2026-12-21
 - P17: written 2026-12-21
-- P18: open
-- P19: open
+- P18: written 2026-12-23
+- P19: written 2026-12-23
 - P20: open
 - P21: open
 - P22: open

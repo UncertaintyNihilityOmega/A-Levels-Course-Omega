@@ -13,7 +13,7 @@ Nepos tells the life of the man Rome feared most, and he tells it with admiratio
 
 **The Latin here:** a sentence with a reference, such as (Livy 1.7.2), is by that Roman writer. A sentence without one was made up for practice. All translations are ours.
 
-**Exam years:** this text is set for 2027, 2028 and 2029 (Group 1, read in Latin: Nepos, *Life of Hannibal* 1–13 (*… Baebio Tamphilo*); read in English: none). This chapter has 1–6, 860 words of Latin; the next, [Nepos, Hannibal 7–13 (Group 1)](#lat.p.nepos2), has 1,219.
+**Exam years:** this text is set for 2027, 2028 and 2029 (Group 1, read in Latin: Nepos, *Life of Hannibal* 1–13 (*… Baebio Tamphilo*); read in English: none). This chapter has 1–6, 860 words of Latin; the next, [Nepos, Hannibal 7–13 (Group 1)](#lat.p.nepos2), has 1,130.
 
 **The text:** the exam prints the Bloomsbury edition. Our Latin is from the Leipzig text of A. Fleckeisen and K. Halm (1886), in OCR's spelling. Where a word differs from your copy, learn your copy.
 

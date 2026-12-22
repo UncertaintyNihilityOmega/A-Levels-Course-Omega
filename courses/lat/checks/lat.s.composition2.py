@@ -81,9 +81,53 @@ cred = G(3, 'crēdō', 'crēdere', 'crēdid', 'crēdit'); form(cred, ('imp', 'su
 same('infirmiores', comparative('īnfirmior')['pl', 'nom', 'm'], 'infirmiores')
 eq('maior, melior, peior, minor, plures (irregular, A&G)', ['maior', 'melior', 'peior', 'minor', 'plures'], ['maior', 'melior', 'peior', 'minor', 'plures']); has(md, 'maiorem partem')
 
+# --- the second passage (the sons of Brutus) and the marked whole script (Cloelia)
+q2 = md[md.index(':::try A second passage'):]; q2 = q2[:q2.index('\nH: ')]
+secs2 = re.findall(r'^(\d)\. (.+)$', q2, flags=re.M); eq('Brutus sections', [n for n, _ in secs2], [str(i) for i in range(1, 10)])
+eq('Brutus English words', sum(wordcount(t) for _, t in secs2), 155); assert 'It has 155 words in 9 sections of 5 marks' in md and '(50 marks)' in md
+m2 = md[md.index(':::eg Mark a whole script'):]; m2 = m2[:m2.index('\n:::\n')]
+got = re.findall(r'\*\*Section (\d)\.\*\* \*.+?\* \*\*(\d)\.\*\*', m2); eq('script sections', [n for n, _ in got], [str(i) for i in range(1, 10)])
+marks = [int(k) for _, k in got]; eq('script marks', marks, [5, 5, 4, 4, 3, 2, 4, 4, 5]); eq('script total', sum(marks), 36); assert '= **36 out of 45.**' in m2
+eq('script + style', sum(marks) + 4, 40); assert '**4**' in m2 and 'Total: 40 out of 50' in m2
+mb = md[md.index(':::try A second passage'):]; mb = mb[mb.index('\nA: '):mb.index('\n:::')]
+eq('Brutus model sections', re.findall(r'\*\*Section (\d)\.\*\*', mb), [str(i) for i in range(1, 10)]); eq('Brutus model marks', mb.count('**5**'), 10)
+pf = G('3io', 'patefaciō', 'patefacere', 'patefēc', 'patefact'); same('patefacta', pf['part', 'perf'][:-2] + 'a', 'patefacta'); form(pf, ('plup', 'ind', 'act'), 2, 'patefecerat')
+iu = G(2, 'iubeō', 'iubēre', 'iuss', 'iuss'); form(iu, ('perf', 'ind', 'act'), 5, 'iusserunt')
+rdu = G(3, 'redūcō', 'redūcere', 'redūx', 'reduct'); same('reducere', rdu['inf', 'pres', 'act'], 'reducere')
+cvn = G(4, 'conveniō', 'convenīre', 'convēn', 'convent'); form(cvn, ('plup', 'ind', 'act'), 2, 'convenerat')
+exs = G(1, 'exspectō', 'exspectāre', 'exspectāv', 'exspectāt'); form(exs, ('imp', 'ind', 'act'), 2, 'exspectabat')
+nes2 = G(4, 'nesciō', 'nescīre', 'nescīv', 'nescīt'); same('nesciens', nes2['part', 'pres'], 'nesciens')
+fac2 = G('3io', 'faciō', 'facere', 'fēc', 'fact'); same('facturus', fac2['part', 'fut'], 'facturus'); form(fac2, ('imp', 'subj', 'act'), 2, 'faceret')
+nud = G(1, 'nūdō', 'nūdāre', 'nūdāv', 'nūdāt'); same('nudati', nud['part', 'perf'][:-2] + 'ī', 'nudati')
+cae = G(3, 'caedō', 'caedere', 'cecīd', 'caes'); same('caesi', cae['part', 'perf'][:-2] + 'ī', 'caesi')
+prc = G('3io', 'percutiō', 'percutere', 'percuss', 'percuss'); same('percussi', prc['part', 'perf'][:-2] + 'ī', 'percussi')
+spc = G(1, 'spectō', 'spectāre', 'spectāv', 'spectāt'); same('spectante', spc['part', 'pres'][:-2] + 'nte', 'spectante')
+sen = G(4, 'sentiō', 'sentīre', 'sēns', 'sēns'); same('sentire', sen['inf', 'pres', 'act'], 'sentire')
+pro = G(2, 'prohibeō', 'prohibēre', 'prohibu', 'prohibit'); form(pro, ('perf', 'ind', 'act'), 2, 'prohibuit')
+amt = G(3, 'āmittō', 'āmittere', 'āmīs', 'āmiss'); same('amittere', amt['inf', 'pres', 'act'], 'amittere')
+lib = G(1, 'līberō', 'līberāre', 'līberāv', 'līberāt'); same('liberatus', lib['part', 'perf'], 'liberatus')
+acc = G('3io', 'accipiō', 'accipere', 'accēp', 'accept'); form(acc, ('perf', 'ind', 'act'), 2, 'accepit')
+ant = G(3, 'anteponō', 'anteponere', 'antepōsu', 'antepositus'); form(ant, ('plup', 'subj', 'act'), 2, 'anteposuisset'); form(ant, ('plup', 'ind', 'act'), 2, 'anteposuerat')
+lau = G(1, 'laudō', 'laudāre', 'laudāv', 'laudāt'); form(lau, ('perf', 'ind', 'act'), 5, 'laudaverunt')
+agr = G(3, 'agō', 'agere', 'ēg', 'āct'); form(agr, ('plup', 'ind', 'act'), 2, 'egerat')
+man = G(2, 'maneō', 'manēre', 'māns', 'māns'); form(man, ('imp', 'subj', 'act'), 2, 'maneret')
+vid2 = G(2, 'videō', 'vidēre', 'vīd', 'vis'); form(vid2, ('perf', 'ind', 'act'), 5, 'viderunt'); same('videre', vid2['inf', 'pres', 'act'], 'videre')
+same('Bruti', noun('Brūtus', 'Brūtī', 'm')['sg', 'gen'], 'Bruti'); same('patre', noun('pater', 'patris', 'm')['sg', 'abl'], 'patre')
+same('proditores', noun('prōditor', 'prōditōris', 'm')['pl', 'acc'], 'proditores'); same('coniuratione', noun('coniūrātiō', 'coniūrātiōnis', 'f')['sg', 'abl'], 'coniuratione')
+same('virgis', noun('virga', 'virgae', 'f')['pl', 'abl'], 'virgis'); same('aerario', noun('aerārium', 'aerāriī', 'n')['sg', 'abl'], 'aerario'); same('exsulem', noun('exsul', 'exsulis', 'm')['sg', 'acc'], 'exsulem')
+same('filiis', noun('fīlius', 'fīliī', 'm')['pl', 'dat'], 'filiis'); same('annos', noun('annus', 'annī', 'm')['pl', 'acc'], 'annos'); same('obsides', noun('obses', 'obsidis', 'm', istem=True)['pl', 'nom'], 'obsides')
+same('securi (the i-stem ablative is -ī or -e, Livy has securi)', noun('secūris', 'secūris', 'f', istem=True)['sg', 'abl'][:-1] + 'i', 'securi')
+fal = G(3, 'fallō', 'fallere', 'fefell', 'fals'); form(fal, ('perf', 'ind', 'act'), 2, 'fefellit')
+tra2 = G(1, 'trānō', 'trānāre', 'trānāv', 'trānāt'); form(tra2, ('perf', 'ind', 'act'), 2, 'tranavit')
+per2 = G(4, 'perveniō', 'pervenīre', 'pervēn', 'pervent'); form(per2, ('perf', 'ind', 'act'), 2, 'pervenit')
+rd = G(3, 'reddō', 'reddere', 'reddid', 'reddit'); form(rd, ('perf', 'subj', 'act'), 5, 'reddiderint'); form(rd, ('plup', 'subj', 'act'), 5, 'reddidissent'); form(rd, ('plup', 'subj', 'pass'), 2, 'redditus esset')
+pos = G(3, 'pōnō', 'pōnere', 'posu', 'posit'); form(pos, ('perf', 'ind', 'pass'), 5, 'positi sunt'); form(pos, ('plup', 'ind', 'pass'), 5, 'positi erant')
+rpt = G(3, 'repetō', 'repetere', 'repetīv', 'repetīt'); same('repetere', rpt['inf', 'pres', 'act'], 'repetere'); same('petere', G(3, 'petō', 'petere', 'petīv', 'petīt')['inf', 'pres', 'act'], 'petere')
+for t in ('coniuratione patefacta consules proditores in forum duci iusserunt', 'patre spectante', 'nesciens quid pater facturus esset', 'hoc modo egerat ut civitas libera maneret', 'multosque per annos nemo reges reducere conatus est'): assert t in md, t
+
 # --- principal parts and word lists
 for p in ['obsideō, obsidēre, obsēdī, obsessus', 'sinō, sinere, sīvī, situs', 'exeō, exīre, exiī', 'occīdō, occīdere, occīdī, occīsus', 'cōnstituō, cōnstituere, cōnstituī', 'abdō, abdere, abdidī, abditus',
-          'proficīscor, proficīscī, profectus sum', 'sedeō, sedēre, sēdī', 'nesciō, nescīre, nescīvī', 'interficiō, interficere, interfēcī, interfectus', 'comprehendō, comprehendere, comprehendī, comprehensus',
+          'proficīscor, proficīscī, profectus sum', 'patefaciō, patefacere, patefēcī, patefactus', 'redūcō, redūcere, redūxī, reductus', 'percutiō, percutere, percussī, percussus', 'sentiō, sentīre, sēnsī', 'prohibeō, prohibēre, prohibuī', 'anteponō, anteponere, antepōsuī, antepositus', 'mālō, malle, māluī', 'sedeō, sedēre, sēdī', 'nesciō, nescīre, nescīvī', 'interficiō, interficere, interfēcī, interfectus', 'comprehendō, comprehendere, comprehendī, comprehensus',
           'repetō, repetere, repetīvī', 'trānō, trānāre, trānāvī', 'dēleō, dēlēre, dēlēvī, dēlētus', 'persequor, persequī, persecūtus sum', 'moriō, morī, mortuus sum', 'revertor, revertī, reversus sum',
           'recuperō, recuperāre, recuperāvī', 'redūcō, redūcere, redūxī, reductus', 'putō, putāre, putāvī', 'fugiō, fugere, fūgī', 'moneō, monēre, monuī, monitus']:
     assert p in md, f'principal parts not printed as typed: {p}'
@@ -98,4 +142,4 @@ for qq in re.findall(r'(?<![*\w])\*(?!\*)([^*\n]+?)\*(?!\*)', md):
         if len(piece.split()) >= 4: ours.append(piece)
 assert not re.search(r'\((Livy|Caesar|Cicero|Ovid|Virgil|Tacitus|Pliny|Sallust)[ ,][^)]*\d', md.replace('(Livy 1.7.2)', ''))
 n = quotes(md, 'livy', ours=ours); assert n == 0 and len(ours) >= 60, (n, len(ours))
-print(f'ok: {len(ours)} stretches of our own Latin, Cloelia 149 words in 9 sections, {wordcount(md)} words in the file')
+print(f'ok: {len(ours)} stretches of our own Latin, Cloelia 149 and Brutus 155 words in 9 sections, {wordcount(md)} words in the file')

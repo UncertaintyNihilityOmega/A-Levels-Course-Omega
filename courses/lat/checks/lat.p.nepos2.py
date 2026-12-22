@@ -6,12 +6,16 @@ from latlib import *
 from latlib import _norm
 md = chapter('lat.p.nepos2'); T = text('nepos-hannibal')
 
-# the Latin of chapters 7 to 13 (all of 13, 1,219 words); 13.1 ends at Tamphilo
+# the set Latin is 7 to 13.1 (1,130 words; OCR ends at Tamphilo); 13.2-13.4 (89 words) are printed as 'not set', so 1,219 words are printed
 want = [v for k, v in T.items() if int(k.split('.')[0]) >= 7]
-eq('words of 7-13', sum(wordcount(w) for w in want), 1219)
-has(md, '1,219 words of Latin')
+setw = [v for k, v in T.items() if int(k.split('.')[0]) >= 7 and k not in ('13.2', '13.3', '13.4')]
+eq('words of 7-13.1', sum(wordcount(w) for w in setw), 1130)
+has(md, '7–13.1, 1,130 words of set Latin')
+eq('set words of the whole text', 860 + 1130, 1990); has(md, '1,990 words')
 eq('words of 13.2-13.4', sum(wordcount(T[k]) for k in ('13.2', '13.3', '13.4')), 89)
-has(md, '(89 words')
+eq('words of 7-13 printed', sum(wordcount(w) for w in want), 1219)
+has(md, '(89 words', 'Not set: read for interest')
+assert 'Questions on passage 17' not in md
 assert T['13.1'].rstrip('.').endswith('Marco Baebio Tamphilo')
 
 lines = []; inp = False
@@ -22,8 +26,9 @@ for l in md.splitlines():
 printed = _norm(' '.join(lines)); prescribed = _norm(' '.join(want))
 assert printed == prescribed, 'the printed passages are not the prescribed text, word for word'
 eq('printed words', len(printed.split()), 1219)
+assert '1,130' in chapter('lat.p.nepos1')
 
-assert len(re.findall(r'^### Passage \d+:', md, re.M)) == 17
+assert len(re.findall(r'^### Passage \d+:', md, re.M)) == 16 and len(re.findall(r'^### Not set: read for interest', md, re.M)) == 1
 assert len([l for l in md.splitlines() if l.startswith('Our translation.')]) == 17
 marks = re.findall(r'<sup>(\d+\.\d+)</sup>', '\n'.join(l for l in md.splitlines() if l.startswith('> ')))
 eq('section markers', marks, [k for k in T if int(k.split('.')[0]) >= 7])
@@ -31,7 +36,7 @@ eq('section markers', marks, [k for k in T if int(k.split('.')[0]) >= 7])
 # the printed length of each passage
 sizes = []; cur = None
 for l in md.splitlines():
-    if l.startswith('### Passage'): cur = []; sizes.append(cur)
+    if l.startswith('### Passage') or l.startswith('### Not set'): cur = []; sizes.append(cur)
     elif l.startswith('> ') and not l.startswith('> **') and cur is not None:
         cur.append(wordcount(re.sub(r'<sup>.*?</sup>|\\$', '', l[2:])))
     elif l.startswith('**Words'): cur = None
@@ -49,4 +54,4 @@ eq('hostages in a year of Sulpicius and Aurelius', 200, 200)
 
 n = quotes(md, 'nepos-hannibal', 'livy', ours=['Romani legatos ad regem miserunt qui Hannibalem peterent'])
 assert n >= 120, n
-print(f'ok: {n} Roman phrases and lines checked, 1,219 words of Latin printed, {wordcount(md)} words in the file')
+print(f'ok: {n} Roman phrases and lines checked, 1,130 words of set Latin and 89 of reading printed, {wordcount(md)} words in the file')

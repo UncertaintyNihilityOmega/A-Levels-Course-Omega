@@ -3,7 +3,7 @@
 @level as a2
 @paper OCR Paper 2 Section B
 @time 5–6 hours
-@summary How to translate a whole passage of English into Latin and earn the style marks: the shape of Section B, five style moves with before-and-after pairs, one passage worked from a flat draft to a finished version, the pitfalls of June 2025, and a full practice passage on Cloelia with a model, marks and two marked scripts.
+@summary How to translate a whole passage of English into Latin and earn the style marks: the shape of Section B, five style moves with before-and-after pairs, one passage worked from a flat draft to a finished version, the pitfalls of June 2025, and two full practice passages (Cloelia and the sons of Brutus) with models, marks, two marked scripts for one section and a whole marked script.
 
 :::why
 In Section B up to 5 of the 50 marks are for style. They are the cheapest marks on the paper once your sentences are correct, because a few small habits earn them: a participle in place of a second main verb, a connecting relative, the verb at the end, an idiom in place of a word-for-word translation. But style marks are a bonus on top of accuracy, and a script that tries to look clever and gets the grammar wrong loses more than it gains. This chapter shows how to put correct sentences together into a passage that reads like Latin.
@@ -274,6 +274,34 @@ The model is ours: there can be other correct versions, and the real mark scheme
 One major error limits a section to 4, and several in a short section bring it down to 2. The correct *autem*, *domum* and *eam* are not enough to rescue it.
 :::
 
+:::eg Mark a whole script
+Below is one student's version of the whole Cloelia passage, with the mixed errors a real script has. Mark it as an examiner would: section by section on the 5-mark grid, naming each fault as **major** or **slight**, then the style marks. The marks are our estimate.
+
+**Section 1.** *pace facta Romani obsides Porsinnae dederunt, inter quos virgo nomine Cloelia erat.* **5.** Nothing is wrong. The ablative absolute *pace facta* is a style feature.
+
+**Section 2.** *castra Etruscorum non procul a ripa Tiberis posita sunt.* **5.** One **slight** error: *posita sunt* ('were placed') for the pluperfect *posita erant* ('had been placed'). One past tense for another is slight, and one slight error is allowed in a 5.
+
+**Section 3.** *uno die Cloelia custodes fefellit et alias virgines ex castris eduxit.* **4.** Two **slight** errors. *uno die* is 'in a single day', not 'one day' (*quodam die*). *alias* is 'other' in the sense 'different', and 'the other girls' needs *ceteras*. Each is a word close to the right meaning, but one slight error is allowed and two are not, so the section drops to 4.
+
+**Section 4.** *flumen tranavit, hostibus tela in eas iacientibus, omnesque incolumes ad suos propinquos Romam pervenit.* **4.** One **major** error: *tranavit* and *pervenit* are singular, but 'they swam' and 'all reached' are plural, and the number matters here. The same fault in two verbs is a repeated error and counts once. The ablative absolute *hostibus … iacientibus* is correct and well made, but it is the same kind as the one in section 1, so it earns no second style mark.
+
+**Section 5.** *rex haec audivit et iratus legatos misit Cloeliam petere.* **3.** Three faults. The result clause is gone: 'so angry that' has become *iratus*, and the word *so* is lost (**major**). 'To demand' is a bare infinitive, *petere*, where Latin needs a purpose construction such as *ad Cloeliam repetendam* or *qui Cloeliam repeterent* (**major**, a wrong construction). *petere* is 'to seek', and 'to demand back' is *repetere* (**slight**). *haec rex audivit et …* in place of the participle is a paraphrase that works, so it is not an error. Two major errors in a section of this length leave the mark at 3.
+
+**Section 6.** *dixit se foedus ruptum, nisi Cloelia reddita est.* **2.** The reported speech has fallen apart. *se foedus ruptum* has no verb: 'he would regard as broken' needs *foedus pro rupto habiturum esse* or *foedus ruptum se habiturum esse* (**major**, and the meaning of the main clause is lost). *reddita est* is an indicative, but the *if* clause of reported speech needs the subjunctive, *reddita esset* (**major**). Only *dixit*, *foedus*, *ruptum* and the sense of *nisi Cloelia reddita* survive, less than half of the section.
+
+**Section 7.** *mox autem virtutem eius mirari coepit et promisit se eam domum incolumem remissurum esse, si Romani reddiderint.* **4.** One **major** error: *reddiderint* is the perfect subjunctive, which follows a present or future main verb. After *promisit* the sequence is secondary and the clause needs the pluperfect, *reddidissent*. There is also one **slight** error: *incolumem* ('unharmed') for *intactam* ('untouched') is a word close to the right meaning. The major error limits the section to 4. The rest is right: *eius*, *mirari coepit* and the future infinitive *remissurum esse*. *autem* is a connecting word.
+
+**Section 8.** *Romani fidem servaverunt, rex autem virginem honorare cupiens nonnulli obsides eam eligere iussit.* **4.** One **major** error: *nonnulli* is nominative, but it must be the accusative *nonnullos* to agree with *obsides*, the object of *eligere*: a wrong case. The participle *cupiens* is correct and earns a second kind of subordination.
+
+**Section 9.** *illa pueros electos secum domum duxit.* **5.** Nothing is wrong. The verb comes last.
+
+**Total for the sections:** 5 + 5 + 4 + 4 + 3 + 2 + 4 + 4 + 5 = **36 out of 45.**
+
+**Style (up to 5).** The ablative absolute *pace facta* (subordination), the participle *cupiens* (a different method of subordination), the connecting word *autem* (connection) and the verb last in the clause (word order): **4**. The second ablative absolute earns nothing, and no word-choice feature is clean.
+
+**Total: 40 out of 50.** The nine lost section marks and the lost style mark all come from the same few habits: verbs that do not agree in number, a purpose clause written as a bare infinitive, an indicative or a wrong sequence inside reported speech and a case ending put in without thought. The ten-minute check below finds each one.
+:::
+
 :::eg Spot the error: a style move that breaks the grammar
 A student wants an ablative absolute, and writes the English 'The soldiers followed the enemy and killed them' as *hostibus secutis milites eos necaverunt.*
 
@@ -290,6 +318,38 @@ A script for section 3 and part of section 4 reads: *Cloelia custodibus deceptis
 
 So the script earns two style features, if the Latin round them is correct. It would not earn a third mark by adding another ablative absolute. A different method of subordination would count (a *cum* clause, a participle agreeing with the subject), and so would something of a different kind, such as an idiom (word choice).
 :::
+
+## A second full passage: the sons of Brutus
+
+Practise the whole routine once more on a new story, and this time mark yourself before you read the model. Brutus, one of the first two consuls of Rome, has found that his own sons joined the plot to bring back the exiled king Tarquin. Livy tells what followed in the second book (2.5.5 to 2.5.8), and the reward of the slave who revealed the plot comes soon after. The English is our own telling. It has 155 words in 9 sections of 5 marks.
+
+:::try A second passage: the sons of Brutus (50 marks)
+Q: [50 marks] Translate into Latin. The words and names are given below the passage.
+1. When the plot had been discovered, the consuls ordered the traitors to be led into the Forum.
+2. Among them were Brutus' two sons, who had wished to bring back the exiled king.
+3. The people, who had gathered in great numbers, waited in silence, not knowing what the father would do.
+4. The young men were stripped, beaten with rods and then killed with an axe while their father watched.
+5. All saw that Brutus felt a father's grief, but he did not stop the punishment.
+6. He said that he preferred to lose his sons than to see the state in danger.
+7. Then the slave who had revealed the plot was set free and received money from the treasury.
+8. The Romans praised the consul because he had put his country before his sons.
+9. Brutus had acted in this way so that the city might remain free, and for many years no one tried to bring the kings back.
+H: Names and words given: *Brūtus, -ī* (m) · *coniūrātiō, -ōnis* (f) plot · *patefaciō, patefacere, patefēcī, patefactus* I reveal · *prōditor, -ōris* (m) traitor · *exsul, exsulis* (m) exile · *redūcō, redūcere, redūxī, reductus* I bring back · *virga, -ae* (f) rod · *secūris, secūris* (f) axe · *percutiō, percutere, percussī, percussus* I strike down · *sentiō, sentīre, sēnsī* I feel · *prohibeō, prohibēre, prohibuī* I stop · *aerārium, -ī* (n) treasury · *anteponō, anteponere, antepōsuī, antepositus* I put before · *mālō, malle, māluī* I prefer.
+H: Plan before you write: in section 3 the people do not know 'what the father would do', an indirect question that needs a future participle. In section 6 'preferred' is one word. In section 9 'so that the city might remain free' says why Brutus acted, a purpose clause, so write *hoc modo*, not *ita*, which would start a result clause.
+H: In section 4 three things happen to the young men. Which of them can be a participle, and what is 'while their father watched'?
+A: A model, with the accepted alternatives, and the style features marked. **Section 1.** *coniuratione patefacta consules proditores in forum duci iusserunt.* Also correct: *cum coniuratio patefacta esset, consules iusserunt proditores in forum duci.* *iubeo* takes the accusative and a passive infinitive. **5**
+**Section 2.** *inter eos erant duo filii Bruti, qui regem exsulem reducere voluerant.* Also correct: *cupiverant*. The relative clause has the indicative, and the pluperfect says 'had wished'. **5**
+**Section 3.** *populus, qui magno numero convenerat, silentio exspectabat, nesciens quid pater facturus esset.* An indirect question: the subjunctive *esset* and the future participle *facturus* for 'would do'. Also correct: *nesciebat enim quid pater facturus esset*. **5**
+**Section 4.** *iuvenes nudati virgisque caesi securi deinde percussi sunt, patre spectante.* The ablative absolute *patre spectante* is right because the father is not the subject or the object of the main verb. **5**
+**Section 5.** *omnes viderunt Brutum dolorem patris sentire; supplicium tamen non prohibuit.* *videō* takes an accusative and an infinitive; the second half has a new subject, so it is a main clause. **5**
+**Section 6.** *dixit se malle filios amittere quam rem publicam in periculo videre.* *malle* is the infinitive of *mālō*, and *se* is Brutus. **5**
+**Section 7.** *tum servus, qui coniurationem patefecerat, liberatus est pecuniamque ex aerario accepit.* Also correct: *liber factus est*, and *pecunia ex aerario donatus est*. **5**
+**Section 8.** *Romani consulem laudaverunt quod patriam filiis anteposuisset.* The subjunctive gives the Romans' reason. *anteposuerat* is also correct. *anteponō* takes the dative of the thing that is put second: *filiis*. **5**
+**Section 9.** *Brutus hoc modo egerat ut civitas libera maneret, multosque per annos nemo reges reducere conatus est.* A purpose clause (*ut … maneret*), the accusative of time *multos per annos*, and the deponent *conatus est*. **5**
+**Style.** Subordination: the ablative absolutes *coniuratione patefacta* and *patre spectante* (one method), the relative clauses *qui … convenerat* and *qui … patefecerat* (another), the participle *nesciens* and the purpose clause *ut … maneret*. Connection: *tamen*, *tum*, *-que*, *enim* if you use it. Word order: the verb last in each clause. Word choice: *rem publicam* for 'the state', *dolorem patris sentire*, *anteponere* for 'put before'. Far more than five features, and 5 is the most the style marks give. **5**
+:::
+
+How to use it: write your Latin in 45 minutes, then mark it section by section on the grid, with the faults named as major or slight, as in *Mark a whole script* above. Then count your style features by the rule: one for each kind, one for each different method of subordination and each different connecting word, and never more than 5. If you score under 35 out of 45, find the faults in the three that cost you most marks, and look them up in the pitfalls of June 2025 above.
 
 ## A ten-minute check
 

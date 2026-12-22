@@ -13,10 +13,10 @@ After the great campaigns, Nepos does something unusual: he follows his hero for
 
 **The Latin here:** a sentence with a reference, such as (Livy 1.7.2), is by that Roman writer. A sentence without one was made up for practice. All translations are ours.
 
-**Exam years:** this text is set for 2027, 2028 and 2029 (Group 1, read in Latin: Nepos, *Life of Hannibal* 1–13 (*… Baebio Tamphilo*); read in English: none). This chapter has 7–13, 1,219 words of Latin; the first half, [Nepos, Hannibal 1–6 (Group 1)](#lat.p.nepos1), has 860. The text is the Bloomsbury edition's: learn your own copy where a word differs from ours (the note is in the first half).
+**Exam years:** this text is set for 2027, 2028 and 2029 (Group 1, read in Latin: Nepos, *Life of Hannibal* 1–13 (*… Baebio Tamphilo*); read in English: none). This chapter has 7–13.1, 1,130 words of set Latin; the first half, [Nepos, Hannibal 1–6 (Group 1)](#lat.p.nepos1), has 860. The text is the Bloomsbury edition's: learn your own copy where a word differs from ours (the note is in the first half).
 
 :::note Where the Latin ends
-OCR names the end of the set Latin as the words *… Baebio Tamphilo*. In our Leipzig text *Marco Baebio Tamphilo* closes 13.1, the last of the three pairs of consuls. Sections 13.2–13.4 (89 words: his books, his two Greek historians and Nepos' closing sentence) follow in Nepos. This chapter prints and teaches all of chapter 13, 1,219 words in all, because editions divide the sections differently and the three sections are short. If your copy of the exam text stops at *Tamphilo*, the last passage is a bonus for reading, not for the exam.
+This chapter has 7–13.1, 1,130 words of set Latin. OCR's set text stops at the words *… Baebio Tamphilo*, and in our Leipzig text *Marco Baebio Tamphilo* closes 13.1, the last of the three pairs of consuls. With the 860 words of [the first half](#lat.p.nepos1) that makes 1,990 words for the exam. The last three sections, 13.2–13.4 (89 words: his books, his two Greek historians and Nepos' closing sentence), are printed after passage 16 under the heading 'Not set: read for interest'. They are not in the exam, so there are no exam-style questions on them, but they finish the Life and are worth reading.
 :::
 
 :::try Warm-up
@@ -547,7 +547,9 @@ Q: [3 marks] How does Nepos describe the end of Hannibal's life, and what do his
 A: After many and various toils he found rest in his seventieth year **1**; the sources disagree about the consuls under whom he died **1**; Atticus, Polybius and Sulpicius Blitho each name a different pair **1**.
 :::
 
-### Passage 17: the books, and the end of the book (13.2–13.4)
+### Not set: read for interest. The books, and the end of the book (13.2–13.4)
+
+The exam text ends at the end of 13.1, so this part is not set. It is printed so that you can read the Life to its last words. There are no questions on it.
 
 > **Nepos, Hannibal 13.2–13.4**\
 > <sup>13.2</sup> atque hic tantus vir tantisque bellis districtus nonnihil temporis tribuit litteris. namque aliquot eius libri sunt, Graeco sermone confecti, in eis ad Rhodios de Gnaei Manlii Volsonis in Asia rebus gestis. <sup>13.3</sup> huius belli gesta multi memoriae prodiderunt, sed ex eis duo, qui cum eo in castris fuerunt simulque vixerunt, quamdiu fortuna passa est, Silenus et Sosylus Lacedaemonius. atque hoc Sosylo Hannibal litterarum Graecarum usus est doctore. <sup>13.4</sup> sed nos tempus est huius libri facere finem et Romanorum explicare imperatores, quo facilius collatis utrorumque factis, qui viri praeferendi sint, possit iudicari.
@@ -564,14 +566,6 @@ Our translation. 13.2: 'And this man, so great and pulled apart by so many wars,
 - *qui cum eo in castris fuerunt simulque vixerunt, quamdiu fortuna passa est* ('who were with him in camp and lived with him as long as fortune allowed'): *fortuna passa est* ('fortune allowed') is a phrase of sadness, in which fortune, and not his skill, ends the story, and *simul vixerunt* ('lived together') is the language of friendship. Linked to dignity.
 - *atque hoc Sosylo Hannibal litterarum Graecarum usus est doctore* ('and Hannibal used this Sosylus as his teacher of Greek letters'): the man the Romans feared had a tutor. Polybius thought little of Sosylus as a writer (3.20), but Nepos names him with respect. Linked to learning.
 - *sed nos tempus est huius libri facere finem et Romanorum explicare imperatores, quo facilius collatis utrorumque factis, qui viri praeferendi sint, possit iudicari* ('but it is time for us to end this book and to set out the generals of the Romans, so that, when the deeds of both sides have been compared, it may more easily be judged which men ought to be preferred'): *nos* ('we') is the only moment in the exam text where Nepos speaks of himself and his plan. The purpose clause with a comparative (*quo facilius*), the ablative absolute *collatis … factis* and the indirect question *qui viri praeferendi sint* (a gerundive of obligation) are held together in a single sentence which turns the whole book into a comparison. It echoes the comparison of nations in 1.1 and leaves the question open: the Roman reader is to judge. Linked to the greatest general and to Nepos' purpose.
-
-:::try Questions on passage 17
-Q: [3 marks] What does Nepos say about Hannibal and literature? (sections 13.2–13.3)
-A: He gave some of his time to literature although he was busy with so many wars **1**; several books of his were composed in Greek, one to the Rhodians on Manlius Vulso's deeds in Asia **1**; Sosylus of Sparta was his teacher of Greek letters **1**.
-
-Q: [3 marks] What does Nepos say he will do now, and why? (section 13.4)
-A: End this book **1** and set out the Roman generals **1**, so that by comparing the deeds of both sides it may be more easily judged which men should be preferred **1**.
-:::
 
 ## The 15-mark question: sections 12.3 to 12.5
 
