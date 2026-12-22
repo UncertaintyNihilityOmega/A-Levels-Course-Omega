@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P19 · lat.p.tacitus1 (19 passages, 1,086 words, 23,984 words in file), lat.p.tacitus2 (13 passages, 810 words, 19,335), lat.p.tacitus3 (13 English chapters, theme bank, 905-word L5 essay, 10,087); no widgets; reviewer: Writer's notes in packages/P19.md (facts added beyond FACTS, 14.59 damaged text, 60 ends without main verb, annals.txt extended with English parts)
+Last: 2026-12-23 · WRITE P21 · lat.v.study (10,223 words) and lat.v.dido (8,643 words); no new widgets (lat-timeline verse, lat-scan met, lat-point verse start 0 probed clean); hand figure data/p21_figs.py; aeneid.txt extended (Book 4 1-197, 215-237, 259-705; 1.340-368 etc.) with -es fixes; notes for the reviewer in packages/P21.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,8 +24,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: written 2026-12-21
 - P18: written 2026-12-23
 - P19: written 2026-12-23
-- P20: open
-- P21: open
+- P20: writing 2026-12-23
+- P21: written 2026-12-23
 - P22: open
 - P23: open
 - P24: open

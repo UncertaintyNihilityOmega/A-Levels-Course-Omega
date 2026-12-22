@@ -17,7 +17,35 @@
 1.280	‘quae mare nunc terrasque metu caelumque fatigat,’
 1.320	nuda genu, nodoque sinus collecta fluentis.
 1.321	ac prior, ‘heus’ inquit ‘iuvenes, monstrate mearum’
+1.340	‘imperium Dido Tyria regit urbe profecta,
+1.341	germanum fugiens. longa est iniuria, longae
+1.342	ambages; sed summa sequar fastigia rerum.
+1.343	huic coniunx Sychaeus erat, ditissimus agri
+1.344	Phoenicum, et magno miserae dilectus amore,
+1.345	cui pater intactam dederat, primisque iugarat
+1.346	ominibus. sed regna Tyri germanus habebat
+1.347	Pygmalion, scelere ante alios immanior omnes.
+1.348	quos inter medius venit furor. ille Sychaeum
+1.349	impius ante aras, atque auri caecus amore,
+1.350	clam ferro incautum superat, securus amorum
+1.351	germanae; factumque diu celavit, et aegram,
+1.352	multa malus simulans, vana spe lusit amantem.
+1.353	ipsa sed in somnis inhumati venit imago
+1.354	coniugis, ora modis attollens pallida miris,
+1.355	crudeles aras traiectaque pectora ferro
+1.356	nudavit, caecumque domus scelus omne retexit.
+1.357	tum celerare fugam patriaque excedere suadet,
+1.358	auxiliumque viae veteres tellure recludit
+1.359	thesauros, ignotum argenti pondus et auri.
+1.360	his commota fugam Dido sociosque parabat:
+1.361	conveniunt, quibus aut odium crudele tyranni
+1.362	aut metus acer erat; naves, quae forte paratae,
+1.363	corripiunt, onerantque auro: portantur avari
 1.364	‘Pygmalionis opes pelago; dux femina facti.’
+1.365	devenere locos, ubi nunc ingentia cernis
+1.366	moenia surgentemque novae Karthaginis arcem,
+1.367	mercatique solum, facti de nomine Byrsam,
+1.368	taurino quantum possent circumdare tergo.’
 1.439	infert se saeptus nebula, mirabile dictu,
 1.460	‘quae regio in terris nostri non plena laboris?’
 1.462	‘sunt lacrimae rerum et mentem mortalia tangunt.’
@@ -27,6 +55,11 @@
 1.576	adforet Aeneas! equidem per litora certos’
 1.589	os umerosque deo similis; namque ipsa decoram
 1.619	‘atque equidem Teucrum memini Sidona venire’
+1.712	praecipue infelix, pesti devota futurae,
+1.713	expleri mentem nequit ardescitque tuendo
+1.714	Phoenissa, et pariter puero donisque movetur.
+1.749	infelix Dido, longumque bibebat amorem,
+1.750	multa super Priamo rogitans, super Hectore multa;
 2.1	conticuere omnes, intentique ora tenebant.
 2.2	inde toro pater Aeneas sic orsus ab alto:
 2.40	primus ibi ante omnes, magna comitante caterva,
@@ -181,10 +214,98 @@
 4.126	conubio iungam stabili propriamque dicabo,
 4.127	hic hymenaeus erit.’ - non adversata petenti
 4.128	adnuit, atque dolis risit Cytherea repertis.
+4.129	Oceanum interea surgens Aurora reliquit.
+4.130	it portis iubare exorto delecta iuventus;
+4.131	retia rara, plagae, lato venabula ferro,
+4.132	massylique ruunt equites et odora canum vis.
+4.133	reginam thalamo cunctantem ad limina primi
+4.134	Poenorum exspectant, ostroque insignis et auro
+4.135	stat sonipes, ac frena ferox spumantia mandit.
 4.136	tandem progreditur, magna stipante caterva,
 4.137	Sidoniam picto chlamydem circumdata limbo.
 4.138	cui pharetra ex auro, crines nodantur in aurum,
 4.139	aurea purpuream subnectit fibula vestem.
+4.140	nec non et Phrygii comites et laetus Iulus
+4.141	incedunt. ipse ante alios pulcherrimus omnes
+4.142	infert se socium Aeneas atque agmina iungit.
+4.143	qualis ubi hibernam Lyciam Xanthique fluenta
+4.144	deserit ac Delum maternam invisit Apollo,
+4.145	instauratque choros, mixtique altaria circum
+4.146	cretesque Dryopesque fremunt pictique Agathyrsi;
+4.147	ipse iugis Cynthi graditur, mollique fluentem
+4.148	fronde premit crinem fingens atque implicat auro;
+4.149	tela sonant umeris: haud illo segnior ibat
+4.150	Aeneas; tantum egregio decus enitet ore.
+4.151	postquam altos ventum in montes atque invia lustra,
+4.152	ecce ferae, saxi deiectae vertice, caprae
+4.153	decurrere iugis; alia de parte patentes
+4.154	transmittunt cursu campos atque agmina cervi
+4.155	pulverulenta fuga glomerant montesque relinquunt.
+4.156	at puer Ascanius mediis in vallibus acri
+4.157	gaudet equo, iamque hos cursu, iam praeterit illos,
+4.158	spumantemque dari pecora inter inertia votis
+4.159	optat aprum, aut fulvum descendere monte leonem.
+4.160	interea magno misceri murmure caelum
+4.161	incipit; insequitur commixta grandine nimbus;
+4.162	et Tyrii comites passim et Troiana iuventus
+4.163	dardaniusque nepos Veneris diversa per agros
+4.164	tecta metu petiere; ruunt de montibus amnes.
+4.165	speluncam Dido dux et Troianus eandem
+4.166	deveniunt: prima et tellus et pronuba Iuno
+4.167	dant signum; fulsere ignes et conscius aether
+4.168	conubiis, summoque ulularunt vertice nymphae.
+4.169	ille dies primus leti primusque malorum
+4.170	causa fuit; neque enim specie famave movetur,
+4.171	nec iam furtivum Dido meditatur amorem:
+4.172	coniugium vocat; hoc praetexit nomine culpam.
+4.173	extemplo Libyae magnas it fama per urbes -
+4.174	fama, malum qua non aliud velocius ullum;
+4.175	mobilitate viget, viresque adquirit eundo,
+4.176	parva metu primo, mox sese attollit in auras,
+4.177	ingrediturque solo, et caput inter nubila condit.
+4.178	illam terra parens, ira inritata deorum,
+4.179	extremam (ut perhibent) Coeo Enceladoque sororem
+4.180	progenuit, pedibus celerem et pernicibus alis,
+4.181	monstrum horrendum, ingens, cui, quot sunt corpore plumae
+4.182	tot vigiles oculi subter, mirabile dictu,
+4.183	tot linguae, totidem ora sonant, tot subrigit aures.
+4.184	nocte volat caeli medio terraeque per umbram,
+4.185	stridens, nec dulci declinat lumina somno;
+4.186	luce sedet custos aut summi culmine tecti,
+4.187	turribus aut altis, et magnas territat urbes;
+4.188	tam ficti pravique tenax, quam nuntia veri.
+4.189	haec tum multiplici populos sermone replebat
+4.190	gaudens, et pariter facta atque infecta canebat:
+4.191	venisse Aenean, Troiano sanguine cretum,
+4.192	cui se pulchra viro dignetur iungere Dido;
+4.193	nunc hiemem inter se luxu, quam longa, fovere
+4.194	regnorum immemores turpique cupidine captos.
+4.195	haec passim dea foeda virum diffundit in ora.
+4.196	protinus ad regem cursus detorquet Iarban,
+4.197	incenditque animum dictis atque aggerat iras.
+4.215	‘et nunc ille Paris cum semiviro comitatu,
+4.216	Maeonia mentum mitra crinemque madentem
+4.217	subnexus, rapto potitur: nos munera templis
+4.218	quippe tuis ferimus, famamque fovemus inanem.’
+4.219	talibus orantem dictis arasque tenentem
+4.220	audiit omnipotens, oculosque ad moenia torsit
+4.221	regia et oblitos famae melioris amantes.
+4.222	tum sic Mercurium adloquitur ac talia mandat:
+4.223	‘vade age, nate, voca Zephyros et labere pennis,
+4.224	dardaniumque ducem, Tyria Karthagine qui nunc
+4.225	exspectat, fatisque datas non respicit urbes,
+4.226	adloquere, et celeres defer mea dicta per auras.
+4.227	non illum nobis genetrix pulcherrima talem
+4.228	promisit, Graiumque ideo bis vindicat armis;
+4.229	sed fore, qui gravidam imperiis belloque frementem
+4.230	Italiam regeret, genus alto a sanguine Teucri
+4.231	proderet, ac totum sub leges mitteret orbem.
+4.232	si nulla accendit tantarum gloria rerum,
+4.233	nec super ipse sua molitur laude laborem,
+4.234	ascanione pater Romanas invidet arces?
+4.235	quid struit, aut qua spe inimica in gente moratur,
+4.236	nec prolem Ausoniam et Lavinia respicit arva?
+4.237	naviget: haec summa est; hic nostri nuntius esto.’
 4.259	ut primum alatis tetigit magalia plantis,
 4.260	Aenean fundantem arces ac tecta novantem
 4.261	conspicit; atque illi stellatus iaspide fulva
@@ -323,8 +444,25 @@
 4.394	solando cupit et dictis avertere curas,
 4.395	multa gemens magnoque animum labefactus amore,
 4.396	iussa tamen divum exsequitur, classemque revisit.
+4.397	tum vero Teucri incumbunt, et litore celsas
+4.398	deducunt toto naves: natat uncta carina;
+4.399	frondentisque ferunt remos et robora silvis
+4.400	infabricata, fugae studio.
+4.401	migrantes cernas, totaque ex urbe ruentes.
+4.402	ac velut ingentem formicae farris acervum
+4.403	cum populant, hiemis memores, tectoque reponunt;
+4.404	it nigrum campis agmen, praedamque per herbas
+4.405	convectant calle angusto; pars grandia trudunt
+4.406	obnixae frumenta umeris; pars agmina cogunt
+4.407	castigantque moras; opere omnis semita fervet.
+4.408	quis tibi tum, Dido, cernenti talia sensus?
+4.409	quosve dabas gemitus, cum litora fervere late
 4.410	prospiceres arce ex summa, totumque videres
 4.411	misceri ante oculos tantis clamoribus aequor?
+4.412	improbe amor, quid non mortalia pectora cogis?
+4.413	ire iterum in lacrimas, iterum temptare precando
+4.414	cogitur, et supplex animos submittere amori,
+4.415	ne quid inexpertum frustra moritura relinquat.
 4.416	‘Anna, vides toto properari litore; circum
 4.417	undique convenere; vocat iam carbasus auras,
 4.418	puppibus et laeti nautae imposuere coronas.
@@ -413,6 +551,31 @@
 4.501	germanam credit, nec tantos mente furores
 4.502	concipit, aut graviora timet, quam morte Sychaei:
 4.503	ergo iussa parat.
+4.504	at regina, pyra penetrali in sede sub auras
+4.505	erecta ingenti taedis atque ilice secta,
+4.506	intenditque locum sertis, et fronde coronat
+4.507	funerea; super exuvias ensemque relictum
+4.508	effigiemque toro locat, haud ignara futuri.
+4.509	stant arae circum, et crines effusa sacerdos
+4.510	ter centum tonat ore deos, Erebumque Chaosque,
+4.511	tergeminamque Hecaten, tria virginis ora Dianae.
+4.512	sparserat et latices simulatos fontis Averni,
+4.513	falcibus et messae ad lunam quaeruntur aënis
+4.514	pubentes herbae nigri cum lacte veneni;
+4.515	quaeritur et nascentis equi de fronte revolsus
+4.516	et matri praereptus amor.
+4.517	ipsa mola manibusque piis altaria iuxta,
+4.518	unum exuta pedem vinclis, in veste recincta,
+4.519	testatur moritura deos et conscia fati
+4.520	sidera; tum, si quod non aequo foedere amantes
+4.521	curae numen habet iustumque memorque, precatur.
+4.522	nox erat, et placidum carpebant fessa soporem
+4.523	corpora per terras, silvaeque et saeva quierant
+4.524	aequora: cum medio volvuntur sidera lapsu,
+4.525	cum tacet omnis ager, pecudes pictaeque volucres,
+4.526	quaeque lacus late liquidos, quaeque aspera dumis
+4.527	rura tenent, somno positae sub nocte silenti
+4.528	lenibant curas, et corda oblita laborum.
 4.529	at non infelix animi Phoenissa, nec umquam
 4.530	solvitur in somnos, oculisve aut pectore noctem
 4.531	accipit: ingeminant curae, rursusque resurgens
@@ -514,9 +677,82 @@
 4.627	nunc, olim, quocumque dabunt se tempore vires.
 4.628	litora litoribus contraria, fluctibus undas
 4.629	imprecor, arma armis; pugnent ipsique nepotesque.’
+4.630	haec ait, et partes animum versabat in omnes,
+4.631	invisam quaerens quam primum abrumpere lucem.
+4.632	tum breviter Barcen nutricem adfata Sychaei;
+4.633	namque suam patria antiqua cinis ater habebat:
+4.634	‘Annam cara mihi nutrix huc siste sororem;
+4.635	dic corpus properet fluviali spargere lympha,
+4.636	et pecudes secum et monstrata piacula ducat:
+4.637	sic veniat; tuque ipsa pia tege tempora vitta.
+4.638	sacra Iovi Stygio, quae rite incepta paravi,
+4.639	perficere est animus, finemque imponere curis,
+4.640	dardaniique rogum capitis permittere flammae.’
+4.641	sic ait: illa gradum studio celerabat anili.
+4.642	at trepida, et coeptis immanibus effera Dido,
+4.643	sanguineam volvens aciem, maculisque trementes
+4.644	interfusa genas, et pallida morte futura,
+4.645	interiora domus inrumpit limina, et altos
+4.646	conscendit furibunda rogos, ensemque recludit
+4.647	Dardanium, non hos quaesitum munus in usus.
+4.648	hic, postquam Iliacas vestes notumque cubile
+4.649	conspexit, paulum lacrimis et mente morata,
+4.650	incubuitque toro, dixitque novissima verba:
+4.651	‘dulces exuviae, dum fata deusque sinebant,
+4.652	accipite hanc animam, meque his exsolvite curis.
+4.653	vixi, et, quem dederat cursum fortuna, peregi,
+4.654	et nunc magna mei sub terras ibit imago.
+4.655	urbem praeclaram statui; mea moenia vidi;
+4.656	ulta virum, poenas inimico a fratre recepi;
+4.657	felix, heu nimium felix, si litora tantum
+4.658	numquam Dardaniae tetigissent nostra carinae!’
+4.659	dixit, et, os impressa toro, ‘moriemur inultae,
+4.660	sed moriamur’ ait. ‘sic, sic iuvat ire sub umbras’:
+4.661	‘hauriat hunc oculis ignem crudelis ab alto
+4.662	Dardanus, et nostrae secum ferat omina mortis.’
+4.663	dixerat; atque illam media inter talia ferro
+4.664	conlapsam aspiciunt comites, ensemque cruore
+4.665	spumantem, sparsasque manus. it clamor ad alta
+4.666	atria; concussam bacchatur fama per urbem.
+4.667	lamentis gemituque et femineo ululatu
+4.668	tecta fremunt; resonat magnis plangoribus aether,
 4.669	non aliter, quam si immissis ruat hostibus omnis
 4.670	Karthago aut antiqua Tyros, flammaeque furentes
 4.671	culmina perque hominum volvantur perque deorum.
+4.672	audiit exanimis, trepidoque exterrita cursu
+4.673	unguibus ora soror foedans et pectora pugnis
+4.674	per medios ruit, ac morientem nomine clamat:
+4.675	‘hoc illud, germana, fuit? me fraude petebas?
+4.676	hoc rogus iste mihi, hoc ignes araeque parabant?
+4.677	quid primum deserta querar? comitemne sororem
+4.678	sprevisti moriens? eadem me ad fata vocasses:
+4.679	idem ambas ferro dolor, atque eadem hora tulisset.
+4.680	his etiam struxi manibus, patriosque vocavi
+4.681	voce deos, sic te ut posita crudelis abessem?
+4.682	exstinxti te meque, soror, populumque patresque
+4.683	Sidonios urbemque tuam. date volnera lymphis
+4.684	abluam, et, extremus si quis super halitus errat,
+4.685	ore legam.’ sic fata, gradus evaserat altos,
+4.686	semianimemque sinu germanam amplexa fovebat
+4.687	cum gemitu, atque atros siccabat veste cruores.
+4.688	illa, graves oculos conata attollere, rursus
+4.689	deficit; infixum stridit sub pectore vulnus.
+4.690	ter sese attollens cubitoque adnixa levavit;
+4.691	ter revoluta toro est, oculisque errantibus alto
+4.692	quaesivit caelo lucem, ingemuitque reperta.
+4.693	tum Iuno omnipotens, longum miserata dolorem
+4.694	difficilisque obitus, Irim demisit Olympo,
+4.695	quae luctantem animam nexosque resolveret artus.
+4.696	nam quia nec fato, merita nec morte peribat,
+4.697	sed misera ante diem, subitoque accensa furore,
+4.698	nondum illi flavum Proserpina vertice crinem
+4.699	abstulerat, Stygioque caput damnaverat Orco.
+4.700	ergo Iris croceis per caelum roscida pennis,
+4.701	mille trahens varios adverso sole colores,
+4.702	devolat, et supra caput adstitit: ‘hunc ego Diti
+4.703	sacrum iussa fero, teque isto corpore solvo.’
+4.704	sic ait, et dextra crinem secat: omnis et una
+4.705	dilapsus calor, atque in ventos vita recessit.
 5.354	‘et te lapsorum miseret, quae munera Niso’
 5.384	‘quae finis standi? quo me decet usque teneri?’
 6.90	‘natus et ipse dea; nec Teucris addita Iuno’
@@ -539,3 +775,11 @@
 11.332	‘ire placet pacisque manu praetendere ramos,’
 12.397	maluit et mutas agitare inglorius artes.
 12.789	hic gladio fidens, hic acer et arduus hasta,
+12.945	ille, oculis postquam saevi monimenta doloris
+12.946	exuviasque hausit, furiis accensus et ira
+12.947	terribilis, ‘tune hinc spoliis indute meorum
+12.948	eripiare mihi? Pallas te hoc volnere, Pallas
+12.949	immolat et poenam scelerato ex sanguine sumit,’
+12.950	hoc dicens ferrum adverso sub pectore condit
+12.951	fervidus. ast illi solvuntur frigore membra
+12.952	vitaque cum gemitu fugit indignata sub umbras.
