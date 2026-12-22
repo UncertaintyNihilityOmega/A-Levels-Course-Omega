@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · REVIEW P17, P18, P19, P21 · 2 items (nepos2 unset 13.2-13.4 padding; vowel lengths in roscius1a/1b, g.infinitives, g.time). Fixed: ~40 Words-list vowel lengths; -is to -es (tribules 47, communesque 14.64, 5 in Annals English parts, dotalesque 4.104, frondentesque 4.399); lat-point data-start=0 error in v.study; deer-simile line claims; Octavia twentieth year; omitted-word and two-slight 5/5 marking; Solon 70; Tacitus 14.14; 4.449 consistency; COURSE rule on passage length
+Last: 2026-12-23 · FIX · REVIEW P17,P18,P19,P21 last 2 items: nepos2 unset 13.2-13.4 section cut to about 380 words (How it works deleted, Words trimmed); vowel lengths fixed in roscius1a/1b, g.infinitives, g.time
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
