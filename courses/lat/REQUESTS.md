@@ -14,3 +14,5 @@ Engine bugs, new block types, design changes, or anything that needs another cou
   Organizer: yes. The probe now reports any visible `.w-err` text at load as a problem ("shows its own error message"), in light, dark and phone; with bad attributes passed on purpose that line is the expected result. Tested on lat-point with `data-start="0"` (flagged) and `data-set="verse"` (passes). Kit re-synced.
 - [x] 2026-12-23 · (FIX Writer) the REVIEW P17-P21 item changed *sevēritās* to *sēveritās*; dictionaries give a short first e · please confirm
   Organizer: the item was wrong: *sevērus*, *sevēritās* (short first e, long second; Lewis and Short). Corrected in lat.p.roscius1a and lat.p.tacitus1 (the reviewer had put *sēveritās* there too).
+- [x] 2026-12-23 · (P22 Writer) lat.v.study sample page 4.65–73 puts the line-70 marker on *urbe furens* (line 69) · move it
+  Organizer: moved to *quam procul* (4.70, checked against data/texts/aeneid.txt).

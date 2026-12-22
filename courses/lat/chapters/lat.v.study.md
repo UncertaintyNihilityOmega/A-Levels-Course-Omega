@@ -361,8 +361,8 @@ Here is a passage set out as a page of notes, as you should keep every passage. 
 > quid delubra iuvant? est mollis flamma medullas\
 > interea, et tacitum vivit sub pectore vulnus.\
 > uritur infelix Dido, totaque vagatur\
-> <sup>70</sup> urbe furens, qualis coniecta cerva sagitta,\
-> quam procul incautam nemora inter Cresia fixit\
+> urbe furens, qualis coniecta cerva sagitta,\
+> <sup>70</sup> quam procul incautam nemora inter Cresia fixit\
 > pastor agens telis, liquitque volatile ferrum\
 > nescius; illa fuga silvas saltusque peragrat\
 > Dictaeos; haeret lateri letalis arundo.
