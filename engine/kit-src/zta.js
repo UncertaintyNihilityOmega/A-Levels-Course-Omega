@@ -221,6 +221,7 @@ const PROBE_JS = A11Y_JS + `\nif(/probe/.test(location.search)){var zErr=[];var 
 window.addEventListener('error',function(e){zErr.push('Error: '+e.message);});window.addEventListener('unhandledrejection',function(e){zErr.push('Unhandled promise: '+((e.reason&&e.reason.message)||e.reason));});
 setTimeout(function(){var root=document.querySelector('.widget');var R={errors:zErr.slice(),bad:[],overflow:[],blank:0,canvases:0,width:innerWidth};
 var we=document.getElementById('wtErr').textContent.trim();if(we)R.errors.push(we);
+R.werr=[];root.querySelectorAll('.w-err').forEach(function(el){var t=el.textContent.replace(/\\s+/g,' ').trim(),r=el.getBoundingClientRect();if(t&&r.width&&r.height&&R.werr.length<4)R.werr.push(t.slice(0,140));});
 var tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;while((n=tw.nextNode())){if(/NaN|undefined|Infinity/.test(n.nodeValue)&&R.bad.length<8)R.bad.push(n.nodeValue.trim().slice(0,80));}
 root.querySelectorAll('input,output').forEach(function(i){if(/NaN|undefined|Infinity/.test(i.value||i.textContent))R.bad.push((i.getAttribute('aria-label')||i.tagName)+' = '+(i.value||i.textContent));});
 var de=document.documentElement;if(de.scrollWidth>innerWidth+1)R.overflow.push('the page is '+de.scrollWidth+'px wide in a '+innerWidth+'px window');
@@ -348,6 +349,8 @@ function runProbe(name, file) {
     const errs = [...new Set(R.errors.flatMap(e => e.split('\n')).map(e => e.trim()).filter(e => e && !/^at\s/.test(e)))];
     for (const e of errs) out.push('error: ' + e.slice(0, 160));
     for (const b of R.bad) out.push('shows "' + b + '"');
+    // a widget's own .w-err message at load: right only when the attributes are bad on purpose
+    for (const w of R.werr || []) out.push('shows its own error message (right only if you passed bad attributes on purpose): "' + w + '"');
     for (const o of R.overflow) out.push('overflow: ' + o);
     if (R.blank) out.push(`${R.blank} of ${R.canvases} canvas(es) drawn blank`);
     for (const a of R.a11y || []) out.push('a11y: ' + a);
