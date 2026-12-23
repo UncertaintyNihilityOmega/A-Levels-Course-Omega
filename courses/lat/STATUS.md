@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · REVIEW P20, P22, P23, P25 · 4 items (shorten 66 long quotations in Virgil G3 and Tibullus; roscius3 essay time; vowel lengths in earlier chapters; 5 vowel lengths for P24). Fixed: grammar and translation errors in Apuleius (6.8, 6.13, 6.19), Aeneid (insomnia, carpere, quassatae), Tibullus (1.5.7, 1.5.25, 1.5.34, 2.4.35), about 60 vowel lengths, slight/major remarks; Lucretius line order confirmed, note in P30; COURSE rules 14, 15 and the length rule
+Last: 2026-12-23 · WRITE P28 · lat.x.paper3 (~7.6k words), lat.x.paper4 (~7.1k), lat.howto (~3.6k); no new widget (lat-point reused); check and phone pass; reviewer: Writer's notes in packages/P28.md (rehearsal questions and essay titles for P30, 40/45/35 plan, 325 hours)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -32,8 +32,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P25: reviewed 2026-12-23
 - P26: written 2026-12-23
 - P27: written 2026-12-23
-- P28: writing 2026-12-23
-- P29: open
-- P30: open
+- P28: written 2026-12-23
+- P29: writing 2026-12-23
+- P30: writing 2026-12-23
 - READER: open
 - FINAL: open
