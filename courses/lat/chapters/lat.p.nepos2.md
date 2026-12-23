@@ -572,7 +572,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use passage
 
 **Angles.** (1) The betrayal and the trap. (2) The foresight that cannot save him. (3) His calm at the end. (4) The choice, and the dignity of it.
 
-**Points** (six chosen from nine):
+**Points** (nine, all used in the Level 5 answer):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -586,7 +586,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use passage
 | 8 | 12.5 | *sensit id non fortuito factum, sed se peti neque sibi diutius vitam esse retinendam* | the realisation as a duty |
 | 9 | 12.5 | *quam ne alieno arbitrio dimitteret, memor pristinarum virtutum venenum … sumpsit* | dignity; the verb last |
 
-**Grouping.** (A) The trap that foresight cannot beat: points 2, 3, 4, 5. (B) The calm of the last hour: points 6, 7. (C) The free choice: points 8, 9.
+**Grouping.** (A) The trap that foresight cannot beat: points 1, 2, 3, 4, 5. (B) The calm of the last hour: points 6, 7. (C) The free choice: points 8, 9.
 
 **Last sentence.** "Nepos makes the death moving by setting a foresight that has never failed against a trap with no way out, and by giving Hannibal the last act, a free choice made in memory of his courage."
 
@@ -838,7 +838,7 @@ A: In each, Hannibal is at a disadvantage (shut in by Fabius, a lone fugitive am
 - [ ] I can tell Antiochus, Prusias and Eumenes apart, and say who is the king of what.
 - [ ] I can recognise and translate the unreal conditions, the *cum* clauses, the reported speech and the gerundives of the passage.
 - [ ] I can find the ring, the superlative, the dramatic irony, the tricolon, the litotes and the antithesis of *arma* and *consilio* and say what each does.
-- [ ] I can say where Nepos differs from Livy (Mago, the sea battle of Side, Flamininus, the last words) and what he gains.
+- [ ] I can say where Nepos differs from Livy (Mago, the sea battle of 8.4, Flamininus, the last words) and what he gains.
 - [ ] I can build a point in the five-step pattern on any sentence of the passage.
 - [ ] I can write a 15-mark answer on 12.3–12.5, or on any of the passages, from a plan.
 - [ ] I know the themes (cunning, betrayal and exile, hatred of Rome and Rome's fear, dignity, learning) and can link a point to each.

@@ -20,8 +20,8 @@ eq('words in 27 minutes at 30 a minute', 27 * 30, 810); has(md, 'a little over 8
 
 # the essay: its length and its marks
 e = md[md.index(':::eg A Level 5 essay, marked'):]; e = e[e.index('"Cicero does not prove'):e.index('**Marking')]
-eq('essay words', wordcount(e), 868); has(md, 'Length: 868 words, about 29 minutes')
-eq('minutes for 868 words at 30 a minute', round(868 / 30), 29)
+eq('essay words', wordcount(e), 869); has(md, 'Length: 869 words, about 29 minutes')
+eq('minutes for 869 words at 30 a minute', round(869 / 30), 29)
 eq('AO2 + AO3', 9 + 9, 18); has(md, 'Level 5, 18/20', '**AO2, 9/10:**', '**AO3, 9/10:**')
 eq('levels of the 20 marks', [(17, 20), (13, 16), (9, 12), (5, 8), (1, 4)], [(17, 20), (13, 16), (9, 12), (5, 8), (1, 4)]); has(md, 'The levels run 1–4, 5–8, 9–12, 13–16 and 17–20')
 eq('plan answer marks', 2 + 4 + 4 + 4 + 3 + 3, 20)

@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · READER batch lat.s.comprehension to lat.p.study: all 23 items closed (8 chapters; check and phone pass)
+Last: 2026-12-23 · FIX · READER batch lat.p.roscius to lat.p.roscius3: all 29 items closed (8 chapters, plus one phrase in lat.l.essay; check and phone pass)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

@@ -73,7 +73,7 @@ The themes that keep coming back are danger to everyone (not only to Roscius), c
 | tricolon | a group of three | *neque … neque … neque* (9) |
 | anaphora | the same word starts clause after clause | *accusant ei …* (13) |
 | antithesis | two opposite ideas set side by side | *pecunia* against *sanguinem et vitam* (7) |
-| asyndeton | no *et* or *sed* between items | *opera, studio, auctoritate* (16) |
+| asyndeton | no *et* or *sed* between items | *commoditati ingenium, gravitati aetas, libertati tempora* (9) |
 | polysyndeton | *et … et … et*: a join before every item | *et nobis et rei publicae* (11) |
 | climax | a build-up from weaker to stronger | *ante tribunal … ante pedes … inter ipsa subsellia* (12) |
 | metaphor | one thing described as another | *onus* 'burden' (10) |
@@ -213,7 +213,7 @@ Our translation. 1: 'But if some reason for the charge, or some ground for suspe
 
 **How it works.**
 - *aut causa criminis aut facti suspicio aut quaelibet … vel minima res* ('either a reason for the charge, or a suspicion of a deed, or any thing, even the smallest'): the offer is made smaller each time, from a cause to a suspicion to anything at all. A tricolon that shrinks. Linked to the challenge: if the accusers have nothing, they have no case.
-- *nomen deferre*, here *in deferendo nomine*: to lay the name of a person before the court as an accused. The gerund (*in deferendo*, 'in bringing') names the act of accusing. Learn the phrase: it comes again (28).
+- *nomen deferre*, here *in deferendo nomine*: to lay the name of a person before the court as an accused. *in deferendo nomine* is a gerundive with its noun ('in the laying of the name', gerundival attraction) and names the act of accusing. Learn the phrase: it comes again (28).
 - *non recusamus quin … dedatur* ('we do not refuse that … be handed over'): the verb *dedatur* is a word for handing over a prisoner or a victim, and *libidini* ('to their lust') gives them the master's place. Cicero will let the life be given to their whim only if they can show something. Linked to the theme of confidence.
 
 :::try Questions on passage 5
@@ -229,7 +229,7 @@ A: If they find any other cause besides the plunder **1**, Cicero will not refus
 > **Cicero, pro Roscio 8**\
 > <sup>1</sup> sin aliud agitur nihil nisi ut eis ne quid desit quibus satis nihil est, <sup>2</sup> si hoc solum hoc tempore pugnatur ut ad illam opimam praeclaramque praedam damnatio Sexti Rosci velut cumulus accedat, <sup>3</sup> nonne cum multa indigna tum vel hoc indignissimum est, <sup>4</sup> vos idoneos habitos per quorum sententias iusque iurandum id adsequantur quod antea ipsi scelere et ferro adsequi consuerunt?
 
-**Words.** 1: *sīn* but if · *aliud agitur* something else is going on · *dēsum, dēesse* I am lacking · *satis* enough. 2: *pugnō* I fight · *opīmus* rich, fat · *damnātiō, -ōnis* condemnation · *velut* just as, like · *cumulus* heap · *accēdō* I am added. 3: *indignus* outrageous, unworthy · *indignissimum* most outrageous. 4: *idōneus* suitable · *habeō* I regard · *sententia* vote · *iūs iūrandum* oath · *adsequor, adsequī, adsecūtus sum* I obtain · *ferrum* sword · *cōnsuērunt* they have been accustomed.
+**Words.** 1: *sīn* but if · *aliud agitur* something else is going on · *dēsum, dēesse* I am lacking · *satis* enough. 2: *pugnō* I fight · *opīmus* rich, fat · *damnātiō, -ōnis* condemnation · *velut* just as, like · *cumulus* heap · *accēdō* I am added. 3: *indignus* outrageous, unworthy · *indignissimum* most outrageous · *cum … tum* not only … but above all. 4: *idōneus* suitable · *habeō* I regard · *sententia* vote · *iūs iūrandum* oath · *adsequor, adsequī, adsecūtus sum* I obtain · *ferrum* sword · *cōnsuērunt* they have been accustomed.
 
 Our translation. 1: 'But if nothing else is going on except that nothing should be lacking to those for whom nothing is enough,' 2: 'if the only fight at this moment is that the condemnation of Sextus Roscius should be added, like a heap on top, to that rich and splendid plunder,' 3: 'is it not true that, among many outrages, this too is the greatest outrage,' 4: 'that you have been thought suitable men, through whose votes and oath they may obtain what before they themselves used to obtain by crime and the sword?'
 
@@ -438,7 +438,7 @@ Family 3, **Show how it works**, asks for a mini-essay on the passages. Use pass
 
 **Angles.** (1) The size and closeness of the threat. (2) The reversal of accuser and accused. (3) The voices Cicero uses: the whole community, the judge and the jury.
 
-**Points** (six chosen from eight):
+**Points** (eight; the Level 5 answer uses all but point 3):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -607,7 +607,7 @@ Q: Give the dictionary entry (all four parts) for *adipiscor* (*quod adeptus est
 A: *adipīscor, adipīscī, adeptus sum* 'I obtain'. *adeptus est* is perfect, 'has obtained, has gained' (deponent: passive form, active meaning).
 
 Q: What is *deferendo* in *in deferendo nomine* (8)? Translate the phrase.
-A: A gerund (ablative, after *in*) of *defero*: 'in bringing the name' (in laying the charge).
+A: A gerundive (ablative, agreeing with *nomine* after *in*) of *defero*: 'in bringing the name' (in laying the charge). This is gerundival attraction.
 
 Q: Put into Latin: 'I ask that you listen to me.' (*peto* 'I ask', *audiō*)
 A: *peto ut me audiatis.*

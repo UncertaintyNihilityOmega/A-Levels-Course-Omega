@@ -327,7 +327,7 @@ Here is a plan for another type of question, on a text that is not set. The part
 
 **Judgement.** The sympathy runs in a circle: first for the boy, then for the father, then against the father. The question is half right for the Latin and wrong for the whole text.
 
-The skeleton has all five parts of the plan. A real answer would give each argument a paragraph of 120 to 160 words.
+The skeleton has all the parts of the plan. A real answer would give each argument a paragraph of 120 to 160 words.
 
 ## What the papers ask
 

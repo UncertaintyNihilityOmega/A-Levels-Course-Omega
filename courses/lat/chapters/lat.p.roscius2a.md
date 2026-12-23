@@ -331,7 +331,7 @@ A: A son's killing of his father is not believable without very many and very gr
 > **Cicero, pro Roscio 41**\
 > <sup>1</sup> rursus igitur eodem revertamur et quaeramus quae tanta vitia fuerint in unico filio qua re is patri displiceret. at perspicuum est nullum fuisse. <sup>2</sup> pater igitur amens, qui odisset eum sine causa quem procrearat? at is quidem fuit omnium constantissimus. <sup>3</sup> ergo illud iam perspicuum profecto est, si neque amens pater neque perditus filius fuerit, neque odi causam patri neque sceleris filio fuisse.
 
-**Words.** 1: *rursus* again · *revertor, revertī* I go back · *eōdem* to the same place · *vitium* fault · *ūnicus* only · *displiceō, -ēre* (+ dat.) I displease · *perspicuus* clear. 2: *amēns, -entis* mad · *ōdī, ōdisse* I hate (*odisset* 'had hated', 'should hate') · *prōcreō, -āre* I father · *cōnstāns, -antis* steady, firm (superlative *cōnstantissimus*). 3: *perditus* depraved · *odī* = *odiī* of hatred.
+**Words.** 1: *rursus* again · *revertor, revertī* I go back · *eōdem* to the same place · *vitium* fault · *ūnicus* only · *displiceō, -ēre* (+ dat.) I displease · *perspicuus* clear. 2: *amēns, -entis* mad · *ōdī, ōdisse* I hate (*odisset* 'hated': pluperfect in form, past in meaning) · *prōcreō, -āre* I father · *cōnstāns, -antis* steady, firm (superlative *cōnstantissimus*). 3: *perditus* depraved · *odī* = *odiī* of hatred.
 
 Our translation. 1: 'Let us then go back again to the same point and ask what great faults there were in an only son, because of which he displeased his father. But it is clear that there were none.' 2: 'Was the father, then, mad, to hate without cause the son he had fathered? But he was in fact the steadiest of all men.' 3: 'So this, now, is certainly clear: if neither the father was mad nor the son depraved, there was neither a cause of hatred for the father nor a cause of crime for the son.'
 
@@ -481,7 +481,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use passage
 
 **Angles.** (1) The accuser is defeated by his own words. (2) Cicero writes the speech that Erucius should have made, and mocks it. (3) A rule of reason is set beside each gap.
 
-**Points** (six chosen from eight):
+**Points** (eight, all used in the Level 5 answer):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -626,7 +626,7 @@ In Paper 3 you answer one question in Section B, on your Group 2 text. In June 2
 
 :::try Warm-up from the text
 Q: Why is *odisset* in *qui odisset eum sine causa quem procrearat* (41) in the subjunctive?
-A: The relative clause gives a reason ('to hate … since he hated'), so it takes the subjunctive; *odi* is a verb with perfect forms and a present meaning, so *odisset* is 'had hated' or 'should hate'.
+A: The relative clause gives a reason ('to hate … since he hated'), so it takes the subjunctive; *odi* is a verb with perfect forms and a present meaning, so the pluperfect *odisset* means simply 'hated'.
 
 Q: What kind of clause is *ut optet utrum malit …* (30), and what is the mood of *malit*?
 A: *ut optet* is an indirect command after *hanc condicionem ferunt* ('they offer this choice'); *utrum malit* is an indirect question, in the subjunctive.
@@ -664,7 +664,7 @@ A: Erucius himself said that Roscius had hardly ever been to a dinner party **1*
 
 Q: [5] ★★ Translate: *patrem meum, cum proscriptus non esset, iugulastis, occisum in proscriptorum numerum rettulistis, me domo mea per vim expulistis, patrimonium meum possidetis* (32). (*iugulō* 'I cut the throat of', *prōscrībō* 'I proscribe', *referō, referre, rettulī* 'I enter', *expellō, expellere, expulī* 'I drive out', *patrimōnium* 'inheritance')
 H: Each clause ends in a verb in the second person plural.
-A: 'My father, when he had not been proscribed, you killed; when he was dead, you entered him in the list of the proscribed; me you drove out of my house by force; my property you hold.' **5/5**. *occisum* agrees with *patrem* (understood): 'him, killed'. Leaving out *meam* or *per vim* is a major error (any word but *sed*, *tamen*, *igitur* is), so 4 at most.
+A: 'My father, when he had not been proscribed, you killed; when he was dead, you entered him in the list of the proscribed; me you drove out of my house by force; my property you hold.' **5/5**. *occisum* agrees with *patrem* (understood): 'him, killed'. Leaving out *mea* or *per vim* is a major error (any word but *sed*, *tamen*, *igitur* is), so 4 at most.
 
 Q: [5] ★★ Translate: *ergo illud iam perspicuum profecto est, si neque amens pater neque perditus filius fuerit, neque odi causam patri neque sceleris filio fuisse* (41). (*perspicuus* 'clear', *amēns* 'mad', *perditus* 'depraved', *odium* 'hatred')
 H: *fuisse* depends on *perspicuum est*: it is an indirect statement.

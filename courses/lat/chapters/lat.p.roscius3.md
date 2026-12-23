@@ -18,7 +18,7 @@ Section C of Paper 3 is a 20-mark essay on your Group 2 text, and it is the one 
 **The Latin quoted here:** the exam gives you 35–36 and 58–78 in English, so you will not translate them. The Latin sentences below are not set. They are here because a short, accurate quotation, with its translation, earns credit in an essay, and because the sound of the Latin shows why the English is built as it is. Our Latin is from A. C. Clark's Oxford text (1908), in OCR's spelling. Where a word differs from your English text, learn your English text.
 
 :::try Warm-up
-Q: (#lat.l.essay) What are the five parts of the essay plan?
+Q: (#lat.l.essay) What are the parts of the essay plan?
 A: **Answer · three or four arguments, each with evidence from the Latin and from the English parts · the other side · judgement.**
 
 Q: (#lat.l.essay) What is the highest level an essay can reach if it has no reference to the parts read in English?
@@ -130,7 +130,7 @@ In 71 he praises the *singularem sapientiam* ('unique wisdom'): the man is taken
 - **Cicero builds the punishment so that the charge must be proved.** The more terrible the penalty, the more certain the proof must be. The sack is an argument for the defence, not only a horror.
 - **Anaphora and parallelism.** In 72 *ita … ita … ita … ita* ('so … so … so … so') gives four clauses in the same shape, each taking away one part of the natural world: air, earth, water, the shore. It reads like a solemn rite, and makes the jury feel what the sentence would be.
 - **History and comparison.** Solon is Greek, the sack is Roman, and Cicero ranks the Romans above the Greeks (*quanto nostri maiores sapientius*). The comparison puts the jury in the position of heirs of that wisdom.
-- **The turn.** At the end of 72 Cicero returns to Erucius: with a penalty like that, he would have done better to be prepared even before the buyers of confiscated property, with Chrysogonus presiding. The scorn is the same as in the Latin of 54.
+- **The turn.** At the end of 72 Cicero returns to Erucius: even if he had been accusing Roscius before the very men who bought the property, with Chrysogonus as judge, he ought to have come better prepared. The scorn is the same as in the Latin of 54.
 
 **In the essay.** Use 68–72 for the argument that the severity of the penalty demands the severity of proof, for the use of rhetoric (the four *ita* clauses) and for the way Cicero uses Roman pride.
 
@@ -140,7 +140,7 @@ In 71 he praises the *singularem sapientiam* ('unique wisdom'): the man is taken
 
 In 74 comes the dilemma, a series of rapid questions. *quo modo occidit? ipse percussit an aliis occidendum dedit?* ('how did he kill him? did he strike himself, or give him to others to kill?'). If you accuse him himself, he was not in Rome. If through others, who? slaves or free men? If free, which men: from Ameria or the assassins of the city? If from Ameria, who are they, and why are they not named? If from Rome, how did Roscius know them, who has not come to Rome for many years nor ever stayed more than three days? Where did he meet them, who talked to them, how did he persuade them? 'He gave a price': to whom, through whom, from where, how much? *nonne his vestigiis ad caput malefici perveniri solet?* ('is it not by these traces that one usually comes to the head of a crime?'). Besides, you have described him as wild and rustic, who never talked with anyone and never stood in a town.
 
-In 75 Cicero passes over, as a point for the innocence of a farmer, that such crimes are not born in country life: *ut non omnem frugem neque arborem in omni agro reperire possis, sic non omne facinus in omni vita nascitur* ('as you cannot find every crop or tree in every field, so not every crime is born in every life'). In the city luxury is made, from luxury greed must rise, from greed boldness bursts out, and from that all crimes and wrongs are born. *vita autem haec rustica quam tu agrestem vocas parsimoniae, diligentiae, iustitiae magistra est* ('but this country life, which you call boorish, is the teacher of thrift, care and justice').
+In 75 Cicero says that he will pass over one more point for a farmer's innocence, that such crimes are not born in country life, and then makes it: *ut non omnem frugem neque arborem in omni agro reperire possis, sic non omne facinus in omni vita nascitur* ('as you cannot find every crop or tree in every field, so not every crime is born in every life'). In the city luxury is made, from luxury greed must rise, from greed boldness bursts out, and from that all crimes and wrongs are born. *vita autem haec rustica quam tu agrestem vocas parsimoniae, diligentiae, iustitiae magistra est* ('but this country life, which you call boorish, is the teacher of thrift, care and justice').
 
 In 76: *Romae Sextus Roscius occiditur, cum in agro Amerino esset filius* ('Sextus Roscius is killed in Rome, when his son was in the district of Ameria'). He wrote a letter, I suppose, to some assassin; but he knew nobody in Rome. He sent for someone; whom, and when? He sent a messenger; whom, and to whom? He won someone over by price, favour, hope or promises: *nihil horum ne confingi quidem potest* ('none of these can even be invented'). And yet the case for parricide is being pleaded.
 
@@ -219,7 +219,7 @@ The second argument is that there is no motive. Erucius offers one reason, *‘p
 
 Third, there are no traces, and here the English part does the work. Even with a motive, Cicero says, *exstent oportet expressa sceleris vestigia, ubi, qua ratione, per quos, quo tempore* ('the clear traces of the crime must stand out: where, by what means, through whom, at what time', 62). In 74 he asks the question that the accuser cannot answer: *quo modo occidit? ipse percussit an aliis occidendum dedit?* ('how did he kill him? did he strike himself, or give him to others to kill?'). Roscius was in the country at Ameria when his father was killed in Rome (76), so he did not strike; if through others, they must be named, and they are not. The sons of Titus Caelius (64–65) show what a jury will accept: two sons asleep in the very room of their murdered father were acquitted, because the door was open and nobody thought a parricide could sleep. Cicero's own client was not even in the city. The argument ends with the slaves, the one source of evidence: the accusers hold them all and will not produce them (77–78).
 
-The last argument is that the profit lay elsewhere. In the plan (35) Cicero names three things against Roscius, the charge, the boldness of the Roscii and the power of Chrysogonus, and the Latin shows how they are joined: *huiusce pecunia te adductum esse* ('that you were led on by this man's money', 55) says that the accuser was paid from the stolen estate. Chrysogonus, who left Roscius no farm (49), is said to have started when Cicero named him (60), and the slaves who might have told the truth are in his house (77). The trial is a thing paid for by those who gained by the murder.
+The last argument is that the profit lay elsewhere. In the plan (35) Cicero names three things against Roscius, the charge, the boldness of the Roscii and the power of Chrysogonus, and the Latin shows how they are joined: *huiusce pecunia te adductum esse* ('that you were led on by this man's money', 55) says that the accuser was paid from the stolen estate. Chrysogonus, who left Roscius no farm (49), is the name at which Erucius started up in surprise (60), and the slaves who might have told the truth are in Chrysogonus' house (77). The trial is a thing paid for by those who gained by the murder.
 
 On the other side, none of this is proof of innocence. A failure to give a motive or a method does not show that none existed, and the claim that country life breeds no crime (*vita autem haec rustica … parsimoniae, diligentiae, iustitiae magistra est*, 75) is a generalisation in a speech, not a fact: a rich farmer can hire killers. An heir normally gains by his father's death, and Cicero answers only that this son already held the farms (44) and was then robbed of them. The questions of 74 and 76 are strong because the other side cannot answer them, but in another trial they might be answered by witnesses that the Roscii controlled, as Cicero himself says of the slaves.
 
@@ -235,7 +235,7 @@ My judgement is that Cicero proves exactly what the court needs: that the prosec
 - Argument 4: links the plan (35), the Latin (49, 55) and the English (60, 77): the three sections together.
 - The other side: put fairly, with its own evidence from the speech (75, 44), so that the judgement has something to weigh.
 - Judgement: decides, and says why.
-- Length: 868 words, about 29 minutes of writing at 30 words a minute.
+- Length: 869 words, about 29 minutes of writing at 30 words a minute.
 :::
 
 ### A second skeleton: humour
@@ -245,9 +245,9 @@ My judgement is that Cicero proves exactly what the court needs: that the prosec
 **Answer.** "The claim is half true: the humour is everywhere and is memorable, but in nearly every case it carries an argument, so that Cicero relies on humour *as* a form of argument."
 
 **Arguments** (each has Latin and English):
-1. **The comedy and the geese and dogs.** Latin: 46 *senex ille Caecilianus*; 56–57 *alii vestrum anseres sunt … alii canes*. The joke is an analogy that sets a limit on accusers.
+1. **The comedy and the geese and dogs.** Latin: 46 *senex ille Caecilianus*; 56–57 *alii vestrum anseres sunt … alii canes*. The joke is an analogy that sets a limit on accusers. English: 58, Cicero puts a joke into Erucius's thoughts, *quid dicam nescio* ('I do not know what to say').
 2. **The mock cross-examination.** Latin: 54 *cui dixit? ‘nemini.’* English: 74 *quo modo occidit?* The laughter ends in a question that the other side cannot answer.
-3. **The portrait of the careless prosecutor.** English: 59–60 *puerum vocaret … cui cenam imperaret*; *statim homo se erexit*. Latin: 55 *huiusce pecunia*. A comic scene that proves that the trial is a fix.
+3. **The portrait of the careless prosecutor.** English: 59–60 *puerum vocaret … cui cenam imperaret* ('he called a slave, to order dinner from him'); *statim homo se erexit* ('at once the man drew himself up'). Latin: 55 *huiusce pecunia* ('by this man's money'). A comic scene that proves that the trial is a fix.
 4. **The jokes that turn dark.** Latin: 32 *etiamne ad subsellia cum ferro atque telis venistis?*; 57 *litteram illam … ad caput adfigent*. English: 66–67 the Furies, 72 the sack. Humour is only one of the tones.
 
 **The other side.** The arguments that carry the weight are not funny: the dilemma of 74–76, the traces of 62, the slaves of 77–78. Humour could be a way of keeping the jury cheerful so that it does not notice that proof is missing.

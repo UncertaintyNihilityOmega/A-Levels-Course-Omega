@@ -41,7 +41,7 @@ Four men are called Roscius: two Sextus (the father and the son) and two Titus (
 | Caecilia, daughter of Baliaricus | a noble lady of the Metelli | *Caecilia, Nepotis soror* |
 
 :::warn Careful with *hic*
-In most of this chapter *hic* means the defendant, as it did in 5–14. But in 17 Cicero uses *hic autem* in the sense of 'the latter', for the second of the two Titus Roscii. Always ask: who has Cicero just been talking about?
+In most of this chapter *hic* means the defendant, as it did in 5–14. But in 16 (*hic cum omni tempore …*) *hic* is the father, whom Cicero has just been describing, and in 17 Cicero uses *hic autem* in the sense of 'the latter', for the second of the two Titus Roscii. Always ask: who has Cicero just been talking about?
 :::
 
 The story goes in this order.
@@ -185,7 +185,7 @@ A: Capito is a veteran gladiator of many victories **1**; Magnus has recently jo
 > **Cicero, pro Roscio 18**\
 > <sup>1</sup> nam cum hic Sextus Roscius esset Ameriae, Titus autem iste Roscius Romae, <sup>2</sup> cum hic filius adsiduus in praediis esset cumque se voluntate patris rei familiari vitaeque rusticae dedisset, ipse autem frequens Romae esset, <sup>3</sup> occiditur ad balneas Pallacinas rediens a cena Sextus Roscius. <sup>4</sup> spero ex hoc ipso non esse obscurum ad quem suspicio malefici pertineat; <sup>5</sup> verum id quod adhuc est suspiciosum nisi perspicuum res ipsa fecerit, hunc adfinem culpae iudicatote.
 
-**Words.** 1: *Ameriae* at Ameria · *Rōmae* at Rome. 2: *adsiduus* constantly present · *praedium* farm · *voluntās* wish · *rēs familiāris* the family property, the estate · *vīta rūstica* country life · *sē dēdere* to give oneself to · *frequēns* often present. 3: *occīdō, occīdere, occīdī, occīsus* I kill · *balneae Pallacīnae* the Pallacine baths · *redeō* I return · *cēna* dinner. 4: *spērō* I hope · *obscūrus* unclear · *suspīciō* suspicion · *maleficium* crime · *pertineō, -ēre* I point to. 5: *vērum* but · *suspīciōsus* open to suspicion · *perspicuus* clear · *adfīnis, -e* connected with (+ genitive) · *culpa* guilt · *iūdicātōte* judge! (future imperative).
+**Words.** 1: *Ameriae* at Ameria · *Rōmae* at Rome. 2: *adsiduus* constantly present · *praedium* farm · *voluntās* wish · *rēs familiāris* the family property, the estate · *vīta rūstica* country life · *sē dēdere* to give oneself to · *frequēns* often present. 3: *occīdō, occīdere, occīdī, occīsus* I kill · *balneae Pallacīnae* the Pallacine baths · *redeō* I return · *cēna* dinner. 4: *spērō* I hope · *obscūrus* unclear · *suspīciō* suspicion · *maleficium* crime · *pertineō, -ēre* I point to. 5: *vērum* but · *suspīciōsus* open to suspicion · *perspicuus* clear · *adfīnis, -e* connected with (+ genitive) · *culpa* guilt · *iūdicātōte* you are to judge! (future imperative: a formal command for later, ending in *-tō*, plural *-tōte*).
 
 Our translation. 1: 'For when this Sextus Roscius was at Ameria, and that man Titus Roscius was in Rome,' 2: 'when the son was constantly on the farms, having given himself, at his father's wish, to the care of the estate and country life, while Titus himself was often in Rome,' 3: 'Sextus Roscius was killed, as he returned from dinner near the Pallacine baths.' 4: 'I hope that from this very fact it is not unclear at whom the suspicion of the crime points;' 5: 'but if the facts themselves do not make clear what is as yet only a suspicion, judge my client to be connected with the guilt.'
 
@@ -523,7 +523,7 @@ Family 3, **Show how it works**. The passage is passage 10 above (section 23 of 
 
 **Angles.** (1) The title and the sneer. (2) The violence of the action. (3) The cruelty to the victim. (4) The theft and the contrast of poverty and arrogance.
 
-**Points** (eight chosen, six used in the Level 5 answer):
+**Points** (eight, all used in the Level 5 answer):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -536,7 +536,7 @@ Family 3, **Show how it works**. The passage is passage 10 above (section 23 of 
 | 7 | section 4 | *multa palam … plura clam … non pauca … reliqua* | a list of loot, openly and in secret |
 | 8 | section 4 | *constituta auctione vendebat* | theft run as a business |
 
-**Grouping.** (A) The bully: points 2, 3, 4. (B) The thief: points 5, 6, 7, 8. (C) The man behind the title: point 1. For the answer below, points 1–2 go together, 3–4 make the second paragraph, and 6–8 the third.
+**Grouping.** (A) The bully: points 2, 3, 4. (B) The thief: points 5, 6, 7, 8. (C) The man behind the title: point 1. For the answer below, points 1, 2 and 5 go together, 3–4 make the second paragraph, and 6–8 the third.
 
 **Last sentence.** "Cicero makes Titus Roscius a bully by the rush of his verbs and the sacred things he violates, and a thief by the contrast of his poverty and his arrogance and by the list of what he carried off."
 
@@ -697,7 +697,7 @@ H: *opitulata est* takes the dative: 'she helped the guest-friend'. The particip
 A: 'She took into her house Sextus Roscius, penniless, thrown out of his home and driven from his property, fleeing the weapons and threats of robbers, and helped her guest-friend, who was crushed and by now despaired of by all.' **5/5**. *ea* is nominative (she). Reading it as the object is a major error. 'Home' for *domum* is the accusative of motion.
 
 Q: [5 marks] ★★ Translate: *neque enim mirum, cum eodem tempore et ea quae praeterita sunt reparet et ea quae videntur instare praeparet* (22). (*mīrum* 'surprising', *reparō* 'I repair', *praeteritus* 'past', *īnstō* 'I threaten', *praeparō* 'I prepare')
-A: 'For it is no wonder, when at the same time he is repairing what is past and preparing for what seems to be coming.' **5/5**. *cum* with the subjunctive is 'when' or 'since'. Leaving out *enim* is not an error (a connecting word).
+A: 'For it is no wonder, when at the same time he is repairing what is past and preparing for what seems to be coming.' **5/5**. *cum* with the subjunctive is 'when' or 'since'. Leaving out *enim* would be a major error: only a lost *sed*, *tamen* or *igitur* counts as slight, and only *autem* is ignored.
 
 Q: [6 marks] ★★ Build two full points (Quote, Translate, Name, Explain, Link) on section 19 for the question "How does Cicero make Glaucia's journey seem suspicious?"
 H: Look at the numbers and at the verb *pervolavit*.

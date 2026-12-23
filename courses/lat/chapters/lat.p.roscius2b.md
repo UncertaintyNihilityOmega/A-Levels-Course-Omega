@@ -271,7 +271,7 @@ A: That Roscius farmed for others and not for himself **1**; and that the fact t
 > **Cicero, pro Roscio 50**\
 > <sup>1</sup> ne tu, Eruci, accusator esses ridiculus, si illis temporibus natus esses cum ab aratro arcessebantur qui consules fierent. <sup>2</sup> etenim qui praeesse agro colendo flagitium putes, profecto illum Atilium quem sua manu spargentem semen qui missi erant convenerunt hominem turpissimum atque inhonestissimum iudicares.
 
-**Words.** 1: *nē* truly, indeed · *ridiculus* laughable · *illīs tempōribus* in those times · *arātrum* plough · *arcessō, -ere, arcessīvī* I summon · *cōnsul, -is* consul · *fīō, fierī* I become. 2: *praesum, -esse, -fuī* (+ dat.) I am in charge of · *colendō* (gerund) farming · *flāgitium* disgrace · *profectō* certainly · *Atilius* Atilius · *sua manū* with his own hand · *spargō, -ere* I scatter · *sēmen, -inis* (n) seed · *mittō, -ere, mīsī, missus* I send · *conveniō, -īre, convēnī* I meet · *turpis* shameful · *inhonestus* dishonourable · *iūdicō* I judge.
+**Words.** 1: *nē* truly, indeed · *ridiculus* laughable · *illīs tempōribus* in those times · *arātrum* plough · *arcessō, -ere, arcessīvī* I summon · *cōnsul, -is* consul · *fīō, fierī* I become. 2: *praesum, -esse, -fuī* (+ dat.) I am in charge of · *colendō* (gerundive with *agrō*: *agrō colendō* 'farming the land') · *flāgitium* disgrace · *profectō* certainly · *Atilius* Atilius · *sua manū* with his own hand · *spargō, -ere* I scatter · *sēmen, -inis* (n) seed · *mittō, -ere, mīsī, missus* I send · *conveniō, -īre, convēnī* I meet · *turpis* shameful · *inhonestus* dishonourable · *iūdicō* I judge.
 
 Our translation. 1: 'You indeed, Erucius, would be a ridiculous accuser if you had been born in those times, when the men who were to become consuls were summoned from the plough.' 2: 'For you, who think it a disgrace to be in charge of farming, would certainly have judged that famous Atilius, whom those who had been sent met sowing seed with his own hand, a most shameful and dishonourable man.'
 
@@ -474,7 +474,7 @@ A: As a misuse of the court, the laws and the jury's dignity **1**, for profit a
 
 **Words.** 1: *nēmō nostrum* none of us · *quīn sciat* who does not know · *inimīcitia* enmity · *quā dē causā* for what reason · *inimīcus* enemy · *addūcō, -ere, addūxī, adductus* I lead on · *huiusce* of this man. 2: *quid ergō est?* what of it, then? · *quaestus, -ūs* profit · *cupidus* eager (+ gen.) · *oportēbat* you ought to have · *exīstimātiō, -ōnis* opinion, good opinion · *lēx Remmia* the Remmian law (against false accusation) · *valeō, -ēre* I count.
 
-Our translation. 1: 'There is not one of us, Erucius, who does not know that you have no enmity with Sextus Roscius; everyone sees for what reason you have come as his enemy; they know that you were led on by this man's money.' 2: 'What of it, then? However eager for profit you ought to have been, you ought to have thought that the good opinion of these gentlemen and the Remmian law counted for something.'
+Our translation. 1: 'There is not one of us, Erucius, who does not know that you have no enmity with Sextus Roscius; everyone sees for what reason you have come as his enemy; they know that you were led on by this man's money.' 2: 'What of it, then? You should have been eager for profit only so far as still to think that the good opinion of these gentlemen and the Remmian law ought to count for something.'
 
 **What it says.** Everyone in court knows that Erucius has no quarrel with Roscius, and that he has come because he was paid with Roscius's own money. Even so, however greedy he is, he ought to have respected the jury's opinion and the Remmian law.
 
@@ -482,7 +482,7 @@ Our translation. 1: 'There is not one of us, Erucius, who does not know that you
 - *nemo nostrum est, Eruci, quin sciat* ('there is not one of us who does not know'): *nostrum* ('of us') includes the speaker, the jury and everyone present, and puts Erucius alone against a court that knows. The litotes *nemo … quin* says 'everyone', as a negative.
 - *sciat … vident … sciunt* ('knows … see … know'): three verbs of knowing in rising numbers, from 'none of us' to 'everyone' to 'they', an **anaphora** of the idea, so that the knowledge seems to grow as it is spoken.
 - *huiusce pecunia te adductum esse* ('that you were led on by this man's money'): the same words as in 30 (*huiusce pecunia comparant*). Erucius's fee comes from the estate he is trying to keep out of Roscius's hands. The echo ties the prosecutor to the plot. Linked to the theme of money as the real motive.
-- *horum existimationem et legem Remmiam putares aliquid valere oportere* ('you ought to have thought that the good opinion of these gentlemen and the Remmian law counted for something'): the law is mentioned as a warning, and *aliquid valere* ('count for something') is a deliberate understatement. It prepares the threat of 57. Linked to the danger to the accuser.
+- *horum existimationem et legem Remmiam putares aliquid valere oportere* ('that you should think that the good opinion of these gentlemen and the Remmian law ought to count for something'): the law is mentioned as a warning, and *aliquid valere* ('count for something') is a deliberate understatement. It prepares the threat of 57. Linked to the danger to the accuser.
 
 :::try Questions on passage 17
 Q: [3] What does Cicero say that everyone knows about Erucius? (section 1)
@@ -637,7 +637,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use passage
 
 **Angles.** (1) How the comparison is built from a real custom. (2) How it is applied: the accusers become geese and dogs. (3) How the joke becomes a threat.
 
-**Points** (six chosen from eight):
+**Points** (eight, all used in the Level 5 answer):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -718,13 +718,13 @@ So the geese and dogs begin as a custom the jury knows and end as a trap that cl
 :::eg A 5-mark translation, marked
 Passage 17, section 2 (the end of section 55). A student writes:
 
-"What of it? You ought to have been so eager for profit that you thought that the good opinion of these men and the Remmian law counted for something."
+"What of it? You ought to have been so eager for profit that you thought that the good opinion of these men and the Remmian law ought to count for something."
 
-**What is wrong.** There is one major error. *ita tamen … ut* ('however … yet', literally 'in such a way … that') limits what has been said: Cicero grants that Erucius is greedy, but says that his greed ought not to go so far as to ignore the court and the law. The student has made the greed cause the respect: 'so eager … that you thought', which makes no sense and reverses the point. The rest is right: *quid ergo est?*, *horum existimationem*, *legem Remmiam* and *aliquid valere* are all translated.
+**What is wrong.** There is one major error. *ita tamen … ut* (literally 'yet in such a way … that') limits what has been said: Cicero grants that Erucius is greedy, but says that his greed ought not to go so far as to ignore the court and the law. The student has made the greed cause the respect: 'so eager … that you thought', which makes no sense and reverses the point. The rest is right: *quid ergo est?*, *horum existimationem*, *legem Remmiam* and *aliquid valere oportere* are all translated.
 
 **Mark: 4/5.** One major error leaves a section at 4.
 
-**The fix.** 'What of it, then? However eager for profit you ought to have been, you ought to have thought that the good opinion of these gentlemen and the Remmian law counted for something.'
+**The fix.** 'What of it, then? You should have been eager for profit only so far as still to think that the good opinion of these gentlemen and the Remmian law ought to count for something.'
 :::
 
 :::eg A model translation, marked
