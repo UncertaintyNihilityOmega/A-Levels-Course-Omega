@@ -26,10 +26,10 @@ A: 'He had come.' *-erat* on the perfect stem is the pluperfect.
 ## The verb to be, in full
 
 :::def Irregular verb
-A verb whose forms do not all follow the pattern of its conjugation. The irregular verbs of Latin are *sum, possum, eō, ferō, volō, nōlō, mālō* and *fīō*, with their compounds. Their irregularity is usually found in the present system only.
+A verb whose forms do not all follow the pattern of its conjugation. The irregular verbs of Latin are *sum, possum, eō, ferō, volō, nōlō, mālō* and *fīō*, with their compounds. Their irregularity is usually found in the present system (the present, imperfect and future) only.
 :::
 
-You have used *est* since the first chapter. Here is the whole of *sum* in the six tenses of the indicative active. The principal parts are **sum, esse, fuī** and **futūrus** ('about to be'). It has no fourth part of the usual kind, and the present stem is *es-*, with a second stem *fu-* for the perfect.
+You have used *est* since the first chapter. Here is the whole of *sum* in the six tenses of the indicative active (indicative: the ordinary forms that state or ask something; the other set, the subjunctive, comes later). The principal parts are **sum, esse, fuī** and **futūrus** ('about to be'). It has no fourth part of the usual kind, and the present stem is *es-*, with a second stem *fu-* for the perfect.
 
 | sum, esse | present | imperfect | future |
 |---|---|---|---|
@@ -178,13 +178,13 @@ Virgil has *itur in antiquam silvam, stabula alta ferarum* (*Aeneid* 6.179): 'th
 | you (more than one) | tulistis | tulerātis | tuleritis |
 | they | tulērunt | tulerant | tulerint |
 
-The imperative is **fer** and **ferte** (not *fere*), and the infinitive is **ferre** (from an older *fer-se*). The passive infinitive is *ferrī*, and *fertur* is 'he is carried'. Do not mistake the passive infinitive *ferrī* for the genitive of *ferrum* ('iron'), which is *ferrī* too.
+The **imperative** is the form for giving a command: **fer!** 'carry!' (to one person) and **ferte!** (to more than one), not *fere*. The infinitive is **ferre** (from an older *fer-se*). The passive infinitive is *ferrī*, and *fertur* is 'he is carried'. Do not mistake the passive infinitive *ferrī* for the genitive of *ferrum* ('iron'), which is *ferrī* too.
 
 Mercury, in Virgil's fourth book, says of Jupiter *ipse haec ferre iubet celeres mandata per auras* (*Aeneid* 4.270), 'he himself orders me to carry these commands through the swift air'; Dido, bitter, says of the same messenger *interpres divum fert horrida iussa per auras* (4.378), 'the interpreter of the gods brings terrible orders through the air'. The first is the infinitive *ferre* with *iubet* ('he orders'), the second is the present *fert*. Laocoon, warning the Trojans against the wooden horse, says *timeo Danaos et dona ferentes* (2.49), 'I fear the Greeks even when they bring gifts', with the present participle *ferentes* ([Participles](#lat.g.participles)). And one line of Ovid's story of Alcyone has the perfect. Her husband Ceyx has drowned, and the dream god Morpheus comes to her in his shape and says *nil opis, Alcyone, nobis tua vota tulerunt* (*Metamorphoses* 11.661), 'your prayers have brought me no help, Alcyone'.
 
 ### Compounds of ferō
 
-The compounds change the prefix before *l* and *t*, and the perfect and fourth part show it. The same verbs are printed in OCR's spelling with the prefix unassimilated, so you will see *adlata* in Livy (5.48.9) and *adfero* beside *affero*. Learn both.
+The compounds change the prefix before *l* and *t*, and the perfect and fourth part show it. OCR may keep the prefix unchanged (*adfero*, *adlata*, as in Livy 5.48.9) where other books change its last letter to match the next one (*affero*, *allata*). Learn both.
 
 | Principal parts | Meaning |
 |---|---|
@@ -336,7 +336,7 @@ In 216 BC Hannibal has destroyed a Roman army at Cannae. His cavalry commander M
 :::eg Seven forms to explain
 1. *dedere.* A trap. It looks like an infinitive, but the stem *ded-* is the perfect stem of *dō*, so it is the poetic perfect *dedērunt* ([Verbs (2)](#lat.f.perfect)): 'they gave'. The subject is *di* ('gods') and the object *omnia*.
 2. *scis.* The 2nd person singular of *sciō* ('I know'): 'you know (how)'. *nescis* is its opposite: 'you do not know (how)'. Both are followed by an infinitive, the prolative infinitive of the last section: *vincere scis* is 'you know how to win'.
-3. *uti.* The infinitive of the deponent verb *ūtor* ('I use'), taking the ablative: *victoria uti* is 'to use victory' ([Deponent verbs](#lat.g.deponents)).
+3. *uti.* The infinitive of the deponent verb *ūtor* ('I use'; a deponent looks passive but has an active meaning), taking the ablative: *victoria uti* is 'to use victory' ([Deponent verbs](#lat.g.deponents)).
 4. *fuisse.* The perfect infinitive of *sum* (*fu-* + *-isse*): 'to have been'.
 5. *saluti fuisse.* A dative of purpose: 'to have been for safety', that is 'to have been the safety (of the city)'.
 6. *creditur.* The passive of *crēdō*: 'it is believed', followed by an infinitive: 'the delay ... is widely believed to have been the safety'. Do not forget *satis*.
@@ -451,7 +451,7 @@ A: 'The slaves could not see their master.' *poterant* (imperfect) with the prol
 Q: Translate: *noli timere, mater.* (*timeō* 'I fear', *māter* 'mother')
 A: 'Do not be afraid, mother.' *noli* + infinitive is a negative command; *mater* is the vocative.
 
-Q: Translate: *cum dux abierit, nos adesse nolumus.* (*dux* 'general', *abeō*, *adsum*)
+Q: Translate: *cum dux abierit, nos adesse nolumus.* (*dux* 'general', *abeō*, *adsum*, *nōs* 'we')
 H: *abierit* is a perfect stem plus *-erit*.
 A: 'When the general has gone, we do not want to be present.' *abierit* is the future perfect of *abeō*; *nolumus* is the present of *nōlō*; *adesse* is the infinitive of *adsum*.
 
@@ -469,9 +469,9 @@ A: (a) praesum, praeesse, praefuī. **1** (b) Dative, because *praesum* takes th
 Q: [2 marks] ★ Give the present infinitive of the verbs in (a) *potuerunt* and (b) *tulerant*.
 A: (a) posse **1** (b) ferre **1**
 
-Q: [5 marks] ★★ After the death of his father, Hannibal is posted to the army. Translate: *hac igitur qua diximus aetate cum patre in Hispaniam profectus est, cuius post obitum, Hasdrubale imperatore suffecto, equitatui omni praefuit* (Nepos, *Hannibal* 3.1). (*hāc aetāte* 'at this age', *dīximus* 'we have said', *profectus est* 'he set out', *post obitum* 'after the death', *Hasdrubal, Hasdrubalis* 'Hasdrubal', *imperātor* 'commander', *suffectus* 'chosen to replace')
-H: *cuius* means 'whose' and *Hasdrubale imperatore suffecto* is an ablative absolute.
-A: 'At this age, which we have mentioned, he set out for Spain with his father, and after the father's death, when Hasdrubal had been chosen as commander in his place, he commanded the whole cavalry.' **5/5** *praefuit* is the perfect of *praesum* with the dative *equitatui*. 'Had commanded' for *praefuit* would be a slight error (one past tense for another).
+Q: [5 marks] ★★ After the death of his father, Hannibal is posted to the army. Translate: *hac igitur qua diximus aetate cum patre in Hispaniam profectus est, cuius post obitum, Hasdrubale imperatore suffecto, equitatui omni praefuit* (Nepos, *Hannibal* 3.1). (*igitur* 'so', *hāc aetāte* 'at this age', *dīximus* 'we have said', *profectus est* 'he set out', *post obitum* 'after the death', *Hasdrubal, Hasdrubalis* 'Hasdrubal', *imperātor* 'commander', *suffectus* 'chosen to replace')
+H: *cuius* means 'whose' and *Hasdrubale imperatore suffecto* is an ablative absolute: a noun and a participle, both in the ablative, set apart from the rest. Translate it 'when/after … had been …'.
+A: 'So at this age, which we have mentioned, he set out for Spain with his father, and after the father's death, when Hasdrubal had been chosen as commander in his place, he commanded the whole cavalry.' **5/5** *praefuit* is the perfect of *praesum* with the dative *equitatui*. 'Had commanded' for *praefuit* would be a slight error (one past tense for another).
 
 Q: [5 marks] ★★ Translate: *hoc quoque interfecto exercitus summam imperii ad eum detulit. id Karthaginem delatum publice comprobatum est* (Nepos, *Hannibal* 3.1). (*interficiō, interficere, interfēcī, interfectus* 'I kill', *exercitus* 'army', *summa imperii* 'supreme command', *dēferō*, *Karthāgō* 'Carthage', *pūblicē* 'officially', *comprobō, comprobāre, comprobāvī, comprobātus* 'I approve')
 H: *hoc interfecto* is an ablative absolute: who was killed? *detulit* is a perfect.
@@ -498,7 +498,7 @@ Q: *vīs* appears in two different senses in these two examples. Say, with the g
 H: One of them has an ablative singular.
 A: (a) *vis* is the verb, 'what do you want?'; the question *quid* ('what') is its object. (b) *vi* is the ablative of the noun *vīs*, 'by force': 'he drove the enemy back by force'. The noun *vis* has the ablative *vi*; the verb has no case.
 
-Q: Translate and explain the tense of each verb: *cum dux redierit, milites exire nolent, nam hostes in agris erunt.* (*dux* 'general', *redeō, redīre, rediī*, *exeō*, *hostis* 'enemy', *ager* 'field')
+Q: Translate and explain the tense of each verb: *cum dux redierit, milites exire nolent, nam hostes in agris erunt.* (*dux* 'general', *redeō, redīre, rediī*, *exeō*, *hostis* 'enemy', *ager* 'field', *nam* 'for, because')
 H: Two of the three verbs are future; which is the odd one out?
 A: 'When the general has returned, the soldiers will not want to go out, because the enemy will be in the fields.' *redierit* is the future perfect of *redeō* ('has returned' after *cum*); *nolent* is the future of *nōlō*, with the prolative infinitive *exire*; *erunt* is the future of *sum*.
 :::

@@ -149,7 +149,7 @@ In compounds Latin shortened the vowel of the root. A short **a** in an open syl
 | *saliō, salīre, saluī* | *dēsiliō, dēsilīre, dēsiluī* | jump down | a → i |
 | *iaciō, iacere, iēcī, iactus* | *ēiciō, ēicere, ēiēcī, ēiectus* | throw out | a → i, and a → e |
 
-The perfect of the simple verb often has a **reduplicated** first syllable (*cecidī*, *cecīdī*), and the compound **drops** it. That has a nasty result. *cadō* gives *occidī* 'I fell, I died' and *caedō* gives *occīdī* 'I killed', so **the perfect *occidī* can be either verb**. Without macrons, *occidit* can be present or perfect, and 'falls' or 'kills'. Cicero asks about the murder of old Roscius *quo modo occidit?* (Cicero, *pro Roscio* 74), 'how did he kill (him)?', where the context makes the meaning plain. Ovid's Medea says of Jason *vivat an ille occidat, in dis est* (Ovid, *Metamorphoses* 7.23–24), 'whether he lives or dies is in the gods' hands' (*dīs* 'gods', ablative), where it is *occidō* 'die'. The rule: read the story first, then the verb.
+The perfect of the simple verb often has a **doubled (reduplicated)** first syllable (*cecidī*, *cecīdī*), and the compound **drops** it. That has a nasty result. *cadō* gives *occidī* 'I fell, I died' and *caedō* gives *occīdī* 'I killed', so **the perfect *occidī* can be either verb**. Without macrons, *occidit* can be present or perfect, and 'falls' or 'kills'. Cicero asks about the murder of old Roscius *quo modo occidit?* (Cicero, *pro Roscio* 74), 'how did he kill (him)?', where the context makes the meaning plain. Ovid's Medea says of Jason *vivat an ille occidat, in dis est* (Ovid, *Metamorphoses* 7.23–24), 'whether he lives or dies is in the gods' hands' (*dīs* 'gods', ablative), where it is *occidō* 'die'. The rule: read the story first, then the verb.
 
 *iaciō* gives *-iciō* with only one *i* on the page: *iniecto certamine* is Livy's phrase (Livy 21.54.4), 'when the fight had been started', literally 'when the fight had been thrown in', from *in + iaciō*.
 
@@ -338,8 +338,8 @@ A: 'Slipped forward'. A perfect participle of a deponent, so active in meaning; 
 Q: (5) *ita sicut erat armatus in Tiberim desiluit* (Livy 2.10.11). Armed as he was, he … into the Tiber. What is *desiluit*? (*dē-* + *saliō* 'I jump')
 A: 'Jumped down'. *dē-* + *saliō* with *a* → *i*. English *salient* (jumping out).
 
-Q: (6) *multisque superincidentibus telis* (Livy 2.10.11). *tēlum* is 'missile'. What does *superincidentibus* describe? (*super-* + *in-* + *cadō*)
-A: 'Falling on top'. *super* 'above' + *in* 'on' + *cadō* 'I fall', with *a* → *i*: they fell on him from above.
+Q: (6) *multisque superincidentibus telis* (Livy 2.10.11). *tēlum* is 'missile'. What does *superincidentibus* mean, and which noun does it go with? (*super-* + *in-* + *cadō*)
+A: 'Falling on top', going with *telis* (the missiles). *super* 'above' + *in* 'on' + *cadō* 'I fall', with *a* → *i*: they fell on him from above.
 
 Q: (7) *incolumis ad suos tranavit* (Livy 2.10.11). Unharmed, he … to his own men. What is *tranavit*? (*trāns-* + *nō* 'I swim')
 A: 'Swam across'. *trāns-* 'across' + *nō* 'I swim'.
@@ -424,7 +424,7 @@ A: In Cicero it is *occīdō* 'I kill' (from *caedō*, a long *ī*): 'how did he
 Q: [4 marks] ★★ Nepos says that Hannibal *Romam profectus … moratus est* (Nepos, *Hannibal* 5.1). Say what *profectus* tells you about the movement, and what part of the verb it is. (*prō-* + *faciō*; the verb is the deponent *proficīscor*)
 A: The prefix *prō-* 'forward' **1** shows that he set out towards Rome **1**. It is a perfect participle **1** of a deponent verb, so active in meaning: 'having set out'. **1**
 
-Q: [5 marks] ★★ Translate, using the families to help: *Hannibal anno quarto, postquam domo profugerat, Lucio Cornelio Quinto Minucio consulibus, cum quinque navibus Africam accessit* (Nepos, *Hannibal* 8.1). (*profugiō, profugere, profūgī* 'I flee', *domō* 'from home', *cōnsul* 'consul', *nāvis* 'ship', *Africa* 'Africa', *accēdō, accēdere, accessī* 'I approach')
+Q: [5 marks] ★★ Translate, using the families to help: *Hannibal anno quarto, postquam domo profugerat, Lucio Cornelio Quinto Minucio consulibus, cum quinque navibus Africam accessit* (Nepos, *Hannibal* 8.1). (*postquam* 'after', *profugiō, profugere, profūgī* 'I flee', *domō* 'from home', *cōnsul* 'consul', *nāvis* 'ship', *Africa* 'Africa', *accēdō, accēdere, accessī* 'I approach')
 H: Break down *profugerat* and *accessit* before you start.
 A: 'In the fourth year after he had fled from home, when Lucius Cornelius and Quintus Minucius were consuls, Hannibal approached Africa with five ships.' **5/5**. *profugerat* is *prō-* + *fugiō* in the pluperfect, 'had fled'. *accessit* is *ad-* + *cēdō* with the *d* assimilated. *consulibus* is an ablative absolute with no participle, the usual way of giving the year ([Participles](#lat.g.participles) explains it). Missing *quinque navibus* is a major error: 4/5 at most.
 

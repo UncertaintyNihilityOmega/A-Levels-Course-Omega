@@ -61,7 +61,7 @@ Each time the adjective copies the noun, and the endings are similar. The troubl
 3. The nearest noun is not always the right one. The ending decides.
 :::
 
-A Latin dictionary lists an adjective with all its genders: *bonus, bona, bonum* 'good', *fortis, forte* 'brave', *ingēns, ingentis* 'huge'. The three forms are masculine, feminine and neuter.
+A Latin dictionary lists an adjective with all its genders: *bonus, bona, bonum* 'good', *fortis, forte* 'brave', *ingēns, ingentis* 'huge'. In *bonus, bona, bonum* the three forms are masculine, feminine and neuter. In *fortis, forte* the first is masculine and feminine, the second neuter. *ingēns* is all three genders, and *ingentis* is its genitive.
 
 ## Adjectives of the 1st and 2nd declension
 
@@ -194,7 +194,7 @@ The nine words (a memory aid is 'UNUS NAUTA', the first letters of *ūnus, nūll
 So *ūnīus mīlitis* is 'of one soldier', *nūllī cīvī* is 'to no citizen' (dative), *tōtī urbī* 'to the whole city', and *sōlīus ducis* 'of the leader alone'. *nūllus*, *tōtus* and the others are ordinary in the plural (*tōtī*, *tōtōs*).
 
 :::warn alius alius, alii alios
-*alius … alius* is 'one … another', *alii … alii* is 'some … others', and *alter … alter* is 'the one … the other' (only two). Be careful when the two words are in **different cases**. *alii alios laudant* ('some praise others') has *alii* as the nominative plural, the subject, and *alios* as the accusative plural, the object. It means 'they praise one another'. A student who takes *alios* as a subject, or *alii* as an object, changes the meaning. This is a real exam trap: the Sallust passage of Paper 2 in June 2025 had *alii alios* with a participle, and the examiners reported that it was rarely understood. Livy has the Gauls climbing the Capitol at night, helping each other up: *sublevantesque in vicem et trahentes alii alios* (Livy 5.47.3), 'lifting one another in turn and pulling one another along'. (*sublevō* 'I lift up', *in vicem* 'in turn', *trahō* 'I drag'; the *-ing* words are present participles, see [Participles and the ablative absolute](#lat.g.participles).)
+*alius … alius* is 'one … another', *alii … alii* is 'some … others', and *alter … alter* is 'the one … the other' (only two). Be careful when the two words are in **different cases**. *alii alios laudant* ('some praise others') has *alii* as the nominative plural, the subject, and *alios* as the accusative plural, the object. *alii … alios* side by side can be read either way, and English often says 'one another' when the same group does the action and receives it: 'they praise one another'. A student who takes *alios* as a subject, or *alii* as an object, changes the meaning. This is a real exam trap: the Sallust passage of Paper 2 in June 2025 had *alii alios* with a participle, and the examiners reported that it was rarely understood. Livy has the Gauls climbing the Capitol at night, helping each other up: *sublevantesque in vicem et trahentes alii alios* (Livy 5.47.3), 'lifting one another in turn and pulling one another along'. (*sublevō* 'I lift up', *in vicem* 'in turn', *trahō* 'I drag'; the *-ing* words are present participles, see [Participles and the ablative absolute](#lat.g.participles).)
 :::
 
 ## Adjectives without a noun
@@ -225,7 +225,7 @@ Livy sums up the character of the young Hannibal in one sentence of paired balan
 > **Livy 21.4.9**\
 > <sup>1</sup> has tantas viri virtutes ingentia vitia aequabant: inhumana crudelitas, perfidia plus quam Punica, nihil veri, nihil sancti, nullus deum metus, nullum ius iurandum, nulla religio.
 
-*hae* these · *tantus* so great · *vir* man · *virtūs, virtūtis (f)* quality, courage · *ingēns* huge · *vitium* fault, vice · *aequō* I equal, match · *inhūmānus* inhuman · *crūdēlitās* cruelty · *perfidia* treachery, faithlessness · *plūs quam* more than · *Pūnicus* Carthaginian · *nihil* nothing · *vērus* true · *sānctus* sacred · *nūllus* no · *deum* of the gods · *metus, metūs (m)* fear · *iūs iūrandum* an oath · *religiō, religiōnis (f)* respect for the sacred, scruple.
+*has* (accusative of *hae*) these · *tantus* so great · *vir* man · *virtūs, virtūtis (f)* quality, courage · *ingēns* huge · *vitium* fault, vice · *aequō* I equal, match · *inhūmānus* inhuman · *crūdēlitās* cruelty · *perfidia* treachery, faithlessness · *plūs quam* more than · *Pūnicus* Carthaginian · *nihil* nothing · *vērus* true · *sānctus* sacred · *nūllus* no · *deum* of the gods · *metus, metūs (m)* fear · *iūs iūrandum* an oath · *religiō, religiōnis (f)* respect for the sacred, scruple.
 
 :::eg Which noun, and how do you know?
 | Adjective | Noun | Case, number, gender | Notes |
@@ -272,7 +272,7 @@ Ovid gives a different case. Thisbe has seen a lioness approach and runs:
 > quam procul ad lunae radios Babylonia Thisbe\
 > vidit et obscurum timido pede fugit in antrum,
 
-*quam* whom (the lioness of the lines before) · *procul* from far off · *lūna* moon · *radius* ray · *Babylōnius* of Babylon · *vidit* saw · *obscūrus* dark · *timidus* fearful · *pēs, pedis (m)* foot · *fugit* fled · *antrum* cave.
+*quam* whom (the lioness of the lines before) · *procul* from far off · *ad* here 'by (the light of)' · *lūna* moon · *radius* ray · *Babylōnius* of Babylon · *vidit* saw · *obscūrus* dark · *timidus* fearful · *pēs, pedis (m)* foot · *fugit* fled · *antrum* cave.
 
 :::eg Untangling the adjectives
 1. *Babylonia* is nominative singular feminine. It goes with *Thisbe*, the only feminine nominative, which stands next to it: 'Babylonian Thisbe'. Subject and adjective fill the end of the line, and the verb *vidit* waits for the next.
@@ -372,7 +372,7 @@ So: *nautae fortes aurum grave ad magnam urbem portabant.*
 :::exam Adjectives in the papers
 - **Translation (Papers 1, 3 and 4):** an adjective joined to the wrong noun, or in the wrong case, is a wrong construction, and a major error. Before you write, check each adjective against the noun you give it.
 - **Paper 2, "State and explain the case":** for an adjective the answer is the case and the noun it agrees with: '*tantas*: accusative plural, agreeing with *virtutes*.' For a word used as a noun, say so: '*multa*: accusative plural neuter, used as a noun, 'many things'.'
-- **Papers 3 and 4, style:** a separation of adjective and noun is a choice that can be quoted and explained. A weak point says "Ovid separates them". A strong point says what the separation does: the fearful girl's *timido* comes first, and the line ends with the cave.
+- **Papers 3 and 4, style:** a separation of adjective and noun is a choice that can be quoted and explained. A weak point says "Ovid separates them". A strong point says what the separation does: *obscurum* 'dark' comes early, and the line ends with the cave.
 - **Paper 2, composition:** an adjective must agree in case, number and gender. A copied ending is a clear sign of a weak answer. If the noun is *nauta*, the adjective is masculine.
 :::
 

@@ -282,7 +282,7 @@ In June 2026 an A* needed 238 marks out of 300, a little under four marks in eve
 
 :::steps
 1. **Translation is the biggest single skill.** It is all of Paper 1 but the scansion, and it returns in Papers 2, 3 and 4. Practise it weekly from the start of Year 12.
-2. **Forms before cleverness.** A student who is sure of every ending loses very little. Test yourself on paradigms until they are automatic.
+2. **Forms before cleverness.** A student who is sure of every ending loses very little. Test yourself on paradigms (tables of endings) until they are automatic.
 3. **Know your texts in Latin.** For literature, learn short quotations with their meaning, so that you can quote and translate them in the exam.
 4. **Answer the question.** In the 15-mark question and the essay, link every point to the words of the question. Learn the method in [the 15-mark question](#lat.l.commentary) and [the 20-mark essay](#lat.l.essay).
 5. **Keep an error list.** Read it before every timed piece.

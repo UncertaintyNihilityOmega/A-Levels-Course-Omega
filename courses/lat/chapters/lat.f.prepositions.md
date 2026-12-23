@@ -311,7 +311,7 @@ Hannibal has chosen a field on the plain by the river Trebia for an ambush. He n
 > <sup>3</sup> cum quibus ad me vigilia prima venias;
 > <sup>4</sup> nunc corpora curare tempus est.’
 
-**Words.** *hic* this · *erit* will be · *locus* place · *Mago, Magonis* Mago · *frāter* brother · *ait* he says · *teneō* I hold · *dēligō, dēligere* I choose · *centēnī* a hundred each · *vir* man · *omnis* all · *pedes, peditis* foot soldier · *atque* and · *eques, equitis* horseman · *vigilia* watch of the night · *veniō* I come · *nunc* now · *corpus, corporis (n)* body · *cūrō* I look after · *tempus* time.
+**Words.** *hic* this · *erit* will be · *locus* place · *Mago, Magonis* Mago · *frāter* brother · *ait* he says · *teneō* I hold · *dēligō, dēligere* I choose · *centēnī* a hundred each · *vir* man · *omnis* all · *pedes, peditis* foot soldier · *atque* and · *eques, equitis* horseman · *vigilia* watch of the night · *veniō* I come · *venias* 'you are to come' (a subjunctive, used as a command) · *nunc* now · *corpus, corporis (n)* body · *cūrō* I look after · *tempus* time.
 
 Our translation: '"This will be the place," he said to his brother Mago, "for you to hold. Choose a hundred men each from all the infantry and cavalry, and come to me with them at the first watch. Now it is time to look after our bodies (to eat and rest)."'
 
@@ -377,7 +377,7 @@ In Section B of Paper 2 the examiners' advice is that standard accurate Latin co
 :::
 
 :::eg Four sentences
-Put into Latin: 'Come with me to the city, Marcus, and do not be afraid. Surely the soldiers are not in the camp? Two thousand sailors came to Rome from the sea.' (*vēnī* 'come', *urbs* 'city', *timeō* 'I fear', *mīles* 'soldier', *castra* (neuter plural) 'camp', *nauta* 'sailor', *Rōma* 'Rome', *mare* 'sea')
+Put into Latin: 'Come with me to the city, Marcus, and do not be afraid. Surely the soldiers are not in the camp? Two thousand sailors came to Rome from the sea.' (*veniō, venīre* 'I come', *urbs* 'city', *timeō* 'I fear', *mīles* 'soldier', *castra* (neuter plural) 'camp', *nauta* 'sailor', *Rōma* 'Rome', *mare* 'sea')
 
 1. *veni mecum ad urbem, Marce, et noli timere.* *venī* is the imperative of *veniō*; *mēcum* is *cum* put on the end of *mē*; *ad urbem* is accusative; *Marce* is a vocative; *noli* + infinitive.
 2. *num milites in castris sunt?* *num* because the answer expected is no; *in castris* is ablative (the soldiers are there, not moving).
@@ -461,7 +461,7 @@ H: Two commands and a preposition with a pronoun.
 A: *veni mecum ad urbem et noli timere.* **5/5**. One mark for each of: *veni* (imperative singular, not *venite*), *mecum*, *ad urbem*, *et*, and *noli timere*. Writing *cum me* is a slight error; writing *ad urbe* is a wrong case, a major error.
 
 Q: [4 marks] ★★ Suetonius Paulinus prepares to meet Boudica: *iam Suetonio quarta decima legio cum vexillariis vicesimanis et e proximis auxiliares, decem ferme milia armatorum erant* (Tacitus, *Annals* 14.34). (*vexillārius* 'soldier of a detachment', *vīcēsimānus* 'man of the twentieth legion', *proximus* 'nearest, neighbouring', *auxiliārēs* 'auxiliary troops', *ferme* 'about', *armātus* 'armed man') What forces did Suetonius have?
-H: Read the numbers carefully: one is a word, the other is *-ēsimānus*.
+H: Read the numbers carefully: *quarta decima* is 'fourteenth'; *vīcēsimānīs* is built on *vīcēsimus* 'twentieth'.
 A: The fourteenth legion; **1** with detachments from the twentieth; **1** and auxiliaries from the nearest places; **1** about ten thousand armed men in all. **1**
 
 Q: [6 marks] ★★★ Hannibal's order to Mago: *delige centenos viros ex omni pedite atque equite, cum quibus ad me vigilia prima venias* (Livy 21.54.2). (a) What part of the verb is *delige*? (b) Give the case, with a reason, of *viros*, *pedite*, *quibus* and *me*. (c) What does *vigilia prima* mean and what case is it?
@@ -473,7 +473,7 @@ Q: Dido tells Aeneas to go, and mocks him: *i, sequere Italiam ventis, pete regn
 H: Look at the forms of the three verbs, and at the missing word between them.
 A: 'Go, follow Italy with the winds, seek kingdoms across the waves.' *ī* is the imperative of the irregular *eō*, *sequere* is the imperative of a deponent (it looks like an infinitive), *pete* is a regular imperative. They are joined with no 'and' (asyndeton), so the line rushes like an angry dismissal. Dido repeats Aeneas's own excuse, that the gods have ordered him to go to Italy, as an order that she gives him. The result is bitter irony: she does what he says the gods demand, and her commands are the cruellest answer.
 
-Q: Dido says of Aeneas: *num fletu ingemuit nostro? num lumina flexit? num lacrimas victus dedit, aut miseratus amantem est?* (Virgil, *Aeneid* 4.369–370). Translate the questions, say what answer each expects, and say why Virgil does not use *-ne*.
+Q: Dido says of Aeneas: *num fletu ingemuit nostro? num lumina flexit? num lacrimas victus dedit, aut miseratus amantem est?* (Virgil, *Aeneid* 4.369–370; *miserātus est* 'did he pity', *amantem* 'his lover'). Translate the questions, say what answer each expects, and say why Virgil does not use *-ne*.
 H: Think about what Dido wants her listener to say.
 A: 'Surely he did not groan at my weeping? Surely he did not turn his eyes? Surely he was not beaten into shedding a tear, or pitied his lover?' Each *num* expects the answer no. Dido is speaking to Aeneas's coldness and she already knows the answer: Aeneas has not moved at all. Plain *-ne* questions would leave the answer open and make her seem to hope. The three *num*-questions in a row, with no word joining them, pile up proofs of his indifference.
 :::

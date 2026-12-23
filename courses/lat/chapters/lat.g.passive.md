@@ -306,7 +306,7 @@ A real present passive infinitive starts the story of Rome. The priestess Rhea S
 
 ## *videor*: 'I seem'
 
-*videō* means 'I see', and *videor*, its passive, means 'I am seen'. But very often it means **'I seem'**, with a nominative and an infinitive: *puer dormire videtur* 'the boy seems to be asleep'. (This is the *personal* way to say it: the boy seems.) The English version "it seems that the boy is asleep" is Latin's other way.
+*videō* means 'I see', and *videor*, its passive, means 'I am seen'. But very often it means **'I seem'**, with a nominative and an infinitive: *puer dormire videtur* 'the boy seems to be asleep'. (This is the *personal* way to say it: the boy seems.) English can also say "it seems that the boy is asleep"; Latin usually makes the boy the subject.
 
 | Form | Meaning |
 |---|---|
@@ -377,7 +377,7 @@ Before the twins are saved, the king punishes their mother and tries to get rid 
 
 **Words.** 1: *sacerdōs* priestess · *vinciō, vīnctus* I bind · *custōdia* custody, prison · *dō, dare, dedī, datus* I give. 2: *puer* boy · *profluēns* flowing · *aqua* water · *mittō, mittere, mīsī, missus* I send, throw · *iubeō* I order. 3: *forte* by chance · *quīdam* a certain · *dīvīnitus* by a god's doing · *super* over · *rīpa* bank · *effundō, effūsus* I pour out, spread · *lēnis* gentle · *stagnum* pool · *adeō, adīre, adiī, aditus* I approach · *ūsquam* anywhere · *iustus* proper · *cursus* course · *amnis* river. 4: *quamvīs* however · *languidus* slow, still · *mergō, mergere, mersī, mersus* I drown · *īnfāns* infant · *spēs* hope · *ferō* I carry · *dō* I give.
 
-We take two things on trust for now. *effusus* is the perfect passive participle of *effundō*, agreeing with *amnis* ('the river, spread out'). *ferentibus* is a present participle ('to those carrying'). Both are explained in [Participles and the ablative absolute](#lat.g.participles).
+We take three things on trust for now. *posse mergi infantes* is an indirect statement after *spem*, 'hope that the infants could be drowned' ([Infinitives and the indirect statement](#lat.g.infinitives)). *effusus* is the perfect passive participle of *effundō*, agreeing with *amnis* ('the river, spread out'). *ferentibus* is a present participle ('to those carrying'). Both are explained in [Participles and the ablative absolute](#lat.g.participles).
 
 :::eg The five passives
 | Form | Tense and voice | Meaning |
@@ -399,7 +399,7 @@ Our translation, marked with OCR's 5-mark scale.
 3. *forte … amnis*: 'As it happened, by some act of the gods, the river had spread out over the banks of the Tiber in gentle pools, and nowhere could one reach the proper course of the stream.' **5/5**
 4. *et posse … dabat*: '… and it gave those who carried the infants hope that they could be drowned even in slow water.' **5/5**
 
-The passive infinitives are all kept as passives, and the present tenses are kept as presents. Livy's *datur* is a historic present: 'was handed over' would also earn the marks.
+*mitti* and *mergi* are kept as passives; *adiri* is turned into 'one could reach', which keeps the sense. The present tenses are kept as presents. Livy's *datur* is a historic present: 'was handed over' would also earn the marks.
 :::
 
 :::eg Spot the error: a passive turned into an active
@@ -462,7 +462,7 @@ Translate: 'The city was captured by the enemy, and the gold was given to the so
 ## What the exam asks
 
 :::exam Passives in the four papers
-- **Papers 1, 3, 4 (translation):** keep the tense. *est* with a perfect participle is a past tense, never "is". A passive turned into an active with the agent lost is a slight error. A wrong tense or a wrong voice with no agent is a major one.
+- **Papers 1, 3, 4 (translation):** keep the tense. *est* with a perfect participle is a past tense, never "is". An active turned into a passive with the agent lost is a slight error. A wrong tense or a wrong construction is a major one.
 - **Paper 2 (grammar):** "which part of the verb?" wants the full name: *datur* is 'present passive indicative, 3rd person singular', *missus est* 'perfect passive indicative'. "Give the present infinitive" of *mittitur* is the dictionary infinitive, *mittere*, and one wrong letter in an infinitive loses the mark.
 - **Paper 2 (state and explain the case):** *ab Gabinis* is 'ablative, the agent after the passive verb', and *gladiō* is 'ablative of means'.
 - **Papers 3 and 4 (15 marks):** a passive can put the sufferer first. Say who is placed at the front and why, and translate every phrase you quote.
@@ -545,7 +545,7 @@ Q: Jason has asked Medea to take years from his life and add them to his father'
 H: Translate "I seem" first, then ask whose view of Medea the sentence reports.
 A: With *videor* the question asks how Medea **appears**: 'Do I look to you like a woman who could do this?' She is offended that Jason sees her as someone who hands out years of life. *possum* alone would be a plain question about ability and would leave out the insult. The passive of *videō* turns the question from her power into his opinion of her.
 
-Q: Livy writes *regnatum Romae ab condita urbe ad liberatam annos ducentos quadraginta quattuor* (Livy 1.60.3), without *est*. What kind of verb is *regnatum*, and what is missing?
+Q: Livy writes *regnatum Romae ab condita urbe ad liberatam annos ducentos quadraginta quattuor* (Livy 1.60.3; *regnō* 'I reign'), without *est*. What kind of verb is *regnatum*, and what is missing?
 H: Does *regnō* take an object? Look at the ending of the word.
 A: *regnō* 'I reign' has no object, so its only passive is the impersonal one: *regnatum est*, 'there was kingship'. *est* is left out. Livy says that it 'was ruled' for 244 years 'from the founding of the city to its liberation', not 'the kings ruled': the passive makes the kingship itself the thing that lasted. A neuter participle with no noun should make you think "impersonal passive, *est* missing".
 :::

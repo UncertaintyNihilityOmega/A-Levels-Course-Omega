@@ -109,9 +109,9 @@ eq('hortatus est etc', [D['sequor']['perf', 'ind', 'pass'][5], D['hortor']['perf
 # the passage, in four sections, and every other Roman phrase
 L = text('livy'); assert L['1.60.2'].startswith('liberatorem urbis laeta castra accepere, exactique inde liberi regis.')
 n = quotes(md, 'livy', 'met', 'caesar-bg', 'catiline', 'aeneid', 'tristia', 'ponto', ours=[
-    'accidit ut Hannibal Alpes superaret', 'ab hostibus pressus est', 'ad noctem pugnatum est', 'ad flumen ventum est', 'me culpae meae pudet', 'dux militibus locutus eosque hortatus',
-    'dux militibus locutus eosque hortatus profectus est angusta via usus. diu pugnatum est, sed tandem hostes victi sunt.', 'locūtus est, locūtī sunt', 'miles ducem secutus est.', 'rex gladio usus est.',
-    'nautae tempestatem veriti sunt.', 'me culpae meae paenitet.', 'civibus a rege persuasum est.', 'Romani pugnam odisse dicuntur.', 'regina populo locuta profecta est.',
+    'accidit ut Hannibal Alpes superaret', 'ab hostibus pressus est', 'ad noctem pugnatum est', 'ad flumen ventum est', 'me culpae meae pudet', 'dux ad milites locutus eosque hortatus',
+    'dux ad milites locutus eosque hortatus profectus est angusta via usus. diu pugnatum est, sed tandem hostes victi sunt.', 'locūtus est, locūtī sunt', 'miles ducem secutus est.', 'rex gladio usus est.',
+    'nautae tempestatem veriti sunt.', 'me culpae meae paenitet.', 'civibus a rege persuasum est.', 'Romani pugnam odisse dicuntur.', 'regina ad populum locuta profecta est.',
     'milites ducem secuti sunt et ad noctem pugnatum est.', 'fruor, fungor, potior, vescor', 'licet, oportet, decet, libet', 'licet, oportet, decet, libet, placet', 'paenitet, pudet, piget, taedet, miseret'])
 assert n >= 20, n
 wc = wordcount(md); assert 5500 < wc < 12000, wc

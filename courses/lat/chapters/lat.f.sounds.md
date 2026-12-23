@@ -155,7 +155,7 @@ A word has as many **syllables** as it has vowels and diphthongs. *amīcus* has 
 2. **One consonant** between two vowels goes with the vowel after it: **a-mī-cus**, **do-mi-nus**. Treat **qu** as one consonant: **a-qua**.
 3. **Two or more consonants:** the first stays with the vowel before; the rest go with the vowel after: **pu-el-la**, **ma-gis-ter**.
 4. Exception: a stop (p b t d c g) followed by **l** or **r** stays together, and both go with the vowel after: **pa-trem**, **a-gri-co-la**.
-5. **x** counts as two consonants (c + s): the *c* stays behind: **ex-i-tus** ('way out').
+5. **x** counts as two consonants (c + s), so the *c* sound stays behind. The letter *x* cannot be cut in writing, so we print **ex-i-tus** ('way out'), but you say *ek-si-tus*, and the first syllable is closed by the *k* sound.
 :::
 
 ### Heavy and light syllables
@@ -163,7 +163,7 @@ A word has as many **syllables** as it has vowels and diphthongs. *amīcus* has 
 Syllables are not only long or short: they have a **weight**. Every Latin syllable is either heavy or light.
 
 :::def Heavy and light syllables
-A syllable is **heavy** if it contains a long vowel or a diphthong, **or** if it is closed, which means it ends in a consonant. (A short vowel followed by two consonants, or by x or z, gives a closed syllable, because the first consonant stays with it.) A syllable is **light** if it is open and its vowel is short: it ends in that short vowel.
+A syllable is **heavy** if it contains a long vowel or a diphthong, **or** if it is closed, which means it ends in a consonant. (A short vowel followed by two consonants, or by x or z, gives a closed syllable, because the first consonant stays with it, except a stop followed by *l* or *r*, which both go with the next vowel: in *pa-trem*, *pa* is light.) A syllable is **light** if it is open and its vowel is short: it ends in that short vowel.
 :::
 
 Two ideas are being kept apart here. **Vowel length** belongs to the vowel (a vowel is long or short whatever follows). **Syllable weight** belongs to the syllable. In *terra* ('land', **ter-ra**) the *e* is short, but the syllable **ter** is heavy because it is closed by *r*. Say it with a short *e*, but hold the *rr*.

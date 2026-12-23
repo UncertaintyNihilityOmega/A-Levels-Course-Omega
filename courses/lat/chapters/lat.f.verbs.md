@@ -88,7 +88,7 @@ These five are the **model verbs** of this course. Three things to notice.
 
 - The only difference between the 2nd and 3rd conjugation infinitives is the length of one vowel: *monḗre* (long ē, stressed) against *régere* (short e, so the stress goes back to the third-last syllable). In the exam there are no macrons, so you must learn each verb's conjugation with its meaning.
 - *capiō* has an infinitive like *regō* (*capere*) but a first form like *audiō* (*-iō*). It is a 3rd conjugation verb with an extra *i*, so we call it "3rd in -iō". Its forms are mostly 3rd conjugation, with the *i* of the 4th appearing in some places. *faciō* ('I do, make'), *fugiō* ('I flee') and *iaciō* ('I throw') belong with it.
-- Take away *-re* and you have the **stem**: *amā-*, *monē-*, *rege-*, *cape-*, *audī-*. In the tables below the stem is the part that never changes (*am-*, *mon-*, *reg-*, *cap-*, *aud-*), and a linking vowel comes between it and the ending.
+- Take away *-re* and the vowel before it, and you have the **stem**: *am-*, *mon-*, *reg-*, *cap-*, *aud-*. In the tables below the stem is the part that never changes, and a linking vowel comes between it and the ending.
 
 Here are the verbs you will need in the practice, with an English word each gives you.
 
@@ -446,9 +446,9 @@ A: Future **1**. 'Mago will show the place.' **1** *monstrabat* would be imperfe
 Q: [4 marks] ★★ Ovid, *Amores* 1.9.1 has *habet sua castra Cupido*. (a) Translate. (b) Give the person, number and tense of *habet* and the conjugation of the verb. (*habeō, habēre*)
 A: (a) 'Cupid has his own camp.' **2** (b) 3rd person singular present **1**, 2nd conjugation **1**.
 
-Q: [5 marks] ★★ Translate: *dictatorem eum legati … consalutant, in urbem vocant* (Livy 3.26.10, shortened). The envoys have found Cincinnatus ploughing, and he has put on his formal toga. (*dictātor* 'dictator', *lēgātus* 'envoy', *cōnsalūtō* 'I greet', *in urbem* 'into the city', *vocō*)
+Q: [5 marks] ★★ Translate: *dictatorem eum legati … consalutant, in urbem vocant* (Livy 3.26.10, shortened). The envoys have found Cincinnatus ploughing, and he has put on his formal toga. (*dictātor* 'dictator', *eum* 'him', *lēgātus* 'envoy', *cōnsalūtō* 'I greet', *in urbem* 'into the city', *vocō*)
 H: There are two verbs. What tense?
-A: 'The envoys greet him as dictator and call him into the city.' **5/5**. Both verbs are present, 3rd plural, the historic present: 'greeted … called' is also right if you keep one tense. Taking *legati* as accusative, so that someone greets the envoys, is a major error: the verb is *-nt* and the nominative plural is the only subject.
+A: 'The envoys greet him as dictator and call him into the city.' **5/5**. *eum* and *dictatorem* are both accusative: 'greet him as dictator'. Both verbs are present, 3rd plural, the historic present: 'greeted … called' is also right if you keep one tense. Taking *legati* as accusative, so that someone greets the envoys, is a major error: the verb is *-nt* and the nominative plural is the only subject.
 
 Q: [5 marks] ★★ Put into Latin: 'The farmer's slaves were carrying the water to the field.' (*servus*, *agricola*, *aqua*, *portō*, *ad*, *ager*)
 A: *servi agricolae aquam ad agrum portabant.* **5/5**. One mark each for the nominative plural subject, the genitive *agricolae*, the accusative *aquam*, *ad agrum*, and the imperfect 3rd plural *portabant*. *portaverunt* would be wrong here, because the English says 'were carrying'.

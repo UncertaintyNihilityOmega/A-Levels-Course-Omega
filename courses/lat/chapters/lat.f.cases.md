@@ -12,7 +12,7 @@ English tells you who does what to whom by the order of the words: "The dog bite
 
 **The Latin here:** a sentence with a reference, such as (Livy 22.51.4), is by that Roman writer. A sentence without one was made up for practice. All translations are ours.
 
-**Words for this chapter.** Nouns: *puella, puellae* (f) girl · *rēgīna, rēgīnae* (f) queen · *nauta, nautae* (m) sailor · *servus, servī* (m) slave · *dominus, dominī* (m) master · *amīcus, amīcī* (m) friend · *fīlius, fīlī* (m) son · *equus, equī* (m) horse · *gladius, gladī* (m) sword · *vīlla, vīllae* (f) house in the country · *via, viae* (f) road · *dōnum, dōnī* (n) gift. Verbs: *videt* sees · *amat* loves · *vocat* calls · *laudat* praises · *portat* carries · *timet* fears · *dat* gives · *vulnerat* wounds · *venit* comes · *est* is · plural *vident, amant, vocant, laudant, portant, timent, dant, vulnerant, veniunt*, and *sunt* are. Small words: *et* and · *non* not · *ad* to, towards · *cum* with · *ab* from, by.
+**Words for this chapter.** Each noun has two Latin forms: the first is the one for the subject, the second means 'of …' (both explained below); (m), (f), (n) = masculine, feminine, neuter gender. Nouns: *puella, puellae* (f) girl · *rēgīna, rēgīnae* (f) queen · *nauta, nautae* (m) sailor · *servus, servī* (m) slave · *dominus, dominī* (m) master · *amīcus, amīcī* (m) friend · *fīlius, fīlī* (m) son · *equus, equī* (m) horse · *gladius, gladī* (m) sword · *vīlla, vīllae* (f) house in the country · *via, viae* (f) road · *dōnum, dōnī* (n) gift. Verbs: *videt* sees · *amat* loves · *vocat* calls · *laudat* praises · *portat* carries · *timet* fears · *dat* gives · *vulnerat* wounds · *venit* comes · *est* is · plural *vident, amant, vocant, laudant, portant, timent, dant, vulnerant, veniunt*, and *sunt* are. Small words: *et* and · *non* not · *ad* to, towards · *cum* with · *ab* from, by.
 
 :::try Warm-up
 Q: (#lat.f.sounds) Where does the stress fall in *puella*, and why?
@@ -164,7 +164,7 @@ If you can swap "with" for "by means of", the word is a tool and the Latin has n
 
 ### The vocative: calling
 
-The vocative is for speaking **to** someone. It is nearly always the same as the nominative; only masculine nouns in *-us* change it, to *-e*: *servus* becomes *serve*. Nouns in *-ius* have *-ī* instead: *fīlius* 'son' becomes *fīlī*. A voice and a comma set it off: *serve, dominus venit* 'slave, the master is coming'. The best-known one in Livy is a name: after the battle of Cannae, a cavalry officer tells Hannibal off:
+The vocative is for speaking **to** someone. It is nearly always the same as the nominative; only masculine nouns in *-us* change it, to *-e*: *servus* becomes *serve*. Nouns in *-ius* have *-ī* instead: *fīlius* 'son' becomes *fīlī*. A voice and a comma set it off: *serve, dominus venit* 'slave, the master is coming'. The best-known one in Livy is a name: after the battle of Cannae, a cavalry officer, Maharbal, tells Hannibal off:
 
 > **Livy 22.51.4**\
 > vincere scis, Hannibal, victoria uti nescis
@@ -183,7 +183,7 @@ Do not read Latin left to right guessing. Work in this order.
 1. **Find the verb.** In this chapter it ends in **-t** (one doer) or **-nt** (more than one): *videt*, *vident*. It is often last, but not always.
 2. **Read its ending.** **-t** means 'he, she or it'; **-nt** means 'they'. So you know how many doers to look for.
 3. **Find the nominative** (the subject): the noun with the matching number and no object ending.
-4. **Find the accusative** (the object): usually the word ending in **-m** or **-s** (*servum*, *servos*).
+4. **Find the accusative** (the object): usually the word ending in **-m** (one: *servum*, *puellam*) or in **-os** or **-as** (more than one: *servos*, *puellas*).
 5. **Place the rest** by their endings and the small words: *ad* + accusative, *cum* + ablative, a genitive after another noun, a dative for the receiver.
 6. **Write English** in English order, and add 'a' or 'the'.
 :::
@@ -409,8 +409,8 @@ A: (a) The master (nominative) praises the slave (accusative). **1** (b) The sla
 
 :::try Stretch for A*
 Q: Livy's Maharbal says *victoria uti nescis*. *victoria* is long at the end: *victōriā*. Say what case that makes it, using what you know of the ablative, and why *uti* ('to use') takes it.
-H: *utor* takes a case you have not met as an object. Look at the list of jobs of the ablative.
-A: Ablative: 'with, by means of victory'. The verb *utor* literally means 'I profit by', so the thing used is in the ablative. So *victoria uti nescis* is 'you do not know how to use (profit by) victory'. The long last vowel is what shows it is ablative and not the nominative *victoria* ('victory') as the subject.
+H: *ūtor* (the dictionary form of *uti*, 'I use') takes a case you have not met as an object. Look at the list of jobs of the ablative.
+A: Ablative: 'with, by means of victory'. The verb *ūtor* literally means 'I profit by', so the thing used is in the ablative. So *victoria uti nescis* is 'you do not know how to use (profit by) victory'. The long last vowel is what shows it is ablative and not the nominative *victoria* ('victory') as the subject.
 
 Q: In *dux femina facti* (Virgil, *Aeneid* 1.364), two words are nominative. Which, and why can the line still mean 'a woman was the leader of the deed' and not 'the leader was a woman of the deed'?
 A: *dux* and *femina*, with *est* understood: 'a woman (was) the leader'. Latin does not mark which of two nominatives is the subject. The genitive *facti* belongs to *dux*, because 'leader of the deed' makes sense and 'woman of the deed' does not. The story (Dido leading the escape from Tyre) decides.

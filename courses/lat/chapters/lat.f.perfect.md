@@ -28,7 +28,7 @@ A: *capere*. *capiunt* is 3rd conjugation in *-iō*, so the infinitive is *caper
 English verbs also change their base. We say "swim, swam, swum" and "go, went, gone", and a learner of English has to memorise the three forms. Regular English verbs ("walk, walked, walked") are easy because the pattern is always the same. Latin has a pattern for most verbs too, but it is not one pattern. It is six or so, and the dictionary has to tell you which one a verb follows. It does so by giving the verb in four forms.
 
 :::def Principal parts
-The four forms of a verb from which every other form can be made: the first person singular of the present (*amō* 'I love'), the present infinitive (*amāre* 'to love'), the first person singular of the perfect (*amāvī* 'I loved, I have loved') and the perfect passive participle (*amātus* '(having been) loved'). A dictionary lists them in that order.
+The four forms of a verb from which every other form can be made: the first person singular of the present (*amō* 'I love'), the present infinitive (*amāre* 'to love'), the first person singular of the perfect (*amāvī* 'I loved, I have loved') and the perfect passive participle (*amātus* '(having been) loved'). A participle is an adjective made from a verb, and passive means that the noun has the action done to it ('loved', not 'loving'). A dictionary lists the four in that order.
 :::
 
 The first two parts you know already from [Verbs (1)](#lat.f.verbs). They give the **present stem** (*amā-*) and the conjugation, and everything you have learnt so far is built on them. The third part gives the **perfect stem** (*amāv-*) and three new tenses. The fourth part gives a participle, which later gives a whole set of passive tenses ([Participles](#lat.g.participles), [The passive voice](#lat.g.passive)).
@@ -176,7 +176,7 @@ Hannibal's biographer Nepos uses it when he lines up Hannibal's early victories 
 > **Nepos, *Hannibal* 4.1 (shortened)**\
 > <sup>1</sup> conflixerat apud Rhodanum cum Publio Cornelio Scipione consule eumque pepulerat.
 
-*conflīgō, conflīgere, conflīxī* I fight, clash · *apud* at, beside · *Rhodanus* the river Rhône · *cum* with · *cōnsul, cōnsulis* consul · *pellō, pellere, pepulī, pulsus* I drive back · *-que* and (stuck on the end of *eum*).
+*conflīgō, conflīgere, conflīxī* I fight, clash · *apud* at, beside · *Rhodanus* the river Rhône · *cum* with · *cōnsul, cōnsulis* consul · *eum* him · *pellō, pellere, pepulī, pulsus* I drive back · *-que* and (stuck on the end of *eum*).
 
 Our translation: 'He had fought at the Rhône with the consul Publius Cornelius Scipio and had driven him back.' Both verbs end in *-erat*, and both are 3rd singular: *conflixerat* is from *conflixī*, *pepulerat* from *pepulī*. The subject, Hannibal, is not repeated: the verb ending carries it. Nepos has put these two events in the pluperfect because he is about to describe a later battle with the same man, and he wants us to see these as already over.
 
@@ -202,7 +202,7 @@ Virgil uses it again and again in *Aeneid* 4, where everyone talks about what wi
 > extremam hanc oro veniam - miserere sororis -\
 > quam mihi cum dederit, cumulatam morte remittam.
 
-*extrēmus* last · *ōrō* I beg · *venia* favour, mercy · *miserēre* take pity (a command) · *soror, sorōris* sister · *cumulātus* heaped up · *mors, mortis* death · *remittō, remittere* I pay back.
+*extrēmus* last · *ōrō* I beg · *venia* favour, mercy · *miserēre* take pity (a command) · *soror, sorōris* sister · *hanc* this · *quam* which (the favour; 'it' in our English) · *mihi* to me · *cumulātus* heaped up · *mors, mortis* death · *remittō, remittere* I pay back.
 
 Our translation: 'I beg this last favour (take pity on your sister): when he has given it to me, I shall repay it, heaped up, with my death.' *dederit* is from *dō, dare, dedī, datus*: perfect stem *ded-*, then *-erit*. In English, 'when he has given' sounds natural; 'when he will have given' sounds stiff. Both are correct, and the second shows the examiner that you spotted the tense.
 
@@ -299,7 +299,7 @@ Many 3rd conjugation verbs and several 2nd conjugation verbs add *-s-* to the ro
 | carpō, carpere, carpsī, carptus | I pluck, seize |
 | haereō, haerēre, haesī, haesūrus | I stick, cling |
 
-Ovid uses one of these in his story of King Midas, who has been granted the wish that everything he touches turns to gold. He tries it on the ears of wheat: *arentes Cereris decerpsit aristas* (*Metamorphoses* 11.112), 'he plucked the dry ears of Ceres' (*decerpsit* is the *-s-* perfect of *dēcerpō*, a compound of *carpō*; *Cerēs* is the goddess of grain, so her name stands for the grain; *arista* 'ear of corn'). English: *rector*, *diction*, *conduct*, *script*, *mission*, *gesture*, *tractor*, *risible* ('laughable').
+Ovid uses one of these in his story of King Midas, who has been granted the wish that everything he touches turns to gold. He tries it on the ears of wheat: *arentes Cereris decerpsit aristas* (*Metamorphoses* 11.112), 'he plucked the dry ears of Ceres' (*decerpsit* is the *-s-* perfect of *dēcerpō*, a compound of *carpō*; *Cerēs* is the goddess of grain, so her name stands for the grain; *arista* 'ear of corn'). A **compound** is a verb made by putting a prefix in front of a simple verb: *re-* + *pellō* gives *repellō* ('I drive back'). English: *rector*, *diction*, *conduct*, *script*, *mission*, *gesture*, *tractor*, *risible* ('laughable').
 
 :::try Ten verbs, third part
 Q: Give the perfect (the *-ī* form, the third part) of *amō, dēleō, habeō, teneō, mittō, dīcō, gerō, trahō, vīvō, iubeō*.
@@ -384,7 +384,7 @@ A Roman did not always say the full form. Two kinds of shortening are common in 
 | audīvit | audiit | he heard |
 | audīvērunt | audiērunt | they heard |
 
-In the infinitive, *amāvisse* becomes *amāsse*, and *audīvisse* becomes *audīsse*. Nepos writes of Hannibal's three victories over the same Roman general, at the Rhône, the Po and the Trebia, *quem ipse primo apud Rhodanum, iterum apud Padum, tertio apud Trebiam fugarat* (*Hannibal* 6.1), 'whom he himself had put to flight first on the Rhône, again at the Po, a third time at the Trebia'. *fugarat* is *fugāverat* with the middle dropped: the pluperfect of *fugō* ('I put to flight').
+The perfect infinitive *amāvisse* 'to have loved' (perfect stem + *-isse*) becomes *amāsse*, and *audīvisse* becomes *audīsse*. Nepos writes of Hannibal's three victories over the same Roman general, at the Rhône, the Po and the Trebia, *quem ipse primo apud Rhodanum, iterum apud Padum, tertio apud Trebiam fugarat* (*Hannibal* 6.1), 'whom he himself had put to flight first on the Rhône, again at the Po, a third time at the Trebia'. *fugarat* is *fugāverat* with the middle dropped: the pluperfect of *fugō* ('I put to flight').
 
 **2. The poetic third plural -ēre.** Instead of *-ērunt*, poets and historians often write **-ēre**: *tenuēre* for *tenuērunt*, *vēnēre* for *vēnērunt*. Virgil begins the story of Carthage with it: *urbs antiqua fuit, Tyrii tenuere coloni* (*Aeneid* 1.12), 'there was an ancient city; settlers from Tyre held it'. Ovid's Pyramus and Thisbe, who can talk only through a crack in the wall between their houses, say goodnight, and the next morning *ad solitum coiere locum* (*Metamorphoses* 4.83), 'they met at the usual place'. *coiere* is *coiērunt* from *coeō* ('I come together'), and *ad solitum locum* is 'to the usual place'. Poets use it constantly, so you must recognise it in the verse unseen and in the verse set texts.
 
@@ -477,7 +477,7 @@ Ovid's Pyramus and Thisbe live in neighbouring houses in Babylon, and their pare
 2. *coiere*: poetic perfect of *coeō*, *coiērunt*: 'they **met** at the usual place'. This is the event.
 3. *statuunt*: present, 3rd plural of *statuō*, a historic present: 'they **decide**'. The poet switches tense for vividness, as Livy does ([Verbs (1)](#lat.f.verbs)).
 
-Our translation: 'The next Dawn had put out the night's fires, and the sun had dried the frosty grass with its rays. They met at the usual place. Then in a low whisper, having first complained a great deal, they decide to slip out at the silent time of night.' (*ut nocte silenti* begins a clause that you will meet in [Purpose clauses](#lat.g.purpose).) The perfect participle *questi* ('having complained') comes from a deponent verb: [Deponent verbs](#lat.g.deponents).
+Our translation: 'The next Dawn had put out the night's fires, and the sun had dried the frosty grass with its rays. They met at the usual place. Then in a low whisper, having first complained a great deal, they decide to slip out at the silent time of night.' 'To slip out' comes from the next line of the poem, not quoted here. (*ut nocte silenti* begins a clause that you will meet in [Purpose clauses](#lat.g.purpose).) The perfect participle *questi* ('having complained') comes from a deponent verb: [Deponent verbs](#lat.g.deponents).
 :::
 
 Medea gives one more example of the pluperfect inside a perfect, in a single line of Book 7. Jason has survived the fire-breathing bulls, thanks to her magic, but now warriors have sprung from the dragon's teeth and turn their spears on him. She watches, and she is afraid: *ipsa quoque extimuit, quae tutum fecerat illum* (*Metamorphoses* 7.134), 'she herself also took fright, who had made him safe'. (*extimescō, extimescere, extimuī* 'I take fright', *tūtus* 'safe'.) *extimuit* is the event, taking fright now; *fecerat* is the past that lies behind it, the spell she had cast for him. The word order puts the two close together.
@@ -566,11 +566,11 @@ A: (a) Perfect, 3rd person plural. **1** (b) *fefellērunt*. **1** (c) The stem 
 Q: [2 marks] ★ Give the full principal parts of the verb in *senatus legatos misit* (*senātus* 'senate', *lēgātus* 'envoy'), and the meaning of the verb.
 A: *mittō, mittere, mīsī, missus*. **1** 'I send'. **1**
 
-Q: [5 marks] ★★ Nepos describes the third meeting with the same Roman commander: *tertio idem Scipio cum collega Tiberio Longo apud Trebiam adversus eum venit. cum iis manum conseruit, utrosque profligavit* (*Hannibal* 4.2). Translate. (*tertiō* 'for the third time', *īdem* 'the same man', *collēga* 'colleague', *Tiberius Longus* 'Tiberius Longus', *apud* 'at, beside', *Trebia* 'the river Trebia', *adversus* 'against', *cum iīs* 'with them', *manum cōnserō* 'I join battle', *utrōsque* 'both', *prōflīgō* 'I rout')
+Q: [5 marks] ★★ Nepos describes the third meeting with the same Roman commander: *tertio idem Scipio cum collega Tiberio Longo apud Trebiam adversus eum venit. cum iis manum conseruit, utrosque profligavit* (*Hannibal* 4.2). Translate. (*tertiō* 'for the third time', *īdem* 'the same man', *collēga* 'colleague', *Tiberius Longus* 'Tiberius Longus', *apud* 'at, beside', *Trebia* 'the river Trebia', *adversus* 'against', *eum* 'him', *cum iīs* 'with them', *manum cōnserō, cōnserere, cōnseruī* 'I join battle', *utrōsque* 'both', *prōflīgō* 'I rout')
 H: There are three main verbs, all perfect, all 3rd singular.
 A: 'For a third time the same Scipio, with his colleague Tiberius Longus, came against him on the Trebia. He joined battle with them and routed both.' **5/5** *venit* is a perfect here, because the other two verbs, *conseruit* and *profligavit*, are plainly perfect from their stems (*conseru-* and *prōflīgāv-*). Keep the past throughout.
 
-Q: [5 marks] ★★ Nepos 4.1 is two sentences, one with pluperfects and one with historic presents: *conflixerat apud Rhodanum cum Publio Cornelio Scipione consule eumque pepulerat. cum hoc eodem Clastidii apud Padum decernit sauciumque inde ac fugatum dimittit.* Translate. (*Clastidium* 'the town of Clastidium', *Padus* 'the river Po', *dēcernō* 'I fight it out', *sauciō* 'I wound', *inde* 'from there', *ac* 'and', *fugō* 'I put to flight', *dīmittō* 'I send away', *cum hoc eōdem* 'with this same man')
+Q: [5 marks] ★★ Nepos 4.1 is two sentences, one with pluperfects and one with historic presents: *conflixerat apud Rhodanum cum Publio Cornelio Scipione consule eumque pepulerat. cum hoc eodem Clastidii apud Padum decernit sauciumque inde ac fugatum dimittit.* Translate. (*Clastidium* 'the town of Clastidium', *Padus* 'the river Po', *dēcernō* 'I fight it out', *saucius* 'wounded' (an adjective), *inde* 'from there', *ac* 'and', *fugō* 'I put to flight', *dīmittō* 'I send away', *cum hoc eōdem* 'with this same man')
 H: The first sentence is what had happened; the second is what happens next.
 A: 'He had fought on the Rhône with the consul Publius Cornelius Scipio and had driven him back. With this same man he fights it out at Clastidium by the Po and sends him away from there wounded and put to flight.' **5/5** The two pluperfects (*-erat*) are 'had'; *decernit* and *dimittit* are historic presents, which may be kept as presents or turned into past tenses, but the translator must be consistent within the second sentence.
 

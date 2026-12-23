@@ -218,7 +218,7 @@ Some endings give one answer and some give two to four. A printed **-a** might b
 :::key How to choose
 1. **List every case the ending could be**, from the table above. Do this every time at first.
 2. **Use the verb.** A singular verb needs a singular subject, a plural verb a plural one. That fixes the number of the nominative.
-3. **Use the other words.** After *ad* only the accusative is possible. After *cum* only the ablative.
+3. **Use the other words.** After *ad* only the accusative is possible. After *cum* only the ablative. *in* with the ablative means 'in, on' (the place where something is); *in* with the accusative means 'into'.
 4. **Use the sense.** Only one reading makes a sentence that could happen.
 :::
 
@@ -238,7 +238,7 @@ Romulus now rules alone, and Livy lists the first things he does as king. One of
 - ***sacra*:** 'rites', **neuter plural**, accusative: the object of the verb that ends the sentence.
 - ***diis*:** 'to the gods', **dative plural** of *deus*, a form you now know (*dīs*, *deīs*, *diīs*).
 - ***aliis*:** 'other', agreeing with *diis*.
-- ***Albano ritu*:** 'in the Alban way'. *ritu* is of a later declension, but *Albano* ends in -o, so it can only be dative or ablative singular, and the phrase is ablative.
+- ***Albano ritu*:** 'in the Alban way'. *ritu* is of a later declension, but *Albano* ends in -o, so it can only be dative or ablative singular, and the phrase is ablative. *Albano* 'Alban' is an adjective, a describing word, and takes the same case as its noun (see [Adjectives and agreement](#lat.f.adjectives)). An **ablative of manner** says how something is done.
 
 Livy's sentence goes on with a different rite for Hercules, *Graeco Herculi*, 'in the Greek way, to Hercules', and ends with *facit*, 'he performs'. Before the verb there are a neuter plural, datives of persons and an ablative of manner, and every one is told by its ending.
 :::
@@ -255,7 +255,7 @@ Livy's sentence goes on with a different rite for Hercules, *Graeco Herculi*, 'i
 <div class="widget" data-w="lat-endings" data-set="1,2"></div>
 :::
 
-Each task shows a noun form with its dictionary entry, as the exam would print it. Choose **every** case and number it could be, then press Check. Try at least ten. Start with *-a*, *-ae* and *-ī*: they have more than one answer.
+Each task shows a noun form with its dictionary entry, as the exam would print it. Choose **every** case and number it could be, then press Check. Try at least ten. Take special care when you meet *-a*, *-ae* or *-ī*: they have more than one answer.
 
 ## Apposition
 
@@ -393,7 +393,7 @@ Our translation: 'The farmers and their sons are in the fields. The boys give wa
 ## Practice
 
 :::try Forms
-Q: Decline in the singular: *rosa, rosae* (f) 'rose', *lupus, lupī* (m) 'wolf', *tēctum, tēctī* (n) 'roof'.
+Q: Decline (give the case forms in order) in the singular: *rosa, rosae* (f) 'rose', *lupus, lupī* (m) 'wolf', *tēctum, tēctī* (n) 'roof'.
 A: *rosa, rosam, rosae, rosae, rosā*. *lupus* (voc. *lupe*), *lupum, lupī, lupō, lupō*. *tēctum, tēctum, tēctī, tēctō, tēctō*.
 
 Q: Give the genitive plural of *causa*, *annus*, *signum* and *via*.
@@ -444,7 +444,7 @@ A: *pueri equis agricolarum aquam dant.*
 Q: Put into Latin: 'The farmer wounds the wolf with the boy's sword.' (*agricola*, *lupus*, *puer*, *gladius*, *vulnerō*)
 A: *agricola gladio pueri lupum vulnerat.* (*gladio* is ablative, the tool: no *cum*.)
 
-Q: Put into Latin: 'The gifts are in the temple.' (*dōnum*, *templum*, *sum*)
+Q: Put into Latin: 'The gifts are in the temple.' (*dōnum*, *templum*; *sum* 'I am': *est* 'is', *sunt* 'are')
 A: *dona in templo sunt.* (*in* + ablative: place where.)
 :::
 
@@ -474,7 +474,7 @@ Q: In *sacra diis aliis Albano ritu* (Livy 1.7.3), how do you know that *ritu* i
 H: Look at the adjective *Albano*.
 A: *Albano* is an adjective ending in **-o**, so it is dative or ablative singular, and an adjective agrees with its noun. *ritu* must be one of those too. 'In the Alban way' needs the ablative, so *ritu* is ablative. The forms of *ritus* are in [Nouns (2)](#lat.f.nouns3).
 
-Q: *dux femina facti* (Virgil, *Aeneid* 1.364) is said of Dido, who led her people out of Tyre. Parse each word, and say why *facti* cannot be the subject.
+Q: *dux femina facti* (Virgil, *Aeneid* 1.364) is said of Dido, who led her people out of Tyre. Parse each word (give its case, number and meaning), and say why *facti* cannot be the subject.
 A: *dux*: nominative singular, 'leader'. *femina*: nominative singular, 'woman'. *facti*: genitive singular of *factum* (n) 'deed'. It ends in **-ī**, which could be a genitive singular or a nominative plural, but *factum* is neuter, so the nominative plural would be *facta*. So *facti* is genitive, 'of the deed', and depends on *dux*. 'A woman was the leader of the deed.'
 :::
 

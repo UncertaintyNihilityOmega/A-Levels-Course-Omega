@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · REVIEW P29, P30 · 1 open item (Tibullus 2.4.49 bene); fixed: model answers visible before Finish in mocks 3 and 4, full mark schemes for mocks 1 and 2, Livy 7.26 for 5.41 in mixed practice, slight/major lists, a wrong reading of Aeneid 4.387; COURSE rule 17
+Last: 2026-12-23 · FIX · 55 REVIEW.md items closed (lat.v.tibullus2 1; reader items lat.overview to lat.g.deponents 54): glosses, first-use explanations, clearer answers; checks/lat.g.deponents.py updated for 'ad milites locutus' and 'ad populum locuta'
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

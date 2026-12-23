@@ -67,7 +67,7 @@ Cards on paper work well, and a flashcard app does too, as long as you say the a
 ## Principal parts
 
 :::def Principal parts
-The four forms of a verb from which all its other forms are built: present, present infinitive, perfect, and perfect passive participle (or supine). Example: *capiō, capere, cēpī, captus* 'I take'.
+The four forms of a verb from which all its other forms are built: present, present infinitive, perfect, and perfect passive participle (or supine). Example: *capiō, capere, cēpī, captus* 'I take'. The four are taught in [Verbs (1)](#lat.f.verbs) and [Verbs (2)](#lat.f.perfect). For now learn them as four words: *capiō* 'I take', *capere* 'to take', *cēpī* 'I took', *captus* 'taken'.
 :::
 
 A verb that you know only as *capiō* will defeat you the moment it appears as *cēpissent*. Learn the four parts as a single chant.
@@ -107,6 +107,8 @@ Beginners see *puellīs* and think 'girl', then guess the rest. The ending is th
 ## Ten lines a day
 
 The single most useful habit is a short piece of real Latin every day. Ten to twenty lines is enough. Choose a set text you are studying, or an unseen passage from Livy or Ovid. A small daily amount beats a long weekly session, because you meet the same words again before you have lost them.
+
+In your first weeks you cannot read Livy or Ovid yet, and you are not meant to. Until you have finished Foundations, read the Latin sentences and short readings in the chapter you are on: say them aloud, translate them, and come back to them the next day. Start your daily lines of real Livy or Ovid when Foundations are done (week 12 of the two-year plan, week 7 of the one-year plan).
 
 Use the reading order: **Story · Verbs · Nouns · Links · English**.
 
@@ -199,7 +201,7 @@ Your own times will differ, because the set texts vary in length and you may tak
 
 ## A two-year plan
 
-This assumes about **5 hours a week**, for about 36 weeks in the first year and 31 in the second. Beside it, from the start: five words a day and ten lines a day.
+This assumes about **5 hours a week**, for about 36 weeks in the first year and 31 in the second. Beside it, from the start: five words a day and ten lines a day (until Foundations are done, the Latin in your chapter).
 
 Some weeks are a little heavier than others, because chapters do not come in five-hour pieces.
 

@@ -449,12 +449,12 @@ A student translates section 2, *duo patrem secuti sunt, qui exulatum Caere in E
 :::eg A short passage in Latin
 Translate: 'The general spoke to the soldiers and encouraged them. Then he set out, using the narrow road. There was fighting for a long time, but at last the enemy were defeated.' (*dux* 'general', *mīles, mīlitis* 'soldier', *angustus* 'narrow', *via* 'road', *diū* 'for a long time', *tandem* 'at last', *hostēs* 'enemy', *vincō, vincere, vīcī, victus* 'I defeat')
 
-1. 'spoke to' is *loquor*, a deponent, and 'encouraged' is *hortor*. With one subject and three actions, the first two can be participles: *dux militibus locutus eosque hortatus*.
+1. 'spoke to' is *loquor ad* + accusative ('I speak to'), from the deponent *loquor*, and 'encouraged' is *hortor*. With one subject and three actions, the first two can be participles: *dux ad milites locutus eosque hortatus*.
 2. 'set out' is *proficiscor*: *profectus est*. 'Using the narrow road' is *utor*, so *angusta via usus*, with the **ablative**. A deponent participle is perfect, so the Latin says 'having used the road'.
 3. 'there was fighting' is *pugnatum est*; 'for a long time' is *diu*.
 4. 'the enemy were defeated' is the ordinary passive: *hostes victi sunt*.
 
-*dux militibus locutus eosque hortatus profectus est angusta via usus. diu pugnatum est, sed tandem hostes victi sunt.* Note that the only finite verb of the first sentence is *profectus est*, and that *hortatus* has an object (*eos*) and *usus* an ablative: all the participles are active.
+*dux ad milites locutus eosque hortatus profectus est angusta via usus. diu pugnatum est, sed tandem hostes victi sunt.* Note that the only finite verb of the first sentence is *profectus est*, and that *hortatus* has an object (*eos*) and *usus* an ablative: all the participles are active.
 :::
 
 ## What the exam asks
@@ -511,7 +511,7 @@ Q: Translate: *Romani pugnam odisse dicuntur.* (*pugna* 'fight', *dīcuntur* 'ar
 A: 'The Romans are said to hate fighting.' *odisse* is the perfect infinitive of *ōdī*, with a present meaning.
 
 Q: Put into Latin: 'The queen spoke to the people and set out.' (*rēgīna* 'queen', *populus* 'people')
-A: *regina populo locuta profecta est.*
+A: *regina ad populum locuta profecta est.*
 :::
 
 :::try Exam practice ★ to ★★★

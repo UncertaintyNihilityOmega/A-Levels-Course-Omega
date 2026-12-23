@@ -273,7 +273,7 @@ Compare every declension by the genitive and the endings.
 <div class="widget" data-w="lat-endings" data-set="3,3i,4,5"></div>
 :::
 
-Try *regum* and *regibus*, and then *manus* and *diei*. Choose **every** possible case, not only the first one that comes to mind.
+When forms like *regum*, *regibus*, *manus* or *diei* come up, choose **every** possible case, not only the first one that comes to mind.
 
 ## Four awkward nouns
 
