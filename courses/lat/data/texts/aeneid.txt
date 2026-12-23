@@ -54,10 +54,116 @@
 1.575	‘atque utinam rex ipse noto compulsus eodem
 1.576	adforet Aeneas! equidem per litora certos’
 1.589	os umerosque deo similis; namque ipsa decoram
+1.613	obstipuit primo aspectu Sidonia Dido,
+1.614	casu deinde viri tanto, et sic ore locuta est:
+1.615	‘quis te, nate dea, per tanta pericula casus
+1.616	insequitur? quae vis immanibus applicat oris?
+1.617	tune ille Aeneas, quem Dardanio Anchisae
+1.618	alma Venus Phrygii genuit Simoentis ad undam?
 1.619	‘atque equidem Teucrum memini Sidona venire’
+1.620	finibus expulsum patriis, nova regna petentem
+1.621	auxilio Beli; genitor tum Belus opimam
+1.622	vastabat Cyprum, et victor dicione tenebat.
+1.623	tempore iam ex illo casus mihi cognitus urbis
+1.624	Troianae nomenque tuum regesque Pelasgi.
+1.625	ipse hostis Teucros insigni laude ferebat,
+1.626	seque ortum antiqua Teucrorum ab stirpe volebat.
+1.627	quare agite, o tectis, iuvenes, succedite nostris.
+1.628	me quoque per multos similis fortuna labores
+1.629	iactatam hac demum voluit consistere terra.
+1.630	non ignara mali, miseris succurrere disco.’
+1.631	sic memorat; simul Aenean in regia ducit
+1.632	tecta, simul divom templis indicit honorem.
+1.633	nec minus interea sociis ad litora mittit
+1.634	viginti tauros, magnorum horrentia centum
+1.635	terga suum, pinguis centum cum matribus agnos,
+1.636	munera laetitiamque dii.
+1.637	at domus interior regali splendida luxu
+1.638	instruitur, mediisque parant convivia tectis:
+1.639	arte laboratae vestes ostroque superbo,
+1.640	ingens argentum mensis, caelataque in auro
+1.641	fortia facta patrum, series longissima rerum
+1.642	per tot ducta viros antiqua ab origine gentis.
+1.643	Aeneas (neque enim patrius consistere mentem
+1.644	passus amor) rapidum ad naves praemittit Achaten,
+1.645	Ascanio ferat haec, ipsumque ad moenia ducat;
+1.646	omnis in Ascanio cari stat cura parentis.
+1.647	munera praeterea, Iliacis erepta ruinis,
+1.648	ferre iubet, pallam signis auroque rigentem,
+1.649	et circumtextum croceo velamen acantho,
+1.650	ornatus Argivae Helenae, quos illa Mycenis,
+1.651	Pergama cum peteret inconcessosque hymenaeos,
+1.652	extulerat, matris Ledae mirabile donum:
+1.653	praeterea sceptrum, Ilione quod gesserat olim,
+1.654	maxima natarum Priami, colloque monile
+1.655	bacatum, et duplicem gemmis auroque coronam.
+1.656	haec celerans ita ad naves tendebat Achates.
+1.657	at Cytherea novas artes, nova pectore versat
+1.658	consilia, ut faciem mutatus et ora cupido
+1.659	pro dulci Ascanio veniat, donisque furentem
+1.660	incendat reginam, atque ossibus implicet ignem;
+1.661	quippe domum timet ambiguam Tyriosque bilingues;
+1.662	urit atrox Iuno, et sub noctem cura recursat.
+1.663	ergo his aligerum dictis adfatur amorem:
+1.664	‘nate, meae vires, mea magna potentia solus,
+1.665	nate, patris summi qui tela Typhoia temnis,
+1.666	ad te confugio et supplex tua numina posco.
+1.667	frater ut Aeneas pelago tuus omnia circum
+1.668	litora iactetur odiis Iunonis iniquae,
+1.669	nota tibi, et nostro doluisti saepe dolore.
+1.670	hunc Phoenissa tenet Dido blandisque moratur
+1.671	vocibus; et vereor, quo se Iunonia vertant
+1.672	hospitia; haud tanto cessabit cardine rerum.
+1.673	quocirca capere ante dolis et cingere flamma
+1.674	reginam meditor, ne quo se numine mutet,
+1.675	sed magno Aeneae mecum teneatur amore.
+1.676	qua facere id possis, nostram nunc accipe mentem.
+1.677	regius accitu cari genitoris ad urbem
+1.678	Sidoniam puer ire parat, mea maxima cura,
+1.679	dona ferens, pelago et flammis restantia Troiae:
+1.680	hunc ego sopitum somno super alta Cythera
+1.681	aut super Idalium sacrata sede recondam,
+1.682	ne qua scire dolos mediusve occurrere possit.
+1.683	tu faciem illius noctem non amplius unam
+1.684	falle dolo, et notos pueri puer indue voltus,
+1.685	ut, cum te gremio accipiet laetissima Dido
+1.686	regalis inter mensas laticemque Lyaeum,
+1.687	cum dabit amplexus atque oscula dulcia figet,
+1.688	occultum inspires ignem fallasque veneno.’
+1.689	paret amor dictis carae genetricis, et alas
+1.690	exuit, et gressu gaudens incedit Iuli.
+1.691	at Venus Ascanio placidam per membra quietem
+1.692	inrigat, et fotum gremio dea tollit in altos
+1.693	Idaliae lucos, ubi mollis amaracus illum
+1.694	floribus et dulci adspirans complectitur umbra.
+1.695	iamque ibat dicto parens et dona cupido
+1.696	regia portabat Tyriis, duce laetus Achate.
+1.697	cum venit, aulaeis iam se regina superbis
+1.698	aurea composuit sponda mediamque locavit.
+1.699	iam pater Aeneas et iam Troiana iuventus
+1.700	conveniunt, stratoque super discumbitur ostro.
+1.701	dant famuli manibus lymphas, Cereremque canistris
+1.702	expediunt, tonsisque ferunt mantelia villis.
+1.703	quinquaginta intus famulae, quibus ordine longam
+1.704	cura penum struere, et flammis adolere penates;
+1.705	centum aliae totidemque pares aetate ministri,
+1.706	qui dapibus mensas onerent et pocula ponant.
+1.707	nec non et Tyrii per limina laeta frequentes
+1.708	convenere, toris iussi discumbere pictis.
+1.709	mirantur dona Aeneae, mirantur Iulum
+1.710	flagrantesque dei voltus simulataque verba,
+1.711	pallamque et pictum croceo velamen acantho.
 1.712	praecipue infelix, pesti devota futurae,
 1.713	expleri mentem nequit ardescitque tuendo
 1.714	Phoenissa, et pariter puero donisque movetur.
+1.715	ille ubi complexu Aeneae colloque pependit
+1.716	et magnum falsi implevit genitoris amorem,
+1.717	reginam petit haec oculis, haec pectore toto
+1.718	haeret et interdum gremio fovet, inscia Dido,
+1.719	insidat quantus miserae deus; at memor ille
+1.720	matris Acidaliae paulatim abolere Sychaeum
+1.721	incipit, et vivo temptat praevertere amore
+1.722	iam pridem resides animos desuetaque corda.
 1.749	infelix Dido, longumque bibebat amorem,
 1.750	multa super Priamo rogitans, super Hectore multa;
 2.1	conticuere omnes, intentique ora tenebant.
@@ -761,6 +867,33 @@
 6.179	itur in antiquam silvam, stabula alta ferarum;
 6.180	procumbunt piceae, sonat icta securibus ilex,
 6.402	‘casta licet patrui servet Proserpina limen.’
+6.450	inter quas Phoenissa recens a volnere Dido
+6.451	errabat silva in magna; quam Troius heros
+6.452	ut primum iuxta stetit adgnovitque per umbras
+6.453	obscuram, qualem primo qui surgere mense
+6.454	aut videt, aut vidisse putat per nubila lunam,
+6.455	demisit lacrimas, dulcique adfatus amore est:
+6.456	‘infelix Dido, verus mihi nuntius ergo
+6.457	venerat exstinctam, ferroque extrema secutam?
+6.458	funeris heu tibi causa fui? per sidera iuro,
+6.459	per superos, et si qua fides tellure sub ima est,
+6.460	invitus, regina, tuo de litore cessi.
+6.461	sed me iussa deum, quae nunc has ire per umbras,
+6.462	per loca senta situ cogunt noctemque profundam,
+6.463	imperiis egere suis; nec credere quivi
+6.464	hunc tantum tibi me discessu ferre dolorem.
+6.465	siste gradum, teque aspectu ne subtrahe nostro.
+6.466	quem fugis? extremum fato, quod te adloquor, hoc est.’
+6.467	talibus Aeneas ardentem et torva tuentem
+6.468	lenibat dictis animum, lacrimasque ciebat.
+6.469	illa solo fixos oculos aversa tenebat,
+6.470	nec magis incepto voltum sermone movetur,
+6.471	quam si dura silex aut stet Marpesia cautes.
+6.472	tandem corripuit sese, atque inimica refugit
+6.473	in nemus umbriferum, coniunx ubi pristinus illi
+6.474	respondet curis aequatque Sychaeus amorem.
+6.475	nec minus Aeneas, casu concussus iniquo,
+6.476	prosequitur lacrimis longe, et miseratur euntem.
 6.851	‘tu regere imperio populos, Romane, memento;
 6.852	hae tibi erunt artes; pacisque imponere morem,
 6.853	parcere subiectis, et debellare superbos.’
@@ -771,6 +904,10 @@
 10.503	Turno tempus erit, magno cum optaverit emptum
 10.513	proxima quaeque metit gladio latumque per agmen
 10.617	‘nunc pereat Teucrisque pio det sanguine poenas.’
+11.72	tum geminas vestes auroque ostroque rigentis
+11.73	extulit Aeneas, quas illi laeta laborum
+11.74	ipsa suis quondam manibus Sidonia Dido
+11.75	fecerat et tenui telas discreverat auro.
 11.111	‘oratis? equidem et vivis concedere vellem.’
 11.332	‘ire placet pacisque manu praetendere ramos,’
 12.397	maluit et mutas agitare inglorius artes.

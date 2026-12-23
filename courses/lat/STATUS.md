@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P25 · lat.v.lucretius1 (1.1-101, 14250 words), lat.v.lucretius2 (1.102-224, 12444), lat.v.lucretius3 (English parts and essay, 6735); no widgets or figures; check and phone pass. Reviewer: editors print 1.15 before 1.14 and 1.155 after 1.158 (the saved text is in number order; Mock 4 writer beware); see Writer's notes in packages/P25.md
+Last: 2026-12-23 · WRITE P24 · lat.v.aeneid2a, lat.v.aeneid2b, lat.v.aeneid3; no widgets or figures; check and phone pass; reviewer notes in packages/P24.md (aeneid.txt extended; 4.436 and 4.449 wording)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -28,9 +28,9 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P21: reviewed 2026-12-23
 - P22: written 2026-12-23
 - P23: written 2026-12-23
-- P24: writing 2026-12-23
+- P24: written 2026-12-23
 - P25: written 2026-12-23
-- P26: open
+- P26: writing 2026-12-23
 - P27: open
 - P28: open
 - P29: open
