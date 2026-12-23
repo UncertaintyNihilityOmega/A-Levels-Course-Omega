@@ -223,3 +223,39 @@ Assumed: nothing.
 ## lat.v.dido
 Taught: Virgil, Augustus, Homer; the Aeneid's plot; Carthage; Dido before Book 4; Book 4 scene by scene with group line numbers; pietas, furor, culpa, fatum; tragedy, blame, epic habits.
 Assumed: nothing.
+
+## lat.v.aeneid1a
+Taught: Aeneid 4.1-128 (Dido, Anna, oath, sacrifices, deer simile, the unfinished city, Juno and Venus); run-on line (enjambment), Pudor; poetic short forms (vinclo, noris, flexere, dis, divum, olli); five themes; two marked 15-mark answers.
+Assumed: nothing.
+
+## lat.v.aeneid1b
+Taught: Aeneid 4.529-629 (sleepless night, Mercury, flight, empty harbour, curse); Elissa; curse form; deponent imperative and subjunctive forms (morere, exoriare), sunto, extinxem; hypermetric last line; marked 15-mark answers.
+Assumed: nothing.
+
+## lat.v.tibullus1
+Taught: love elegy, the speaker, domina, lena, servitium and militia amoris, paraclausithyron; Tibullus, Messalla, Delia; Tibullus 1.2 line by line; proviso modo, licet, ne + imperative in verse; a marked 15-mark answer on 43-58.
+Assumed: nothing.
+
+## lat.v.tibullus2
+Taught: Tibullus 1.5 and 2.4; Nemesis; Lares, hippomanes; gerundive of obligation in verse; themes of money and Fortune; marked 15-mark answers.
+Assumed: "exclusus amator".
+
+## lat.v.aeneid2a
+Taught: Aeneid 4.259-396 (Mercury, the secret plan, the quarrel, the collapse); pius, half-line, diminutive, sarcasm; marked 15-mark answers on 305-319 and 333-361.
+Assumed: nothing.
+
+## lat.v.aeneid2b
+Taught: Aeneid 4.416-503 (the message, the oak simile, omens, dreams, the lie and the pyre); tragedy, dramatic irony, historic infinitive in verse; marked 15-mark answers.
+Assumed: nothing.
+
+## lat.v.aeneid3
+Taught: English parts Aeneid 1.613-722 and the rest of Book 4; themes pietas and furor; Latin-English pairs; essay plan, a marked essay and a skeleton; quotation bank.
+Assumed: nothing.
+
+## lat.v.lucretius1
+Taught: Lucretius, didactic poetry, Epicurus, atoms and void, calm gods, Memmius; De Rerum Natura 1.1-101; old forms (-ai, -um, -ier, short forms); polysyndeton, sententia; a marked 15-mark answer on 84-101.
+Assumed: "bathos", "proem".
+
+## lat.v.lucretius2
+Taught: De Rerum Natura 1.102-224 (priests, the soul, Ennius, the poverty of Latin, nothing from nothing with six proofs, nothing to nothing); principle and proof; how to read a proof; a marked 15-mark answer on 174-191.
+Assumed: nothing.
