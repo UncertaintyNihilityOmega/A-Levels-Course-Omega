@@ -76,12 +76,12 @@ A: **(a) Three marks** (any three points, one mark each):
 - **Level 3 (7–9):** several fair points, mostly from one section, with Latin quoted and translated; effects stay general ("this makes him seem guilty") or the story is retold.
 - **Level 4 (10–12):** points from both sections, each with an effect tied to suspicion; some close work on words; a short conclusion.
 - **Level 5 (13–15):** a range across the whole passage, precise analysis of words and word order, a clear sense of how the argument is built (places, then hint, then messenger) and of what Cicero implies without saying; a convincing conclusion.
-:::
 
-:::eg A Level 5 answer to Question 1(e)
+**A Level 5 answer to part (e).** Read it after you have marked your own.
+
 Cicero never says that Titus Roscius killed the man. Instead he arranges the facts so that the jury must ask who did. He begins with places. *cum hic Sextus Roscius esset Ameriae, Titus autem iste Roscius Romae* ('when this Sextus Roscius was at Ameria, and that Titus Roscius in Rome') sets two names against two towns, and the pointing words *hic* and *iste* set client against opponent. Before a word about a crime, one man is far away and the other is in the city. The contrast runs on: the son is *adsiduus in praediis* ('constantly on the farms'), at his father's wish, while Titus is *frequens Romae* ('often in Rome'). A dutiful son with his father's blessing is an unlikely murderer.
 
-Then comes the death, in the barest sentence of the passage: *occiditur ad balneas Pallacinas rediens a cena Sextus Roscius* ('Sextus Roscius is killed by the Pallacine baths, returning from dinner'). The historic present makes it sudden, and the name is held to the end, so that the victim is the last thing we hear. No killer is named. Cicero fills the silence with a hint: *spero ex hoc ipso non esse obscurum ad quem suspicio malefici pertineat* ('I hope that from this very fact it is not unclear to whom the suspicion of the crime points'). "Not unclear" is a modest way of saying "obvious", and it invites the jury to supply the name for themselves. He then dares them: if the facts do not prove it, *hunc adfinem culpae iudicatote* ('judge this man, my client, to be connected with the guilt'). To stake his own client on the story sounds like complete confidence.
+Then comes the death, in the barest sentence of the passage: *occiditur ad balneas Pallacinas rediens a cena Sextus Roscius* ('Sextus Roscius is killed by the Pallacine baths, returning from dinner'). The historic present makes it sudden, and the name is held to the end, so that the victim is the last thing we hear. No killer is named. Cicero fills the silence with a hint: *spero ex hoc ipso non esse obscurum ad quem suspicio malefici pertineat* ('I hope that from this very fact it is not unclear to whom the suspicion of the crime points'). "Not unclear" is a modest way of saying "obvious", and it invites the jury to supply the name for themselves. He then dares them: if the facts do not prove it, *hunc adfinem culpae iudicatote* ('judge this man to be connected with the guilt'), and "this man" is his own client. To stake him on the story sounds like complete confidence.
 
 Section 19 makes the suspicion solid. The first to carry the news is *Mallius Glaucia quidam* ('a certain Mallius Glaucia'), whom Cicero at once lowers with a string of labels, *homo tenuis, libertinus, cliens et familiaris istius Titi Rosci* ('a man of no account, a freedman, a client and close associate of that Titus Roscius'). The last words tie him to the man Cicero suspects. And where does he go? *domum non fili sed Titi Capitonis inimici* ('to the house not of the son but of Titus Capito, the enemy'). The antithesis asks why a messenger should run to an enemy before the family, unless the news was good news for the enemy. Next comes time and distance. Though the killing was after the first hour of the night, Glaucia reached Ameria at first light: *decem horis nocturnis sex et quinquaginta milia passuum cisiis pervolavit* ('in ten hours of the night he flew fifty-six miles in light carriages'). The figures can be checked, and *pervolavit*, a verb of flying, suggests a journey that was ready in advance. Last, Cicero gives the man an ugly aim: not only to be first with the news but to show Capito *cruorem inimici quam recentissimum telumque paulo ante e corpore extractum* ('his enemy's blood as fresh as possible and the weapon drawn from the body a little before'). Such things could be carried only by someone who had been at the killing or close to those who were, and Cicero leaves the jury to see it.
 
@@ -124,7 +124,8 @@ A: **(a) Three marks** (any three points):
 
 **(d) Five marks.** Our translation: 'Therefore, if you are planning anything friendly towards the Romans, you will not act unwisely if you hide it from me; but when you are preparing war, you will be cheating yourself if you do not make me the leader in it.' **5/5**. 'If you plan' for 'if you are planning' is right: English uses the present where Latin has a future.
 - Major: *amice* taken as 'about friends'; 'if you hide me' for *si me celaris* (*me* is the person from whom it is hidden); *non* lost before *imprudenter*; 'you did not act' for the future *feceris*; 'you will be frustrated' with *te ipsum* lost; *principem* as 'prince'.
-- Slight: 'not foolishly' for *non imprudenter*; 'chief' or 'first man' for *principem* is correct, not an error.
+- Slight: 'you will be mistaken' for *te ipsum frustraberis*; 'if you think of anything friendly' for *cogitabis* ('plan').
+- Not an error: 'wisely' or 'not foolishly' for *non imprudenter*; 'chief' or 'first man' for *principem*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *multa de fide sua et odio in Romanos* 'much about his loyalty and his hatred of the Romans': loyalty to the king and hatred of Rome are offered as one thing.
@@ -159,7 +160,7 @@ Erucius, the prosecutor, has mocked Roscius as a man who lived on the land. Cice
 :::try
 Q: [28 marks] (#lat.p.roscius2b) Read the passage of Cicero and answer all the parts.
 
-(a) What does Cicero say would have happened to Erucius if he had been born in those early times? **[3]**
+(a) How would Erucius have seemed if he had been born in the early days of Rome, and why? **[3]**
 
 (b) How did the ancestors treat their own land and other men's, and what was the result? **[3]**
 
@@ -184,7 +185,8 @@ A: **(a) Three marks** (any three points):
 
 **(d) Five marks.** Our translation: 'But, by Hercules, our ancestors judged very differently both about that man and about other such men, and so out of a very small and very poor state they left us the greatest and most flourishing one.' **5/5**.
 - Major: *hercule* lost; *longe aliter* taken as 'for a long time'; *nobis* lost; a present tense for *existimabant*; small and great swapped round, so that the rise of Rome is turned backwards.
-- Slight: 'had judged' for 'judged'; 'thought' for 'judged'.
+- Slight: 'had judged' for *existimabant*; 'weak' for *tenuissima* if the superlative is kept.
+- Not an error: 'thought' for *existimabant*; 'far differently' for *longe aliter*; 'poorest' or 'slightest' for *tenuissima*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *ne tu, Eruci, accusator esses ridiculus* 'you would indeed be a ridiculous accuser, Erucius': an emphatic direct address turns the laugh on the prosecutor.
@@ -247,7 +249,7 @@ A: **(a) Three marks** (any three):
 2. *feminae in furorem turbatae adesse exitium canebant* 'women, thrown into frenzy, chanted that destruction was near': *canebant* is a word for prophecy.
 3. *consonuisse ululatibus theatrum* 'the theatre had echoed with wailing': a string of reported signs, one after another; the sound of *ululatibus* imitates the cry.
 4. *iam Oceanus cruento aspectu* 'now the Ocean looked bloody': the signs spread to nature itself; the tide leaves shapes like bodies.
-5. *ut Britannis ad spem, ita veteranis ad metum trahebantur* 'they were drawn to hope by the Britons and to fear by the veterans': a balanced **antithesis** shows the two sides facing each other.
+5. *ut Britannis ad spem, ita veteranis ad metum trahebantur* 'they (the signs) were drawn to hope by the Britons and to fear by the veterans': a balanced **antithesis** shows the two sides facing each other.
 6. *haud amplius quam ducentos sine iustis armis misit* 'he sent no more than two hundred men, without proper arms': a feeble answer, told flatly.
 7. *neque fossam aut vallum praeduxerunt, neque motis senibus et feminis iuventus sola restitit* 'they dug no ditch or rampart, nor did the young men stand alone with the old and women moved out': the list of omissions is the story of the disaster.
 8. *quasi media pace incauti multitudine barbarorum circumveniuntur* 'as if in the middle of peace, off guard, they are surrounded by a crowd of barbarians': the historic present arrives at the moment of attack; *pace* against *multitudine*.
@@ -296,7 +298,7 @@ A: **(a) Three marks** (any three points):
 
 **(c) Two marks:** an old dead man floating in the river, who asks to be pulled into the boat (**1**); old women weaving, who ask her to lend a hand (**1**).
 
-**(d) Five marks.** Our translation: 'And likewise, as you cross the sluggish stream, a certain old dead man floating on top and raising rotting hands will beg you to draw him into the boat: but do not you be moved by forbidden pity.' **5/5**.
+**(d) Five marks.** Our translation: 'And likewise, as you cross the sluggish stream, a certain old dead man floating on top and raising rotting hands will beg you to draw him into the boat: but you must not be moved by a pity that is forbidden.' **5/5**.
 - Major: *transmeanti* taken with the old man instead of *tibi*; *illicita* lost; 'orders' for *orabit*; a present for the future *orabit*.
 - Slight: 'dirty' for *putres*; *tamen* lost.
 
@@ -369,16 +371,14 @@ A: **Marking.** AO2 10 and AO3 10. An answer that uses only your Group 1 text st
 - Courage fails or is wasted: Boudica's poison (37), Seneca's vain speech (53–56).
 
 **Level 5 (17–20)** weighs the two, perhaps separating the two halves of the set text (the war and the court), and reaches a judgement supported by Latin and English. **Level 3 (9–12)** gives examples of each in turn with little argument.
-:::
 
-:::eg A Level 5 essay on the Tacitus title
-**Question.** "In *Annals* 14, Tacitus shows more courage than cruelty." How far do you agree?
+**A Level 5 essay on this title.** Read it after you have marked your own.
 
 Tacitus gives courage its moments, but cruelty fills the pages. I shall argue that cruelty is the larger thing in quantity and in effect, while courage matters because Tacitus gives it to people who were not supposed to have it.
 
 The British war begins in cruelty, and Roman cruelty. When Prasutagus dies, the king's wife *verberibus adfecta* ('was flogged') and his daughters are raped (31). The veterans at Camulodunum drive people from their homes and call them *captivos, servos* ('captives, slaves', 31). Tacitus does not then make the Britons innocent. After Londinium and Verulamium they hurry to *caedes patibula ignes cruces* ('slaughter, gibbets, fires, crosses', 33), four nouns with no "and" that pile up like bodies, and the dead number about seventy thousand. At the end of the battle the Roman soldier does not even spare women (37). Cruelty runs both ways, and the prose gives neither side a clean hand.
 
-Yet the same book gives courage. Suetonius goes to Londinium *mira constantia* ('with amazing steadiness', 33), and his legion stands *gradu immota* ('not moving from its position', 37). Boudica's speech ends *id mulieri destinatum: viverent viri et servirent* ('this was a woman's resolve: let men live and be slaves', 35), a challenge that shames every man who would submit. The two courages are not equal. The legion's courage wins and is followed by slaughter; Boudica's ends in poison, in a single short sentence, *Boudicca vitam veneno finivit* (37). Courage in this book can be admirable and still useless.
+Yet the same book gives courage. Suetonius goes to Londinium *mira constantia* ('with amazing steadiness', 33), and his legion stands *gradu immota* ('not moving from its position', 37). Boudica's speech ends *id mulieri destinatum: viverent viri et servirent* ('this was a woman's resolve: let men live and be slaves', 35), a challenge that shames every man who would submit. The two courages are not equal. The legion's courage wins and is followed by slaughter; Boudica's ends in poison, in four plain words, *Boudicca vitam veneno finivit* ('Boudica ended her life with poison', 37). Courage in this book can be admirable and still useless.
 
 The court of Nero is where cruelty grows most. In the English parts Burrus dies, perhaps by poison (51), Sulla is killed at dinner and Nero laughs at the grey hair on his head (57). In the Latin, Octavia is bound, her veins are opened, and she is finished off in the steam of a very hot bath; then her head is carried to Poppaea (64). The *atrocior saevitia* ('more dreadful savagery') is Tacitus' own phrase, and he adds that the senate thanked the gods for every such act (64). This is cruelty as a system: a ruler orders, the senate applauds, and the reader is told that it happened as often as Nero wished.
 
@@ -413,9 +413,27 @@ A: **Marking.** AO2 10 and AO3 10. An answer that uses only your Group 1 text st
 
 :::recap Before you press Finish
 - Did you answer **one question from each section**, with the essay on your Section B text?
-- Did you translate every word, including small ones such as *etiam* and *primus*?
+- Did you translate every word, including the small ones?
 - In the 15-mark answer: quote, translate, name, explain, link.
 - In the essay: did you use **both** the Latin and the parts read in English?
 :::
+
+## After you finish
+
+Enter a mark only for the three questions you answered. For the 15-mark answers and the essay, choose the level first, then the mark inside it. Read the description of your level and the one above it, and ask which fits most of your answer. The middle mark of the level is the safe choice; go up or down one only if you can say why.
+
+| Level | 15 marks | Essay, 20 | What it looks like |
+|---|---|---|---|
+| 5 | 13–15 | 17–20 | many precise points, well developed, a line of argument all through |
+| 4 | 10–12 | 13–16 | a range of relevant points, most of them developed and supported |
+| 3 | 7–9 | 9–12 | reasonable points, some development, some evidence |
+| 2 | 4–6 | 5–8 | few points, little development, thin evidence |
+| 1 | 1–3 | 1–4 | very few points, hardly any evidence |
+
+Do not count points: five that are quoted, translated and explained are worth more than twelve that are only named. In the essay, half the marks are for what you know of the text and its background, and half for the argument.
+
+As a rough guide, compare your total with OCR's June 2026 grade boundaries for Paper 3: **A\*** 65, **A** 51, **B** 44, **C** 37, **D** 30, **E** 24. Boundaries change every year, and this is not OCR's paper.
+
+Then decide what to revise. A lost translation mark means going back to the Latin of the text with its Words list. A 15-mark answer below Level 4 points to [The 15-mark question](#lat.l.commentary), and an essay below Level 4 to [The 20-mark essay](#lat.l.essay). When you have time, do the question on the other passage of a text you know: the scheme is here for it too.
 
 Next: [Mock Paper 4](#lat.x.mock4)

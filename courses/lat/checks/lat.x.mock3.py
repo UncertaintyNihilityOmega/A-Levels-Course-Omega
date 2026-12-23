@@ -37,7 +37,10 @@ for n, t in enumerate(tries[5:], 6):
         assert s in t, (n, s)
 eq('essay AO', 10 + 10, 20)
 eq('AO2 over the paper', (27 - 15) + (28 - 15) + 10, 35); eq('AO3 over the paper', 15 + 15 + 10, 40)
-eq('model answers', [len(re.findall(r'^:::eg A Level 5 answer', md, re.M)), len(re.findall(r'^:::eg A Level 5 essay', md, re.M))], [1, 1])
+# the model answers stand inside the mark schemes (A:), so the page hides them until Finish
+eq('model answers', [sum('**A Level 5 answer to part (e).**' in t.split('\nA: ', 1)[1] for t in tries), sum('**A Level 5 essay on this title.**' in t.split('\nA: ', 1)[1] for t in tries)], [1, 1]); assert ':::eg' not in md
+boundary = {'mock3': '**A\\*** 65, **A** 51, **B** 44, **C** 37, **D** 30, **E** 24', 'mock4': '**A\\*** 61, **A** 50, **B** 43, **C** 37, **D** 31, **E** 24'}
+assert boundary[Path(__file__).stem[-5:]] in md
 eq('time plan', 40 + 45 + 35, 120); has(md, '40 minutes on Section A, 45 on Section B and 35 on the essay')
 eq('marks of model 1(e)', int(re.search(r'Level 5, (\d+)/15', md).group(1)), 14)
 eq('marks of model essay', int(re.search(r'Level 5, (\d+)/20', md).group(1)), 18)

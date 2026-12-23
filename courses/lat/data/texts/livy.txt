@@ -210,6 +210,11 @@
 7.10.14	dictator coronam auream addidit donum mirisque pro contione eam pugnam laudibus tulit.
 7.24.4	iamque omissa cunctando victoria erat, cum consul vulnere alligato revectus ad prima signa ‘quid stas, miles?’ inquit; ‘non cum Latino Sabinoque hoste res est, quem victum armis socium ex hoste facias;
 7.24.6	nolite expectare, dum stantes vos fugiant; inferenda sunt signa et vadendam in hostem.’
+7.26.1	ubi cum in stationibus quieti tempus tererent, Gallus processit magnitudine atque armis insignis; quatiensque scutum hasta cum silentium fecisset, provocat per interpretem unum ex Romanis, qui secum ferro decernat.
+7.26.2	Marcus erat Valerius tribunus militum adulescens, qui haud indigniorem eo decore se quam Titum Manlium ratus, prius sciscitatus consulis voluntatem, in medium armatus processit.
+7.26.3	minus insigne certamen humanum numine interposito deorum factum; namque conserenti iam manum Romano corvus repente in galea consedit in hostem versus.
+7.26.4	quod primo ut augurium caelo missum laetus accepit tribunus, precatus deinde: si divus, si diva esset, qui sibi praepetem misisset, volens propitius adesset.
+7.26.5	dictu mirabile tenuit non solum ales captam semel sedem, sed quotienscumque certamen initum est, levans se alis os oculosque hostis rostro et unguibus adpetit, donec territum prodigii talis visu oculisque simul ac mente turbatum Valerius obtruncat; corvus ex conspectu elatus orientem petit.
 7.33.11	vix haec dicta dederat, cum equites consulis iussu discurrunt in cornua legionibusque in mediam aciem aperiunt viam. primus omnium consul invadit hostem et, cum quo forte contulit gradum, obtruncat.
 7.35.2	quo ubi, sicut edictum erat, taciti convenerunt: ‘hoc silentium, milites,’ inquit ‘omisso militari adsensu in me audiendo servandum est. ubi sententiam meam vobis peregero, tum quibus eadem placebunt in dextram partem taciti transibitis; quae pars maior erit, eo stabitur consilio.
 8.3.6	eo anno Alexandrum, Epiri regem, in Italiam classem appulisse constat; quod bellum, si prima satis prospera fuissent, haud dubie ad Romanos pervenisset. eadem aetas rerum magni Alexandri est,

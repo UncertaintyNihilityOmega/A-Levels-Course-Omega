@@ -142,7 +142,7 @@ Revise [Participles](#lat.g.participles), [Infinitives and the indirect statemen
 
 ## Set 2: twelve sentences
 
-Each sentence has two things to notice. Translate it, then name both. They were made up for practice, so the Latin is not in any Roman text.
+Each sentence has two things to notice. Translate it (1 mark), then name both (1 mark). They were made up for practice, so the Latin is not in any Roman text.
 
 **Words.** *hortus* garden · *adsum* I am at hand · *reducendum curo* I have (something) led back · *pugno* I fight · *proficiscor* I set out · *persuadeo* I persuade · *tempestas* storm · *domi* at home
 
@@ -154,7 +154,7 @@ Q: [2 marks] 2. *dux militibus imperavit ut castra moverent.*
 A: 'The general ordered the soldiers to move camp.' *imperare* with the dative, and an indirect command (*ut* + subjunctive). [Indirect commands](#lat.g.commands). **2**
 
 Q: [2 marks] 3. *senex dixit se filium numquam visurum esse.*
-A: 'The old man said that he would never see his son.' Indirect statement (accusative and infinitive) with the reflexive *se*, and a future infinitive. [Infinitives](#lat.g.infinitives). **2**
+A: 'The old man said that he would never see his son.' Indirect statement (accusative and infinitive) with the reflexive *se*, and a future infinitive. The grammar also allows 'that his son would never see him', because *se* and *filium* are both accusative: in a real passage the story decides, and here either is right. [Infinitives](#lat.g.infinitives). **2**
 
 Q: [2 marks] 4. *tanta erat tempestas ut nautae portum relinquere non possent.*
 A: 'The storm was so great that the sailors could not leave the harbour.' A result clause (*tanta … ut*) and a prolative infinitive with *possum*. [Purpose and result](#lat.g.purpose). **2**
@@ -188,32 +188,32 @@ A: 'If only my brother had not set out for the war!' A wish that cannot now come
 
 Allow 45 minutes for each. Read the English first, find the verbs, then the links ([How to attack an unseen](#lat.s.method)). The marking is in fives, as on [Paper 1](#lat.x.paper1).
 
-### The Gauls and the old senators (30 marks)
+### The tribune and the raven (30 marks)
 
-In 390 BC the Gauls defeated a Roman army and marched into Rome. Many Romans had taken refuge on the Capitol or fled from the city. The old senators, too old to fight, dressed in their robes of office and sat waiting in the entrance halls of their houses.
+In 349 BC a Roman army faced the Gauls in the south of Latium. Both sides stayed in their camps. Years earlier Titus Manlius had killed a huge Gaul in single combat ([the story is in the Livy chapter](#lat.s.unseenprose)). Now another Gaul challenges the Romans, and a young officer answers him. In the sentence left out before section 5, the Roman welcomes a sign from heaven and prays to whichever god or goddess has sent it.
 
-You may have met the last part of this story in [Relative clauses and long sentences](#lat.g.relatives). If so, cover your memory of it and work from the Latin.
+> **Livy 7.26.1–5 (shortened)**\
+> <sup>1</sup> ubi cum in stationibus quieti tempus tererent, Gallus processit magnitudine atque armis insignis; <sup>2</sup> quatiensque scutum hasta cum silentium fecisset, provocat per interpretem unum ex Romanis, qui secum ferro decernat. <sup>3</sup> Marcus erat Valerius tribunus militum adulescens, qui haud indigniorem eo decore se quam Titum Manlium ratus, prius sciscitatus consulis voluntatem, in medium armatus processit. <sup>4</sup> minus insigne certamen humanum numine interposito deorum factum; namque conserenti iam manum Romano corvus repente in galea consedit in hostem versus. … <sup>5</sup> dictu mirabile tenuit non solum ales captam semel sedem, sed quotienscumque certamen initum est, levans se alis os oculosque hostis rostro et unguibus adpetit, <sup>6</sup> donec territum prodigii talis visu oculisque simul ac mente turbatum Valerius obtruncat; corvus ex conspectu elatus orientem petit.
 
-> **Livy 5.41.7–9**\
-> <sup>1</sup> ubi eos plebis aedificiis obseratis, patentibus atriis principum maior prope cunctatio tenebat aperta quam clausa invadendi; <sup>2</sup> adeo haud secus quam venerabundi intuebantur in aedium vestibulis sedentes viros <sup>3</sup> praeter ornatum habitumque humano augustiorem maiestate etiam, quam vultus gravitasque oris prae se ferebat, simillimos dis. <sup>4</sup> ad eos velut ad simulacra versi cum starent, <sup>5</sup> Marcus Papirius, unus ex iis, dicitur Gallo barbam suam, ut tum omnibus promissa erat, permulcenti scipione eburneo in caput incusso iram movisse <sup>6</sup> atque ab eo initium caedis ortum, ceteros in sedibus suis trucidatos;
+**Words.** Section 1: *statiō, statiōnis* (f) a guard post · *terō, terere* (of time) I pass · *īnsignis* remarkable. Section 2: *quatiō* I shake, strike · *interpres, interpretis* (m) an interpreter · *dēcernō* I fight it out. Section 3: *decus, decoris* (n) honour · *scīscitor, scīscitātus sum* I ask. Section 4: *nūmen, nūminis* (n) divine power · *interpōnō, interpositus* I put between · *manum cōnserō* I join battle · *corvus* a raven · *galea* a helmet. Section 5: *āles, ālitis* (m or f) a bird · *āla* a wing · *quotiēnscumque* whenever · *rōstrum* a beak · *unguis* a claw · *adpetō* I attack. Section 6: *prōdigium* a sign from the gods · *obtruncō* I cut down · *oriēns, orientis* (m) the east.
 
-**Words.** Section 1: *obserō* I bolt · *pateō* I stand open · *ātrium* the entrance hall of a house · *cunctātiō* hesitation. Section 2: *haud secus quam* 'just as if' · *venerābundus* full of reverence · *vestibulum* the porch. Section 3: *praeter* besides · *ornātus* dress · *habitus* bearing · *augustus* majestic · *prae sē ferre* to show. Section 4: *simulācrum* a statue. Section 5: *permulceō* I stroke · *scīpiō, scīpiōnis* (m) a staff · *eburneus* of ivory · *incutiō, incussus* I strike (on) · *prōmittō* (here) I let grow long. Section 6: *orior, ortus* I begin · *trucīdō* I butcher.
-
-:::try The Gauls and the old senators
+:::try The tribune and the raven
 Q: [30 marks] Translate sections 1 to 6.
 A: Our translation, in six sections of 5.
 
-**Section 1.** 'There, since the houses of the common people were bolted and the halls of the leading men stood open, they hesitated almost more to attack the open houses than the shut ones.' *plebis aedificiis obseratis* and *patentibus atriis principum* are ablative absolutes. *invadendi* is the gerund after *cunctatio*, and *aperta … clausa* are neuter plurals. Major: losing *prope* 'almost'; the Gauls bolting the houses. **5**
+**Section 1.** 'There, when they were passing the time quietly at their posts, a Gaul came forward, remarkable for his size and his armour;' *quieti* is an adjective, 'quiet', where English has an adverb. *magnitudine* and *armis* are ablatives with *insignis*. 'Weapons' for *armis* is also right. Slight: 'famous' for *insignis*. Major: *quieti* taken with *tempus*; *magnitudine* as 'with a crowd'. **5**
 
-**Section 2.** 'Indeed, just as if they were full of reverence, they gazed at the men sitting in the porches of their houses,' *intuebantur* is deponent. *sedentes* agrees with *viros*. Major: 'they were worshipping' as a fact; losing *haud*. **5**
+**Section 2.** 'and when he had made silence by beating his shield with his spear, he challenged, through an interpreter, one of the Romans to fight it out with him with the sword.' *provocat* is a historic present, so 'challenges' is right too. *qui … decernat* is a relative clause of purpose, 'someone to fight'. Slight: 'weapon' or 'iron' for *ferro*. Major: 'who was fighting with him'; losing *per interpretem*; *hasta* as the thing beaten. **5**
 
-**Section 3.** 'men who, apart from a dress and bearing more majestic than a human being's, were very like gods also in the grandeur that their faces and the seriousness of their expressions showed.' *simillimos dis* agrees with *viros*; *humano augustiorem* is a comparative with the ablative. Major: the faces as 'mouths'; giving *simillimos* to the Gauls. **5**
+**Section 3.** 'There was a young military tribune, Marcus Valerius, who thought himself no less worthy of that honour than Titus Manlius. Having first asked what the consul wished, he came forward, armed, into the middle.' *ratus* and *sciscitatus* are deponent participles with an active meaning. *eo decore* is ablative with *indigniorem*, 'unworthy of'. Slight: 'the consul's permission' for *voluntatem*. Major: 'more unworthy', with *haud* lost; 'having been asked by the consul'; losing *prius* 'first'. **5**
 
-**Section 4.** 'When they stood turned towards them, as if towards statues,' *versi* agrees with the Gauls. Major: 'turned into statues'; losing *velut* 'as if'. **5**
+**Section 4.** 'The human contest was made less remarkable when the power of the gods came between; for as the Roman was just joining battle, a raven suddenly settled on his helmet, facing the enemy.' *numine interposito* is an ablative absolute. *conserenti … Romano* is dative, literally 'for the Roman, as he was joining'. Slight: 'sat' for *consedit*. Major: *minus* lost; the raven on the Gaul's helmet; losing *repente* 'suddenly'. **5**
 
-**Section 5.** 'Marcus Papirius, one of the old men, is said to have angered a Gaul who was stroking his beard (which was worn long at that time, as everyone wore it) by striking him on the head with his ivory staff,' *dicitur … movisse* is the personal passive with an infinitive. *Gallo … permulcenti* is dative. Major: Papirius stroking his own beard; the Gaul striking. **5**
+**Section 5.** 'Wonderful to tell, the bird not only kept the perch it had once taken but, whenever the fight was begun, raised itself on its wings and attacked the enemy's face and eyes with its beak and claws,' *dictu* is a supine, 'to tell'. *os* is 'face' here, from *ōs, ōris*. 'Seat' or 'place' for *sedem* is also right. Slight: 'mouth' for *os*. Major: *non solum … sed* lost; *hostis* as the subject; *captam semel* left out. **5**
 
-**Section 6.** 'and the slaughter is said to have begun with him, while the others were butchered on their seats.' *ortum* and *trucidatos* are short for *ortum esse* and *trucidatos esse*. Major: 'he began the slaughter'; 'the others fled'. **5**
+**Section 6.** 'until Valerius cut him down, terrified by the sight of such a sign and confused in his eyes and his mind alike. The raven was carried up out of sight and made for the east.' *territum* and *turbatum* describe the Gaul, the object of *obtruncat*. *donec* 'until' has the indicative, because the thing happened. Slight: 'killed' for *obtruncat*. Major: Valerius terrified; *simul* lost; *petit* as 'asked'. **5**
+
+This Valerius was called Corvus, 'the Raven', from that day. Revise [Relative clauses](#lat.g.relatives) for section 2, [Deponent verbs](#lat.g.deponents) for section 3, [Participles](#lat.g.participles) for sections 4 and 6 and [the supine](#lat.g.gerund) for section 5.
 :::
 
 ### Pyramus and Thisbe (35 marks)
@@ -252,7 +252,7 @@ A: Our translation, in seven sections of 5.
 
 **Lines 83–86** (*ad solitum … relinquant*). 'They met at their usual place. Then, after first complaining of many things in a low whisper, they decide that in the silent night they will try to slip past their guards and go out of the doors, and, once they have left the house, to leave the buildings of the city too,' *coiere* is *coierunt*. *statuunt* is a historic present, so 'decided' is also right. *ut … temptent* is an indirect command or plan. Major: *questi* as 'having asked' (that is from *quaero*); losing *quoque*. **5**
 
-**Lines 87–90** (*neve sit … fonti*). 'and, so that they should not have to wander about in the open fields, to meet at the tomb of Ninus and hide under the shade of a tree. There was a tree there, a tall mulberry, heavy with snow-white fruit, close beside a cool spring.' *neve sit errandum* is a gerundive: 'and so that there should be no wandering'. Major: *niveis pomis* taken as 'snow'; leaving out *morus* 'mulberry'. **5**
+**Lines 87–90** (*neve sit … fonti*). 'and, so that they should not lose their way as they walked about in the open country, to meet at the tomb of Ninus and hide under the shade of a tree. There was a tree there, a tall mulberry, heavy with snow-white fruit, close beside a cool spring.' *neve sit errandum* is an impersonal gerundive, literally 'and that there should be no going astray', and *spatiantibus* is the dative of the people who would have to do it: 'by them as they walked'. Major: *niveis pomis* taken as 'snow'; leaving out *morus* 'mulberry'. **5**
 
 **Lines 91–92** (*pacta … isdem*). 'The plan pleases them. The daylight, which seemed to leave slowly, plunges into the waters, and from the same waters night comes out.' Major: *visa* as 'having seen'; losing *isdem* 'the same'. **5**
 
@@ -316,13 +316,13 @@ Put this into Latin prose. It is our own telling, with four sentences.
 Q: [23 marks] Translate the four sentences into Latin, 5 marks each, with up to 3 marks for style.
 A: A model, one section at a time.
 
-**Sentence 1.** *Graeci decem annos ad Troiam pugnaverant.* 'For ten years' is the accusative of duration, and 'had been fighting' is the pluperfect. **5**
+**Sentence 1.** *Graeci iam decem annos ad Troiam pugnabant.* 'For ten years' is the accusative of duration. The war is still going on when the story starts, so Latin uses *iam* with the imperfect where English says 'had been fighting'. *pugnaverant*, the pluperfect, is a slight error at most: one past tense for another. **5**
 
 **Sentence 2.** *tandem Ulixes, vir summae calliditatis, consilium cepit.* *summae calliditatis* is a genitive of quality; *consilium capere* is 'to form a plan'. **5**
 
-**Sentence 3.** *suos equum ingentem ligneum aedificare iussit, in quo fortissimi viri se celaverunt.* *iubeo* takes the accusative and infinitive. *se celaverunt* needs the reflexive: 'hid themselves'. **5**
+**Sentence 3.** *suos equum ingentem ligneum aedificare iussit, in quo fortissimi milites se celaverunt.* *iubeo* takes the accusative and infinitive, and *suos* alone means 'his men'. *se celaverunt* needs the reflexive: 'hid themselves'. Also right: *suis imperavit ut … aedificarent*, with a dative and *ut*. **5**
 
-**Sentence 4.** *cum Troiani equum in urbem traxissent, Graeci nocte egressi domos incenderunt.* A *cum* clause with the pluperfect subjunctive and a deponent participle *egressi*, 'having come out'. **5**
+**Sentence 4.** *cum Troiani equum in urbem traxissent, Graeci nocte egressi domos incenderunt.* A *cum* clause with the pluperfect subjunctive and a deponent participle *egressi*, 'having come out'. Also right: *equo in urbem tracto*, 'the horse having been dragged into the city'; *postquam … traxerunt*, with the perfect indicative. Major: *in urbe*, since 'into' needs the accusative. **5**
 
 **Style.** A genitive of quality (*summae calliditatis*), a relative clause (*in quo*), and *cum* or the participle *egressi* each count once. **3**
 :::

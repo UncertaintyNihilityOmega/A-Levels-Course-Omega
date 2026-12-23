@@ -27,8 +27,8 @@ for i, l in enumerate(t.splitlines()): eq(f'line {i+3}', norm(body(l)), norm(tr[
 answers = re.findall(r'\nA: (.*?)\n:::', md, flags=re.S); eq('answers', len(answers), 2)
 eq('Section A marks', sum(int(x) for x in re.findall(r'\*\*(\d+)\*\*', answers[0])), 50)
 eq('Section B marks', sum(int(x) for x in re.findall(r'\*\*(\d+)\*\*', answers[1])), 9 * 5 + 5)
-eq('A section heads', re.findall(r'\*\*Section (\d+)\.\*\*', answers[0]), [str(i) for i in range(1, 11)])
-eq('B pairs', re.findall(r'\*\*Lines (\d+)–(\d+)\.\*\*', answers[1]), [(str(i), str(i + 1)) for i in range(3, 20, 2)])
+eq('A section heads', re.findall(r'\*\*Section (\d+)\*\* \(', answers[0]), [str(i) for i in range(1, 11)])
+eq('B pairs', re.findall(r'\*\*Lines (\d+)–(\d+)\*\* \(', answers[1]), [(str(i), str(i + 1)) for i in range(3, 20, 2)])
 eq('total', 50 + 50, 100); assert '100 marks' in md and '@time 1 h 45 min' in md
 eq('minutes in the plan', 50 + 50 + 5, 105)
 

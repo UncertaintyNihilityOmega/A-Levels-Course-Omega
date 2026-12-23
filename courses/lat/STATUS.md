@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · REVIEW P24/P26/P27/P28: long vowels in tristis and ardor in the Words lists (l.style, tibullus1, tibullus2, aeneid1b, tacitus1); essay time 35 minutes and the 40/45/35 advice in p.study and v.study
+Last: 2026-12-23 · REVIEW P29, P30 · 1 open item (Tibullus 2.4.49 bene); fixed: model answers visible before Finish in mocks 3 and 4, full mark schemes for mocks 1 and 2, Livy 7.26 for 5.41 in mixed practice, slight/major lists, a wrong reading of Aeneid 4.387; COURSE rule 17
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -33,7 +33,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P26: reviewed 2026-12-23
 - P27: reviewed 2026-12-23
 - P28: reviewed 2026-12-23
-- P29: written 2026-12-23
-- P30: written 2026-12-23
+- P29: reviewed 2026-12-23
+- P30: reviewed 2026-12-23
 - READER: open
 - FINAL: open

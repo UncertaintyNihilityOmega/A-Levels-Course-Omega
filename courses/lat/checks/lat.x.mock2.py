@@ -18,7 +18,7 @@ answers = re.findall(r'\nA: (.*?)\n:::', md, flags=re.S); eq('answers', len(answ
 a = [int(x) for x in re.findall(r'\*\*(\d+)\*\*', answers[0])]
 eq('Section A marks in order', a, [5, 2, 6, 5, 6, 1, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1])
 eq('comprehension', sum(a[:6]), 25); eq('translation', sum(a[6:8]), 10); eq('grammar', sum(a[8:]), 4 * 2 + 3 + 2 + 2); eq('A total', sum(a), 50)
-q = md[md.index('(a) Section 1:'):md.index('\nA: **(a)**')]
+q = md[md.index('(a) Section 1:'):md.index('\nA: **Comprehension')]
 eq('question marks', [int(x) for x in re.findall(r'\((\d+) marks?\)', q)], [5, 2, 6, 5, 6, 1, 10, 8, 3, 2, 2])
 s = [int(x) for x in re.findall(r'\*\*(\d+)\*\*', answers[1])]; eq('Section B marks', s, [5] * 10); eq('B total', sum(s), 9 * 5 + 5)
 assert '@total 50' in md and '@answer 1' in md and '@time 1 h 15 min' in md
@@ -58,6 +58,12 @@ add('in', 'ad', 'ā', 'ab', 'et', 'ut', 'dum', 'quamquam', 'cum', 'tamen', 'tand
 add('pedemque', 'leonemque', 'manusque')                                                      # word + -que
 assert strip('pedem') in F and strip('leonem') in F and strip('manus') in F
 add('Caesar', 'Caesaris')
+# alternatives accepted in the mark scheme (principal parts and cases as in the dictionary)
+add('ille', 'obtinebat', 'crūdēliter', 'dēserta', 'lateret', 'etsī', 'timēret', 'sine', 'per', 'postquam', 'ē', 'ēgressus', 'dēnique', 'autem', 'immissus', 'venit', 'vēnit', 'tulit', 'attulit', 'afferebat',
+    'manūmīsit', 'dōnāvit', 'rem', 'perterritus', 'sibi', 'sē', 'eam', 'praeerat', 'māgnus', 'tribus', 'annīs')
+# wrong forms, printed only as errors in the lists
+WRONG = {'romano', 'quem', 'solitudine', 'idem', 'eo', 'suas', 'cognitus', 'circum', 'maximum', 'extractus', 'dolorem', 'specum', 'obiciebatur', 'mittebatur', 'specus', 'relictus'}
+add(*WRONG)
 ans = answers[1]; lat = re.findall(r'(?<![*\w])\*(?!\*)([^*\n]+?)\*(?!\*)', ans); assert len(lat) >= 14, len(lat)
 bad = sorted({x for piece in lat for x in norm(piece).split() if x not in {norm(y) for y in F}})
 assert not bad, f'words of our Latin not produced by a rule: {bad}'

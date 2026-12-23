@@ -137,7 +137,8 @@ A: **(a) Three marks:** wind and fire should snatch it away (**1**); young men s
 
 **(d) Five marks.** Our translation: 'But she who was good and not greedy, although she may have lived a hundred years, will be wept for before the burning pyre; and some older man, honouring old loves, will give yearly garlands to the heaped-up tomb.' **5/5**.
 - Major: *nec* lost; *licet* missed (it means 'although' here); 'she will weep' for *flebitur*; 'for a year' for *annua*; *ardentem* lost.
-- Slight: 'old man' for *senior*; 'mound' for *tumulo*.
+- Slight: 'flowers' for *serta* ('garlands'); 'will bring' for *dabit*.
+- Not an error: 'even if she has lived' for *licet … vixerit*; 'an old man' for *aliquis senior*; 'mound' for *tumulo*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *at tibi* 'but for you': a sudden turn to the woman, spoken to her face (**apostrophe**).
@@ -148,7 +149,7 @@ A: **(a) Three marks:** wind and fire should snatch it away (**1**); young men s
 6. *nec erit qui lugeat ullus nec qui det maestas munus in exsequias* 'there will be no one to mourn and no one to give a gift at the funeral': to a Roman an unmourned death was a great misfortune; *nec … nec*.
 7. *at bona quae nec avara fuit* 'but she who was good and not greedy': the second *at* turns to the opposite woman.
 8. *aliquis senior veteres veneratus amores* 'some older man, having honoured old loves': faithfulness in old age set against the greedy girl's young men.
-9. *‘bene’ discedens dicet ‘placideque quiescas …’* '"farewell," he will say as he goes, "and may you rest peacefully"': gentle words of the grave, after harsh curses.
+9. *‘bene’ discedens dicet ‘placideque quiescas …’* '"may you rest well," he will say as he goes, "and peacefully"' (*bene* and *placide* both go with *quiescas*): gentle words of the grave, after harsh curses.
 10. *vera quidem moneo, sed prosunt quid mihi vera?* 'what I warn is true, but what use is truth to me?': *vera … vera* frames a confession of defeat.
 11. *illius est nobis lege colendus amor* 'love of her must be served by me, by her law': a **gerundive** and the word *lege*: love is a duty and a cult.
 12. *ite sub imperium sub titulumque, Lares* 'go under her command, under the notice of sale, household gods': the last and greatest surrender; *sub … sub* repeated.
@@ -214,7 +215,8 @@ A: **(a) Three marks** (any three points):
 
 **(d) Five marks.** Our translation: 'Go, follow Italy on the winds, seek your kingdom over the waves. I hope indeed, if the righteous powers can do anything, that you will drink your punishment among the rocks in mid-sea, and often call on Dido by name.' **5/5**.
 - Major: *hausurum* or *vocaturum* taken as past or present; *saepe* or *equidem* lost; *mediis* lost; 'follow to Italy' with *pete* taken as 'attack'.
-- Slight: 'suffer' for *supplicia hausurum*; 'kingdoms' or 'kingdom' for *regna*.
+- Slight: 'suffer' for *hausurum* ('drink'); 'cliffs' for *scopulis* ('rocks').
+- Not an error: 'a kingdom', 'your kingdom' or 'kingdoms' for *regna*; 'call Dido by name' for *nomine Dido vocaturum*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *nec tibi diva parens, generis nec Dardanus auctor, perfide* 'no goddess was your mother, nor Dardanus the founder of your line, traitor': she strips him of his claim to divine descent; *perfide* is a slap.
@@ -234,16 +236,16 @@ A: **(a) Three marks** (any three points):
 - **Level 3 (7–9):** says Dido is angry and lists what she says, with some Latin translated.
 - **Level 4 (10–12):** shows insult, self-pity, sarcasm and threat, with effects explained.
 - **Level 5 (13–15):** traces the movement of the speech, analyses sound, repetition and word order closely, and judges the fury against her grief.
-:::
 
-:::eg A Level 5 answer to Question 3(e)
+**A Level 5 answer to part (e).** Read it after you have marked your own.
+
 Dido's fury moves in stages, and Virgil lets us hear each one. It begins with insult. *nec tibi diva parens, generis nec Dardanus auctor, perfide* ('no goddess was your mother, nor was Dardanus the founder of your line, traitor') takes from Aeneas the two things that make him special, and *perfide*, placed after the pair, lands like a blow. Then she gives him new parents, *duris genuit te cautibus horrens Caucasus* ('the bristling Caucasus bore you from its hard rocks'), and the harsh *c* and *r* sounds make the rocks audible. A man who does not weep must be born of stone.
 
 Next she stops speaking to him. *num fletu ingemuit nostro? num lumina flexit?* ('did he groan at my weeping? did he turn his eyes?') asks three questions that all expect "no", and the change from "you" to "he" shows that she can no longer bear to address him. Her anger has no clear order at this point: *quae quibus anteferam?* ('what shall I put first, and before what?') is a confession that the wrongs crowd each other. She falls into a short, general cry, *nusquam tuta fides* ('nowhere is faith safe'), and then lists what she gave: *eiectum litore, egentem excepi* ('cast ashore, in need, I took him in'). The two participles make him a beggar before the verb that shows her kindness, and the sharpest fury comes from the sense of wasted kindness. The words *heu furiis incensa feror* ('alas, on fire with furies I am swept away') admit that she is not in control.
 
 Then anger turns to sarcasm. *nunc augur Apollo, nunc Lyciae sortes, nunc et Iove missus ab ipso interpres divum* ('now the prophet Apollo, now the Lycian oracles, now even the messenger of the gods sent by Jupiter') repeats his own excuses with a mocking *nunc*, and *scilicet is superis labor est* ('of course, that is the work of the gods above') sneers at the idea that heaven is busy with him.
 
-Last, fury becomes a curse. *i, sequere Italiam ventis, pete regna per undas* ('go, follow Italy on the winds, seek your kingdom over the waves') is three commands of contempt. She hopes he will drink his punishment among the rocks and *saepe vocaturum* ('often call') her name. Even death will not stop her: *omnibus umbra locis adero. dabis, improbe, poenas* ('I shall be there as a ghost in every place. You will pay, wicked man'). The statements grow shorter and more certain, ending in the future tense, as if the punishment were already fixed. The fury is not only noise. It is the grief of a woman who has lost everything, turned outward, and the last line, *audiam* ('I shall hear'), shows that she wants to live on only to know that he has suffered.
+Last, fury becomes a curse. *i, sequere Italiam ventis, pete regna per undas* ('go, follow Italy on the winds, seek your kingdom over the waves') is three commands of contempt. She hopes he will drink his punishment among the rocks and *saepe vocaturum* ('often call') her name. Even death will not stop her: *omnibus umbra locis adero. dabis, improbe, poenas* ('I shall be there as a ghost in every place. You will pay, wicked man'). The statements grow shorter and more certain, ending in the future tense, as if the punishment were already fixed. The fury is not only noise. It is the grief of a woman who has lost everything, turned outward, and the last line, *audiam* ('I shall hear'), shows that even among the dead she will be waiting for the news that he has suffered.
 
 **Marking (an estimate with OCR's grid):** Level 5, 14/15: the whole speech is covered, the quotations are translated and analysed for sound, word order and grammar, and a judgement is reached. It loses a mark for saying little about the quiet bitterness of *neque te teneo*.
 :::
@@ -294,7 +296,8 @@ A: **(a) Three marks** (any three): the winds flee · the clouds flee · the ear
 
 **(d) Five marks.** Our translation: 'Finally, through seas and mountains and rushing rivers, and the leafy homes of birds and the green plains, striking sweet love into the hearts of all, you bring it about that they eagerly breed their generations, kind by kind.' **5/5**.
 - Major: *generatim* or *cupide* lost; *incutiens* taken with *amorem* as the subject; 'they bring it about' for *efficis*; *denique* lost.
-- Slight: 'races' for *saecla*.
+- Slight: 'greedily' for *cupide* ('eagerly'); 'leafy trees' for *frondiferas domos* if the birds are kept.
+- Not an error: 'races' or 'kinds' for *saecla*; 'throughout' for *per*; 'greedy' or 'tearing' for *rapaces*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *Aeneadum genetrix* 'mother of the descendants of Aeneas': the first words make her mother of the Romans.
@@ -355,7 +358,8 @@ A: **(a) Three marks:** three nights (**1**), for the moon's horns to meet (**1*
 
 **(d) Five marks.** Our translation: 'Only the stars twinkle. Stretching out her arms to them, she turned round three times, three times sprinkled her hair with water taken from a stream, and opened her mouth in three howls.' **5/5**.
 - Major: one of the threes lost; 'she turned her arms' for *se convertit*; *sumptis* taken with *crinem*; *ora solvit* taken as 'closed her mouth'.
-- Slight: 'river' for *flumine*; 'sprinkles' for *inroravit*.
+- Slight: 'shouts' for *ululatibus* ('howls'); 'hands' for *bracchia* ('arms').
+- Not an error: 'river' for *flumine*; 'shine' for *micant*; 'let out three howls' for the last phrase.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *tres aberant noctes* 'three nights were lacking': the wait creates suspense, and three is the number of the ritual.
@@ -401,10 +405,8 @@ A: **Marking.** AO2 10 and AO3 10. An answer that uses only the lines set for Gr
 - She rejects the idea that the gods care (379–380).
 
 **Level 5 (17–20)** separates the two people and different moments (love, departure, death), judges "no real choice", and uses the Latin and the English together. **Level 3 (9–12)** describes gods and choices in turn with little argument. A strong judgement: "the gods set the frame; the people choose inside it."
-:::
 
-:::eg A Level 5 essay on the Virgil title
-**Question.** "In Book 4 the gods leave Dido and Aeneas no real choice." How far do you agree?
+**A Level 5 essay on this title.** Read it after you have marked your own.
 
 The gods are everywhere in this book, but I shall argue that they narrow the choices of Dido and Aeneas rather than remove them. The difference matters, because the poem asks us to feel for people who act, not puppets.
 
@@ -412,9 +414,9 @@ The case for the claim is strong at the start. Venus, fearing the Carthaginians 
 
 Yet the gods do not make anyone act in the way a machine does. Dido knows her oath, and swears that she would rather the earth swallowed her: *ante, Pudor, quam te violo* ('before I violate you, Shame', 27). She breaks it with her eyes open, after Anna's persuasion, and at the end she accuses herself, *non servata fides cineri promissa Sychaeo* ('the faith promised to the ashes of Sychaeus was not kept', 552). A person with no choice could not be guilty, and Dido judges herself guilty. Aeneas too chooses. The poet says that he longs to comfort her and is shaken by love, *iussa tamen divum exsequitur* ('yet he carries out the gods' commands', 396). The word *tamen* ('yet') is the whole point: feeling pulls one way, and he goes the other. That is a decision, and a reader may well blame him for it. Dido's death is also chosen: *decrevitque mori* ('and she decided to die', 475), and then she plans its place, time and method with cunning.
 
-The strongest answer to me is that Dido herself refuses the excuse. *scilicet is superis labor est* ('of course, that is the work of the gods above', 379), she says, mocking the idea that heaven is busy with Aeneas's sailing. We know she is wrong about the facts, since Jupiter did send Mercury. But her mockery shows a woman who will not let her lover hide behind the gods, and the poet does not quite let him either, since Aeneas says little about his own feelings.
+The strongest reply to the claim is that Dido herself refuses the excuse. *scilicet is superis labor est* ('of course, that is the work of the gods above', 379), she says, mocking the idea that heaven is busy with Aeneas's sailing. We know she is wrong about the facts, since Jupiter did send Mercury. But her mockery shows a woman who will not let her lover hide behind the gods, and the poet does not quite let him either, since Aeneas says little about his own feelings.
 
-At the end the poem gives a last surprise. Dido was dying *nec fato merita nec morte* ('neither by fate nor by a deserved death', 696), *sed misera ante diem, subitoque accensa furore* ('but wretched before her day, and on fire with sudden madness', 697). The narrator says that her death was not fixed by fate, although the gods began her love. The gods start what people then finish.
+At the end the poem gives a last surprise. Dido was dying *nec fato, merita nec morte* ('neither by fate nor by a deserved death', 696), *sed misera ante diem, subitoque accensa furore* ('but wretched before her day, and on fire with sudden madness', 697). The narrator says that her death was not fixed by fate, although the gods began her love. The gods start what people then finish.
 
 So I agree only in part. The gods give the love its beginning and give Aeneas his order, and neither Dido nor Aeneas could undo those. What they could choose was how to meet them: whether to break a vow, whether to leave without a word, whether to live. Those choices are theirs, and they are what make the book a tragedy rather than a machine.
 
@@ -450,7 +452,7 @@ A: **Marking.** AO2 10 and AO3 10. An answer that uses only your Group 3 text st
 
 **For "small":**
 - Jason wins by her drugs: *nec ignes sentit anhelatos (tantum medicamina possunt)* ('nor does he feel the fires they breathe, so great is the power of drugs', 115–116).
-- The heroes only watch and cheer: *mirantur Colchi, Minyae clamoribus augent* ('the Colchians marvel, the Argonauts shout', 120).
+- The heroes only watch and cheer: *mirantur Colchi, Minyae clamoribus augent adiciuntque animos* ('the Colchians marvel, the Argonauts increase and add to his courage with their shouts', 120–121).
 - Jason counts her as his second prize: *spolia altera* (157).
 - Her mind is shown in a long speech (11–71); Jason's is hardly shown at all.
 - English: Jason is sent away from the great rite (228–296); Theseus is nearly poisoned by Medea and saved only by his father (404–424).
@@ -465,7 +467,27 @@ A: **Marking.** AO2 10 and AO3 10. An answer that uses only your Group 3 text st
 
 :::recap Before you press Finish
 - Did you answer **one question from each section**, with the essay on your Section B text?
-- Did you translate every word, including small ones such as *saepe* and *nec*?
+- Did you translate every word, including the small ones?
 - In the 15-mark answer: quote, translate, name, explain, link.
 - In the essay: did you use **both** the Latin and the parts read in English?
 :::
+
+## After you finish
+
+Enter a mark only for the three questions you answered. For the 15-mark answers and the essay, choose the level first, then the mark inside it. Read the description of your level and the one above it, and ask which fits most of your answer. The middle mark of the level is the safe choice; go up or down one only if you can say why.
+
+| Level | 15 marks | Essay, 20 | What it looks like |
+|---|---|---|---|
+| 5 | 13–15 | 17–20 | many precise points, well developed, a line of argument all through |
+| 4 | 10–12 | 13–16 | a range of relevant points, most of them developed and supported |
+| 3 | 7–9 | 9–12 | reasonable points, some development, some evidence |
+| 2 | 4–6 | 5–8 | few points, little development, thin evidence |
+| 1 | 1–3 | 1–4 | very few points, hardly any evidence |
+
+In verse, sound, metre and the place of a word in the line are part of the language of the passage, but they earn marks only when you say what they do there. Points from lines outside the printed passage earn nothing in the 15-mark answer.
+
+As a rough guide, compare your total with OCR's June 2026 grade boundaries for Paper 4: **A\*** 61, **A** 50, **B** 43, **C** 37, **D** 31, **E** 24. Boundaries change every year, and this is not OCR's paper.
+
+Then decide what to revise. A lost translation mark means going back to the Latin of the text with its Words list. A 15-mark answer below Level 4 points to [The 15-mark question](#lat.l.commentary), and an essay below Level 4 to [The 20-mark essay](#lat.l.essay). When you have time, do the question on the other passage of a text you know: the scheme is here for it too.
+
+This is the last chapter of the course. After the four mocks, move on to OCR's real papers: the link is in every paper guide, and [How to learn Latin to A* standard](#lat.howto) shows how to keep going until the exam.

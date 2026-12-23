@@ -50,7 +50,9 @@ def block(ref):
     return m.group(1)
 def body(b): return ' '.join(re.sub(r'^>\s*|<sup>.*?</sup>|\\$', '', l) for l in b.splitlines())
 livy, met = text('livy'), text('met')
-b = block('Livy 5.41.7–9'); eq('Livy', norm(body(b)), norm(' '.join(livy[f'5.41.{i}'] for i in (7, 8, 9)))); eq('Livy sections', re.findall(r'<sup>(\d+)</sup>', b), list('123456'))
+b = block('Livy 7.26.1–5 (shortened)'); eq('Livy', norm(body(b)), norm(' '.join(livy[f'7.26.{i}'] for i in (1, 2, 3, 5))));   # 7.26.4 is cut, shown by …
+eq('cut shown', b.count('…'), 1); assert '7.26' not in ''.join((ROOT / 'chapters' / f'lat.{c}.md').read_text(encoding='utf-8') for c in ('g.relatives', 'g.oratio', 's.unseenprose', 's.method'))
+eq('Livy sections', re.findall(r'<sup>(\d+)</sup>', b), list('123456'))
 m = block('Ovid, Metamorphoses 4.83–104'); eq('Met lines', len(m.splitlines()), 22)
 for i, l in enumerate(m.splitlines()): eq(f'Met {83+i}', norm(body(l)), norm(met[f'4.{83+i}']))
 
@@ -58,7 +60,7 @@ for i, l in enumerate(m.splitlines()): eq(f'Met {83+i}', norm(body(l)), norm(met
 tries = re.findall(r'^:::try (.+?)\n(.*?)\n:::\n', md, flags=re.M | re.S); T = dict(tries)
 def bold(t): return sum(int(x) for x in re.findall(r'\*\*(\d+)\*\*', T[t]))
 for t, want in (('Table A: check your answers', 10), ('Table B: check your answers', 10), ('Table C: check your answers', 10), ('Twelve sentences', 24),
-                ('The Gauls and the old senators', 30), ('Pyramus and Thisbe', 35), ('One question for each text', 40), ('Short composition', 23)): eq(t, bold(t), want)
+                ('The tribune and the raven', 30), ('Pyramus and Thisbe', 35), ('One question for each text', 40), ('Short composition', 23)): eq(t, bold(t), want)
 eq('12 sentences', len(re.findall(r'^Q: \[2 marks\] \d+\.', T['Twelve sentences'], flags=re.M)), 12)
 eq('ten set-text questions', T['One question for each text'].count('Q: [4 marks]'), 10)
 eq('composition marks', 4 * 5 + 3, 23); eq('Livy marks', 6 * 5, 30); eq('Met marks', 7 * 5, 35)
@@ -73,9 +75,9 @@ def V(*a):
     for x in v.values():
         for y in (x if isinstance(x, list) else [x]): add(*y.split())
     return v
-for a in (('Graecus', 'Graecī', 'm'), ('annus', 'annī', 'm'), ('Trōia', 'Trōiae', 'f'), ('vir', 'virī', 'm'), ('calliditās', 'calliditātis', 'f'), ('cōnsilium', 'cōnsiliī', 'n'),
+for a in (('Graecus', 'Graecī', 'm'), ('mīles', 'mīlitis', 'm'), ('annus', 'annī', 'm'), ('Trōia', 'Trōiae', 'f'), ('vir', 'virī', 'm'), ('calliditās', 'calliditātis', 'f'), ('cōnsilium', 'cōnsiliī', 'n'),
           ('equus', 'equī', 'm'), ('urbs', 'urbis', 'f'), ('nox', 'noctis', 'f'), ('domus', 'domūs', 'f'), ('Trōiānus', 'Trōiānī', 'm'), ('Ulixēs', 'Ulixis', 'm')): add(*noun(*a).values())
-add('domōs', 'decem', 'Ulixes')                                   # domus has 2nd-declension forms (A&G 93)
+add('iam', 'domōs', 'decem', 'Ulixes')                                   # domus has 2nd-declension forms (A&G 93)
 for a in (('summus', 'summa', 'summum'), ('suus', 'sua', 'suum'), ('ligneus', 'lignea', 'ligneum'), ('fortissimus', 'fortissima', 'fortissimum')): add(*adj(*a).values())
 add(*adj3('ingēns', 'ingēns', 'ingentis').values())
 V(1, 'pugnō', 'pugnāre', 'pugnāv', 'pugnāt'); V('3io', 'capiō', 'capere', 'cēp', 'capt'); V(1, 'aedificō', 'aedificāre', 'aedificāv', 'aedificāt'); V(2, 'iubeō', 'iubēre', 'iuss', 'iuss')
