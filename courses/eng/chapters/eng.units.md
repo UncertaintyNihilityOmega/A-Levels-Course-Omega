@@ -123,13 +123,13 @@ The line \(1\,\mathrm{MPa} = 1\,\mathrm{N\,mm^{-2}}\) is the engineer's shortcut
 \(50\,\mathrm{mm^2}\) is **not** \(0.050\,\mathrm{m^2}\). It is \(50 \times (10^{-3}\,\mathrm m)^2 = 50 \times 10^{-6}\,\mathrm{m^2}\). Write the bracket with its power and you will not miss it.
 :::
 
-The converter below lets you test yourself. Guess a conversion first (try 250 cm² in m², or 3000 rev/min in rad/s), then check it.
+The converter below lets you test yourself. Guess a conversion first, then check it: choose Volume and try 250 cm³ in m³, then choose Length and try 250 cm in m.
 
 :::html
 <div class="widget" data-w="units"></div>
 :::
 
-You should have found that area conversions move the decimal point twice as far as length conversions.
+You should have found \(2.5 \times 10^{-4}\,\mathrm{m^3}\) and 2.5 m. From centimetres to metres the decimal point moves two places for a length and six for a volume, three times as far. For an area it moves four places, twice as far.
 
 :::eg A steel section table gives a second moment of area \(I = 4500\,\mathrm{cm^4}\). Express it in \(\mathrm{mm^4}\) and in \(\mathrm{m^4}\).
 (\(I\) measures how a cross-section is spread away from its middle; you meet it in [Bending stress and deflection](#eng.bending).)

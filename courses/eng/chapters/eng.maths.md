@@ -198,10 +198,10 @@ The fraction of the change that has happened after time \(t\) is \(1 - e^{-t/\ta
 
 Engineers use the table to think without a calculator. "The sensor has a time constant of half a second" means: within 5% after one and a half seconds, within 1% after two and a half.
 
-Try the plotter. Draw \(1 - e^{-x}\) and then \(1 - e^{-x/2}\) (type them as `1-exp(-x)` and `1-exp(-x/2)`). The second curve has twice the time constant: it takes twice as long to reach every level, but it ends at the same place.
+Try the plotter. It draws \(y = 1 - e^{-x/a}\), so the slider \(a\) plays the part of \(\tau\) and \(x\) is the time. The other curve, \(y = 1 - e^{-x}\), stays still for comparison. Start with \(a = 1\), then slide to \(a = 2\): the curve has twice the time constant, so it takes twice as long to reach every level, but it ends at the same place.
 
 :::html
-<div class="widget" data-w="graph"></div>
+<div class="widget" data-w="graph" data-fns="1 - exp(-x); 1 - exp(-x/a)" data-x="0,10" data-y="-0.1,1.2" data-params="a=1,0.2,4,0.1" data-labels="y = 1 − e⁻ˣ; y = 1 − e^(−x/a)"></div>
 :::
 
 You should have seen that changing \(\tau\) stretches the curve sideways and changes nothing else.
@@ -406,13 +406,13 @@ Here \(h\) is water depth, \(A\) the tank's floor area, \(q_\text{in}\) the flow
 **Decide.** B is the cheapest sensor that meets the requirement. A would work, but pays for speed that the system does not need. [B1]
 :::
 
-The next tool shows a first-order differential equation. Change the equation or the starting value and watch how every solution curve heads for the same steady value, the \(K\) of the standard form.
+The next tool draws the solution \(y = K + (y_0 - K)e^{-t/\tau}\) of the standard form. Here \(x\) is the time, \(k\) is the steady value \(K\), \(s\) is the starting value \(y_0\) and \(a\) is \(\tau\). The level line is \(y = k\). Slide \(s\) above and below \(k\) and watch where every curve ends.
 
 :::html
-<div class="widget" data-w="fm-de"></div>
+<div class="widget" data-w="graph" data-fns="k + (s - k)*exp(-x/a); k" data-x="0,10" data-y="-1,10" data-params="s=9,0,9,0.5; k=4,0,9,0.5; a=1.5,0.3,4,0.1" data-labels="y = k + (s − k)e^(−x/a); y = k"></div>
 :::
 
-Whatever the start, the curves close in on the steady value and arrive at about the same time, set by \(\tau\). More on solving these equations is in [First order differential equations](#math.fm.de).
+Whatever the start, the curve closes in on the steady value, from above or from below, and is almost there after about \(5a\), five time constants. More on solving these equations is in [First order differential equations](#math.fm.de).
 
 ## Rotating arrows: complex numbers
 

@@ -113,7 +113,25 @@ Three-phase: line and phase values named with subscripts L and ph. Op-amp inputs
 ## Widgets
 Names start with `eng-`; each belongs to one package (specs in the package files). Never use `data-w` for a value: it is the widget's name, and the browser ignores a second one (`eng-beam` uses `data-u` for its distributed load). `eng-beam` (gold chapter) may be used in P3 and P17 chapters.
 Reuse these from other courses (they show as placeholders in the preview, and work in the full site): `phys-divider`, `phys-rc`, `phys-ac`, `phys-iv`, `phys-shm`, `phys-stretch`, `phys-gas`, `phys-wave`, `resultant`, `incline`, `vt`, `projectile`,
-`graph`, `normal`, `units`, `argand`, `fm-de`, `fm-matrix`, `cs-logic`, `cs-kmap`, `cs-binary`. Use one only where its package names it; attributes must be those another course's kit documents, or none.
+`graph`, `normal`, `units`, `argand`, `fm-de`, `fm-matrix`, `cs-logic`, `cs-kmap`, `cs-binary`. Use one only where its package names it, with the attributes below and no others. You cannot see them (placeholders in the preview), so
+write the "what to try" and "what you should have seen" text only for what this list says they do (from the Organizer, 23 December 2026):
+- `graph`: plots functions of x. With no attributes it shows y = x² and **has no input box**. `data-fns="k + (s - k)*exp(-x/a); k"` (up to a few, separated by ;) `data-x="0,10"` `data-y="-1,10"` `data-params="s=9,0,9,0.5; k=4,0,9,0.5"` (sliders: name=start,min,max,step; single letters) `data-labels="…; …"`; `data-edit="1"` adds a box to type functions.
+- `fm-de`: only **second order, unforced**: a y″ + b y′ + c y = 0. `data-a data-b data-c data-y0 data-v0`. Good for free vibration (a = mass, b = damping, c = stiffness), wrong for first-order systems: use `graph` for those.
+- `units`: converter for length, mass, time, volume, energy, pressure and temperature. **No areas, speeds, forces or rev/min.** `data-tab="convert|prefix|base"` `data-q="pressure"` `data-v="2.2"`.
+- `argand`: `data-mode="ops" data-z1="3,2" data-z2="1,-1"` (sum, product …) or `data-mode="locus" data-locus="circle" data-a="3,2" data-k="2"`. It uses i, not j: say so.
+- `fm-matrix`: a 2 × 2 matrix acting on a shape. `data-m="3,1,2,2" data-shape="square|triangle|L" data-show="grid,det,invariant,eigen"`.
+- `normal`: areas under a normal curve. `data-mu="50" data-sigma="8" data-a="42" data-b="60" data-mode="between"` (or `below` with `data-a` only).
+- `resultant`: adds up to four forces, size@angle. `data-forces="12@0; 10@120"`. No moments, no free-body diagram.
+- `incline`: a block on a rough slope, **g = 10**: say so. `data-angle data-mu data-mass data-force data-fangle data-m2` (hanging mass).
+- `vt`: velocity–time graph of straight segments with displacement. `data-segs="0,0; 8,20; 38,20; 50,0"`. `projectile`: `data-speed="20" data-angle="45" data-height="0"`.
+- `phys-divider`: potential divider with a sensor. `data-mode="thermistor|ldr" data-pos="top|bottom" data-vin="6" data-r="10"` (kΩ).
+- `phys-rc`: capacitor through a resistor. `data-c="100"` (µF) `data-r="50"` (kΩ) `data-v="9" data-mode="discharge|charge" data-show="v|q|i|ln"`.
+- `phys-ac`: rectifying and smoothing only (no phasors, no impedance). `data-v0="10" data-f="50" data-mode="none|half|full" data-c="100"` (µF) `data-r="1"` (kΩ).
+- `phys-iv`: `data-c="resistor|lamp|diode|thermistor"`. `phys-stretch`: a wire stretched and unloaded, `data-material="steel|copper|rubber" data-l="2.0"` (m) `data-d="0.50"` (mm); its steel and copper values differ from our table: quote none.
+- `phys-shm`: `data-mode="shm" data-x0="0.05" data-f="0.5" data-damp="none|light|critical|heavy"` or `data-mode="resonance" data-ratio="0.8" data-b="0.3"` (b is damping ÷ ω₀, not ζ).
+- `phys-gas`: molecules in a box with a movable wall. `data-n="60" data-t="300" data-gas="n2"`. `phys-wave`: `data-mode="progressive|stationary" data-a data-lambda data-f data-n`.
+- `cs-logic`: `data-tab="gates" data-gate="XOR"` or `data-tab="expr" data-expr="(A AND B) OR NOT C"` (A to D). `cs-kmap`: `data-vars="4" data-ones="0,1,2,5"`. `cs-binary`: `data-bits="8" data-value="-37" data-mode="convert|add"`.
+Name the reused widgets and the text beside them in your note for the reviewer: the Organizer tries them on the full site.
 
 ## Exam-readiness plan (why these chapters)
 - **ESAT**: a guide (`eng.exam.esat`) and three full practice modules (`eng.mock.admissions` = Mathematics 1, `eng.mock.maths2`, `eng.mock.physics`): 27 questions, 40 minutes, no calculator each. They are three chapters because the real modules are timed separately.
