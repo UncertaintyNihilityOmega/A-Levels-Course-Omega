@@ -255,7 +255,7 @@ Full notes: [Aeneid 4.1–128](#lat.v.aeneid1a). Dido has listened to Aeneas' st
 > abstulit; ille habeat secum servetque sepulchro.’\
 > <sup>30</sup> sic effata sinum lacrimis implevit obortis.
 
-**Words.** *fata* death · *spargo* I spatter · *caedes* killing · *penates* household gods · *inflecto* I bend · *labo* I waver · *vestigium* trace · *dehisco* I gape open · *adigo* I drive · *fulmen* thunderbolt · *Erebus* the Underworld · *pudor* shame, honour · *violo* I violate · *resolvo* I undo · *sinus* fold of the dress, lap · *oborior* I well up.
+**Words.** *fāta* death · *spargō* I spatter · *caedēs* killing · *penātēs* household gods · *īnflectō* I bend · *labō* I waver · *vestīgium* trace · *dehīscō* I gape open · *adigō* I drive · *fulmen* thunderbolt · *Erebus* the Underworld · *pudor* shame, honour · *violō* I violate · *resolvō* I undo · *sinus* fold of the dress, lap · *oborior* I well up.
 
 :::try Aeneid 4.20–30: translation and short questions
 Q: [5 marks] Translate lines 24–27, *sed mihi vel tellus … aut tua iura resolvo*.
@@ -280,7 +280,7 @@ Plan for four minutes before you read ours.
 **Answer:** she admits the love and at once builds a wall against it, and the more violent the wall, the stronger the love appears.
 
 1. **Confession.** *fatebor enim* ('for I shall confess it'): she calls it something to be confessed.
-2. **One man.** *solus hic inflexit sensus* ('this man alone has bent my feelings'): *solus* first, in a list of nothing else.
+2. **One man.** *solus hic inflexit sensus* ('this man alone has bent my feelings'): *solus* comes first and shuts out every other man.
 3. **Recognition.** *adgnosco veteris vestigia flammae* ('I recognise the traces of the old flame'): the *v* sounds and the fire picture.
 4. **The curse on herself.** *vel tellus … dehiscat, vel Pater omnipotens adigat* ('either let the earth gape or the almighty Father drive me'): *vel … vel*, two terrible ends.
 5. **The dark.** *pallentes umbras Erebi noctemque profundam* ('the pale shades of Erebus and deep night'): *umbras* repeated; a slow, heavy opening to the line.
@@ -316,7 +316,7 @@ Full notes: [Tibullus 1.2](#lat.v.tibullus1). The poet is shut out of the house 
 > nam neque tum plumae nec stragula picta soporem\
 > <sup>80</sup> nec sonitus placidae ducere posset aquae.
 
-**Words.** *ferreus* of iron, hard · *praeda* plunder · *licet* let him, even if · *Cilices* Cilicians · *caterva* band · *contextus* woven over · *conspiciendus* to be gazed at · *boves* oxen · *pasco* I pasture · *lacertus* arm · *incultus* rough · *Tyrius* purple (from Tyre) · *torus* couch · *vigilo* I stay awake · *stragula* coverlets · *sopor* sleep · *sonitus* sound.
+**Words.** *ferreus* of iron, hard · *praeda* plunder · *licet* let him, even if · *Cilicēs* Cilicians · *caterva* band · *contextus* woven over · *cōnspiciendus* to be gazed at · *bovēs* oxen · *pāscō* I pasture · *lacertus* arm · *incultus* rough · *Tyrius* purple (from Tyre) · *torus* couch · *vigilō* I stay awake · *strāgula* coverlets · *sopor* sleep · *sonitus* sound.
 
 :::try Tibullus 1.2.67–80: translation and short questions
 Q: [5 marks] Translate lines 77–80, *quid Tyrio recubare … ducere posset aquae*.
@@ -370,7 +370,7 @@ Full notes: [Aeneid 4.416–503](#lat.v.aeneid2b). Dido has sent her sister to b
 > tunditur, et magno persentit pectore curas;\
 > mens immota manet; lacrimae volvuntur inanes.
 
-**Words.** *annosus* old · *robur* oak wood, strength · *quercus* oak tree · *Boreae* north winds · *flatus* blast · *eruo* I uproot · *stridor* creaking · *consterno* I strew · *stipes* trunk · *scopulus* rock · *vertex* top · *radix* root · *haud secus* just so · *tundo* I batter · *persentio* I feel deeply · *inanis* empty, useless.
+**Words.** *annōsus* old · *rōbur* oak wood, strength · *quercus* oak tree · *Boreae* north winds · *flātus* blast · *ēruō* I uproot · *strīdor* creaking · *cōnsternō* I strew · *stīpes* trunk · *scopulus* rock · *vertex* top · *rādīx* root · *haud secus* just so · *tundō* I batter · *persentiō* I feel deeply · *inānis* empty, useless.
 
 :::try Aeneid 4.441–449: translation and short questions
 Q: [5 marks] Translate lines 447–449, *haud secus … volvuntur inanes*.
@@ -444,12 +444,12 @@ Full notes: [Lucretius 1.1–101](#lat.v.lucretius1). Lucretius has asked Venus 
 > quare religio pedibus subiecta vicissim\
 > obteritur, nos exaequat victoria caelo.
 
-**Words.** *foede* foully · *religio* religion, superstition · *insto* I loom over · *Graius* Greek · *minitor* I threaten · *comprimo* I hold back · *eo magis* all the more · *irrito* I stir up · *claustra* bars · *pervinco* I win through · *moenia* walls · *peragro* I travel through · *orior* I arise · *terminus* boundary stone · *subicio* I throw under · *obtero* I trample · *exaequo* I make equal.
+**Words.** *foedē* foully · *religiō* religion, superstition · *īnstō* I loom over · *Grāius* Greek · *minitor* I threaten · *comprimō* I hold back · *eō magis* all the more · *irrītō* I stir up · *claustra* bars · *pervincō* I win through · *moenia* walls · *peragrō* I travel through · *orior* I arise · *terminus* boundary stone · *subiciō* I throw under · *obterō* I trample · *exaequō* I make equal.
 
 :::try Lucretius 1.62–79: translation and short questions
 Q: [5 marks] Translate lines 72–74, *ergo vivida vis … mente animoque*.
 H: *vis animi* is one phrase. *extra* takes *moenia* two lines on.
-A: 'And so the lively force of his mind won through, and he went far beyond the flaming walls of the world, and in mind and thought travelled through the whole immeasurable space.' Major errors: 'lively man' for *vivida vis animi*; 'the world's walls went' (the subject of *processit* is the force of his mind); leaving out *longe* 'far'. **5**
+A: 'And so the lively force of his mind won through, and he went far beyond the flaming walls of the world, and in mind and thought travelled through the whole immeasurable space.' Major errors: 'lively man' for *vivida vis animi*; 'the world's walls went' (*moenia* is the object of *extra*; it is he, or the force of his mind, that goes); leaving out *longe* 'far'. **5**
 
 Q: [2 marks] In lines 64–65, how does religion appear to mortals?
 A: Showing its head from the regions of the sky (1), standing over them with a dreadful face (1).
@@ -515,7 +515,7 @@ Full notes: [Ovid, Metamorphoses 7.1–99](#lat.v.ovid1). Medea, daughter of the
 > lumina fixa tenet nec se mortalia demens\
 > ora videre putat, nec se declinat ab illo.
 
-**Words.** *nemus* grove · *pulsus* driven back · *resido* I die down · *Aesonides* son of Aeson (Jason) · *reluceo* I shine again · *erubesco* I blush · *recandesco* I glow again · *alimenta* food · *scintilla* spark · *favilla* ash · *lentus* slow, faint · *langueo* I grow weak · *species* sight, looks · *formosus* handsome · *ignosco* I forgive · *demens* out of her mind · *declino* I turn away.
+**Words.** *nemus* grove · *pulsus* driven back · *resīdō* I die down · *Aesonidēs* son of Aeson (Jason) · *relūcēscō* I shine again · *ērubēscō* I blush · *recandēscō* I glow again · *alimenta* food · *scintilla* spark · *favīlla* ash · *lentus* slow, faint · *langueō* I grow weak · *speciēs* sight, looks · *fōrmōsus* handsome · *ignōscō* I forgive · *dēmēns* out of her mind · *dēclīnō* I turn away.
 
 :::try Ovid 7.74–88: translation and short questions
 Q: [5 marks] Translate lines 76–78, *et iam fortis erat … recanduit ore*.

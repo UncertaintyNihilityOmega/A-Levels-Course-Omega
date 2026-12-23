@@ -6,7 +6,7 @@
 @summary The rest of Book 7 in English: Aeson made young, Pelias killed by his daughters, Corinth, Theseus and the poison, the plague of Aegina and the ant-men, and Cephalus and Procris. Then the themes and the 20-mark essay, with a marked model answer and skeletons.
 
 :::why
-The essay in Section C is about the whole of Book 7, and two thirds of the book is read in English. An answer that never leaves the Latin cannot reach the top level. The good news is that these stories are lively, and that they give you the evidence for the questions examiners like: what happens to Medea, what magic can do and what love destroys.
+The essay in Section C is about the whole of Book 7, and nearly three quarters of the book is read in English. An answer that never leaves the Latin cannot reach the top level. The good news is that these stories are lively, and that they give you the evidence for the questions examiners like: what happens to Medea, what magic can do and what love destroys.
 :::
 
 **Before you start:** read [Ovid, Metamorphoses 7.1–99](#lat.v.ovid1) and [7.100–227](#lat.v.ovid2). For the essay method you need [The 20-mark essay](#lat.l.essay).
@@ -108,7 +108,7 @@ Then comes the most famous part of Medea's story, the part that Euripides made i
 
 Our translation: 'But after the new bride burned with Colchian poisons, and both seas saw the king's house ablaze, the wicked sword is drenched in her children's blood, and the mother, having avenged herself wickedly, escaped Jason's weapons.'
 
-The bride is not named. Jason's betrayal, the argument, the decision to kill the children: nothing of this is told. *impius* and *male* are the only judgement. Then she flies to Athens, where King Aegeus takes her in, *facto dammandus in uno* ('to be blamed for this one deed', 402), and marries her.
+The bride is not named. Jason's betrayal, the argument, the decision to kill the children: nothing of this is told. *impius* and *male* are the only judgement. Then she flies to Athens, where King Aegeus takes her in, *facto damnandus in uno* ('to be blamed for this one deed', 402), and marries her.
 
 :::tip Use it in an essay
 The four lines are your best evidence for two arguments. Ovid does not try to compete with Euripides: he assumes you know the story. And by cutting the reasons, he gives Medea no chance to win our sympathy as she did in 11–71. The speed itself is shocking.
@@ -216,7 +216,7 @@ Medea's love destroys her family; Procris' love and Cephalus' jealousy destroy h
 
 ### Pace, variety and humour
 
-Ovid chooses what to slow down and what to hurry. The argument in Medea's head gets 61 lines; Corinth gets four; the plague gets more than a hundred. He switches from epic contest to private grief to comedy (Bacchus asking for young nurses; a goddess who cannot make a man stop talking about his wife). *Horror* and *humour* often sit side by side: Ovid tells the murder of Pelias with a witty paradox. A good essay treats this wit as a choice, and asks whether it makes the horror lighter or sharper.
+Ovid chooses what to slow down and what to hurry. The argument in Medea's head gets 61 lines; Corinth gets four; the plague gets about ninety. He switches from epic contest to private grief to comedy (Bacchus asking for young nurses; a goddess who cannot make a man stop talking about his wife). *Horror* and *humour* often sit side by side: Ovid tells the murder of Pelias with a witty paradox. A good essay treats this wit as a choice, and asks whether it makes the horror lighter or sharper.
 
 ## Putting Latin and English together
 
@@ -238,7 +238,7 @@ The top answers move between the two parts within one paragraph, comparing like 
 
 **What the examiners reward.** The 20 marks are AO2 (knowledge and understanding of the text and its context, 10 marks) and AO3 (analysis and evaluation, 10 marks). The levels run 1–4, 5–8, 9–12, 13–16 and 17–20. Level 5 asks for very detailed knowledge and a thorough understanding of the text and its context, and for a wide range of relevant points that are well supported by precise examples, with cogent conclusions. At Level 3 you have some knowledge and some relevant points. Remember the two ceilings above.
 
-**Time and length.** Paper 4 gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Plan for 5 minutes and write for 27. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
+**Time and length.** Paper 4 gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Our advice is 35: plan for 5 minutes, write for 27 and check for 3. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
 
 **Five titles for this text (ours).** These are examples of the kinds of question that can come. The real titles are on the OCR page.
 
@@ -264,13 +264,13 @@ The question is **"Ovid turns a girl into a monster." How far do you agree?** Th
 :::eg A Level 5 essay, marked
 "Ovid does turn a girl into a figure of horror, but he does so chiefly by changing where he stands. At the start we are inside her mind; by the end we are watching her from a distance, and it is the distance that makes her monstrous.
 
-The girl of the first half is not innocent, but she is intensely human. Ovid gives her sixty lines of argument, in which she calls herself by name, *frustra, Medea, repugnas*, and admits that she sees the better and follows the worse, *video meliora proboque, deteriora sequor* (20–21). She fears for a stranger, pictures a famous life in Greece, then stops herself: *coniugiumne vocas speciosaque nomina culpae imponis, Medea, tuae?* (69–70). Because we hear both sides, her decision, when she sees Jason again and her love flares like a spark under ash (79–81), seems a weakness we can understand. Even the narrator sides with her: you could forgive her for loving him (85).
+The girl of the first half is not innocent, but she is intensely human. Ovid gives her sixty lines of argument, in which she calls herself by name, *frustra, Medea, repugnas* ('it is no use fighting back, Medea', 11), and admits *video meliora proboque, deteriora sequor* ('I see the better course and approve it; I follow the worse', 20–21). She fears for a stranger, pictures a famous life in Greece, then stops herself: *coniugiumne vocas speciosaque nomina culpae imponis, Medea, tuae?* ('do you call it marriage, and give your guilt a handsome name, Medea?', 69–70). Because we hear both sides, her decision, when she sees Jason again and her love flares like a spark under ash (79–81), seems a weakness we can understand. Even the narrator sides with her: you could forgive her for loving him (85).
 
-The second stage shows her power growing while her motives still look loving. Jason's victory over the bulls is hers, since he feels no fire because *tantum medicamina possunt* (116), and she cannot even embrace him, held back by shame (144–146). When she prays to Night and Hecate, however, she speaks as one who has made rivers run backwards and draws down the moon (199–207). The prayer is formal and pious, but it shows a woman who commands nature. That the same woman then makes Aeson young (285–293) shows that power is not yet wickedness: it is her finest moment, and the old man marvels at himself.
+The second stage shows her power growing while her motives still look loving. Jason's victory over the bulls is hers, since he feels no fire because *tantum medicamina possunt* ('such is the power of drugs', 116), and she cannot even embrace him, held back by shame (144–146). When she prays to Night and Hecate, however, she speaks as one who has made rivers run backwards and draws down the moon (199–207). The prayer is formal and pious, but it shows a woman who commands nature. That the same woman then makes Aeson young (285–293) shows that power is not yet wickedness: it is her finest moment, and the old man marvels at himself.
 
-The third stage is where the monster appears, and Ovid arranges it so that we cannot argue with her. She pretends a quarrel to enter Pelias' house (297–299), deceives his daughters and makes their love the instrument of murder, so that *ne sit scelerata, facit scelus* (340). Corinth then takes four lines: the bride burns, the house blazes, the sword is wet with her children's blood (394–397). No speech explains why. In Euripides Medea's deliberation before killing her children is the centre of the play; Ovid has already given us that deliberation at the start, about something else, and here he withholds it. Finally she tries to poison a stranger, Theseus, and vanishes in a mist of her own spells (404–424), never to speak again.
+The third stage is where the monster appears, and Ovid arranges it so that we cannot argue with her. She pretends a quarrel to enter Pelias' house (297–299), deceives his daughters and makes their love the instrument of murder, so that each *ne sit scelerata, facit scelus* ('so as not to be wicked, does a wicked thing', 340). Corinth then takes four lines: the bride burns, the house blazes, the sword is wet with her children's blood (394–397). No speech explains why. In Euripides Medea's deliberation before killing her children is the centre of the play; Ovid has already given us that deliberation at the start, about something else, and here he withholds it. Finally she tries to poison a stranger, Theseus, and vanishes in a mist of her own spells (404–424), never to speak again.
 
-It can be objected that the monster was always there: the girl who betrays her father for a man has chosen the worse, and her own words about a tigress (32) hint at what she fears she is. This is a fair point, but it is the reason the story is sad rather than a reason to say she was wicked from the start: at 32 she rejects the tigress by deciding to help. Nor is Ovid only condemning her. His judgement words, *impius ensis* and *male*, are brief, and his interest is in the marvels as much as the morals.
+It can be objected that the monster was always there: the girl who betrays her father for a man has chosen the worse, and her own words about a tigress (32) hint at what she fears she is. This is a fair point, but it is the reason the story is sad rather than a reason to say she was wicked from the start: at 32 she rejects the tigress by deciding to help. Nor is Ovid only condemning her. His judgement words, *impius ensis* ('wicked sword') and *male* ('wickedly'), are brief, and his interest is in the marvels as much as the morals.
 
 So I agree only in part. Ovid does not show a girl slowly becoming a monster; he shows us a girl from inside and a monster from outside, and leaves the gap between them for the reader to fill. That gap is what makes her disturbing: we cannot be sure that the woman who did those things is not the one who argued so clearly with herself."
 
@@ -312,7 +312,7 @@ So I agree only in part. Ovid does not show a girl slowly becoming a monster; he
 :::eg A paragraph at Level 3, and at Level 5
 **Level 3.** "Medea uses magic in the book. She gives Jason herbs for the bulls and she puts the dragon to sleep. Later she makes Aeson young with a potion and a sword. Then she tricks Pelias' daughters and they kill him. So Medea uses magic for good and bad things."
 
-**Level 5.** "Ovid's magic is morally neutral until someone chooses how to use it. The herbs that make Jason safe (*tantum medicamina possunt*, 116) and the brew that makes Aeson young (285–293) are the same art that kills Pelias, and the only difference in the last case is that Medea puts plain water and powerless herbs in the cauldron (326–327). The magic there is a fake, and the murder is done by the daughters' love. So the horror lies less in the magic than in Medea's use of trust, which is why the best line of the episode is a moral one: *ne sit scelerata, facit scelus*."
+**Level 5.** "Ovid's magic is morally neutral until someone chooses how to use it. The herbs that make Jason safe (*tantum medicamina possunt*, 'such is the power of drugs', 116) and the brew that makes Aeson young (285–293) are the same art that kills Pelias, and the only difference in the last case is that Medea puts plain water and powerless herbs in the cauldron (326–327). The magic there is a fake, and the murder is done by the daughters' love. So the horror lies less in the magic than in Medea's use of trust, which is why the best line of the episode is a moral one: *ne sit scelerata, facit scelus* ('so as not to be wicked, she does a wicked thing', 340)."
 
 The second paragraph has a claim, uses evidence to prove it, compares two episodes and ends by drawing a conclusion. The first only lists.
 :::
@@ -326,7 +326,7 @@ The second paragraph has a claim, uses evidence to prove it, compares two episod
 
 **Marking (an estimate with OCR's grid):** this reads as Level 2 (5–8 marks) if the whole essay were like it.
 
-**A better paragraph.** "Ovid wins our sympathy by letting us hear Medea think. In the soliloquy she is honest with herself: *video meliora proboque, deteriora sequor* (20–21) and, when she almost talks herself into marriage, she catches herself with *culpae* ('guilt', 69). After the soliloquy he never again lets us inside her in this way. In the Pelias story we hear only her lies and her orders, and at Corinth not even that. Our sympathy falls because the voice that asked for it has gone silent."
+**A better paragraph.** "Ovid wins our sympathy by letting us hear Medea think. In the soliloquy she is honest with herself: *video meliora proboque, deteriora sequor* ('I see the better course and approve it; I follow the worse', 20–21) and, when she almost talks herself into marriage, she catches herself with *culpae* ('guilt', 69). After the soliloquy he never again lets us inside her in this way. In the Pelias story we hear only her lies and her orders, and at Corinth not even that. Our sympathy falls because the voice that asked for it has gone silent."
 
 The better paragraph quotes, explains a technique (soliloquy, then silence) and answers 'how'.
 :::
@@ -337,7 +337,7 @@ The better paragraph quotes, explains a technique (soliloquy, then silence) and 
 - Answer the exact question. If it says "Medea", keep the plague and Procris only as comparisons; if it says "Book 7", use the whole book.
 - Use Latin quotations from 1–227 with a translation, and precise references to the English parts.
 - Show the other side, then judge. A judgement that only repeats your first line adds nothing.
-- Keep about 32 minutes: 5 to plan, 27 to write.
+- Keep 35 minutes: 5 to plan, 27 to write, 3 to check.
 :::
 
 ## How to learn the English parts
@@ -347,7 +347,7 @@ The better paragraph quotes, explains a technique (soliloquy, then silence) and 
 2. Fill in the one-page table above from memory, with one sentence for each row.
 3. Learn five references exactly: 237 (the dragons' skin), 340 (the daughters), 394–397 (Corinth), 424 (the mist), 826 (love quick to believe).
 4. For each theme write one Latin example and one English example.
-5. Plan the three essays above without looking, then write one in 32 minutes.
+5. Plan the three essays above without looking, then write one in 35 minutes.
 :::
 
 ## Practice

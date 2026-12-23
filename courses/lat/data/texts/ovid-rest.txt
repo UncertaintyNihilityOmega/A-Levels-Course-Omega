@@ -177,7 +177,7 @@
 7.399	palladias arces, quae te, iustissima Phene,
 7.400	teque, senex Peripha, pariter videre volantes
 7.401	innixamque novis neptem Polypemonis alis.
-7.402	excipit hanc Aegeus, facto dammandus in uno;
+7.402	excipit hanc Aegeus, facto damnandus in uno;
 7.403	nec satis hospitium est: thalami quoque foedere iungit.
 7.404	iamque aderat Theseus, proles ignara parenti,
 7.405	et virtute sua bimarem pacaverat Isthmon.

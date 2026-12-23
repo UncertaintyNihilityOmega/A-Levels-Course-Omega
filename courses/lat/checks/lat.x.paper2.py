@@ -36,7 +36,7 @@ v = verb(3, 'capiō', 'capere', 'cēp', 'capt'); eq('present infinitive', strip(
 OURS = ['nuntius, cum ad urbem festinaret, a latronibus captus est. qui pecuniam eius rapuerunt, litteras autem, quas ad consulem ferebat, in via reliquerunt.',
         'urbe capta rex fugit', 'quae cum ita essent',
         'milites portas custodire iussi sunt.', 'timemus ne hostes noctu oppugnent.', 'cum urbs capta esset, rex fugit', 'dixit se postridie venturum esse.',
-        'cum Romani oppidum multos dies obsedissent, dux milites convocavit.', '‘haec moenia vi capere non possumus,’ inquit, ‘sed oppidani minimum cibi habent. si manebimus, sine proelio se dedent.’',
+        'cum Romani oppidum iam multos dies obsiderent, dux milites convocavit.', '‘haec moenia vi capere non possumus,’ inquit, ‘sed oppidani minimum cibi habent. si manebimus, sine proelio se dedent.’',
         'milites, quamquam pugnare cupiebant, ei tamen paruerunt.', 'ea nocte iuvenem ex oppido egressum, ut aquam peteret, ceperunt. quem rogaverunt ubi esset aqua.',
         'iuvenem ceperunt qui ex oppido exierat ut aquam quaereret. eum rogaverunt ubi aqua esset.',
         'ea nocte iuvenem ceperunt qui ex oppido egressus est ut aquam quaerere. eum rogaverunt ubi aqua erat.']

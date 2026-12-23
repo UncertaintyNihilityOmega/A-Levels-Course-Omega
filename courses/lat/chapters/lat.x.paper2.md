@@ -134,7 +134,7 @@ Then there are up to **5 marks for style**, awarded for good features anywhere i
 | Word order | the subject first and the verb last; an important word moved to the front |
 | A choice word | a precise verb instead of *facio* 'I do' |
 
-A style feature whose own grammar is wrong earns nothing. Get the sentence right first: [Prose composition (2)](#lat.s.composition2) shows how to add one clean example of each kind.
+A good feature with a slight slip in it may still be rewarded. One whose construction is wrong costs you marks in its section, so get the sentence right first: [Prose composition (2)](#lat.s.composition2) shows how to add one clean example of each kind.
 
 ## Losses and cures
 
@@ -210,7 +210,7 @@ A: Hiding in the hut of a slave-woman (1). He had fled there at the start, in te
 
 :::try Rehearsal A: translation and grammar (12 marks)
 Q: [5 marks] Translate part 2: *Numida … introducit*.
-A: 'The Numidian quickly carries out his instructions and, as he had been told to, lets Jugurtha's soldiers in by night.' Past tenses for the historic presents are right. Major errors: 'the Numidians carry out' (*Numida* is singular); *doctus erat* as 'he was a learned man'; *Iugurthae* taken as dative 'to Jugurtha' with the soldiers left unexplained. Slight: 'orders' for *mandata*. **5**
+A: 'The Numidian quickly carries out his instructions and, as he had been told to, lets Jugurtha's soldiers in by night.' Past tenses for the historic presents are right. Major errors: 'the Numidians carry out' (*Numida* is singular); *doctus erat* as 'he was a learned man'; *Iugurthae* taken as dative 'to Jugurtha' with the soldiers left unexplained. 'Orders' for *mandata* is right too. Slight: 'soon' for *brevi* ('in a short time'). **5**
 Q: [2 marks] State and explain the case of *portarum* (part 1).
 A: Genitive (1): the keys "of the gates", showing what the keys belong to (1).
 Q: [2 marks] State and explain the case of *tugurio* (part 4).
@@ -243,7 +243,7 @@ Try it before you open the answers. In each section, check the verb first, then 
 
 :::try Rehearsal B: models and marking (25 marks)
 Q: [5 marks] Section 1.
-A: *cum Romani oppidum multos dies obsedissent, dux milites convocavit.* A *cum* clause with the pluperfect subjunctive carries "had been besieging"; *multos dies* is accusative of duration. Latin leaves out "their" when it is obvious; *dux eorum* is also right. **5**
+A: *cum Romani oppidum iam multos dies obsiderent, dux milites convocavit.* The siege is still going on, so Latin uses the **imperfect** with *iam* ('by now') where English says "had been besieging"; here it is subjunctive after *cum*. *obsedissent* ('had besieged') loses the idea that they were still there, a slight error. *multos dies* is accusative of duration. Latin leaves out "their" when it is obvious; *dux eorum* is also right. **5**
 Q: [5 marks] Section 2.
 A: *‘haec moenia vi capere non possumus,’ inquit, ‘sed oppidani minimum cibi habent. si manebimus, sine proelio se dedent.’* *inquit* sits after the first words. *cibi* is genitive after *minimum*. *si manebimus* (or *manserimus*) is future, as Latin requires where English says "if we wait". **5**
 Q: [5 marks] Section 3.

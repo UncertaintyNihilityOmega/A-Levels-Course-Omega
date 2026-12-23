@@ -44,12 +44,14 @@ awake (Windows: Sleep "Never" when plugged in).
 - Read the meter with `get_usage` (`mcp__ccd_session_mgmt__get_usage`) just before each agent launch.
 - User rule (Dec 9 2026), the same for every agent and every run: keep launching as long as the run does not hit the
   100% wall. No fixed 70%/75% thresholds.
-- 5-hour window: add 25 points for the new agent and 14 for each agent still running (25 if it has only just started)
+- 5-hour window: add 18 points for the new agent and 10 for each agent still running (18 if it has only just started)
   to the meter's %; launch only if the sum is 99 or less (usage log, Dec 9–11: a theme Writer costs about 22–25 points
   of the 5-hour window, a review about 20, a grammar Writer about 16;
   Dec 15: a Reader batch about 13, a FIX round of 35–55 items about 10;
   Dec 16: a REVIEW FINAL about 14, the Latin LEAD 37, so start a LEAD only at 60% or less;
-  Dec 17: a Latin grammar Writer about 25, FIX of 20 items + WRITE about 33).
+  Dec 17: a Latin grammar Writer about 25, FIX of 20 items + WRITE about 33;
+  Dec 22–23: Writers and reviews 8–10 each, a FIX of 2–4 items 3–5, so count a small FIX as 10; go back to 25 and 14
+  if the log shows agents above 18 again).
 - Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the

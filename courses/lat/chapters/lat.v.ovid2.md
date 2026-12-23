@@ -246,7 +246,7 @@ The third task takes only ten lines.
 > muneris auctorem secum, spolia altera, portans\
 > victor Iolciacos tetigit cum coniuge portus.
 
-**Words.** 149–151: *pervigil* never sleeping · *superest* it remains · *sōpiō, -īre, -īvī, -ītus* I put to sleep · *crista* crest · *lingua* tongue · *praesignis* marked out · *uncus* hooked · *horrendus* dreadful · *custōs, -ōdis* guard. 152–154: *Lēthaeus* of Lethe, the river of forgetting · *sūcus* juice · *ter* three times · *placidus* calm · *concitus* rushing · *sistō, -ere* I stop. 155–158: *īgnōtus* unknown, not knowing · *Aesonius* son of Aeson · *potior, -īrī, potītus sum* (+ ablative) I get · *spolium* prize of war · *superbus* proud · *auctor* the source, giver · *Iolciacus* of Iolcus · *tangō, -ere, tetigī, tāctus* I reach · *portus, -ūs* (m) harbour.
+**Words.** 149–151: *pervigil* never sleeping · *superest* it remains · *sōpiō, -īre, -īvī, -ītus* I put to sleep · *crista* crest · *lingua* tongue · *praesignis* marked out · *uncus* hooked · *horrendus* dreadful · *custōs, -ōdis* guard. 152–154: *Lēthaeus* of Lethe, the river of forgetting · *sūcus* juice · *ter* three times · *placidus* calm · *concitus* rushing · *sistō, -ere* I stop. 155–158: *ignōtus* unknown, strange · *Aesonius* son of Aeson · *potior, -īrī, potītus sum* (+ ablative) I get · *spolium* prize of war · *superbus* proud · *auctor* the source, giver · *Iolciacus* of Iolcus · *tangō, -ere, tetigī, tāctus* I reach · *portus, -ūs* (m) harbour.
 
 Our translation. 149–151: 'It remains to put to sleep with herbs the dragon that never sleeps, which, marked out by its crest and three tongues and dreadful with its hooked teeth, was the guardian of the golden tree.' 152–154: 'When he had sprinkled it with a herb whose juice was like Lethe's, and three times spoken the words that bring calm sleep, words that still a stormy sea and rushing rivers,' 155–158: 'sleep came into eyes that did not know it, and the hero, Aeson's son, won the gold and, proud of his spoil, carrying with him the giver of the gift, a second spoil, came in victory, with his wife, to the harbour of Iolcus.'
 
@@ -417,7 +417,7 @@ Our translation. 192–193: '"Night," she said, "most faithful keeper of secrets
 - *nox … arcanis fidissima* ('Night, most faithful to secrets'): a formal **hymn** opening: a list of addresses with titles, then the request *adeste* held back to line 198. The calm order shows a priestess who knows the rules of prayer.
 - *tuque triceps Hecate, quae … quaeque magos, Tellus* ('and you, three-headed Hecate, who … and you, Earth, who …'): **relative clauses** after each name list each god's powers, as Roman prayers do.
 - *dique omnes nemorum, dique omnes noctis adeste* ('all you gods of the groves, all you gods of the night, be present'): **anaphora** and the request at last, with a long list of *-que* before it (**polysyndeton**), so that the whole of nature is called.
-- *nubila pello nubilaque induco, ventos abigoque vocoque* ('I drive off clouds and bring clouds on, I chase winds and call them'): pairs of opposites in **chiasmus** (*nubila pello / nubilaque induco*). Her power works both ways; she can do and undo.
+- *nubila pello nubilaque induco, ventos abigoque vocoque* ('I drive off clouds and bring clouds on, I chase winds and call them'): pairs of opposites (**antithesis**), first with the noun repeated (*nubila … nubila*), then with two verbs crowded after one noun. Her power works both ways; she can do and undo.
 - *et mugire solum manesque exire sepulcris* ('and the ground to groan and the spirits to leave their tombs'): the list climbs from water to earth to the dead (**climax**). The present tenses *sisto … concutio … moveo … iubeo* are confident and general: this is what she always does.
 
 :::try Questions on passage 9
@@ -457,7 +457,7 @@ The moon line refers to an old belief: an eclipse meant that witches were pullin
 - *te quoque, Luna, traho* ('you too, Moon, I draw down'): a short, direct address with the present tense, the greatest boast yet. *te quoque* makes even the Moon one of her subjects.
 - *pallet avi, pallet nostris Aurora venenis* ('grows pale … Dawn grows pale at my poisons'): **anaphora** of *pallet*; even her own family of light is frightened of her.
 - *vos mihi … vos serpentigenis … custodemque … sopistis* ('you … for me, you … to the snake-born'): the repeated *vos* and a chain of perfects in *-stis* count the debts the gods have already paid; this is the hymn's argument: you helped before, so help now. It also retells the three tasks and shows that they were hers, not Jason's.
-- *nec frustra volucrum tractus cervice draconum currus adest* ('nor for nothing is here a chariot drawn by the necks of flying dragons'), answered at once by *aderat demissus ab aethere currus* ('a chariot, sent from the sky, was there'): her words are followed by the thing itself, with *currus* at the end of both lines (**epiphora**). Her speech makes events happen.
+- *nec frustra volucrum tractus cervice draconum currus adest* ('nor for nothing is here a chariot drawn by the necks of flying dragons'), answered at once by *aderat demissus ab aethere currus* ('a chariot, sent from the sky, was there'): her words are followed by the thing itself. *currus* stands at both ends of line 219, and the narrator's *aderat* ('was there') repeats her *adest* ('is here'), as if he were confirming it. Her speech makes events happen.
 
 :::try Questions on passage 10
 Q: [2] What does Medea say happens to the chariot of the Sun and to Dawn? (208–209)
@@ -632,7 +632,7 @@ Q: What case is *auro* in *auro heros Aesonius potitur* (155–156), and why?
 A: Ablative, because *potior* takes the ablative.
 
 Q: Explain the form of *velles* and *complexa fuisses* (144–145).
-A: *velles* is a potential subjunctive ('you would have wished'); *complexa fuisses* is pluperfect subjunctive of a deponent ('you would have embraced'), an unreal wish about the past.
+A: *velles* is a potential subjunctive ('you would have wished'); *complexa fuisses* is pluperfect subjunctive of a deponent ('you would have embraced'), an unreal statement about the past: she did not do it.
 
 Q: What does *peti* mean in line 135, and what is it?
 A: 'Being attacked': the present passive infinitive of *petō*, in an accusative and infinitive after *vidit*.

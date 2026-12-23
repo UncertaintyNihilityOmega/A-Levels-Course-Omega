@@ -4,12 +4,10 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): all 78 chapters (30 packages) written; everything
-  reviewed except P24 and P26 to P30; no open REVIEW.md items. In review (run of Dec 23, 05:46 UTC): P24, P26, P27, P28.
-  Next: REVIEW P29, P30, then READER batches, FIX, REVIEW FINAL, assembly.
-  For the reviews: the depth of `lat.overview` (2,000 words; other courses 2,800–4,900) and of `lat.x.mock1` and
-  `lat.x.mock2` (2,300 and 1,850 words; the Italian mocks 6,000–7,600); Aeneid 4.436 and 4.449 (`packages/P24.md`);
-  the rehearsals of Papers 1 and 2 are the Writer's own (`packages/P27.md`); the points in `packages/P28.md`,
-  `P29.md` and `P30.md`; *tristis* or *trīstis* (f.words has the long i, the other chapters the short one).
+  reviewed except P29 and P30. Running (run of Dec 23, 05:46 UTC): REVIEW P29, P30 and FIX of the 2 open REVIEW.md items.
+  Next: READER batches (no READER.md yet; start at lat.overview), FIX, REVIEW FINAL, assembly.
+  For the review: the depth of `lat.x.mock1` and `lat.x.mock2` (2,300 and 1,850 words; the Italian mocks
+  6,000–7,600); the points in `packages/P29.md` and `P30.md`.
 - Kit: `widget --probe` now flags a widget that shows its own `.w-err` message at load (Dec 23).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.

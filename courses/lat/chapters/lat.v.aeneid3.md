@@ -306,11 +306,11 @@ On Paper 4, Section C has one essay question on your Group 4 text, worth **20 ma
 
 **Answer.** Only partly. Virgil gives us strong reasons to feel for him, but the poem keeps his suffering small beside the suffering he causes.
 
-**Argument 1: he is under orders.** English: Jupiter's command (219–237); the second dream (554–570). Latin: *Italiam non sponte sequor* (361); *me patris Anchisae … turbida terret imago* (351–353).
+**Argument 1: he is under orders.** English: Jupiter's command (219–237); the second warning, in a dream (554–570). Latin: *Italiam non sponte sequor* (361); *me patris Anchisae … turbida terret imago* (351–353).
 
 **Argument 2: he loves and suffers.** Latin: *curam sub corde premebat* (332); *magnoque animum labefactus amore* (395); the oak (441–449). English: Book 4 opens with his story that moved her (1–5).
 
-**Argument 3: he handles it badly.** Latin: the secret order (289–294); the denial of marriage (338–339). English: the flight by night (571–583); Dido's taken-in feelings at the banquet (1.709–722).
+**Argument 3: he handles it badly.** Latin: the secret order (289–294); the denial of marriage (338–339). English: the flight by night (571–583), after all the trust and kindness of Dido's welcome (1.613–642).
 
 **The other side.** A pious man could not do otherwise: *pius Aeneas* (393). Every delay is a betrayal of son and nation (354–355).
 

@@ -159,7 +159,7 @@ This is half of Paper 1 in size: **25 marks of Livy, 20 of Ovid and 5 of scansio
 > **Livy 1.7.5–7 (shortened)**\
 > <sup>1</sup> ibi cum eum cibo vinoque gravatum sopor oppressisset, pastor accola eius loci, nomine Cacus, ferox viribus, captus pulchritudine boum, … <sup>2</sup> aversos boves, eximium quemque pulchritudine, caudis in speluncam traxit. <sup>3</sup> Hercules ad primam auroram somno excitus cum gregem perlustrasset oculis et partem abesse numero sensisset, … agere porro armentum occepit. <sup>4</sup> inde cum actae boves quaedam ad desiderium, ut fit, relictarum mugissent, reddita inclusarum ex spelunca boum vox Herculem convertit. <sup>5</sup> quem cum vadentem ad speluncam Cacus vi prohibere conatus esset, ictus clava fidem pastorum nequiquam invocans morte occubuit.
 
-**Words.** Section 1: *sopor* sleep · *accola* someone who lives near · *ferox viribus* fierce in his strength · *boum* of the cattle (genitive plural of *bōs*). Section 2: *aversus* turned backwards · *eximium quemque* each of the finest · *cauda* tail · *spēlunca* cave. Section 3: *perlustrō* I look over carefully · *porro* onwards · *armentum* herd · *occepit* began. Section 4: *ad desiderium relictarum* out of longing for those left behind · *mugiō* I low (of cattle) · *redditus* given back, in reply. Section 5: *vādō* I go · *clava* club · *fides* here, help and protection · *nequiquam* in vain · *occumbō* I fall.
+**Words.** Section 1: *sopor* sleep · *accola* someone who lives near · *ferox viribus* fierce in his strength · *boum* of the cattle (genitive plural of *bōs*). Section 2: *aversus* turned backwards · *eximium quemque pulchritudine* each one that was outstanding in beauty · *cauda* tail · *spēlunca* cave. Section 3: *perlustrō* I look over carefully · *porro* onwards · *armentum* herd · *occepit* began. Section 4: *ad desiderium relictarum* out of longing for those left behind · *mugiō* I low (of cattle) · *redditus* given back, in reply. Section 5: *vādō* I go · *clava* club · *fides* here, help and protection · *nequiquam* in vain · *occumbō* I fall.
 
 :::try Section A: translate the five sections into English [25 marks]
 Q: [5 marks] Section 1: *ibi cum eum … pulchritudine boum*.
@@ -167,7 +167,7 @@ H: *cum … oppressisset* is a 'when' clause. What is the subject of *oppressiss
 A: 'There, when sleep had overcome him, heavy with food and wine, a herdsman who lived near that place, called Cacus, fierce in his strength, captivated by the beauty of the cattle, …' The subject of *oppressisset* is *sopor* ('sleep'), and *eum … gravatum* ('him weighed down') is its object. Major errors: making Hercules the subject ('when he overcame sleep'); giving *gravatum* to Cacus. Slight: 'seized by' for *captus* ('captivated by'). **5**
 Q: [5 marks] Section 2: *aversos boves … traxit*.
 H: *aversos* agrees with *boves*. Which way were the cattle facing?
-A: '… dragged the cattle backwards, all the finest ones, by their tails into a cave.' *aversos boves* are cattle turned the wrong way, so that their tracks would point away from the cave. Major: 'the cattle turned away from him' as if they fled; leaving out *caudis* ('by their tails'). Slight: 'the most beautiful one' for *eximium quemque* ('each of the finest'), since the cattle are already plural. **5**
+A: '… dragged the cattle backwards by their tails into a cave, choosing each one that was outstanding in beauty.' *aversos boves* are cattle turned the wrong way, so that their tracks would point away from the cave. 'All the most beautiful ones' for *eximium quemque pulchritudine* is just as good. Major: 'the cattle turned away from him' as if they fled; leaving out *caudis* ('by their tails') or *pulchritudine* ('in beauty'). Slight: 'the most beautiful one', since the cattle are already plural. **5**
 Q: [5 marks] Section 3: *Hercules ad primam … occepit*.
 H: *perlustrasset* and *sensisset* are both inside the *cum* clause. *partem abesse* is an indirect statement.
 A: 'Hercules, woken from sleep at first light, when he had looked over the herd with his eyes and noticed that part of the number was missing, … began to drive the herd onwards.' Major: translating *abesse* as 'to leave' with Hercules as subject; 'drive away' as if Hercules were stealing. Slight: 'had woken' for *excitus*. **5**
@@ -176,7 +176,7 @@ H: The main verb is *convertit*. Its subject is *vox* ('voice'), with everything
 A: 'Then, when some of the cows, as they were being driven away, lowed, as happens, out of longing for those left behind, the answering cry of the cows shut in the cave made Hercules turn round.' Major: taking *Herculem* as the subject; missing that the second group of cows is shut in the cave. Slight: 'some cattle' for *boves quaedam* (the feminine shows they are cows, but the sense hardly changes). **5**
 Q: [5 marks] Section 5: *quem cum vadentem … occubuit*.
 H: *quem* is a connecting relative: translate it as 'him' and ask who it is.
-A: 'When Cacus tried to stop him by force as he was going to the cave, Cacus was struck by the club and, calling in vain on the shepherds for help, fell dead.' *quem* is Hercules. The one struck is Cacus, since *ictus* ('struck') is nominative like the subject. Major: Hercules struck down; 'while he was trying' missed as *conatus esset* ('had tried' is slight). Slight: 'with a club' for 'by the club'. **5**
+A: 'When Cacus tried to stop him by force as he was going to the cave, Cacus was struck by the club and, calling in vain on the shepherds for help, fell dead.' *quem* is Hercules. The one struck is Cacus, since *ictus* ('struck') is nominative like the subject. 'Had tried' for *conatus esset* is exact, and 'with a club' for *clava* is right too. Major: Hercules struck down; leaving out *nequiquam* ('in vain'). Slight: 'attacked' for *ictus* ('struck'). **5**
 :::
 
 ### Section B: Ovid (25 marks)
@@ -212,12 +212,12 @@ Now translate lines 53–63.
 :::try Section B (a): translate lines 53–63 [20 marks]
 Q: [5 marks] Lines 53–55: *carpitur … summae*.
 H: *summae* agrees with a genitive singular two words before it. Verse puts an adjective far from its noun.
-A: 'A sloping path is climbed through the dumb silence, steep, dark, thick with black mist, and they were not far from the edge of the upper earth.' *arduus*, *obscurus* and *densus* all describe the path (*trames*). Major: 'the highest edge' with *summae* given to *margine* (the case does not fit); giving *densus* to the silence. Slight: 'we' or 'he climbs the path' for the passive *carpitur*, if the sense is kept. **5**
+A: 'A sloping path is climbed through the dumb silence, steep, dark, thick with black mist, and they were not far from the edge of the upper earth.' *arduus*, *obscurus* and *densus* all describe the path (*trames*). Major: 'the highest edge' with *summae* given to *margine* (the case does not fit); giving *densus* to the silence. 'They climb a path' for the passive *carpitur* is a fair paraphrase, because the story makes clear who is climbing. **5**
 Q: [5 marks] Lines 56–59: *hic … auras*.
 H: *ne deficeret* depends on *metuens* ('fearing that'). Ask who turns his eyes and who slips back.
 A: 'Here, afraid that she might give out, and eager to see her, her lover turned back his eyes; and at once she slipped back, and, stretching out her arms and struggling to be held and to hold, the unhappy woman caught at nothing but the yielding air.' Major: 'so that she would not fail' (this is a fear clause); making Orpheus slip back; missing the passive *prendi* ('to be held'). Accept Orpheus as the subject of *arripit* only if the rest of the sentence still makes sense. **5**
 Q: [5 marks] Lines 60–61: *iamque … amatam?*
-H: *non est … questa* is one verb, split by five words. *se amatam* needs an *esse*.
+H: *non est … questa* is one verb, split by three words. *se amatam* needs an *esse*.
 A: 'And now, dying for a second time, she made no complaint at all about her husband (for what could she complain of, except that she was loved?).' Major: taking *questa* as 'having asked'; 'why did she not complain' for *quid … quereretur* ('what could she complain of'); losing *amatam* ('that she had been loved'). **5**
 Q: [5 marks] Lines 62–63: *supremumque … est*.
 H: *quod* refers back to *vale*. *ille* is not the speaker.

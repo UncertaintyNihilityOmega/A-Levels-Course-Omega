@@ -43,6 +43,36 @@ OCR tests three things, its **assessment objectives**.
 
 Half the marks, then, are for the language itself, and Papers 1 and 2 are all language. That is why this course gives so much space to grammar.
 
+### The words you will hear
+
+Teachers and exam papers use a few words as if everybody knew them. Here they are.
+
+| Word | What it means |
+|---|---|
+| unseen | a passage of Latin that you have never met, to be translated in the exam |
+| set text | a part of a real Roman book that you study line by line before the exam |
+| comprehension | questions in English about a Latin passage |
+| composition | putting English into Latin; "prose composition" means ordinary writing, not poetry |
+| prose, verse | ordinary writing (Livy, Cicero); poetry (Virgil, Ovid) |
+| scansion | marking the long and short syllables of a line of verse, to show its rhythm |
+| accidence | the forms of words: the endings of nouns, adjectives and verbs |
+| syntax | how words and clauses fit together in a sentence |
+
+The word **section** has two uses. Papers are divided into Section A, B and so on; and a translation is cut by the examiners into short sections worth 5 marks each, marked one by one. The [Paper 1 guide](#lat.x.paper1) shows how.
+
+### What each paper needs
+
+Everything in Foundations and Grammar serves all four papers. After that the roads divide.
+
+| Paper | Chapters that prepare you | Then |
+|---|---|---|
+| 1 | [Method](#lat.s.method), [Livy](#lat.s.unseenprose), [scansion](#lat.s.scansion), [Ovid](#lat.s.unseenverse) | [guide](#lat.x.paper1), [mock](#lat.x.mock1) |
+| 2 | [Comprehension](#lat.s.comprehension), or composition [1](#lat.s.composition) and [2](#lat.s.composition2) | [guide](#lat.x.paper2), [mock](#lat.x.mock2) |
+| 3 | the four literature skills, [prose study](#lat.p.study), your two prose texts | [guide](#lat.x.paper3), [mock](#lat.x.mock3) |
+| 4 | the four literature skills, [verse study](#lat.v.study), your two verse texts | [guide](#lat.x.paper4), [mock](#lat.x.mock4) |
+
+In Paper 2 you answer one section only, so you need the comprehension chapter **or** the two composition chapters, not both. The Paper 2 guide has a short test to help you choose.
+
 ### Grade boundaries, June 2026
 
 Boundaries are set after each exam and change every year. These are the June 2026 figures, to give you an idea of the size of each grade.
@@ -78,6 +108,32 @@ This course serves the exams of **2027, 2028 and 2029**. For those years there a
 The numbers are chapters in the prose, and lines or poems in the verse. Where a passage starts or ends partway through a chapter, the set-text chapter says exactly where.
 
 **Cicero and the *Aeneid* appear twice**, as different parts, so some students study one author across two groups. Your school decides which texts you read; if you are studying alone, ask your exam centre before you buy books.
+
+### What the texts are about
+
+If you can choose, choose with your own taste, because you will live with these pages for a year. Length is no reason to prefer one: each prose text is about 1,900 to 2,000 words of Latin, and each verse text is between 224 and 236 lines.
+
+**Group 1, prose**
+
+- **Cicero, *pro Roscio Amerino*.** A murder trial of 80 BC. Sextus Roscius is accused of killing his own father, and the young Cicero says that the real criminals are the men who took the dead man's land. In these sections he wins over the jury and tells the story of the murder. Long, balanced sentences; good if you like arguments and detective stories.
+- **Nepos, *Hannibal*.** A short life of Rome's most dangerous enemy, from his oath as a boy to his death in exile, with battles, escapes and tricks. The sentences are mostly short, and the story moves fast.
+
+**Group 2, prose**
+
+- **Cicero, *pro Roscio Amerino*.** The next part of the same speech: Cicero takes the charge apart. Why would this son kill this father? Good for essays on persuasion.
+- **Tacitus, *Annals* 14.** Two stories from the reign of Nero: the revolt of Boudica in Britain, and the fall and death of Nero's young wife Octavia. Tacitus packs a great deal into few words, so the Latin is harder, and the judgements are sharp.
+- **Apuleius, *Metamorphoses* 6.** A fairy tale inside a novel. Psyche has lost her husband, the god Cupid, and his mother Venus sets her impossible tasks, the last one in the land of the dead. Rich, playful Latin with many unusual words.
+
+**Group 3, verse**
+
+- **Virgil, *Aeneid* 4.** Dido, queen of Carthage, falls in love with the Trojan Aeneas (lines 1–128), and later spends her last night awake and curses him as he sails away (529–629).
+- **Tibullus.** Three love poems. The poet stands outside a locked door, dreams of life in the country, and suffers at the hands of two women, Delia and then Nemesis. Smooth Latin, with quick changes of mood.
+
+**Group 4, verse**
+
+- **Virgil, *Aeneid* 4.** The middle of the same book: a god orders Aeneas to leave, he and Dido quarrel, and she plans her death.
+- **Lucretius, *De Rerum Natura* 1.** Science in verse. Lucretius wants to free his reader from the fear of gods and death by showing that everything is made of atoms and empty space. Good if you like ideas; the argument needs patience.
+- **Ovid, *Metamorphoses* 7.** Medea falls in love with Jason, argues with herself, and turns into the most powerful witch in Greek story. Quick, clear and witty.
 
 :::warn Check your year
 These texts are for 2027, 2028 and 2029 only. From **2030 to 2032** the set texts change. The new lists include Cicero's speeches against Catiline or Livy 2.9–14 in Group 1; Cicero, Tacitus' *Agricola* or Petronius in Group 2; *Aeneid* 7 or Propertius in Group 3; and *Aeneid* 12, Horace's *Odes* or Ovid's *Amores* in Group 4. If you sit the exam in 2030 or later, use the language chapters here, which will still serve you, but not the set-text chapters.
@@ -118,6 +174,26 @@ You must be based in the UK and need an approved exam centre that will accept yo
 :::
 
 **How long will it take?** OCR gives the qualification a total time of 360 hours, which includes lessons and private study. The chapter times on this site, for Foundations, Grammar, the skills and one text from each group, add up to roughly 250 to 300 hours; practice papers come on top. Over two school years, that is about four or five hours a week.
+
+### Two years at a glance
+
+This is the beginner's route on one page. A plan week by week, and a faster one for a single year, are in [How to learn Latin to A* standard](#lat.howto).
+
+| When | What you do | What you can do by the end |
+|---|---|---|
+| Year 1, autumn | Foundations | read short sentences; name the case of a noun |
+| Year 1, winter to spring | Grammar | read long sentences; know every kind of clause |
+| Year 1, spring to summer | unseens, scansion, literature skills | translate a passage of Livy or Ovid with a word list |
+| Year 2, autumn | both prose set texts; an unseen a week | translate your prose texts without help |
+| Year 2, winter to early spring | both verse set texts; an unseen a week | quote and discuss all four texts |
+| Year 2, spring | Paper 2, guides, mixed practice, mocks | finish each paper in its time |
+| May and June | the four papers | |
+
+Two things run through every week from the first to the last: a few new words a day, and a few lines of Latin a day.
+
+:::warn Three ways to lose time
+**Starting the set texts too early.** Without participles, infinitives and the subjunctive you will learn a translation by heart, and not the Latin. **Leaving vocabulary to the end.** No dictionary is allowed in any paper, and words cannot be learned in a week. **Reading about Latin instead of reading Latin.** Close the chapter and write the forms or the translation yourself, then check.
+:::
 
 ## The map: 78 chapters
 

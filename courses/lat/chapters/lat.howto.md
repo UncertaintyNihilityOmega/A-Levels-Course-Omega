@@ -2,7 +2,7 @@
 @title How to learn Latin to A* standard
 @level guide
 @paper OCR A Level Latin (H443), all four papers
-@time 2 hours
+@time 1 hour
 @summary The habits that make Latin stick: testing yourself, spacing, mixing and reading aloud, a system for words and forms, ten lines a day, an error log, how to use this site, a two-year and a one-year plan week by week, what to do when you are stuck, and how to use translations, dictionaries and AI honestly.
 
 :::why
