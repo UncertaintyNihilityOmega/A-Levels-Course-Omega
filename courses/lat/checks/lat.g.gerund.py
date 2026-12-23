@@ -59,7 +59,7 @@ n = quotes(md, 'livy', 'met', 'ars', 'seneca-ep', 'nepos-hannibal', 'annals', 'r
     'milites urbem captum venerunt', 'milites urbem capturi venerunt', 'milites missi sunt qui urbem caperent', 'dux nuntios pacem petitum misit',
     'urbs nobis defendenda est', 'consuli statim Roma discedendum erat', 'captivos militibus custodiendos tradidit', 'facile est dictu, difficile factu',
     'milites venerunt urbem capere', 'urbs nobis defendendum est', 'a nobis civibus parendum est', 'nobis civibus parendum est', 'mihi domum redeundum est',
-    'dux pacis petendae causa legatos misit', 'urbs a militibus diu defendenda erat', 'rex captivos in carcerem custodiendos misit',
+    'dux pacis petendae causa legatos misit', 'urbs militibus diu defendenda erat', 'rex captivos in carcerem custodiendos misit',
     'legendo et scribendo multa didicit', 'liberi regem visum venerunt', 'militibus muri defendendi erant ut urbem servarent',
     'militibus ad urbem servandam muri defendendi erant', 'milites muros defendere debebant'])
 assert n >= 40, n

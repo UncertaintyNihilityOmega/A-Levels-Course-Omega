@@ -247,7 +247,7 @@
     "id": "h4",
     "ref": "Livy 2.10.4, section 5 of the Horatius passage",
     "la": "si transitum pontem a tergo reliquissent, iam plus hostium in Palatio Capitolioque quam in Ianiculo fore.",
-    "words": "trānsitus crossing · tergum back · plus hostium more of the enemy · Palātium the Palatine hill · Capitōlium the Capitol · fore = futurum esse, to be going to be",
+    "words": "trānseō, trānsīre, trānsiī, trānsitus I cross · tergum back · plus hostium more of the enemy · Palātium the Palatine hill · Capitōlium the Capitol · fore = futurum esse, to be going to be",
     "tokens": [
      "if",
      "they",
@@ -280,9 +280,9 @@
        ]
       ],
       "kind": "major",
-      "name": "wrong meaning and construction",
-      "la": "transitum pontem … reliquissent",
-      "why": "*transitum* is a noun, 'the crossing', and *pontem* is in apposition: the verb is *reliquissent* 'left behind'. 'Had crossed' makes up a verb that is not there. Major."
+      "name": "a word left out",
+      "la": "reliquissent",
+      "why": "*transitum* agrees with *pontem* ('the bridge, once crossed'); the verb *reliquissent* 'left behind' has been lost. Major."
      },
      {
       "spans": [
@@ -334,7 +334,7 @@
     ],
     "mark": 2,
     "whymark": "Three major errors in one short section: less than half is right, so 2.",
-    "fix": "that if they left the crossing, the bridge, behind them, there would soon be more of the enemy on the Palatine and the Capitol than on the Janiculum."
+    "fix": "that if they crossed the bridge and left it behind them, there would soon be more of the enemy on the Palatine and the Capitol than on the Janiculum."
    },
    {
     "id": "h5",

@@ -197,7 +197,7 @@ Now write. Do it a section at a time, and read it as English each time.
 2. 'The story goes that, when the shallow water had left the floating tray in which the boys had been put out stranded on dry ground,'
 3. 'a thirsty she-wolf from the mountains round about had turned her course towards the crying of the boys;'
 4. 'that she had offered her lowered teats to the babies so gently that the keeper of the royal flock found her licking the boys with her tongue –'
-5. 'Faustulus, they say, was his name –; and that they had been given by him to his wife Larentia to be brought up.'
+5. 'Faustulus, they say, was his name –; and that they had been taken by him to the farm buildings and given to his wife Larentia to be brought up.'
 
 Three choices made the English better. *cum … destituisset* is 'when … had left … stranded', not 'with … having left'. *lambentem* is 'found her licking', a participle turned into a second action. *tenet fama* is 'the story goes': English does not say that stories hold. All three are accepted renderings, because the sense is kept and the construction is right.
 
@@ -219,7 +219,7 @@ OCR prints an English title and an introduction with every unseen, and the exami
 
 1. **It names the people.** If the introduction says "the consul Paullus and the tribune Lentulus", a Latin form such as *consulem* or *tribunus militum* is a word you already know, and a Latin name in the dative is a person you already know.
 2. **It gives you the plot, so you can test a guess.** A candidate who has read "the dying consul refuses help" will not translate a line in which the consul runs away.
-3. **It gives you the mood.** The title "The death of a consul" tells you to expect speech, grief, soldiers and a hero. You will not be surprised by *macte virtute esto*.
+3. **It gives you the mood.** The title "The death of a consul" tells you to expect speech, grief, soldiers and a hero. You will not be surprised by *macte virtute esto* ('well done for your courage!').
 
 :::eg The introduction does the work of a dictionary
 Suppose the title is "A refusal" and the introduction says "A tribune offers his horse to a wounded consul". The passage has *cape hunc equum* (Livy 22.49.7), and you do not know *cape*.
@@ -283,7 +283,7 @@ Sooner or later a word will resist all five tools. Do not leave a gap. A gap is 
 - **Guess a word that fits the grammar and the story.** If the Latin word is a noun that the story needs, put a noun. If the verb is surely 'something to do with running', write 'rushed' and not nothing.
 - **A word close to the right meaning is usually only a slight error.** 'Hurried' for 'rushed' costs little. A wrong meaning that changes the sense is a major one, so a guess must be sensible.
 - **Keep the construction right.** If you cannot find the meaning but you can see that the clause is a result clause or an ablative absolute, translate it as one with your best word in it. A wrong construction is a major error. A wrong word in a right construction is a slight one.
-- **Never leave a word out.** Omitting a small word is a slight error only for *sed*, *tamen*, *igitur* and *autem*. Leaving out any other word is major.
+- **Never leave a word out.** Leaving out *autem* is ignored; leaving out *sed*, *tamen* or *igitur* is a slight error. Leaving out any other word is major.
 
 :::warn A guess must pass two tests
 Does it fit the grammar (an accusative noun cannot be 'went')? Does it fit the story (the consul does not 'celebrate' while dying)? If a guess fails either test, try again. Examiners' reports say that first thoughts are more often right than late changes: guess once, test once, and move on.
@@ -342,7 +342,7 @@ A section is marked on how much of the sense you give, in correct English. The m
 2. **Turn participles into clauses when the English needs it.** 'Having been struck, he fell' is awkward; 'struck, he fell' or 'he was struck and fell' is better. See [Participles and the ablative absolute](#lat.g.participles).
 3. **Put the verb after the subject.** Latin puts the verb last; English does not. 'The consul the lines of the enemy broke' is Latin order, and it is wrong in English.
 4. **Replace the dull word 'thing'.** *res* means 'thing', but English wants 'matter', 'event', 'affair', 'situation', 'state', 'power', 'fortune', 'property' or 'cause', whichever fits. The same goes for 'make', 'do' and 'get'.
-5. **Keep the little words.** *tamen* 'however', *igitur* 'therefore', *sed* 'but', *quidem* 'indeed' are slight errors if lost. *autem* may be dropped without penalty.
+5. **Keep the little words.** *tamen* 'however', *igitur* 'therefore' and *sed* 'but' are slight errors if lost, and *quidem* 'indeed' a major one. *autem* may be dropped without penalty.
 6. **A literal version that reads well is the right answer.** Examiners said so in 2025. Do not improve what is already natural.
 7. **A passive may become active** if the agent is clear. Do not lose an agent that is stated.
 
@@ -401,7 +401,7 @@ The test is the proportion of the sense that you convey. A "slight" or "major" e
 | a word close to the right meaning | a wrong meaning that changes the sense |
 | leaving out *sed*, *tamen* or *igitur* | leaving out any other word |
 | singular for plural where it hardly matters | wrong number where it matters; a wrong case |
-| active turned to passive with the agent lost and the sense weakened | (allowed if the agent is kept or obvious) |
+| active turned to passive with the agent lost and the sense weakened (no error if the agent is kept or obvious) | — |
 
 Four more rules from the mark schemes: omitting *autem* is ignored; a successful paraphrase of a construction is not an error; a repeated error counts once; and a mixture of present and past for historic presents counts once, as slight.
 
@@ -418,8 +418,8 @@ Try it with the keyboard: the words are buttons, so Tab moves from word to word 
 ## Practice
 
 :::try Verbs first
-Q: Do pass 2 only. Find the verbs and say which is the main one: *ubi spectaculi tempus venit deditaeque eo mentes cum oculis erant, tum ex composito orta vis, signoque dato iuventus Romana ad rapiendas virgines discurrit* (Livy 1.9.10; *spectāculum* 'show', *dēditus* 'devoted to', *ex compositō* 'by arrangement', *orior, orīrī, ortus sum* 'I arise', *signum* 'signal', *iuventūs* 'the young men', *discurrō* 'I run in all directions').
-A: *venit* and *erant* belong to the clause with *ubi*. *orta* is a perfect participle with *est* left out ('arose'). *discurrit* is the main verb, and the whole sentence leads up to it. *deditae* is a participle with *mentes*, *dato* is a participle in an ablative absolute with *signo*, and *rapiendas* is a gerundive with *virgines*.
+Q: Do pass 2 only. Find the verbs and say which are the main ones: *ubi spectaculi tempus venit deditaeque eo mentes cum oculis erant, tum ex composito orta vis, signoque dato iuventus Romana ad rapiendas virgines discurrit* (Livy 1.9.10; *spectāculum* 'show', *dēditus* 'devoted to', *ex compositō* 'by arrangement', *orior, orīrī, ortus sum* 'I arise', *signum* 'signal', *iuventūs* 'the young men', *discurrō* 'I run in all directions').
+A: *venit* and *erant* belong to the clause with *ubi*. There are two main verbs: *orta* (*est*), a perfect with *est* left out ('violence broke out'), and *discurrit*, to which the whole sentence leads. *deditae* is a participle with *mentes*, *dato* is a participle in an ablative absolute with *signo*, and *rapiendas* is a gerundive with *virgines*.
 
 Q: Find the verbs of *id factum magnae parti peditum Romanorum conspectum abeuntis Albani exercitus intersaepsit* (Livy 1.27.9; *factum* 'done', *magnae parti* 'to a great part', *pedes, peditis* 'foot soldier', *cōnspectus* 'sight', *abeō* 'I go away', *Albānus* 'of Alba', *intersaepiō, intersaepsī* 'I shut off').
 A: One verb only: *intersaepsit* 'shut off'. *factum* is a participle with *id* ('this, having been done') and *abeuntis* is a participle with *exercitus*. The subject of *intersaepsit* is *id factum*.
@@ -467,11 +467,11 @@ Section 2 (*cum … crevisse*): 'When they had seen the site, the walls and the 
 
 Q: [15 marks] ★★★ The war over the abducted women has reached its climax. Translate: *tum Sabinae mulieres, quarum ex iniuria bellum ortum erat, crinibus passis scissaque veste victo malis muliebri pavore ausae se inter tela volantia inferre, ex transverso impetu facto dirimere infestas acies* (Livy 1.13.1). (*iniūria* 'wrong', *bellum* 'war', *orior, orīrī, ortus sum* 'I arise', *crīnis* 'hair', *pandō, pandere, pandī, passus* 'I spread out, let down', *scindō, scindere, scidī, scissus* 'I tear', *vestis* 'dress', *vincō, vincere, vīcī, victus* 'I conquer', *malum* 'trouble', *muliebris* 'of women', *pavor* 'fear', *audeō, audēre, ausus sum* 'I dare', *tēlum* 'missile', *volō, volāre* 'I fly', *īnferō* 'I carry in', *ex trānsversō* 'from the side', *impetus* 'charge', *dirimō, dirimere* 'I break up', *īnfestus* 'hostile', *aciēs* 'battle line')
 H: There are six participles. Which one agrees with *mulieres*, which one with *tela*, and which four are in ablative absolutes?
-H: *ausae* is the perfect participle of a semi-deponent verb: how do you translate it when it governs an infinitive?
+H: *ausae* is the perfect participle of a semi-deponent verb, here with *sunt* left out: how do you translate it when it governs an infinitive?
 A: Section 1 (*tum … erat*): 'Then the Sabine women, from whose wrong the war had arisen,' **5**
 Section 2 (*crinibus … inferre*): 'with their hair let down and their clothes torn, their womanly fear overcome by their sufferings, dared to throw themselves between the flying missiles' **5**
-Section 3 (*ex transverso … acies*): 'and, charging in from the side, to break up the hostile lines.' **5**
-The four ablative absolutes are *crinibus passis* ('with their hair let down'), *scissa veste* ('with their dress torn'), *victo … pavore* ('their fear having been overcome') and *impetu facto* ('having made a charge'). *ausae* goes with *mulieres* and is active. A good version turns the absolutes into 'with …' phrases or into a second verb. Making *dirimere* a finite verb ('the women broke up') would be a major error: it is an infinitive that depends on *ausae*.
+Section 3 (*ex transverso … acies*): 'and, charging in from the side, broke up the hostile lines.' **5**
+The four ablative absolutes are *crinibus passis* ('with their hair let down'), *scissa veste* ('with their dress torn'), *victo … pavore* ('their fear having been overcome') and *impetu facto* ('having made a charge'). *ausae* goes with *mulieres* and is active. A good version turns the absolutes into 'with …' phrases or into a second verb. *ausae* is *ausae* (*sunt*) 'dared', with *inferre*; *dirimere* is a historic infinitive, 'they broke up', as in [Indirect commands and questions](#lat.g.commands). 'Dared … to break up' is also accepted.
 :::
 
 :::try Stretch for A*

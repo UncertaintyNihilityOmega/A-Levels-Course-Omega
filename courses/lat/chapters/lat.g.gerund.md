@@ -108,14 +108,14 @@ Livy's first book is full of them. When the Trojans land and begin to plunder, t
 
 After the death of Mettius Fufetius, Rome's king turns on his city Alba: *inter haec iam praemissi Albam erant equites, qui multitudinem traducerent Romam. legiones deinde ductae ad diruendam urbem* (Livy 1.29.1). *praemittō, praemissus* 'I send ahead', *eques, equitis* 'horseman', *multitūdō* 'population', *trādūcō* 'I bring across', *legiō* 'legion', *dūcō, ductus* 'I lead'. 'Meanwhile horsemen had already been sent ahead to Alba to bring the people across to Rome. Then the legions were led to destroy the city.' The *qui … traducerent* clause is a purpose clause, 'who were to bring across'.
 
-The phrase *belli inferendi memoria* in the plague sentence above is the genitive case: *bellum* 'war', *belli* 'of war', *inferendi* agreeing with it: 'the memory of making war'. The words *vestri adhortandi causa* are from Scipio's speech to his army: *non vereor, ne quis me haec vestri adhortandi causa magnifice loqui existimet* (Livy 21.41.1). *vereor* 'I fear', *haec* 'these things', *adhortor* 'I encourage', *magnificē* 'grandly', *loquor* 'I speak', *existimō* 'I think'. 'I am not afraid that anyone will think that I say this in grand style for the sake of encouraging you.' *vestri* is the genitive of 'you' (plural). With the pronoun genitives *mei*, *nostri*, *tui*, *vestri* and *sui* the gerundive stays in the form *-ndī* whatever the gender or number of the people: it does not agree like an adjective, it just follows the fixed pronoun. The exiled Hannibal learns that Roman envoys have come to Carthage, and decides they are after him: *hos Hannibal ratus sui exposcendi gratia missos, priusquam iis senatus daretur, navem ascendit clam atque in Syriam ad Antiochum perfugit* (Nepos, *Hannibal* 7.6; a set text for 2027, 2028 and 2029). *reor, rērī, ratus sum* 'I think', *exposcō* 'I demand', *mittō, missus* 'I send', *priusquam* 'before', *senātus* 'senate', *nāvis* 'ship', *ascendō* 'I board', *clam* 'secretly', *Syria* 'Syria', *Antiochus* 'King Antiochus', *perfugiō* 'I flee to'. 'Thinking that they had been sent to demand him, he boarded a ship in secret, before the senate gave them a hearing, and fled to Antiochus in Syria.'
+The phrase *belli inferendi memoria* in the plague sentence above is the genitive case: *bellum* 'war', *belli* 'of war', *inferendi* agreeing with it: 'the memory of making war'. The words *vestri adhortandi causa* are from Scipio's speech to his army: *non vereor, ne quis me haec vestri adhortandi causa magnifice loqui existimet* (Livy 21.41.1). *vereor* 'I fear', *haec* 'these things', *adhortor* 'I encourage', *magnificē* 'grandly', *loquor* 'I speak', *existimō* 'I think'. 'I am not afraid that anyone will think that I say this in grand style for the sake of encouraging you.' *vestri* is the genitive of 'you' (plural). With the pronoun genitives *mei*, *nostri*, *tui*, *vestri* and *sui* the gerundive stays in the form *-ndī* whatever the gender or number of the people: it does not agree like an adjective, it just follows the fixed pronoun. The exiled Hannibal learns that Roman envoys have come to Carthage, and decides they are after him: *hos Hannibal ratus sui exposcendi gratia missos, priusquam iis senatus daretur, navem ascendit clam atque in Syriam ad Antiochum perfugit* (Nepos, *Hannibal* 7.6; a set text for 2027, 2028 and 2029). *reor, rērī, ratus sum* 'I think', *exposcō* 'I demand', *mittō, missus* 'I send', *priusquam* 'before', *senātus* 'senate', *senātum dare* 'to give a hearing before the senate' (literally *priusquam iīs senātus darētur* is 'before the senate was granted to them'), *nāvis* 'ship', *ascendō* 'I board', *clam* 'secretly', *Syria* 'Syria', *Antiochus* 'King Antiochus', *perfugiō* 'I flee to'. 'Thinking that they had been sent to demand him, he boarded a ship in secret, before the senate gave them a hearing, and fled to Antiochus in Syria.'
 
 ### When there is no attraction
 
 Latin does not use attraction in three cases.
 
 1. **The verb has no object.** *praedandi causa* 'for the sake of plundering' is a plain gerund. So is *ad pugnandum* 'for fighting'.
-2. **The object is a pronoun or a neuter word.** A neuter pronoun or adjective (*multa*, *omnia*, *aliquid*) stays accusative after the gerund: *multa legendo* 'by reading many things'. Livy keeps a personal pronoun as an accusative too. King Tarquinius arrives late at a meeting of the Latin peoples, and explains that he was chosen to settle a quarrel between a father and a son and was held up *cura reconciliandi eos in gratiam* (Livy 1.50.8). *reconciliō* 'I reconcile', *in grātiam* 'into friendship'. 'By his concern to reconcile them.' The pronoun *eos* is an accusative, the object of the gerund, not an adjective agreeing with a gerundive.
+2. **The object is a neuter pronoun or adjective, and sometimes a personal pronoun.** A neuter pronoun or adjective (*multa*, *omnia*, *aliquid*) stays accusative after the gerund: *multa legendo* 'by reading many things'. Livy keeps a personal pronoun as an accusative too. King Tarquinius arrives late at a meeting of the Latin peoples, and explains that he was chosen to settle a quarrel between a father and a son and was held up *cura reconciliandi eos in gratiam* (Livy 1.50.8). *reconciliō* 'I reconcile', *in grātiam* 'into friendship'. 'By his concern to reconcile them.' The pronoun *eos* is an accusative, the object of the gerund, not an adjective agreeing with a gerundive. A personal pronoun may also take the gerundive, as in *vestri adhortandi* and *sui exposcendi* above.
 3. **The verb takes a case other than the accusative.** *ūtor* 'I use' and *fruor* 'I enjoy' take the ablative, *pāreō* 'I obey' the dative. The gerund keeps that case: *armis utendi* 'of using weapons', with the ablative *armis*. (The gerundive of such a verb exists, but it is used only impersonally, as the obligation section shows.)
 
 Do not worry about telling the rare plain gerund from the attracted one when reading. The test is simple: **if a *-nd-* word is next to a noun and agrees with it, it is a gerundive**. If it stands alone with *-um, -ī, -ō* (neuter singular), it is a gerund.
@@ -158,7 +158,7 @@ The tense of **sum** tells you when the duty was or will be.
 
 ### Personal: the gerundive agrees
 
-Ovid's lover has to find a woman before he can win her. Where? The book says: *haec tibi non tenues veniet delapsa per auras: quaerenda est oculis apta puella tuis* (Ovid, *Ars Amatoria* 1.43–44). *tenuis* 'thin', *aura* 'air', *dēlābor, dēlāpsus sum* 'I glide down', *quaerō* 'I seek', *oculus* 'eye', *aptus* 'suited', *puella* 'girl'. 'She will not come gliding down to you through the thin air: a girl suited to your eyes must be sought.' *quaerenda* agrees with *puella*, nominative singular feminine. *tuis oculis* is the dative of the agent: 'by your eyes', here 'for your eyes'.
+Ovid's lover has to find a woman before he can win her. Where? The book says: *haec tibi non tenues veniet delapsa per auras: quaerenda est oculis apta puella tuis* (Ovid, *Ars Amatoria* 1.43–44). *tenuis* 'thin', *aura* 'air', *dēlābor, dēlāpsus sum* 'I glide down', *quaerō* 'I seek', *oculus* 'eye', *aptus* 'suited', *puella* 'girl'. 'She will not come gliding down to you through the thin air: a girl suited to your eyes must be sought.' *quaerenda* agrees with *puella*, nominative singular feminine. *tuīs oculīs* goes with *apta* ('suited to your eyes', a dative after the adjective); the person who must do the seeking, 'you', is not stated.
 
 ### Impersonal: the dative of agent
 
@@ -170,7 +170,7 @@ Seneca's *Letters* have two lovely pairs. On true friendship: *post amicitiam cr
 
 ### A verb that takes the dative
 
-Hannibal tells Scipio at Zama that good luck should be trusted least: *maximae cuique fortunae minime credendum est* (Livy 30.30.18). *maximus* 'greatest', *quisque* 'each', *fortūna* 'fortune', *minimē* 'least', *crēdō* (+ dative) 'I trust'. 'In every very great fortune one must trust least.' (*maximae cuique* with a superlative is 'the greater the fortune, the less …'.) *credendum est* is impersonal because *credo* takes the dative: *fortunae* is that dative, not the agent. When both a thing and a person are in the dative, Latin puts the agent in the ablative with **ab**, to avoid confusion: *a nobis fortunae non credendum est* 'we must not trust fortune' (ours).
+Hannibal tells Scipio at Zama that good luck should be trusted least: *maximae cuique fortunae minime credendum est* (Livy 30.30.18). *maximus* 'greatest', *quisque* 'each', *fortūna* 'fortune', *minimē* 'least', *crēdō* (+ dative) 'I trust'. 'One must trust every very great fortune least.' (*quisque* with superlatives, as in *maximae cuique … minimē*, means 'the greater …, the less …'.) *credendum est* is impersonal because *credo* takes the dative: *fortunae* is that dative, not the agent. When both a thing and a person are in the dative, Latin puts the agent in the ablative with **ab**, to avoid confusion: *a nobis fortunae non credendum est* 'we must not trust fortune' (ours).
 
 ### Past, future and indirect statement
 
@@ -242,7 +242,7 @@ Three small things to take on trust for now. *oppugnatum* is a supine ('to attac
 1. *pro … veniunt*: 'In return for these favours they follow a raging young man and come to attack our country.' **5/5**
 2. *atque … certamen*: 'And if only this struggle were for you only for glory and not for safety.' **5/5**
 3. *non … pugnandum*: 'It is not about the possession of Sicily and Sardinia, which were once at stake, but you must fight for Italy.' **5/5**
-4. *nec est … praesidia*: 'There is no other army at our back to stand in the enemy's way if we do not win, and there are no other Alps while the enemy crosses which new defences could be prepared.' **5/5**
+4. *nec est … praesidia*: 'There is no other army at our back to stand in the enemy's way if we do not win, and there are no second Alps for them to cross while new defences are got ready.' **5/5**
 5. *hic … pugnemus*: 'We must make our stand here, soldiers, as if we were fighting before the walls of Rome.' **5/5**
 
 The two gerundive sentences carry the speech: *pugnandum* in section 3 and *obstandum* in section 5 say what the soldiers **must** do. Neither is 'being fought' or 'standing'.
@@ -277,7 +277,7 @@ Cyane's reproach in the verse passage above has a second half, where the nymph s
 3. Lines 416–418: *quodsi componere magnis parva mihi fas est*: 'but if I may compare small things with great', an open condition (*fas est* is indicative). *et me dilexit Anapis*: 'Anapis loved me too'. *exorata tamen*: 'but (I was) won over by prayers'. *nec, ut haec, exterrita nupsi*: 'and I did not marry, frightened, like her' (*ut haec* is a comparison, 'as she').
 :::
 
-Tacitus puts the same grammar into a speech of defiance. The Britons' queen, Boudica, says what she has decided (Annals 14.35, translated above): *id mulieri destinatum: viverent viri et servirent* (Tacitus, *Annals* 14.35). *id* 'this', *mulier, mulieris* 'woman', *dēstinātum* 'decided', *vir* 'man', *vīvō* 'I live', *serviō* 'I am a slave'. 'This was a woman's resolve: let the men live and be slaves.' *destinatum* is a perfect passive participle with *est* left out, and *viverent … servirent* are jussive subjunctives in reported speech: 'let the men live and be slaves, if they like'. After the double obligation of the sentence before it (*vincendum … cadendum*), the queen's own choice has no gerundive in it at all.
+Tacitus puts the same grammar into a speech of defiance. The Britons' queen, Boudica, says what she has decided (Annals 14.35, translated above): *id mulieri destinatum: viverent viri et servirent* (Tacitus, *Annals* 14.35). *id* 'this', *mulier, mulieris* 'woman', *dēstinātum* 'decided', *vir* 'man', *vīvō* 'I live', *serviō* 'I am a slave'. 'This was a woman's resolve: let the men live and be slaves.' *destinatum* is a perfect passive participle with *esse* left out (the words are still part of the reported speech), and *viverent … servirent* are jussive subjunctives in reported speech: 'let the men live and be slaves, if they like'. After the double obligation of the sentence before it (*vincendum … cadendum*), the queen's own choice has no gerundive in it at all.
 
 ## The supine
 
@@ -295,7 +295,7 @@ The supine has only two forms. It is the accusative or the ablative of a verbal 
 
 *-um* says **purpose** after a verb of **motion**: *veniō* 'I come', *eō* 'I go', *mittō* 'I send'. It can take an object.
 
-1. After a long war, Porsinna, the king of Clusium, withdraws from Rome and sends his son to attack a town nearby: *cum parte copiarum filium Arruntem Ariciam oppugnatum mittit* (Livy 2.14.5). *pars* 'part', *cōpiae* 'forces', *fīlius* 'son', *Arrūns, Arruntis* 'Arruns', *Aricia* 'Aricia' (a town; *Ariciam* is the accusative of the place to which), *mittō* 'I send'. 'With part of his forces he sends his son Arruns to attack Aricia.' *oppugnatum* is the supine, and it has an object, *Ariciam*.
+1. After a long war, Porsinna, the king of Clusium, withdraws from Rome and sends his son to attack a town nearby: *cum parte copiarum filium Arruntem Ariciam oppugnatum mittit* (Livy 2.14.5). *pars* 'part', *cōpiae* 'forces', *fīlius* 'son', *Arrūns, Arruntis* 'Arruns', *Aricia* 'Aricia' (a town), *mittō* 'I send'. 'With part of his forces he sends his son Arruns to attack Aricia.' *oppugnatum* is the supine, and it has an object, *Ariciam*.
 2. When a plague kills many Romans, the senate sends the people to the gods: *iussi cum coniugibus ac liberis supplicatum ire pacemque exposcere deum* (Livy 3.7.7). *iubeō, iussī, iussus* 'I order', *coniūnx, coniugis* 'wife', *līberī* 'children', *supplicō* 'I make supplication', *eō, īre* 'I go', *pācem exposcō* 'I demand peace', *deum* 'of the gods' (= *deōrum*). 'They were ordered to go with their wives and children to make supplication and ask the gods for peace.' *supplicatum* is the supine, after *ire*.
 3. Ovid, in the first book of his advice for lovers, describes the theatre as a hunting ground: the women *spectatum veniunt, veniunt spectentur ut ipsae* (*Ars Amatoria* 1.99). *spectō* 'I watch', *veniō* 'I come'. 'They come to watch, they come so that they themselves may be watched.' The poet first writes a supine, *spectatum*, then a purpose clause, *ut spectentur* (Ovid puts the *ut* after the verb it introduces, which poets may do). Both mean 'in order to' and one line is enough to show you that Latin has more than one way.
 
@@ -311,7 +311,7 @@ A gerund and a supine are not the same. *dictu* is a supine after *incredibile*,
 
 ## Writing it: composition
 
-In Paper 2 Section B you may be asked for 'in order to', 'must' and 'worth'. Here are your tools.
+In Paper 2 Section B you may be asked for 'in order to' and 'must'. Here are your tools.
 
 :::key Six ways to say purpose
 | Way | Example: 'The soldiers came to capture the city.' |
@@ -395,8 +395,8 @@ A: 'The soldiers were ready to fight (for fighting).' Gerund after *ad*.
 Q: Translate: *dux pacis petendae causa legatos misit.* (*dux* 'leader', *pāx, pācis* 'peace', *petō* 'I ask for', *lēgātus* 'envoy')
 A: 'The leader sent envoys to ask for peace.' *petendae* agrees with *pacis*: attraction.
 
-Q: Translate: *urbs a militibus diu defendenda erat.* (*urbs* 'city', *diū* 'for a long time', *dēfendō* 'I defend')
-A: 'The city had to be defended by the soldiers for a long time.' *a militibus* is the agent: an *a* + ablative, not a dative.
+Q: Translate: *urbs militibus diu defendenda erat.* (*urbs* 'city', *diū* 'for a long time', *dēfendō* 'I defend')
+A: 'The city had to be defended by the soldiers for a long time.' *militibus* is the dative of agent.
 
 Q: Translate: *rex captivos in carcerem custodiendos misit.* (*rēx* 'king', *captīvus* 'prisoner', *carcer* 'prison', *custōdiō* 'I guard')
 A: 'The king sent the prisoners to prison to be guarded.' *custodiendos* agrees with *captivos*.
@@ -418,7 +418,7 @@ A: Dative. **1** After *opportunus*: 'for building a post'. Translation: 'That p
 
 Q: [4 marks] ★★ Decius, a military tribune, addresses the army: *hoc silentium, milites … omisso militari adsensu in me audiendo servandum est* (Livy 7.35.2). (*silentium* 'silence', *omittō, omissus* 'I give up', *mīlitāris* 'of soldiers', *adsēnsus* 'shout of approval', *in mē audiendō* 'in listening to me', *servō* 'I keep'.)
 H: What does *servandum* agree with? Is *in me audiendo* a gerund or a gerundive?
-A: 'This silence, soldiers, must be kept, with the soldiers' shout of approval given up, while you listen to me.' **4** (1 for 'must be kept', 1 for *silentium* as the subject, 1 for the ablative absolute, 1 for 'in listening to me'). *servandum* agrees with *silentium*. *in me audiendo* is a gerund with an accusative pronoun as object: when the object is a pronoun like *me*, there is no attraction.
+A: 'This silence, soldiers, must be kept, with the soldiers' shout of approval given up, while you listen to me.' **4** (1 for 'must be kept', 1 for *silentium* as the subject, 1 for the ablative absolute, 1 for 'in listening to me'). *servandum* agrees with *silentium*. *in mē audiendō* is a gerundive by attraction: after *in*, *mē* is ablative and *audiendō* agrees with it, literally 'in me being listened to'.
 
 Q: [5 marks] ★★ Seneca explains the saying that the wise man is self-sufficient: *distinguendum autem est, quid et quatenus vox ista promittat; se contentus est sapiens ad beate vivendum, non ad vivendum* (Seneca, *Letters* 9.13). (*distinguō* 'I distinguish', *autem* 'but', *quid* 'what', *quatenus* 'how far', *vōx* 'saying', *prōmittō* 'I promise', *contentus* 'content (+ ablative)', *sapiēns* 'the wise man', *beātē* 'happily', *vīvō* 'I live'.)
 H: *distinguendum est* is impersonal. There are two gerunds after *ad*.
@@ -436,7 +436,7 @@ A translation of *ad foedus faciendum* as 'for the treaty being made' or 'for th
 
 Q: [6 marks] ★★★ A fellow student gives three versions of *maximae cuique fortunae minime credendum est* (Livy 30.30.18): (a) 'every great fortune is trusted least'; (b) 'the greater the fortune, the less must one trust it'; (c) 'to every great fortune it must be least trusted'. Say for each whether it is accurate and good English.
 H: Is *credo* a verb that takes the accusative?
-A: (a) Wrong: **1** it loses the obligation and gives a plain passive. **1** (b) Accurate: *quisque* with a superlative means 'the greater … the less', and *credendum est* is impersonal, 'one must trust'. **1** It is good English, too. **1** (c) Accurate in sense but not natural: **1** 'it must be trusted' needs a person, so the dative *fortunae* ('to fortune') should not be put in the sentence as 'to every great fortune it must be …'. **1**
+A: (a) Wrong: **1** it loses the obligation and gives a plain passive. **1** (b) Accurate: *quisque* with a superlative means 'the greater … the less', and *credendum est* is impersonal, 'one must trust'. **1** It is good English, too. **1** (c) Right about the obligation, but not English: **1** English does not trust 'to' something. The dative *fortunae* is simply the thing trusted, so write 'one must trust every great fortune very little'. **1**
 :::
 
 :::try Stretch for A*

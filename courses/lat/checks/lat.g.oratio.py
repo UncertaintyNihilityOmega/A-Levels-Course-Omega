@@ -16,7 +16,7 @@ S = [('open, present', f"si hostes {V(ven,'pres','ind','act')}, {P(pug,'pres','i
      ('open, past', f"si hostes {V(ven,'perf','ind','act')}, {P(pug,'perf','ind','act')}", f"si hostes {venissent}, se {strip(pug['inf','perf','act'])}"),
      ('future', f"si hostes {V(ven,'fut','ind','act')}, {P(pug,'fut','ind','act')}", f"si hostes {venirent}, se {pugnaturos}"),
      ('future perfect', f"si hostes {V(ven,'futp','ind','act')}, {P(pug,'fut','ind','act')}", f"si hostes {venissent}, se {pugnaturos}"),
-     ('future less vivid', f"si hostes {V(ven,'pres','subj','act')}, {P(pug,'pres','subj','act')}", f"si hostes {venirent}, se {pugnaturos}"),
+     ('ideal',f"si hostes {V(ven,'pres','subj','act')}, {P(pug,'pres','subj','act')}", f"si hostes {venirent}, se {pugnaturos}"),
      ('unreal, present', f"si hostes {venirent}, {P(pug,'imp','subj','act')}", f"si hostes {venirent}, se {pugnaturos[:-4]}fuisse"),
      ('unreal, past', f"si hostes {venissent}, {P(pug,'plup','subj','act')}", f"si hostes {venissent}, se {pugnaturos[:-4]}fuisse")]
 for lab, d, i in S:

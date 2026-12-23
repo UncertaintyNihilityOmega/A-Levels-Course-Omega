@@ -56,7 +56,7 @@ Compare the words he would have said, in direct speech (ours): *Falerios in manu
 1. **An opener**: a verb of saying, asking, ordering, thinking (*dicit*, *respondit*, *nuntiat*, *scribit*, *hortatur*, *testabatur*), or a phrase such as *orationem habuit* or *his verbis usus est*.
 2. **Main verbs in the infinitive** with accusative subjects, one after the other, with no new verb of saying.
 3. **The reflexive** *se, sibi, suus* and **ipse** used for the speaker: 'I, my own'.
-4. **Subjunctives in clauses that look like main clauses**: commands (*ne timerent*), questions (*quid vellent?*), and *ille* and *tum* where a speaker would say *ego* and *nunc*.
+4. **Subjunctives in clauses that look like main clauses**: commands (*ne timerent*), questions (*quid vellent?*), and also *ille* and *tum* where the speaker would have said *tu* and *nunc*.
 5. **Subordinate clauses with the subjunctive** even where you would expect a plain fact (*quorum parentes … sint*).
 
 The end of the speech is usually plain: a finite indicative verb in the narrator's voice, or *haec ubi dixit*.
@@ -105,7 +105,7 @@ In Livy 5.27.4, *quando … dediderit* and *quorum … sint* are two such clause
 
 **Tense.** The tense of the subjunctive follows the verb of saying: present or perfect after a present or future verb (*dicit*, *dicet*), imperfect or pluperfect after a past tense (*dixit*, *dicebat*). Two refinements:
 
-1. **After a perfect infinitive the sequence may be historic even if the verb of saying is present.** To work out the sequence, change the infinitive back into the direct tense it stands for. In Livy 1.35.2–4, *dicitur … habuisse* is present, but the subordinate verbs depend on *habuisse*, which stands for a past time: so Livy can write both *adfectet* (present) and *posset* (imperfect).
+1. **After a perfect infinitive the sequence may be historic even if the verb of saying is present.** To work out the sequence, change the infinitive back into the direct tense it stands for. In Livy 1.35.2–4, *dicitur … habuisse* is present, but the subordinate verbs depend on *habuisse*, which stands for a past time: so inside one report Livy can write both *adfectet* (present, 'was aiming at the throne') and *posset* (imperfect, 'which anyone might resent'); both are in the exam practice below (1.35.3).
 2. **Vivid present.** After a past verb a writer may keep the present or perfect subjunctive to bring the speaker's words nearer to the reader. Livy 10.19.2–3 below has *incidisset* (pluperfect, as expected after a historic verb) and then *sit delegatum* and *fuerit* (primary tenses) in the same speech. Take such a primary tense as the speaker's own present.
 
 ### Conditions
@@ -125,7 +125,7 @@ Take one sentence in seven forms. The direct speech is in the left column, and t
 | open, past | *si hostes venerunt, pugnavimus* | *si hostes venissent, se pugnavisse* |
 | future | *si hostes venient, pugnabimus* | *si hostes venirent, se pugnaturos esse* |
 | future perfect | *si hostes venerint, pugnabimus* | *si hostes venissent, se pugnaturos esse* |
-| future less vivid | *si hostes veniant, pugnemus* | *si hostes venirent, se pugnaturos esse* |
+| ideal | *si hostes veniant, pugnemus* | *si hostes venirent, se pugnaturos esse* |
 | unreal, present | *si hostes venirent, pugnaremus* | *si hostes venirent, se pugnaturos fuisse* |
 | unreal, past | *si hostes venissent, pugnavissemus* | *si hostes venissent, se pugnaturos fuisse* |
 
@@ -135,7 +135,7 @@ Three consequences.
 2. **Unreal present and unreal past look the same** in the main clause: *pugnaturos fuisse*. The "if" verb tells them apart (*venirent* present, *venissent* past), and the story tells you the rest.
 3. *-urum fuisse* has to be recognised as 'would have'. It does not mean 'was about to' here. The English "he said that he would have fought" is the translation.
 
-Ariovistus has been asked to come and talk to Caesar. He answers: *si quid ipsi a Caesare opus esset, sese ad eum venturum fuisse; si quid ille se velit, illum ad se venire oportere* (Caesar, *Gallic War* 1.34.2). New words: *opus est* (+ abl.) 'there is need of', *oportet* 'it is right'. 'If he himself had needed anything from Caesar, he would have come to him; if Caesar wanted something from him, Caesar ought to come to him.' The first is an unreal condition in the present ('if I needed something, I would have come', in the sense 'I would have come, but I do not need anything'): *esset* and *venturum fuisse*. The second is an open one, in the present subjunctive *velit* (a vivid primary tense, as above), with an ordinary infinitive.
+Ariovistus has been asked to come and talk to Caesar. He answers: *si quid ipsi a Caesare opus esset, sese ad eum venturum fuisse; si quid ille se velit, illum ad se venire oportere* (Caesar, *Gallic War* 1.34.2). New words: *opus est* (+ abl.) 'there is need of', *oportet* 'it is right'. 'If he himself had needed anything from Caesar, he would have come to him; if Caesar wanted something from him, Caesar ought to come to him.' The first is an unreal condition about now (*esset* is imperfect): 'if I needed anything from Caesar (I do not), I should be coming to him'. After a past verb of saying English may also put it 'if he had needed … he would have come', as above. The second is an open one, in the present subjunctive *velit* (a vivid primary tense, as above), with an ordinary infinitive.
 
 In Caesar's answer to the Helvetii the main verb of an unreal past condition is a perfect infinitive: *qui si alicuius iniuriae sibi conscius fuisset, non fuisse difficile cavere* (Caesar, *Gallic War* 1.14.2): 'if he had been aware of any wrong done by himself, it would not have been hard to take care'. *cōnscius* (+ gen.) 'aware', *cavēre* 'to take care'. The direct form was *si conscius fuisset, non difficile fuit cavere*, 'if he had been aware, it was not difficult'. The apodosis in the indicative becomes a perfect infinitive here.
 
@@ -161,10 +161,10 @@ The speaker's *I* becomes the narrator's *he*, so the words change.
 | *heri* 'yesterday' | *pridie* |
 | *hic* 'here' | *ibi* or *illic* |
 
-The reflexive in the report points back to the **subject of its own clause**, and that is not always the speaker. In *si copias armatorum, si causas belli secum expenderent* (Tacitus, *Annals* 14.35), *secum* is 'with themselves', the Britons, because they are the subject of *expenderent*. In *dimitti ab Appio eum* the pronoun *eum* is Volumnius, because he is not the speaker.
+The reflexive in the report points back either to the **subject of its own clause** or to the **speaker**, and the sense decides. In *si copias armatorum, si causas belli secum expenderent* (Tacitus, *Annals* 14.35), *secum* is 'with themselves', the Britons, because they are the subject of *expenderent*. In *si quid ille se velit* (1.34.2 above) the subject is *ille* (Caesar), but *se* is the speaker, Ariovistus. In *dimitti ab Appio eum* the pronoun *eum* is Volumnius, because he is not the speaker.
 
 :::warn *se* does not always mean the speaker
-The speaker is *se* **when the speaker is the subject** of the reported clause. In Livy 5.27.4, *se* is the schoolmaster. In a clause with another subject, *eum, illum* or a name is needed, or the reader cannot tell. When a sentence has two characters, always ask: who is the subject of this clause?
+The speaker is usually *se*, even in a clause with another subject (*si quid ille se velit*). But *se* can also point back to the subject of its own clause (*secum* above). *eum* or *illum* is someone who is not the speaker. When a sentence has two characters, always ask: who is the subject of this clause?
 :::
 
 ### The reported reason
@@ -220,7 +220,7 @@ In 296 BC the consuls Appius Claudius and Lucius Volumnius are in Etruria. Volum
 :::eg How the speech works
 | Words | What it is | Form |
 |---|---|---|
-| *pars imperatorem suum orare* | opener: historic infinitive, 'some begged' | infinitive, and *suum* is the commander's own |
+| *pars imperatorem suum orare* | opener: historic infinitive, 'some begged' | infinitive, and *suum* 'their own', referring back to *pars* ('some of them') |
 | *ne … sperneret* | prohibition | *ne* + imperfect subjunctive |
 | *quod acciendum ultro fuerit* | relative, subordinate | perfect subjunctive, 'which should have been summoned' |
 | *obtestari, ne … prodat* | prohibition | *prodat* present: a vivid primary tense |
@@ -293,7 +293,7 @@ Suetonius answers with a speech of the same shape.
 > <sup>3</sup> etiam in multis legionibus paucos qui proelia profligarent; gloriaeque eorum accessurum quod modica manus universi exercitus famam adipiscerentur.
 > <sup>4</sup> conferti tantum et pilis emissis post umbonibus et gladiis stragem caedemque continuarent, praedae immemores: parta victoria cuncta ipsis cessura.
 
-**Words.** 1: *discrīmen* crisis · *sileō* I am silent · *cōnfīdō* I trust (+ dat.) · *virtūs* courage · *exhortātiō* encouragement · *precēs* entreaties · *misceō* I mix · *spernō* I despise · *sonōrēs* noises · *inānis* empty · *minae* threats. 2: *plūs* more · *illīc* there · *iuventūs* young men · *aspiciō* I see · *imbellis* unwarlike · *inermis* unarmed · *cēdō* I give way · *ferrum* iron, weapon · *vincēns* conquering · *adgnōscō* I recognise · *toties* so often. 3: *profligō* I decide, finish off · *gloria* glory · *accēdō* I am added · *modicus* small · *adipiscor* I gain. 4: *cōnfertus* close-packed · *tantum* only · *pīlum* javelin · *ēmittō, ēmissus* I hurl · *umbō, umbōnis* boss of a shield · *gladius* sword · *strāges* slaughter · *continuō* I keep up · *praeda* loot · *immemor* forgetful · *pariō, parere, peperī, partus* I win.
+**Words.** 1: *discrīmen* crisis · *sileō* I am silent · *cōnfīdō* I trust (+ dat.) · *virtūs* courage · *exhortātiō* encouragement · *precēs* entreaties · *misceō* I mix · *spernō* I despise · *sonōrēs* noises · *inānis* empty · *minae* threats (*quamquam cōnfīderet*: Tacitus puts *quamquam* with the subjunctive, unlike the rule in [Time, cause and concession](#lat.g.time)). 2: *plūs* more · *illīc* there · *iuventūs* young men · *aspiciō* I see · *imbellis* unwarlike · *inermis* unarmed · *cēdō* I give way · *ferrum* iron, weapon · *vincēns* conquering · *adgnōscō* I recognise · *toties* so often. 3: *profligō* I decide, finish off · *gloria* glory · *accēdō* I am added · *modicus* small · *adipiscor* I gain. 4: *cōnfertus* close-packed · *tantum* only · *pīlum* javelin · *ēmittō, ēmissus* I hurl · *umbō, umbōnis* boss of a shield · *gladius* sword · *strāges* slaughter · *continuō* I keep up · *praeda* loot · *immemor* forgetful · *pariō, parere, peperī, partus* I win · *post* afterwards (here an adverb, not a preposition) · *cēdō* (+ dat.) here 'fall to'.
 
 **Our translation.**
 
@@ -302,17 +302,19 @@ Suetonius answers with a speech of the same shape.
 3. *etiam in multis … adipiscerentur*: 'Even in many legions it was only a few who finished off battles; and it would add to their glory that a small band should win the reputation of a whole army.' **5/5**
 4. *conferti tantum … cessura*: 'Only let them keep close together, and, after hurling their javelins, with their shield-bosses and swords keep up the slaughter and the killing, forgetful of loot: once victory was won, everything would fall to them.' **5/5**
 
-**What to see.** *exhortationes et preces miscebat ut spernerent* is an indirect command with *ut*: the Latin has a verb of urging, so the conjunction is back. Then the sentence changes: *plus illic feminarum quam iuventutis aspici* is a plain statement. The commands in section 4 (*continuarent*) have **no** *ut* and no verb of urging in front, since the speech has begun. Compare *ut spernerent* (a command introduced by a verb) with *continuarent* (a command inside the speech). Both are imperfect subjunctives, and in English both are 'should'. *quod … adipiscerentur* is a *quod* clause in the subjunctive: the reason is Suetonius's, a virtual indirect speech.
+**What to see.** *exhortationes et preces miscebat ut spernerent* is an indirect command with *ut*: the Latin has a verb of urging, so the conjunction is back. Then the sentence changes: *plus illic feminarum quam iuventutis aspici* is a plain statement. The commands in section 4 (*continuarent*) have **no** *ut* and no verb of urging in front, since the speech has begun. Compare *ut spernerent* (a command introduced by a verb) with *continuarent* (a command inside the speech). Both are imperfect subjunctives, and in English both are 'should'. *quod … adipiscerentur* ('the fact that a small band …') is subjunctive because it is a subordinate clause inside the speech.
 
 ## Three styles in one speech: Nepos
 
 Hannibal tells King Antiochus how his father Hamilcar made him swear, when he was nine, that he would never be a friend of Rome. The scene is a mix of speech styles, and it is a good place to see all three side by side.
 
 > **Nepos, *Hannibal* 2.4–6**\
-> <sup>1</sup> tum ille 'faciam' inquit 'si mihi fidem quam postulo dederis.' simul me ad aram adduxit, apud quam sacrificare instituerat, eamque ceteris remotis tenentem iurare iussit numquam me in amicitia cum Romanis fore.
+> <sup>1</sup> tum ille 'faciam' inquit 'si mihi fidem quam postulo dederis.' simul me ad aram adduxit, apud quam sacrificare instituerat, eamque ceteris remotis tenentem iurare iussit numquam me in amicitia cum Romanis fore. …
 > <sup>2</sup> quare si quid amice de Romanis cogitabis, non imprudenter feceris, si me celaris; cum quidem bellum parabis, te ipsum frustraberis, si non me in eo principem posueris.
 
 *fidem dare* 'to give a pledge', *postulō* 'I demand', *āra* 'altar', *sacrificō* 'I sacrifice', *tenēre* 'to hold', *iūrō* 'I swear', *amīcitia* 'friendship', *amīcē* 'in a friendly way', *imprūdenter* 'unwisely', *cēlō* 'I hide (something) from', *parō* 'I prepare', *frustror* 'I cheat', *prīnceps* 'leader', *pōnō, pōnere, posuī, positus* 'I put'.
+
+'Then he said, "I will, if you give me the pledge I demand." At once he led me to the altar at which he had begun to sacrifice, sent the others away, told me to take hold of it and ordered me to swear that I would never be in friendship with the Romans. … So if you have any friendly thought about the Romans, you will not act unwisely if you hide it from me; but when you prepare war, you will cheat yourself if you do not make me its leader.'
 
 1. **Direct speech.** Hamilcar's own words: *faciam inquit si mihi fidem quam postulo dederis*, 'I will, if you give me the pledge I demand'. The verb of saying is *inquit*, in the middle of the speech; the verbs are in the ordinary moods (*faciam*, *postulo*, the future perfect *dederis*).
 2. **Indirect speech.** Hannibal tells us what the oath was: *iurare iussit numquam me in amicitia cum Romanis fore*. The words of the oath, in direct form, were 'I shall never be in friendship with the Romans', *numquam ero in amicitia cum Romanis*. In the report, *me* is Hannibal as the subject, and the future *ero* becomes the future infinitive *fore*.
@@ -431,18 +433,18 @@ H: Two more infinitive clauses follow the first: *Tatium … factum* and *Numam 
 A: 'that he was seeking nothing new, seeing that he was not the first foreigner at Rome to aim at the throne (which anyone might resent or wonder at) but the third; that Tatius had been made king from being not only a foreigner but even an enemy, and that Numa, who did not know the city and was not looking for the throne, had been invited to it unasked.' **5/5**. *se … petere* is the first infinitive clause (*se*: Tarquinius). A student who makes *adfectet* indicative loses *quippe qui* (cause): a major error. *accitum [esse]* is passive, 'was invited': a mistake of voice is major.
 
 Q: [10 marks] ★★★ The Athenians accuse King Philip. Translate: *deploraverunt vastationem populationemque miserabilem agrorum: neque id se queri, quod hostilia ab hoste passi forent; esse enim quaedam belli iura, quae ut facere, ita pati sit fas: sata exuri, dirui tecta, praedas hominum pecorumque agi misera magis quam indigna patienti esse* (Livy 31.30.2–3). (*dēplōrō* 'I lament', *vāstātiō* 'devastation', *populātiō* 'ravaging', *miserābilis* 'pitiable', *iūs, iūris* 'right, law', *quaedam* 'certain', *fās* 'right', *sata* 'crops', *exūrō, exūrere, exussī, exustus* 'I burn up', *dīruō, dīruere, dīruī, dīrutus* 'I tear down', *tēcta* 'houses', *praeda* 'plunder', *pecus, pecoris* 'herd', *agō* 'I drive off', *miser* 'pitiable', *indignus* 'undeserved', *patiēns* 'one who suffers'.)
-H: *neque id se queri, quod … passi forent* — *quod* is 'because' or 'that'? Look at the subjunctive.
+H: *quod … passi forent* says what they were not complaining about: translate *quod* as 'that'.
 H: *ut … ita* is 'as … so'; *sit fas* is subjunctive in a subordinate clause.
 A: Section 1 (*deploraverunt … fas*): 'They lamented the pitiable devastation and ravaging of their fields: they were not complaining that they had suffered hostile acts from an enemy, for there were certain rights of war which it was right both to do and to suffer;' **5**
 Section 2 (*sata … esse*): 'to have the crops burnt, the houses pulled down and the booty of men and cattle driven away was more pitiable than undeserved for the person who suffered it.' **5**
-*queri* is a present infinitive, 'were complaining' in a speech after a past verb. *quod … passi forent* is a *quod* clause of reported reason, in the subjunctive: 'because they had suffered', and *quae … sit fas* is a relative clause in the subjunctive within the speech. A student who takes *queri* as 'to complain' (purpose) misses the construction: major. *sata exuri* etc. are infinitives with subjects (*sata*, *tecta*, *praedas*): in English 'that crops were burnt' is also right.
+*queri* is a present infinitive, 'were complaining' in a speech after a past verb. *quod … passi forent* ('that they had suffered') is subjunctive because it is inside the speech, and *quae … sit fas* is a relative clause in the subjunctive within the speech. A student who takes *queri* as 'to complain' (purpose) misses the construction: major. *sata exuri* etc. are infinitives with subjects (*sata*, *tecta*, *praedas*): in English 'that crops were burnt' is also right.
 
 Q: [6 marks] ★★★ In Livy 2.28.4 the senators say *unum hercule virum … qualis Appius Claudius fuerit, momento temporis discussurum illos coetus fuisse*. (a) What kind of condition is hidden here, and where is its 'if'? (b) Why is *fuerit* subjunctive, and in which tense? (c) Translate.
 A: (a) An unreal condition: *discussurum fuisse* is 'would have broken up'. **1** There is no *si* clause: the phrase *unum virum*, 'one man', carries the 'if' ('if there had been one man'). **1** (b) *qualis … fuerit* is a subordinate clause in the speech, so it is subjunctive. **1** It is a perfect subjunctive, a vivid primary tense, which puts Appius's past from the speakers' own point of view. **1** (c) 'One man (by Hercules, for that is more than a consul), such as Appius Claudius had been, would have broken up those meetings in a moment.' **1** *id enim plus esse quam consulem* is a parenthesis in the infinitive. **1**
 :::
 
 :::try Stretch for A*
-Q: Take this speech of Boudica in your own words as direct speech: *eo provectas Romanorum cupidines ut non corpora, ne senectam quidem aut virginitatem impollutam relinquant. adesse tamen deos iustae vindictae.* (Tacitus, *Annals* 14.35) Which clauses change mood, and why? Then say what Tacitus gains by reporting this and not quoting it.
+Q: Turn these words of Boudica back into direct speech: *eo provectas Romanorum cupidines ut non corpora, ne senectam quidem aut virginitatem impollutam relinquant. adesse tamen deos iustae vindictae.* (Tacitus, *Annals* 14.35) Which clauses change mood, and why? Then say what Tacitus gains by reporting this and not quoting it.
 H: Begin with *provectae sunt*: which tense does the infinitive stand for?
 A: Direct: *eo provectae sunt Romanorum cupidines ut non corpora, ne senectam quidem aut virginitatem impollutam relinquant. adsunt tamen dei iustae vindictae.* 'The lusts of the Romans have gone so far that they leave not even bodies, not even old age or virginity unpolluted. But the gods are present for a just vengeance.' *provectas [esse]* was *provectae sunt* (perfect) and *adesse* was *adsunt* (present). The result clause *ut … relinquant* is subjunctive in both versions: it is a result clause, and it stays in the subjunctive in the direct speech too. The change is only in the main clauses, from indicative to infinitive. What Tacitus gains: the infinitives keep the speech at a distance, so that we hear Boudica through the historian, who has chosen which of her arguments to give. At the same time the words stay close to her own, since a long run of infinitives with no second *dixit* sounds like speech.
 

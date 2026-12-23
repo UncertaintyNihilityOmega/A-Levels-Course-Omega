@@ -73,7 +73,7 @@ The usual word for "someone, something" is *aliquis, aliquid* ([Pronouns](#lat.f
 | *nisi quis* | unless anyone |
 | *ne quis* | that no one |
 
-Roman commanders want to stop their eager men from fighting too soon: *edicunt inde, ut abstineant pugna: si quis iniussu pugnaverit, ut in hostem animadversuros* (Livy 2.45.8). *ēdīcō* 'I proclaim', *abstineō* 'I keep away from' (+ ablative), *pugna* 'battle', *iniussū* 'without orders', *pugnō* 'I fight', *animadvertō in* 'I punish', *hostis* 'enemy'. 'They then proclaim that they are to keep out of the fight: if anyone fights without orders, they will treat him as an enemy.' *si quis* is 'if anyone', never 'if who'. The verb *pugnaverit* is a future perfect, explained below.
+Roman commanders want to stop their eager men from fighting too soon: *edicunt inde, ut abstineant pugna: si quis iniussu pugnaverit, ut in hostem animadversuros* (Livy 2.45.8). *ēdīcō* 'I proclaim', *abstineō* 'I keep away from' (+ ablative), *pugna* 'battle', *iniussū* 'without orders', *pugnō* 'I fight', *animadvertō in* 'I punish', *hostis* 'enemy', *ut in hostem* 'as against an enemy' (*ut* 'as'), *animadversūrōs* (*esse*) 'that they would punish'. 'They then proclaim that they are to keep out of the fight: if anyone fights without orders, they will treat him as an enemy.' *si quis* is 'if anyone', never 'if who'. The verb *pugnaverit* stands for a future perfect (explained below); strictly it is a perfect subjunctive, because the proclamation is reported, and the two forms look the same here.
 
 ## Three kinds of "if"
 
@@ -233,7 +233,7 @@ Another example is ours: *longum erat omnia narrare* 'it would be tedious to tel
 
 ### Conditions inside a longer sentence
 
-The "if" clause may come first or last: Latin often writes the conclusion first. In reported speech the verb of the "if" clause moves into the subjunctive, whatever mood the speaker used ([Extended indirect speech](#lat.g.oratio)). Look again at *si quis iniussu pugnaverit* above: in a proclamation reported to us, the form *pugnaverit* is the same whether it is a future perfect indicative or a perfect subjunctive. The table of this chapter stays the same.
+The "if" clause may come first or last: Latin often writes the conclusion first. In reported speech the verb of the "if" clause moves into the subjunctive, whatever mood the speaker used ([Extended indirect speech](#lat.g.oratio)). Look again at *si quis iniussu pugnaverit* above: in a proclamation reported to us, the form *pugnaverit* is the same whether it is a future perfect indicative or a perfect subjunctive. Either way, translate it as an open condition about the future.
 
 ## *sī* in other jobs
 
@@ -323,7 +323,7 @@ New words: *fortiter* 'bravely', *aurum* 'gold', *dux, ducis* 'leader', *pater* 
 6. Read the whole sentence again for sense: does the speaker think the "if" is true, possible or false?
 :::
 
-Here is the whole speech of the Roman mother from Livy, with every kind of "if" in it. It is the year 488 BC by the traditional date. Coriolanus, exiled from Rome, has brought a Volscian army to the gates. A crowd of women, led by his mother Veturia and his wife Volumnia (who has her two small sons with her), go out to his camp. His mother begins by asking whether she has come to an enemy or to a son, and then asks how he could bring himself to ravage the land that bore him.
+Here is the end of the Roman mother's speech in Livy, with two mixed conditions and an open one. It is the year 488 BC by the traditional date. Coriolanus, exiled from Rome, has brought a Volscian army to the gates. A crowd of women, led by his mother Veturia and his wife Volumnia (who has her two small sons with her), go out to his camp. His mother begins by asking whether she has come to an enemy or to a son, and then asks how he could bring himself to ravage the land that bore him.
 
 > **Livy 2.40.8–9**\
 > <sup>1</sup> ergo ego nisi peperissem, Roma non oppugnaretur; nisi filium haberem, libera in libera patria mortua essem.
@@ -389,7 +389,7 @@ Scylla, daughter of the king of Megara, watches Minos from the tower of her city
 
 *laetor* I rejoice · *geror* I am waged · *lacrimābilis* tearful · *in dubiō est* it is in doubt · *hostis* enemy · *amantī* to one who loves · *forent* = *essent* · *numquam* never · *cognōscō, cognōvī, cognitus* I get to know.
 
-*laeter … doleamne* are deliberative questions ('am I to rejoice or grieve?'). *si … forent … cognitus esset* is a mixed condition: imperfect "if", pluperfect conclusion. 'But if there were no wars, he would never have become known to me.' Her whole tragedy is in this one condition. If there were no war (a present fact that is the opposite), they would never have met (a past fact).
+Lines 44–45: 'Whether I am to rejoice or to grieve that a tearful war is being waged is in doubt. I grieve because Minos is the enemy of one who loves him.' *laeter … doleamne* are deliberative questions ('am I to rejoice or grieve?'). *si … forent … cognitus esset* is a mixed condition: imperfect "if", pluperfect conclusion. 'But if there were no wars, he would never have become known to me.' Her whole tragedy is in this one condition. If there were no war (a present fact that is the opposite), they would never have met (a past fact).
 
 ## Writing conditions
 
@@ -483,7 +483,7 @@ Q: [4 marks] ★★ Seneca says that Idomeneus owes his fame to Epicurus's lette
 H: Both verbs are pluperfect subjunctive.
 A: (a) Unreal past (contrary to fact), because both verbs are pluperfect subjunctive. **1** The speaker knows that Epicurus did write him into his letters. **1** (b) 'Who would have known Idomeneus, if Epicurus had not inscribed him in his letters?' **2** (One for the conclusion with 'would have', one for the *nisi* clause. 'Who would know Idomeneus today' is also accepted, because the pluperfect refers to the past cause.)
 
-Q: [5 marks] ★★ The people of Cosa, a Roman colony, ask the senate to increase the number of their settlers. Translate: *mille adscribi iussi, dum ne quis in eo numero esset, qui post Publium Cornelium et Tiberium Sempronium consules hostis fuisset* (Livy 33.24.9). (*adscrībō* 'I enrol', *iubeō, iussī, iussus* 'I order', *numerus* 'number', *hostis* 'enemy', *cōnsul* 'consul'; Publius Cornelius and Tiberius Sempronius were the consuls of 218 BC, the first year of the war with Hannibal.)
+Q: [5 marks] ★★ The people of Cosa, a Roman colony, ask the senate to increase the number of their settlers. Translate: *mille adscribi iussi, dum ne quis in eo numero esset, qui post Publium Cornelium et Tiberium Sempronium consules hostis fuisset* (Livy 33.24.9). (*adscrībō* 'I enrol', *iubeō, iussī, iussus* 'I order' (*iussī* is short for *iussī sunt*, 'were ordered'), *numerus* 'number', *hostis* 'enemy', *cōnsul* 'consul'; Publius Cornelius and Tiberius Sempronius were the consuls of 218 BC, the first year of the war with Hannibal.)
 H: What does *dum ne* mean here, and why are *esset* and *fuisset* in different tenses?
 A: 'A thousand were ordered to be enrolled, provided that no one should be in that number who had been an enemy since the consulship of Publius Cornelius and Tiberius Sempronius.' **5/5** The key is *dum ne* 'provided that … not'. *esset* is imperfect after a past main verb, and *fuisset* is pluperfect because being an enemy came **before**. Losing the *ne* ('provided that someone was in the list who …') reverses the sense: a major error, 4 at most. Giving *mille* the meaning of 'a thousand years' is a different slip, and also major.
 
@@ -491,7 +491,7 @@ Q: [5 marks] ★★ Put into Latin: 'If the Romans had not crossed the river, th
 A: *si Romani flumen non transissent, rex interfectus non esset.* **5/5**: the condition and the conclusion are both pluperfect subjunctive. *non transissent* is better than *si non*. In the conclusion the passive pluperfect subjunctive is *interfectus esset*, 'would have been killed'. A conclusion in the imperfect (*interficeretur*) would make it a mixed condition and not what the English says.
 
 Q: [10 marks] ★★★ Ceres, searching for her daughter Proserpina, finds that Dis (Pluto) has taken her, and appeals to Jupiter. Translate: *si reperire vocas amittere certius, aut si scire, ubi sit, reperire vocas. quod rapta, feremus, dummodo reddat eam: neque enim praedone marito filia digna tua est, si iam mea filia non est* (Ovid, *Metamorphoses* 5.519–522). (*reperiō* 'I find', *vocō* 'I call', *āmittō* 'I lose', *certius* 'more surely', *scīre* 'to know', *ubi sit* 'where she is', *rapiō, rapuī, raptus* 'I seize', *ferō, ferre* 'I bear', *reddō* 'I give back', *praedō, praedōnis* 'robber', *marītus* 'husband', *dignus* 'worthy', *fīlia* 'daughter')
-H: There are four conditions. Mark each as open or not: only one pair is subjunctive.
+H: There are four conditions, three with *si* and one with *dummodo*. Mark the mood of each verb: only the proviso is subjunctive (*sit* is in an indirect question, not a condition).
 H: *quod rapta* is 'as for the fact that she was seized'.
 A: Section 1 (*si reperire … vocas*): 'If you call it finding to lose more surely, or if you call it finding to know where she is …' **5** *vocas* is indicative both times: Ceres sneers at the idea, but she leaves the "if" open. *ubi sit* is an indirect question.
 Section 2 (*quod rapta … non est*): '… that she was seized we shall bear, provided that he gives her back; for your daughter is not worthy of a robber as husband, if she is no longer my daughter.' **5** *dummodo reddat* is a proviso (present subjunctive after the future *feremus*). *praedone marito* is ablative of what she is worthy of. Missing *dummodo* or giving 'although' for *dummodo* is a major error, 4 at most.

@@ -89,7 +89,7 @@ You cannot hear a vowel length in an exam, because no macrons are printed. Metre
 
 **2. The count shows how many syllables a word has.** If a line has one syllable too many, something elides; if it has one too few, two vowels (*e-a*) may be separate syllables, and so on. The count from the scansion chapter (17 minus spondees) tells you which.
 
-**3. The pentameter ends on a two-syllable word.** In *carmine currentes ille tenebat aquas* (*Fasti* 2.84), the last word *aquas* has two syllables. That means you look for the verb earlier in the line and the object last.
+**3. The pentameter ends on a two-syllable word.** In *carmine currentes ille tenebat aquas* (*Fasti* 2.84), the last word *aquas* has two syllables. Look at that word first and give it a job: here *aquas* is the object of *tenebat*.
 
 **4. A short vowel can hide a case.** *puellā* and *puella*, *aquā* and *aqua*, *terrā* and *terra*: in prose the whole sentence decides; in verse you may use the metre as well, but only once you know the vowel lengths from the endings table in [Metre and scansion](#lat.s.scansion). If you have not learnt them, the metre cannot help you.
 
@@ -258,7 +258,7 @@ In *Amores* 1.9, Ovid writes to his friend Atticus to prove that every lover is 
 
 **Words.** *mīlitō* I serve as a soldier · *castra* (n pl) camp · *Venus, Veneris* Venus · *aetās* age · *habilis* fit · *turpis* shameful · *senex* old man · *mīles, mīlitis* soldier · *senīlis* of an old man · *dux, ducis* commander · *animus* spirit · *socius* companion · *bellus* pretty · *pervigilō* I stay awake all night · *uterque* each of two · *requiēscō* I rest · *fores* (f pl) door · *domina* mistress · *servō* I guard · *officium* duty · *mittō* I send · *strēnuus* energetic · *eximō, exēmī, exemptus* I take away · *fīnis* end · *adversus* facing · *mōns, montis* mountain · *duplicō* I double · *nimbus* rain-cloud · *congerō, congestus* I pile up · *exterō* I wear away · *fretum* strait · *premō, pressī* I press (here: I cross) · *tumidus* swollen · *Eurus* the east wind · *causor* I make an excuse of · *aptus* suitable · *verrō* I sweep · *sīdus* star · *quaerō* I seek · *frīgus, frīgoris* (n) cold · *dēnsus* thick · *imber, imbris* (m) rain · *nix, nivis* snow · *perferō* I endure · *īnfēstus* hostile · *speculātor* scout · *rīvālis* rival · *oculus* eye · *gravis* heavy, strong · *urbs* city · *līmen* threshold · *amīca* girlfriend · *obsideō* I besiege · *frangō* I break · *porta* gate.
 
-For each couplet there is a hint, and then our English. Try the section before you read the answer. The verbs and nouns are in the pass-by-pass analysis of Passage 1; here you only have the hints.
+For each couplet there is a hint, and then our English. Try the section before you read the answer. Passage 1 showed the passes one by one; here you do them yourself, with only the hints.
 
 :::try Sections 1 to 9
 Q: Section 1, lines 3–4: *quae bello est habilis, Veneri quoque convenit aetas. turpe senex miles, turpe senilis amor.*
@@ -304,7 +304,7 @@ A: 'One is sent as a scout against the hostile enemy; the other keeps his eyes o
 Q: Section 9, lines 19–20: *ille graves urbes, hic durae limen amicae obsidet; hic portas frangit, at ille fores.*
 H: *obsidet* has two objects, and it stands in the second line of the couplet but governs the first.
 H: *hic … at ille* is 'this one … but that one': which is the soldier and which the lover?
-A: 'The one besieges powerful cities, the other the threshold of his hard-hearted mistress; this man breaks gates, but that one doors.' Slight: 'strong' for *graves*. Major: *obsidet* given to only one of the objects; *durae amicae* as 'to the hard mistress' (dative); *frangit* as 'they break'.
+A: 'The one besieges powerful cities, the other the threshold of his hard-hearted mistress; this man breaks gates, but that one doors.' In the first line *ille* is the soldier and *hic* the lover; in the second they change places: *hic* breaks the city gates (soldier), *ille* the house doors (lover). Slight: 'strong' for *graves*. Major: *obsidet* given to only one of the objects; *durae amicae* as 'to the hard mistress' (dative); *frangit* as 'they break'.
 :::
 
 **Total: 45.** These are our estimates with OCR's grid. Notice what Ovid does. Each couplet balances a soldier against a lover (*ille … hic*, *alter … alter*), and the pentameter turns the idea round at the end (*turpe senilis amor*, *in rivale oculos alter … tenet*, *at ille fores*). Seeing the pairs tells you the shape of the English before you start.
@@ -495,7 +495,7 @@ A: Section 1: 'Meanwhile Daedalus, hating Crete and his long exile and touched b
 :::
 
 :::try Stretch for A*
-Q: Translate and say how the story of Rhesus fits Ovid's argument: *sic fera Threicii ceciderunt agmina Rhesi, / et dominum capti deseruistis equi. / nempe maritorum somnis utuntur amantes, / et sua sopitis hostibus arma movent.* (*Amores* 1.9.23–26). (*ferus* 'fierce', *Thrēicius* 'Thracian', *cadō* 'I fall', *agmen* 'column', *Rhēsus* a Thracian king, *dominus* 'master', *capiō, captus* 'I capture', *equus* 'horse', *dēserō* 'I desert', *nempe* 'of course', *marītus* 'husband', *somnus* 'sleep', *ūtor* 'I use' (+ ablative), *sōpītus* 'put to sleep', *arma* 'weapons'.)
+Q: Translate and say how the story of Rhesus fits Ovid's argument: *sic fera Threicii ceciderunt agmina Rhesi, / et dominum capti deseruistis equi. / nempe maritorum somnis utuntur amantes, / et sua sopitis hostibus arma movent.* (*Amores* 1.9.23–26). (*ferus* 'fierce', *Thrēicius* 'Thracian', *cadō* 'I fall', *agmen* 'column', *Rhēsus* a Thracian king, *dominus* 'master', *capiō, captus* 'I capture', *equus* 'horse', *dēserō* 'I desert', *nempe* 'of course', *marītus* 'husband', *somnus* 'sleep', *ūtor* 'I use' (+ ablative), *sōpītus* 'put to sleep', *arma* 'weapons'.) (In the story, Rhesus was killed in his sleep in a night raid and his horses were taken.)
 H: *deseruistis* is second person plural: who is addressed?
 H: Who sleeps in the first couplet, and who sleeps in the second?
 A: 'So the fierce column of Thracian Rhesus fell, and, captured, you horses abandoned your master. Of course lovers use their husbands' sleep, and they move their own weapons on enemies who are asleep.' The point: Rhesus was killed in his sleep by a night raid and his horses taken. The soldier's trick of attacking the sleeping enemy is the lover's trick of using the sleeping husband. *sic* ('so') ties the story to the example that went before (*saepe soporatos invadere profuit hostes*). Ovid turns the husband into the enemy, which is what the poem has said all along.

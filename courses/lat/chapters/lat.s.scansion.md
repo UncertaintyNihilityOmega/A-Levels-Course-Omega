@@ -46,14 +46,14 @@ A Latin syllable counts as **long** (heavy) or **short** (light). The marks are 
 1. **Long by nature.** A syllable with a long vowel (*ō* in *canō*) or a diphthong (*ae*, *au*, *oe*, and *ui* in the single-syllable *cui* and *huic*) is long.
 2. **Long by position.** A syllable with a short vowel is long if two consonants, or *x* or *z*, follow the vowel before the next vowel. The two consonants may be in one word (*ar-ma*) or split across two words (*at regina*: *t* ends *at* and *r* begins *regina*). Count across the word boundary.
 3. **Short.** A short vowel followed by one consonant, or by another vowel, is short.
-4. **Counting.** *h* does not count as a consonant. *qu* is one consonant (*aqua*: *a* is short). *x* and *z* count as two. A consonantal *i* between two vowels counts as two (*maior* is said *maj-jor*), and a consonantal *v* is one consonant. *i* and *v* are consonants when the exam prints them before a vowel: *iam*, *venit*.
+4. **Counting.** *h* does not count as a consonant. *qu* is one consonant (*aqua*: *a* is short). *x* and *z* count as two. A consonantal *i* between two vowels counts as two (*maior* is said *maj-jor*), and a consonantal *v* is one consonant. *i* is a consonant at the start of a word before a vowel (*iam*), and so after a prefix (*coniunx*), and between vowels (*maior*, *Troiae*); elsewhere it is a vowel (*saucia*, *patrium*). *v* before a vowel is a consonant (*venit*). *su* in *suādeō* and *gu* after *n* (*sanguis*) are said 'sw' and 'gw', so *suā-det* has two syllables.
 5. **Stop + liquid.** When a short vowel is followed by a **stop** (p, b, t, d, c, g) and then a **liquid** (*l, r*) in the same word, the syllable counts as long or short as the line needs: the metre decides. (*patrium* can be *pa-tri-um* with a short *pa*, or with a long one.) A short vowel that ends a word before such a pair at the start of the next word is treated the same way: in *regina gravi* the *na* is short before *gr*.
 6. **The last syllable of a line** may count as either long or short. It is marked × (an anceps, "either").
 :::
 
 Three points the rules leave out.
 
-**Elision happens before the rules.** If a word ends in a vowel or *-m* and the next word begins with a vowel or *h*, the first syllable is not counted. The section on elision below shows how.
+**Elision happens before the rules.** If a word ends in a vowel or *-m* and the next word begins with a vowel or *h*, the last syllable of the first word is not counted. The section on elision below shows how.
 
 **The rules decide position and diphthongs; vowel length you must know.** The exam prints no macrons. A vowel that is long by nature is something you remember, or work out from an ending, or discover because the line will not scan unless it is long. Two sounds help: a vowel before *ns* or *nf* is long (*īnsomnia*, *īnfīxī*), and a vowel before *nt* or *nd* is short (*amant*).
 
@@ -162,7 +162,7 @@ In arma virumque cano | Troiae qui primus ab oris the word *cano* ends after the
 Poets avoid the clash of two vowels by running one into the next.
 
 :::key Elision
-If a word ends in a vowel, a diphthong, or a vowel + *m*, and the next word begins with a vowel or *h*, the **first** syllable is not counted. Cross it out. (The *m* goes too: *multum ille* is said *mult' ille*.)
+If a word ends in a vowel, a diphthong, or a vowel + *m*, and the next word begins with a vowel or *h*, the **last** syllable of the first word is not counted. Cross it out. (The *m* goes too: *multum ille* is said *mult' ille*.)
 :::
 
 | Line | Elisions |
@@ -252,7 +252,7 @@ The heavy start (*tantae molis*) and the three spondees in five feet make the li
 2. **Count.** ō-ra-que cae-ru-le-ā pa-tri-um clā-man-ti-a nō-men: 16 syllables, so 17 − 16 = **1 spondee**.
 3. **Ends.** *nō-men* is foot 6. Foot 5 is a dactyl, so it is *man-ti-a*, with *man* long by position (*n* + *t*). That leaves *clā* as the end of foot 4.
 4. **From the left.** *ō-ra-que* is a dactyl (*ō* is a long vowel). *cae-ru-le* is a dactyl (a diphthong, then two short syllables). *ā pa-tri* is a dactyl (*ā* long by nature). *um clā* is the spondee: *um* is long by position (*m* before *c* + *l*), and *clā* is long by nature. That is one spondee, as counted.
-5. **The stop + liquid.** In *pa-tri-um* the *p* is followed by *t* + *r*, a stop and a liquid, so *pa* could count as long or short. The count decides: the line has only one spondee and it is already placed, so *pa* is short.
+5. **The stop + liquid.** In *pa-tri-um* the short *a* of *pa* is followed by *t* + *r*, a stop and a liquid, so *pa* could count as long or short. The count decides: the line has only one spondee and it is already placed, so *pa* is short.
 
 ōrăquĕ | cāerŭlĕ|ā pătrĭ|ūm clā|māntĭă | nōmen ×
 

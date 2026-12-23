@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · Closed 28 Reader items in lat.g.caseuses, participles, infinitives, subjforms, mainsubj, purpose, commands, time (glosses, translations, terms explained, sino row now sivit, clearer task wording)
+Last: 2026-12-23 · FIX · READER lat.g.conditionals to lat.s.unseenverse: 49 items closed (conditionals, gerund, relatives, oratio, method, unseenprose, scansion, unseenverse; l.essay one translation; lat-transmark h4 rebuilt)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
