@@ -464,10 +464,10 @@ A: As two accounts of the same fact, from different times and with different aim
 :::links
 - read: [Cicero, pro Roscio Amerino (Latin)](https://www.thelatinlibrary.com/cicero/sex.rosc.shtml) · The Latin Library · the whole speech, to read beside your text
 - read: [Pro Roscio Amerino](https://en.wikipedia.org/wiki/Pro_Roscio_Amerino) · Wikipedia · a summary of the case, the speech and the scholarship
-- read: [Plutarch, Life of Cicero](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cicero*.html) · LacusCurtius · chapter 3 gives the Roman biographer's account of the trial
+- read: [Plutarch, Life of Cicero](https://classics.mit.edu/Plutarch/cicero.html) · The Internet Classics Archive · the first pages give the Roman biographer's account of the trial
 - practise: [Dickinson Latin Core Vocabulary](https://dcc.dickinson.edu/latin-core-list1) · Dickinson College Commentaries · the core words to learn first
 - papers: [A Level Latin question papers and mark schemes](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) · OCR · the pattern of Paper 3
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [Cicero, pro Roscio 5–14 (Group 1)](#lat.p.roscius1a)

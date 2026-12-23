@@ -215,8 +215,8 @@ A: **(a) Three marks** (any three points):
 
 **(d) Five marks.** Our translation: 'Go, follow Italy on the winds, seek your kingdom over the waves. I hope indeed, if the righteous powers can do anything, that you will drink your punishment among the rocks in mid-sea, and often call on Dido by name.' **5/5**.
 - Major: *hausurum* or *vocaturum* taken as past or present; *saepe* or *equidem* lost; *mediis* lost; 'follow to Italy' with *pete* taken as 'attack'.
-- Slight: 'suffer' for *hausurum* ('drink'); 'cliffs' for *scopulis* ('rocks').
-- Not an error: 'a kingdom', 'your kingdom' or 'kingdoms' for *regna*; 'call Dido by name' for *nomine Dido vocaturum*.
+- Slight: 'your land' for *regna* ('kingdom').
+- Not an error: 'suffer' for *hausurum*, although 'drink' keeps the picture; 'cliffs' or 'crags' for *scopulis*; 'a kingdom', 'your kingdom' or 'kingdoms' for *regna*; 'call Dido by name' for *nomine Dido vocaturum*.
 
 **(e) Fifteen marks.** Points an examiner can credit. No answer needs all of them.
 1. *nec tibi diva parens, generis nec Dardanus auctor, perfide* 'no goddess was your mother, nor Dardanus the founder of your line, traitor': she strips him of his claim to divine descent; *perfide* is a slap.

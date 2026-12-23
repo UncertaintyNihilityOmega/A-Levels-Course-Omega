@@ -64,7 +64,8 @@
   `plot.js` writes a description of each `:::plot` (axes, ranges, labels, points) unless `--alt` is given.
 - Kit probe: `widget --probe` reports `a11y:` problems (unnamed controls, canvases without label or description,
   unlabelled svg, positive tabindex, repeated ids, text contrast) and a widget that shows its own `.w-err` message at
-  load (right only when the attributes were bad on purpose).
+  load (right only when the attributes were bad on purpose). It then clicks through the buttons and reports text that
+  shows literal `*asterisks*` (Markdown the widget never turned into italics).
 
 ## Ids and links
 - Course chapter ids start with `<course>.`; core ids are free (`home`, `start.*`, `about.*`, `road.*`, `tools.*`).

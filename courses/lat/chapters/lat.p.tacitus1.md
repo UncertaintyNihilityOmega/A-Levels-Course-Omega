@@ -228,7 +228,7 @@ Our translation. 'Prasutagus, king of the Iceni, famous for his long-held wealth
 
 **How it works.**
 - *tali obsequio ratus regnumque et domum suam procul iniuria fore. quod contra vertit* ('thinking that by such deference his kingdom and his house would be kept far from wrong. This turned out the opposite'): the king's hope takes a whole clause, and the reversal takes three words. *quod contra vertit* is a one-line verdict, with *quod* (a neuter 'this', pointing at the whole hope) making it a judgement and not an event. The **irony** of a will meant to protect that brings ruin is Tacitus' way of condemning the Romans without a word of condemnation. Linked to Roman greed and failure.
-- *regnum per centuriones, domus per servos velut capta vastarentur* ('his kingdom by centurions, his house by slaves, as if both had been captured'): a **parallel** pair (*regnum per centuriones, domus per servos*) with the soldiers on the public side and the slaves on the private. The slaves are the emperor's own slaves, so the same hand plunders the king's house that he made his heir. *velut capta* ('as if captured') is a participle with no verb of its own (the subjunctive *vastarentur* belongs to the result clause), and the point is that the kingdom had never been conquered: it was a friend that was treated as an enemy. Linked to freedom and slavery.
+- *regnum per centuriones, domus per servos velut capta vastarentur* ('his kingdom by centurions, his house by slaves, as if both had been captured'): a **parallel** pair (*regnum per centuriones, domus per servos*) public and then private. Soldiers plunder the kingdom, and slaves plunder the king's own house. These slaves work for the emperor's agents, and the king had made the emperor his heir to keep his house safe: the protector has become the robber. *velut capta* ('as if captured') is a participle with no verb of its own (the subjunctive *vastarentur* belongs to the result clause), and the point is that the kingdom had never been conquered: it was a friend that was treated as an enemy. Linked to freedom and slavery.
 - *iam primum uxor eius Boudicca verberibus adfecta et filiae stupro violatae sunt* ('first of all his wife Boudicca was flogged and his daughters were raped'): the heroine enters the story as a victim, in a passive verb, with *iam primum* ('first of all') promising that this is the start of a list. The plain statement, the short noun *verberibus* and the heavy word *stupro* leave nothing for the reader to doubt and give nothing for the reader to imagine. Tacitus does not describe; he tells. Linked to women, and to pathos.
 - *quasi cunctam regionem muneri accepissent, avitis bonis exuuntur, et propinqui regis inter mancipia habebantur* ('as if they had been given the whole region as a gift, the leading men were stripped of their ancestral property, and the king's relatives were treated as slaves'): a series that moves down the social scale, from the leaders to the relatives to the status of *mancipia*, 'slaves'. The *quasi* clause is the Roman excuse put in Tacitus' mouth: the Romans acted as if the whole land was theirs to take. The tense shift from the present *exuuntur* to the imperfect *habebantur* shows an injustice that goes on. Linked to freedom and slavery.
 
@@ -898,13 +898,13 @@ A: On the Romans. The blame is given in the Latin by a series of verdicts: *quod
 
 :::links
 - read: [Tacitus, Annals 14 (Latin text)](https://www.thelatinlibrary.com/tacitus/tac.ann14.shtml) · The Latin Library · to compare the Latin with your own copy
-- read: [Tacitus, Annals 14.1–39 in English (Loeb)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14A*.html) · LacusCurtius · an English translation to read after you have made your own
+- read: [Tacitus, Annals 14 in English](https://en.wikisource.org/wiki/The_Annals_%28Tacitus%29/Book_14) · Wikisource · an English translation to read after you have made your own
 - read: [Nero](https://www.livius.org/articles/person/nero) · Livius.org · a short account of Nero's reign
 - read: [Indirect discourse](https://dcc.dickinson.edu/grammar/latin/indirect-discourse) · Dickinson College Commentaries · Allen and Greenough on the reported speech of chapters 35 and 36
 - watch: [The ablative absolute](https://latintutorial.com/videos/ablative-absolute) · LatinTutorial · a video on the construction that Tacitus uses all through
 - practise: [Magistrula](https://www.magistrula.com/) · Magistrula · drills on Latin forms
 - papers: [A Level Latin question papers and mark schemes](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) · OCR · look for the Paper 3 Section B questions
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [Tacitus, Annals 14.59–65: Octavia (Group 2)](#lat.p.tacitus2)

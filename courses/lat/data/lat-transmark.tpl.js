@@ -79,6 +79,18 @@
       b.onclick = onclick; return b;
     }
     let tokBtns = [], markBtns = [], runsBox, resBox;
+    // text with *Latin* in it: the starred parts go in <em lang="la">
+    function rich(node, text) {
+      String(text).split('*').forEach(function (s, i) { if (s) node.appendChild(i % 2 ? mk('em', null, { lang: 'la' }, s) : document.createTextNode(s)); });
+      return node;
+    }
+    function press(b, on) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.style.fontWeight = on ? '700' : '';
+      b.style.borderColor = on ? 'var(--sc)' : '';
+      b.style.background = on ? 'color-mix(in srgb, var(--sc) 24%, var(--card))' : '';
+      b.style.boxShadow = on ? 'inset 0 0 0 1px var(--sc)' : '';
+    }
 
     function build() {
       const it = item();
@@ -112,7 +124,7 @@
       const mg = mk('div', 'w-row', { role: 'group', 'aria-labelledby': t3 }); mg.style.cssText = 'gap:6px;margin:4px 0';
       markBtns = [5, 4, 3, 2, 1, 0].map(function (n) {
         const b = mk('button', 'btn btn-sec', { type: 'button', 'aria-pressed': mark === n ? 'true' : 'false', 'aria-label': 'Mark ' + n + ' out of 5' }, String(n));
-        b.onclick = function () { mark = n; paintMarks(); hide(); }; mg.appendChild(b); return b;
+        b.onclick = function () { mark = n; paintMarks(); hide(); }; press(b, mark === n); mg.appendChild(b); return b;
       });
       area.appendChild(mg);
       area.appendChild(mk('p', 'w-note', null, 'The scale: ' + GRID + '. A major error limits a section to 4; two usually bring it to 3.'));
@@ -137,7 +149,7 @@
       b.style.borderColor = on ? 'var(--sc)' : '';
       b.style.background = on ? 'color-mix(in srgb, var(--sc) 24%, var(--card))' : '';
     }
-    function paintMarks() { markBtns.forEach(function (b, k) { b.setAttribute('aria-pressed', mark === [5, 4, 3, 2, 1, 0][k] ? 'true' : 'false'); }); }
+    function paintMarks() { markBtns.forEach(function (b, k) { press(b, mark === [5, 4, 3, 2, 1, 0][k]); }); }
     function buildRuns(focusKey, focusKind) {
       runsBox.textContent = '';
       const runs = runsOf(taps);
@@ -149,7 +161,7 @@
         const lab = mk('span', null, null, '“' + text + '”'); lab.style.fontWeight = '700'; row.appendChild(lab);
         ['slight', 'major'].forEach(function (k) {
           const b = mk('button', 'btn btn-sec btn-sm', { type: 'button', 'aria-pressed': kinds[key] === k ? 'true' : 'false', 'aria-label': text + ': ' + k, 'data-key': key, 'data-kind': k }, k);
-          b.onclick = function () { kinds[key] = k; hide(); buildRuns(key, k); }; row.appendChild(b);
+          b.onclick = function () { kinds[key] = k; hide(); buildRuns(key, k); }; press(b, kinds[key] === k); row.appendChild(b);
         });
         runsBox.appendChild(row);
       });
@@ -171,18 +183,18 @@
         if (row) state += row.kind ? (row.kind === e.kind ? ' You called it ' + row.kind + ', which is right.' : ' You called it ' + row.kind + ', but it is ' + e.kind + '.') : ' You did not say whether it is slight or major; it is ' + e.kind + '.';
         if (row && row.errs.length > 1) state += ' Your marked place covers more than one error, and they are listed separately here.';
         p.appendChild(mk('strong', null, null, (i + 1) + '. ' + t + ': ' + e.name + ' (' + e.kind + '). '));
-        p.appendChild(document.createTextNode('Latin: ' + e.la + '. ' + e.why + ' ' + state));
+        rich(p, 'Latin: *' + e.la + '*. ' + e.why + ' ' + state);
         box.appendChild(p);
       });
       const fines = res.rows.filter(function (r) { return !r.errs.length; });
       if (fines.length) {
         box.appendChild(mk('p', 'w-lab', null, 'Places you marked that are not errors'));
-        fines.forEach(function (r) { const p = mk('p'); p.style.margin = '4px 0'; p.appendChild(mk('strong', null, null, '“' + r.text + '”: ')); p.appendChild(document.createTextNode(r.fine)); box.appendChild(p); });
+        fines.forEach(function (r) { const p = mk('p'); p.style.margin = '4px 0'; p.appendChild(mk('strong', null, null, '“' + r.text + '”: ')); rich(p, r.fine); box.appendChild(p); });
       }
       box.appendChild(mk('p', 'w-lab', null, 'Why this mark'));
-      box.appendChild(mk('p', null, null, it.whymark));
+      box.appendChild(rich(mk('p'), it.whymark));
       box.appendChild(mk('p', 'w-lab', null, 'A corrected version'));
-      box.appendChild(mk('p', null, null, it.fix));
+      box.appendChild(rich(mk('p'), it.fix));
       resBox.appendChild(box);
       h.focus();
       W.say(el, 'Mark scheme shown. Our mark ' + it.mark + ' out of 5. You found ' + res.found + ' of ' + res.total + ' errors.');

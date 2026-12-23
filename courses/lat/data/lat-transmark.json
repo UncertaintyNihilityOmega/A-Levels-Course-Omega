@@ -250,8 +250,8 @@
     "words": "trānseō, trānsīre, trānsiī, trānsitus I cross · tergum back · plus hostium more of the enemy · Palātium the Palatine hill · Capitōlium the Capitol · fore = futurum esse, to be going to be",
     "tokens": [
      "if",
-     "they",
-     "had",
+     "the",
+     "enemy",
      "crossed",
      "the",
      "bridge,",
@@ -259,15 +259,15 @@
      "were",
      "more",
      "of",
-     "the",
-     "enemy",
+     "them",
      "on",
      "the",
      "Palatine",
      "and",
      "the",
      "Capitol",
-     "than",
+     "and",
+     "on",
      "the",
      "Janiculum."
     ],
@@ -275,14 +275,14 @@
      {
       "spans": [
        [
-        2,
-        3
+        1,
+        2
        ]
       ],
       "kind": "major",
-      "name": "a word left out",
-      "la": "reliquissent",
-      "why": "*transitum* agrees with *pontem* ('the bridge, once crossed'); the verb *reliquissent* 'left behind' has been lost. Major."
+      "name": "wrong subject",
+      "la": "si … reliquissent",
+      "why": "The subject of *reliquissent* is 'they', the Romans who are running away (*eos* in the section before). Horatius warns them: if they cross and leave the bridge behind them, the enemy will follow. Major."
      },
      {
       "spans": [
@@ -292,9 +292,9 @@
        ]
       ],
       "kind": "major",
-      "name": "a word left out",
-      "la": "a tergo",
-      "why": "*a tergo* 'behind them, at their backs' is missing. Leaving out any word except *sed*, *tamen*, *igitur* or *autem* is major."
+      "name": "a phrase left out",
+      "la": "a tergo reliquissent",
+      "why": "*transitum pontem* is 'the bridge, once crossed', but the clause has its own verb: *a tergo reliquissent*, 'left it behind them'. The whole phrase is missing. Major."
      },
      {
       "spans": [
@@ -306,34 +306,46 @@
       "kind": "major",
       "name": "tense, and a word left out",
       "la": "iam … fore",
-      "why": "*fore* is a future infinitive in an indirect statement: 'there would be'. 'Were' is the wrong tense. *iam* 'very soon' is also missing. Major."
+      "why": "*fore* is a future infinitive in an indirect statement: 'there would be'. 'Were' is the wrong tense. *iam*, here 'soon', is also missing. Major."
+     },
+     {
+      "spans": [
+       [
+        17,
+        20
+       ]
+      ],
+      "kind": "major",
+      "name": "comparison lost",
+      "la": "quam in Ianiculo",
+      "why": "*quam* after *plus* is 'than': more of the enemy in the city than on the hill outside. 'And' puts them everywhere at once. Major."
      }
     ],
     "fine": [
      {
       "span": [
-       8,
-       11
+       3,
+       3
       ],
-      "why": "*plus hostium* 'more of the enemy'. Correct."
+      "why": "'Crossed the bridge' is a fair way to give *transitum pontem*, 'the bridge, once crossed'."
      },
      {
       "span": [
-       12,
-       17
+       8,
+       10
+      ],
+      "why": "*plus hostium* 'more of the enemy': correct, since 'them' is the enemy."
+     },
+     {
+      "span": [
+       11,
+       16
       ],
       "why": "*in Palatio Capitolioque* 'on the Palatine and the Capitol'. Correct."
-     },
-     {
-      "span": [
-       18,
-       20
-      ],
-      "why": "*quam in Ianiculo*: leaving out 'on' still gives the sense."
      }
     ],
     "mark": 2,
-    "whymark": "Three major errors in one short section: less than half is right, so 2.",
+    "whymark": "Four major errors in one short section. The bridge, 'more of the enemy' and two of the places are right, but who crosses, when it will happen and the comparison are lost: less than half of the sense, so 2.",
     "fix": "that if they crossed the bridge and left it behind them, there would soon be more of the enemy on the Palatine and the Capitol than on the Janiculum."
    },
    {

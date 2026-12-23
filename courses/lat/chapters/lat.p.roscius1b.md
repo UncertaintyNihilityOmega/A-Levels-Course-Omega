@@ -791,11 +791,11 @@ A: The praise of Sulla is meant, at least in form: *felix sit, sicut est* ('howe
 :::links
 - read: [Pro Roscio Amerino (Latin text)](https://www.thelatinlibrary.com/cicero/sex.rosc.shtml) · The Latin Library · to compare the Latin with your own copy
 - read: [Pro Roscio Amerino](https://en.wikipedia.org/wiki/Pro_Roscio_Amerino) · Wikipedia · a short account of the case and the speech
-- read: [Plutarch, Life of Cicero](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cicero*.html) · LacusCurtius · Plutarch's account of the trial, in English
+- read: [Plutarch, Life of Cicero](https://classics.mit.edu/Plutarch/cicero.html) · The Internet Classics Archive · Plutarch's account of the trial, in English
 - read: [Indirect discourse](https://dcc.dickinson.edu/grammar/latin/indirect-discourse) · Dickinson College Commentaries · Allen and Greenough on reported speech, for section 28
 - practise: [Magistrula](https://www.magistrula.com/) · Magistrula · drills on Latin forms
 - papers: [A Level Latin question papers and mark schemes](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) · OCR · look for the Paper 3 Section A questions
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [Nepos, Hannibal 1–6 (Group 1)](#lat.p.nepos1)

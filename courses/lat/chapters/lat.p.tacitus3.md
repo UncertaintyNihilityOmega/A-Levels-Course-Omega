@@ -462,13 +462,12 @@ A: The charge is made by those who wish Seneca down, so it tells us about them a
 
 :::links
 - read: [Tacitus, Annals 14 (Latin text)](https://www.thelatinlibrary.com/tacitus/tac.ann14.shtml) · The Latin Library · to read the Latin of the English parts
-- read: [Tacitus, Annals 14.1–39 in English (Loeb)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14A*.html) · LacusCurtius · an English translation of 14–15, 20–21 and 38–39
-- read: [Tacitus, Annals 14.40–65 in English (Loeb)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html) · LacusCurtius · an English translation of 51–57
+- read: [Tacitus, Annals 14 in English](https://en.wikisource.org/wiki/The_Annals_%28Tacitus%29/Book_14) · Wikisource · an English translation of the whole book, with 14–15, 20–21, 38–39 and 51–57
 - read: [Nero](https://www.livius.org/articles/person/nero) · Livius.org · a short account of Nero's reign
 - watch: [In Our Time (BBC Radio 4)](https://www.bbc.co.uk/programmes/b006qykl) · BBC · discussions of Roman history to listen to
 - practise: [Magistrula](https://www.magistrula.com/) · Magistrula · drills on Latin forms
 - papers: [A Level Latin question papers and mark schemes](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) · OCR · look for the Paper 3 Section C essay questions
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [Apuleius, Metamorphoses 6.7–13: Psyche's tasks begin (Group 2)](#lat.p.apuleius1)

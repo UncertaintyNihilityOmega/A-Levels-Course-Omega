@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · 17 READER items (lat.v.lucretius3 to lat.x.mixed); Met. 7.92 quid faciam, video now read the same way in lat.g.mainsubj and lat.v.ovid1
+Last: 2026-12-23 · REVIEW FINAL · 78 chapters pass check and phone; Next chain and internal links whole; mocks and guides match FACTS; mock 4 tried; lat-transmark h4 rewritten (2/5), asterisks and pressed buttons fixed; expired LacusCurtius links replaced; open in REQUESTS: Logeion not answering
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -36,4 +36,4 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P29: reviewed 2026-12-23
 - P30: reviewed 2026-12-23
 - READER: done 2026-12-23
-- FINAL: open
+- FINAL: done 2026-12-23

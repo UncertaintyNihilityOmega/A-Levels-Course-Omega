@@ -367,3 +367,11 @@ Confirmed: 55 items in mixed practice (30 forms, 12 sentences, 2 unseens, 10 set
 - [x] lat.x.paper3: (reader) "An essay title for Tacitus", step 3: the fall of Burrus and Seneca is given as evidence that women suffer, with no bridge. Replace "which removes two restraints on Nero." with "which removes two restraints on Nero and so clears the way for his attack on Octavia."
 - [x] lat.x.mixed: (reader) "The tribune and the raven", answer, "Section 1": *ubi cum* looks like two words for 'when', and no note says why it is 'There, when'. After "'… remarkable for his size and his armour;'" add " *ubi* here is not 'when' but a connecting word, 'there' (literally 'where'), and *cum* is 'when'."
 - [x] lat.x.mixed: (reader) "Short composition": "genitive of quality" is a new name; the grammar chapter calls it the genitive of description. In "Sentence 2" replace "*summae calliditatis* is a genitive of quality" with "*summae calliditatis* is a genitive of description", and in "Style" replace "A genitive of quality" with "A genitive of description".
+
+## REVIEW FINAL (2026-12-23)
+- [x] lat.p.tacitus1: the note on *regnum per centuriones, domus per servos* rewritten so that it can be followed.
+- [x] lat.g.gerund: recap "Pronoun and neuter objects stay accusative" clashed with *in me audiendo*; now "Neuter pronouns and adjectives stay accusative after a gerund (*multa legendo*)".
+- [x] lat.x.mock4: 'suffer' for *hausurum* and 'cliffs' for *scopulis* moved from "Slight" to "Not an error" (COURSE rules 16 and 17).
+- [x] lat-transmark: the old h4 translation earned 3, not 2; a new student version with four major errors keeps a 2 in the set. Explanations showed literal asterisks, and the chosen slight/major and mark buttons looked unchosen: both fixed in the template.
+- [x] Links: penelope.uchicago.edu (certificate expired 19 December 2026) replaced in 10 chapters and COURSE.md by Wikisource and the Internet Classics Archive.
+- Not closed, passed to the Organizer in REQUESTS.md: logeion.uchicago.edu did not answer on 23 December 2026 (linked in 7 chapters).

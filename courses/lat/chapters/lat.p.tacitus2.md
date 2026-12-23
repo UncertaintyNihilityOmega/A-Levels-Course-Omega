@@ -737,13 +737,13 @@ A: It does matter, and in Tacitus' favour. He could not have known her real word
 
 :::links
 - read: [Tacitus, Annals 14 (Latin text)](https://www.thelatinlibrary.com/tacitus/tac.ann14.shtml) · The Latin Library · to compare the Latin with your own copy
-- read: [Tacitus, Annals 14.40–65 in English (Loeb)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/14B*.html) · LacusCurtius · an English translation to read after you have made your own
+- read: [Tacitus, Annals 14 in English](https://en.wikisource.org/wiki/The_Annals_%28Tacitus%29/Book_14) · Wikisource · an English translation to read after you have made your own
 - read: [Nero](https://www.livius.org/articles/person/nero) · Livius.org · a short account of Nero's reign
 - read: [Indirect discourse](https://dcc.dickinson.edu/grammar/latin/indirect-discourse) · Dickinson College Commentaries · Allen and Greenough on the reported speech of Poppaea and Nero
 - watch: [Deponent verbs](https://latintutorial.com/videos/deponent-verbs) · LatinTutorial · a video on *amolior*, *testor*, *nupta* and the rest
 - practise: [Magistrula](https://www.magistrula.com/) · Magistrula · drills on Latin forms
 - papers: [A Level Latin question papers and mark schemes](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) · OCR · look for the Paper 3 Section B questions
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [Tacitus, Annals 14: the English sections and the essay (Group 2)](#lat.p.tacitus3)

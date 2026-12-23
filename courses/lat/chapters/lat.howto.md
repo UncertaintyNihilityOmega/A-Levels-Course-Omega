@@ -366,7 +366,7 @@ For papers 3 and 4, see the exam guides: [Paper 3](#lat.x.paper3) and [Paper 4](
 | [Hexameter](https://hexameter.co/) | scansion practice |
 | [DCC Core Vocabulary](https://dcc.dickinson.edu/latin-core-list1) | the most frequent words |
 | [DCC grammar](https://dcc.dickinson.edu/grammar/latin/case-endings-five-declensions) | checking forms and rules |
-| [Logeion](https://logeion.uchicago.edu/) | a good dictionary |
+| [Logeion](https://logeion.uchicago.edu/) | a good dictionary (if the site is down, use [Lewis and Short](https://alatius.com/ls/), a large Latin dictionary) |
 | [Whitaker's Words](https://archives.nd.edu/words.html) | working out a mysterious form |
 | [The Latin Library](https://www.thelatinlibrary.com/ovid.html) | fresh Latin to read |
 

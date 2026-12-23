@@ -401,13 +401,13 @@ A: Nepos admires Hannibal's *virtus*, his courage and skill in war **1**, and hi
 :::
 
 :::links
-- read: [Plutarch, Life of Cicero](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cicero*.html) · LacusCurtius, University of Chicago · the story of Cicero's first big trial and what followed
+- read: [Plutarch, Life of Cicero](https://classics.mit.edu/Plutarch/cicero.html) · The Internet Classics Archive · the story of Cicero's first big trial and what followed
 - read: [Cicero, Pro Roscio Amerino](https://en.wikipedia.org/wiki/Pro_Roscio_Amerino) · Wikipedia · the background and outline of the speech
 - read: [Nero](https://www.livius.org/articles/person/nero) · Livius.org · a short account of Nero's reign
 - read: [Lucretius](https://plato.stanford.edu/entries/lucretius/) · Stanford Encyclopedia of Philosophy · what Epicurean philosophy says
 - watch: [In Our Time, BBC Radio 4](https://www.bbc.co.uk/programmes/b006qykl) · BBC · long talks by scholars, with many programmes on Rome
 - practise: [Cambridge School Classics Project](https://www.cambridgescp.com/) · CSCP · stories and sources of the Roman world
-Links checked 16 December 2026.
+Links checked 23 December 2026.
 :::
 
 Next: [How Latin writers create effects](#lat.l.style)

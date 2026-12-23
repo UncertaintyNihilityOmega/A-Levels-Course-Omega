@@ -16,3 +16,7 @@ Engine bugs, new block types, design changes, or anything that needs another cou
   Organizer: the item was wrong: *sevērus*, *sevēritās* (short first e, long second; Lewis and Short). Corrected in lat.p.roscius1a and lat.p.tacitus1 (the reviewer had put *sēveritās* there too).
 - [x] 2026-12-23 · (P22 Writer) lat.v.study sample page 4.65–73 puts the line-70 marker on *urbe furens* (line 69) · move it
   Organizer: moved to *quam procul* (4.70, checked against data/texts/aeneid.txt).
+- [x] 2026-12-23 · (REVIEW FINAL) lat-transmark showed literal `*word*` asterisks in its explanations and passed every `widget … --probe` · could the probe (after clicking the buttons) flag visible widget text that matches `*word*`?
+  Organizer: yes. The probe now clicks through the widget's buttons and reports visible `*word*` text ("shows literal asterisks") in light, dark and phone. The old lat-transmark is flagged, the repaired one passes. Kit re-synced.
+- [x] 2026-12-23 · (REVIEW FINAL) https://logeion.uchicago.edu/ (linked in 7 chapters) accepted connections but sent no page on 23 December; it worked on 16 December · please try it again before publishing; if it is still down, replace it by https://alatius.com/ls/ (Lewis and Short, answered 200)
+  Organizer: still no answer on 23 December. It looks like an outage of a long-standing University of Chicago service, so the links stay; lat.howto now also names Lewis and Short at alatius.com (200). ROADMAP lists it for a recheck at the final assembly.

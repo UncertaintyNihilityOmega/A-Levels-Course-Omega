@@ -522,7 +522,7 @@ A: In 21.41.14 the dative *vobis* points the obligation at the soldiers: 'you mu
 :::recap
 - **-nt-** = present participle ('-ing'), active. **-nd-** = gerund (noun, active) or gerundive (adjective, passive, 'to be -ed').
 - The gerund has four cases (no nominative: the infinitive is used): genitive *-ndī*, dative and ablative *-ndō*, accusative *-ndum*.
-- **Gerundival attraction:** *ad urbem capiendam*, *urbis capiendae causā*, *urbe capiendā*. Pronoun and neuter objects stay accusative.
+- **Gerundival attraction:** *ad urbem capiendam*, *urbis capiendae causā*, *urbe capiendā*. Neuter pronouns and adjectives stay accusative after a gerund (*multa legendo*).
 - **Purpose:** *ad* + gerund(ive), *causā* or *grātiā* after the genitive, the supine after a verb of motion.
 - **Obligation:** gerundive + *sum* = 'must', 'ought to', 'has to'. Personal (agrees) or impersonal (neuter singular). The agent is in the **dative** (*mihi pugnandum est*); *a* + ablative with a verb that takes a dative.
 - *erat, fuit* = 'had to', 'ought to have'; *esse* in indirect statement.

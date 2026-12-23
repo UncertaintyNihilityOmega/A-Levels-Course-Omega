@@ -230,6 +230,9 @@ var edge=function(el){var b=el.parentElement&&el.parentElement.closest('.w-b');i
 root.querySelectorAll('*').forEach(function(el){var r=el.getBoundingClientRect(),e=edge(el);if(r.width>0&&r.right>e+4&&!scrolls(el)&&R.overflow.length<6)R.overflow.push('<'+el.tagName.toLowerCase()+(el.className&&el.className.baseVal===undefined?' class="'+el.className+'"':'')+'> sticks out '+Math.round(r.right-e)+'px past the widget\\'s padding');});
 root.querySelectorAll('canvas').forEach(function(cv){var x=cv.getContext('2d');if(!x||!cv.width||!cv.height)return;R.canvases++;var d=x.getImageData(0,0,cv.width,cv.height).data,any=false;for(var i=3;i<d.length;i+=4*97){if(d[i]){any=true;break;}}if(!any)R.blank++;});
 R.a11y=zA11y(root);
+R.stars=[];var stars=function(){var t=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),x;while((x=t.nextNode())){var m=x.nodeValue.match(/(?:^|[^\\w*])(\\*{1,2}[A-Za-z\\u00c0-\\u024f][^*\\n]*\\*{1,2})(?![\\w*])/);
+if(!m||x.parentElement.closest('pre,code,script,style'))continue;var b=x.parentElement.getBoundingClientRect();if(b.width&&b.height&&R.stars.indexOf(m[1].slice(0,60))<0&&R.stars.length<6)R.stars.push(m[1].slice(0,60));}};
+stars();window.print=function(){};var done={},key=function(q){return (q.getAttribute('aria-label')||'')+'|'+q.textContent;};for(var k=0;k<80;k++){var bt=[].filter.call(root.querySelectorAll('button'),function(q){var b=q.getBoundingClientRect();return !q.disabled&&b.width&&b.height&&!done[key(q)];})[0];if(!bt)break;done[key(bt)]=1;try{bt.click();}catch(e){}stars();}
 var pre=document.createElement('pre');pre.id='zta-probe';pre.textContent=JSON.stringify(R);document.body.appendChild(pre);},1500);}`;
 
 // ---------- phone width: every chapter at 375 px with all answers and hints open, measured headless ----------
@@ -352,6 +355,8 @@ function runProbe(name, file) {
     // a widget's own .w-err message at load: right only when the attributes are bad on purpose
     for (const w of R.werr || []) out.push('shows its own error message (right only if you passed bad attributes on purpose): "' + w + '"');
     for (const o of R.overflow) out.push('overflow: ' + o);
+    // Markdown that a widget prints as text (it never turned *…* into <em>), at load or after clicking its buttons
+    for (const t of R.stars || []) out.push('shows literal asterisks: "' + t + '"');
     if (R.blank) out.push(`${R.blank} of ${R.canvases} canvas(es) drawn blank`);
     for (const a of R.a11y || []) out.push('a11y: ' + a);
     problems += out.length;
