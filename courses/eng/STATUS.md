@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P9 · eng.heat 7390 words, eng.energy 7538 words, checks and phone pass; widgets eng-wall and eng-grid probe clean (node tests in data/); notes for the reviewer at the end of packages/P9.md (widget clicks and keyboard not tried in a browser)
+Last: 2026-12-23 · WRITE P8 · eng.thermo (7562 words), eng.cycles (7364 words; package asked ~8000 each), checks + phone pass. Widget eng-cycle: probe clean light/dark/phone (bad attributes show the intended message); node test data/eng-cycle.test.js drives every control on a fake DOM; NOT yet clicked or keyboard-tested in a real browser, dark not looked at. Figures: data/eng.thermo.figs.py, data/eng.cycles.figs.py. Reused phys-gas (n 60, t 300, n2) in eng.thermo: try on the full site; text only asks to move the wall. Gas CO2 0.18 kg/kWh is derived from methane (890 kJ/mol) in the text; widget uses c_p = 1.4 c_v (1.0052).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -12,7 +12,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P5: written 2026-12-23
 - P6: written 2026-12-23
 - P7: written 2026-12-23
-- P8: writing 2026-12-23
+- P8: written 2026-12-23
 - P9: written 2026-12-23
 - P10: open
 - P11: open
