@@ -191,3 +191,35 @@ Assumed: nothing.
 ## lat.p.roscius3
 Taught: English sections 35-36 and 58-78; vestigia, dilemma, praeteritio; essay ceilings, Latin with English evidence, a marked essay on this text.
 Assumed: nothing.
+
+## lat.p.tacitus1
+Taught: Tacitus, the Annals as year-by-year history; Nero; Roman Britain and the revolt of AD 61; Annals 14.29-37 (people, places, numbers); six themes; variation, ellipsis, -ere perfects; a marked 15-mark answer on 30.
+Assumed: nothing.
+
+## lat.p.tacitus2
+Taught: Annals 14.59-65 (Octavia, Poppaea, Anicetus, Pandateria); thanksgivings; innuendo; indirect speeches; a marked 15-mark answer on 63-64.
+Assumed: nothing.
+
+## lat.p.tacitus3
+Taught: English parts 14-15, 20-21, 38-39, 51-57; the whole text in order; quotation bank by theme; essay ceilings, a marked essay and skeletons on this text.
+Assumed: nothing.
+
+## lat.p.apuleius1
+Taught: Apuleius and the Metamorphoses; Cupid and Psyche so far; 6.7-13; diminutive, personification, mock-epic parody, legal language; six themes; a marked 15-mark answer on 6.9-10.
+Assumed: "oxymoron".
+
+## lat.p.apuleius2
+Taught: 6.14-21 (Styx, eagle, box, tower, Underworld, curiosity); Dis, Charon, Cerberus; future imperatives in instructions; marked 15-mark answers on 6.14 and 6.20-21.
+Assumed: nothing.
+
+## lat.p.apuleius3
+Taught: English parts 5.28-31, 6.1-6, 6.21-24; the whole tale in order; quotation bank; essay ceilings, a marked essay and skeletons on this text.
+Assumed: nothing.
+
+## lat.v.study
+Taught: Paper 4 and its five verse texts; OCR verse spelling; poetic forms and names; find the sentence, not the line; translation errors; metre, sound and allusion as evidence; four simile questions; weekly routine.
+Assumed: nothing.
+
+## lat.v.dido
+Taught: Virgil, Augustus, Homer; the Aeneid's plot; Carthage; Dido before Book 4; Book 4 scene by scene with group line numbers; pietas, furor, culpa, fatum; tragedy, blame, epic habits.
+Assumed: nothing.
