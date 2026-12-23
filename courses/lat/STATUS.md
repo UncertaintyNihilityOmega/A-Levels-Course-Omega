@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · READER lat.g.conditionals to lat.s.unseenverse: 49 items closed (conditionals, gerund, relatives, oratio, method, unseenprose, scansion, unseenverse; l.essay one translation; lat-transmark h4 rebuilt)
+Last: 2026-12-23 · FIX · READER batch lat.s.comprehension to lat.p.study: all 23 items closed (8 chapters; check and phone pass)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

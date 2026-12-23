@@ -492,7 +492,7 @@ A: *quotiens rex loquebatur, omnes tacebant.* A repeated event takes the indicat
 
 ### 10. Conditions
 
-**Open:** *sī* + indicative both halves ('if you are afraid, go home': *si times, domum abi*). **Future:** *sī* + future or future perfect indicative: 'if you come, I shall be happy' is *si venies, laetus ero*, and 'if I find' is *si invenero*. **Unfulfilled:** *sī* + imperfect subjunctive both halves for present time ('if the enemy were stronger, they would attack'), pluperfect both halves for past time ('if he had come, he would have helped').
+**Open:** *sī* + indicative both halves ('if you are afraid, go home': *si times, domum abi*). **Future:** *sī* + future or future perfect indicative: 'if you come, I shall be happy' is *si venies, laetus ero*, and 'if I find' is *si invenero*. **Unreal** (also called unfulfilled): *sī* + imperfect subjunctive both halves for present time ('if the enemy were stronger, they would attack'), pluperfect both halves for past time ('if he had come, he would have helped').
 
 :::eg Two models
 'If you come, I shall be happy.' → *si venies, laetus ero.* Both verbs are future, because English 'come' means a future event.
@@ -513,7 +513,7 @@ Q: 'If the enemy were stronger, they would attack us.'
 A: *si hostes fortiores essent, nos oppugnarent.* Both imperfect subjunctive. *fortiores* agrees with *hostes*.
 
 Q: 'If the soldiers had not fought bravely, the city would have been captured.'
-A: *nisi milites fortiter pugnavissent, urbs capta esset.* Both verbs are pluperfect subjunctive, because the condition is unfulfilled and in the past: *pugnavissent* and *capta esset* (the passive is *capta esset*, 'would have been captured'). *si milites non fortiter pugnavissent* is the same.
+A: *nisi milites fortiter pugnavissent, urbs capta esset.* Both verbs are pluperfect subjunctive, because the condition is unreal (unfulfilled) and in the past: *pugnavissent* and *capta esset* (the passive is *capta esset*, 'would have been captured'). *si milites non fortiter pugnavissent* is the same.
 
 Q: 'If he is dead, we shall find his body.'
 A: *si mortuus est, corpus eius inveniemus.* *eius* is 'of him', someone else, since the subject is 'we'. *suum* would be wrong here.
@@ -647,7 +647,7 @@ A: *nuntius timebat ut rex sibi crederet, sed senatores hortatus est ut se audir
 :::try Stretch for A*
 Q: 'The soldiers, thinking that the enemy had fled, were afraid that the general would punish them if they did not pursue them.' (*mīles* · *putō, putāre* · *hostis* · *fugiō, fugere, fūgī* · *dux* · *pūniō, pūnīre, pūnīvī* · *sequor, sequī, secūtus sum*) Which pronouns need care?
 H: Work in this order: main verb, participle, fearing clause, condition inside the fear clause.
-A: *milites hostes fugisse rati timebant ne dux se puniret, si eos non secuti essent.* The deponent participle *rati* ('having thought') carries the indirect statement: *hostes fugisse*. The fearing clause *ne dux se puniret* uses *se* for the soldiers (the subject of *timebant*), since the thought is theirs. The condition is in indirect form: *si … non secuti essent*, the pluperfect subjunctive, because the pursuit comes before the punishment feared. *eos* is the enemy. A student who writes *eos* for the soldiers, or *eorum*, mixes up who is who.
+A: *milites hostes fugisse rati timebant ne dux se puniret, si eos non secuti essent.* The deponent participle *rati* ('having thought') carries the indirect statement: *hostes fugisse*. (*rati* is from *reor, rērī, ratus sum* 'I think'; with the listed *putō* write *putantes*.) The fearing clause *ne dux se puniret* uses *se* for the soldiers (the subject of *timebant*), since the thought is theirs. The condition is in indirect form: *si … non secuti essent*, the pluperfect subjunctive, because the pursuit comes before the punishment feared. *eos* is the enemy. A student who writes *eos* for the soldiers, or *eorum*, mixes up who is who.
 
 Q: Why is 'the sword of the king' *gladius regis*, but 'a man of great courage' *vir magnae virtutis*, and 'one of the soldiers' *unus e militibus*?
 A: 'Of' covers three jobs: belonging (genitive), description (genitive or ablative), and a part out of a whole (*ex* or *de* + ablative). The English word hides the job, so ask what it does before you choose the case.

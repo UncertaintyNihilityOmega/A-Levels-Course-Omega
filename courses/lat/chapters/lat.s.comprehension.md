@@ -79,7 +79,7 @@ You answer in English. You do not need to quote the Latin unless the question sa
 Examiners point out that a literal translation alone often fails to answer the question. The Latin may say something that is true, but the question asks what it **means** here, or why, or what it shows. You have to turn the Latin into an answer.
 
 :::eg Translating is not answering
-Caesar says of Vorenus: *omnium veritus existimationem subsequitur* ('fearing the opinion of all he follows closely').
+In the story worked below, Pullo and Vorenus are two rival officers, and Pullo has just charged out of the Roman camp alone. Caesar says of Vorenus: *omnium veritus existimationem subsequitur* ('fearing the opinion of all he follows closely').
 
 **Question:** Why did Vorenus follow Pullo out of the fortifications? (2 marks)
 
@@ -194,7 +194,7 @@ One mark. You name the **kind of clause**, or you give a translation that shows 
 | Relative clause with subjunctive | *quī* + subjunctive | 'purpose ("to …") or characteristic ("of a kind to …")' |
 | Subordinate clause in indirect speech | a clause inside an accusative and infinitive or an indirect command | 'subordinate verb in reported speech' |
 | *dum, antequam, priusquam* | an event looked forward to, 'until', 'before' | 'anticipation: "until …"' |
-| Condition | *sī* + imperfect or pluperfect subjunctive | 'unfulfilled condition: "if … were …"' |
+| Condition | *sī* + imperfect or pluperfect subjunctive | 'unreal (unfulfilled) condition: "if … were …"' |
 
 *cum* is the one that costs marks. Say which *cum*. In 2025 *cum … venerit* was marked as **causal** 'since', not 'when'. You choose by what the sentence means: does it give a reason ('since'), a contrast ('although') or just the circumstances ('when')? Putting a translation of the clause next to the label makes the choice visible.
 
@@ -214,10 +214,10 @@ One mark per word. Name what the form **is**. The order to use:
 | a finite verb | person, number, tense, mood, voice | *vidēbāmus*: 1st plural imperfect indicative active |
 | an infinitive | tense and voice | *resorbērī*: present infinitive passive |
 | a participle | tense and voice, and case, number, gender if asked | *quassātīs*: ablative plural neuter perfect participle passive |
-| a gerund or a gerundive | which one: the gerund is a verbal noun in *-ndum, -ndī, -ndō*; the gerundive is an adjective in *-ndus, -nda, -ndum* that agrees with a noun | *agendum* (with *nox*): gerundive |
+| a gerund or a gerundive | which one: the gerund is a verbal noun in *-ndum, -ndī, -ndō*; the gerundive is an adjective in *-ndus, -nda, -ndum* that agrees with a noun, or is neuter with a part of *sum* | *agendum (esse)* 'that it must be done': gerundive |
 | a supine | *-um* after a verb of motion, or *-ū* after an adjective | *vīsum*: supine |
 
-Two June 2025 lessons. *ratus* ('thinking') is a **perfect** participle, because *reor* is deponent. Many wrote "present" because the English is 'thinking', and that earned nothing. And *agendum* with a noun is a **gerundive**, and 'gerund' was not accepted. The test: a gerundive agrees with a noun and has the sense 'that must be …'; a gerund stands alone as a noun and is neuter singular.
+Two June 2025 lessons. *ratus* ('thinking') is a **perfect** participle, because *reor* is deponent. Many wrote "present" because the English is 'thinking', and that earned nothing. And in *ratus ante noctem agendum esse* 'thinking that it must be done before night', *agendum* is a **gerundive** used impersonally with *esse*, and 'gerund' was not accepted. The test: a gerundive is an adjective, either agreeing with a noun (often with the sense 'that must be …') or neuter with a part of *sum* ('must be …'); a gerund is a neuter noun meaning 'doing', which agrees with nothing.
 
 ### What earns the marks: all together
 
@@ -248,7 +248,7 @@ It is the winter of 54 BC in Gaul. A Roman camp, held by one legion under Quintu
 
 The passage has 111 words in six parts. We number the parts, because the word "section" is already used for Section A of the paper. A real passage carries line numbers. You can tell which part a question means from its first and last words.
 
-**Words.** 1: *legiō* legion · *centuriō* centurion · *ōrdō, ōrdinis* rank · *appropinquō* I come near · *Titus Pullō* and *Lūcius Vorēnus* two centurions. 2: *perpetuus* endless · *inter sē* with each other · *contrōversia* quarrel, dispute · *quīnam* which of the two · *anteferō, anteferre* I put before · *locus summus* highest position · *simultās* rivalry · *contendō* I compete. 3: *locus* place, chance · *mūnītiōnēs* fortifications · *ācerrimē* very fiercely · *dubitō* I hesitate · *probō* I prove, test · *virtūs* courage · *exspectō* I wait for. 4: *iūdicō* I judge · *prōcēdō* I go forward · *extrā* outside (+ accusative) · *cōnfertus* crowded · *irrumpō* I burst in. 5: *vallum* rampart · *sē continet* keeps himself back · *veritus* fearing · *exīstimātiō* opinion, reputation · *subsequor* I follow close behind. 6: *mediocris* moderate · *spatium* space · *pīlum* javelin · *immittō* I hurl · *prōcurrō* I run forward · *trāiciō* I pierce · *exanimō* I kill · *scūtum* shield · *tēlum* missile · *ūniversī* all together · *regredior* I retreat · *facultās* chance.
+**Words.** 1: *legiō* legion · *centuriō* centurion · *ōrdō, ōrdinis* rank · *appropinquō* I come near · *Titus Pullō* and *Lūcius Vorēnus* two centurions. 2: *perpetuus* endless · *inter sē* with each other · *contrōversia* quarrel, dispute · *quīnam* which of the two · *anteferō, anteferre* I put before · *locus summus* highest position · *simultās* rivalry · *contendō* I compete. 3: *locus* place, chance · *mūnītiōnēs* fortifications · *ācerrimē* very fiercely · *dubitō* I hesitate · *probō* I prove, test · *virtūs* courage · *exspectō* I wait for. 4: *iūdicō* I judge · *prōcēdō* I go forward · *extrā* outside (+ accusative) · *cōnfertus* crowded · *quāque* = *et quā* 'and where' · *irrumpō* I burst in. 5: *vallum* rampart · *sē continet* keeps himself back · *veritus* fearing · *exīstimātiō* opinion, reputation · *subsequor* I follow close behind. 6: *mediocris* moderate · *spatium* space · *pīlum* javelin · *immittō* I hurl · *prōcurrō* I run forward · *trāiciō* I pierce · *exanimō* I kill · *scūtum* shield · *tēlum* missile · *ūniversī* all together · *regredior* I retreat · *facultās* chance.
 
 (A real paper glosses far fewer words than this. We list more so that you can learn from the passage.)
 
@@ -334,7 +334,7 @@ This paper has the same shape as Section A: comprehension 25 marks, translation 
 
 The passage has 220 words in seven parts.
 
-**Words.** 1: *Titus Līvius* Livy · *excerpō* I make notes from, extract. 2: *Hispānia* Spain · *corripiō* I scold · *patientia* patience · *segnis* slow · *intentus* absorbed. 3: *quassō, quassāre, quassātus* I shake · *circumiaceō* I lie round about · *ruīna* collapse. 4: *vulgus* crowd · *attonitus* stunned · *agmen* column. 5: *vehiculum* cart · *fultus* propped · *vestīgium* track, footprint. 6: *resorbeō* I suck back · *dehīscō* I split open · *fulgur* flash of lightning · *vibrō* I quiver. 7: *superstes* survivor · *cessō* I delay · *ēvādō* I get away.
+**Words.** 1: *Titus Līvius* Livy · *excerpō* I make notes from, extract · *annum agō* I am in a year of my life. 2: *Hispānia* Spain · *avunculus* uncle · *corripiō* I scold · *patientia* patience · *sēcūritās* lack of concern · *segnis* slow · *intentus* absorbed. 3: *quassō, quassāre, quassātus* I shake · *circumiaceō* I lie round about · *ruīna* collapse. 4: *vulgus* crowd · *attonitus* stunned · *agmen* column. 5: *formīdō, formīdinis* terror · *vehiculum* cart · *plānus* flat · *fultus* propped · *vestīgium* track, footprint. 6: *resorbeō* I suck back · *siccus* dry · *harēna* sand · *āter* black · *igneus* fiery · *spīritus* breath, blast of air · *torqueō, torquēre, torsī, tortus* I twist · *discursus* darting movement · *dehīscō* I split open · *fulgur* flash of lightning · *vibrō* I quiver. 7: *superstes* survivor · *cessō* I delay · *ēvādō* I get away.
 
 :::try Pliny paper, comprehension (25 marks)
 Q: [5 marks] Part 1. (a) Give three things that Pliny did while the earth was shaking. (3) (b) Pliny cannot decide whether to call this behaviour 'steadiness' or 'foolishness'. What reason does he give for doubting? (2)
@@ -410,7 +410,7 @@ Here is the next part of the story. Pullo has run out in front of the others and
 > <sup>3</sup> succurrit inimicus illi Vorenus et laboranti subvenit.
 > <sup>4</sup> ad hunc se confestim a Pullone omnis multitudo convertit: illum veruto arbitrantur occisum.
 
-**Words.** *trānsfīgō* I pierce through · *verūtum* spear · *balteus* sword-belt · *dēfīgō* I fix in · *āvertō* I turn aside · *vāgīna* scabbard · *ēdūcō* I draw out · *morāns, morārī* I delay · *circumsistō* I surround · *succurrō* I run to help · *labōrō* I am in trouble · *subveniō* I help · *cōnfestim* at once · *arbitror* I think.
+**Words.** *trānsfīgō* I pierce through · *verūtum* spear · *balteus* sword-belt · *dēfīgō* I fix in · *āvertō* I turn aside · *vāgīna* scabbard · *ēdūcō* I draw out · *moror, morārī, morātus sum* I delay · *circumsistō* I surround · *succurrō* I run to help · *labōrō* I am in trouble · *subveniō* I help · *cōnfestim* at once · *arbitror* I think.
 
 :::try Short comprehension questions
 Q: [2 marks] Part 1. What happened to Pullo's shield and to the spear?
@@ -496,12 +496,12 @@ A: The second makes three points, each tied to a phrase of the Latin that is tra
 - gerundive
 > It is from the deponent *reor*, so the perfect participle is active in meaning, and it is translated by an English present.
 
-? *agendum* agrees with a noun and has the sense 'that must be done'. What is it?
+? In *agendum esse* 'that it must be done', what is *agendum*?
 - gerund
 + gerundive
 - supine
 - present participle
-> A gerundive agrees with a noun. The gerund is a neuter noun that stands alone.
+> A neuter *-ndum* with a part of *sum* means 'must be …': it is a gerundive. The gerund is a noun meaning 'doing'.
 
 ? Which Latin words tell us why Vorenus came out of the fortifications?
 - *sese vallo continet*
@@ -532,7 +532,7 @@ A: The second makes three points, each tied to a phrase of the Latin that is tra
 - Case: name it, then say what it does (1 + 1). Never explain by the governing word alone.
 - Present infinitive: the infinitive of the dictionary entry, for passive and deponent forms too: *captus est*, *capere*; *locutus*, *loqui*.
 - Subjunctive: name the kind of clause, or translate. "A *cum* clause" earns nothing.
-- Part of the verb: *ratus* is a perfect participle; *agendum* with a noun is a gerundive.
+- Part of the verb: *ratus* is a perfect participle; *agendum* in *agendum esse* is a gerundive.
 - The translation is marked as in Paper 1: 5 per section.
 :::
 

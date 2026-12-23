@@ -262,7 +262,7 @@ Our translation. 1: 'While the others crowded round Hannibal the victor, congrat
 
 **Beginning, middle, end.** Beginning: the crowd urges rest (section 1) and Maharbal cuts across (start of 2). Middle: Maharbal's offer (2), and Hannibal's answer (2–3). End: the epigram and Livy's comment (4).
 
-**Points** (eight chosen, six used in the Level 5 answer):
+**Points** (eight chosen, all used in the Level 5 answer):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|

@@ -88,7 +88,7 @@ eq('Brutus English words', sum(wordcount(t) for _, t in secs2), 155); assert 'It
 m2 = md[md.index(':::eg Mark a whole script'):]; m2 = m2[:m2.index('\n:::\n')]
 got = re.findall(r'\*\*Section (\d)\.\*\* \*.+?\* \*\*(\d)\.\*\*', m2); eq('script sections', [n for n, _ in got], [str(i) for i in range(1, 10)])
 marks = [int(k) for _, k in got]; eq('script marks', marks, [5, 5, 4, 4, 3, 2, 4, 4, 5]); eq('script total', sum(marks), 36); assert '= **36 out of 45.**' in m2
-eq('script + style', sum(marks) + 4, 40); assert '**4**' in m2 and 'Total: 40 out of 50' in m2
+eq('script + style', sum(marks) + 5, 41); assert '**5**' in m2 and 'Total: 41 out of 50' in m2
 mb = md[md.index(':::try A second passage'):]; mb = mb[mb.index('\nA: '):mb.index('\n:::')]
 eq('Brutus model sections', re.findall(r'\*\*Section (\d)\.\*\*', mb), [str(i) for i in range(1, 10)]); eq('Brutus model marks', mb.count('**5**'), 10)
 pf = G('3io', 'patefaciō', 'patefacere', 'patefēc', 'patefact'); same('patefacta', pf['part', 'perf'][:-2] + 'a', 'patefacta'); form(pf, ('plup', 'ind', 'act'), 2, 'patefecerat')
@@ -128,7 +128,7 @@ for t in ('coniuratione patefacta consules proditores in forum duci iusserunt', 
 # --- principal parts and word lists
 for p in ['obsideō, obsidēre, obsēdī, obsessus', 'sinō, sinere, sīvī, situs', 'exeō, exīre, exiī', 'occīdō, occīdere, occīdī, occīsus', 'cōnstituō, cōnstituere, cōnstituī', 'abdō, abdere, abdidī, abditus',
           'proficīscor, proficīscī, profectus sum', 'patefaciō, patefacere, patefēcī, patefactus', 'redūcō, redūcere, redūxī, reductus', 'percutiō, percutere, percussī, percussus', 'sentiō, sentīre, sēnsī', 'prohibeō, prohibēre, prohibuī', 'anteponō, anteponere, antepōsuī, antepositus', 'mālō, mālle, māluī', 'sedeō, sedēre, sēdī', 'nesciō, nescīre, nescīvī', 'interficiō, interficere, interfēcī, interfectus', 'comprehendō, comprehendere, comprehendī, comprehensus',
-          'repetō, repetere, repetīvī', 'trānō, trānāre, trānāvī', 'dēleō, dēlēre, dēlēvī, dēlētus', 'persequor, persequī, persecūtus sum', 'moriō, morī, mortuus sum', 'revertor, revertī, reversus sum',
+          'repetō, repetere, repetīvī', 'trānō, trānāre, trānāvī', 'dēleō, dēlēre, dēlēvī, dēlētus', 'persequor, persequī, persecūtus sum', 'morior, morī, mortuus sum', 'revertor, revertī, reversus sum',
           'recuperō, recuperāre, recuperāvī', 'redūcō, redūcere, redūxī, reductus', 'putō, putāre, putāvī', 'fugiō, fugere, fūgī', 'moneō, monēre, monuī, monitus']:
     assert p in md, f'principal parts not printed as typed: {p}'
 for a, b in (('sin', 'sīvī'),): pass

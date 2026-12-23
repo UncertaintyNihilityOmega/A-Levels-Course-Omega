@@ -191,7 +191,7 @@ By Augustus's time Rome ruled a ring of **provinces**, lands that paid tribute a
 
 ## People: family, women, slaves and freedmen
 
-**The family.** The Latin *familia* is not a mother, father and children: it is the whole household under one man, and that includes his wife, his children, the wives and children of his sons and his slaves. The head was the **pater familias** (*pater familias*, 'father of the household'). By **patria potestas** ('a father's power') he held legal control over his children for as long as he lived, however old they were, and owned all that they earned. In real life fathers rarely used it harshly, but it explains how the courts treated sons. In Cicero's case the question is whether Sextus killed his father and could not be disinherited. The prosecution says the father wanted to disinherit him. Cicero mocks the argument (Rosc. 54): *exheredare filium voluit. quam ob causam? 'nescio.' exheredavitne? 'non.'* ('He wanted to disinherit his son. Why? "I do not know." Did he disinherit him? "No."'). To kill a father was the worst crime a Roman could imagine, **parricide** (*parricidium*): in Rosc. 30 the penalty is *insutus in culleum*, 'sewn into a sack' (*culleus*, the sack in which the killer was drowned).
+**The family.** The Latin *familia* is not a mother, father and children: it is the whole household under one man, and that includes his wife, his children, the wives and children of his sons and his slaves. The head was the **pater familias** (*pater familias*, 'father of the household'). By **patria potestas** ('a father's power') he held legal control over his children for as long as he lived, however old they were, and owned all that they earned. In real life fathers rarely used it harshly, but it explains how the courts treated sons. In Cicero's case the question is whether Sextus killed his father. The prosecution says that he did it because his father wanted to disinherit him. Cicero mocks the argument (Rosc. 54): *exheredare filium voluit. quam ob causam? 'nescio.' exheredavitne? 'non.'* ('He wanted to disinherit his son. Why? "I do not know." Did he disinherit him? "No."'). To kill a father was the worst crime a Roman could imagine, **parricide** (*parricidium*): in Rosc. 30 the penalty is *insutus in culleum*, 'sewn into a sack' (*culleus*, the sack in which the killer was drowned).
 
 **Marriage and women.** Marriage was arranged between families, usually when the girl was in her teens, with a **dowry** (*dos*) from her family. Divorce was easy and was common among the powerful. Women did not vote and held no office, and in law most of them needed a guardian, but they could own property and could be strong in the family. Most women in your texts are not ordinary: **Dido** is a queen, **Medea** a princess and sorceress, **Octavia** an emperor's wife who dies, Tacitus says, in her twentieth year, and the **Delia** and **Nemesis** of Tibullus are the women of the elegy, whose real names the poets hide behind names that fit the metre. Do not take them as typical Roman women. Ask each time what the poet gains from the woman he shows.
 
@@ -206,7 +206,7 @@ Romans described a good man with a small set of words. Each has a range of meani
 | Value | Core idea | Where you see it |
 |---|---|---|
 | *virtūs* | manly courage and excellence, shown in public deeds | Dido remembers it: *multa viri virtus animo, multusque recursat gentis honos* (Aeneid 4.3–4, 'the man's great courage and the great honour of his people keep coming back to her mind') |
-| *pietās* | duty to gods, country and family | *at pius Aeneas, quamquam lenire dolentem solando cupit* (4.393–394): Aeneas obeys the gods, though he wants to comfort her |
+| *pietās* | duty to gods, country and family | *at pius Aeneas, quamquam lenire dolentem solando cupit* (4.393–394, 'but dutiful Aeneas, although he longs to soothe the grieving woman by consoling her'): he still obeys the gods |
 | *fidēs* | keeping your word; trust; loyalty | *non servata fides cineri promissa Sychaeo* (4.552, 'the faith promised to the ashes of Sychaeus was not kept'): Dido's guilt about her first husband |
 | *gravitās* | weight, seriousness, authority | Cicero says he cannot protest *graviter* ('with enough weight') because of his age (Rosc. 9) |
 | *dignitās* | a man's standing and the respect owed to it | the jurors were chosen *propter dignitatem* (Rosc. 8, 'because of their standing') |
@@ -312,11 +312,11 @@ Q: [3 marks] ★ In Rosc. 8 Cicero tells the jurors they were chosen *ex civitat
 H: Say what they were first, then second, then what quality Cicero praises.
 A: They were senators **1**, chosen first from the citizens for their standing (*dignitas*) **1**, and then from the senate for this panel for their strictness (*severitas*) **1**.
 
-Q: [4 marks] ★★ Cicero says that Chrysogonus bought, for *duobus milibus nummum*, an estate that the dead man's property counts as *sexagiens* (Rosc. 6). Explain what this shows about the proscriptions.
+Q: [4 marks] ★★ Cicero says that Chrysogonus bought, for *duobus milibus nummum*, the dead man's estate, worth *sexagiens* (Rosc. 6). Explain what this shows about the proscriptions.
 H: Work out the ratio, then say what a proscription did to a man's property.
 A: The estate was worth 6,000,000 sesterces **1** and was bought for 2,000, three thousand times too little **1**. In the proscriptions, property was confiscated and sold at auction, usually cheaply, to the friends of Sulla **1**. The sale is a theft dressed as law, so Cicero uses it to make the jurors angry **1**.
 
-Q: [5 marks] ★★ In Aeneid 4.393–396 Aeneas, *quamquam lenire dolentem solando cupit*, still carries out the orders of the gods (*iussa tamen divum exsequitur*, 4.396). Explain how the Roman idea of *pietas* helps you understand his choice.
+Q: [5 marks] ★★ In Aeneid 4.393–396 Aeneas, *quamquam lenire dolentem solando cupit* ('although he longs to soothe the grieving woman by consoling her'), still carries out the orders of the gods (*iussa tamen divum exsequitur*, 4.396). Explain how the Roman idea of *pietas* helps you understand his choice.
 H: Name the duties. Then say which wins.
 A: *Pietas* is duty, to gods, family and country **1**. Aeneas owes Dido thanks and perhaps love **1**, but he owes the gods obedience (Mercury's order in 4.560–570) **1** and his people a new city, Rome **1**. The Latin shows both: he longs to comfort her, but *tamen* ('nevertheless', 4.396) he does what he must, so the duty to the gods wins **1**.
 
@@ -330,7 +330,7 @@ A: In Aeneid 4 Dido's curse reaches forward to the wars between Rome and Carthag
 :::
 
 :::try Stretch for A*
-Q: [6 marks] Nepos wrote his *Hannibal* in the 30s BC, about a man who died in 183 BC. Using what this chapter says about Roman values and Rome's own history, explain why a Roman writer might admire an enemy of Rome, and what he would not say.
+Q: [6 marks] Nepos wrote his *Hannibal* in the 30s BC, about a man who died in 183 BC. Using what this chapter says about Roman values and Rome's own history, explain why a Roman writer might admire an enemy of Rome, and how this differs from the usual Roman view.
 H: Think of *virtus*, of what Livy says (*perfidia plus quam Punica*) and of what happened to Rome after Actium.
 A: Nepos admires Hannibal's *virtus*, his courage and skill in war **1**, and his loyalty to his country, shown by the oath he took as a boy (Nepos 2.3–4) **1**. Romans respected an enemy who kept faith with his own people, and the oath makes him a model of *fides*, which Rome valued **1**. Livy's phrase *perfidia plus quam Punica* shows that other Romans took the opposite view **1**, so a biographer who is kinder to Hannibal is making a choice **1**. Nepos wrote as the civil wars ended, when Rome was proud of having survived and could afford to admire the man it had beaten, but he still shows the cost: Hannibal ends hunted across the world by Rome **1**.
 :::

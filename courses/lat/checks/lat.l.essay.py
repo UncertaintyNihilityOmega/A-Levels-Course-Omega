@@ -36,7 +36,7 @@ eq('bank rows', len(bank), 12)
 for r in bank:
     m = re.match(r'\*?(.+?)\* \((2\.10\.\d+)\)$', r[1]); assert m, r[1]
     assert strip(m.group(1)) in strip(L[m.group(2)]), r[1]
-assert 'That is twelve phrases' in md
+assert 'That is twelve Latin phrases' in md and 'about eight more, to make about twenty' in md
 
 # 4. times and counts
 eq('minutes a mark', 120 / 75, 1.6)

@@ -165,7 +165,7 @@ It is correct. Every sentence would earn its marks. It earns no style marks, bec
 - 'came to the camp and saw' has two. **Subordinate**: *cum ad castra venisset, duos viros … vidit.*
 - 'did not know … and he killed' is two main verbs. **Subordinate** and **choose**: *uter rex esset nesciens, alium pro rege interfecit.* The phrase *alium pro rege* ('another in place of the king') is better Latin than 'the wrong man'.
 - 'The guards seized him and led him': the object is the same, so a participle agrees with it, and a relative links the sentence to the one before. **Connect**: *quem custodes statim comprehensum ad regem duxerunt.*
-- The first sentence ends two clauses with *et*. **Connect**: *Romani autem timebant*. *autem* shows the change of subject.
+- The first sentence joins two clauses with *et*. **Connect**: *Romani autem timebant*. *autem* shows the change of subject.
 - 'decided to go … and kill the king': **Vary**: *ad regem occidendum*, a gerundive of purpose, which also keeps the verb *constituit* at the end of its sentence (**Order**).
 
 **Step 3: the finished version.**
@@ -297,9 +297,9 @@ Below is one student's version of the whole Cloelia passage, with the mixed erro
 
 **Total for the sections:** 5 + 5 + 4 + 4 + 3 + 2 + 4 + 4 + 5 = **36 out of 45.**
 
-**Style (up to 5).** The ablative absolute *pace facta* (subordination), the participle *cupiens* (a different method of subordination), the connecting word *autem* (connection) and the verb last in the clause (word order): **4**. The second ablative absolute earns nothing, and no word-choice feature is clean.
+**Style (up to 5).** The ablative absolute *pace facta* (subordination), the participle *cupiens* (a different method of subordination), two different connecting words, *inter quos* and *autem* (connection), and the verb last in the clause (word order): **5**, the most a script can earn. The second ablative absolute earns nothing.
 
-**Total: 40 out of 50.** The nine lost section marks and the lost style mark all come from the same few habits: verbs that do not agree in number, a purpose clause written as a bare infinitive, an indicative or a wrong sequence inside reported speech and a case ending put in without thought. The ten-minute check below finds each one.
+**Total: 41 out of 50.** The nine lost section marks all come from the same few habits: verbs that do not agree in number, a purpose clause written as a bare infinitive, an indicative or a wrong sequence inside reported speech and a case ending put in without thought. The ten-minute check below finds each one.
 :::
 
 :::eg Spot the error: a style move that breaks the grammar
@@ -403,7 +403,7 @@ A: *Caesar cum duabus legionibus in castra venit.*
 Q: Replace *et non* with one word: *milites arma non habebant et fugere non poterant.*
 A: *milites arma non habebant nec fugere poterant.*
 
-Q: Say it in a more Roman way: 'Soon afterwards the king died.' (*moriō, morī, mortuus sum*)
+Q: Say it in a more Roman way: 'Soon afterwards the king died.' (*morior, morī, mortuus sum*)
 A: *haud multo post rex mortuus est.* *paulo post* is also correct.
 :::
 

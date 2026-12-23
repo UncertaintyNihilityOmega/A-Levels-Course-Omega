@@ -156,7 +156,7 @@ Each entry has four parts: the **Latin phrase** (two to six words, as the paper 
 | fortune | *id munimentum illo die fortuna urbis Romanae habuit* (2.10.2) | 'on that day the fortune of the city of Rome had him as its defence' | Livy credits chance as well as courage |
 | fame and doubt | *rem ausus plus famae habituram ad posteros quam fidei* (2.10.11) | 'a deed that would have more fame than credit with later ages' | Livy doubts his own story |
 
-That is twelve phrases. The full bank for this text would take the other half from the English parts: eight episodes, each with the one detail that you would use. (A bank for a real set text has 20 Latin phrases, with the English-part episodes beside them.)
+That is twelve Latin phrases. A full bank would add about eight more, to make about twenty, and beside them a list of episodes from the English parts, each with the one detail that you would use.
 
 Three rules for the bank:
 - **Short.** A phrase of two to six words is easy to learn and to fit into a sentence. A whole line is neither.

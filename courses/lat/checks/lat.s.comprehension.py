@@ -50,6 +50,7 @@ eq('quassātīs', 'quassāt' + 'īs', 'quassātīs')
 
 # --- every Latin phrase of 4 or more words: Roman ones are in the texts, ours are listed
 n = quotes(md, 'caesar-bg', 'pliny', 'livy', ours=[
+    'ratus ante noctem agendum esse',  # OCR's adapted Sallust, June 2025 Paper 2 (FACTS 4)
     'urbe capta rex fugit', 'cum rex venisset, omnes tacebant', 'cum ad portum venissent, naves viderunt.',
     'cum Romani fortissime pugnarent, hostes tamen vicerunt.', 'cum nuntius non rediret, rex timebat.', 'eos monuit ut redirent', 'tam infirmi erant ut ambulare non possent', 'ut ambulare non possent'])
 assert n >= 25, n
