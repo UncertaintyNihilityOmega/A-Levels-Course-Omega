@@ -3,13 +3,15 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P17 written (43 of 78 chapters, 17 of 30
-  packages), P1 to P16 reviewed. Waiting for the reset at 14:00 UTC Dec 21 (5-hour window 80%, weekly 83%).
-  Next: FIX (2 REVIEW.md items: lat.s.composition2 depth, Nepos set-text end in lat.p.nepos2) + WRITE P18, and
-  WRITE P19.
-  For the next review (P17–P20): P17 chapters are 18,700 and 22,600 words (every line taught: judge padding); check
-  the vowel lengths in the hand-typed Words lists; the Level 3/5 marks are the Writer's estimates; Nepos-versus-Livy
-  differences are in the Writer's notes of `packages/P17.md`.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P23 written (58 of 78 chapters, 23 of 30
+  packages); everything reviewed except P20, P22 and P23; no open REVIEW.md items. Waiting for the reset at
+  02:40 UTC Dec 23 (5-hour window 87%, weekly 4%).
+  Next: WRITE P24 and WRITE P25, then REVIEW P20, P22, P23, P24.
+  For that review: P20, P22 and P23 run 17,000–20,000 words a chapter (judge against the new COURSE.md rule of about
+  700 words a passage; the Writers suggest cutting Words lists of easy words first); P20's unconfirmed facts and the
+  6.13 reading *impaenitendo diligenter* are in `packages/P20.md`; P23 states three readings as open (1.2.67 *ille*,
+  1.5.60 *domini*, 1.5.34 *paret*).
+- Kit: `widget --probe` now flags a widget that shows its own `.w-err` message at load (Dec 23).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
