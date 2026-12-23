@@ -1,7 +1,8 @@
 # ROADMAP: build queue and current state
 
 ## Now
-- Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
+- Automatic runs **paused** by the user (Dec 23): the user starts each run by hand ("Run now") and switches the schedule
+  back on when they want it. App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written: the gold chapter `eng.beams`, P1 and P2 (6 chapters). Waiting for the reset at 17:50 UTC Dec 23 (5-hour window
