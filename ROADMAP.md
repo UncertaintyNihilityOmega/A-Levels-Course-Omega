@@ -97,11 +97,12 @@ Since 0.6.0 (Nov 13 2026). Earlier work: CHANGELOG.md; what readers see of the i
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
-- **Free usage-limit reset (holiday gift): use it before Dec 25, 10:59 AM your time.** It gives the most when the
-  5-hour window is nearly full.
-  1. Look at the 5-hour limit on the app's usage card.
-  2. When it is above about 90%, use the reset that the holiday message offers.
-  3. The 5-hour limit should then show a much lower number, and the next run (or this one) goes on at once.
+- **Free usage-limit reset (holiday gift): use it before Dec 25, 10:59 AM your time.** It clears the 5-hour **and** the
+  weekly limit, once (Anthropic's help page), so it gives the most when the weekly limit is nearly full.
+  1. Let the runs use the week first. Watch the weekly limit on the app's usage card.
+  2. Use the reset when the weekly limit is nearly full, or on Dec 25 before 10:59 AM, whichever comes first: an unused
+     reset is lost. In the Claude app: Settings → Usage.
+  3. Both limits should then show about 0%. The usual reset times stay the same.
   4. Tell the Organizer, or delete this item, once it is used or expired.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
