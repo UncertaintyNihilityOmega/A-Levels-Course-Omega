@@ -29,7 +29,7 @@ A: The enemy. *fugientes* is accusative plural like *hostes*, so it goes with th
 English has the same thing: *to* plus a verb. "To err is human." "I want to go." "He is said to have left." The infinitive is a verb that has been turned into a noun. It names an action without saying who does it, and it never has a person ending, so it cannot be the main verb of a sentence (with one famous exception, below).
 
 :::def Infinitive
-A part of the verb that names an action without a person or number: *amāre* 'to love'. Like a noun it can be the subject or complement of a sentence; like a verb it has a tense (present, perfect, future) and a voice (active, passive), and it can take an object and an adverb.
+A part of the verb that names an action without a person or number: *amāre* 'to love'. Like a noun it can be the subject or complement of a sentence (complement: the word that completes 'is', saying what the subject is); like a verb it has a tense (present, perfect, future) and a voice (active, passive), and it can take an object and an adverb.
 :::
 
 Latin has **six** infinitives for a regular verb. The present and the perfect exist in the active and the passive. The future is almost always active. Three of the six are made from a participle, which has to agree with a noun. That is why the infinitive of a passive sentence changes its ending.
@@ -63,7 +63,7 @@ For the 1st, 2nd and 4th conjugations the passive is the active with the final *
 - **Perfect active:** the perfect stem (third principal part, without *-ī*) plus **-isse**. *amāvisse* means 'to have loved'. Writers often drop *-vi-* or *-ve-*: *amāsse* for *amāvisse*, *audīsse* for *audīvisse*, and *nōsse* for *nōvisse* 'to have got to know, to know'. Look for *-sse* after a long vowel.
 - **Perfect passive:** the fourth principal part plus **esse**: 'to have been loved'. The participle is a real adjective and agrees with the subject, so the table shows the masculine accusative singular, the form you need after *dicit*: *dicit militem captum esse* 'he says that the soldier has been captured'. For several women it would be *captās esse*.
 - **Future active:** the future participle (*-ūrus*) plus **esse**: 'to be about to love, to be going to love'. It also agrees: *amātūrum esse*, *amātūrōs esse*.
-- **Future passive:** the supine (*amātum*) plus *īrī*, 'to be going to be loved': *amātum īrī*. It is rare. You need to recognise it. You will almost never have to write it. Notice that *amātum* never changes here.
+- **Future passive:** the supine (*amātum*; a verb form ending in *-um*, explained in [Gerunds, gerundives and the supine](#lat.g.gerund)) plus *īrī*, 'to be going to be loved': *amātum īrī*. It is rare. You need to recognise it. You will almost never have to write it. Notice that *amātum* never changes here.
 
 Here is the complete picture for *amō*.
 
@@ -192,7 +192,7 @@ A report of what someone says, thinks, knows, sees or hopes, with the subject in
 3. Turn the subject into the accusative (*Hannibalem*) and the verb into the infinitive (*oppugnare*). Everything else stays: *dicit Hannibalem Romam oppugnare*.
 :::
 
-So 'He says that Hannibal is attacking Rome.' Nothing in the Latin corresponds to 'that'. The accusative is the subject of the infinitive, and the object, *Romam* ('Rome', accusative of the place to which), stays in the accusative as well. When you see **two accusatives next to an infinitive** after a verb of saying, the first is normally the subject, the second the object. Check the sense: Latin word order can put them either way.
+So 'He says that Hannibal is attacking Rome.' Nothing in the Latin corresponds to 'that'. The accusative is the subject of the infinitive, and the object, *Romam* (the direct object of *oppugnare*), stays in the accusative as well. When you see **two accusatives next to an infinitive** after a verb of saying, the first is normally the subject, the second the object. Check the sense: Latin word order can put them either way.
 
 The verbs that introduce one fall into groups:
 
@@ -443,7 +443,7 @@ A: esse, fuisse, futūrum esse (or fore) · posse · nōlle.
 Q: Give the present infinitive of the verb in each form. (a) *fecerant* (b) *vidistis* (c) *locuti sumus* (d) *potest* (e) *iit* (f) *tulerat* (g) *passa est* (h) *volunt* (i) *reductus erat* (j) *cecidit* (from *cadō*).
 A: (a) facere (b) vidēre (c) loquī (d) posse (e) īre (f) ferre (g) patī (h) velle (i) redūcere (the form is passive, but the answer is the dictionary infinitive) (j) cadere. Note (j): *cecidit* can also be from *caedō* 'I cut', whose perfect is *cecīdī*: the macron is not printed, so the sentence has to decide.
 
-Q: Twenty forms back to the present infinitive. (1) *audiverunt* (2) *vulneravit* (3) *rexisset* (4) *sequentes* (5) *ferebant* (6) *potuerunt* (7) *vult* (8) *misit* (9) *captus est* (10) *cepissent* (11) *ierat* (12) *noluit* (13) *mittebant* (14) *eamus* (15) *dedit* (16) *passus est* (17) *fiet* (18) *egit* (from *agō*) (19) *iuvit* (20) *moritur*
+Q: Twenty forms back to the present infinitive. (1) *audiverunt* (2) *vulneravit* (3) *rexisset* (4) *sequentes* (5) *ferebant* (6) *potuerunt* (7) *vult* (8) *misit* (9) *captus est* (10) *cepissent* (11) *ierat* (12) *noluit* (13) *mittebant* (14) *eamus* (15) *dedit* (16) *passus est* (17) *fiet* (18) *egit* (from *agō*) (19) *iuvit* (20) *moritur* (*rexisset*, *cepissent* and *eamus* 'let us go' are subjunctive forms, taught in the next chapter: work from the stem.)
 H: Work back through the dictionary entry, not through the endings.
 A: (1) audīre (2) vulnerāre (3) regere (4) sequī (5) ferre (6) posse (7) velle (8) mittere (9) capere (10) capere (11) īre (12) nōlle (13) mittere (14) īre (15) dare (16) patī (17) fierī (18) agere (19) iuvāre (20) morī. A few traps: *captus est* is passive, but the answer is still the dictionary infinitive *capere* (*capī* is not wrong, but it is not the safe answer); *egit* is from *agō* (*ēgī*), not *egeō* ('I need'); *sequentes* is a present participle of a deponent; *moritur* is the present of *morior*, a deponent, so its infinitive is *morī*, not *morere*.
 :::
@@ -475,7 +475,7 @@ A: *dixerunt urbem captam esse.* *captam* is feminine to agree with *urbem*.
 :::
 
 :::try Exam practice ★ to ★★★
-Q: [3 marks] ★ Give the present infinitive of the verb in each of the following. (a) *rexisset* (b) *passi sunt* (c) *iturus erat*
+Q: [3 marks] ★ Give the present infinitive of the verb in each of the following. (a) *rexisset* (b) *passi sunt* (c) *iturus erat* (*rexisset* is a subjunctive form, taught in the next chapter: work from the stem.)
 A: (a) regere **1** (b) patī **1** (c) īre **1** One wrong letter loses the mark: *regere*, not *rēgere* or *regerre*; *patī*, the deponent infinitive.
 
 Q: [3 marks] ★ Translate each of the three sentences: (a) *dixit hostes fugisse* (b) *dixit hostes fugere* (c) *dixit hostes fugituros esse*

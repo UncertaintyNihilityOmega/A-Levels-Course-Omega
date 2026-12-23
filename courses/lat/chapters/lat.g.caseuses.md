@@ -26,7 +26,7 @@ A: Ablative, because *ab* takes the ablative. It is the agent: 'by the enemy'.
 
 ## One case, many jobs
 
-English has hardly any cases: "he", "him" and "his" are about all. It uses prepositions and word order instead. Latin has six cases and uses the endings, so each case must do the work of many English prepositions. The nominative is the subject (and a few nouns in the predicate). The other cases are in this chapter.
+English has hardly any cases: "he", "him" and "his" are about all. It uses prepositions and word order instead. Latin has six cases and uses the endings, so each case must do the work of many English prepositions. The nominative is the subject (and a few nouns in the predicate, that is, in what is said about the subject, e.g. 'consul' in 'Brutus is consul'). The other cases are in this chapter.
 
 :::def Case use
 A **use** of a case is the particular job that a noun in that case is doing in its sentence. Each use has a **name** (for example "ablative of means"), a **test question** that finds it ("with what?") and a standard English translation.
@@ -166,7 +166,7 @@ The ablative is the case with the most jobs: it took over the work of three olde
 
 **Means.** The tool, the weapon, the thing used, with no preposition: Aeneas *proxima quaeque metit gladio* (Virgil, *Aeneid* 10.513), 'mows down whatever is nearest with his sword'. Compare the agent: *ab* is for persons, the plain ablative for things ([The passive](#lat.g.passive)).
 
-**Agent.** *ā/ab* with a person in a passive sentence: *benigne ab Gabinis excipitur* (Livy 1.53.10).
+**Agent.** *ā/ab* with a person in a passive sentence: *benigne ab Gabinis excipitur* (Livy 1.53.10), 'he is kindly received by the people of Gabii'.
 
 **Manner.** How something is done. Either *cum* with the ablative, or the ablative alone with an adjective: the winds, shut in by Aeolus, roar *magno cum murmure montis* (Virgil, *Aeneid* 1.55), 'with a great rumble of the mountain'. With an adjective the *cum* may be left out or placed between the two words: *summa celeritate* 'with the greatest speed'. Cicero says that Roscius, if only he is cleared of the false suspicion, will do without all his advantages *animo aequo* (Cicero, *pro Roscio Amerino* 144), 'with a calm mind'.
 
@@ -186,7 +186,7 @@ The ablative is the case with the most jobs: it took over the work of three olde
 
 **Origin.** After a participle meaning 'born' or 'sprung': *natus dea* 'born of a goddess'. The Sibyl tells Aeneas that a new Achilles is already born in Latium, *natus et ipse dea* (Virgil, *Aeneid* 6.90), 'he too born of a goddess'. There is no preposition; with a more remote origin use *ex* or *dē*.
 
-**Price.** A definite price, in the ablative: *viginti minis emit* 'he bought it for twenty minae'. Virgil says that the day will come when Turnus would pay dearly to have Pallas unharmed: the words are *magno cum optaverit emptum* (Virgil, *Aeneid* 10.503), 'when he will wish (Pallas) bought at a great price'. *magno* is the ablative of price. An indefinite value is in the genitive (*magni*).
+**Price.** A definite price, in the ablative: *viginti minis emit* 'he bought it for twenty minae'. Virgil says that the day will come when Turnus would pay dearly to have Pallas unharmed: the words are *magno cum optaverit emptum* (Virgil, *Aeneid* 10.503), 'when he will wish (Pallas) bought at a great price' (here *cum* means 'when'; *magno* goes with *emptum*). *magno* is the ablative of price. An indefinite value is in the genitive (*magni*).
 
 **Respect.** The ablative says in what way something is true: *pedibus aeger* 'sick in the feet', *nomine* 'by name', *numero* 'in number', *virtute praestat* 'he excels in courage'.
 
@@ -208,7 +208,7 @@ Some adjectives and verbs take an ablative because of their meaning.
 
 **Need.** *opus est* takes the ablative of the thing needed. Cicero says there is no need to guess when the facts are clear: *in hac causa coniectura nihil opus est* (Cicero, *pro Roscio Amerino* 107), 'in this case there is no need of guesswork'. *coniectura* is the ablative.
 
-**The deponents.** *ūtor*, *fruor*, *fungor*, *potior*, *vescor* take the ablative: *victoria uti nescis* (Livy 22.51.4). They are explained in [Deponent, defective and impersonal verbs](#lat.g.deponents).
+**The deponents.** *ūtor*, *fruor*, *fungor*, *potior*, *vescor* take the ablative: *victoria uti nescis* (Livy 22.51.4), 'you do not know how to use victory'. They are explained in [Deponent, defective and impersonal verbs](#lat.g.deponents).
 
 **The ablative absolute.** A noun and participle in the ablative standing apart from the sentence: *urbe capta* 'when the city had been captured'. It has its own chapter, [Participles and the ablative absolute](#lat.g.participles).
 
@@ -282,7 +282,7 @@ Hannibal has destroyed a Roman army at Lake Trasimene, in 217 BC. Livy describes
 
 **Words.** 1: *nōbilis* famous · *ad Trasumennum* at (Lake) Trasimene · *pugna* battle · *inter paucās memorāta* remembered among the few · *clādēs* disaster · *quīndecim* fifteen · *caedō, caesus* I kill. 2: *prīmus* first · *nūntius* news · *ingēns* huge · *terror* terror · *tumultus* uproar · *concursus* rush · *faciō, factus* I make. 3: *ūnam* one (woman) · *porta* gate · *sospes* safe · *fīlius* son · *repente* suddenly · *offerō, oblātus* I present · *complexus* embrace · *expīrō* I breathe my last · *ferunt* they say. 4: *alteram* another · *cuī* to whom · *mors* death · *falsō* falsely · *nūntiō* I announce · *maestus* sad · *sedeō* I sit · *cōnspectus* sight · *redeō* I return · *gaudium* joy · *nimius* too great · *exanimō* I deprive of breath.
 
-Two points to take on trust for now: *oblatam, exanimatam* are perfect passive participles (taught in [Participles and the ablative absolute](#lat.g.participles)), and *unam … expirasse ferunt* is an indirect statement: 'they say that one (woman) died' ([Infinitives and the indirect statement](#lat.g.infinitives)). In section 1, *est* in *haec est … clades* is 'this is'.
+Some points to take on trust for now: *oblatam, exanimatam* are perfect passive participles (taught in [Participles and the ablative absolute](#lat.g.participles)), and *unam … expirasse ferunt* is an indirect statement: 'they say that one (woman) died' ([Infinitives and the indirect statement](#lat.g.infinitives)). *sedentem* 'sitting' and *redeuntis* 'returning' are present participles (also in [Participles and the ablative absolute](#lat.g.participles)). In section 1, *est* in *haec est … clades* is 'this is'.
 
 :::eg Every noun in section 2
 | Word | Case | Use | Test question |
@@ -468,7 +468,7 @@ Q: Livy says that one mother was *gaudio nimio exanimatam* (Livy 22.7.13). What 
 H: Ask whether joy is a person who does something.
 A: *gaudio* is the ablative of cause. *ā/ab* names a doer, and joy is not a doer: the woman is not killed *by* joy as by a murderer, but *through* it, as by a cause. The plain ablative makes joy the condition she is in, and the participle *exanimatam* ('deprived of breath') names nobody who acts. The sentence has no villain: her death is the moment when feeling stops her heart.
 
-Q: Livy says *regnatum Romae ab condita urbe ad liberatam annos ducentos quadraginta quattuor* (Livy 1.60.3). Name the case of *Romae* and of *annos*, and explain what each answers.
+Q: Livy says *regnatum Romae ab condita urbe ad liberatam annos ducentos quadraginta quattuor* (Livy 1.60.3) ('from the city's founding to its liberation'). Name the case of *Romae* and of *annos*, and explain what each answers.
 H: *regnatum* has no subject.
 A: *Romae* is the locative, 'at Rome', which answers 'where?'. *annos ducentos quadraginta quattuor* is the accusative of time how long: 'for 244 years'. The impersonal passive *regnatum (est)* has no subject, so the two cases carry the whole meaning: where, and for how long.
 :::

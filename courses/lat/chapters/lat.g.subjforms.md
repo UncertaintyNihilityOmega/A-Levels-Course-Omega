@@ -344,7 +344,7 @@ The sequence rule is strict for purpose, indirect question and most other clause
 > **Livy 1.16.1**\
 > his inmortalibus editis operibus cum ad exercitum recensendum contionem in campo ad caprae paludem haberet, subito coorta tempestas cum magno fragore tonitribusque tam denso regem operuit nimbo, ut conspectum eius contioni abstulerit; nec deinde in terris Romulus fuit.
 
-The main verb *operuit* is a perfect, historic ('covered'). The result clause *ut … abstulerit* is **perfect** subjunctive, not the imperfect that the rule would expect: 'so that it took his sight away from the assembly'. Compare Livy's description of the young Hannibal in Spain: *dein brevi effecit, ut pater in se minimum momentum … esset* (21.4.2), where the main verb *effecit* is also historic and the subjunctive *esset* is imperfect, as the rule says. You will see the difference taught fully in [Purpose and result](#lat.g.purpose). For now, remember two things: the sequence rule is the **default**, and a result clause may depart from it.
+The main verb *operuit* is a perfect, historic ('covered'). The result clause *ut … abstulerit* is **perfect** subjunctive, not the imperfect that the rule would expect: 'so that it took his sight away from the assembly'. Compare Livy's description of the young Hannibal in Spain: *dein brevi effecit, ut pater in se minimum momentum … esset* (21.4.2), 'then he soon brought it about that his likeness to his father counted very little in winning him support', where the main verb *effecit* is also historic and the subjunctive *esset* is imperfect, as the rule says. You will see the difference taught fully in [Purpose and result](#lat.g.purpose). For now, remember two things: the sequence rule is the **default**, and a result clause may depart from it.
 
 Compare one more case, from the story of the twins. The tradition (the infinitive *praebuisse* depends on *tenet fama*) says that the she-wolf suckled them so gently, *adeo mitem praebuisse mammas, ut lingua lambentem pueros magister regii pecoris invenerit* (Livy 1.4.6), that the king's herdsman 'found her licking the boys with her tongue'. The main verb *tenet* is primary, and the result verb *invenerit* is a perfect subjunctive for a past event: a result clause again.
 
@@ -442,10 +442,10 @@ A: (a) present active subjunctive, 1st plural, of *dēleō* (b) imperfect active
 Q: In each, say whether the verb is indicative or subjunctive, and give its tense. (a) *amat* (b) *amet* (c) *monēs* (d) *amēs* (e) *regam*
 A: (a) indicative present (b) subjunctive present (c) indicative present, 2nd conjugation (d) subjunctive present, 1st conjugation (e) either future indicative 'I shall rule' or present subjunctive: the clause decides.
 
-Q: Which tense of the subjunctive would you expect, and why? *rogat quid …* ('he asks what …', 'the enemy' + 'to do': *faciō*), same time as the asking.
+Q: Complete *rogat quid hostes* … 'he asks what the enemy are doing' (*faciō*) and say why.
 A: The present subjunctive, *faciant* ('they are doing'): *rogat* is a primary verb and the action is at the same time.
 
-Q: Which tense, and why? *rogavit quid …* ('he asked what …', 'the enemy' + *faciō*), earlier than the asking.
+Q: Complete *rogavit quid hostes* … 'he asked what the enemy had done' (*faciō*) and say why.
 A: The pluperfect subjunctive, *fecissent* ('they had done'): *rogavit* is a historic verb and the action is earlier.
 
 Q: Translate and say what the subjunctive is: *epistulam scripsit ut amicum rogaret.* (*epistula* 'letter', *scrībō, scrīpsī* 'I write', *amīcus* 'friend', *rogō* 'I ask')
@@ -499,7 +499,7 @@ A: *si potes* ('if you can') uses the indicative: Medea is still treating her ow
 
 Q: In Livy 21.4.2, *dein brevi effecit, ut pater in se minimum momentum … esset*, the verb after *ut* is imperfect. In Livy 1.16.1, *tam denso regem operuit nimbo, ut conspectum eius contioni abstulerit*, it is perfect. Both follow a perfect main verb. Why does the tense differ, and what does the difference suggest about how Livy sees the two results?
 H: Think about the sequence of tenses, and about 'a result that follows from the action' against 'a result that is a fact'.
-A: In 21.4.2 *esset* is the default historic sequence: the imperfect states the result as a state that **went on**: Hamilcar's help was of little weight. In 1.16.1 *abstulerit* is the perfect subjunctive of a result clause, and it presents the result as an event that **took place**, a single, completed fact: the cloud did take his sight away. The perfect fits a sudden, final act, which is exactly Livy's picture of Romulus's disappearance: a flash, a cloud, and then the king is gone, *nec deinde in terris Romulus fuit*. The imperfect fits the way Hannibal's character is revealed in a process. A student must not say that the perfect "breaks the rule": it is a choice that result clauses allow, and the choice of tense is one way a Latin writer shows how he sees the outcome.
+A: In 21.4.2 *esset* is the default historic sequence: the imperfect states the result as a state that **went on**: Hannibal's likeness to his father counted very little in winning him support. In 1.16.1 *abstulerit* is the perfect subjunctive of a result clause, and it presents the result as an event that **took place**, a single, completed fact: the cloud did take his sight away. The perfect fits a sudden, final act, which is exactly Livy's picture of Romulus's disappearance: a flash, a cloud, and then the king is gone, *nec deinde in terris Romulus fuit*. The imperfect fits the way Hannibal's character is revealed in a process. A student must not say that the perfect "breaks the rule": it is a choice that result clauses allow, and the choice of tense is one way a Latin writer shows how he sees the outcome.
 :::
 
 :::quiz Check yourself

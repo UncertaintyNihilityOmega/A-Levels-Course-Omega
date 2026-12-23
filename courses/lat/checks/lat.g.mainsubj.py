@@ -14,7 +14,7 @@ for k, v in V.items():
 # the irregular imperatives, typed from Allen and Greenough
 IMP = {'dīcō': ['dīc', 'dīcite'], 'dūcō': ['dūc', 'dūcite'], 'faciō': ['fac', 'facite'], 'ferō': ['fer', 'ferte'], 'eō': ['ī', 'īte'], 'sum': ['es', 'este'], 'nōlō': ['nōlī', 'nōlīte']}
 for k, want in IMP.items(): eq(f'irregular imperative {k}', want, next(r for r in R if r[0] == k and len(r) == 3)[1:])
-has(md, 'sequere', 'hortāre', 'loquere')
+has(md, 'sequere', 'hortāre', 'loquere', 'sequiminī', 'hortāminī', 'loquiminī')
 # practice answers
 for c, p, i, ans in ((1, 'portō', 'portāre', ['portā', 'portāte']), (2, 'videō', 'vidēre', ['vidē', 'vidēte']), (3, 'mittō', 'mittere', ['mitte', 'mittite'])):
     v = verb(c, p, i); eq(p, [v['impv', 'sg'], v['impv', 'pl']], ans)

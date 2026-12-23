@@ -45,7 +45,7 @@ for w in ('imperō', 'persuādeō', 'suādeō', 'praecipiō', 'rogō', 'ōrō', 
 
 OURS = [
     'ne quis eum videret.', 'imperavit ut urbem relinqueret.', 'imperavit ne urbem relinquerent.', 'dux militibus imperavit ut castra munirent.', 'regina nuntium rogavit ut epistulam portaret.',
-    'a rege petierunt ut pacem daret.', 'senatus decrevit ut consules exercitum scriberent.', 'dux milites castra munire iussit.', 'rex eos abire vetuit.', 'rex eos abire passus est.',
+    'a rege petierunt ut pacem daret.', 'senatus decrevit ut consules exercitum scriberent.', 'dux milites castra munire iussit.', 'rex eos abire vetuit.', 'rex eos abire sivit.',
     'imperavit militibus ut munirent', 'persuasit eis ut abirent', 'persuasit eis Romanos abisse', 'quis, quid, cur, ubi, quo modo, num, utrum', 'rogavit num rex venisset',
     'rogavit utrum rex venisset an abisset', 'rogavit utrum rex adesset necne', 'rogavit si rex venisset', 'conatus est si posset', 'rogavit eos qui venerant', 'timeo ne non veniat.',
     'timebam ne non veniret.', 'impediebat quominus hostes flumen transirent', 'facere non possum quin rideam', 'nihil obstat quin discedas', 'operam dedit ut hostes fugerent',

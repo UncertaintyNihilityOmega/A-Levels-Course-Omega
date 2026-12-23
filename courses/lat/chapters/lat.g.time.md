@@ -151,7 +151,7 @@ In English you need 'had'. In Latin you do not: the perfect is enough. Never wri
 | *postquam venit* | after he came | after he **had come** |
 | *ubi hoc vidit* | when he saw this | when he **had seen** this |
 | *ut primum … tetigit magalia* | as soon as he touched the huts | as soon as he **had touched** the huts |
-| *simul atque se ex fuga receperunt* | as soon as they retreated from flight | as soon as they **had retreated** |
+| *simul atque se ex fuga receperunt* | as soon as they recovered from their flight | as soon as they **had recovered** from their flight |
 
 :::html
 <figure class="fig small"><svg viewBox="0 0 350 290" role="img" aria-label="Time runs from left to right. A dashed line marks the main verb, fugit, he fled. The bars for postquam venit, after he had come, and for cum venisset, when he had come, end before the line. The bars for cum adesset, when he was present, and dum trepidat, while he panics, lie across the line."><text class="tl" x="340" y="18" text-anchor="end">main verb: fūgit ‘he fled’</text><path class="ln-m thin dash" d="M250 28V240"/><text class="tl" x="14" y="50">postquam venit ‘had come’</text><rect class="f1 s-acc sw2" x="60" y="58" width="140" height="14" rx="4"/><text class="tl" x="14" y="102">cum venisset ‘had come’</text><rect class="f1 s-acc sw2" x="60" y="110" width="140" height="14" rx="4"/><text class="tl" x="14" y="154">cum adesset ‘was there’</text><rect class="f1 s-acc sw2" x="200" y="162" width="110" height="14" rx="4"/><text class="tl" x="14" y="206">dum trepidat ‘while panicking’</text><rect class="f1 s-acc sw2" x="200" y="214" width="110" height="14" rx="4"/><path class="ln" d="M14 246H332" marker-end="url(#ah)"/><text class="tl" x="14" y="268">earlier</text><text class="tl" x="336" y="268" text-anchor="end">later</text></svg><figcaption>The first two bars end before the main verb: the perfect after <em>postquam</em> and the pluperfect after <em>cum</em> both mean 'had'. The last two bars cross it: the imperfect after <em>cum</em> and the present after <em>dum</em> are going on at the same time.</figcaption></figure>
@@ -189,7 +189,7 @@ In the second line a centurion called Vorenus is fighting the Gauls hand to hand
 
 ### 'until'
 
-*dum*, *donec* and *quoad* can also mean **'until'**. With the **indicative** they give a plain fact: the event came and ended it. Ovid shows Cadmus killing a dragon: *donec Agenorides coniectum in guttura ferrum usque sequens pressit, dum retro quercus eunti obstitit* (*Metamorphoses* 3.90–91). 'Until the son of Agenor, following up, pressed the spear thrown into its throat, until the oak stood in the way of the retreating dragon.' Both verbs are perfect indicatives: the dragon was pressed back until these things happened.
+*dum*, *donec* and *quoad* can also mean **'until'**. With the **indicative** they give a plain fact: the event came and ended it. Ovid shows Cadmus killing a dragon: *donec Agenorides coniectum in guttura ferrum usque sequens pressit, dum retro quercus eunti obstitit* (*Metamorphoses* 3.90–91). '(The dragon kept drawing back) until the son of Agenor, following up, pressed the spear thrown into its throat, until at last the oak stood in the way of the retreating dragon.' Both verbs are perfect indicatives: the dragon was pressed back until these things happened.
 
 With the **subjunctive** the clause shows **purpose or expectation**: the person wanted or waited for the event. *consul exspectavit dum milites ad flumen pervenirent* 'the consul waited until the soldiers should reach the river'. It is a purpose clause with a time sense, and the sequence rule applies.
 
@@ -250,7 +250,7 @@ A student sees *quod … timeret* and thinks 'so that he might fear'. The subjun
 | Word | Mood | Example |
 |---|---|---|
 | *quamquam* | indicative | *quamquam abest a culpa* (Cicero, *pro Roscio* 56) |
-| *etsi*, *tametsi* | indicative (usually) | *cuius rei etsi causam mirabatur* (Nepos, *Hannibal* 11.3) |
+| *etsi*, *tametsi* | indicative (usually) | *cuius rei etsi causam mirabatur* (Nepos, *Hannibal* 11.3), 'although he wondered at the reason for this' |
 | *quamvis* | subjunctive (poets also use the indicative) | *quamvis ingenio non valet, arte valet* (Ovid, *Amores* 1.15.14) |
 | *licet* | subjunctive | *sis licet antiquo Nireus adamatus Homero* (Ovid, *Ars Amatoria* 2.109) |
 | *ut* | subjunctive ('granted that') | *ut cetera desint* (Ovid, *Metamorphoses* 7.27) |
@@ -440,7 +440,7 @@ A: 'The messenger stayed in the city because (as he said) he was afraid of the e
 Q: Translate: *vix pontem transierant, cum hostes impetum fecerunt.* (*pōns* 'bridge', *trānseō*)
 A: 'They had scarcely crossed the bridge when the enemy attacked.' Inverse *cum*.
 
-Q: Put into Latin: 'After the king had died, the people were afraid.' (*moriō* 'I die', *populus*, *timeō*)
+Q: Put into Latin: 'After the king had died, the people were afraid.' (*morior, morī, mortuus sum* 'I die', *populus*, *timeō*)
 A: *postquam rex mortuus est, populus timebat.* (Perfect after *postquam*; *timebat* is a state. A pluperfect subjunctive with *cum* is also right: *cum rex mortuus esset, populus timebat*.)
 
 Q: Put into Latin: 'Although the enemy were many, the soldiers did not flee.' (*multus* 'many', *fugiō*)
@@ -458,7 +458,7 @@ Q: [4 marks] ★★ Translate: *itaque plenus minarum iraeque profectus in castr
 A: 'So, full of threats and anger, he set out for the camp; although he had gone by very long marches, he could not forestall the report of his arrival.' *plenus minarum iraeque profectus* **1**; *cum … isset* 'although he had gone' **1**; *non tamen … potuit* 'yet he could not' **1**; the clause is a concessive *cum* clause, shown by *non tamen*. **1**
 
 Q: [5 marks] ★★★ At Cannae the consul Aemilius Paullus, dying, sends a tribune off to Rome. Translate: *abi, nuntia publice patribus, urbem Romanam muniant ac, priusquam victor hostis advenit, praesidiis firment* (Livy 22.49.10). (*abeō* 'I go away', *nūntiō* 'I announce', *pūblicē* 'officially', *pater* here 'senator', *mūniō* 'I fortify', *victor* 'victorious', *adveniō* 'I arrive', *praesidium* 'garrison', *firmō* 'I strengthen')
-H: There is no *ut* before *muniant*. Which earlier chapter explains why?
+H: *ut* is sometimes left out in an indirect command after a verb such as *nūntiā*.
 A: 'Go, announce officially to the senators that they should fortify the city of Rome and strengthen it with garrisons before the victorious enemy arrives.' *abi, nuntia publice patribus* **1**; *urbem Romanam muniant* an indirect command without *ut* (the *ut* may be left out after *nuntia*) **1**; *ac … praesidiis firment* **1**; *priusquam … advenit* 'before … arrives' **1**; *advenit* is indicative because the arrival is certain **1**.
 
 Q: [6 marks] ★★★ Translate *ille omnibus primo precibus petere contendit ut in Gallia relinqueretur, partim quod insuetus navigandi mare timeret, partim quod religionibus impediri sese diceret* (Caesar, *Gallic War* 5.6.3) and explain why *timeret* and *diceret* are subjunctive. (*precēs* 'pleas', *contendō* 'I strive', *relinquō*, *īnsuētus* 'unused', *nāvigō*, *religiō* 'religious scruple', *impediō*, *sēsē* 'himself')

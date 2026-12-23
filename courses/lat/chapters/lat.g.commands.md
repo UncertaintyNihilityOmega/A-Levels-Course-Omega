@@ -49,7 +49,7 @@ A command, request or warning that is reported takes **ut** (positive) or **ne**
 | *urbem relinque!* 'Leave the city!' | 'He ordered him to leave the city.' | *imperavit ut urbem relinqueret.* |
 | *nolite urbem relinquere!* 'Do not leave the city!' | 'He ordered them not to leave the city.' | *imperavit ne urbem relinquerent.* |
 
-The command itself disappears. What is left is the **aim**: what the speaker wanted to happen. That is why the clause looks like a purpose clause. The difference is in the main verb, which is a verb of ordering, asking, persuading or warning, and in the translation, which has 'to', not 'in order to'.
+The command itself disappears. What is left is the **aim**: what the speaker wanted to happen. That is why the clause looks like a purpose clause. The difference is in the main verb, which is a verb of ordering, asking, persuading or warning, and in the translation, which has 'to', not 'in order to'. *ut* is sometimes left out in an indirect command after a verb such as *nūntiā* 'send word!': the subjunctive then follows with no *ut* before it.
 
 :::def Indirect command
 A subordinate clause with *ut* or *ne* and a subjunctive, after a verb of ordering, asking, advising, persuading or warning. It reports what someone wanted done or not done.
@@ -99,7 +99,7 @@ Four verbs break the rule. After **iubeō** 'I order', **vetō** 'I forbid', **s
 |---|---|---|
 | *iubeō* | *dux milites castra munire iussit.* | 'The general ordered the soldiers to fortify the camp.' |
 | *vetō* | *rex eos abire vetuit.* | 'The king forbade them to leave.' |
-| *sinō* | *rex eos abire passus est.* | 'The king allowed them to leave.' |
+| *sinō* | *rex eos abire sivit.* (*sinō, sinere, sīvī*) | 'The king allowed them to leave.' |
 
 Compare *imperavit militibus ut munirent* with *iussit milites munire*: the same meaning, two constructions. Livy shows the second when Amulius orders the twin boys to be thrown into the river: *pueros in profluentem aquam mitti iubet* (Livy 1.4.4), 'he orders the boys to be thrown into the running water'. The infinitive is passive (*mitti*), and the boys are the accusative. Note that **vetō** has no *ne* clause: the negative is in the verb.
 
@@ -320,7 +320,7 @@ The Romans have carried off the Sabine girls ([Purpose and result](#lat.g.purpos
 > <sup>1</sup> tum Sabinae mulieres, quarum ex iniuria bellum ortum erat, crinibus passis scissaque veste victo malis muliebri pavore ausae se inter tela volantia inferre, ex transverso impetu facto dirimere infestas acies, dirimere iras,
 > <sup>2</sup> hinc patres hinc viros orantes, ne se sanguine nefando soceri generique respergerent, ne parricidio macularent partus suos, nepotum illi, hi liberum progeniem.
 
-**Words.** 1: *Sabīnae mulierēs* the Sabine women · *quārum ex iniūriā* from the wrong done to whom · *bellum* war · *orior, orīrī, ortus sum* I arise · *crīnibus passīs* with their hair loosened (*pandō, passus*) · *scissā veste* with torn clothing (*scindō, scissus*) · *victō … pavōre* their fear having been overcome · *malīs* by (their) troubles · *muliebris* womanly · *ausae* having dared (*audeō, audēre, ausus sum*) · *sē … inferre* to throw themselves · *inter tēla volantia* among the flying missiles · *ex trānsversō* from the side · *impetū factō* making a rush · *dirimō* I separate · *īnfestus* hostile · *aciēs* battle line · *īra* anger. 2: *hinc … hinc* on this side … on that · *pater, patris* father · *vir* husband · *ōrō* I beg · *sanguine nefandō* with unspeakable blood · *socer* father-in-law · *gener* son-in-law · *respergō* I splash, stain · *parricīdium* murder of kin · *maculō* I stain · *partus* offspring · *nepōs, nepōtis* grandchild · *illī* those (the fathers) · *hī* these (the husbands) · *līberī* children (*līberum* is the genitive plural) · *prōgeniēs* offspring.
+**Words.** 1: *Sabīnae mulierēs* the Sabine women · *quārum ex iniūriā* from the wrong done to whom · *bellum* war · *orior, orīrī, ortus sum* I arise · *crīnibus passīs* with their hair loosened (*pandō, passus*) · *scissā veste* with torn clothing (*scindō, scissus*) · *victō … pavōre* their fear having been overcome · *malīs* by (their) troubles · *muliebris* womanly · *ausae* (*sunt*) dared (*audeō, audēre, ausus sum*) · *sē … inferre* to throw themselves · *inter tēla volantia* among the flying missiles · *ex trānsversō* from the side · *impetū factō* making a rush · *dirimō* I separate · *īnfestus* hostile · *aciēs* battle line · *īra* anger. 2: *hinc … hinc* on this side … on that · *pater, patris* father · *vir* husband · *ōrō* I beg · *sanguine nefandō* with unspeakable blood · *socer* father-in-law · *gener* son-in-law · *respergō* I splash, stain · *parricīdium* murder of kin · *maculō* I stain · *partus* offspring · *nepōs, nepōtis* grandchild · *illī* those (the fathers) · *hī* these (the husbands) · *līberī* children (*līberum* is the genitive plural) · *prōgeniēs* offspring.
 
 :::eg The two commands
 | Clause | Main verb | Mood and tense | Kind |
@@ -328,7 +328,7 @@ The Romans have carried off the Sabine girls ([Purpose and result](#lat.g.purpos
 | *ne se sanguine nefando soceri generique respergerent* | *orantes* 'begging' | imperfect subjunctive | indirect command, negative |
 | *ne parricidio macularent partus suos* | *orantes* | imperfect subjunctive | indirect command, negative |
 
-There is no finite main verb in the sentence: the women 'dared' (*ausae*) with the infinitives *inferre* and *dirimere*, which are in a historic past. The sequence is therefore historic, and the verbs are imperfect. The women are the subject of *orantes*, and the fathers and husbands (*patres … viros*) are the object. They are the people who are begged. The subject of *respergerent* is *soceri generique*, 'father-in-law and son-in-law', so *se* is reflexive: 'themselves'. The women ask the men not to defile themselves, and not to stain with the murder of kin the children (*partus suos*) who belong to both: 'the grandchildren (*nepotum*) of the one side, the children (*liberum*) of the other'.
+Here *ausae* is short for *ausae sunt*, 'dared', with *inferre*; *dirimere* (twice) are historic infinitives, 'they separated'; so the sequence is historic, and the verbs in the two clauses are imperfect. The women are the subject of *orantes*, and the fathers and husbands (*patres … viros*) are the object. They are the people who are begged. The subject of *respergerent* is *soceri generique*, 'father-in-law and son-in-law', so *se* is reflexive: 'themselves'. The women ask the men not to defile themselves, and not to stain with the murder of kin the children (*partus suos*) who belong to both: 'the grandchildren (*nepotum*) of the one side, the children (*liberum*) of the other'.
 :::
 
 :::eg A model translation, marked

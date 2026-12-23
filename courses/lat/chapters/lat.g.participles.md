@@ -56,7 +56,7 @@ Latin verbs have three participles. (A fourth form, the gerundive, such as *aman
 
 ### The present participle: "-ing"
 
-Take the present stem and add **-ns**, genitive **-ntis**. The vowel before *-ns* is long, and it is short before *-nt-*.
+For the 1st and 2nd conjugations, add **-ns** to *amā-* and *monē-*. The 3rd adds **-ēns** (*reg-ēns*). *capiō* and the 4th add **-ēns** after the *i* (*capi-ēns*, *audi-ēns*). The genitive ends in **-ntis**. The vowel before *-ns* is long, and it is short before *-nt-*.
 
 | Conjugation | Verb | Present participle | Genitive | Meaning |
 |---|---|---|---|---|

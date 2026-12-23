@@ -81,7 +81,7 @@ Five verbs are shorter: *dīc* ('say!'), *dūc* ('lead!'), *fac* ('do, make!') a
 | sum | es | este |
 | nōlō | nōlī | nōlīte |
 
-A deponent verb takes the form of the passive infinitive's stem: *sequere* 'follow!' (singular), *hortāre* 'encourage!', *loquere* 'speak!'. They look like active infinitives, which is one more reason to check the dictionary entry.
+A deponent's singular imperative looks like the active infinitive it would have had: *sequere* 'follow!', *hortāre* 'encourage!', *loquere* 'speak!' (plural *sequiminī*, *hortāminī*, *loquiminī*). That is one more reason to check the dictionary entry.
 
 Dido has just told Aeneas in her last furious speech to him that she does not hold him back. Her commands are sarcastic permission:
 
@@ -129,11 +129,11 @@ The present subjunctive in the 3rd person is a **command or wish** in the third 
 
 - Medea, thinking about Jason's danger, wants him to live: *vivat tamen!* (Ovid, *Metamorphoses* 7.24), 'let him live all the same!' A few lines later, if he betrays her: *si facere hoc aliamve potest praeponere nobis, occidat ingratus* (7.42–43), 'if he can do this, or prefer another woman to me, let him die, ungrateful man'.
 - Juno, pleading with Jupiter for Turnus, says that if she still had her old power over her husband he would not refuse her, and then, in bitter resignation: *nunc pereat Teucrisque pio det sanguine poenas* (*Aeneid* 10.617), 'now let him perish and pay the Trojans the penalty with his pious blood'.
-- Collatinus, in Livy, urges the young men at the siege to ride to their wives and see for themselves: *id cuique spectatissimum sit …* (1.57.7), 'let that be the most approved for each man …' (the clause that follows says which: the sight that meets his eyes at his husband's unexpected arrival).
+- Collatinus, in Livy, urges the young men at the siege to ride to their wives and see for themselves: *id cuique spectatissimum sit …* (1.57.7), 'let that be the most approved for each man …' (the clause that follows says which: what meets each man's eyes when he, the husband, arrives unexpectedly).
 - Seneca advises his friend Lucilius how to live as a philosopher without drawing attention to it: *intus omnia dissimilia sint, frons populo nostra conveniat* (*Letters* 5.2), 'let everything inside be different, let our outward look suit the people'.
 
 :::warn "Let him" is a command, not permission
-English "let him" can mean 'allow him to' (permission) or 'I order that he' (command). The Latin 3rd person subjunctive is the second: *abeat!* means 'let him go away!' as an order or a wish, not 'he is allowed to go'. To say 'allow', use *sine* + accusative + infinitive (*sine eum abire*), or *licet*. When a translation of a Latin passage has 'let him', say which meaning you intend.
+English "let him" can mean 'allow him to' (permission) or 'I order that he' (command). The Latin 3rd person subjunctive is the second: *abeat!* means 'let him go away!' as an order or a wish, not 'he is allowed to go'. To say 'allow', use *sine* 'allow!' (imperative of *sinō* 'I allow', not the preposition 'without') + accusative + infinitive (*sine eum abire*), or *licet*. When a translation of a Latin passage has 'let him', say which meaning you intend.
 :::
 
 ## Wishes
@@ -180,7 +180,7 @@ When someone is not sure what to do, Latin puts a **question with the subjunctiv
 - Medea, still divided: *prodamne ego regna parentis … poenae Medea relinquar?* (Ovid, *Metamorphoses* 7.38–41), 'am I to betray my father's kingdom … and be left, Medea, to punishment?' The *-ne* marks a question and *relinquar* is the passive of the same type: 'am I to be left?'
 - Ovid in Rome, on the last night before his exile: *quid facerem? blando patriae retinebar amore* (*Tristia* 1.3.49), 'what was I to do? I was held back by the sweet love of my country'. The imperfect, *facerem*, is the deliberative of the past.
 
-Two real cases are not subjunctive at all, and they show how close the two ideas are. Medea says *quid faciam, video* (*Metamorphoses* 7.92). It means 'I see what I am to do', where the question has become a reported one. Virgil's Dido, in the middle of the night, asks *en, quid ago?* (*Aeneid* 4.534), 'look, what am I doing?', with the **indicative**. She then goes on in the next lines with *experiar … petam … sequar*, whose endings can be a future ('shall I try?') or a present subjunctive ('am I to try?'). Either way, the sense is the same cry of 'what am I to do?'.
+Two more lines show how close the two ideas are: in the first the question is reported (*faciam* still subjunctive); the second is indicative. Medea says *quid faciam, video* (*Metamorphoses* 7.92). It means 'I see what I am to do', where the question has become a reported one. Virgil's Dido, in the middle of the night, asks *en, quid ago?* (*Aeneid* 4.534), 'look, what am I doing?', with the **indicative**. She then goes on in the next lines with *experiar … petam … sequar*, whose endings can be a future ('shall I try?') or a present subjunctive ('am I to try?'). Either way, the sense is the same cry of 'what am I to do?'.
 
 ## Possibilities: the potential
 
@@ -202,7 +202,7 @@ Ovid's Medea, seeing the young hero again, has a love that had seemed to be fadi
 
 ## Other ways of saying must, may and ought
 
-Latin has plain verbs for obligation and permission too. They take the infinitive, with a subject in the accusative or dative.
+Latin has plain verbs for obligation and permission too. All of them take the infinitive. *dēbeō* is used like any verb (the person is the subject); *oportet* and *necesse est* take an accusative; *licet* takes a dative.
 
 | Latin | Meaning | Example (made up) | English |
 |---|---|---|---|
@@ -211,7 +211,7 @@ Latin has plain verbs for obligation and permission too. They take the infinitiv
 | *necesse est* + accusative + infinitive | 'it is necessary that' | *necesse est eum abire* | 'he must go away' |
 | *licet* + dative + infinitive | 'it is allowed' | *licet tibi abire* | 'you may go' |
 
-Medea, a moment after wishing Jason alive, gives herself leave to pray for him: *idque precari vel sine amore licet* (Ovid, *Metamorphoses* 7.24–25), 'and it is allowed to pray for that even without love' (*precor* 'I pray', *licet* 'it is allowed'). (*sine* + accusative + infinitive, 'let him go', is the way to give permission, and the 3rd person subjunctive is not.)
+Medea, a moment after wishing Jason alive, gives herself leave to pray for him: *idque precari vel sine amore licet* (Ovid, *Metamorphoses* 7.24–25), 'and it is allowed to pray for that even without love' (*precor* 'I pray', *licet* 'it is allowed'). (The imperative *sine* 'allow!', not this *sine* 'without', + accusative + infinitive, 'let him go', is the way to give permission, and the 3rd person subjunctive is not.)
 
 ## Reading a speech: the same page, four jobs
 

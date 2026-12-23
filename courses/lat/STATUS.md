@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · 55 REVIEW.md items closed (lat.v.tibullus2 1; reader items lat.overview to lat.g.deponents 54): glosses, first-use explanations, clearer answers; checks/lat.g.deponents.py updated for 'ad milites locutus' and 'ad populum locuta'
+Last: 2026-12-23 · FIX · Closed 28 Reader items in lat.g.caseuses, participles, infinitives, subjforms, mainsubj, purpose, commands, time (glosses, translations, terms explained, sino row now sivit, clearer task wording)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
