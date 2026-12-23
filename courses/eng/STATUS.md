@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P6 · eng.mechanics (7931 words), eng.vibrations (6623 words; package asked ~7500), check + phone pass. Widgets eng-gears, eng-linkage, eng-vibration: probe clean (only intended messages for impossible link lengths); tests data/eng-{gears,linkage,vibration}.test.js and eng-p6.smoke.test.js (every control, fake DOM). For REVIEW: widgets not yet clicked or keyboard-tested in a real browser; try reused phys-shm (shm, x0 0.05, f 0.5, damp light) in eng.vibrations on the full site; 52 tuned mass dampers in the Millennium Bridge box rests on Wikipedia only; gear figures use pitch-circle drawing convention; vibration widget takes data-k in N/m but shows kN/m.
+Last: 2026-12-23 · WRITE P7 · eng.fluids (7,777 words), eng.flow (7,700 words); widgets eng-venturi, eng-pipe (node tests data/eng-venturi.test.js, data/eng-pipe.test.js; figure generators data/eng.fluids.figs.py, eng.flow.figs.py). Reviewer: eng-venturi holds the inlet at a fixed 100 kPa gauge (not in the spec, needed for tube heads and cavitation) and shows its cavitation warning as a red note; eng-pipe has an extra efficiency slider; eng.flow adds hydraulic diameter, series/parallel pipes, flow-rate iteration and pump inlet cavitation; story facts (Vasa, Reynolds) checked on the web; no reused widgets
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -11,7 +11,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P4: reviewed 2026-12-23
 - P5: written 2026-12-23
 - P6: written 2026-12-23
-- P7: writing 2026-12-23
+- P7: written 2026-12-23
 - P8: open
 - P9: open
 - P10: open
