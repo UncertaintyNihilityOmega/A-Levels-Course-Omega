@@ -127,3 +127,35 @@ Assumed: nothing.
 ## lat.s.unseenverse
 Taught: Ovid and his works; hyperbaton, golden line, poetic plural, Greek endings, short forms (-ere, amarunt, portasse, deum), missing preposition, names by description, apostrophe; metre as a tool; 80 words of verse; translating Ovid under the mark scheme.
 Assumed: nothing.
+
+## lat.s.comprehension
+Taught: Paper 2 Section A and its marks; comprehension question, one point per mark, inference; the translation as in Paper 1; the four grammar questions (state and explain the case, present infinitive of the dictionary entry, why subjunctive by kind of clause, which part of the verb).
+Assumed: moror, quaque and several Pliny words (not glossed).
+
+## lat.s.composition
+Taught: Paper 2 Section B; prose composition, reflexive pronoun; what 'of', 'to', 'with', 'for', 'by', 'would', 'that', 'having done' become; abstract nouns as clauses; seven steps; check list; sequence of tenses; twelve constructions.
+Assumed: nothing.
+
+## lat.s.composition2
+Taught: style marks; historic infinitive; five moves (subordinate, connect, order, choose, vary); linking words and time words; hidden clauses; marking a script.
+Assumed: nothing.
+
+## lat.l.rome
+Taught: kings, Republic, Empire; senate, consuls, tribunes, cursus honorum, courts, patron and client; Sulla and proscriptions; Punic wars; Caesar, Augustus, Nero, Tacitus; provinces; family, slaves, freedmen; Roman values; religion; Epicureans and Stoics; genres.
+Assumed: nothing.
+
+## lat.l.style
+Taught: stylistic effect, Quote-Translate-Name-Explain-Link; the terms of style (register to caesura); metre comments; ethos, logos, pathos; parts of a speech; narrator and point of view.
+Assumed: the story of Cupid and Psyche.
+
+## lat.l.commentary
+Taught: the four question families; the 15-mark question (AO3, levels, angles, plan, grouping, point, paragraph); short questions; preparing the 5-mark translation.
+Assumed: nothing.
+
+## lat.l.essay
+Taught: Section C essay, AO2 and AO3, levels and ceilings; evidence; plan Answer, arguments, other side, judgement; six question types; quotation bank; topic sentences; evaluating.
+Assumed: nothing.
+
+## lat.p.study
+Taught: Paper 3; set texts and editions, OCR spelling; word lists; six-step weekly routine; spaced tests; three translation tests; clause map, parse table, one-page summary; quotation bank; English parts.
+Assumed: "lemma", "oblique case".
