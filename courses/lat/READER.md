@@ -159,3 +159,35 @@ Assumed: nothing.
 ## lat.p.study
 Taught: Paper 3; set texts and editions, OCR spelling; word lists; six-step weekly routine; spaced tests; three translation tests; clause map, parse table, one-page summary; quotation bank; English parts.
 Assumed: "lemma", "oblique case".
+
+## lat.p.roscius
+Taught: the case of Sextus Roscius (people, Ameria, the proscription list, Chrysogonus, the envoys, Caecilia); trial of 80 BC before the court for killers; parricide and the sack; exordium, narratio, partitio, argumentatio, peroratio; which sections each group reads; Cicero's tactics and values; forty words of law and crime.
+Assumed: "intransitive".
+
+## lat.p.roscius1a
+Taught: sections 5-14 (the exordium); hic, iste, ille for the parties; sexagiens; exclamatory infinitive; nomen deferre; themes; a marked 15-mark answer on 12-13.
+Assumed: "cum ... tum".
+
+## lat.p.roscius1b
+Taught: sections 15-29 (the narratio); state, suggest, never prove; historic present, gladiator metaphor, societas, imprudente Sulla, fore ut; a marked 15-mark answer on section 23.
+Assumed: "future imperative".
+
+## lat.p.nepos1
+Taught: Nepos and biography; Carthage, the Barcids, the Second Punic War; Hannibal 1-6; litotes, praeteritio, periodic sentence, isocolon, parenthesis; where Nepos differs from Livy.
+Assumed: nothing.
+
+## lat.p.nepos2
+Taught: Hannibal 7-13 (exile, the jars, the snakes, death, the three dates); ring, dramatic irony, suspense; 13.2-13.4 not set.
+Assumed: nothing.
+
+## lat.p.roscius2a
+Taught: the story in five lines; Group 2 Latin 29-32 and 37-45; sententia, prosopopoeia, doublet, dilemma; a marked 15-mark answer on 39-40.
+Assumed: nothing.
+
+## lat.p.roscius2b
+Taught: Group 2 Latin 46-57; mock cross-examination, a fortiori, polyptoton, chiasmus in use, reductio ad absurdum; geese and dogs; the Remmian law and the letter K.
+Assumed: nothing.
+
+## lat.p.roscius3
+Taught: English sections 35-36 and 58-78; vestigia, dilemma, praeteritio; essay ceilings, Latin with English evidence, a marked essay on this text.
+Assumed: nothing.
