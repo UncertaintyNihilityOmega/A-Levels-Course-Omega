@@ -63,3 +63,35 @@ Assumed: accusative and infinitive (Livy 1.4.4, section 4); "indicative".
 ## lat.g.deponents
 Taught: deponents (passive form, active meaning, may take an object), the five models, their participles, infinitives and imperatives; thirty deponents; ablative, dative, genitive after some; semi-deponents; meminī, ōdī, nōvī, coepī, inquit, ait; impersonal verbs with their cases; the impersonal passive, also of dative verbs.
 Assumed: nothing (participles, supine and infinitive constructions are translated where met).
+
+## lat.g.caseuses
+Taught: case use and test question; the accusative (8 uses), genitive (12), dative (9) and ablative (15) by name; dative-taking and compound verbs; double dative; adjectives and verbs taking genitive or ablative; 'which ablative?' table; locative of towns, domus, rūs, humus; vocative; state-and-explain answers; case choice in composition.
+Assumed: "predicate" (never explained); present participles (sedentem, redeuntis in the Livy passage).
+
+## lat.g.participles
+Taught: participle (adjective and verb sides); present, perfect, future participles and the declension of amans; iens, euntis; deponent participles; time relative to the main verb; five ways into English; participle used as a noun; ablative absolute (with participle, noun or adjective); omitted est; when not to use an ablative absolute; participles in composition; consuls dating a year.
+Assumed: nothing (the gerundive, cum and dum clauses are linked or translated where met).
+
+## lat.g.infinitives
+Taught: the six infinitives (regular, irregular, deponent); infinitive as subject or complement; prolative; after iubeo, veto, sino, patior; historic infinitive; indirect statement (accusative and infinitive), relative time and English tense shift; se or eum; nego; future infinitive after spero, promitto, iuro; omitted esse; nominative and infinitive (dicitur); present infinitive from any form.
+Assumed: "complement" and "supine" (never explained); subjunctive forms in the form-finding list (eamus, rexisset).
+
+## lat.g.subjforms
+Taught: mood (indicative, imperative, subjunctive); present, imperfect, perfect, pluperfect subjunctive, active and passive, regular, irregular (incl. forem), deponent, semi-deponent; look-alikes; no single English; primary and historic main verbs; sequence of tenses; -urus sim/essem; result clauses may use the perfect subjunctive; "explain why subjunctive" answers.
+Assumed: nothing (each use of the subjunctive is named and translated where met).
+
+## lat.g.mainsubj
+Taught: jussive, hortatory, optative (utinam, three tenses), velim/nolim/vellem, deliberative and potential subjunctives and their negatives; imperative including dic, duc, fac, fer, i; four ways of forbidding (noli, ne + perfect subjunctive, poetic ne + imperative, parce); debeo, oportet, necesse est, licet; naming the use in exam answers.
+Assumed: nothing (ut and dum clauses are translated where met).
+
+## lat.g.purpose
+Taught: purpose (ut, ne, quo with a comparative) and result clauses, signposts, their negatives, tenses; result after efficio and similar; comparative + quam ut; ut with the indicative, ut 'how', ut 'even if'; relative, gerundive, supine and causa for purpose; the clause widget; composition of both.
+Assumed: nothing (gerundive, supine, indirect question linked or translated).
+
+## lat.g.commands
+Taught: indirect commands (ut, ne) and the case each verb takes; iubeo, veto, sino, cogo + infinitive; indirect questions, question words, tenses, 'whether'; indirect question or relative; fearing (ne 'that', ut 'that ... not'); quominus, quin, non dubito quin, dubito an; caveo ne, curo ut; composition of all these.
+Assumed: nothing.
+
+## lat.g.time
+Taught: cum (preposition or conjunction); cum + indicative and inverse cum; circumstantial, causal and concessive cum; postquam, ubi, ut, simul atque + perfect; dum, donec, quoad; antequam, priusquam; quod, quia, quoniam with indicative or subjunctive; non quia; quamquam, etsi, quamvis, licet; naming the clause; composition.
+Assumed: ut left out of an indirect command (not taught earlier).
