@@ -1,7 +1,7 @@
 @chapter road.resources
 @title The best resources by subject
 @level ref
-@paper All boards · Mathematics, sciences, History, Italian, Business and Economics
+@paper All boards · Mathematics, sciences, History, Italian, Latin, Business and Economics
 @time 20 minutes to read; come back when you need material
 @summary Where to find trustworthy study material: the official documents every candidate needs, then well-known free and paid websites, videos and books for each subject, and how to judge whether a resource is any good.
 
@@ -113,6 +113,20 @@ In Computer Science, marks come from writing and tracing code by hand, so practi
 | **Istat** | Official statistics on Italian society for the theme chapters and the research project | Free |
 
 In Italian a little every day beats one long session a week: ten minutes of listening, one short article and a few new words. Read or watch your two set works more than once, in Italian. Every Italian chapter in this guide ends with a short "Learn more online" list picked for that topic. [Italian: learn more online](#tools.l.ita) gathers all of them on one page, grouped by topic and by kind.
+
+## Latin
+
+| Resource | Best for | Cost |
+|---|---|---|
+| **OCR A Level Latin (H443) page** | The specification, the set texts for each exam year, past papers, mark schemes and examiners' reports | Free (the newest papers are for teachers only) |
+| **Dickinson College Commentaries** | A full Latin grammar (Allen and Greenough), a list of the most common words, and notes on Latin texts | Free |
+| **Logeion** | Several Latin dictionaries searched at once | Free |
+| **The Latin Library** | The Latin texts of the Roman authors, for extra reading and unseen practice | Free |
+| **LatinTutorial** | Short videos, each on one point of grammar | Free |
+| **Magistrula** | Drills on noun, adjective and verb forms | Free |
+| **Hexameter** | Scansion practice on real lines, marked at once | Free |
+
+In Latin, accuracy comes from small daily practice: a few forms, ten words, and four or five lines translated in full and then checked against the grammar. Learn your set texts in Latin, not from a translation. Every Latin chapter in this guide ends with a short "Learn more online" list picked for that topic. [Latin: learn more online](#tools.l.lat) gathers all of them on one page, grouped by topic and by kind.
 
 ## Business and Economics
 

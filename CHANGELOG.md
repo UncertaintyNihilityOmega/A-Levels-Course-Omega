@@ -25,6 +25,10 @@ Planned snapshots:
   grammar, the four themes, translation and essay skills, guides to the fourteen set works and films, the two speaking
   tasks, a guide per paper, mixed practice and two mock papers), 6 widgets (listening, speaking cards, marking grids,
   translation marking, verbs, timeline), and an "Italian: learn more online" page in the Toolbox.
+- Latin Language and Literature (OCR H443, exams 2027–2029) complete: 78 chapters (foundations for a complete
+  beginner, grammar, unseen translation, scansion, comprehension and prose composition, the prose and verse set texts of
+  all four groups, a guide per paper, mixed practice and four mock papers), 7 widgets (endings, verbs, clauses, scansion, timeline,
+  translation marking, the 15-mark point), and a "Latin: learn more online" page in the Toolbox.
 - Faster loading: each chapter is its own file and search has its own index, so opening a chapter no longer loads
   its whole course and searching no longer loads every chapter (a History chapter: 0.7 s, was 2.2 s; first search:
   1.8 s, was 16.8 s).

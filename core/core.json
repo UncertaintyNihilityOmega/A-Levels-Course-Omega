@@ -353,6 +353,12 @@
           "title": "Italian: learn more online",
           "level": "ref",
           "group": "Learn more online"
+        },
+        {
+          "id": "tools.l.lat",
+          "title": "Latin: learn more online",
+          "level": "ref",
+          "group": "Learn more online"
         }
       ]
     },
@@ -422,6 +428,9 @@
     ],
     "tools.l.ita": [
       "ita"
+    ],
+    "tools.l.lat": [
+      "lat"
     ]
   }
 }
