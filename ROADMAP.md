@@ -1,12 +1,12 @@
 # ROADMAP: build queue and current state
 
 ## Now
-- Automatic runs **paused** by the user (Dec 23): the user starts each run by hand ("Run now") and switches the schedule
-  back on when they want it. App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
+- Automatic runs: the schedule is on (seen enabled in the app at the Dec 23 21:32 UTC run, after the pause earlier that
+  day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written: the gold chapter `eng.beams` and P1–P9 (22 chapters); P1–P4 and `eng.beams` are reviewed, no open fixes.
-  Waiting for the reset at 23:20 UTC Dec 23 (02:20 Dec 24 on this PC; 5-hour window 85%, weekly 39%).
+  Waiting for the reset at 23:20 UTC Dec 23 (02:20 Dec 24 on this PC; 5-hour window 93%, weekly 40% at 21:34 UTC).
   Next: REVIEW P5, P6, P7, P8, P9 together with WRITE P10 and P11.
   **Hold back P16–P20 until P1–P15 are written** (they draw on them; `status` lists them as free).
 - For REVIEW P5–P9: in `eng-vibration` the damping slider reads 0.050 but the readout 0.049 (c is rounded): make them agree.
