@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P3 · eng.stress, eng.bending, eng.torsion (check ok, phone ok; 6.5k/6.5k/5.2k words, bending and torsion under the package estimate); widget eng-section probes clean, node test data/eng-section.test.js. Reviewer: no reused widgets; eng-section compares torsion stress with 165 MPa (0.6 x 275, shear yield) not 275, and in torsion draws a solid round bar, not a square; only :::board box is in eng.stress (BTEC formulae booklet); 63.25 kN m is shown as 63.3; try the widget by hand (only its maths and drawing were tested).
+Last: 2026-12-23 · WRITE P5 · eng.dynamics, eng.rotation; widget eng-flywheel (test data/eng-flywheel.test.js). Reviewer: try borrowed incline and vt on the full site; click Play and Press stroke in eng-flywheel; phys-collide left out (not described in COURSE.md); notes at end of packages/P5.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,8 +9,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: written 2026-12-23
 - P3: written 2026-12-23
 - P4: written 2026-12-23
-- P5: writing 2026-12-23
-- P6: open
+- P5: written 2026-12-23
+- P6: writing 2026-12-23
 - P7: open
 - P8: open
 - P9: open
