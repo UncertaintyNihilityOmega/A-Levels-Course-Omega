@@ -3,7 +3,9 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 11, Engineering (`eng`): the Specialist's LEAD step (plan, exam facts, packages, gold chapter) is next.
+- Now: queue item 11, Engineering (`eng`): planned Dec 23 (49 chapters, 20 packages; plan in `courses/eng/COURSE.md`).
+  Written: the gold chapter `eng.beams` and P1. P2 is being written. Next: P3, P4, then REVIEW P1–P4 (with `eng.beams`,
+  which belongs to no package). **Hold back P16–P20 until P1–P15 are written** (they draw on them; `status` lists them as free).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
@@ -38,7 +40,8 @@
 
 ## Queue
 Order of work: 11, 12, 18, 19, 13, 14, 15, 16.
-11. **Engineering** (`eng`).
+11. **Engineering** (`eng`): 49 chapters, from A Level Maths and Physics to first-year degree level; ESAT practice modules,
+   guides to the OCR H404 and Eduqas Electronics papers. No single syllabus.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other subjects** (`other`), including the Psychology summary (`other.psychology`). Re-planned Dec 8 2026: IT,
