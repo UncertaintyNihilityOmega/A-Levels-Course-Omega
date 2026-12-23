@@ -259,3 +259,39 @@ Assumed: "bathos", "proem".
 ## lat.v.lucretius2
 Taught: De Rerum Natura 1.102-224 (priests, the soul, Ennius, the poverty of Latin, nothing from nothing with six proofs, nothing to nothing); principle and proof; how to read a proof; a marked 15-mark answer on 174-191.
 Assumed: nothing.
+
+## lat.v.lucretius3
+Taught: English 1.225-796 section by section (lasting matter, unseen bodies, void, properties and events, solid atoms and smallest parts, Heraclitus, Empedocles); themes; six essay titles, a marked essay and skeletons on this text.
+Assumed: "Alexander" (= Paris).
+
+## lat.v.ovid1
+Taught: Ovid and the Metamorphoses; Argonauts and golden fleece; Medea in Euripides and Apollonius; 7.1-99 line by line; epic, soliloquy, dramatic irony, synecdoche, polyptoton, chiasmus; a marked 15-mark answer on 11-21; Level 2-5 paragraphs.
+Assumed: nothing.
+
+## lat.v.ovid2
+Taught: 7.100-227 (bulls, earth-born men, dragon, Aeson, the prayer, the flight); metonymy, accusative of respect, syllepsis, oxymoron, climax; a marked 15-mark answer on 104-119.
+Assumed: nothing.
+
+## lat.v.ovid3
+Taught: English 7.228-865 (Aeson, Pelias, Corinth, Theseus, plague and Myrmidons, Cephalus and Procris); paradox; themes; a marked essay and skeletons on this text.
+Assumed: Arne.
+
+## lat.x.paper1
+Taught: Paper 1's parts, marks, 105-minute plan, printed help, order of work, 5-mark and scansion grids, a half-paper rehearsal, ten-minute check, fifteen losses, 12-week plan.
+Assumed: nothing.
+
+## lat.x.paper2
+Taught: Paper 2's two sections, a self-test for choosing, 75-minute plans, question types and style marks, losses, 12-week plan, rehearsals of each section.
+Assumed: nothing.
+
+## lat.x.paper3
+Taught: Paper 3's sections, times and clock times, four question families, translation, 15-mark and essay grids, losses, eight-week plan, quotation bank, five prose rehearsals.
+Assumed: nothing.
+
+## lat.x.paper4
+Taught: Paper 4's sections and times, the question families for verse, grids, losses, eight-week plan, quotation bank, five verse rehearsals.
+Assumed: nothing.
+
+## lat.x.mixed
+Taught: nothing new; mixed parsing, sentences, two unseens (Livy 7.26, Ovid Pyramus and Thisbe), one question per set text, a short composition.
+Assumed: "genitive of quality" (taught as genitive of description).
