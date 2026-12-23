@@ -3,13 +3,7 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): all 78 chapters (30 packages) written and reviewed;
-  READER has read 24 of 74 chapters (to lat.g.time; mocks skipped); 28 open REVIEW.md items (READER batch 3).
-  Waiting for the reset at 10:40 UTC Dec 23 (5-hour window 91%, weekly 16%), or for the user's free reset.
-  Next: FIX of the 28 items and READER batch 4 from lat.g.conditionals (they can run together: different chapters),
-  then the other READER batches (`status` names the next chapters), FIX, REVIEW FINAL, assembly.
-  For REVIEW FINAL: `lat.x.mock4` Finish and self-marking were not tried in the preview (mocks 1–3 were).
-- Kit: `widget --probe` now flags a widget that shows its own `.w-err` message at load (Dec 23).
+- Now: queue item 11, Engineering (`eng`): the Specialist's LEAD step (plan, exam facts, packages, gold chapter) is next.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
@@ -19,6 +13,8 @@
   - widgets `breakeven` and `npv` on `tools.calc` show "being built" until Business and Accounting write them;
   - `https://www.nelsonmandela.org/` answered 526 (its server's certificate) on Nov 15; it is linked from
     hist.d.safrica.1–3: check it again at the final assembly and replace it if it is still down.
+- Links to check again at the final assembly: `https://logeion.uchicago.edu/` (7 Latin chapters and the resources page)
+  did not answer on Dec 23. If it is still down, use `https://alatius.com/ls/` (Lewis and Short).
 - Per-course numbers: `node engine/status.js` (it also lists dated facts in core pages that are now in the past).
 
 ## Rules
@@ -41,10 +37,7 @@
   Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
-Order of work: 20, 11, 12, 18, 19, 13, 14, 15, 16.
-20. **Latin Language and Literature** (`lat`, OCR H443; user request Dec 11 2026): full course from the foundations:
-   grammar, unseen translation, prose composition, the prose and verse set texts (2027–2029 cycle), four papers.
-   Plan: `courses/lat/COURSE.md`; exam facts read on OCR's specification 2.0 (June 2026) and the June 2025 papers.
+Order of work: 11, 12, 18, 19, 13, 14, 15, 16.
 11. **Engineering** (`eng`).
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
@@ -92,6 +85,9 @@ Since 0.6.0 (Nov 13 2026). Earlier work: CHANGELOG.md; what readers see of the i
   328 review and reader items closed; links page `tools.l.ita` and an Italian section on the resources page. Left as it
   is: ita.w.pantaloni does not say whether the narrator speaks as *io* or *lei* (no source settles it; the student
   looks at the first page of the book).
+- 20 Latin Language and Literature, OCR H443, exams 2027–2029 (Dec 23 2026): 78 chapters, 7 widgets, mocks of all four
+  papers matching the June 2025 papers; 305 review and reader items closed; links page `tools.l.lat` and a Latin section
+  on the resources page. Left as it is: mock answers are written on paper (the mock pages time, reveal and add up marks).
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
