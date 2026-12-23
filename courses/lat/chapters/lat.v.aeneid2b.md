@@ -85,6 +85,8 @@ When the reader knows more than a character in the story, so that the character'
 | *accingier* | *accingi* 'to arm oneself with' (old passive infinitive) | 493 |
 :::
 
+**The themes.** Each note under "How it works" ends "Linked to …", naming the idea that the point supports. The main themes carry on from [4.259–396](#lat.v.aeneid2a): **duty** (*pietas*), **love**, **deceit**, **marriage**, **the gods** and **madness** (*furor*), and here **death** joins them. Many notes name a narrower point, such as 'despair' or 'love as wound': group it under the theme that it helps you to argue.
+
 ## 1. A last message (416–449)
 
 ### Passage 1: "you see the shore" (416–423)
@@ -244,7 +246,7 @@ Our translation. 450–451: 'Then indeed unhappy Dido, terrified by her fate, pr
 - *latices nigrescere sacros, fusaque in obscenum se vertere vina cruorem* ('the holy water turning black, and the poured wine changing into foul blood'): **omens** in her own act of worship, so even the gods seem to refuse her. *horrendum dictu* ('terrible to tell') brings the poet's voice in. *obscenum* means 'foul' and 'ill-omened'. Linked to the gods.
 - *coniugis antiqui … velleribus niveis et festa fronde revinctum* ('of her former husband … bound with snow-white wool and festive leaves'): a shrine dressed for a feast, and from it the dead man calls. The guilt for breaking her oath (*ante, Pudor, quam te violo*, 27) returns. Linked to shame and the oath.
 - *exaudiri voces et verba vocantis visa viri* ('she seemed to hear the voices and words of her husband calling'): the *v* sounds (*voces … verba vocantis visa viri*) make a chorus of calling, and the word that says whose voice it is, *viri* ('of her husband'), is held back to the next line. Linked to dreams and death.
-- *solaque culminibus ferali carmine bubo saepe queri* ('the lonely owl on the roof-top often complained with a funeral song'): the owl was a bird of bad omen. *sola* ('alone') is what Dido feels in her dream (467). *queri* and *ducere* are infinitives that carry on from *visa*; some editors read them as historic infinitives.
+- *solaque culminibus ferali carmine bubo saepe queri* ('the lonely owl on the roof-top often complained with a funeral song'): the owl was a bird of bad omen. *sola* ('alone') is what Dido feels in her dream (467). *visa* in line 461 is *visa sunt*: literally 'voices and words seemed to be heard' (to her). *queri* and *ducere* are infinitives that carry on from *visa*; some editors read them as historic infinitives.
 
 :::try Questions on passage 4
 Q: [3] What does Dido see happen when she makes her offering? (453–455)
@@ -358,7 +360,7 @@ Our translation. 480–482: '"Near the edge of Ocean and the setting sun lies th
 - *Oceani finem iuxta solemque cadentem ultimus Aethiopum locus est* ('near the end of Ocean and the setting sun is the furthest land of the Ethiopians'): a slow, geographical opening. The place is as far as possible, so no one can check the story. Linked to deceit.
 - *ubi maxumus Atlas axem humero torquet stellis ardentibus aptum* ('where mighty Atlas turns the pole studded with blazing stars on his shoulder'): the grand line about Atlas makes the source sound holy and ancient; Mercury passed Atlas on his way to Aeneas (246–251), so the same giant stands behind the order and the lie. Linked to gods and myth.
 - *hesperidum templi custos, epulasque draconi quae dabat* ('keeper of the Hesperides' temple, who fed the dragon'): a list of exotic details, *honey* and *poppy*, which build an expert. *soporiferum* ('sleep-bringing') suits one who promises peace of mind. Linked to deceit.
-- *solvere mentes quas velit, ast aliis duras immittere curas, sistere aquam fluviis, et vertere sidera retro* ('to free minds, send harsh cares, stop rivers, turn back stars'): a **list** of four powers in infinitives. She seems able to undo nature itself, which is what Dido would need. Linked to the gods and control.
+- *solvere mentes quas velit, ast aliis duras immittere curas, sistere aquam fluviis, et vertere sidera retro* ('to free minds, send harsh cares, stop rivers, turn back stars'): a **list** of four powers in infinitives. After *promittit se* you expect a future infinitive; the present infinitives here (*solvere*, *immittere*, *sistere*, *vertere*) mean 'that she can free, send, stop, turn'. She seems able to undo nature itself, which is what Dido would need. Linked to the gods and control.
 - *mugire videbis sub pedibus terram, et descendere montibus ornos* ('you will see the earth bellow and the ash trees come down'): she turns to Anna, *videbis* ('you will see'), and offers proof she can never show. *mugire*, a cattle word, for the earth, is strong and sensory. Linked to magic and the sublime.
 
 :::try Questions on passage 7
@@ -394,7 +396,7 @@ Our translation. 492–493: '"I call to witness the gods, dear one, and you, sis
 **What it says.** Dido asks Anna to build a pyre and put his arms, his clothes and their bed on it. Anna suspects nothing and obeys.
 
 **How it works.**
-- *testor, cara, deos et te, germana, tuumque dulce caput, magicas invitam accingier artes* ('I call to witness the gods, you, sister, and your sweet head, that I take up magic arts unwillingly'): a **tricolon** of witnesses, swelling to *dulce caput*; magic was feared and forbidden, so she must say she is *invitam* ('unwilling'). The old passive infinitive *accingier* adds solemnity. Linked to deceit.
+- *testor, cara, deos et te, germana, tuumque dulce caput, magicas invitam accingier artes* ('I call to witness the gods, you, sister, and your sweet head, that I take up magic arts unwillingly'): a **tricolon** of witnesses, swelling to *dulce caput*; magic was feared and forbidden, so she must say she is *invitam* ('unwilling'), agreeing with a *me* that is left out: (*me*) *invitam accingier*, 'that I, unwilling, arm myself'. The old passive infinitive *accingier* adds solemnity. Linked to deceit.
 - *thalamo quae fixa reliquit impius, exuviasque omnes, lectumque iugalem, quo perii* ('the arms the wicked man left in the bedroom, all he left behind, and the marriage bed on which I was undone'): *impius* is the direct opposite of *pius Aeneas* (393). *quo perii* ('by which I was destroyed') is a bitter pun: the bed destroyed her honour, and soon she will die on it. Linked to *pietas* and death.
 - *abolere nefandi cuncta viri monumenta iuvat* ('it pleases me to destroy every reminder of that unspeakable man'): *nefandi* (literally 'not to be spoken') and *viri* ('man', no name) refuse him even a name. *monumenta* is what a tomb has: she is building her own. Linked to silence.
 - *haec effata silet; pallor simul occupat ora* ('having said this, she is silent; at once paleness seizes her face'): short clauses after a long speech; the *pallor* that shows her death is the poet's sign, which Anna does not read. Linked to foreshadowing.

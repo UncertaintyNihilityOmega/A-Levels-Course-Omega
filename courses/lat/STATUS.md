@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · FIX · READER batch lat.p.tacitus1 to lat.v.dido: all 44 items closed (8 chapters; warm-up essay-plan question also in lucretius3; check and phone pass)
+Last: 2026-12-23 · READER · 17 reader items
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -35,5 +35,5 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P28: reviewed 2026-12-23
 - P29: reviewed 2026-12-23
 - P30: reviewed 2026-12-23
-- READER: open
+- READER: done 2026-12-23
 - FINAL: open

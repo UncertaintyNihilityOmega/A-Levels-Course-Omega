@@ -61,7 +61,10 @@ A **principle** is a statement from which other things are built: *nullam rem e 
 - *queat*, *nequeat*, *queunt* are from *queo, quire* ('I am able') and *nequeo, nequire* ('I am not able').
 - *quippe* and *quippe ubi* mean 'for of course', 'since'.
 - *permanent*, *insinuetur*, *insinuet* are subjunctives.
+- *poenas timendumst* (111) and *multa … sit agendum* (138): in this old construction the impersonal gerundive takes an accusative object, 'one must fear punishments', 'many things must be handled'.
 :::
+
+**The five themes.** Each note under "How it works" ends "Linked to …". The five themes are: **the fear of death**, **religion**, **teaching Memmius**, **atoms** and **nature**. Some notes name a feature of how the poet argues, such as 'proof by absurdity' or 'pictures from the farm': group it under the theme that it helps you to argue.
 
 ## 1. The fear of death (102–135)
 

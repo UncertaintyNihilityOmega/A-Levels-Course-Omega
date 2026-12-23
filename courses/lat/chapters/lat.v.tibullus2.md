@@ -36,6 +36,8 @@ In **2.4** the woman is Nemesis, and she is not shy about money. The poem begins
 
 You need these ideas from [Tibullus 1.2 (Group 3)](#lat.v.tibullus1): the speaker is a character, the *domina* is the mistress, the *lena* is the go-between, the *dives amator* is the rich rival, *servitium amoris* is slavery to love, and the *paraclausithyron* is the song at the shut door. New here is the theme of **money**. In 1.2 the door yielded to words (*victa querelis*, 9); in 1.5 it must be struck with a full hand (*plena est percutienda manu*, 68); in 2.4 the guard, the key and the dog all yield to a price (*pretium si grande feras*, 33).
 
+Each note under "How it works" ends "Linked to …". Some themes come from 1.2 (the closed door, secrecy, magic and belief, the humble lover, Venus's power); these two poems add **slavery to love**, **money**, **the dream of the country**, **curses** and **Fortune**.
+
 :::key The style words in these poems
 | Word | What it means | Example |
 |---|---|---|
@@ -457,7 +459,7 @@ Our translation. 15–16: 'Go far away, Muses, if you do not help a lover: I do 
 **How it works.**
 - *ite procul, Musae … bella canenda … Solisque vias … versis Luna recurrit equis* ('go far away, Muses … wars to be sung … the paths of the Sun … the Moon runs back with her horses turned'): an **apostrophe** to the Muses with a dismissal (*ite procul*), and a refusal of two grand kinds of poetry: *bella canenda* is epic ('wars to be sung', a purpose clause with a gerundive), and *Solis vias … Luna* is poetry about the heavens. The paradox is that the refusal is done in a grand style: *versis Luna recurrit equis* is a fine picture of the Moon's horses, so that the poet shows what he could do and declines. Linked to money.
 - *ad dominam faciles aditus per carmina quaero: ite procul, Musae, si nihil ista valent* ('I seek easy approaches to my mistress through song: go far away, Muses, if those songs have no power'): the refrain *ite procul, Musae* (15, 20) is a **ring**, and between its two halves is the cynical purpose of poetry: *faciles aditus* ('easy approaches') makes song a key for the door, as in 1.2.9. Linked to the humble lover.
-- *per caedem et facinus … paranda … clausam flebilis ante domum … rapiam … fanis* ('by murder and crime … must be got … tearful before a shut house … I shall seize … temples'): the shock of *caedem et facinus* ('murder and crime') is set beside the picture of the *exclusus amator*, who lies weeping before the shut house (*clausam … domum*) of the old paraclausithyron. The gerundive *paranda* says that crime is a duty, and the speaker moves from murder to temple robbery in one couplet. Linked to money.
+- *per caedem et facinus … paranda … clausam flebilis ante domum … rapiam … fanis* ('by murder and crime … must be got … tearful before a shut house … I shall seize … temples'): the shock of *caedem et facinus* ('murder and crime') is set beside the picture of the *exclusus amator* ('the locked-out lover'), who lies weeping before the shut house (*clausam … domum*) of the old paraclausithyron. The gerundive *paranda* says that crime is a duty, and the speaker moves from murder to temple robbery in one couplet. Linked to money.
 - *sed Venus ante alios est violanda mihi. illa … facinus … dominamque rapacem … sentiat illa* ('but Venus must be violated by me before others. She … crime … a greedy mistress … let her feel'): *sed Venus ante alios* ends the list on the goddess herself, and the gerundive *violanda* makes the sacrilege an obligation. The speaker blames the god for his crime: Venus is the author of *facinus* and of the *domina rapax* ('greedy mistress'), and the repeated *illa … illa* names her twice as the one who must pay. The line scans D D | D D. Linked to slavery to love.
 
 :::try Questions on passage 10
@@ -783,7 +785,7 @@ In Paper 4 you answer one question in Section A on your Group 3 text. In June 20
 3. Write out your own good translation of each passage. Check the small words and the forms in the warning box above.
 4. Read each passage aloud twice, once for the sense and once for the rhythm, and mark the long syllables of two lines a passage.
 5. Learn it in short bursts: two passages a day is enough for thirteen passages in a week. Say the Latin aloud first, then the English.
-6. For each passage, write down two points in the five-step pattern, one about content and one about language, and link each to a theme: slavery to love, money, the dream of the country, curses and magic, the humble lover, Fortune.
+6. For each passage, write down two points in the five-step pattern, one about content and one about language, and link each to a theme: slavery to love, money, the dream of the country, curses, magic and belief, the humble lover, Fortune.
 7. Compare the two poems with 1.2 in [Tibullus 1.2 (Group 3)](#lat.v.tibullus1): the shut door (1.2.9, 1.5.67, 2.4.31–34), the witch (1.2.45–54, 1.5.49–56), the dream of a poor life (1.2.73–76, 1.5.21–34), and the plea to the god (1.2.99–100, 1.5.5–8, 2.4.5–6).
 :::
 
@@ -884,7 +886,7 @@ A: A good answer gives both. He is angry: *o pereat quicumque legit viridesque s
 - [ ] I can use the metre of a line as evidence, with the pattern checked.
 - [ ] I can build a point in the five-step pattern on any phrase of the poems.
 - [ ] I can write a 15-mark answer on 1.5.19–34 or on 2.4.1–14 from a plan.
-- [ ] I know the themes (slavery to love, money, the dream of the country, curses and magic, the humble lover, Fortune) and can link a point to each.
+- [ ] I know the themes (slavery to love, money, the dream of the country, curses, magic and belief, the humble lover, Fortune) and can link a point to each.
 :::
 
 :::recap

@@ -123,7 +123,7 @@ A: To keep Aeneas in Africa, away from Italy **1**.
 
 **173–197: Rumour.** A monster with as many eyes, tongues, mouths and ears as feathers, who grows as she goes and clings to the false as firmly as to the true (188). She spreads the news that the two are spending the winter in luxury, forgetting their kingdoms, and tells King Iarbas.
 
-**198–218: Iarbas.** A son of Jupiter Ammon and a rejected suitor of Dido, he prays in anger: does Jupiter see that the woman he gave land has taken in a foreigner, that *ille Paris* (215) with his soft followers?
+**198–218: Iarbas.** A son of Jupiter Ammon and a rejected suitor of Dido, he prays in anger: does Jupiter see that the woman he gave land has taken in a foreigner, that *ille Paris* (215) (a second Paris, the Trojan who carried off another man's wife, Helen) with his soft followers?
 
 **219–237: Jupiter.** He looks at Carthage and sends Mercury: Aeneas was not saved twice for this; he is to rule Italy and give it law. His last word: *naviget: haec summa est* (237), 'let him sail: that is the point'.
 
@@ -198,12 +198,12 @@ A: Iarbas prays against the pair **1**; Jupiter sees them neglecting their good 
 
 **666–692: the city.** Rumour runs through Carthage, which cries as if the city were falling to an enemy. Anna runs to her: *hoc illud, germana, fuit? me fraude petebas?* (675), 'was this what it was, sister? Were you deceiving me?' She climbs the steps and holds the dying woman, who tries three times to raise herself and three times falls back.
 
-**693–705: the end.** Juno pities her long suffering and sends Iris. Dido was dying neither by fate nor by a deserved death, *sed misera ante diem, subitoque accensa furore* (697), 'but wretched before her day, and on fire with sudden madness'. Iris cuts a lock of her hair, and *in ventos vita recessit* (705), 'her life went away into the winds'.
+**693–705: the end.** Juno pities her long suffering and sends Iris to set her soul free, which could not leave her body until a lock of her hair had been cut. Dido was dying neither by fate nor by a deserved death, *sed misera ante diem, subitoque accensa furore* (697), 'but wretched before her day, and on fire with sudden madness'. Iris cuts a lock of her hair, and *in ventos vita recessit* (705), 'her life went away into the winds'.
 
 **What to notice.**
 - The last speech begins with the *exuviae*, the things he left, and then becomes a funeral inscription: 'I have founded a famous city … I have avenged my husband'. She writes her own epitaph as a queen.
 - *felix … si* (657–658): happiness is imagined only as a different past. The single thing she regrets is the arrival of the Trojan ships.
-- *sed moriamur* ('but let us die', 660) turns a sentence of fact, 'we shall die unavenged', into a choice.
+- *moriemur inultae, sed moriamur* ('we shall die unavenged, but let us die', 659–660) turns a sentence of fact into a choice.
 - The city cries as if it were being sacked (669–671): the death of a queen is the fall of a city, and a reader thinks of Troy, whose fall Aeneas described in Book 2.
 - Anna's speech is the fullest grief for Dido in Book 4: *exstinxti te meque, soror, populumque patresque Sidonios urbemque tuam* (682–683), 'you have destroyed yourself and me, sister, and the people and the Tyrian fathers and your city'.
 - Iris brings colour (*mille trahens varios adverso sole colores*, 701) into a dark scene, and the book ends with a single quiet sentence about life leaving.

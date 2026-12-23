@@ -99,8 +99,10 @@ A hexameter left short, with fewer than six feet. There are several in the *Aene
 | *divum* | *deorum* 'of the gods' | 356, 378, 396 |
 | *admorunt* | *admoverunt* 'they offered' | 367 |
 | *maxuma* | *maxima* 'greatest' | 371 |
-| *hausurum* | *hausurum esse*, a future infinitive | 383 |
+| *hausurum* | *te hausurum esse* 'that you will drink' (future infinitive; *te* and *esse* are left out, also with *vocaturum*) | 383 |
 :::
+
+**The six themes.** Each note under "How it works" ends "Linked to …". The six main themes are: **duty** (*pietas*), **love**, **deceit**, **marriage**, **the gods** and **madness** (*furor*). Many notes name a narrower point, such as 'his silence' or 'Dido as queen': group it under the theme that it helps you to argue.
 
 ## 1. Mercury and the order (259–295)
 
