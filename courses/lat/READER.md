@@ -95,3 +95,35 @@ Assumed: nothing.
 ## lat.g.time
 Taught: cum (preposition or conjunction); cum + indicative and inverse cum; circumstantial, causal and concessive cum; postquam, ubi, ut, simul atque + perfect; dum, donec, quoad; antequam, priusquam; quod, quia, quoniam with indicative or subjunctive; non quia; quamquam, etsi, quamvis, licet; naming the clause; composition.
 Assumed: ut left out of an indirect command (not taught earlier).
+
+## lat.g.conditionals
+Taught: open, ideal, unreal (now, past) and mixed conditions with moods and tenses; si, nisi, sin, si non, quodsi; si quis; past indicative of possum, debeo = could/ought to have; si 'in case', sive ... sive; proviso dum, modo, dummodo (ne); comparisons tam ... quam, ut ... sic, idem ... qui, quam + superlative + possum; 'as if' quasi, tamquam si, velut si; conditions in composition.
+Assumed: nothing (gerunds, gerundives and relative clauses of characteristic are linked or translated where met).
+
+## lat.g.gerund
+Taught: gerund, gerundive, supine; gerundival attraction; purpose with ad, causa, gratia, supine in -um; gerundive of obligation, dative of agent, impersonal use; gerundive after do, trado, curo, loco; supine in -u; six ways of purpose.
+Assumed: nothing (reported speech linked forward).
+
+## lat.g.relatives
+Taught: relative clause, antecedent; linking relative; antecedent left out or inside; subjunctive of purpose, characteristic, result, cause, concession; sunt qui, nemo est qui, dignus qui, non est quod, quod sciam, quicumque; the period and six steps for taking it apart.
+Assumed: nothing.
+
+## lat.g.oratio
+Taught: oratio recta and obliqua; signs of reported speech; statements in infinitive, commands and real questions in subjunctive, rhetorical questions in infinitive; subordinate subjunctive; -urum fuisse, futurum fuisse ut; pronouns and time words; reported reason; writing a short speech.
+Assumed: nothing.
+
+## lat.s.method
+Taught: the form of Paper 1, gloss, reading order Story, Verbs, Nouns, Links, English; tools for unknown words; ambiguous endings and small words; checking; section, slight and major error, the 5 to 0 scale.
+Assumed: nothing.
+
+## lat.s.unseenprose
+Taught: Livy and his story types; historic present and historic infinitive, connecting relative, left-out esse, -ere perfects, abstract nouns, ni and paene; 80 war and state words; marking a translation.
+Assumed: nothing.
+
+## lat.s.scansion
+Taught: metre, scansion, foot, dactyl, spondee, trochee, hexameter, pentameter, elegiac couplet, long and short syllables, caesura, elision, prodelision, hiatus, synizesis, syllable count, OCR scansion marks, a five-part metre point.
+Assumed: nothing.
+
+## lat.s.unseenverse
+Taught: Ovid and his works; hyperbaton, golden line, poetic plural, Greek endings, short forms (-ere, amarunt, portasse, deum), missing preposition, names by description, apostrophe; metre as a tool; 80 words of verse; translating Ovid under the mark scheme.
+Assumed: nothing.
