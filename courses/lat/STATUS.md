@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P28 · lat.x.paper3 (~7.6k words), lat.x.paper4 (~7.1k), lat.howto (~3.6k); no new widget (lat-point reused); check and phone pass; reviewer: Writer's notes in packages/P28.md (rehearsal questions and essay titles for P30, 40/45/35 plan, 325 hours)
+Last: 2026-12-23 · WRITE P30 · lat.x.mock3 (7.5k words) and lat.x.mock4 (6.4k), 2 h, 75 marks, 8 tries each, no widgets; check and phone pass. Reviewer: 15-mark schemes give 12 points (package said 8-10); full Level 5 answers: mock3 Q1e Cicero 18-19 and Tacitus essay, mock4 Q3e Aeneid 365-387 and Virgil essay; our marks are estimates; essay titles and 15-mark questions differ from P16-P28; Apuleius passage is 6.18-19 'nec mora ... fas est' (122 words); Lucretius 1.1-20 printed 13,15,14,16; Nepos passage starts mid-2.3 at 'tempore dato'; mock2 links to mock3, mock3 to mock4, mock4 ends the chain
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -33,7 +33,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P26: written 2026-12-23
 - P27: written 2026-12-23
 - P28: written 2026-12-23
-- P29: writing 2026-12-23
-- P30: writing 2026-12-23
+- P29: written 2026-12-23
+- P30: written 2026-12-23
 - READER: open
 - FINAL: open

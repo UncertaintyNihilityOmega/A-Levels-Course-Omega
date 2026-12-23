@@ -1,4 +1,24 @@
 # Ovid, Tristia, ed. A. L. Wheeler (London, 1924)
+1.3.1	cum subit illius tristissima noctis imago,
+1.3.2	qua mihi supremum tempus in urbe fuit,
+1.3.3	cum repeto noctem, qua tot mihi cara reliqui,
+1.3.4	labitur ex oculis nunc quoque gutta meis.
+1.3.5	iam prope lux aderat, qua me discedere Caesar
+1.3.6	finibus extremae iusserat Ausoniae,
+1.3.7	nec spatium nec mens fuerat satis apta parandi:
+1.3.8	torpuerant longa pectora nostra mora.
+1.3.9	non mihi servorum, comites non cura legendi,
+1.3.10	non aptae profugo vestis opisve fuit.
+1.3.11	non aliter stupui, quam qui Iovis ignibus ictus
+1.3.12	vivit et est vitae nescius ipse suae.
+1.3.13	ut tamen hanc animi nubem dolor ipse removit,
+1.3.14	et tandem sensus convaluere mei,
+1.3.15	adloquor extremum maestos abiturus amicos,
+1.3.16	qui modo de multis unus et alter erant,
+1.3.17	uxor amans flentem flens acrius ipsa tenebat,
+1.3.18	imbre per indignas usque cadente genas,
+1.3.19	nata procul Libycis aberat diversa sub oris,
+1.3.20	nec poterat fati certior esse mei.
 1.3.49	quid facerem? blando patriae retinebar amore,
 1.3.50	ultima sed iussae nox erat illa fugae.
 1.3.61	denique ‘quid propero? Scythia est, quo mittimur,’ inquam,

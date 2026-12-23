@@ -102,6 +102,12 @@
 4.82	solque pruinosas radiis siccaverat herbas:
 4.83	ad solitum coiere locum. tum murmure parvo
 4.84	multa prius questi, statuunt, ut nocte silenti
+4.85	fallere custodes foribusque excedere temptent,
+4.86	cumque domo exierint, urbis quoque tecta relinquant;
+4.87	neve sit errandum lato spatiantibus arvo,
+4.88	conveniant ad busta Nini lateantque sub umbra
+4.89	arboris. arbor ibi, niveis uberrima pomis
+4.90	ardua morus, erat, gelido contermina fonti.
 4.91	pacta placent. et lux, tarde discedere visa,
 4.92	praecipitatur aquis, et aquis nox exit ab isdem.
 4.93	callida per tenebras versato cardine Thisbe

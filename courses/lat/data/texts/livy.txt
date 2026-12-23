@@ -185,6 +185,7 @@
 5.36.11	quo facto haud secus, quam dignum erat, infensi Galli bellum propalam minantes ad suos redeunt.
 5.41.4	et quia interposita nocte a contentione pugnae remiserant animos et quod nec in acie ancipiti usquam certaverant proelio nec tum impetu aut vi capiebant urbem, sine ira, sine ardore animorum ingressi postero die urbem patente Collina porta in forum perveniunt circumferentes oculos ad templa deum arcemque solam belli speciem tenentem.
 5.41.5	inde modico relicto praesidio, ne quis in dissipatos ex arce aut Capitolio impetus fieret, dilapsi ad praedam vacuis occursu hominum viis pars in proxima quaeque tectorum agmine ruunt, pars ultima, velut ea demum intacta et referta praeda, petunt;
+5.41.7	ubi eos plebis aedificiis obseratis, patentibus atriis principum maior prope cunctatio tenebat aperta quam clausa invadendi;
 5.41.8	adeo haud secus quam venerabundi intuebantur in aedium vestibulis sedentes viros praeter ornatum habitumque humano augustiorem maiestate etiam, quam vultus gravitasque oris prae se ferebat, simillimos dis.
 5.41.9	ad eos velut ad simulacra versi cum starent, Marcus Papirius, unus ex iis, dicitur Gallo barbam suam, ut tum omnibus promissa erat, permulcenti scipione eburneo in caput incusso iram movisse atque ab eo initium caedis ortum, ceteros in sedibus suis trucidatos;
 5.47.1	dum haec Veis agebantur, interim arx Romae Capitoliumque in ingenti periculo fuit.
@@ -280,6 +281,10 @@
 22.4.7	Romanus clamore prius undique orto quam satis cerneret, se circumventum esse sensit, et ante in frontem lateraque pugnari coeptum est, quam satis instrueretur acies aut expediri arma stringique gladii possent.
 22.7.1	haec est nobilis ad Trasumennum pugna atque inter paucas memorata populi Romani clades. quindecim milia Romanorum in acie caesa;
 22.7.6	Romae ad primum nuntium cladis eius cum ingenti terrore ac tumultu concursus in forum populi est factus.
+22.7.7	matronae vagae per vias quae repens clades adlata quaeve fortuna exercitus esset, obvios percunctantur. et cum frequentis contionis modo turba in comitium et curiam versa magistratus vocaret, tandem haud multo ante solis occasum Marcus Pomponius praetor
+22.7.8	‘pugna’ inquit ‘magna victi sumus.’ et quamquam nihil certius ex eo auditum est, tamen alius ab alio impleti rumoribus domos referunt consulem cum magna parte copiarum caesum,
+22.7.9	superesse paucos aut fuga passim per Etruriam sparsos aut captos ab hoste.
+22.7.10	quot casus exercitus victi fuerant, tot in curas distracti animi eorum erant, quorum propinqui sub Gaio Flaminio consule meruerant, ignorantium, quae cuiusque suorum fortuna esset; nec quisquam satis certum habet, quid aut speret aut timeat.
 22.7.13	unam in ipsa porta sospiti filio repente oblatam in complexu eius expirasse ferunt; alteram, cui mors fili falso nuntiata erat, maestam sedentem domi ad primum conspectum redeuntis filii gaudio nimio exanimatam.
 22.11.4	edictoque proposito, ut, quibus oppida castellaque immunita essent, ut ii commigrarent in loca tuta, ex agris quoque demigrarent omnes regionis eius,
 22.11.5	qua iturus Hannibal esset, tectis prius incensis ac frugibus corruptis, ne cuius rei copia esset, ipse via Flaminia profectus obviam consuli exercituique cum ad Tiberim circa Ocriculum prospexisset agmen consulemque cum equitibus ad se progredientem, viatorem misit, qui consuli nuntiaret, ut sine lictoribus ad dictatorem veniret.
