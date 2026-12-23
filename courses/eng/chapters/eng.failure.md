@@ -79,6 +79,8 @@ The temperature range below which a metal changes from breaking in a ductile way
 
 Many steels and other metals with a similar atom arrangement (body-centred cubic) show this. Aluminium, copper and austenitic stainless steels do not, so they are used for very cold equipment such as liquid gas tanks.
 
+The reason lies in the [dislocations](#eng.materials) that let a metal yield. In ferritic (body-centred cubic) steel they need the help of thermal energy to move, so the yield stress rises steeply as the steel cools, until the metal cracks before it can yield. In aluminium and austenitic stainless steel (face-centred cubic) they move easily at any temperature, so these metals still yield, and stay tough, in the cold.
+
 Standards turn this into a number you can order by. A structural steel marked **J0** guarantees 27 J of Charpy energy at 0 °C, **J2** guarantees 27 J at −20 °C, and **JR** at 20 °C. A bridge in a cold climate needs a J2 grade.
 
 The lesson was learned hard. During the Second World War, a US investigation board studied 4694 welded steel merchant ships built in an emergency programme and found that 970 had suffered fractures. Some broke in two. The steel was notch-sensitive at the temperatures the ships met, and poor welds and sharp corners started the cracks.
@@ -254,6 +256,35 @@ Identical specimens can differ in life by a factor of several. Designers use a c
 **Check.** Halving the stress amplitude multiplies the life by \(2^{10} = 1024\), which is why a thicker cable that lowers the stress pays for itself. Real wire ropes wear and fray as well as fatigue, so inspection is still needed.
 :::
 
+### The effect of mean stress
+
+S–N curves are usually measured with the stress swinging equally into tension and compression: \(\sigma_m = 0\), or \(R = -1\). Real parts often swing about a **tensile** mean stress, as a bolt or a pressure vessel does. That shortens the life. A crack can only grow while its faces are apart. Compression presses them shut, but a tensile mean stress holds the tip open for more of each cycle, so the same amplitude does more damage. This is also why a surface left in compression lasts longer.
+
+The simplest allowance is the **Goodman line**. It joins the two limits you know. With no mean stress, the safe amplitude is the fatigue limit \(\sigma_e\). With a mean equal to the tensile strength \(\sigma_{ts}\), there is no room for any amplitude.
+
+:::formula Goodman line
+\[\frac{\sigma_a}{\sigma_e} + \frac{\sigma_m}{\sigma_{ts}} = \frac{1}{n}\]
+\(\sigma_a\) amplitude, \(\sigma_m\) mean stress (tensile positive), \(\sigma_e\) fatigue limit at zero mean, \(\sigma_{ts}\) tensile strength, \(n\) safety factor.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 330 222" role="img" aria-label="Graph of stress amplitude against mean stress. A straight line falls from 200 megapascals at zero mean to zero at a mean of 410 megapascals, the tensile strength. A point on the line at mean 100 has amplitude 151. Safe cycles lie below the line."><path class="ax" d="M46 180L316 180"/><path class="ax" d="M46 180L46 22"/><path class="ln-m thin" d="M46 180L46 184"/><text class="ts" x="46" y="196" text-anchor="middle">0</text><path class="ln-m thin" d="M108 180L108 184"/><text class="ts" x="108" y="196" text-anchor="middle">100</text><path class="ln-m thin" d="M170 180L170 184"/><text class="ts" x="170" y="196" text-anchor="middle">200</text><path class="ln-m thin" d="M232 180L232 184"/><text class="ts" x="232" y="196" text-anchor="middle">300</text><path class="ln-m thin" d="M294 180L294 184"/><text class="ts" x="294" y="196" text-anchor="middle">400</text><path class="ln-m thin" d="M42 147L46 147"/><text class="ts" x="39" y="151" text-anchor="end">50</text><path class="ln-m thin" d="M42 114L46 114"/><text class="ts" x="39" y="118" text-anchor="end">100</text><path class="ln-m thin" d="M42 81L46 81"/><text class="ts" x="39" y="85" text-anchor="end">150</text><path class="ln-m thin" d="M42 48L46 48"/><text class="ts" x="39" y="52" text-anchor="end">200</text><path class="c1 sw2" d="M46 48L300.2 180"/><path class="ln-m thin dash" d="M108 180L108 80.2"/><path class="ln-m thin dash" d="M46 80.2L108 80.2"/><circle class="fi" cx="108" cy="80.2" r="3.5"/><text class="tl" x="116" y="72.2">(100, 151)</text><text class="tl" x="179.3" y="160.2" text-anchor="middle">safe</text><text class="tl" x="232" y="110.7" text-anchor="middle">fails</text><text class="tl" x="8" y="14">amplitude / MPa</text><text class="tl" x="186" y="216" text-anchor="middle">mean stress / MPa</text></svg><figcaption>The Goodman line for the chapter's steel, with a safety factor of 1. A cycle whose mean and amplitude plot below the line should not fail by fatigue.</figcaption></figure>
+:::
+
+:::eg A part of S275 steel (\(\sigma_e = 200\,\mathrm{MPa}\), \(\sigma_{ts} = 410\,\mathrm{MPa}\), \(\sigma_y = 275\,\mathrm{MPa}\)) has a mean stress of 100 MPa. (a) Find the largest safe amplitude. (b) Is the cycle from 20 to 180 MPa safe with a safety factor of 1.5?
+**(a)** With \(n = 1\): \(\sigma_a = 200\left(1 - \dfrac{100}{410}\right) = 151\,\mathrm{MPa}\) [M1] [A1], not the 200 MPa you would use with no mean.
+
+That cycle runs from \(100 - 151 = -51\) to \(100 + 151 = 251\,\mathrm{MPa}\), so \(R = -51/251 = -0.20\). Its peak is below yield. [B1]
+
+**(b)** \(\sigma_m = 100\,\mathrm{MPa}\), \(\sigma_a = 80\,\mathrm{MPa}\) and \(R = 20/180 = 0.11\). [B1]
+
+\(\dfrac{80}{200} + \dfrac{100}{410} = 0.644\), so \(n = 1.55\). [M1] [A1]
+
+**Decision.** \(n\) is above 1.5, so the cycle is acceptable. [B1]
+
+**Check.** The Goodman line says nothing about yielding, so check the peak stress separately: 180 MPa is well below 275 MPa.
+:::
+
 ### Miner's rule: more than one size of cycle
 
 Real parts see a mix of stresses: a bridge carries lorries and cars, an aircraft wing feels gusts and landings. **Miner's rule** adds up the fraction of life used by each.
@@ -285,7 +316,7 @@ You should have seen that a small increase in amplitude shortens \(N\) dramatica
 
 ### How a fatigue crack starts, grows and ends
 
-1. **Initiation.** A tiny crack starts where the stress is highest: a scratch, a corrosion pit, a sharp corner, a thread root, a weld toe or an inclusion.
+1. **Initiation.** A tiny crack starts where the stress is highest: a scratch, a corrosion pit, a sharp corner, a thread root, a weld toe or an inclusion. Even a smooth surface can start one. Under repeated load, layers of atoms in a few badly placed grains slip back and forth, although the stress is below the yield stress. The slip never quite reverses, so the surface becomes roughened into tiny ridges and notches, until one of them is a crack.
 2. **Growth.** Each cycle opens and closes the crack tip and extends it a little. This stage often takes most of the life.
 3. **Final fracture.** When the crack is so large that \(K\) reaches \(K_{IC}\), or the remaining area yields, the part breaks suddenly.
 
@@ -299,6 +330,20 @@ Curved lines on a fatigue fracture surface that show where the crack front pause
 
 A small final zone means the load was low and the part was nearly through before it gave. A large final zone means the load was high.
 
+A stress raiser matters because it raises the amplitude that the crack actually feels. Multiply the nominal amplitude by \(K_t\) from [Stress, strain and safety factors](#eng.stress), then read the life at that local value.
+
+:::eg A steel arm that follows the S–N curve above (limit 200 MPa) has a nominal stress amplitude of 100 MPa. Its most highly stressed feature is a drilled hole with \(K_t = 2.5\). Estimate its life. A redesign moves the hole to a low-stress place, leaving a well-rounded fillet with \(K_t = 1.8\) as the worst feature. What happens then?
+**With the hole:** local amplitude \(= 2.5 \times 100 = 250\,\mathrm{MPa}\), above the fatigue limit. [M1] [A1]
+
+**Life:** \(N = 1000\left(\dfrac{250}{360}\right)^{-1/0.085} = 73\,000\) cycles. [M1] [A1]
+
+**With the fillet:** local amplitude \(= 1.8 \times 100 = 180\,\mathrm{MPa}\), below the limit of 200 MPa, so the curve predicts an unlimited life. [M1] [A1]
+
+**Decision.** Move the hole. [B1]
+
+**Check.** The nominal amplitude of 100 MPa is only half the fatigue limit, yet the first design fails: always check the local value. Using the full \(K_t\) is on the safe side, since metals usually feel a little less than the chart value in fatigue. This takes the mean stress as zero.
+:::
+
 ### Delaying fatigue
 
 Since cracks start at the surface and at stress raisers, designers:
@@ -309,9 +354,15 @@ Since cracks start at the surface and at stress raisers, designers:
 - stop **corrosion**, which starts pits;
 - lower the stress amplitude by using a bigger section.
 
-:::story The Comet airliners
-In 1954 two de Havilland Comet jet airliners broke up in flight, G-ALYP on 10 January and G-ALYY on 8 April. The inquiry found **metal fatigue of the pressure cabin**: each flight pressurised and released the fuselage, and cracks grew from cut-outs in the skin until it ripped open.
-:::
+### Case study: the Comet airliners
+
+In 1954 two de Havilland Comet jet airliners broke up in flight, G-ALYP on 10 January near the island of Elba and G-ALYY on 8 April. Comets were grounded while engineers at the Royal Aircraft Establishment in Farnborough looked for the cause.
+
+**Evidence.** Much of G-ALYP was recovered from the sea bed and pieced back together. At the same time a whole Comet fuselage, from another aircraft, was put in a **water tank**. Water was pumped in and out to pressurise the cabin again and again, while jacks bent the wings as in flight. Water stores far less energy than compressed air, so when something broke, the structure did not explode and the break could be studied. After about 3000 pressure cycles in total, counting its flights and the tank, the cabin split, starting from a hole beside an escape hatch opening. The upper fuselage of G-ALYP, now in the Science Museum's collection, shows fatigue cracks around the openings for its radio direction-finding aerials.
+
+**Cause.** Fatigue. Every flight pressurised the cabin and let it down again: one large stress cycle. Openings and fastener holes raise the stress locally, as \(K_t\) does, so at those points the cycle was far more severe than in the skin as a whole. Cracks grew from them until the skin tore.
+
+**Lesson.** Three habits of design follow. Keep stress low around every opening, with generous rounded corners and reinforcement. Test a full-size structure in fatigue, with far more cycles than it will see in service. Make the structure **fail safe**, so that a crack is stopped by the next frame or strap and found at inspection.
 
 ### Three ways to design against fatigue
 
@@ -516,6 +567,11 @@ H: Find the life at each stress, then the damage done in one day.
 A: \(N_1 = 52\,600\), \(N_2 = 292\,000\), \(N_3 = 1\,290\,000\) [M1] [A1]
 Damage per day \(= \dfrac{200}{52\,600} + \dfrac{600}{292\,000} + \dfrac{2000}{1\,290\,000} = 0.00741\) [M1] [A1]
 Life \(= 1/0.00741\) [M1] \(= 135\) days [A1]
+Q: [6 marks] ★★ A steel has a fatigue limit of 240 MPa and a tensile strength of 600 MPa. The stress at a point on a shaft swings between −40 MPa and 200 MPa. Find the mean stress, the amplitude, \(R\) and the Goodman safety factor.
+H: Mean and amplitude come from the sum and difference of the extremes.
+A: \(\sigma_m = (200 - 40)/2 = 80\,\mathrm{MPa}\) [B1] and \(\sigma_a = (200 + 40)/2 = 120\,\mathrm{MPa}\) [B1]
+\(R = -40/200 = -0.20\) [B1]
+\(\dfrac{1}{n} = \dfrac{120}{240} + \dfrac{80}{600}\) [M1] \(= 0.633\) [A1], so \(n = 1.58\) [A1]
 Q: [5 marks] ★★ A creep test gives a strain of 0.82% at 1500 h and 1.18% at 4500 h, both in the secondary stage. The part fails its design if the strain reaches 1.5%. Estimate when.
 H: Find the steady strain rate first.
 A: Rate \(= (1.18 - 0.82)/3000\) [M1] \(= 1.2 \times 10^{-4}\,\%\,\mathrm{h^{-1}}\) [A1]
@@ -609,6 +665,7 @@ In reality growth speeds up as \(K\) rises with crack size [B1], so the true tim
 - [ ] I can tell ductile from brittle fracture by the surface and the energy absorbed, and explain the ductile-to-brittle transition.
 - [ ] I can use \(K = Y\sigma\sqrt{\pi a}\) and \(K_{IC}\) to find a critical crack size or a safe stress.
 - [ ] I can read an S–N curve, use a fatigue limit and apply Miner's rule.
+- [ ] I can allow for mean stress with the Goodman line, and for a stress raiser with \(K_t\).
 - [ ] I can explain how a fatigue crack starts, grows and ends, and how designers delay it.
 - [ ] I can describe creep, read a creep curve and say when creep matters.
 - [ ] I can name corrosion, wear and buckling as failures and link them to the evidence.
@@ -618,7 +675,7 @@ In reality growth speeds up as \(K\) rises with crack size [B1], so the true tim
 ## Limits of the model
 
 - \(K = Y\sigma\sqrt{\pi a}\) assumes a brittle-like crack in a wide, thick part with little yielding at the tip; very ductile materials need other methods.
-- S–N curves are for smooth test pieces; size, surface, mean stress and temperature all change the life.
+- S–N curves are for smooth test pieces; size, surface and temperature all change the life. The Goodman line allows for mean stress only roughly.
 - Miner's rule ignores the order of loads and is only a first estimate.
 - Real crack growth speeds up with crack size; first-year courses use the Paris law to integrate it.
 
@@ -627,6 +684,7 @@ In reality growth speeds up as \(K\) rises with crack size [B1], so the true tim
 - Ductile fracture stretches and absorbs energy; brittle fracture does not. Some steels turn brittle in the cold.
 - \(K = Y\sigma\sqrt{\pi a}\); fracture at \(K_{IC}\). Edge crack \(Y = 1.12\); central crack \(Y = 1\) with \(a\) half the length. Use metres.
 - Fatigue: \(\sigma_a\), \(\sigma_m\), S–N curve, limit in many steels, Miner \(\sum n_i/N_i = 1\). Crack starts at a stress raiser, grows, then breaks suddenly.
+- A tensile mean stress shortens fatigue life: Goodman \(\sigma_a/\sigma_e + \sigma_m/\sigma_{ts} = 1/n\).
 - Creep matters above about 0.3 to 0.4 of \(T_m\) in kelvin. Stages: primary, secondary, tertiary.
 - Inspect often enough to see a crack twice before it is critical. Choose NDT by material and flaw position.
 :::

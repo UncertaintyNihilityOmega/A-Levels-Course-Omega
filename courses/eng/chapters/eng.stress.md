@@ -481,7 +481,7 @@ Three lessons follow:
 :::
 
 :::story The Comet and its cut-outs
-In 1954 two pressurised Comet jet airliners broke up in flight, on 10 January and 8 April. The court of inquiry found metal fatigue of the pressure cabin. The cabin was pressurised on every flight, so its skin was stretched again and again, and cracks started at cut-outs in that skin. A cut-out is a hole, and a hole raises stress. Aircraft designers have treated every opening with great care ever since.
+The pressure cabin of the Comet jet airliner had openings cut in its skin for windows, hatches and aerials. A cut-out is a hole, and a hole raises stress: at its edge, and at the small holes for fasteners around it, the stress was far higher than in the skin as a whole. In 1954 two Comets broke up in flight after cracks grew from such places. Aircraft designers have treated every opening with great care ever since. The evidence and the fatigue behind it are in [Why things break](#eng.failure).
 :::
 
 ## The engineer's loop for a stress problem

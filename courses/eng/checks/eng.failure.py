@@ -76,7 +76,20 @@ eq("s2 a", sf(ac2), 28.2); eq("s2 d", sf((ac2 - 3.0) / 0.020), 1260)
 
 # quiz
 eq("q lead", sf(373 / 600, 2), 0.62)
+# mean stress (Goodman), the steel of the chapter: limit 200, tensile strength 410, yield 275
+_close = lambda a, b: abs(a - b) < 1e-9
+_sf = lambda x, n=3: float(f"{x:.{n}g}")
+_a = 200 * (1 - 100 / 410); assert _close(_sf(_a), 151) and _close(round(100 - _a), -51) and _close(round(100 + _a), 251) and 100 + _a < 275
+assert _close(_sf((100 - _a) / (100 + _a), 2), -0.20) and (180 + 20) / 2 == 100 and (180 - 20) / 2 == 80 and _close(_sf(20 / 180, 2), 0.11)
+_u = 80 / 200 + 100 / 410; assert _close(_sf(_u), 0.644) and _close(_sf(1 / _u), 1.55) and 1 / _u > 1.5
+# hole and fillet on the S-N curve
+_life = lambda s: 1000 * (s / 360) ** (-1 / 0.085)
+assert _close(2.5 * 100, 250) and _close(_sf(_life(250), 2), 73000) and _close(1.8 * 100, 180) and 180 < 200
+# exam question on mean stress
+_m, _am = (200 + -40) / 2, (200 - -40) / 2; assert _m == 80 and _am == 120 and _close(-40 / 200, -0.2)
+_u = _am / 240 + _m / 600; assert _close(_sf(_u), 0.633) and _close(_sf(1 / _u), 1.58)
 print("ok")
+
 
 # safe working stress
 sfr = stress(60, 0.003, 1.12)

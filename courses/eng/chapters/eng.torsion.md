@@ -136,7 +136,19 @@ Two shafts are often joined by a pair of flanges bolted together. Each bolt is i
 **Check.** This assumes the bolts share the load equally, which needs close-fitting holes. It is the shear check of [Stress, strain and safety factors](#eng.stress), with a lever arm.
 :::
 
-Steps in diameter, keyways and grooves concentrate shear stress just as holes concentrate tensile stress. Multiply the nominal value by a factor from a chart, \(\tau_{max} = K_t \times 16T/(\pi d^3)\), and give every step a fillet.
+Steps in diameter, keyways and grooves concentrate shear stress just as holes concentrate tensile stress. Multiply the nominal value by a **stress concentration factor** \(K_t\) read from a chart, \(\tau_{max} = K_t \times 16T/(\pi d^3)\), where \(d\) is the smaller diameter at the step. A sharp inside corner gives a large \(K_t\). A **fillet**, the rounded corner between the two diameters, gives a smaller one, and the bigger its radius the better.
+
+:::eg A shaft carrying 200 N m steps down from 45 mm to 30 mm diameter. The chart gives \(K_t = 1.65\) for a fillet of radius 1 mm and \(K_t = 1.25\) for a radius of 5 mm. The allowable shear stress is 55 MPa. Which radius should you use?
+**Nominal stress at the step,** from the smaller diameter: \(\tau = \dfrac{16 \times 200\,000}{\pi \times 30^3} = 37.7\,\mathrm{MPa}\) [M1] [A1]
+
+**1 mm fillet:** \(\tau_{max} = 1.65 \times 37.7 = 62.2\,\mathrm{MPa}\), above 55 MPa. [M1] [A1]
+
+**5 mm fillet:** \(\tau_{max} = 1.25 \times 37.7 = 47.2\,\mathrm{MPa}\), below 55 MPa. [A1]
+
+**Decision.** Use the 5 mm radius. [B1]
+
+**Check.** On nominal stress alone the shaft looked safe at 37.7 MPa, and the thick part carries only 11.2 MPa. The corner decides. If a bearing has to sit against the shoulder, its own corner must be rounded enough to clear a 5 mm fillet, so check that before you draw it.
+:::
 
 ## Power, torque and speed
 
@@ -277,10 +289,15 @@ The ends cannot move sideways: \(v(0) = 0\) gives \(B = 0\), and \(v(L) = 0\) th
 
 ### Effective length
 
-The formula is derived for pinned ends. Other end conditions change the shape of the bow, and \(K\) converts each into an equivalent pinned strut.
+The formula is derived for pinned ends. A pin lets the end turn, so there is no bending moment there, and between its two pins the strut bows in **one half wave** of a sine curve. Other end conditions change the shape of the bow. But you can match each of them to the pinned strut: find the points where the bending moment is zero. The piece between two such points carries its load exactly as a pinned strut would, so its length is the effective length \(KL\).
+
+- **Pinned at both ends.** The pins are the zero-moment points. The half wave is the whole strut: \(K = 1\).
+- **Fixed at both ends.** A fixed end cannot turn, so the curve leaves each end along the original line and then bends back. The curvature changes sign twice, at **points of inflexion** a quarter of the length from each end. Curvature is \(M/EI\), so the moment there is zero. The middle half, of length \(L/2\), behaves as a pinned strut: \(K = 0.5\).
+- **Fixed at the bottom, free at the top.** The free top moves sideways, and the load there has no moment about it. Reflect the strut in its base and you get a pinned strut \(2L\) long bowing in one half wave. Your strut is half of it: \(K = 2\).
+- **Fixed at one end, pinned at the other.** Only the fixed end resists turning, so there is one point of inflexion. Symmetry does not locate it. Solving the buckling equation with these end conditions puts it about \(0.7L\) from the pinned end: \(K = 0.7\).
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 330 280" role="img" aria-label="Four vertical struts under a downward load, each bowed sideways. Pinned at both ends: one half wave, K equals 1. Fixed at both ends: the middle bows with level ends, K equals 0.5. Fixed at the bottom and pinned at the top: K equals 0.7. Fixed at the bottom and free at the top: the top moves sideways, K equals 2."><path class="ln-m thin dash" d="M38 50L38 210"/><path class="c1 sw2" d="M38 210L39.7 204.7L41.3 199.3L42.9 194L44.5 188.7L46 183.3L47.4 178L48.7 172.7L49.9 167.3L50.9 162L51.9 156.7L52.6 151.3L53.2 146L53.7 140.7L53.9 135.3L54 130L53.9 124.7L53.7 119.3L53.2 114L52.6 108.7L51.9 103.3L50.9 98L49.9 92.7L48.7 87.3L47.4 82L46 76.7L44.5 71.3L42.9 66L41.3 60.7L39.7 55.3L38 50"/><path class="c1 sw2" d="M38 14L38 44" marker-end="url(#ahs)"/><circle class="f2 s-ink sw1" cx="38" cy="210" r="4.5"/><circle class="f2 s-ink sw1" cx="38" cy="50" r="4.5"/><text class="tl tb" x="38" y="240" text-anchor="middle">K = 1</text><text class="tl" x="38" y="260" text-anchor="middle">pin, pin</text><path class="ln-m thin dash" d="M120 50L120 210"/><path class="c1 sw2" d="M120 210L120.2 204.7L120.7 199.3L121.5 194L122.6 188.7L124 183.3L125.5 178L127.2 172.7L128.8 167.3L130.5 162L132 156.7L133.4 151.3L134.5 146L135.3 140.7L135.8 135.3L136 130L135.8 124.7L135.3 119.3L134.5 114L133.4 108.7L132 103.3L130.5 98L128.8 92.7L127.2 87.3L125.5 82L124 76.7L122.6 71.3L121.5 66L120.7 60.7L120.2 55.3L120 50"/><path class="c1 sw2" d="M120 9L120 39" marker-end="url(#ahs)"/><path class="ln thick" d="M104 210L136 210"/><path class="ln thin" d="M106 210l-6 7M114 210l-6 7M122 210l-6 7M130 210l-6 7M138 210l-6 7"/><path class="ln thick" d="M104 50L136 50"/><path class="ln thin" d="M106 50l-6 -7M114 50l-6 -7M122 50l-6 -7M130 50l-6 -7M138 50l-6 -7"/><text class="tl tb" x="120" y="240" text-anchor="middle">K = 0.5</text><text class="tl" x="120" y="260" text-anchor="middle">fix, fix</text><path class="ln-m thin dash" d="M202 50L202 210"/><path class="c1 sw2" d="M202 210L202.1 204.7L202.5 199.3L203.1 194L203.9 188.7L204.9 183.3L206 178L207.3 172.7L208.6 167.3L210 162L211.3 156.7L212.7 151.3L213.9 146L215.1 140.7L216.1 135.3L216.9 130L217.5 124.7L217.9 119.3L218 114L217.9 108.7L217.5 103.3L216.9 98L216 92.7L214.8 87.3L213.5 82L211.9 76.7L210.1 71.3L208.2 66L206.2 60.7L204.1 55.3L202 50"/><path class="c1 sw2" d="M202 14L202 44" marker-end="url(#ahs)"/><path class="ln thick" d="M186 210L218 210"/><path class="ln thin" d="M188 210l-6 7M196 210l-6 7M204 210l-6 7M212 210l-6 7M220 210l-6 7"/><circle class="f2 s-ink sw1" cx="202" cy="50" r="4.5"/><text class="tl tb" x="202" y="240" text-anchor="middle">K = 0.7</text><text class="tl" x="202" y="260" text-anchor="middle">fix, pin</text><path class="ln-m thin dash" d="M284 50L284 210"/><path class="c1 sw2" d="M284 210L284 204.7L284.1 199.3L284.3 194L284.5 188.7L284.7 183.3L285.1 178L285.5 172.7L285.9 167.3L286.4 162L286.9 156.7L287.5 151.3L288.2 146L288.9 140.7L289.7 135.3L290.4 130L291.3 124.7L292.2 119.3L293.1 114L294 108.7L295 103.3L296 98L297.1 92.7L298.1 87.3L299.2 82L300.3 76.7L301.4 71.3L302.6 66L303.7 60.7L304.8 55.3L306 50"/><path class="c1 sw2" d="M306 14L306 44" marker-end="url(#ahs)"/><path class="ln thick" d="M268 210L300 210"/><path class="ln thin" d="M270 210l-6 7M278 210l-6 7M286 210l-6 7M294 210l-6 7M302 210l-6 7"/><text class="tl tb" x="284" y="240" text-anchor="middle">K = 2</text><text class="tl" x="284" y="260" text-anchor="middle">fix, free</text><text class="ts" x="165" y="276" text-anchor="middle">bottom end, top end</text></svg><figcaption>The four end conditions, with the shape each strut takes as it buckles. K multiplies the length: the smaller K, the greater the buckling load.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 350 386" role="img" aria-label="Four vertical struts under a downward load, each bowed sideways, with its half wave measured and marked KL. Pinned at both ends: the half wave is the whole strut, K equals 1. Fixed at both ends: the half wave is the middle half, between points of inflexion a quarter of the length from each end, K equals 0.5. Fixed at the bottom and pinned at the top: the half wave runs from the pinned top down about 0.7 of the length, K equals 0.7. Fixed at the bottom and free at the top: the half wave is the strut plus its mirror image below the base, twice the length, K equals 2."><path class="ln-m thin dash" d="M44 50L44 180"/><path class="c1 sw2" d="M44 180L45.7 175.7L47.3 171.3L48.9 167L50.5 162.7L52 158.3L53.4 154L54.7 149.7L55.9 145.3L56.9 141L57.9 136.7L58.6 132.3L59.2 128L59.7 123.7L59.9 119.3L60 115L59.9 110.7L59.7 106.3L59.2 102L58.6 97.7L57.9 93.3L56.9 89L55.9 84.7L54.7 80.3L53.4 76L52 71.7L50.5 67.3L48.9 63L47.3 58.7L45.7 54.3L44 50"/><path class="c1 sw2" d="M44 14L44 44" marker-end="url(#ahs)"/><circle class="f2 s-ink sw1" cx="44" cy="180" r="4.5"/><circle class="f2 s-ink sw1" cx="44" cy="50" r="4.5"/><circle class="fi" cx="44" cy="180" r="3"/><circle class="fi" cx="44" cy="50" r="3"/><path class="ln thin" d="M14 50L14 104"/><path class="ln thin" d="M14 126L14 180"/><path class="ln thin" d="M9 50L19 50"/><path class="ln thin" d="M9 180L19 180"/><text class="tl" x="14" y="119" text-anchor="middle">KL</text><text class="tl tb" x="44" y="336" text-anchor="middle">K = 1</text><text class="tl" x="44" y="356" text-anchor="middle">pin, pin</text><path class="ln-m thin dash" d="M130 50L130 180"/><path class="c1 sw2" d="M130 180L130.2 175.7L130.7 171.3L131.5 167L132.6 162.7L134 158.3L135.5 154L137.2 149.7L138.8 145.3L140.5 141L142 136.7L143.4 132.3L144.5 128L145.3 123.7L145.8 119.3L146 115L145.8 110.7L145.3 106.3L144.5 102L143.4 97.7L142 93.3L140.5 89L138.8 84.7L137.2 80.3L135.5 76L134 71.7L132.6 67.3L131.5 63L130.7 58.7L130.2 54.3L130 50"/><path class="c1 sw2" d="M130 9L130 39" marker-end="url(#ahs)"/><path class="ln thick" d="M114 180L146 180"/><path class="ln thin" d="M116 180l-6 7M124 180l-6 7M132 180l-6 7M140 180l-6 7M148 180l-6 7"/><path class="ln thick" d="M114 50L146 50"/><path class="ln thin" d="M116 50l-6 -7M124 50l-6 -7M132 50l-6 -7M140 50l-6 -7M148 50l-6 -7"/><circle class="fi" cx="138" cy="147.5" r="3"/><circle class="fi" cx="138" cy="82.5" r="3"/><path class="ln thin" d="M100 82.5L100 104"/><path class="ln thin" d="M100 126L100 147.5"/><path class="ln thin" d="M95 82.5L105 82.5"/><path class="ln thin" d="M95 147.5L105 147.5"/><text class="tl" x="100" y="119" text-anchor="middle">KL</text><text class="tl tb" x="130" y="336" text-anchor="middle">K = 0.5</text><text class="tl" x="130" y="356" text-anchor="middle">fix, fix</text><path class="ln-m thin dash" d="M216 50L216 180"/><path class="c1 sw2" d="M216 180L216.1 175.7L216.5 171.3L217.1 167L217.9 162.7L218.9 158.3L220 154L221.3 149.7L222.6 145.3L224 141L225.3 136.7L226.7 132.3L227.9 128L229.1 123.7L230.1 119.3L230.9 115L231.5 110.7L231.9 106.3L232 102L231.9 97.7L231.5 93.3L230.9 89L230 84.7L228.8 80.3L227.5 76L225.9 71.7L224.1 67.3L222.2 63L220.2 58.7L218.1 54.3L216 50"/><path class="c1 sw2" d="M216 14L216 44" marker-end="url(#ahs)"/><path class="ln thick" d="M200 180L232 180"/><path class="ln thin" d="M202 180l-6 7M210 180l-6 7M218 180l-6 7M226 180l-6 7M234 180l-6 7"/><circle class="f2 s-ink sw1" cx="216" cy="50" r="4.5"/><circle class="fi" cx="224" cy="140.9" r="3"/><circle class="fi" cx="216" cy="50" r="3"/><path class="ln thin" d="M186 50L186 84.4"/><path class="ln thin" d="M186 106.4L186 140.9"/><path class="ln thin" d="M181 50L191 50"/><path class="ln thin" d="M181 140.9L191 140.9"/><text class="tl" x="186" y="99.4" text-anchor="middle">KL</text><text class="tl tb" x="216" y="336" text-anchor="middle">K = 0.7</text><text class="tl" x="216" y="356" text-anchor="middle">fix, pin</text><path class="ln-m thin dash" d="M302 50L302 180"/><path class="c1 sw2" d="M302 180L302 175.7L302.1 171.3L302.3 167L302.5 162.7L302.7 158.3L303.1 154L303.5 149.7L303.9 145.3L304.4 141L304.9 136.7L305.5 132.3L306.2 128L306.9 123.7L307.7 119.3L308.4 115L309.3 110.7L310.2 106.3L311.1 102L312 97.7L313 93.3L314 89L315.1 84.7L316.1 80.3L317.2 76L318.3 71.7L319.4 67.3L320.6 63L321.7 58.7L322.8 54.3L324 50"/><path class="c1 sw2" d="M324 14L324 44" marker-end="url(#ahs)"/><path class="ln thick" d="M286 180L318 180"/><path class="ln thin" d="M288 180l-6 7M296 180l-6 7M304 180l-6 7M312 180l-6 7M320 180l-6 7"/><path class="c1 dash" d="M302 180L302 184.3L302.1 188.7L302.3 193L302.5 197.3L302.7 201.7L303.1 206L303.5 210.3L303.9 214.7L304.4 219L304.9 223.3L305.5 227.7L306.2 232L306.9 236.3L307.7 240.7L308.4 245L309.3 249.3L310.2 253.7L311.1 258L312 262.3L313 266.7L314 271L315.1 275.3L316.1 279.7L317.2 284L318.3 288.3L319.4 292.7L320.6 297L321.7 301.3L322.8 305.7L324 310"/><circle class="fi" cx="324" cy="310" r="3"/><circle class="fi" cx="324" cy="50" r="3"/><path class="ln thin" d="M272 50L272 169"/><path class="ln thin" d="M272 191L272 310"/><path class="ln thin" d="M267 50L277 50"/><path class="ln thin" d="M267 310L277 310"/><text class="tl" x="272" y="184" text-anchor="middle">KL</text><text class="tl tb" x="302" y="336" text-anchor="middle">K = 2</text><text class="tl" x="302" y="356" text-anchor="middle">fix, free</text><text class="ts" x="175" y="376" text-anchor="middle">bottom end, top end</text></svg><figcaption>The four end conditions, with the shape each strut takes as it buckles. Each measure marked KL spans one half wave, the length of the equivalent pinned strut. Dots mark points of zero moment. The dashed curve under the fixed and free strut is its mirror image.</figcaption></figure>
 :::
 
 | Ends | \(K\) | Buckling load compared with pinned |
@@ -418,7 +435,55 @@ Thin sheets and tubes can also buckle locally: an empty drinks can stands a heav
 
 ## Combining the loads
 
-Real shafts carry torque and bending together, and real columns carry compression and bending. A first-year degree course combines them with a **yield criterion**, a rule that says when a mixture of normal and shear stress makes a metal yield. For now, check each stress separately and keep the safety factor generous.
+Real shafts carry torque and bending together, and real columns carry compression and bending. Find each stress with its own formula, and be clear **where** on the part each one is greatest.
+
+### Torque and bending in a shaft
+
+A shaft that carries a gear or a pulley is twisted by the drive and bent by the force on the wheel. For a solid circular shaft, put \(y = d/2\) and \(I = \pi d^4/64\) into \(\sigma = My/I\), and keep the torsion result from earlier:
+
+:::formula Surface stresses in a solid shaft
+\[\sigma = \frac{32M}{\pi d^3} \qquad \tau = \frac{16T}{\pi d^3}\]
+\(M\) bending moment and \(T\) torque at the section, \(d\) diameter. \(\sigma\) is tension on one side of the shaft and compression on the other.
+:::
+
+:::eg A 30 mm shaft rests on bearings 400 mm apart. At mid-span it carries a belt pulley of radius 100 mm, with belt tensions of 1500 N and 500 N, both pulling downwards. The shaft is driven from one end. The allowable stresses are 90 MPa in bending and 40 MPa in shear. Ignore the weights. Which stress governs?
+**Model:** a simply supported beam with a central load \(P = 1500 + 500 = 2000\,\mathrm N\), twisted between the drive and the pulley.
+
+**Torque:** \(T = (1500 - 500) \times 0.100 = 100\,\mathrm{N\,m}\). It acts only on the driven side of the pulley. [B1]
+
+**Bending moment:** greatest at the pulley and zero at the bearings, \(M = \dfrac{PL}{4} = \dfrac{2000 \times 0.400}{4} = 200\,\mathrm{N\,m}\). [M1] [A1]
+
+**Stresses:** \(\sigma = \dfrac{32 \times 200\,000}{\pi \times 30^3} = 75.5\,\mathrm{MPa}\) and \(\tau = \dfrac{16 \times 100\,000}{\pi \times 30^3} = 18.9\,\mathrm{MPa}\) [M1] [A1] [A1]
+
+**Each on its own:** bending uses \(75.5/90 = 84\%\) of its allowable value, shear only \(18.9/40 = 47\%\). **Bending governs.** [A1]
+
+**Check.** The worst section is just on the driven side of the pulley, where both act together, so the true state there is worse than either figure alone. The shaft also turns: each point on its surface goes from tension to compression once a revolution, so it must be checked for [fatigue](#eng.failure).
+:::
+
+On bending alone this shaft could be as thin as 28.3 mm, and on torsion alone 23.4 mm. Choosing 30 mm leaves a little room for the two acting together.
+
+### A strut loaded off its axis
+
+A load that misses the centre of the section by a distance \(e\), the **eccentricity**, is the same as a central load \(P\) together with a bending moment \(M = Pe\). So two stresses add:
+
+:::formula Eccentric compression
+\[\sigma = \frac{P}{A} \pm \frac{Pe}{Z}\]
+Here \(\sigma\) is a compressive stress. The plus sign is for the side nearer the load, the minus sign for the far side, where the bending stretches the metal. \(Z = I/y_{\max}\) is the section modulus.
+:::
+
+:::eg A short post of 60.3 mm steel tube with a 3.2 mm wall (\(A = 574\,\mathrm{mm^2}\), \(Z = 7784\,\mathrm{mm^3}\)) carries 50 kN. Find the greatest stress if the load is central, and if it is 5 mm off centre. What offset would reach the allowable stress of 140 MPa?
+**Central load:** \(\sigma = \dfrac{P}{A} = \dfrac{50\,000}{574} = 87.1\,\mathrm{MPa}\) [M1] [A1]
+
+**Bending part, \(e = 5\,\mathrm{mm}\):** \(\dfrac{Pe}{Z} = \dfrac{50\,000 \times 5}{7784} = 32.1\,\mathrm{MPa}\) [M1] [A1]
+
+**Greatest stress:** \(87.1 + 32.1 = 119\,\mathrm{MPa}\). The far side carries \(87.1 - 32.1 = 55.0\,\mathrm{MPa}\). [A1]
+
+**Largest offset:** \(\dfrac{50\,000\,e}{7784} \le 140 - 87.1\), so \(e \le 8.2\,\mathrm{mm}\). [M1] [A1]
+
+**Decision.** Specify that the load sits within 8 mm of the axis. **Check:** 5 mm of offset, less than a tenth of the diameter, raised the stress by 37%. A slender strut is worse still, because its bending deflection adds to \(e\).
+:::
+
+A first-year degree course goes one step further with a **yield criterion**, a rule that says when a mixture of normal and shear stress makes a metal yield. Until you have it, check each stress separately and keep the safety factor generous.
 
 :::eg Spot the error: a 5.5 kW motor runs at 960 rev/min. Find the torque on its shaft.
 A student wrote this answer.
@@ -592,6 +657,7 @@ The modulus cancels. A small rise in temperature buckles a slender restrained ro
 - [ ] I can calculate the stiffness of a helical spring.
 - [ ] I can explain buckling and use Euler's load with the effective length factor.
 - [ ] I can decide whether a strut fails by yielding or buckling.
+- [ ] I can find the stresses when torque, bending and compression act together, and say which governs.
 :::
 
 ## Limits of the model
@@ -608,6 +674,7 @@ The modulus cancels. A small rise in temperature buckles a slender restrained ro
 - Spring: \(k_s = Gd^4/(8nD^3)\).
 - Euler: \(P_{cr} = \pi^2 EI/(KL)^2\) with the smallest \(I\). \(K\) = 1 (pinned), 0.5 (fixed), 0.7, 2 (cantilever).
 - \(\lambda = KL/k\), \(\sigma_{cr} = \pi^2E/\lambda^2\). Above \(\lambda_1 = \pi\sqrt{E/\sigma_y}\) buckling governs.
+- Shaft: \(\sigma = 32M/(\pi d^3)\), \(\tau = 16T/(\pi d^3)\). Off-centre load: \(\sigma = P/A \pm Pe/Z\).
 :::
 
 :::links

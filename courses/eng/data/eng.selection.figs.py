@@ -49,6 +49,27 @@ def _():
     for k in (1, 2, 3): f.text(min(326, X(2700 * (500 / 70) ** (1 / k))), 16, str(k), "tl")
     f.text(8, 14, "E / GPa (log scale)", "tl", "start"); f.text(190, 302, "density / kg m⁻³ (log scale)"); return f
 
+S0, S1 = 5, 2000
+def YS(v): return 270 - 248 * (math.log10(v) - math.log10(S0)) / (math.log10(S1) - math.log10(S0))
+STRENGTH = {"steel": (7850, 275), "aluminium": (2700, 260), "titanium": (4430, 880), "CFRP": (1550, 600), "GFRP": (1850, 180), "wood": (650, 40), "nylon": (1130, 60)}
+
+@fig("strength", "Failure stress against density on log scales, for materials in the table. The dashed line is the square-beam strength index equal to 15, of slope 1.5. Materials above it make a lighter strong beam than aluminium 6082-T6, which sits on it.")
+def _():
+    f = Fig(340, 306, "Log-log chart of failure stress against density. Titanium, CFRP, GFRP and wood lie above a dashed line of slope 1.5. Aluminium lies on the line, nylon just below it and steel far below it.")
+    axes(f, 48, 270, 332, 22, [(v, t) for v, t in ((300, "300"), (1000, "1000"), (3000, "3000"), (10000, "10 000"))], [(v, str(v)) for v in (10, 100, 1000)], X, YS)
+    line = lambda r: (15 * r / 1000) ** 1.5
+    lo, hi = max(X0, 1000 * S0 ** (2 / 3) / 15), 1000 * S1 ** (2 / 3) / 15
+    assert line(lo) >= S0 and abs(line(hi) - S1) < 1e-6
+    f.line(X(lo), YS(line(lo)), X(hi), YS(S1), "ln-m thin dash")
+    lab = {"steel": (6, 17, "start"), "titanium": (-7, -2, "end"), "CFRP": (-7, 4, "end"), "wood": (-7, -2, "end"), "GFRP": (-7, 2, "end"),
+           "nylon": (7, 14, "start"), "aluminium": (8, 12, "start")}
+    for name, (dx, dy, a) in lab.items():
+        r, v = STRENGTH[name]
+        f.raw(f'<circle class="fi" cx="{n(X(r))}" cy="{n(YS(v))}" r="3.5"/>')
+        f.text(X(r) + dx, YS(v) + dy, name, "tl", a)
+    f.text(X(hi) - 28, 32, "slope 1.5", "tl", "end")
+    f.text(8, 14, "failure stress / MPa (log scale)", "tl", "start"); f.text(190, 302, "density / kg m⁻³ (log scale)"); return f
+
 BARS = [("cast iron", 7200, 110), ("nylon", 1130, 2.9), ("steel", 7850, 210), ("titanium", 4430, 114), ("GFRP", 1850, 20),
         ("aluminium", 2700, 70), ("wood", 650, 12), ("CFRP", 1550, 110)]
 

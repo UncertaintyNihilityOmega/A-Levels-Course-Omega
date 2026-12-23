@@ -15,6 +15,19 @@ def _():
     f.text(X(-56), Y(100) + 4, "transition zone", "tl", "start"); f.line(X(-18), Y(92), X(-12), Y(55), "ln-m thin", "ahs", False)
     f.text(8, 14, "impact energy / J", "tl", "start"); f.text(186, 226, "temperature / °C"); return f
 
+@fig("goodman", "The Goodman line for the chapter's steel, with a safety factor of 1. A cycle whose mean and amplitude plot below the line should not fail by fatigue.")
+def _():
+    f = Fig(330, 222, "Graph of stress amplitude against mean stress. A straight line falls from 200 megapascals at zero mean to zero at a mean of 410 megapascals, the tensile strength. A point on the line at mean 100 has amplitude 151. Safe cycles lie below the line.")
+    X = lambda m: 46 + 0.62 * m; Y = lambda a: 180 - 0.66 * a
+    axes(f, 46, 180, 316, 22, [(v, str(v)) for v in (0, 100, 200, 300, 400)], [(v, str(v)) for v in (50, 100, 150, 200)], X, Y)
+    a100 = 200 * (1 - 100 / 410); assert round(a100) == 151
+    f.line(X(0), Y(200), X(410), Y(0), "c1 sw2")
+    f.line(X(100), Y(0), X(100), Y(a100), "ln-m thin dash", None, False); f.line(X(0), Y(a100), X(100), Y(a100), "ln-m thin dash", None, False)
+    f.raw(f'<circle class="fi" cx="{n(X(100))}" cy="{n(Y(a100))}" r="3.5"/>')
+    f.text(X(100) + 8, Y(a100) - 8, "(100, 151)", "tl", "start")
+    f.text(X(215), Y(30), "safe"); f.text(X(300), Y(105), "fails")
+    f.text(8, 14, "amplitude / MPa", "tl", "start"); f.text(186, 216, "mean stress / MPa"); return f
+
 @fig("cracks", "Two standard cracks in a wide plate under tension. An edge crack of depth a has Y = 1.12; a central crack of total length 2a has Y = 1.")
 def _():
     f = Fig(330, 190, "Two plates pulled from top and bottom. Left: a crack of depth a running in from the edge. Right: a crack of total length 2a in the middle of the plate.")

@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P7 · eng.fluids (7,777 words), eng.flow (7,700 words); widgets eng-venturi, eng-pipe (node tests data/eng-venturi.test.js, data/eng-pipe.test.js; figure generators data/eng.fluids.figs.py, eng.flow.figs.py). Reviewer: eng-venturi holds the inlet at a fixed 100 kPa gauge (not in the spec, needed for tube heads and cavitation) and shows its cavitation warning as a red note; eng-pipe has an extra efficiency slider; eng.flow adds hydraulic diameter, series/parallel pipes, flow-rate iteration and pump inlet cavitation; story facts (Vasa, Reynolds) checked on the web; no reused widgets
+Last: 2026-12-23 · WRITE P9 · eng.heat 7390 words, eng.energy 7538 words, checks and phone pass; widgets eng-wall and eng-grid probe clean (node tests in data/); notes for the reviewer at the end of packages/P9.md (widget clicks and keyboard not tried in a browser)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -12,8 +12,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P5: written 2026-12-23
 - P6: written 2026-12-23
 - P7: written 2026-12-23
-- P8: open
-- P9: open
+- P8: writing 2026-12-23
+- P9: written 2026-12-23
 - P10: open
 - P11: open
 - P12: open

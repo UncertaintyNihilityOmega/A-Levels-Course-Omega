@@ -158,7 +158,27 @@ The mass is least when \(E^{1/3}/\rho\) is greatest.
 
 ### Strength in bending
 
-For a strong beam or panel the constraint is on the bending stress, \(\sigma = M/Z\). For a square beam \(Z = b^3/6\), so \(b^3 \propto 1/\sigma_f\) and \(m \propto \rho b^2 \propto \rho/\sigma_f^{2/3}\). For a panel \(Z = wt^2/6\), so \(t \propto \sigma_f^{-1/2}\) and \(m \propto \rho / \sigma_f^{1/2}\).
+For a strong beam or panel the constraint is on the bending stress. With a load \(F\) at mid-span the greatest bending moment is \(M = FL/4\), and the greatest stress is \(M/Z\), where \(Z\) is the section modulus of [Bending stress and deflection](#eng.bending). This stress must not pass the failure stress \(\sigma_f\). Here \(F\) is the design load, the working load times the safety factor.
+
+:::proof The index for a light strong square beam is \(\sigma_f^{2/3}/\rho\)
+**Constraint:** \(Z = b^3/6\), so \(\sigma_f \ge \dfrac{M}{Z} = \dfrac{FL}{4} \times \dfrac{6}{b^3} = \dfrac{3FL}{2b^3}\).
+
+**Eliminate the free side:** the smallest side allowed is \(b = \left(\dfrac{3FL}{2\sigma_f}\right)^{1/3}\).
+
+**Mass:** \(m = \rho b^2 L = \left(\dfrac{3F}{2}\right)^{2/3} L^{5/3} \times \dfrac{\rho}{\sigma_f^{2/3}}\).
+
+**Index:** \(F\) and \(L\) are fixed by the design. The mass is least when \(\sigma_f^{2/3}/\rho\) is greatest.
+:::
+
+:::proof The index for a light strong panel is \(\sigma_f^{1/2}/\rho\)
+**Constraint:** \(Z = wt^2/6\), so \(\sigma_f \ge \dfrac{M}{Z} = \dfrac{FL}{4} \times \dfrac{6}{wt^2} = \dfrac{3FL}{2wt^2}\).
+
+**Eliminate the free thickness:** the smallest thickness allowed is \(t = \left(\dfrac{3FL}{2w\sigma_f}\right)^{1/2}\).
+
+**Mass:** \(m = \rho w t L = \left(\dfrac{3FwL^3}{2}\right)^{1/2} \times \dfrac{\rho}{\sigma_f^{1/2}}\).
+
+**Index:** \(F\), \(w\) and \(L\) are fixed by the design. The mass is least when \(\sigma_f^{1/2}/\rho\) is greatest.
+:::
 
 :::key The six indices for least mass (make them as large as possible)
 | Part and free dimension | Stiffness | Strength |
@@ -307,11 +327,33 @@ To draw a line yourself, work out two points on it and join them.
 **Check.** Steel (1.85) lies well below the line, as the bar chart showed. CFRP and wood are the two materials that real designers use for light stiff beams.
 :::
 
+A chart of **failure stress** against density works the same way, but the slopes change with the powers in the index. For a strong square beam, \(\sigma_f^{2/3}/\rho = C\) gives \(\sigma_f = (C\rho)^{3/2}\), so \(\log \sigma_f = 1.5\log\rho + 1.5\log C\): a line of slope 1.5. A strong tie gives slope 1 and a strong panel slope 2.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 306" role="img" aria-label="Log-log chart of failure stress against density. Titanium, CFRP, GFRP and wood lie above a dashed line of slope 1.5. Aluminium lies on the line, nylon just below it and steel far below it."><path class="ax" d="M48 270L332 270"/><path class="ax" d="M48 270L48 22"/><path class="ln-m thin" d="M48 270L48 274"/><text class="ts" x="48" y="286" text-anchor="middle">300</text><path class="ln-m thin" d="M128.8 270L128.8 274"/><text class="ts" x="128.8" y="286" text-anchor="middle">1000</text><path class="ln-m thin" d="M202.6 270L202.6 274"/><text class="ts" x="202.6" y="286" text-anchor="middle">3000</text><path class="ln-m thin" d="M283.5 270L283.5 274"/><text class="ts" x="283.5" y="286" text-anchor="middle">10 000</text><path class="ln-m thin" d="M44 241.3L48 241.3"/><text class="ts" x="41" y="245.3" text-anchor="end">10</text><path class="ln-m thin" d="M44 146L48 146"/><text class="ts" x="41" y="150" text-anchor="end">100</text><path class="ln-m thin" d="M44 50.7L48 50.7"/><text class="ts" x="41" y="54.7" text-anchor="end">1000</text><path class="ln-m thin dash" d="M48 243.2L287.3 22"/><circle class="fi" cx="267.2" cy="104.1" r="3.5"/><text class="tl" x="273.2" y="121.1">steel</text><circle class="fi" cx="228.8" cy="56" r="3.5"/><text class="tl" x="221.8" y="54" text-anchor="end">titanium</text><circle class="fi" cx="158.3" cy="71.8" r="3.5"/><text class="tl" x="151.3" y="75.8" text-anchor="end">CFRP</text><circle class="fi" cx="99.9" cy="183.9" r="3.5"/><text class="tl" x="92.9" y="181.9" text-anchor="end">wood</text><circle class="fi" cx="170.2" cy="121.7" r="3.5"/><text class="tl" x="163.2" y="123.7" text-anchor="end">GFRP</text><circle class="fi" cx="137.1" cy="167.1" r="3.5"/><text class="tl" x="144.1" y="181.1">nylon</text><circle class="fi" cx="195.5" cy="106.4" r="3.5"/><text class="tl" x="203.5" y="118.4">aluminium</text><text class="tl" x="259.3" y="32" text-anchor="end">slope 1.5</text><text class="tl" x="8" y="14">failure stress / MPa (log scale)</text><text class="tl" x="190" y="302" text-anchor="middle">density / kg m⁻³ (log scale)</text></svg><figcaption>Failure stress against density on log scales, for materials in the table. The dashed line is the square-beam strength index equal to 15, of slope 1.5. Materials above it make a lighter strong beam than aluminium 6082-T6, which sits on it.</figcaption></figure>
+:::
+
+:::eg On the strength chart, draw the line of slope 1.5 through aluminium 6082-T6, \(\sigma_f^{2/3}/\rho = 15\) (MPa and \(\mathrm{Mg\,m^{-3}}\)). Which materials make a lighter strong beam than aluminium? Check two of them with the table.
+**Two points.** \(\sigma_f = (15\rho)^{1.5}\). At \(\rho = 1\), \(\sigma_f = 58.1\,\mathrm{MPa}\); at \(\rho = 4\), \(\sigma_f = 465\,\mathrm{MPa}\). [M1] [A1]
+
+**Read.** Above the line: titanium, CFRP, GFRP and wood. Nylon is just below, and steel is far below. [B1]
+
+**GFRP:** at its density of 1.85 the line is at \((15 \times 1.85)^{1.5} = 146\,\mathrm{MPa}\), and GFRP reaches 180 MPa. Its index is \(180^{2/3}/1.85 = 17.2\), above 15. [M1] [A1]
+
+**Titanium:** at 4.43 the line is at 542 MPa, and the alloy reaches 880 MPa. Its index is \(880^{2/3}/4.43 = 20.7\). [A1]
+
+**Decision.** All four pass, with CFRP (46) far ahead. Now screen: CFRP costs far more and can be damaged by knocks without showing it, so a low-cost rail might still be aluminium or GFRP.
+
+**Check.** At the same density, a material twice as strong as the line has an index \(2^{2/3} = 1.6\) times as large. So compare each point with the line directly below it, not with the heights of the other points.
+:::
+
 In the widget below, pick the index and then move the line up with the slider. The list under the chart gives the materials above the line, best first. The bubbles show the range of each material, and the ranking uses the middle of each bubble.
 
 :::html
 <div class="widget" data-w="eng-ashby" data-x="density" data-y="E" data-index="tie"></div>
 :::
+
+The widget draws each material as a bubble covering its whole family, so a family can straddle a line: aluminium alloys run from 30 to 500 MPa. When that happens, the choice of grade decides.
 
 You should have seen that with the tie index, steel, aluminium and titanium leave the list at about the same setting of the line. With the beam or panel index, steel leaves long before aluminium, and CFRP and wood stay to the end. Switch the vertical axis to strength and the order changes again.
 
@@ -436,9 +478,42 @@ A strong answer links **requirement → property → material → evidence**, an
 
 **Ladder.** The side rails are beams, so \(E^{1/2}/\rho\) and \(\sigma_f^{2/3}/\rho\) matter. Aluminium is the usual choice: light, stiff enough, cheap and resistant to corrosion. Near electricity, GFRP replaces it.
 
-**Drinks bottle.** Constraints: hold the drink without leaking or spoiling it; withstand handling. Glass is stiff, inert and recyclable but heavy and brittle. PET plastic is very light and tough, but hard to reuse. Aluminium cans are light and widely recycled. A reusable bottle is often stainless steel: tough and long lasting, so its larger embodied carbon is spread over many uses.
+**Drinks bottle.** Constraints: hold the drink without leaking or spoiling it; withstand handling. Glass is stiff, inert and recyclable but heavy and brittle. PET plastic is very light and tough, but hard to reuse. Aluminium cans are light and widely recycled. A reusable bottle is often stainless steel: tough and long lasting, so its larger embodied carbon is spread over many uses. How many uses?
+
+:::eg A single-use plastic bottle has a mass of 25 g, and its material carries 3.0 kg CO₂e per kg. A stainless steel bottle has a mass of 300 g at 6.0 kg CO₂e per kg, and each wash adds 0.010 kg CO₂e (all sample data). After how many uses does the steel bottle have the smaller total?
+**Single use:** \(0.025 \times 3.0 = 0.075\,\mathrm{kg}\) for every drink. [B1]
+
+**Steel:** \(0.300 \times 6.0 = 1.8\,\mathrm{kg}\) to make it, then 0.010 kg for every drink. [B1]
+
+**After \(n\) drinks,** steel wins when \(1.8 + 0.010n < 0.075n\), so \(n > \dfrac{1.8}{0.065} = 27.7\). From the 28th use the steel bottle is ahead. [M1] [A1]
+
+**Per use:** 0.19 kg after 10 uses, but only 0.028 kg after 100. [A1]
+
+**Decision.** For someone who will use it daily, choose steel: it is ahead within a month. As a give-away that may be used a few times and forgotten, it does more harm than the plastic. **Check** the weakest number: if washing cost 0.040 kg, the answer would rise to 52 uses, and the decision for a daily user would not change.
+:::
 
 **Bridge deck.** A deck is a panel, so \(E^{1/3}/\rho\) favours a thick light material, but a bridge must also resist fatigue, weather and collisions, and last for many decades. Reinforced concrete and steel remain normal; GFRP decks are used where low mass or corrosion resistance matters most.
+
+:::eg A footbridge deck panel spans 3.0 m between beams and is 1.0 m wide. A 20 kN load at mid-span may deflect it by 10 mm at most. Treat it as a solid plate and compare steel, aluminium 6082-T6 and GFRP from the course table.
+**Thickness,** from \(\delta = \dfrac{FL^3}{4Ewt^3}\):
+\[t^3 = \frac{FL^3}{4Ew\delta} = \frac{20\,000 \times 3000^3}{4 \times E \times 1000 \times 10}\] [M1]
+
+| Material | \(E\) / GPa | \(t\) / mm | mass / kg |
+|---|---|---|---|
+| Steel | 210 | 40.1 | 943 |
+| Aluminium | 70 | 57.8 | 468 |
+| GFRP | 20 | 87.7 | 487 |
+
+[A1] [A1] (one for the thicknesses, one for the masses)
+
+**Ranking.** This is the order of \(E^{1/3}/\rho\): 1.53, 1.47 and 0.76. Aluminium and GFRP halve the mass of steel and are within 4% of each other. [B1]
+
+**Strength:** the greatest stress, \(\dfrac{3FL}{2wt^2}\), is 56 MPa in the steel and 12 MPa in the GFRP, far below failure. Stiffness governs. [M1] [A1]
+
+**Decision.** Choose GFRP for a deck that is salted in winter, because it does not rust, provided there is room for 88 mm of depth. Choose aluminium if the depth is limited. [B1]
+
+**Check.** A solid plate is only a model: real decks are ribbed or hollow, which saves much of this mass. Creep, fatigue and the joints still need checking.
+:::
 
 ### Working one through: a ladder rail
 
@@ -459,6 +534,20 @@ GFRP: \(b = 57.3\,\mathrm{mm}\) and mass \(= 18.2\,\mathrm{kg}\) [A1]
 ### The end of the product's life
 
 Choose with the end in mind. A part made of one material is easier to recycle than a glued mixture. Screws and snap fits come apart, glue often does not. Mark plastic parts with their type so that they can be sorted. A product that can be repaired, or whose parts can be reused, avoids making new material at all.
+
+Recycled metal saves carbon because remelting scrap takes far less energy than winning metal from its ore. If a fraction \(r\) of a part is recycled metal, its carbon per kilogram is the weighted average of the two sources.
+
+:::eg An aluminium bracket has a mass of 0.50 kg. As sample data, new aluminium carries 12 kg CO₂e per kg and recycled aluminium 0.8 kg CO₂e per kg. Find the carbon in the bracket when it is all new, half recycled and 75% recycled.
+**Per kilogram:** \(c = 0.8r + 12(1 - r)\) [M1]
+
+**All new** (\(r = 0\)): \(0.50 \times 12 = 6.0\,\mathrm{kg\,CO_2e}\) [A1]
+
+**Half recycled:** \(c = 6.4\), so the bracket carries 3.2 kg CO₂e. [A1]
+
+**75% recycled:** \(c = 3.6\), so 1.8 kg CO₂e. [A1]
+
+**Decision.** Specify recycled content, and design the bracket so that it can be separated and recycled again. **Check:** even 75% recycled metal still carries 1.8 kg, and 1.5 kg of that comes from the 25% that is new. The last part of new metal matters most. Scrap is also limited in supply, so long life and using less metal still count.
+:::
 
 :::eg Spot the error: choose between steel and wood for a light stiff floor beam (square section).
 A student wrote this answer.

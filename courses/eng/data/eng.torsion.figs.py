@@ -42,19 +42,21 @@ def _():
         f.text(cx, 170, name, "tl tb")
     f.text(75, 62, "centre τ = 0", "ts"); f.text(146, 140, "τ max"); f.text(300, 140, "τ max"); return f
 
-@fig("ends", "The four end conditions, with the shape each strut takes as it buckles. K multiplies the length: the smaller K, the greater the buckling load.")
+@fig("ends", "The four end conditions, with the shape each strut takes as it buckles. Each measure marked KL spans one half wave, the length of the equivalent pinned strut. Dots mark points of zero moment. The dashed curve under the fixed and free strut is its mirror image.")
 def _():
-    f = Fig(330, 280, "Four vertical struts under a downward load, each bowed sideways. Pinned at both ends: one half wave, K equals 1. Fixed at both ends: the middle bows with level ends, K equals 0.5. Fixed at the bottom and pinned at the top: K equals 0.7. Fixed at the bottom and free at the top: the top moves sideways, K equals 2.")
-    top, bot = 50, 210; L = bot - top
+    f = Fig(350, 386, "Four vertical struts under a downward load, each bowed sideways, with its half wave measured and marked KL. Pinned at both ends: the half wave is the whole strut, K equals 1. Fixed at both ends: the half wave is the middle half, between points of inflexion a quarter of the length from each end, K equals 0.5. Fixed at the bottom and pinned at the top: the half wave runs from the pinned top down about 0.7 of the length, K equals 0.7. Fixed at the bottom and free at the top: the half wave is the strut plus its mirror image below the base, twice the length, K equals 2.")
+    top, bot = 50, 180; L = bot - top
     k = 4.493409
     mix = lambda u: math.sin(k * u) - k * u + k * (1 - math.cos(k * u))
     m = max(mix(i / 200) for i in range(201))
-    shapes = [("K = 1", "pin, pin", lambda u: 16 * math.sin(math.pi * u), "pin", "pin"),
-              ("K = 0.5", "fix, fix", lambda u: 16 * (1 - math.cos(2 * math.pi * u)) / 2, "fix", "fix"),
-              ("K = 0.7", "fix, pin", lambda u: 16 * mix(u) / m, "fix", "pin"),
-              ("K = 2", "fix, free", lambda u: 22 * (1 - math.cos(math.pi * u / 2)), "fix", "free")]
-    for j, (K, name, v, lo, hi) in enumerate(shapes):
-        x = 38 + 82 * j
+    ui = math.atan(k) / k  # fixed-pinned point of inflexion, measured from the fixed end
+    assert abs(ui - 0.3008) < 1e-3
+    shapes = [("K = 1", "pin, pin", lambda u: 16 * math.sin(math.pi * u), "pin", "pin", (0, 1)),
+              ("K = 0.5", "fix, fix", lambda u: 16 * (1 - math.cos(2 * math.pi * u)) / 2, "fix", "fix", (0.25, 0.75)),
+              ("K = 0.7", "fix, pin", lambda u: 16 * mix(u) / m, "fix", "pin", (ui, 1)),
+              ("K = 2", "fix, free", lambda u: 22 * (1 - math.cos(math.pi * u / 2)), "fix", "free", (-1, 1))]
+    for j, (K, name, v, lo, hi, (u0, u1)) in enumerate(shapes):
+        x = 44 + 86 * j
         f.line(x, top, x, bot, "ln-m thin dash", None, False)
         pts = [(x + v(i / 30), bot - L * i / 30) for i in range(31)]
         f.poly(pts, "c1 sw2", False, False)
@@ -63,8 +65,17 @@ def _():
         for end, y, s, px in ((lo, bot, 1, x), (hi, top, -1, xt)):
             if end == "pin": f.raw(f'<circle class="f2 s-ink sw1" cx="{n(px)}" cy="{n(y)}" r="4.5"/>')
             elif end == "fix": f.line(px - 16, y, px + 16, y, "ln thick"); f.raw('<path class="ln thin" d="' + "".join(f"M{n(px-14+i*8)} {n(y)}l{-6 if s>0 else -6} {7*s}" for i in range(5)) + '"/>')
-        f.text(x, 240, K, "tl tb"); f.text(x, 260, name)
-    f.text(165, 276, "bottom end, top end", "ts"); return f
+        if u0 < 0:  # mirror image below the base
+            f.poly([(x + v(i / 30), bot + L * i / 30) for i in range(31)], "c1 dash", False, False)
+        for u in (u0, u1):  # zero-moment points
+            f.raw(f'<circle class="fi" cx="{n(x + v(abs(u)))}" cy="{n(bot - L * u)}" r="3"/>')
+        ya, yb, xd = bot - L * u1, bot - L * u0, x - 30
+        ym = (ya + yb) / 2
+        f.line(xd, ya, xd, ym - 11, "ln thin"); f.line(xd, ym + 11, xd, yb, "ln thin")
+        f.line(xd - 5, ya, xd + 5, ya, "ln thin"); f.line(xd - 5, yb, xd + 5, yb, "ln thin")
+        f.text(xd, ym + 4, "KL")
+        f.text(x, 336, K, "tl tb"); f.text(x, 356, name)
+    f.text(175, 376, "bottom end, top end", "ts"); return f
 
 @fig("spring", "A helical spring under an axial load F. The wire is twisted, so the shear modulus G, not E, sets the stiffness.")
 def _():

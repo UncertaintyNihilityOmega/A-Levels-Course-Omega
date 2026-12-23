@@ -87,4 +87,18 @@ F = 60 * A(12); eq("pcF", F, 6786, 4); eq("pcT", 4 * F * 50 / 1e6, 1.36, 3)
 
 # widget walk-through: 60 mm tube with 15 mm wall against a 60 mm solid bar
 eq("wg", (J(60) / J(60, 30) - 1) * 100, 7, 1); eq("wm", A(60, 30) / A(60), 0.75)
+# effective length: the fixed-pinned point of inflexion (root of tan x = x)
+from math import atan, tan
+k = 4.493409; eq("kroot", tan(k), sf(k), 3); eq("K07", 1 - atan(k) / k, 0.699, 3)
+# stepped shaft with a fillet
+tn = 16 * 200000 / (pi * 30 ** 3); eq("fn", tn, 37.7, 3); eq("f1", 1.65 * tn, 62.2, 3); eq("f5", 1.25 * tn, 47.2, 3); eq("fD", 16 * 200000 / (pi * 45 ** 3), 11.2, 3)
+# pulley shaft: torque and bending
+T = (1500 - 500) * 0.100; M = 2000 * 0.400 / 4; eq("cbT", T, 100); eq("cbM", M, 200)
+sg = 32 * M * 1000 / (pi * 30 ** 3); tu = 16 * T * 1000 / (pi * 30 ** 3); eq("cbs", sg, 75.5, 3); eq("cbt", tu, 18.9, 3); eq("cbu", 100 * sg / 90, 84, 2); eq("cbv", 100 * tu / 40, 47, 2)
+eq("cbd1", (32 * M * 1000 / (pi * 90)) ** (1 / 3), 28.3, 3); eq("cbd2", (16 * T * 1000 / (pi * 40)) ** (1 / 3), 23.4, 3)
+# eccentric post
+Ae = A(60.3, 53.9); Ze = I(60.3, 53.9) / (60.3 / 2); eq("eA", Ae, 574, 3); eq("eZ", Ze, 7784, 4)
+s0 = 50000 / Ae; sb = 50000 * 5 / Ze; eq("es0", s0, 87.1, 3); eq("esb", sb, 32.1, 3); eq("emax", s0 + sb, 119, 3); eq("emin", s0 - sb, 55.0, 3); eq("ee", (140 - s0) * Ze / 50000, 8.2, 2); eq("er", 100 * sb / s0, 37, 2)
+assert 5 < 60.3 / 10
 print("ok")
+
