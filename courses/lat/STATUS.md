@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · REVIEW P24, P26, P27, P28 · 2 open items (vowel lengths of tristis and ardor; essay time in p.study and v.study); fixed: Ovid variants 7.69/76/82, two wrong figures in ovid2, translations in the ovid3 essay, rehearsal mark schemes of papers 1 and 2, macrons in papers 3 and 4, overview extended to 3,000 words; COURSE rule 16 and settled vowel lengths
+Last: 2026-12-23 · FIX · REVIEW P24/P26/P27/P28: long vowels in tristis and ardor in the Words lists (l.style, tibullus1, tibullus2, aeneid1b, tacitus1); essay time 35 minutes and the 40/45/35 advice in p.study and v.study
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

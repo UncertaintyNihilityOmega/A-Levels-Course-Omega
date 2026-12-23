@@ -71,7 +71,7 @@ The paper gives you 120 minutes for 75 marks, which is 1.6 minutes a mark. That 
 <figure class="fig small"><svg viewBox="0 0 340 138" role="img" aria-label="A bar of 75 marks in three parts. Section A, on the Group 1 text, 27 marks, about 43 minutes. Section B, on the Group 2 text, 28 marks, about 45 minutes. Section C, the essay on the Group 2 text, 20 marks, about 32 minutes. Together 75 marks in 120 minutes."><rect class="f1 s-acc sw2" x="20" y="22" width="108" height="34" rx="4"/><text class="tl" x="74.0" y="44" text-anchor="middle">A: 27</text><text class="tl" x="74.0" y="78" text-anchor="middle">43 min</text><text class="tl" x="74.0" y="98" text-anchor="middle">Group 1</text><rect class="f1 s-acc sw2" x="128" y="22" width="112" height="34" rx="4"/><text class="tl" x="184.0" y="44" text-anchor="middle">B: 28</text><text class="tl" x="184.0" y="78" text-anchor="middle">45 min</text><text class="tl" x="184.0" y="98" text-anchor="middle">Group 2</text><rect class="f1 s-acc sw2" x="240" y="22" width="80" height="34" rx="4"/><text class="tl" x="280.0" y="44" text-anchor="middle">C: 20</text><text class="tl" x="280.0" y="78" text-anchor="middle">32 min</text><text class="tl" x="280.0" y="98" text-anchor="middle">essay</text><path class="ln-m thin dash" d="M20 112H320"/><text class="tl" x="170" y="132" text-anchor="middle">75 marks, 120 minutes</text></svg><figcaption>Paper 3 at 1.6 minutes a mark. The minutes are our plan, not the paper's rule.</figcaption></figure>
 :::
 
-Inside Section A that is 8 minutes for the 5-mark translation (5 × 1.6), about 11 for 7 marks of short questions, and 24 for the 15-mark question: 8 + 11 + 24 = 43. Section B works the same way with 1 more mark of short questions. The essay gets 32 minutes (20 × 1.6). These are our figures for planning, not rules of the paper. You may take a little from the short questions to give the essay more, but never borrow from the 15-mark question to finish early, because it holds more marks than any other single task.
+Inside Section A that is 8 minutes for the 5-mark translation (5 × 1.6), about 11 for 7 marks of short questions, and 24 for the 15-mark question: 8 + 11 + 24 = 43. Section B works the same way with 1 more mark of short questions. The essay gets 32 minutes (20 × 1.6). In the exam we advise 40, 45 and 35, because an essay needs planning time. These are our figures for planning, not rules of the paper. You may take a little from the short questions to give the essay more, but never borrow from the 15-mark question to finish early, because it holds more marks than any other single task.
 
 ## Choosing your texts
 
@@ -353,7 +353,7 @@ You did not read these parts in Latin, so your evidence from them is what happen
 
 - **Eight weeks out.** Your whole text should be read, translated and tested at least once. Go back to the passages with the lowest scores.
 - **Six weeks out.** Do one past-paper section a week, under time. Use [OCR's published papers](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) for the pattern of the questions and the examiners' reports, but remember that the set texts of earlier years are different, so you cannot learn your own passages from them.
-- **Four weeks out.** Write two 15-mark answers a week from your quotation bank, and mark them with the level descriptors in [The 15-mark question](#lat.l.commentary). Write one essay a fortnight, closed-book, in 32 minutes.
+- **Four weeks out.** Write two 15-mark answers a week from your quotation bank, and mark them with the level descriptors in [The 15-mark question](#lat.l.commentary). Write one essay a fortnight, closed-book, in 35 minutes.
 - **The last week.** No new material. Read your one-page summaries, say the quotation bank aloud, and translate three passages cold.
 
 :::exam Paper 3: what the reports and marking tell you
@@ -361,7 +361,7 @@ You did not read these parts in Latin, so your evidence from them is what happen
 - Short questions need your own words, not Latin quotations, unless the question asks for them.
 - A 15-mark question needs the whole passage covered, whole phrases quoted and translated, and each point tied to the question.
 - Naming a device earns nothing by itself.
-- Spend the 32 minutes for the essay. Leave enough time to write one.
+- Spend the 35 minutes for the essay. Leave enough time to write one.
 :::
 
 ## Practice

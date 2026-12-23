@@ -67,7 +67,7 @@ So an A* in Paper 4 needed about four marks in every five. That is why every mar
 
 ### Time
 
-The paper gives 120 minutes for 75 marks, which is 1.6 minutes a mark, and the plan in [the prose chapter](#lat.p.study) works here too: about 43 minutes for Section A, 45 for Section B and 32 for the essay. Inside a section, a 5-mark translation takes about 8 minutes and a 15-mark question about 24. These figures are our plan, not rules of the paper.
+The paper gives 120 minutes for 75 marks, which is 1.6 minutes a mark, and the plan in [the prose chapter](#lat.p.study) works here too: about 43 minutes for Section A, 45 for Section B and 32 for the essay. In the exam we advise 40, 45 and 35, because an essay needs planning time. Inside a section, a 5-mark translation takes about 8 minutes and a 15-mark question about 24. These figures are our plan, not rules of the paper.
 
 ## Choosing your texts
 
@@ -443,7 +443,7 @@ Now try the widget. It shows a short passage of verse, a question and a set of p
 
 - **Eight weeks out.** Your whole text should be read, translated and tested once. Go back to the passages with the lowest scores.
 - **Six weeks out.** Do one past-paper section a week, under time. Use [OCR's published papers](https://www.ocr.org.uk/qualifications/as-and-a-level/latin-h043-h443-from-2016/assessment/) for the pattern and the examiners' reports, remembering that older papers are on other texts.
-- **Four weeks out.** Write two 15-mark answers a week from your quotation bank, and mark them with the level descriptors in [The 15-mark question](#lat.l.commentary). For Group 4, write one essay a fortnight in 32 minutes.
+- **Four weeks out.** Write two 15-mark answers a week from your quotation bank, and mark them with the level descriptors in [The 15-mark question](#lat.l.commentary). For Group 4, write one essay a fortnight in 35 minutes.
 - **The last week.** No new material. Read your one-page summaries, say the quotation bank aloud, and translate three passages cold.
 
 :::exam Paper 4: what the reports and marking tell you
@@ -452,7 +452,7 @@ Now try the widget. It shows a short passage of verse, a question and a set of p
 - A 15-mark question needs the whole passage covered, whole phrases quoted and translated, and each point tied to the question.
 - Naming a device earns nothing by itself. Metre and sound are evidence only when you say what they do here.
 - Lines outside those the question names earn nothing.
-- Group 4: spend the 32 minutes on the essay, with evidence from the Latin and from the English parts.
+- Group 4: spend the 35 minutes on the essay, with evidence from the Latin and from the English parts.
 :::
 
 ## Practice

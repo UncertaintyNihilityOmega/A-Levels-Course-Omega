@@ -235,7 +235,7 @@ A **simile** compares two things with a word like "as" or "like" (Latin *qualis*
 > servitium sed triste datur, teneorque catenis,\
 > et numquam misero vincla remittit Amor.
 
-**Translation.** *tristis* 'sad, bitter', *dō* 'I give', *teneō* 'I hold', *catēna* 'chain', *numquam* 'never', *miser* 'wretched', *vinclum* 'bond', *remittō* 'I loosen', *Amor* 'Love'. 'But a bitter slavery is given to me, and I am held in chains, and Love never loosens the bonds for the wretched man.'
+**Translation.** *trīstis* 'sad, bitter', *dō* 'I give', *teneō* 'I hold', *catēna* 'chain', *numquam* 'never', *miser* 'wretched', *vinclum* 'bond', *remittō* 'I loosen', *Amor* 'Love'. 'But a bitter slavery is given to me, and I am held in chains, and Love never loosens the bonds for the wretched man.'
 
 **What it does.** Love is not like a slave-owner, it is one: *servitium* ('slavery'), *catenis* ('chains'), *vincla* ('bonds') and *misero* ('for the wretched man') all belong to the same picture, and *Amor* is the master with the key. It is a **sustained metaphor**. The image runs through the lines, so every word colours the next. Roman love elegy often says that the lover is a slave of the girl, so Tibullus is also being conventional, and the strong comment can say so.
 

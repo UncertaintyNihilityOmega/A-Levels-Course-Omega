@@ -4,7 +4,7 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): all 78 chapters (30 packages) written; everything
-  reviewed except P29 and P30. Running (run of Dec 23, 05:46 UTC): REVIEW P29, P30 and FIX of the 2 open REVIEW.md items.
+  reviewed except P29 and P30. Running (run of Dec 23, 05:46 UTC): REVIEW P29, P30; no open REVIEW.md items.
   Next: READER batches (no READER.md yet; start at lat.overview), FIX, REVIEW FINAL, assembly.
   For the review: the depth of `lat.x.mock1` and `lat.x.mock2` (2,300 and 1,850 words; the Italian mocks
   6,000–7,600); the points in `packages/P29.md` and `P30.md`.
