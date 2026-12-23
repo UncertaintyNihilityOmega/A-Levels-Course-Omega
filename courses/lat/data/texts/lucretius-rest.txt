@@ -1,0 +1,603 @@
+# Lucretius, De Rerum Natura 1.225-796 and 1.921-950 (not set in Latin); Perseus text, quoted briefly in lat.v.lucretius1 and lucretius3
+1.225	praeterea quae cumque vetustate amovet aetas,
+1.226	si penitus peremit consumens materiem omnem,
+1.227	unde animale genus generatim in lumina vitae
+1.228	redducit Venus, aut redductum daedala tellus
+1.229	unde alit atque auget generatim pabula praebens?
+1.230	unde mare ingenuei fontes externaque longe
+1.231	flumina suppeditant? unde aether sidera pascit?
+1.232	omnia enim debet, mortali corpore quae sunt,
+1.233	infinita aetas consumpse ante acta diesque.
+1.234	quod si in eo spatio atque ante acta aetate fuere
+1.235	e quibus haec rerum consistit summa refecta,
+1.236	inmortali sunt natura praedita certe.
+1.237	haud igitur possunt ad nilum quaeque reverti.
+1.238	denique res omnis eadem vis causaque volgo
+1.239	conficeret, nisi materies aeterna teneret,
+1.240	inter se nexus minus aut magis indupedita;
+1.241	tactus enim leti satis esset causa profecto,
+1.242	quippe ubi nulla forent aeterno corpore, quorum
+1.243	contextum vis deberet dissolvere quaeque.
+1.244	at nunc, inter se quia nexus principiorum
+1.245	dissimiles constant aeternaque materies est,
+1.246	incolumi remanent res corpore, dum satis acris
+1.247	vis obeat pro textura cuiusque reperta.
+1.248	haud igitur redit ad nihilum res ulla, sed omnes
+1.249	discidio redeunt in corpora materiai.
+1.250	postremo pereunt imbres, ubi eos pater aether
+1.251	in gremium matris terrai praecipitavit;
+1.252	at nitidae surgunt fruges ramique virescunt
+1.253	arboribus, crescunt ipsae fetuque gravantur.
+1.254	hinc alitur porro nostrum genus atque ferarum,
+1.255	hinc laetas urbes pueris florere videmus
+1.256	frondiferasque novis avibus canere undique silvas,
+1.257	hinc fessae pecudes pinguis per pabula laeta
+1.258	corpora deponunt et candens lacteus umor
+1.259	uberibus manat distentis, hinc nova proles
+1.260	artubus infirmis teneras lasciva per herbas
+1.261	ludit lacte mero mentes perculsa novellas.
+1.262	haud igitur penitus pereunt quaecumque videntur,
+1.263	quando alit ex alio reficit natura nec ullam
+1.264	rem gigni patitur nisi morte adiuta aliena.
+1.265	nunc age, res quoniam docui non posse creari
+1.266	de nihilo neque item genitas ad nil revocari,
+1.267	ne qua forte tamen coeptes diffidere dictis,
+1.268	quod nequeunt oculis rerum primordia cerni,
+1.269	accipe praeterea quae corpora tute necessest
+1.270	confiteare esse in rebus nec posse videri.
+1.271	principio venti vis verberat incita corpus
+1.272	ingentisque ruit navis et nubila differt,
+1.273	inter dum rapido percurrens turbine campos
+1.274	arboribus magnis sternit montisque supremos
+1.275	silvifragis vexat flabris: ita perfurit acri
+1.276	cum fremitu saevitque minaci murmure pontus.
+1.277	sunt igitur venti ni mirum corpora caeca,
+1.278	quae mare, quae terras, quae denique nubila caeli
+1.279	verrunt ac subito vexantia turbine raptant,
+1.280	nec ratione fluunt alia stragemque propagant
+1.281	et cum mollis aquae fertur natura repente
+1.282	flumine abundanti, quam largis imbribus auget
+1.283	montibus ex altis magnus decursus aquai
+1.284	fragmina coniciens silvarum arbustaque tota,
+1.285	nec validi possunt pontes venientis aquai
+1.286	vim subitam tolerare: ita magno turbidus imbri
+1.287	molibus incurrit validis cum viribus amnis,
+1.288	dat sonitu magno stragem volvitque sub undis
+1.289	grandia saxa, ruit qua quidquid fluctibus obstat.
+1.290	sic igitur debent venti quoque flamina ferri,
+1.291	quae vel uti validum cum flumen procubuere
+1.292	quam libet in partem, trudunt res ante ruuntque
+1.293	impetibus crebris, inter dum vertice torto
+1.294	corripiunt rapidique rotanti turbine portant.
+1.295	quare etiam atque etiam sunt venti corpora caeca,
+1.296	quandoquidem factis et moribus aemula magnis
+1.297	amnibus inveniuntur, aperto corpore qui sunt.
+1.298	tum porro varios rerum sentimus odores
+1.299	nec tamen ad naris venientis cernimus umquam
+1.300	nec calidos aestus tuimur nec frigora quimus
+1.301	usurpare oculis nec voces cernere suemus;
+1.302	quae tamen omnia corporea constare necessest
+1.303	natura, quoniam sensus inpellere possunt;
+1.304	tangere enim et tangi, nisi corpus, nulla potest res.
+1.305	denique fluctifrago suspensae in litore vestis
+1.306	uvescunt, eaedem dispansae in sole serescunt.
+1.307	at neque quo pacto persederit umor aquai
+1.308	visumst nec rursum quo pacto fugerit aestu.
+1.309	in parvas igitur partis dispergitur umor,
+1.310	quas oculi nulla possunt ratione videre.
+1.311	quin etiam multis solis redeuntibus annis
+1.312	anulus in digito subter tenuatur habendo,
+1.313	stilicidi casus lapidem cavat, uncus aratri
+1.314	ferreus occulte decrescit vomer in arvis,
+1.315	strataque iam volgi pedibus detrita viarum
+1.316	saxea conspicimus; tum portas propter aena
+1.317	signa manus dextras ostendunt adtenuari
+1.318	saepe salutantum tactu praeterque meantum.
+1.319	haec igitur minui, cum sint detrita, videmus.
+1.320	sed quae corpora decedant in tempore quoque,
+1.321	invida praeclusit speciem natura videndi.
+1.322	postremo quae cumque dies naturaque rebus
+1.323	paulatim tribuit moderatim crescere cogens,
+1.324	nulla potest oculorum acies contenta tueri,
+1.325	nec porro quae cumque aevo macieque senescunt,
+1.326	nec, mare quae impendent, vesco sale saxa peresa
+1.327	quid quoque amittant in tempore cernere possis.
+1.328	corporibus caecis igitur natura gerit res.
+1.329	nec tamen undique corporea stipata tenentur
+1.330	omnia natura; namque est in rebus inane.
+1.331	quod tibi cognosse in multis erit utile rebus
+1.332	nec sinet errantem dubitare et quaerere semper
+1.333	de summa rerum et nostris diffidere dictis.
+1.334	qua propter locus est intactus inane vacansque.
+1.335	quod si non esset, nulla ratione moveri
+1.336	res possent; namque officium quod corporis exstat,
+1.337	officere atque obstare, id in omni tempore adesset
+1.338	omnibus; haud igitur quicquam procedere posset,
+1.339	principium quoniam cedendi nulla daret res.
+1.340	at nunc per maria ac terras sublimaque caeli
+1.341	multa modis multis varia ratione moveri
+1.342	cernimus ante oculos, quae, si non esset inane,
+1.343	non tam sollicito motu privata carerent
+1.344	quam genita omnino nulla ratione fuissent,
+1.345	undique materies quoniam stipata quiesset.
+1.346	praeterea quamvis solidae res esse putentur,
+1.347	hinc tamen esse licet raro cum corpore cernas.
+1.348	in saxis ac speluncis permanat aquarum
+1.349	liquidus umor et uberibus flent omnia guttis.
+1.350	dissipat in corpus sese cibus omne animantum;
+1.351	crescunt arbusta et fetus in tempore fundunt,
+1.352	quod cibus in totas usque ab radicibus imis
+1.353	per truncos ac per ramos diffunditur omnis.
+1.354	inter saepta meant voces et clausa domorum
+1.355	transvolitant, rigidum permanat frigus ad ossa.
+1.356	quod nisi inania sint, qua possent corpora quaeque
+1.357	transire, haud ulla fieri ratione videres.
+1.358	denique cur alias aliis praestare videmus
+1.359	pondere res rebus nihilo maiore figura?
+1.360	nam si tantundemst in lanae glomere quantum
+1.361	corporis in plumbo est, tantundem pendere par est,
+1.362	corporis officiumst quoniam premere omnia deorsum,
+1.363	contra autem natura manet sine pondere inanis.
+1.364	ergo quod magnumst aeque leviusque videtur,
+1.365	ni mirum plus esse sibi declarat inanis;
+1.366	at contra gravius plus in se corporis esse
+1.367	dedicat et multo vacui minus intus habere.
+1.368	est igitur ni mirum id quod ratione sagaci
+1.369	quaerimus, admixtum rebus, quod inane vocamus.
+1.370	illud in his rebus ne te deducere vero
+1.371	possit, quod quidam fingunt, praecurrere cogor.
+1.372	cedere squamigeris latices nitentibus aiunt
+1.373	et liquidas aperire vias, quia post loca pisces
+1.374	linquant, quo possint cedentes confluere undae;
+1.375	sic alias quoque res inter se posse moveri
+1.376	et mutare locum, quamvis sint omnia plena.
+1.377	scilicet id falsa totum ratione receptumst.
+1.378	nam quo squamigeri poterunt procedere tandem,
+1.379	ni spatium dederint latices? concedere porro
+1.380	quo poterunt undae, cum pisces ire nequibunt?
+1.381	aut igitur motu privandumst corpora quaeque
+1.382	aut esse admixtum dicundumst rebus inane,
+1.383	unde initum primum capiat res quaeque movendi.
+1.384	postremo duo de concursu corpora lata
+1.385	si cita dissiliant, nempe aer omne necessest,
+1.386	inter corpora quod fiat, possidat inane.
+1.387	is porro quamvis circum celerantibus auris
+1.388	confluat, haud poterit tamen uno tempore totum
+1.389	compleri spatium; nam primum quemque necessest
+1.390	occupet ille locum, deinde omnia possideantur.
+1.391	quod si forte aliquis, cum corpora dissiluere,
+1.392	tum putat id fieri quia se condenseat aer,
+1.393	errat; nam vacuum tum fit quod non fuit ante
+1.394	et repletur item vacuum quod constitit ante,
+1.395	nec tali ratione potest denserier aer
+1.396	nec, si iam posset, sine inani posset, opinor,
+1.397	ipse in se trahere et partis conducere in unum.
+1.398	qua propter, quamvis causando multa moreris,
+1.399	esse in rebus inane tamen fateare necessest.
+1.400	multaque praeterea tibi possum commemorando
+1.401	argumenta fidem dictis conradere nostris.
+1.402	verum animo satis haec vestigia parva sagaci
+1.403	sunt, per quae possis cognoscere cetera tute.
+1.404	namque canes ut montivagae persaepe ferai
+1.405	naribus inveniunt intectas fronde quietes,
+1.406	cum semel institerunt vestigia certa viai,
+1.407	sic alid ex alio per te tute ipse videre
+1.408	talibus in rebus poteris caecasque latebras
+1.409	insinuare omnis et verum protrahere inde.
+1.410	quod si pigraris paulumve recesseris ab re,
+1.411	hoc tibi de plano possum promittere, Memmi:
+1.412	usque adeo largos haustus e fontibus magnis
+1.413	lingua meo suavis diti de pectore fundet,
+1.414	ut verear ne tarda prius per membra senectus
+1.415	serpat et in nobis vitai claustra resolvat,
+1.416	quam tibi de quavis una re versibus omnis
+1.417	argumentorum sit copia missa per auris.
+1.418	sed nunc ut repetam coeptum pertexere dictis,
+1.419	omnis ut est igitur per se natura duabus
+1.420	constitit in rebus; nam corpora sunt et inane,
+1.421	haec in quo sita sunt et qua diversa moventur.
+1.422	corpus enim per se communis dedicat esse
+1.423	sensus; cui nisi prima fides fundata valebit,
+1.424	haut erit occultis de rebus quo referentes
+1.425	confirmare animi quicquam ratione queamus.
+1.426	tum porro locus ac spatium, quod inane vocamus,
+1.427	si nullum foret, haut usquam sita corpora possent
+1.428	esse neque omnino quoquam diversa meare;
+1.429	id quod iam supera tibi paulo ostendimus ante.
+1.430	praeterea nihil est quod possis dicere ab omni
+1.431	corpore seiunctum secretumque esse ab inani,
+1.432	quod quasi tertia sit numero natura reperta.
+1.433	nam quod cumque erit, esse aliquid debebit id ipsum
+1.434	augmine vel grandi vel parvo denique, dum sit;
+1.435	cui si tactus erit quamvis levis exiguusque,
+1.436	corporis augebit numerum summamque sequetur;
+1.437	sin intactile erit, nulla de parte quod ullam
+1.438	rem prohibere queat per se transire meantem,
+1.439	scilicet hoc id erit, vacuum quod inane vocamus.
+1.440	praeterea per se quod cumque erit, aut faciet quid
+1.441	aut aliis fungi debebit agentibus ipsum
+1.442	aut erit ut possint in eo res esse gerique.
+1.443	at facere et fungi sine corpore nulla potest res
+1.444	nec praebere locum porro nisi inane vacansque.
+1.445	ergo praeter inane et corpora tertia per se
+1.446	nulla potest rerum in numero natura relinqui,
+1.447	nec quae sub sensus cadat ullo tempore nostros
+1.448	nec ratione animi quam quisquam possit apisci.
+1.449	nam quae cumque cluent, aut his coniuncta duabus
+1.450	rebus ea invenies aut horum eventa videbis.
+1.451	coniunctum est id quod nusquam sine permitiali
+1.452	discidio potis est seiungi seque gregari,
+1.453	pondus uti saxis, calor ignis, liquor aquai,
+1.454	tactus corporibus cunctis, intactus inani.
+1.455	servitium contra paupertas divitiaeque,
+1.456	libertas bellum concordia cetera quorum
+1.457	adventu manet incolumis natura abituque,
+1.458	haec soliti sumus, ut par est, eventa vocare.
+1.459	tempus item per se non est, sed rebus ab ipsis
+1.460	consequitur sensus, transactum quid sit in aevo,
+1.461	tum quae res instet, quid porro deinde sequatur;
+1.462	nec per se quemquam tempus sentire fatendumst
+1.463	semotum ab rerum motu placidaque quiete.
+1.464	denique Tyndaridem raptam belloque subactas
+1.465	troiiugenas gentis cum dicunt esse, videndumst
+1.466	ne forte haec per se cogant nos esse fateri,
+1.467	quando ea saecla hominum, quorum haec eventa fuerunt,
+1.468	inrevocabilis abstulerit iam praeterita aetas;
+1.469	namque aliud terris, aliud regionibus ipsis
+1.470	eventum dici poterit quod cumque erit actum.
+1.471	denique materies si rerum nulla fuisset
+1.472	nec locus ac spatium, res in quo quaeque geruntur,
+1.473	numquam Tyndaridis forma conflatus amore
+1.474	ignis Alexandri Phrygio sub pectore gliscens
+1.475	clara accendisset saevi certamina belli
+1.476	nec clam durateus Troiianis Pergama partu
+1.477	inflammasset equos nocturno Graiiugenarum;
+1.478	perspicere ut possis res gestas funditus omnis
+1.479	non ita uti corpus per se constare neque esse
+1.480	nec ratione cluere eadem qua constet inane,
+1.481	sed magis ut merito possis eventa vocare
+1.482	corporis atque loci, res in quo quaeque gerantur.
+1.483	corpora sunt porro partim primordia rerum,
+1.484	partim concilio quae constant principiorum.
+1.485	sed quae sunt rerum primordia, nulla potest vis
+1.486	stinguere; nam solido vincunt ea corpore demum.
+1.487	etsi difficile esse videtur credere quicquam
+1.488	in rebus solido reperiri corpore posse.
+1.489	transit enim fulmen caeli per saepta domorum
+1.490	clamor ut ac voces, ferrum candescit in igni
+1.491	dissiliuntque fero ferventi saxa vapore;
+1.492	cum labefactatus rigor auri solvitur aestu,
+1.493	tum glacies aeris flamma devicta liquescit;
+1.494	permanat calor argentum penetraleque frigus,
+1.495	quando utrumque manu retinentes pocula rite
+1.496	sensimus infuso lympharum rore superne.
+1.497	usque adeo in rebus solidi nihil esse videtur.
+1.498	sed quia vera tamen ratio naturaque rerum
+1.499	cogit, ades, paucis dum versibus expediamus
+1.500	esse ea quae solido atque aeterno corpore constent,
+1.501	semina quae rerum primordiaque esse docemus,
+1.502	unde omnis rerum nunc constet summa creata.
+1.503	principio quoniam duplex natura duarum
+1.504	dissimilis rerum longe constare repertast,
+1.505	corporis atque loci, res in quo quaeque geruntur,
+1.506	esse utramque sibi per se puramque necessest.
+1.507	nam qua cumque vacat spatium, quod inane vocamus,
+1.508	corpus ea non est; qua porro cumque tenet se
+1.509	corpus, ea vacuum nequaquam constat inane.
+1.510	sunt igitur solida ac sine inani corpora prima.
+1.511	praeterea quoniam genitis in rebus inanest,
+1.512	materiem circum solidam constare necessest;
+1.513	nec res ulla potest vera ratione probari
+1.514	corpore inane suo celare atque intus habere,
+1.515	si non, quod cohibet, solidum constare relinquas.
+1.516	id porro nihil esse potest nisi materiai
+1.517	concilium, quod inane queat rerum cohibere.
+1.518	materies igitur, solido quae corpore constat,
+1.519	esse aeterna potest, cum cetera dissoluantur.
+1.520	tum porro si nil esset quod inane vocaret,
+1.521	omne foret solidum; nisi contra corpora certa
+1.522	essent quae loca complerent quae cumque tenerent
+1.523	omne quod est spatium, vacuum constaret inane.
+1.524	alternis igitur ni mirum corpus inani
+1.525	distinctum, quoniam nec plenum naviter extat
+1.526	nec porro vacuum; sunt ergo corpora certa,
+1.527	quae spatium pleno possint distinguere inane.
+1.528	haec neque dissolui plagis extrinsecus icta
+1.529	possunt nec porro penitus penetrata retexi
+1.530	nec ratione queunt alia temptata labare;
+1.531	id quod iam supra tibi paulo ostendimus ante.
+1.532	nam neque conlidi sine inani posse videtur
+1.533	quicquam nec frangi nec findi in bina secando
+1.534	nec capere umorem neque item manabile frigus
+1.535	nec penetralem ignem, quibus omnia conficiuntur.
+1.536	et quo quaeque magis cohibet res intus inane,
+1.537	tam magis his rebus penitus temptata labascit.
+1.538	ergo si solida ac sine inani corpora prima
+1.539	sunt ita uti docui, sint haec aeterna necessest.
+1.540	praeterea nisi materies aeterna fuisset,
+1.541	antehac ad nihilum penitus res quaeque redissent
+1.542	de nihiloque renata forent quae cumque videmus.
+1.543	at quoniam supra docui nil posse creari
+1.544	de nihilo neque quod genitumst ad nil revocari,
+1.545	esse inmortali primordia corpore debent,
+1.546	dissolui quo quaeque supremo tempore possint,
+1.547	materies ut subpeditet rebus reparandis.
+1.548	sunt igitur solida primordia simplicitate
+1.549	nec ratione queunt alia servata per aevom
+1.550	ex infinito iam tempore res reparare.
+1.551	denique si nullam finem natura parasset
+1.552	frangendis rebus, iam corpora materiai
+1.553	usque redacta forent aevo frangente priore,
+1.554	ut nihil ex illis a certo tempore posset
+1.555	conceptum summum aetatis pervadere finem.
+1.556	nam quidvis citius dissolvi posse videmus
+1.557	quam rursus refici; qua propter longa diei
+1.558	infinita aetas ante acti temporis omnis
+1.559	quod fregisset adhuc disturbans dissoluensque,
+1.560	numquam relicuo reparari tempore posset.
+1.561	at nunc ni mirum frangendi reddita finis
+1.562	certa manet, quoniam refici rem quamque videmus
+1.563	et finita simul generatim tempora rebus
+1.564	stare, quibus possint aevi contingere florem.
+1.565	huc accedit uti, solidissima materiai
+1.566	corpora cum constant, possint tamen omnia reddi,
+1.567	mollia quae fiunt, aer aqua terra vapores,
+1.568	quo pacto fiant et qua vi quaeque gerantur,
+1.569	admixtum quoniam semel est in rebus inane.
+1.570	at contra si mollia sint primordia rerum,
+1.571	unde queant validi silices ferrumque creari,
+1.572	non poterit ratio reddi; nam funditus omnis
+1.573	principio fundamenti natura carebit.
+1.574	sunt igitur solida pollentia simplicitate,
+1.575	quorum condenso magis omnia conciliatu
+1.576	artari possunt validasque ostendere viris.
+1.577	porro si nullast frangendis reddita finis
+1.578	corporibus, tamen ex aeterno tempore quaeque
+1.579	nunc etiam superare necessest corpora rebus,
+1.580	quae non dum clueant ullo temptata periclo.
+1.581	at quoniam fragili natura praedita constant,
+1.582	discrepat aeternum tempus potuisse manere
+1.583	innumerabilibus plagis vexata per aevom.
+1.584	denique iam quoniam generatim reddita finis
+1.585	crescendi rebus constat vitamque tenendi,
+1.586	et quid quaeque queant per foedera naturai,
+1.587	quid porro nequeant, sancitum quando quidem extat,
+1.588	nec commutatur quicquam, quin omnia constant
+1.589	usque adeo, variae volucres ut in ordine cunctae
+1.590	ostendant maculas generalis corpore inesse,
+1.591	inmutabilis materiae quoque corpus habere
+1.592	debent ni mirum; nam si primordia rerum
+1.593	commutari aliqua possent ratione revicta,
+1.594	incertum quoque iam constet quid possit oriri,
+1.595	quid nequeat, finita potestas denique cuique
+1.596	qua nam sit ratione atque alte terminus haerens,
+1.597	nec totiens possent generatim saecla referre
+1.598	naturam mores victum motusque parentum.
+1.599	tum porro quoniam est extremum quodque cacumen
+1.600	corporis illius, quod nostri cernere sensus
+1.601	iam nequeunt, id ni mirum sine partibus extat
+1.602	et minima constat natura nec fuit umquam
+1.603	per se secretum neque post hac esse valebit,
+1.604	alterius quoniamst ipsum pars primaque et una,
+1.605	inde aliae atque aliae similes ex ordine partes
+1.606	agmine condenso naturam corporis explent;
+1.607	quae quoniam per se nequeunt constare, necessest
+1.608	haerere unde queant nulla ratione revelli.
+1.609	sunt igitur solida primordia simplicitate,
+1.610	quae minimis stipata cohaerent partibus arte.
+1.611	non ex illorum conventu conciliata,
+1.612	sed magis aeterna pollentia simplicitate,
+1.613	unde neque avelli quicquam neque deminui iam
+1.614	concedit natura reservans semina rebus.
+1.615	praeterea nisi erit minimum, parvissima quaeque
+1.616	corpora constabunt ex partibus infinitis,
+1.617	quippe ubi dimidiae partis pars semper habebit
+1.618	dimidiam partem nec res praefiniet ulla.
+1.619	ergo rerum inter summam minimamque quod escit,
+1.620	nil erit ut distet; nam quamvis funditus omnis
+1.621	summa sit infinita, tamen, parvissima quae sunt,
+1.622	ex infinitis constabunt partibus aeque.
+1.623	quod quoniam ratio reclamat vera negatque
+1.624	credere posse animum, victus fateare necessest
+1.625	esse ea quae nullis iam praedita partibus extent
+1.626	et minima constent natura. quae quoniam sunt,
+1.627	illa quoque esse tibi solida atque aeterna fatendum.
+1.628	denique si minimas in partis cuncta resolvi
+1.629	cogere consuesset rerum natura creatrix,
+1.630	iam nihil ex illis eadem reparare valeret
+1.631	propterea quia, quae nullis sunt partibus aucta,
+1.632	non possunt ea quae debet genitalis habere
+1.633	materies, varios conexus pondera plagas
+1.634	concursus motus, per quas res quaeque geruntur.
+1.635	quapropter qui materiem rerum esse putarunt
+1.636	ignem atque ex igni summam consistere solo,
+1.637	magno opere a vera lapsi ratione videntur.
+1.638	Heraclitus init quorum dux proelia primus,
+1.639	clarus ob obscuram linguam magis inter inanis
+1.640	quamde gravis inter Graios, qui vera requirunt;
+1.641	omnia enim stolidi magis admirantur amantque,
+1.642	inversis quae sub verbis latitantia cernunt,
+1.643	veraque constituunt quae belle tangere possunt
+1.644	auris et lepido quae sunt fucata sonore.
+1.645	nam cur tam variae res possent esse, requiro,
+1.646	ex uno si sunt igni puroque creatae?
+1.647	nil prodesset enim calidum denserier ignem
+1.648	nec rare fieri, si partes ignis eandem
+1.649	naturam quam totus habet super ignis haberent.
+1.650	acrior ardor enim conductis partibus esset,
+1.651	languidior porro disiectis disque supatis.
+1.652	amplius hoc fieri nihil est quod posse rearis
+1.653	talibus in causis, ne dum variantia rerum
+1.654	tanta queat densis rarisque ex ignibus esse.
+1.655	id quoque: si faciant admixtum rebus inane,
+1.656	denseri poterunt ignes rarique relinqui;
+1.657	sed quia multa sibi cernunt contraria quae sint
+1.658	et fugitant in rebus inane relinquere purum,
+1.659	ardua dum metuunt, amittunt vera viai
+1.660	nec rursum cernunt exempto rebus inane
+1.661	omnia denseri fierique ex omnibus unum
+1.662	corpus, nil ab se quod possit mittere raptim,
+1.663	aestifer ignis uti lumen iacit atque vaporem,
+1.664	ut videas non e stipatis partibus esse.
+1.665	quod si forte alia credunt ratione potesse
+1.666	ignis in coetu stingui mutareque corpus,
+1.667	scilicet ex nulla facere id si parte reparcent,
+1.668	occidet ad nihilum ni mirum funditus ardor
+1.669	omnis et e nihilo fient quae cumque creantur;
+1.670	nam quod cumque suis mutatum finibus exit,
+1.671	continuo hoc mors est illius quod fuit ante.
+1.672	proinde aliquid superare necesse est incolume ollis,
+1.673	ne tibi res redeant ad nilum funditus omnes
+1.674	de nihiloque renata vigescat copia rerum.
+1.675	nunc igitur quoniam certissima corpora quaedam
+1.676	sunt, quae conservant naturam semper eandem,
+1.677	quorum abitu aut aditu mutatoque ordine mutant
+1.678	naturam res et convertunt corpora sese,
+1.679	scire licet non esse haec ignea corpora rerum.
+1.680	nil referret enim quaedam decedere, abire
+1.681	atque alia adtribui mutarique ordine quaedam,
+1.682	si tamen ardoris naturam cuncta tenerent;
+1.683	ignis enim foret omnimodis quod cumque crearet.
+1.684	verum, ut opinor, itast: sunt quaedam corpora, quorum
+1.685	concursus motus ordo positura figurae
+1.686	efficiunt ignis mutatoque ordine mutant
+1.687	naturam neque sunt igni simulata neque ulli
+1.688	praeterea rei quae corpora mittere possit
+1.689	sensibus et nostros adiectu tangere tactus.
+1.690	dicere porro ignem res omnis esse neque ullam
+1.691	rem veram in numero rerum constare nisi ignem,
+1.692	quod facit hic idem, perdelirum esse videtur.
+1.693	nam contra sensus ab sensibus ipse repugnat
+1.694	et labefactat eos, unde omnia credita pendent,
+1.695	unde hic cognitus est ipsi quem nominat ignem;
+1.696	credit enim sensus ignem cognoscere vere,
+1.697	cetera non credit, quae nilo clara minus sunt.
+1.698	quod mihi cum vanum tum delirum esse videtur;
+1.699	quo referemus enim? quid nobis certius ipsis
+1.700	sensibus esse potest, qui vera ac falsa notemus?
+1.701	praeterea quare quisquam magis omnia tollat
+1.702	et velit ardoris naturam linquere solam,
+1.703	quam neget esse ignis, aliam tamen esse relinquat?
+1.704	aequa videtur enim dementia dicere utrumque.
+1.705	quapropter qui materiem rerum esse putarunt
+1.706	ignem atque ex igni summam consistere posse,
+1.707	et qui principium gignundis aera rebus
+1.708	constituere aut umorem qui cumque putarunt
+1.709	fingere res ipsum per se terramve creare
+1.710	omnia et in rerum naturas vertier omnis,
+1.711	magno opere a vero longe derrasse videntur.
+1.712	adde etiam qui conduplicant primordia rerum
+1.713	aera iungentes igni terramque liquori,
+1.714	et qui quattuor ex rebus posse omnia rentur
+1.715	ex igni terra atque anima procrescere et imbri.
+1.716	quorum Acragantinus cum primis Empedocles est,
+1.717	insula quem triquetris terrarum gessit in oris,
+1.718	quam fluitans circum magnis anfractibus aequor
+1.719	Ionium glaucis aspargit virus ab undis
+1.720	angustoque fretu rapidum mare dividit undis
+1.721	Aeoliae terrarum oras a finibus eius.
+1.722	hic est vasta Charybdis et hic Aetnaea minantur
+1.723	murmura flammarum rursum se colligere iras,
+1.724	faucibus eruptos iterum vis ut vomat ignis
+1.725	ad caelumque ferat flammai fulgura rursum.
+1.726	quae cum magna modis multis miranda videtur
+1.727	gentibus humanis regio visendaque fertur
+1.728	rebus opima bonis, multa munita virum vi,
+1.729	nil tamen hoc habuisse viro praeclarius in se
+1.730	nec sanctum magis et mirum carumque videtur.
+1.731	carmina quin etiam divini pectoris eius
+1.732	vociferantur et exponunt praeclara reperta,
+1.733	ut vix humana videatur stirpe creatus.
+1.734	hic tamen et supra quos diximus inferiores
+1.735	partibus egregie multis multoque minores,
+1.736	quamquam multa bene ac divinitus invenientes
+1.737	ex adyto tam quam cordis responsa dedere
+1.738	sanctius et multo certa ratione magis quam
+1.739	Pythia quae tripodi a Phoebi lauroque profatur,
+1.740	principiis tamen in rerum fecere ruinas
+1.741	et graviter magni magno cecidere ibi casu.
+1.742	primum quod motus exempto rebus inani
+1.743	constituunt et res mollis rarasque relinquunt
+1.744	aera solem ignem terras animalia frugis
+1.745	nec tamen admiscent in eorum corpus inane;
+1.746	deinde quod omnino finem non esse secandis
+1.747	corporibus facient neque pausam stare fragori
+1.748	nec prorsum in rebus minimum consistere quicquam,
+1.749	cum videamus id extremum cuiusque cacumen
+1.750	esse quod ad sensus nostros minimum esse videtur,
+1.751	conicere ut possis ex hoc, quae cernere non quis
+1.752	extremum quod habent, minimum consistere rerum.
+1.753	huc accedit item, quoniam primordia rerum
+1.754	mollia constituunt, quae nos nativa videmus
+1.755	esse et mortali cum corpore, funditus ut qui
+1.756	debeat ad nihilum iam rerum summa reverti
+1.757	de nihiloque renata vigescere copia rerum;
+1.758	quorum utrumque quid a vero iam distet habebis.
+1.759	deinde inimica modis multis sunt atque veneno
+1.760	ipsa sibi inter se; quare aut congressa peribunt
+1.761	aut ita diffugient, ut tempestate coacta
+1.762	fulmina diffugere atque imbris ventosque videmus.
+1.763	denique quattuor ex rebus si cuncta creantur
+1.764	atque in eas rursum res omnia dissoluuntur,
+1.765	qui magis illa queunt rerum primordia dici
+1.766	quam contra res illorum retroque putari?
+1.767	alternis gignuntur enim mutantque colorem
+1.768	et totam inter se naturam tempore ab omni.
+1.769	fulmina diffugere atque imbris ventosque videmus.
+1.770	sin ita forte putas ignis terraeque coire
+1.771	corpus et aerias auras roremque liquoris,
+1.772	nil in concilio naturam ut mutet eorum,
+1.773	nulla tibi ex illis poterit res esse creata,
+1.774	non animans, non exanimo cum corpore, ut arbos;
+1.775	quippe suam quicque in coetu variantis acervi
+1.776	naturam ostendet mixtusque videbitur aer
+1.777	cum terra simul et quodam cum rore manere.
+1.778	at primordia gignundis in rebus oportet
+1.779	naturam clandestinam caecamque adhibere,
+1.780	emineat ne quid, quod contra pugnet et obstet
+1.781	quo minus esse queat proprie quodcumque creatur.
+1.782	quin etiam repetunt a caelo atque ignibus eius
+1.783	et primum faciunt ignem se vertere in auras
+1.784	aeris, hinc imbrem gigni terramque creari
+1.785	ex imbri retroque a terra cuncta reverti,
+1.786	umorem primum, post aera, deinde calorem,
+1.787	nec cessare haec inter se mutare, meare
+1.788	a caelo ad terram, de terra ad sidera mundi.
+1.789	quod facere haud ullo debent primordia pacto.
+1.790	immutabile enim quiddam superare necessest,
+1.791	ne res ad nihilum redigantur funditus omnes;
+1.792	nam quod cumque suis mutatum finibus exit,
+1.793	continuo hoc mors est illius quod fuit ante.
+1.794	quapropter quoniam quae paulo diximus ante
+1.795	in commutatum veniunt, constare necessest
+1.796	ex aliis ea, quae nequeant convertier usquam,
+1.921	nunc age, quod super est, cognosce et clarius audi.
+1.922	nec me animi fallit quam sint obscura; sed acri
+1.923	percussit thyrso laudis spes magna meum cor
+1.924	et simul incussit suavem mi in pectus amorem
+1.925	Musarum, quo nunc instinctus mente vigenti
+1.926	avia Pieridum peragro loca nullius ante
+1.927	trita solo. iuvat integros accedere fontis
+1.928	atque haurire iuvatque novos decerpere flores
+1.929	insignemque meo capiti petere inde coronam,
+1.930	unde prius nulli velarint tempora Musae;
+1.931	primum quod magnis doceo de rebus et artis
+1.932	religionum animum nodis exsolvere pergo,
+1.933	deinde quod obscura de re tam lucida pango
+1.934	carmina musaeo contingens cuncta lepore.
+1.935	id quoque enim non ab nulla ratione videtur;
+1.936	sed vel uti pueris absinthia taetra medentes
+1.937	cum dare conantur, prius oras pocula circum
+1.938	contingunt mellis dulci flavoque liquore,
+1.939	ut puerorum aetas inprovida ludificetur
+1.940	labrorum tenus, interea perpotet amarum
+1.941	absinthi laticem deceptaque non capiatur,
+1.942	sed potius tali facto recreata valescat,
+1.943	sic ego nunc, quoniam haec ratio plerumque videtur
+1.944	tristior esse quibus non est tractata, retroque
+1.945	volgus abhorret ab hac, volui tibi suaviloquenti
+1.946	carmine Pierio rationem exponere nostram
+1.947	et quasi musaeo dulci contingere melle,
+1.948	si tibi forte animum tali ratione tenere
+1.949	versibus in nostris possem, dum perspicis omnem
+1.950	naturam rerum, qua constet compta figura.

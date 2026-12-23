@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P23 · lat.v.tibullus1 (1.2, 99 lines, 9 passages, 15-mark Q 43-58 at L3 and L5) and lat.v.tibullus2 (1.5 and 2.4, 13 passages, 15-mark Qs 1.5.19-34 and 2.4.1-14); no widgets. check and phone pass. Reviewer: chapters are long (about 16.8k and 18.9k words, cut Words lists first if wanted); open readings (ille 1.2.67, domini, 1.5.60, paret 1.5.34) are stated as open in the text; Writer's notes in packages/P23.md.
+Last: 2026-12-23 · WRITE P25 · lat.v.lucretius1 (1.1-101, 14250 words), lat.v.lucretius2 (1.102-224, 12444), lat.v.lucretius3 (English parts and essay, 6735); no widgets or figures; check and phone pass. Reviewer: editors print 1.15 before 1.14 and 1.155 after 1.158 (the saved text is in number order; Mock 4 writer beware); see Writer's notes in packages/P25.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -28,8 +28,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P21: reviewed 2026-12-23
 - P22: written 2026-12-23
 - P23: written 2026-12-23
-- P24: open
-- P25: open
+- P24: writing 2026-12-23
+- P25: written 2026-12-23
 - P26: open
 - P27: open
 - P28: open
