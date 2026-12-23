@@ -261,8 +261,8 @@ A: (a) Mercury again; Group 3 reads it in Latin **1**. (b) Dido's speech after s
 Q: [2 marks] How many lines of Book 4 are there, and how many of them has Group 3 not read?
 A: 705 lines **1**; 705 − 229 = 476 not read in Latin by Group 3 **1**.
 
-Q: [2 marks] Which scenes of Book 4 frame the love affair, and which group reads them?
-A: The first scene (lines 1–128) and the last before the death (529–629, the curse) **1**; they are Group 3's Latin **1**.
+Q: [2 marks] Which two blocks of Book 4 does Group 3 read in Latin, and what happens in each?
+A: 4.1–128: Dido's love grows and Juno and Venus bargain **1**; 4.529–629: her last night, Mercury's second warning and her curse **1**.
 
 Q: [3 marks] Name the three dawns that mark the stages of the book, with a line number for each.
 A: 4.6–7 (Dido's confession) **1**; 4.129 (the hunt) **1**; 4.584–585 (the empty harbour) **1**.
@@ -284,7 +284,7 @@ Q: [4 marks] ★★ Write one five-step point on *coniugium vocat; hoc praetexit
 H: Quote, translate, name, explain, link.
 A: Quote and translate: *coniugium vocat; hoc praetexit nomine culpam* ('she calls it marriage; with this name she covers her fault') **1**. Name: the word *coniugium* is placed against *culpam*, with the verb *praetexit* ('covers with a border', as a dress is edged) **1**. Explain: the name 'marriage' is only a cloth over the fault, so the poet says that the cave was no wedding, and Dido knows what it is under the name **1**. Link: so the line shows the self-deception that the question asks about: she hides the truth from herself with a word **1**.
 
-Q: [4 marks] ★★★ Aeneas says to Dido *neque ego hanc abscondere furto speravi - ne finge - fugam* (4.337–338). Set this against what the poet says at *classem aptent taciti sociosque ad litora cogant, arma parent, et quae rebus sit causa novandis dissimulent* (4.289–291), and say what a reader may conclude.
+Q: [4 marks] ★★★ Aeneas says to Dido *neque ego hanc abscondere furto speravi - ne finge - fugam* (4.337–338). Set this against what the poet says at *classem aptent taciti sociosque ad litora cogant, arma parent, et quae rebus sit causa novandis dissimulent* (4.289–291), and say what a reader may conclude. (In 4.293–294 the poet adds that Aeneas means to look for a way to approach her and for the gentlest time to speak.)
 H: Ask what each passage says about secrecy.
 A: The poet says that Aeneas orders the fleet to be fitted out in silence **1** and the cause of the change to be hidden (*dissimulent*) **1**. In his speech he says he did not hope to hide his flight **1**. So the reader may conclude that he is not telling the whole truth, or that he plans to speak to her at a gentle moment (4.293–294) and is defending himself now; either reading must be argued from the Latin **1**.
 

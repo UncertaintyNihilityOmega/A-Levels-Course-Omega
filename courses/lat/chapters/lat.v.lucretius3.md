@@ -18,7 +18,7 @@ Section C of Paper 4 is a 20-mark essay on your Group 4 text, and it asks you to
 **The Latin quoted here:** the exam gives you 1.225–796 in English, so you will not translate these lines. The Latin phrases below are not set. They are here because a short, accurate quotation with its translation earns credit in an essay, and because the sound shows how the English is built. Our Latin is from the Perseus text of Bailey's edition. Where a word differs from your English version, learn yours.
 
 :::try Warm-up
-Q: (#lat.l.essay) What are the five parts of the essay plan?
+Q: (#lat.l.essay) What are the parts of the essay plan?
 A: **Answer · three or four arguments, each with evidence from the Latin and from the English parts · the other side · judgement.**
 
 Q: (#lat.v.lucretius2) State the two principles proved in lines 146–224.

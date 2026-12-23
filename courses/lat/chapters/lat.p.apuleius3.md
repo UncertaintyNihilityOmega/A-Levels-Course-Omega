@@ -18,7 +18,7 @@ The Section C essay is worth 20 marks, and it can be answered well only by a stu
 **Content note:** this part has a quarrel between a mother and a son, and the happy end of a tale of cruelty. We say what the text says and no more.
 
 :::try Warm-up
-Q: (#lat.l.essay) What are the five parts of the essay plan?
+Q: (#lat.l.essay) What are the parts of the essay plan?
 A: **Answer · three or four arguments, each with evidence from the Latin and from the English parts · the other side · judgement.**
 
 Q: (#lat.l.essay) What is the highest level an essay can reach if it has no reference to the parts read in English?
@@ -226,7 +226,7 @@ Both of these make the third argument: that the fear is real. They use the same 
 
 ## Two more skeletons
 
-Here are two plans for other questions of the same kind. Each follows the five parts, with Latin and English in every argument. A real answer would give each argument a paragraph of 120 to 160 words.
+Here are two plans for other questions of the same kind. Each follows the essay plan, with Latin and English in every argument. A real answer would give each argument a paragraph of 120 to 160 words.
 
 :::eg A skeleton: "The helpers matter more than Psyche in this story."
 **Answer.** Partly: the tasks are done by helpers, and Psyche is saved by others at the Styx and at the box; but she chooses to go on and obeys well, and without her the helpers would not come.
@@ -289,7 +289,7 @@ Ten words from the English parts that an essay leans on, with English words that
 :::steps
 1. Learn the table of the whole text on one page, in order.
 2. For each of the thirteen English chapters (and the end of 6.21) write one card: who, where, what, and one Latin phrase of two to six words that you can quote.
-3. For each of the six themes pick four phrases, two from the Latin and two from the English parts, and learn the meaning and the effect.
+3. For each of the six themes pick four phrases, two from the Latin and two from the English parts, and learn the meaning and the effect. (The bank has only Latin-part phrases for fear and magic, and only English-part phrases for the end: learn four of those.)
 4. Write the plan of one essay a week from a different question (use the question types in [The 20-mark essay](#lat.l.essay)) and say the answer sentence aloud.
 5. Write one argument paragraph in full, with a Latin phrase of each part, and mark it against the Level 5 paragraph above.
 6. Revise by reading the quotation bank aloud, then covering the meaning column.

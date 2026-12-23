@@ -18,7 +18,7 @@ The Section C essay is worth 20 marks, and it can be answered well only by a stu
 **Content note:** this part includes a poisoning, a killing at dinner and the mocking of a severed head. We say what Tacitus says and no more.
 
 :::try Warm-up
-Q: (#lat.l.essay) What are the five parts of the essay plan?
+Q: (#lat.l.essay) What are the parts of the essay plan?
 A: **Answer · three or four arguments, each with evidence from the Latin and from the English parts · the other side · judgement.**
 
 Q: (#lat.l.essay) What is the highest level an essay can reach if it has no reference to the parts read in English?
@@ -70,7 +70,7 @@ The climax is Nero himself: *postremus ipse scaenam incedit, multa cura temptans
 
 ### 2. The new games: for and against (20–21, AD 60)
 
-**The story.** In 60, with Nero consul for the fourth time, a five-yearly contest on the Greek pattern was founded at Rome: *quinquennale ludicrum Romae institutum est ad morem Graeci certaminis, varia fama, ut cuncta ferme nova* ('a five-yearly show was founded at Rome after the manner of a Greek contest, with varied talk, as with nearly everything new'). Tacitus gives the **argument against** first, as the older generation put it. Even Pompey had been blamed by old men for putting up a permanent theatre, since before that shows were given on temporary seats and stages, or, further back, the people watched standing, so that they would not waste whole days in idleness by sitting. Old shows were all right when the praetors gave them, and no citizen was forced to compete. But *abolitos paulatim patrios mores funditus everti per accitam lasciviam* ('the ancestral customs, abolished little by little, were overturned from the foundations through imported licence'), so that everything that can be corrupted and can corrupt could be seen in the city, and the youth degenerated through foreign pursuits, with the emperor and senate as sponsors: *principe et senatu auctoribus*. What remained, they asked, but that they strip their bodies and take up the boxing-glove and practise those fights instead of military service? Would justice be better done if judges had listened expertly to broken sounds and sweet voices? Nights, too, had been added to the shame, so that no time was left for modesty, and in a mixed crowd whatever the worst man had longed for by day he might dare in the dark.
+**The story.** In 60, with Nero consul for the fourth time, a five-yearly contest on the Greek pattern was founded at Rome: *quinquennale ludicrum Romae institutum est ad morem Graeci certaminis, varia fama, ut cuncta ferme nova* ('a five-yearly show was founded at Rome after the manner of a Greek contest, with varied talk, as with nearly everything new'). Tacitus gives the **argument against** first, as the older generation put it. Even Pompey had been blamed by old men for putting up a permanent theatre, since before that shows were given on temporary seats and stages, or, further back, the people watched standing, so that they would not waste whole days in idleness by sitting. Old shows were all right when the praetors gave them, and no citizen was forced to compete. But *abolitos paulatim patrios mores funditus everti per accitam lasciviam* ('the ancestral customs, abolished little by little, were overturned from the foundations through imported licence'), so that everything that can be corrupted and can corrupt could be seen in the city, and the youth degenerated through foreign pursuits (gymnasia, idleness and shameful love affairs), with the emperor and senate as sponsors: *principe et senatu auctoribus*. What remained, they asked, but that they strip their bodies and take up the boxing-glove and practise those fights instead of military service? Would justice be better done if judges had listened expertly to broken sounds and sweet voices? Nights, too, had been added to the shame, so that no time was left for modesty, and in a mixed crowd whatever the worst man had longed for by day he might dare in the dark.
 
 In 21 the **argument for**. *pluribus ipsa licentia placebat, ac tamen honesta nomina praetendebant* ('the licence itself pleased many, and yet they put honourable names forward'). Their ancestors too had not shunned the pleasures of shows, as far as their fortune allowed, and so actors had been brought from Etruria and horse-races from Thurii; after Greece and Asia were taken, games were given with more care, and no one of good family at Rome had sunk to the arts of the stage in the two hundred years since the triumph of Lucius Mummius, who first gave this kind of show in the city. It was even thrift that a permanent seat was built, instead of one put up each year at huge cost. Magistrates would not ruin their fortunes and the people would not have cause to demand Greek contests, since the state paid. The victories of orators and poets would spur talent, and a judge need not find it hard to give his ears to honest studies and allowed pleasures. A few nights in five years were given *laetitiae magis quam lasciviae* ('to joy rather than to licence'), and with so much light nothing improper could be hidden.
 
@@ -143,7 +143,7 @@ Learn the order. An essay that puts the English parts into the right place gains
 
 ## Themes, and a bank of quotations
 
-A question on this text will almost always be about one of seven themes. For each, here is what the whole text shows, with the phrases to quote. The reference is the chapter of *Annals* 14. A phrase in the English parts counts as evidence in the same way as one in the Latin parts, and each argument of an essay should have one of each.
+A question on this text will almost always be about one of the themes below. For each, here is what the whole text shows, with the phrases to quote. The reference is the chapter of *Annals* 14. A phrase in the English parts counts as evidence in the same way as one in the Latin parts, and each argument of an essay should have one of each.
 
 | Theme | Latin | Meaning | Effect |
 |---|---|---|---|
@@ -163,6 +163,7 @@ A question on this text will almost always be about one of seven themes. For eac
 | Romans criticised | *quam avaritia eius in bellum egerat* (32) | 'which his greed had driven into war' | the procurator's guilt |
 | Romans criticised | *Iulius Classicianus … bonum publicum privatis simultatibus impediebat* (38) | 'Classicianus was hindering the public good by private quarrels' | Roman officials at war with each other |
 | the Britons' own faults | *caedes patibula ignes cruces* (33) | 'slaughter, gibbets, fires, crosses' | the cruelty of the revolt |
+| the Britons' own faults | *laeti praeda et laborum segnes* (33) | 'glad of loot and slow to toil' | the Roman picture of the barbarian |
 | the senate and flattery | *decretae supplicationes* (59) | 'thanksgivings were decreed' | the senate thanks the gods for a killing |
 | the senate and flattery | *quoties fugas et caedes iussit princeps, toties grates deis actas* (64) | 'as often as the emperor ordered exiles and killings, so often thanks were given to the gods' | the rule of the reign |
 | the senate and flattery | *formam principis vocemque deum vocabulis appellantes* (15) | 'calling the prince's beauty and voice by the names of gods' | the Augustiani |
@@ -265,12 +266,12 @@ Both of these make the second argument: that Nero's politics are acted. They use
 
 ## Two more skeletons
 
-Here are two plans for other questions of the same kind. Each follows the five parts, with Latin and English in every argument. A real answer would give each argument a paragraph of 120 to 160 words.
+Here are two plans for other questions of the same kind. Each follows the essay plan, with Latin and English in every argument. A real answer would give each argument a paragraph of 120 to 160 words.
 
 :::eg A skeleton: "In this text the women are braver than the men."
 **Answer.** Partly: the women who speak or act in the text show a courage that the men around them lack, but the men have their own kind, and the women's courage is mostly shown in suffering.
 
-**Argument 1: Boudica and the Britons.** Latin: *id mulieri destinatum: viverent viri et servirent* (35); *Boudicca vitam veneno finivit* (37). English: the contrast with the men of the senate and court (the Augustiani, 15; the senate at 59–64).
+**Argument 1: Boudica and the Britons.** Latin: *id mulieri destinatum: viverent viri et servirent* (35); *Boudicca vitam veneno finivit* (37). English: the contrast with the men of the senate and court (the Augustiani, 15).
 
 **Argument 2: the slave girl and the senate.** Latin: *una instanti Tigellino … respondit* (60), against *decretae supplicationes* (59) and *grates deis actas* (64). English: Seneca's speech, 53–56, a man of age and great fame begging to retire, against *plures perstitere* (60).
 
@@ -328,7 +329,7 @@ Ten words from the English parts that an essay leans on, with English words that
 :::steps
 1. Learn the table of the whole text on one page, by year, in order.
 2. For each of the thirteen English chapters write one card: who, when, what, and one Latin phrase of two to six words that you can quote.
-3. For each of the seven themes pick four phrases, two from the Latin and two from the English parts, and learn the meaning and the effect.
+3. For each theme pick at least two phrases, one from the Latin and, where the bank has one, one from the English parts, and learn the meaning and the effect.
 4. Write the plan of one essay a week from a different question (use the question types in [The 20-mark essay](#lat.l.essay)) and say the answer sentence aloud.
 5. Write one argument paragraph in full, with a Latin phrase of each part, and mark it against the Level 5 paragraph above.
 6. Revise by reading the quotation bank aloud, then covering the meaning column.
@@ -349,7 +350,7 @@ A: *ego me bene habeo* ('I am well'), turning his gaze away. Tacitus says that m
 
 :::try Recall: the English parts
 Q: [4 marks] What argument against the new games does Tacitus give in 20, and who is blamed?
-A: That the ancestral customs were being overturned through imported licence **1**; that the young would degenerate through Greek pursuits (gymnasia, idleness, shameful loves) **1**; that the emperor and the senate were the sponsors, *principe et senatu auctoribus* **1**; and that the nights were added to the shame, so that the worst man might dare in the dark whatever he had longed for by day **1**.
+A: That the ancestral customs were being overturned through imported licence **1**; that the young would degenerate through foreign pursuits (gymnasia, idleness, shameful love affairs) **1**; that the emperor and the senate were the sponsors, *principe et senatu auctoribus* **1**; and that the nights were added to the shame, so that the worst man might dare in the dark whatever he had longed for by day **1**.
 
 Q: [4 marks] What argument for the games is given in 21?
 A: That the ancestors too had enjoyed shows, with actors brought from Etruria and horse races from Thurii **1**; that no one of good family had degenerated in two hundred years since Mummius' triumph **1**; that a permanent theatre saved the cost of building one every year, and the state paid, not the magistrates **1**; that the nights were few, and the light made it impossible to hide anything improper **1**.
@@ -441,7 +442,7 @@ A: The charge is made by those who wish Seneca down, so it tells us about them a
 :::checklist What you can now do
 - [ ] I can tell, in order and with the year, what happens in each of the English parts: 14–15, 20–21, 38–39 and 51–57.
 - [ ] I can give the main names and numbers: the Augustiani, Classicianus, Polyclitus, Turpilianus, Rufus and Tigellinus, 2,000 legionaries, 8 cohorts, 1,000 cavalry.
-- [ ] I can give at least four phrases for each of the seven themes, two from the Latin and two from the English parts.
+- [ ] I can give at least two phrases for each theme, from the Latin and, where the bank has one, from the English parts.
 - [ ] I can put every episode of the whole text in order on one page.
 - [ ] I can plan an essay with an answer, three or four arguments with Latin and English-part evidence, the other side and a judgement.
 - [ ] I can write one argument paragraph at Level 5, quoting and translating a Latin phrase and ending on what the evidence shows.

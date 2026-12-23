@@ -23,8 +23,8 @@ This is the part of the tale that everybody remembers: the girl who is given a b
 Q: (#lat.g.participles) What is *transito fluvio* and how do you translate it?
 A: An ablative absolute: 'the river having been crossed', or 'when the river had been crossed'.
 
-Q: (#lat.g.mainsubj) How does Latin forbid something with a second person verb? Translate *ne hoc facias*.
-A: With *ne* and the present subjunctive (or *noli* and an infinitive): 'do not do this'.
+Q: (#lat.g.mainsubj) How does Latin forbid something with a second person verb? Translate *ne hoc feceris*.
+A: With *ne* and the perfect subjunctive (or *noli* and an infinitive): 'do not do this'. Apuleius also uses *ne* with the present subjunctive (*ne velis*, 6.19).
 
 Q: (#lat.l.style) What is a personification, and what does it do?
 A: A feeling, a place or a thing described as a person who acts and speaks. It makes an idea vivid and often makes the reader sympathise.
@@ -55,7 +55,7 @@ A cape in the south of Greece, near Sparta (*Lacedaemo*), thought to hold an ent
 
 :::key Reading this part
 - **Voices.** Waters, a tower and an eagle speak to Psyche. Look at what each says, and how the speech is built, since each is a helper or a warning.
-- **Lists of instructions.** The tower's speech (6.18–19) is a list of orders in the future imperative (*dicito*, *redito*, *nuntiato*, *praeterito*, *petitum esto*) and with *ne* and the subjunctive. Learn them in order, because the journey in 20 repeats them.
+- **Lists of instructions.** The tower's speech (6.18–19) is a list of orders in the future imperative (*praeterito*, *nuntiato*, *esto*) and with *ne* and the subjunctive. Learn them in order, because the journey in 20 repeats them.
 - **Participles.** Apuleius makes a story in a string of participles (*sumptis … transito … neglecto … spretis … sopita*, 20). Find the noun of each and the verb at the end.
 - **Repeated words.** *inextricabilis* (10, 14), *mole* (10, 14), *curiosius* (19) and *curiositate* (20), *inepta* (9, 20), *placuisti* (11) and *placitura* (20): the repeated words join the scenes, and often join Psyche to Venus.
 - **The last word.** The set text ends on *cadaver*. The sting is at the end, again.
@@ -101,6 +101,7 @@ Our translation. 'To right and to left, out of hollowed rocks, fierce dragons cr
 **What it says.** Dragons with necks stretched out and eyes that never close come out of the rocks on both sides. The waters themselves cry warnings: go away, look out, run, you will die. Psyche is turned to stone by the impossible task: she is there in body but not in her senses, and she cannot even cry.
 
 **How it works.**
+- *longa colla porrecti* is literally 'stretched out as to their long necks': an accusative of respect with a passive participle, so 'stretching out their long necks'.
 - *saevi dracones inconnivae vigiliae luminibus addictis et in perpetuam lucem pupulis excubantibus* ('fierce dragons, with eyes given over to a sleepless watch and pupils on guard for a light that never ends'): two ablatives absolute in a balanced pair, with the rare adjective *inconnivae* (it says that the eyelids never close). The dragons are made of eyes: *lumina* and *pupulae* (a **diminutive**) are used where we would expect a plain word, and the small word for pupils is a grim joke on creatures that are huge. Linked to fear.
 - *iamque et ipsae semet muniebant vocales aquae* ('and now the speaking waters themselves also defended themselves'): **personification**: the water defends itself as if it were a garrison, and *vocales* ('speaking') echoes the name of Mercury, *dei vocalis* (7). Linked to feelings as people, and to fear.
 - *nam et ‘discede,’ et ‘quid facis? vide,’ et ‘quid agis? cave,’ et ‘fuge,’ et ‘peribis’ subinde clamant* ('for they cry out again and again "Go away!", and "What are you doing? Look out!", and "What are you up to? Take care!", and "Run!", and "You will die!"'): five short warnings in a row, each joined by *et* (**polysyndeton**), that run from orders (*discede*, *fuge*) to questions (*quid facis?*) to a prophecy (*peribis*), and the last word is the worst. The quick breaks make the shouting audible. Linked to fear.
@@ -552,7 +553,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use the who
 
 **Angles.** (1) The place. (2) The guards. (3) Psyche.
 
-**Points** (six chosen from eight):
+**Points** (seven chosen from eight):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -565,7 +566,7 @@ Family 3, **Show how it works**, asks for a mini-essay on a passage. Use the who
 | 7 | 14 | *quamvis praesenti corpore, sensibus tamen aberat* | antithesis; body and mind |
 | 8 | 14 | *lacrimarum etiam extremo solacio carebat* | pathos; not even tears |
 
-**Grouping.** (A) The place: points 1, 2. (B) The guards: points 4, 5. (C) Psyche: points 6, 8.
+**Grouping.** (A) The place: points 1, 2. (B) The guards: points 4, 5. (C) Psyche: points 6, 7, 8.
 
 **Last sentence.** "Apuleius makes the Styx frightening by a rock that is a monster, by guards that watch and speak, and by a heroine turned to stone."
 
@@ -619,7 +620,7 @@ Use passages 17 and 18 (128 words): Psyche in Proserpina's house, the curiosity 
 
 **Angles.** (1) Psyche's success. (2) The choice. (3) The result.
 
-**Points** (six chosen from nine):
+**Points** (seven chosen from nine):
 
 | # | Where | Latin | What it does |
 |---|---|---|---|
@@ -633,7 +634,7 @@ Use passages 17 and 18 (128 words): Psyche in Proserpina's house, the curiosity 
 | 8 | 21 | *crassaque soporis nebula cunctis eius membris perfunditur* | sleep as a mist |
 | 9 | 21 | *iacebat immobilis et nihil aliud quam dormiens cadaver* | oxymoron; the last word |
 
-**Grouping.** (A) Success: point 3. (B) The choice: points 4, 5, 6. (C) The result: points 7, 9.
+**Grouping.** (A) Success: point 3. (B) The choice: points 4, 5, 6. (C) The result: points 7, 8, 9.
 
 **Last sentence.** "The passage is dramatic because it raises Psyche to success, lets a single word undo it, and stops on a corpse."
 
@@ -668,7 +669,7 @@ So the passage is dramatic because it raises Psyche to success, lets a single wo
 
 **A student's paragraph.** "The tower is a good helper because it speaks to Psyche. It says *quid te praecipitem … quaeris extinguere?* which is a question. This shows that the tower cares. It also gives her instructions with lots of commands. Apuleius uses personification because the tower is a person. This makes the story more interesting."
 
-**What is wrong.** The paragraph has the right section and some right ideas, but it works like Level 2 (4–6 marks), for five reasons. (1) The only quotation is not translated, and the 15-mark point wants a whole phrase, each translated. (2) "which is a question" names a feature and says nothing of what it does here (it is a question of concern that begins an argument). (3) "shows that the tower cares" is an assertion with no Latin to prove it: the evidence is *o misella* ('poor girl') in 17. (4) "lots of commands" is vague: the instructions of 18–19 are in the future imperative (*praeterito*, *dicito*, *redito*, *nuntiato*), a formal form, and the point should say what that form does. (5) "because the tower is a person" is a mistake: a tower is not a person, and personification is what Apuleius does with it. The last sentence ("more interesting") says nothing.
+**What is wrong.** The paragraph has the right section and some right ideas, but it works like Level 2 (4–6 marks), for five reasons. (1) The only quotation is not translated, and the 15-mark point wants a whole phrase, each translated. (2) "which is a question" names a feature and says nothing of what it does here (it is a question of concern that begins an argument). (3) "shows that the tower cares" is an assertion with no Latin to prove it: the evidence is *o misella* ('poor girl') in 17. (4) "lots of commands" is vague: the instructions of 18–19 are in the future imperative (*praeterito*, *nuntiato*, *esto*), a formal form, and the point should say what that form does. (5) "because the tower is a person" is a mistake: a tower is not a person, and personification is what Apuleius does with it. The last sentence ("more interesting") says nothing.
 
 **Marking (an estimate with OCR's grid):** Level 2, about 5/15 if the whole answer were like this paragraph: relevant but thin, devices named but not explained, no developed link to the question.
 

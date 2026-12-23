@@ -138,7 +138,7 @@ Poets use older, shorter or more flexible forms, usually to fit the metre. None 
 | no preposition | *tacitusque mea decedere terra* (4.306) 'and to go away silently from my land' | the ablative of separation without *ex* |
 | accusative of the part | *flaventesque abscissa comas* (4.590) 'having torn her golden hair' | a passive participle with an object |
 
-Two more habits are worth a sentence each. Poets leave out *esse* and other easy verbs, so a sentence may seem to have no verb: supply it. And they keep the ending of the speaker's words short: *dixerat. ille Iovis monitis immota tenebat lumina* (4.331–332), 'she had spoken. He kept his eyes fixed, by the warnings of Jupiter', where the speech has ended before Aeneas answers.
+Two more habits are worth a sentence each. Poets leave out *esse* and other easy verbs, so a sentence may seem to have no verb: supply it. And they mark the end of a speech with a single word, such as *dixerat* ('she had spoken'), before turning straight to the other person: *dixerat. ille Iovis monitis immota tenebat lumina* (4.331–332), 'she had spoken. He kept his eyes fixed, by the warnings of Jupiter', where the speech has ended before Aeneas answers.
 
 :::warn Is it the same word?
 In *est mollis flamma medullas interea* (4.66), *est* is not from *sum*. It is the third person singular of *edō* ('I eat'), and the clause says that a soft flame eats her marrow. A word that looks like a short form of *sum* but has an accusative beside it is worth a second look.
@@ -471,7 +471,7 @@ A student answers "How does Virgil make Dido's love seem like a wound?" with thi
 :::eg A time plan for Paper 4
 You open the paper. Section A holds 27 marks, Section B 28 and Section C 20. How long do you give each?
 
-1 mark = 120 ÷ 75 = 1.6 minutes. Section A: 27 × 1.6 = 43.2, so 43 minutes. Section B: 28 × 1.6 = 44.8, so 45 minutes. Section C: 20 × 1.6 = 32 minutes. Total: 43 + 45 + 32 = 120 minutes. Inside A and B the 15-mark question takes 15 × 1.6 = 24 minutes and the translation takes 5 × 1.6 = 8 minutes.
+1 mark = 120 ÷ 75 = 1.6 minutes. Section A: 27 × 1.6 = 43.2, so 43 minutes. Section B: 28 × 1.6 = 44.8, so 45 minutes. Section C: 20 × 1.6 = 32 minutes. Total: 43 + 45 + 32 = 120 minutes. In the exam we advise 40, 45 and 35, because the essay needs planning time. Inside A and B the 15-mark question takes 15 × 1.6 = 24 minutes and the translation takes 5 × 1.6 = 8 minutes.
 :::
 
 :::try Plan your weeks
@@ -501,7 +501,7 @@ Q: [5 marks] ★★ Translate Virgil, *Aeneid* 4.74–77: *nunc media Aenean sec
 H: Take the two halves of the sentence, *nunc … nunc*, and find the verbs first: *ducit*, *ostentat*, *incipit*, *resistit*, *quaerit*.
 A: 'Now she leads Aeneas with her through the middle of the walls, and shows him the wealth of Sidon and the city made ready; she begins to speak, and stops in the middle of her words; now, as the day slips away, she seeks the same banquets.' **5/5**. Full marks need each clause: the two *nunc* sentences, *Aenean … ducit* with *secum*, the two objects of *ostentat*, and *mediaque in voce* ('in the middle of her speech'). 'Stops half way through a word' is also fine for *mediaque in voce resistit*.
 
-Q: [4 marks] ★ Virgil, *Aeneid* 4.74–79. (a) What does Dido show Aeneas, and what happens when she starts to speak? (b) What does she ask for again in the evening?
+Q: [4 marks] ★ Virgil, *Aeneid* 4.74–79. (a) What does Dido show Aeneas, and what happens when she starts to speak? (b) What does she ask for again in the evening? (Lines 78–79: *Iliacosque iterum demens audire labores exposcit, pendetque iterum narrantis ab ore*. *Īliacus* of Troy · *dēmēns* out of her mind · *labor* suffering · *exposcō* I beg · *pendeō* I hang · *nārrō* I tell · *ōs, ōris* (n) lips.)
 H: Say it in your own words. No Latin quotation is asked for.
 A: (a) She shows him the wealth of Sidon and the city she has prepared **1**; she begins to speak and breaks off in the middle of her words **1**. (b) She looks for the same banquets again **1** and, out of her mind, asks to hear the labours of Troy again **1**.
 
@@ -513,7 +513,7 @@ Q: [3 marks] ★★ Read Aeneid 4.105–107, where Venus answers Juno: *olli - s
 H: *olli* is an old form. The sentence has a main clause and a clause set in dashes.
 A: (a) *olli* = *illi*, 'to her', that is Juno **1**. (b) The words between the dashes (Venus saw that Juno had spoken with a pretended purpose, to turn the kingdom of Italy to the Libyan shores) are an aside **1**, so the main clause, 'Venus began thus in answer', is held back until its subject *Venus* arrives at the end **1**.
 
-Q: [4 marks] ★★★ Apply the four simile questions to this simile: *ac velut annoso validam cum robore quercum Alpini Boreae nunc hinc nunc flatibus illinc eruere inter se certant; … ipsa haeret scopulis, et, quantum vertice ad auras aetherias, tantum radice in Tartara tendit: haud secus adsiduis hinc atque hinc vocibus heros tunditur* (4.441–448). Aeneas, in the hero's place, is being beaten by Anna's words.
+Q: [4 marks] ★★★ Apply the four simile questions to this simile: *ac velut annoso validam cum robore quercum Alpini Boreae nunc hinc nunc flatibus illinc eruere inter se certant; … ipsa haeret scopulis, et, quantum vertice ad auras aetherias, tantum radice in Tartara tendit: haud secus adsiduis hinc atque hinc vocibus heros tunditur* (4.441–448). (Translation: 'And as when Alpine north winds, blowing now from this side, now from that, struggle together to uproot an oak strong with the wood of years; a creaking goes up, and the high leaves strew the ground as the trunk is shaken; the tree itself clings to the rocks, and as far as it reaches with its top to the airs of heaven, so far it stretches with its root towards Tartarus: just so the hero is beaten by constant words from this side and that.') Aeneas, in the hero's place, is being beaten by Anna's words.
 H: Ask in order: what with what, what shared point, which details go further, what effect.
 A: (1) Aeneas, pressed by Anna's pleas, is compared with a mighty oak that the north winds from the Alps try to tear up **1**. (2) The shared point is steadfastness under repeated blows **1**. (3) The details that go further: the oak's roots go down to Tartarus as far as its top rises to the sky, which makes Aeneas's resolve go as deep as the world below, and the leaves that fall are a loss that does not move the tree **1**. (4) The effect is to make Aeneas grand and unmoved, so that Dido's pleas fall against something that no one can move, and we pity her more **1**.
 :::
