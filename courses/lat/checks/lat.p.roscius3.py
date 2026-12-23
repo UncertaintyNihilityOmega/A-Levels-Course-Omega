@@ -15,7 +15,7 @@ assert 'Chaerestratum' in T['46'] and 'huiusce pecunia te adductum esse' in T['5
 # paper arithmetic: 27 + 28 + 20 = 75 marks in 2 hours; 1.6 minutes a mark
 eq('27 + 28 + 20', 27 + 28 + 20, 75); has(md, 'which makes 75 in all')
 eq('minutes a mark', 120 / 75, 1.6); eq('minutes for 20 marks', 20 * 120 / 75, 32); has(md, '1.6 minutes a mark', 'about 32 minutes for 20 marks')
-eq('plan + write', 5 + 27, 32); has(md, 'Plan for 5 minutes and write for 27', 'Plan for about 5 minutes and write for about 27')
+eq('plan + write + check', 5 + 27 + 3, 35); has(md, 'Our advice is 35: plan for 5 minutes, write for 27 and check for 3', 'Plan for about 5 minutes and write for about 27', 'essay in 35 minutes')
 eq('words in 27 minutes at 30 a minute', 27 * 30, 810); has(md, 'a little over 800 words')
 
 # the essay: its length and its marks

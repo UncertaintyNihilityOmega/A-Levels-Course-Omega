@@ -179,7 +179,7 @@ The essay does not ask you to treat the Latin and the English parts separately. 
 
 **What the examiners reward.** The 20 marks are AO2 (knowledge and understanding of the text and its context, 10 marks) and AO3 (analysis and evaluation, 10 marks). The levels run 1–4, 5–8, 9–12, 13–16 and 17–20. Level 5 asks for very detailed knowledge and a thorough understanding of the text and its context, and for a wide range of relevant points that are well supported by precise examples, with cogent conclusions. At Level 3 you have some knowledge and some relevant points. Remember the two ceilings above.
 
-**Time and length.** The paper gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Plan for 5 minutes and write for 27. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
+**Time and length.** The paper gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Our advice is 35: plan for 5 minutes, write for 27 and check for 3. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
 
 **Six titles for this text (ours).** These are examples of the kinds of question that can come. The real titles are on the OCR page.
 
@@ -301,7 +301,7 @@ In Paper 3 you answer one essay in Section C. In June 2025 the Section A questio
 2. For each group, learn two Latin phrases with their translations (the table above gives you the best), and the section number.
 3. Make a table of your own with the headings of the 'Putting Latin and English together' table above, and fill it in with phrases you can quote.
 4. Write one paragraph a day of about 150 words on one of the six titles, with Latin and English evidence, and check it against the plan.
-5. Before the exam, write one whole essay in 32 minutes, and mark it with the levels.
+5. Before the exam, write one whole essay in 35 minutes, and mark it with the levels.
 :::
 
 ## Practice

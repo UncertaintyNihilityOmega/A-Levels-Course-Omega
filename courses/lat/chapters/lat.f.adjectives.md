@@ -262,7 +262,7 @@ In verse an adjective may stand a line away from its noun, or on the other side 
 > heia age, rumpe moras. varium et mutabile semper\
 > femina …
 
-*heia age* come, up! · *rumpō, rumpere* I break · *mora* delay · *varius* changeable, fickle · *mutābilis, mutābile* changing · *semper* always · *fēmina* woman.
+*heia age* come, up! · *rumpō, rumpere* I break · *mora* delay · *varius* changeable, fickle · *mūtābilis, mūtābile* changing · *semper* always · *fēmina* woman.
 
 *varium* and *mutabile* are both **neuter singular**, nominative. *femina* is feminine, so they cannot agree with it. They are adjectives used as a noun, 'a fickle and changeable thing', and the poet then names what that thing is. Our translation: 'Break off delay. A fickle and changeable thing always is woman.' The word order, with the adjectives first and the noun last, is Virgil's. The neuter gender is why it sounds like a saying, something that is always true.
 

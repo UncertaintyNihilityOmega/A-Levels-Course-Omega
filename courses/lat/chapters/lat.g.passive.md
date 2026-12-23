@@ -375,7 +375,7 @@ Before the twins are saved, the king punishes their mother and tries to get rid 
 > <sup>3</sup> forte quadam divinitus super ripas Tiberis effusus lenibus stagnis nec adiri usquam ad iusti cursum poterat amnis
 > <sup>4</sup> et posse quamvis languida mergi aqua infantes spem ferentibus dabat.
 
-**Words.** 1: *sacerdōs* priestess · *vinciō, vīnctus* I bind · *custōdia* custody, prison · *dō, dare, dedī, datus* I give. 2: *puer* boy · *profluēns* flowing · *aqua* water · *mittō, mittere, mīsī, missus* I send, throw · *iubeō* I order. 3: *forte* by chance · *quīdam* a certain · *dīvīnitus* by a god's doing · *super* over · *ripa* bank · *effundō, effūsus* I pour out, spread · *lēnis* gentle · *stagnum* pool · *adeō, adīre, adiī, aditus* I approach · *ūsquam* anywhere · *iustus* proper · *cursus* course · *amnis* river. 4: *quamvīs* however · *languidus* slow, still · *mergō, mergere, mersī, mersus* I drown · *īnfāns* infant · *spēs* hope · *ferō* I carry · *dō* I give.
+**Words.** 1: *sacerdōs* priestess · *vinciō, vīnctus* I bind · *custōdia* custody, prison · *dō, dare, dedī, datus* I give. 2: *puer* boy · *profluēns* flowing · *aqua* water · *mittō, mittere, mīsī, missus* I send, throw · *iubeō* I order. 3: *forte* by chance · *quīdam* a certain · *dīvīnitus* by a god's doing · *super* over · *rīpa* bank · *effundō, effūsus* I pour out, spread · *lēnis* gentle · *stagnum* pool · *adeō, adīre, adiī, aditus* I approach · *ūsquam* anywhere · *iustus* proper · *cursus* course · *amnis* river. 4: *quamvīs* however · *languidus* slow, still · *mergō, mergere, mersī, mersus* I drown · *īnfāns* infant · *spēs* hope · *ferō* I carry · *dō* I give.
 
 We take two things on trust for now. *effusus* is the perfect passive participle of *effundō*, agreeing with *amnis* ('the river, spread out'). *ferentibus* is a present participle ('to those carrying'). Both are explained in [Participles and the ablative absolute](#lat.g.participles).
 
@@ -509,7 +509,7 @@ A: 'Letters were sent to the king.' *missae* is feminine plural like *epistolae*
 Q: Translate: *nuntius ab hostibus captus esse dicitur.* (*nūntius* 'messenger', *dīcitur* 'is said' (a passive))
 A: 'The messenger is said to have been captured by the enemy.' *captus esse* is the perfect passive infinitive.
 
-Q: Put into Latin: 'The boys were not seen by the guards.' (*cūstōs, cūstōdis* 'guard', *nōn* 'not')
+Q: Put into Latin: 'The boys were not seen by the guards.' (*custōs, custōdis* 'guard', *nōn* 'not')
 A: *pueri a custodibus non visi sunt.*
 :::
 

@@ -111,7 +111,7 @@ In Latin the endings carry the sense, so the writer can put each word where it w
 > hic mihi servitium video dominamque paratam:\
 > iam mihi, libertas illa paterna, vale.
 
-**Translation.** *servitium* 'slavery', *domina* 'mistress', *libertās* 'freedom', *paternus* 'of my father, ancestral', *valē* 'goodbye'. 'Here I see slavery, and a mistress made ready for me: now, for me, that freedom of my fathers, farewell.'
+**Translation.** *servitium* 'slavery', *domina* 'mistress', *lībertās* 'freedom', *paternus* 'of my father, ancestral', *valē* 'goodbye'. 'Here I see slavery, and a mistress made ready for me: now, for me, that freedom of my fathers, farewell.'
 
 **What it does.** The poem starts with the thing the poet fears, *servitium* (it comes straight after *hic mihi*), and ends its first sentence on *vale*, 'goodbye'. The two lines are a small drama of slavery and freedom, and the last word is a farewell to the very thing named in the first.
 

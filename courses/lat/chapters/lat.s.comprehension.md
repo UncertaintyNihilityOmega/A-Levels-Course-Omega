@@ -334,7 +334,7 @@ This paper has the same shape as Section A: comprehension 25 marks, translation 
 
 The passage has 220 words in seven parts.
 
-**Words.** 1: *Titus Līvius* Livy · *excerpō* I make notes from, extract. 2: *Hispānia* Spain · *corripiō* I scold · *patientia* patience · *segnis* slow · *intentus* absorbed. 3: *quassō, quassāre, quassātus* I shake · *circumiaceō* I lie round about · *ruīna* collapse. 4: *vulgus* crowd · *attonitus* stunned · *agmen* column. 5: *vehiculum* cart · *fultus* propped · *vestīgium* track, footprint. 6: *resorbeō* I suck back · *dehiscō* I split open · *fulgur* flash of lightning · *vibrō* I quiver. 7: *superstes* survivor · *cessō* I delay · *ēvādō* I get away.
+**Words.** 1: *Titus Līvius* Livy · *excerpō* I make notes from, extract. 2: *Hispānia* Spain · *corripiō* I scold · *patientia* patience · *segnis* slow · *intentus* absorbed. 3: *quassō, quassāre, quassātus* I shake · *circumiaceō* I lie round about · *ruīna* collapse. 4: *vulgus* crowd · *attonitus* stunned · *agmen* column. 5: *vehiculum* cart · *fultus* propped · *vestīgium* track, footprint. 6: *resorbeō* I suck back · *dehīscō* I split open · *fulgur* flash of lightning · *vibrō* I quiver. 7: *superstes* survivor · *cessō* I delay · *ēvādō* I get away.
 
 :::try Pliny paper, comprehension (25 marks)
 Q: [5 marks] Part 1. (a) Give three things that Pliny did while the earth was shaking. (3) (b) Pliny cannot decide whether to call this behaviour 'steadiness' or 'foolishness'. What reason does he give for doubting? (2)

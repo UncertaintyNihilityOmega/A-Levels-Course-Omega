@@ -269,7 +269,7 @@ Cyane's reproach in the verse passage above has a second half, where the nymph s
 > parva mihi fas est, et me dilexit Anapis:\
 > <sup>5</sup> exorata tamen, nec, ut haec, exterrita nupsi.'
 
-*agnoscō, agnōvī* I recognise · *dea* goddess · *nec longius ibitis* you will go no further (*ibitis* is plural, 'you two') · *inquit* she says · *invītus* unwilling · *gener, generī* son-in-law · *rogō* I ask · *rapiō* I seize · *quodsī* but if · *compōnō* I compare · *magnus* great · *parvus* small · *mihi fās est* I am allowed · *dīlēxit* loved · *Anāpis* the river god Anapis · *exōrātus* won by prayer · *nec … exterrita* and not terrified · *nūbō, nūpsī* I marry (of a woman) · *ut haec* as she (Proserpina).
+*agnōscō, agnōvī* I recognise · *dea* goddess · *nec longius ibitis* you will go no further (*ibitis* is plural, 'you two') · *inquit* she says · *invītus* unwilling · *gener, generī* son-in-law · *rogō* I ask · *rapiō* I seize · *quodsī* but if · *compōnō* I compare · *magnus* great · *parvus* small · *mihi fās est* I am allowed · *dīlēxit* loved · *Anāpis* the river god Anapis · *exōrātus* won by prayer · *nec … exterrita* and not terrified · *nūbō, nūpsī* I marry (of a woman) · *ut haec* as she (Proserpina).
 
 :::eg What the lines do
 1. Lines 414–415: *agnovit deam* is 'she recognised the goddess' (Proserpina). Cyane stops the god with a command, *nec longius ibitis* 'you will go no further' (a future used as a command, in the plural because two travel).

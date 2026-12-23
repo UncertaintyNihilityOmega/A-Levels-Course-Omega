@@ -493,7 +493,7 @@ A: pōstquām | prīmŭs ă|mōr dē|cēptām | mōrtĕ fĕ|fēllit ×. 14 sylla
 Q: Scan *verbaque, nec placidam membris dat cura quietem* (*Aeneid* 4.5, 'and his words; and anxiety gives no peaceful rest to her limbs'). *verbum* 'word', *placidus* 'peaceful', *membrum* 'limb', *cūra* 'anxiety', *quiēs* 'rest'.
 A: vērbăquĕ | nēc plăcĭ|dām mēm|brīs dāt | cūră quĭ|ētem ×. 15 syllables, 2 spondees.
 
-Q: Scan *gentis honos: haerent infixi pectore vultus* (*Aeneid* 4.4, 'the honour of his race; his looks stay fixed in her heart'). *gēns* 'race', *honōs* 'honour', *haereō* 'I stick', *infīxus* 'fixed in', *pectus* 'breast', *vultus* 'face'.
+Q: Scan *gentis honos: haerent infixi pectore vultus* (*Aeneid* 4.4, 'the honour of his race; his looks stay fixed in her heart'). *gēns* 'race', *honōs* 'honour', *haereō* 'I stick', *īnfīxus* 'fixed in', *pectus* 'breast', *vultus* 'face'.
 A: gēntĭs hŏ|nōs hāe|rēnt īn|fīxī | pēctŏrĕ | vūltus ×. 14 syllables, 3 spondees. *honos haerent* does not elide (*h-* at the start of *haerent* but *-s* at the end of *honos*).
 
 Q: Scan *multa viri virtus animo, multusque recursat* (*Aeneid* 4.3, 'the man's great courage keeps coming back to her mind, and so does …'). *multus* 'much', *vir* 'man', *virtūs* 'courage', *animus* 'mind', *recursō* 'I come back'.
@@ -525,7 +525,7 @@ A: lītŏră | mūl(tum) īl(le) | ēt tēr|rīs iāc|tātŭs ĕt | ālto ×. 14
 :::
 
 :::try Six couplets
-Q: Scan *neu quisquam multo percussum tempora Baccho / excitet, infelix dum requiescit amor* (Tibullus 1.2.3–4). *neu* 'and let not', *quisquam* 'anyone', *percussus* 'struck', *tempora* 'temples', *Bacchus* 'the god of wine, wine', *excitō* 'I wake', *īnfēlix* 'unhappy', *requiēscō* 'I rest', *amor* 'love'.
+Q: Scan *neu quisquam multo percussum tempora Baccho / excitet, infelix dum requiescit amor* (Tibullus 1.2.3–4). *neu* 'and let not', *quisquam* 'anyone', *percussus* 'struck', *tempora* 'temples', *Bacchus* 'the god of wine, wine', *excitō* 'I wake', *īnfēlīx* 'unhappy', *requiēscō* 'I rest', *amor* 'love'.
 A: nēu quīs|quām mūl|tō pēr|cūssūm | tēmpŏră | Bāccho ×, and ēxcĭtĕt | īnfē|līx || dūm rĕquĭ|ēscĭt ă|mor ×. Four spondees in the first line; 13 syllables in each. In the pentameter 14 − 13 = 1 spondee. 'And let no one wake me when my temples have been struck by much wine, while my unhappy love is resting.'
 
 Q: Scan *sit procul omne nefas; ut ameris, amabilis esto: / quod tibi non facies solave forma dabit* (Ovid, *Ars Amatoria* 2.107–108). *procul* 'far off', *nefās* 'wrong', *amō* 'I love', *amābilis* 'lovable', *estō* 'be!', *faciēs* 'looks', *sōlus* 'alone', *fōrma* 'beauty'.
@@ -550,7 +550,7 @@ H: Count the syllables of each line before you mark any.
 H: In the first line there are 16 syllables; in the second, 17.
 A: *mens aliud suadet. video meliora proboque,* mēns ălĭ|ūd suā|dēt vĭdĕ|ō mĕlĭ|ōră prŏ|bōque × (16 syllables, 1 spondee). *deteriora sequor. quid in hospite, regia virgo,* dētĕrĭ|ōră sĕ|quōr quĭd ĭn | hōspĭtĕ | rēgĭă | vīrgo × (17 syllables, no spondee). **5/5** for 11 or 12 correct feet, with the Latin written out. The metre helps: *videō* must have a long final *-ō*, or the first line will not scan, and *quid in* is two short syllables.
 
-Q: [5 marks] ★★ Write out and scan Dido's lines to Aeneas: *scilicet is superis labor est, ea cura quietos / sollicitat. neque te teneo, neque dicta refello.* (Virgil, *Aeneid* 4.379–380). (*scīlicet* 'of course', *superī* 'the gods above', *labor* 'task', *cūra* 'care', *quiētus* 'at peace', *sollicitō* 'I trouble', *teneō* 'I hold', *dīctum* 'word', *refellō* 'I refute'.)
+Q: [5 marks] ★★ Write out and scan Dido's lines to Aeneas: *scilicet is superis labor est, ea cura quietos / sollicitat. neque te teneo, neque dicta refello.* (Virgil, *Aeneid* 4.379–380). (*scīlicet* 'of course', *superī* 'the gods above', *labor* 'task', *cūra* 'care', *quiētus* 'at peace', *sollicitō* 'I trouble', *teneō* 'I hold', *dictum* 'word', *refellō* 'I refute'.)
 A: scīlĭcĕt | īs sŭpĕ|rīs lăbŏr | ēst ĕă | cūră quĭ|ētos × and sōllĭcĭ|tāt nĕquĕ | tē tĕnĕ|ō nĕquĕ | dīctă rĕ|fēllo ×. Both lines have 17 syllables and five dactyls. **5/5** for 11 or 12 feet. *ea* is two short syllables (*ĕă*), and *tē* is long, as the pronoun always is.
 
 Q: [3 marks] ★ (a) How many feet do the two lines of an elegiac couplet give for the mark scheme? (b) What is the most you can score if you scan the lines but do not write the Latin out? (c) Do you have to mark the caesura?

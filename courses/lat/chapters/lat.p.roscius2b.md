@@ -472,7 +472,7 @@ A: As a misuse of the court, the laws and the jury's dignity **1**, for profit a
 > **Cicero, pro Roscio 55**\
 > <sup>1</sup> nemo nostrum est, Eruci, quin sciat tibi inimicitias cum Sexto Roscio nullas esse; vident omnes qua de causa huic inimicus venias; sciunt huiusce pecunia te adductum esse. <sup>2</sup> quid ergo est? ita tamen quaestus te cupidum esse oportebat ut horum existimationem et legem Remmiam putares aliquid valere oportere.
 
-**Words.** 1: *nēmō nostrum* none of us · *quīn sciat* who does not know · *inimīcitia* enmity · *quā dē causā* for what reason · *inimīcus* enemy · *addūcō, -ere, addūxī, adductus* I lead on · *huiusce* of this man. 2: *quid ergo est?* what of it, then? · *quaestus, -ūs* profit · *cupidus* eager (+ gen.) · *oportēbat* you ought to have · *exīstimātiō, -ōnis* opinion, good opinion · *lēx Remmia* the Remmian law (against false accusation) · *valeō, -ēre* I count.
+**Words.** 1: *nēmō nostrum* none of us · *quīn sciat* who does not know · *inimīcitia* enmity · *quā dē causā* for what reason · *inimīcus* enemy · *addūcō, -ere, addūxī, adductus* I lead on · *huiusce* of this man. 2: *quid ergō est?* what of it, then? · *quaestus, -ūs* profit · *cupidus* eager (+ gen.) · *oportēbat* you ought to have · *exīstimātiō, -ōnis* opinion, good opinion · *lēx Remmia* the Remmian law (against false accusation) · *valeō, -ēre* I count.
 
 Our translation. 1: 'There is not one of us, Erucius, who does not know that you have no enmity with Sextus Roscius; everyone sees for what reason you have come as his enemy; they know that you were led on by this man's money.' 2: 'What of it, then? However eager for profit you ought to have been, you ought to have thought that the good opinion of these gentlemen and the Remmian law counted for something.'
 
@@ -824,7 +824,7 @@ Q: [5] ★★ Translate: *accusatores multos esse in civitate utile est ut metu 
 H: *ita … ut ne* limits the statement.
 A: 'It is useful for there to be many accusers in the state, so that boldness may be held in check by fear; but yet it is useful only so far that we are not plainly made fools of by the accusers.' **5/5**. *accusatores multos esse* is the subject of *utile est* (indirect statement form). Leaving out *plane* is a major error (any word but *sed*, *tamen*, *igitur* is), so 4 at most; leaving out *tamen* alone would be a slight one.
 
-Q: [5] ★★ Translate: *odium igitur acerrimum patris in filium ex hoc, opinor, ostenditur, Eruci, quod hunc ruri esse patiebatur* (52). (*ōdium* 'hatred', *acerrimus* 'bitterest', *ostendō* 'I show', *rūrī* 'in the country', *patior* 'I allow')
+Q: [5] ★★ Translate: *odium igitur acerrimum patris in filium ex hoc, opinor, ostenditur, Eruci, quod hunc ruri esse patiebatur* (52). (*odium* 'hatred', *acerrimus* 'bitterest', *ostendō* 'I show', *rūrī* 'in the country', *patior* 'I allow')
 H: *quod* here means 'because'; the clause says what the proof is.
 A: 'So the bitterest hatred of a father against a son is shown, I suppose, Erucius, by this: that he allowed him to be in the country.' **5/5**. *opinor* is a word that is often left out; its omission is a major error. The error to avoid is to make *quod* mean 'which'.
 

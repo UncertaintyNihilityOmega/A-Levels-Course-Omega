@@ -127,7 +127,7 @@ for t in ('coniuratione patefacta consules proditores in forum duci iusserunt', 
 
 # --- principal parts and word lists
 for p in ['obsideō, obsidēre, obsēdī, obsessus', 'sinō, sinere, sīvī, situs', 'exeō, exīre, exiī', 'occīdō, occīdere, occīdī, occīsus', 'cōnstituō, cōnstituere, cōnstituī', 'abdō, abdere, abdidī, abditus',
-          'proficīscor, proficīscī, profectus sum', 'patefaciō, patefacere, patefēcī, patefactus', 'redūcō, redūcere, redūxī, reductus', 'percutiō, percutere, percussī, percussus', 'sentiō, sentīre, sēnsī', 'prohibeō, prohibēre, prohibuī', 'anteponō, anteponere, antepōsuī, antepositus', 'mālō, malle, māluī', 'sedeō, sedēre, sēdī', 'nesciō, nescīre, nescīvī', 'interficiō, interficere, interfēcī, interfectus', 'comprehendō, comprehendere, comprehendī, comprehensus',
+          'proficīscor, proficīscī, profectus sum', 'patefaciō, patefacere, patefēcī, patefactus', 'redūcō, redūcere, redūxī, reductus', 'percutiō, percutere, percussī, percussus', 'sentiō, sentīre, sēnsī', 'prohibeō, prohibēre, prohibuī', 'anteponō, anteponere, antepōsuī, antepositus', 'mālō, mālle, māluī', 'sedeō, sedēre, sēdī', 'nesciō, nescīre, nescīvī', 'interficiō, interficere, interfēcī, interfectus', 'comprehendō, comprehendere, comprehendī, comprehensus',
           'repetō, repetere, repetīvī', 'trānō, trānāre, trānāvī', 'dēleō, dēlēre, dēlēvī, dēlētus', 'persequor, persequī, persecūtus sum', 'moriō, morī, mortuus sum', 'revertor, revertī, reversus sum',
           'recuperō, recuperāre, recuperāvī', 'redūcō, redūcere, redūxī, reductus', 'putō, putāre, putāvī', 'fugiō, fugere, fūgī', 'moneō, monēre, monuī, monitus']:
     assert p in md, f'principal parts not printed as typed: {p}'

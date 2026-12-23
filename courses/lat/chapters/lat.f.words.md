@@ -57,7 +57,7 @@ A **word family** is a group of words that share a root. Once you have the root 
 | *mitt-* | *mittō, missus, missiō, dīmittō* | send, let go | mission, missile, admit, permit, remit |
 | *ven-* | *veniō, adventus, inveniō, pervenīre* | come | advent, convene, invent, prevent, event |
 | *scrīb-* | *scrībō, scrīptum, dēscrībō* | write | scribe, script, describe, prescribe |
-| *spec-* | *speciō, spectō, aspectus, conspiciō* | look | spectacle, aspect, inspect, respect, expect |
+| *spec-* | *speciō, spectō, aspectus, cōnspiciō* | look | spectacle, aspect, inspect, respect, expect |
 | *vōc-* | *vocō, vōx, advocō, revocō* | call, a voice | vocal, vowel, advocate, revoke, provoke |
 | *fer-* | *ferō, lātus, afferō, praeferō* | carry, bring | transfer, prefer, refer, infer, offer |
 
@@ -287,7 +287,7 @@ English *nautical*, *aquatic*, *port*, *transport* and *tempest* are from these;
 
 ### Speech
 
-*dīcō, dīcere, dīxī, dictus* I say · *dictum* word, saying · *verbum* word · *vōx, vōcis (f)* voice · *vocō, vocāre* I call · *loquor, loquī, locūtus sum* I speak · *sermō, sermōnis (m)* talk · *ōrātiō, ōrātiōnis (f)* speech · *rogō, rogāre* I ask · *respondeō, respondēre, respondī* I answer · *clāmō, clāmāre* I shout · *clāmor, clāmōris (m)* shout · *iubeō, iubēre, iussī, iussus* I order · *imperō, imperāre* I command · *nārrō, nārrāre* I tell · *queror, querī, questus sum* I complain · *iūrō, iūrāre* I swear · *moneō, monēre* I warn · *fāma* rumour, reputation · *cōnsilium* plan, advice.
+*dīcō, dīcere, dīxī, dictus* I say · *dictum* word, saying · *verbum* word · *vōx, vōcis (f)* voice · *vocō, vocāre* I call · *loquor, loquī, locūtus sum* I speak · *sermō, sermōnis (m)* talk · *ōrātiō, ōrātiōnis (f)* speech · *rogō, rogāre* I ask · *respondeō, respondēre, respondī* I answer · *clāmō, clāmāre* I shout · *clāmor, clāmōris (m)* shout · *iubeō, iubēre, iussī, iussus* I order · *imperō, imperāre* I command · *narrō, narrāre* I tell · *queror, querī, questus sum* I complain · *iūrō, iūrāre* I swear · *moneō, monēre* I warn · *fāma* rumour, reputation · *cōnsilium* plan, advice.
 
 English *verbal*, *vocal*, *dictate*, *narrate*, *sermon* and *loquacious* are cousins.
 
@@ -359,7 +359,7 @@ A: 'Started', literally 'thrown into'. *in-* + *iaciō* has one *i* on the page.
 Q: (12) *cedendo sensim citra flumen pertrahere* (Livy 21.54.4). By giving way gradually, to … them across the river. What is *pertrahere*? (*per-* + *trahō* 'I drag')
 A: 'To drag over'. *per-* 'through, over' + *trahō*. English *tractor*.
 
-Q: (13) *quem ubi … circumvectus ipse oculis perlustravit* (Livy 21.54.1). Which he, having ridden … round, … with his own eyes. Guess *circumvectus* and *perlustravit*. (*circum-* + *vehō* 'I carry'; *per-* + *lustrō* 'I survey')
+Q: (13) *quem ubi … circumvectus ipse oculis perlustravit* (Livy 21.54.1). Which he, having ridden … round, … with his own eyes. Guess *circumvectus* and *perlustravit*. (*circum-* + *vehō* 'I carry'; *per-* + *lūstrō* 'I survey')
 A: *circumvectus* 'having ridden round' (literally 'having been carried round'). *perlustravit* 'looked over thoroughly'. *per-* adds 'thoroughly'.
 
 Q: (14) *ceteris ducibus peditum equitumque praeceptum* (Livy 21.54.5). To the other commanders … was given. What is *praeceptum*? (*prae-* + *capiō*)
@@ -396,7 +396,7 @@ Q: (24) *excute virgineo conceptas pectore flammas* (Ovid, *Metamorphoses* 7.17)
 A: *excute* 'shake out' (an imperative: *quatiō* with *a* → *u* after *ex-*). *conceptas* 'caught, conceived': *con-* + *capiō* with *a* → *e* in the participle. English *concept*.
 
 Q: (25) *postera depulerat stellas aurora micantes* (Ovid, *Metamorphoses* 7.100). The next dawn had … the shining stars. What is *depulerat*? (*dē-* + *pellō*)
-A: 'Had driven away'. *dē-* 'away' + *pellō*, with the perfect *depulī* losing the *pe-* of *pepulī*. English *repel*, *expel*.
+A: 'Had driven away'. *dē-* 'away' + *pellō*, with the perfect *dēpulī* losing the *pe-* of *pepulī*. English *repel*, *expel*.
 
 Q: (26) *placitas partim radice revellit* (Ovid, *Metamorphoses* 7.226). Some of the pleasing plants she … by the root. What is *revellit*? (*re-* + *vellō* 'I pluck')
 A: 'Tears up, pulls out'. *re-* 'back, away' + *vellō*. English *convulsion* is from the same root.

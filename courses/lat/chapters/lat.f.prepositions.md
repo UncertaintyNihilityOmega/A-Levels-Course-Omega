@@ -377,7 +377,7 @@ In Section B of Paper 2 the examiners' advice is that standard accurate Latin co
 :::
 
 :::eg Four sentences
-Put into Latin: 'Come with me to the city, Marcus, and do not be afraid. Surely the soldiers are not in the camp? Two thousand sailors came to Rome from the sea.' (*venī* 'come', *urbs* 'city', *timeō* 'I fear', *mīles* 'soldier', *castra* (neuter plural) 'camp', *nauta* 'sailor', *Rōma* 'Rome', *mare* 'sea')
+Put into Latin: 'Come with me to the city, Marcus, and do not be afraid. Surely the soldiers are not in the camp? Two thousand sailors came to Rome from the sea.' (*vēnī* 'come', *urbs* 'city', *timeō* 'I fear', *mīles* 'soldier', *castra* (neuter plural) 'camp', *nauta* 'sailor', *Rōma* 'Rome', *mare* 'sea')
 
 1. *veni mecum ad urbem, Marce, et noli timere.* *venī* is the imperative of *veniō*; *mēcum* is *cum* put on the end of *mē*; *ad urbem* is accusative; *Marce* is a vocative; *noli* + infinitive.
 2. *num milites in castris sunt?* *num* because the answer expected is no; *in castris* is ablative (the soldiers are there, not moving).
@@ -446,7 +446,7 @@ A: A double (alternative) question. **1** *-ne* is the little question word on t
 Q: [2 marks] ★ Hannibal sends a boy to report *num eodem modo undique obsideretur* (Nepos, *Hannibal* 12.4). What does *num* mean here, and how do you know?
 A: 'Whether'. **1** It is a reported question, after *nuntiaret* 'he was to report', so it is not 'surely not'. **1**
 
-Q: [5 marks] ★★ The orator Cicero begins his attack on the conspirator Catiline: *quo usque tandem abutere, Catilina, patientia nostra?* (Cicero, *In Catilinam* 1.1). Translate. (*quō ūsque* 'how far, how long', *tandem* 'pray, I ask', *abūtor, abūtī* 'I misuse, I wear out' (+ ablative), *patientia* 'patience, endurance', *noster* 'our')
+Q: [5 marks] ★★ The orator Cicero begins his attack on the conspirator Catiline: *quo usque tandem abutere, Catilina, patientia nostra?* (Cicero, *In Catilinam* 1.1). Translate. (*quō usque* 'how far, how long', *tandem* 'pray, I ask', *abūtor, abūtī* 'I misuse, I wear out' (+ ablative), *patientia* 'patience, endurance', *noster* 'our')
 H: *tandem* is not 'at last' here. It makes the question impatient.
 H: *abutere* is a future, 2nd person singular, of a deponent verb.
 A: 'How long, Catiline, will you abuse our patience, I ask?' **5/5**. *quo usque tandem* is the opening of the famous speech. A student who writes 'do you abuse' (present) changes the tense, and that is a major error, 4/5 at most. 'At last' for *tandem* is a slight error.

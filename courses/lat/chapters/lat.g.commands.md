@@ -451,7 +451,7 @@ A: 'Nobody doubted that the enemy would come into the camp.' *quin* + subjunctiv
 Q: Put into Latin: 'The queen asked the messenger who had sent him.' (*rēgīna*, *nūntius*, *mittō*, *rogō*)
 A: *regina nuntium rogavit quis eum misisset.* Accusative after *rogō*; pluperfect subjunctive for an earlier action.
 
-Q: Put into Latin: 'The general warned the soldiers not to leave the camp.' (*monēo*, *mīles*, *castra*, *relinquō*)
+Q: Put into Latin: 'The general warned the soldiers not to leave the camp.' (*moneō*, *mīles*, *castra*, *relinquō*)
 A: *dux milites monuit ne castra relinquerent.* Accusative *milites* after *moneo*.
 :::
 

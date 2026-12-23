@@ -119,7 +119,7 @@ Here is a single sentence of Livy. The Etruscan army has captured the hill acros
 > **Livy 2.10.5**\
 > vadit inde in primum aditum pontis, insignisque inter conspecta cedentium pugnae terga obversis comminus ad ineundum proelium armis ipso miraculo audaciae obstupefecit hostes.
 
-**Words.** *vādō* I go · *inde* then · *aditus, -ūs* approach, entrance · *pōns, pontis* bridge · *insignis* conspicuous · *cōnspectus* seen, in plain view · *cēdō* I give way · *pugna* fight · *tergum* back · *obvertō, obversus* I turn to face · *comminus* hand to hand · *ineō, inīre* I enter · *proelium* battle · *arma* weapons · *mīrāculum* marvel · *audācia* daring · *obstupefaciō, -fēcī* I stun · *hostis* enemy.
+**Words.** *vādō* I go · *inde* then · *aditus, -ūs* approach, entrance · *pōns, pontis* bridge · *īnsignis* conspicuous · *cōnspectus* seen, in plain view · *cēdō* I give way · *pugna* fight · *tergum* back · *obvertō, obversus* I turn to face · *comminus* hand to hand · *ineō, inīre* I enter · *proelium* battle · *arma* weapons · *mīrāculum* marvel · *audācia* daring · *obstupefaciō, -fēcī* I stun · *hostis* enemy.
 
 Our translation: 'Then he goes to the front end of the bridge and, conspicuous among the backs of the men giving way from the fight, in plain view, his weapons turned to face the enemy hand to hand to enter the battle, he stunned the enemy by the very marvel of his daring.'
 

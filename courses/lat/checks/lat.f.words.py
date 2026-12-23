@@ -131,7 +131,7 @@ printed_gen = [re.match(r'^\*([^,*]+), ([^ *(]+)', it) for it in items]
 seen = {m.group(1) for m in printed_gen if m and m.group(1) in GEN}; assert len(seen) >= 30, len(seen)
 # regular verbs of the lists
 for c, a, inf in ((1, 'bellō', 'bellāre'), (1, 'pugnō', 'pugnāre'), (1, 'nāvigō', 'nāvigāre'), (1, 'portō', 'portāre'), (1, 'vocō', 'vocāre'), (1, 'rogō', 'rogāre'), (1, 'clāmō', 'clāmāre'), (1, 'imperō', 'imperāre'),
-                  (1, 'nārrō', 'nārrāre'), (1, 'iūrō', 'iūrāre'), (2, 'moneō', 'monēre'), (1, 'amō', 'amāre'), (1, 'spērō', 'spērāre'), (2, 'timeō', 'timēre'), (2, 'doleō', 'dolēre'), (2, 'gaudeō', 'gaudēre'), (2, 'audeō', 'audēre'), (1, 'vulnerō', 'vulnerāre'), (1, 'oppugnō', 'oppugnāre')):
+                  (1, 'narrō', 'narrāre'), (1, 'iūrō', 'iūrāre'), (2, 'moneō', 'monēre'), (1, 'amō', 'amāre'), (1, 'spērō', 'spērāre'), (2, 'timeō', 'timēre'), (2, 'doleō', 'dolēre'), (2, 'gaudeō', 'gaudēre'), (2, 'audeō', 'audēre'), (1, 'vulnerō', 'vulnerāre'), (1, 'oppugnō', 'oppugnāre')):
     assert verb(c, a, inf)['pres', 'ind', 'act'][0] == a and verb(c, a, inf)['inf', 'pres', 'act'] == inf; has(md, a)
 has(md, 'vincō, vincere, vīcī, victus', 'fugiō, fugere, fūgī', 'dīcō, dīcere, dīxī, dictus', 'loquor, loquī, locūtus sum', 'iubeō, iubēre, iussī, iussus', 'respondeō, respondēre, respondī', 'queror, querī, questus sum', 'cupiō, cupere, cupīvī, cupītus', 'vīvō, vīvere, vīxī', 'morior, morī, mortuus sum')
 assert 840 / 10 == 84; has(md, '840', '84 days')

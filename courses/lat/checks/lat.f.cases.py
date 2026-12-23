@@ -7,7 +7,7 @@ md = chapter('lat.f.cases'); R = rows(md)
 
 # the lexicon of the chapter: every noun in every case, by rule
 NOUNS = {'puella': ('puellae', 'f'), 'rēgīna': ('rēgīnae', 'f'), 'nauta': ('nautae', 'm'), 'servus': ('servī', 'm'), 'dominus': ('dominī', 'm'), 'amīcus': ('amīcī', 'm'),
-         'fīlius': ('fīlī', 'm'), 'equus': ('equī', 'm'), 'gladius': ('gladī', 'm'), 'villa': ('villae', 'f'), 'via': ('viae', 'f'), 'dōnum': ('dōnī', 'n')}
+         'fīlius': ('fīlī', 'm'), 'equus': ('equī', 'm'), 'gladius': ('gladī', 'm'), 'vīlla': ('vīllae', 'f'), 'via': ('viae', 'f'), 'dōnum': ('dōnī', 'n')}
 FORMS = {}                                                         # unmarked form -> set of (case, number)
 for nom, (gen, g) in NOUNS.items():
     v = {'fīlius': 'fīlī', 'gladius': 'gladī'}.get(nom)

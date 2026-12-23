@@ -354,7 +354,7 @@ The English passage in Section B of Paper 2 is at least 100 words long (the 2025
 :::
 
 :::eg Two sentences into Latin
-Translate: 'The general sent scouts ahead to find out the enemy's plans. The march was so long that the soldiers could not rest.' (*dux* 'general', *explōrātor* 'scout', *praemittō, praemittere, praemīsī, praemissus* 'I send ahead', *cōnsilia* 'plans', *hostēs* 'the enemy', *reperiō, reperīre, repperī, repertus* 'I find out', *iter* 'march', *longus* 'long', *mīles*, *quiescō* 'I rest', *possum*.)
+Translate: 'The general sent scouts ahead to find out the enemy's plans. The march was so long that the soldiers could not rest.' (*dux* 'general', *explōrātor* 'scout', *praemittō, praemittere, praemīsī, praemissus* 'I send ahead', *cōnsilia* 'plans', *hostēs* 'the enemy', *reperiō, reperīre, repperī, repertus* 'I find out', *iter* 'march', *longus* 'long', *mīles*, *quiēscō* 'I rest', *possum*.)
 
 **1.** *dux exploratores praemisit ut consilia hostium reperirent.* The main verb is perfect and historic, so the purpose verb is the imperfect subjunctive *reperirent*. A relative clause is just as good: *exploratores praemisit qui consilia hostium reperirent*.
 
@@ -440,7 +440,7 @@ H: *ea* is a signpost.
 A: Section 1 (*magna summa … adsignavit*): 'He bought slaves for a large sum, one to know Homer by heart, another Hesiod; and he assigned one slave each to the nine lyric poets.' **5** (*qui teneret* is a relative purpose: 'one to know', 'who was to know'; 'who knew' would be wrong.)
 Section 2 (*ille tamen … sciret*): 'But he was of such an opinion that he thought that he himself knew what anyone in his house knew.' **5** (*ea … ut putaret* result; *se scire* an indirect statement inside it.) A student who writes 'in order to think' for *ut putaret* makes a wrong construction: 4 at most for that section.
 
-Q: [3 marks] ★★ Translate *sit procul omne nefas; ut ameris, amabilis esto* (Ovid, *Ars Amatoria* 2.107), then say what mood *ameris* is and what the clause does. (*nefās* 'wrongdoing', *prōcul* 'far off', *amābilis* 'lovable')
+Q: [3 marks] ★★ Translate *sit procul omne nefas; ut ameris, amabilis esto* (Ovid, *Ars Amatoria* 2.107), then say what mood *ameris* is and what the clause does. (*nefās* 'wrongdoing', *procul* 'far off', *amābilis* 'lovable')
 A: 'Let all wrong be far off; to be loved, be lovable.' **1** *ameris* is the present subjunctive passive, 2nd person singular (the indicative would be *amaris*). **1** It is a purpose clause: 'in order that you may be loved'. **1**
 :::
 

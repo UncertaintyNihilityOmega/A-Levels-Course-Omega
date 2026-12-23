@@ -52,11 +52,11 @@ assert V['f2'].caesura == 'break'
 
 # 4. the 80 words in five families
 FAM = {
- 'Love': ['amor, amōris', 'amō, amāre, amāvī, amātus', 'amāns, amantis', 'cupīdō, cupīdinis', 'ardeō, ardēre, arsī', 'flamma, -ae', 'ignis, ignis', 'vulnus, vulneris', 'cūra, -ae', 'puella, -ae', 'iuvenis, iuvenis', 'coniunx, coniugis', 'fallō, fallere, fefellī, falsus', 'timeō, timēre, timuī', 'spērō, spērāre, spērāvī, spērātus', 'mollis, molle'],
+ 'Love': ['amor, amōris', 'amō, amāre, amāvī, amātus', 'amāns, amantis', 'cupīdō, cupīdinis', 'ārdeō, ārdēre, ārsī', 'flamma, -ae', 'ignis, ignis', 'vulnus, vulneris', 'cūra, -ae', 'puella, -ae', 'iuvenis, iuvenis', 'coniunx, coniugis', 'fallō, fallere, fefellī, falsus', 'timeō, timēre, timuī', 'spērō, spērāre, spērāvī, spērātus', 'mollis, molle'],
  'The sea': ['mare, maris', 'unda, -ae', 'aqua, -ae', 'aequor, aequoris', 'fluctus, -ūs', 'flūmen, flūminis', 'nāvis, nāvis', 'puppis, puppis', 'ventus, -ī', 'tempestās, tempestātis', 'portus, -ūs', 'lītus, lītoris', 'nauta, -ae', 'gubernātor, gubernātōris', 'nāvigō, nāvigāre, nāvigāvī, nāvigātus', 'mergō, mergere, mersī, mersus'],
  'The body': ['corpus, corporis', 'manus, -ūs', 'pēs, pedis', 'caput, capitis', 'ōs, ōris', 'oculus, -ī', 'lacertus, -ī', 'umerus, -ī', 'bracchium, -ī', 'pectus, pectoris', 'gena, -ae', 'membrum, -ī', 'vultus, -ūs', 'cor, cordis', 'lingua, -ae', 'sanguis, sanguinis'],
  'The sky, and flight': ['caelum, -ī', 'aethēr, aetheris', 'sōl, sōlis', 'lūna, -ae', 'stella, -ae', 'sīdus, sīderis', 'nūbēs, nūbis', 'aura, -ae', 'nox, noctis', 'lux, lūcis', 'umbra, -ae', 'penna, -ae', 'āla, -ae', 'volō, volāre, volāvī, volātus', 'avis, avis', 'altus, -a, -um'],
- 'Grief and death': ['lacrima, -ae', 'fleō, flēre, flēvī, flētus', 'gemō, gemere, gemuī, gemitus', 'dolor, dolōris', 'maereō, maerēre', 'luctus, -ūs', 'mors, mortis', 'morior, morī, mortuus sum', 'pereō, perīre, periī', 'sepulcrum, -ī', 'queror, querī, questus sum', 'miser, misera, miserum', 'īnfēlix, īnfēlīcis', 'vōx, vōcis', 'precēs, precum', 'fūnus, fūneris']}
+ 'Grief and death': ['lacrima, -ae', 'fleō, flēre, flēvī, flētus', 'gemō, gemere, gemuī, gemitus', 'dolor, dolōris', 'maereō, maerēre', 'luctus, -ūs', 'mors, mortis', 'morior, morī, mortuus sum', 'pereō, perīre, periī', 'sepulcrum, -ī', 'queror, querī, questus sum', 'miser, misera, miserum', 'īnfēlīx, īnfēlīcis', 'vōx, vōcis', 'precēs, precum', 'fūnus, fūneris']}
 assert sum(len(v) for v in FAM.values()) == 80 and all(len(v) == 16 for v in FAM.values())
 for fam, heads in FAM.items():
     m = re.search(r'\*\*' + re.escape(fam) + r'\.\*\* (.*?) English:', md); assert m, fam
@@ -64,7 +64,7 @@ for fam, heads in FAM.items():
     got = [re.match(r'\*([^*]+)\*', e).group(1) for e in entries]; eq(fam + ' heads', got, heads)
 # the verbs: the infinitive follows from the first person and the conjugation
 VERBS = {'amō': (1, 'amāre', 'amāv', 'amāt'), 'nāvigō': (1, 'nāvigāre', 'nāvigāv', 'nāvigāt'), 'spērō': (1, 'spērāre', 'spērāv', 'spērāt'), 'volō': (1, 'volāre', 'volāv', 'volāt'),
-         'timeō': (2, 'timēre', 'timu', 'timit'), 'fleō': (2, 'flēre', 'flēv', 'flēt'), 'maereō': (2, 'maerēre', 'maeru', 'maerit'), 'ardeō': (2, 'ardēre', 'ars', 'ars'),
+         'timeō': (2, 'timēre', 'timu', 'timit'), 'fleō': (2, 'flēre', 'flēv', 'flēt'), 'maereō': (2, 'maerēre', 'maeru', 'maerit'), 'ārdeō': (2, 'ārdēre', 'ārs', 'ārs'),
          'fallō': (3, 'fallere', 'fefell', 'fals'), 'mergō': (3, 'mergere', 'mers', 'mers'), 'gemō': (3, 'gemere', 'gemu', 'gemit')}
 for p1, (c, inf, pf, sup) in VERBS.items():
     v = verb(c, p1, inf, pf, sup); eq(p1 + ' infinitive', v['inf', 'pres', 'act'], inf)

@@ -433,7 +433,7 @@ For a longer run of perfects, read how Hannibal, not yet thirty, divides his arm
 | *misit* | *mīs-* | 3, the *-s-* perfect (*mitt-* becomes *mīs-*) | 3rd singular | 'sent' |
 | *reliquit* | *relīqu-* | 5, the long vowel (the *n* of *relinquō* drops out) | 3rd singular | 'left behind' |
 | *duxit* | *dūx-* | 3, the *-x-* perfect | 3rd singular | 'led' |
-| *transiit* | *trānsi-* | *eō* and its compounds, *transiī* | 3rd singular | 'crossed' |
+| *transiit* | *trānsi-* | *eō* and its compounds, *trānsiī* | 3rd singular | 'crossed' |
 | *fecit* | *fēc-* | 5, the long vowel | 3rd singular | 'made' |
 | *conflixit* | *conflīx-* | 3, the *-x-* perfect | 3rd singular | 'fought' |
 | *dimisit* | *dīmīs-* | 3, the *-s-* perfect | 3rd singular | 'let go' |
@@ -470,7 +470,7 @@ Ovid's Pyramus and Thisbe live in neighbouring houses in Babylon, and their pare
 > ad solitum coiere locum. tum murmure parvo\
 > multa prius questi, statuunt, ut nocte silenti
 
-**Words.** *pōsterus* next · *nocturnus* of the night · *Aurōra* Dawn · *removeō, removēre, remōvī* I remove · *ignēs* fires (the stars) · *sōl, sōlis* sun · *pruīnōsus* frosty · *radius* ray · *siccō* I dry · *herba* grass · *ad* to · *solitus* usual · *coeō* I meet · *tum* then · *murmur, murmuris* whisper · *multa* many things (here 'much') · *prius* first · *queror, querī, questus sum* I complain · *statuō* I decide · *nox, noctis* night · *silēns* silent.
+**Words.** *posterus* next · *nocturnus* of the night · *Aurōra* Dawn · *removeō, removēre, remōvī* I remove · *ignēs* fires (the stars) · *sōl, sōlis* sun · *pruīnōsus* frosty · *radius* ray · *siccō* I dry · *herba* grass · *ad* to · *solitus* usual · *coeō* I meet · *tum* then · *murmur, murmuris* whisper · *multa* many things (here 'much') · *prius* first · *queror, querī, questus sum* I complain · *statuō* I decide · *nox, noctis* night · *silēns* silent.
 
 :::eg Four verbs, three jobs
 1. *removerat* and *siccaverat*: pluperfects (*remov-* and *siccāv-* + *-erat*). 'The next Dawn **had put out** the night's fires, and the sun **had dried** the frosty grass with its rays.' They set the background: it was already full day.

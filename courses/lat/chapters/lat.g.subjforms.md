@@ -358,7 +358,7 @@ Here is a short narrative with four subjunctives. King Antiochus has begun to do
 > <sup>2</sup> id cum libenter accepissem atque ab eo petere coepissem ne dubitaret ducere,
 > <sup>3</sup> tum ille ‘faciam’ inquit ‘si mihi fidem quam postulo dederis.’
 
-**Words.** 1: *dīvīnus* 'of the gods' · *rēs* 'thing, rite' · *dum* while · *cōnficiō* I carry out · *quaerō, quaesīvī* I ask · *vellem* I wanted · *-ne* does … (question) · *secum* with him · *castra* camp · *proficiscor* I set out. 2: *libenter* gladly · *accipiō* I accept · *petō* I ask · *coepī* I began · *dubitō* I hesitate · *dūcō* I lead. 3: *faciam* I shall do it · *fidēs* promise, word · *postulō* I demand · *dō, dedī* I give.
+**Words.** 1: *dīvīnus* 'of the gods' · *rēs* 'thing, rite' · *dum* while · *cōnficiō* I carry out · *quaerō, quaesīvī* I ask · *vellem* I wanted · *-ne* does … (question) · *secum* with him · *castra* camp · *proficīscor* I set out. 2: *libenter* gladly · *accipiō* I accept · *petō* I ask · *coepī* I began · *dubitō* I hesitate · *dūcō* I lead. 3: *faciam* I shall do it · *fidēs* promise, word · *postulō* I demand · *dō, dedī* I give.
 
 1. *quae … proficisci*: 'While this rite was being carried out, he asked me whether I wanted to set out with him to the camp.' **5/5**
 2. *id cum … ducere*: 'When I had gladly accepted this and had begun to ask him not to hesitate to take me,' **5/5**
@@ -387,7 +387,7 @@ Ovid shows the other side of the subjunctive, its power to say what is **not** s
 > sed trahit invitam nova vis, aliudque cupido,\
 > mens aliud suadet.
 
-*excutiō* 'I shake out', *virgineus* 'of a maiden', *concipiō, conceptus* 'I catch (fire)', *pectus* 'breast, heart', *flamma* 'flame', *potes* 'you can', *īnfēlix* 'unhappy', *sānus* 'sane', *trahō* 'I drag', *invītus* 'unwilling', *novus* 'new', *vīs* 'force', *aliud … aliud* 'one thing … another', *cupīdō* 'desire', *mēns* 'mind', *suādeō* 'I advise'. 'Shake out the flames you have caught in your maiden heart, if you can, unhappy girl! If I could, I should be saner. But a strange force drags me against my will, desire pulls one way, my mind advises another.'
+*excutiō* 'I shake out', *virgineus* 'of a maiden', *concipiō, conceptus* 'I catch (fire)', *pectus* 'breast, heart', *flamma* 'flame', *potes* 'you can', *īnfēlīx* 'unhappy', *sānus* 'sane', *trahō* 'I drag', *invītus* 'unwilling', *novus* 'new', *vīs* 'force', *aliud … aliud* 'one thing … another', *cupīdō* 'desire', *mēns* 'mind', *suādeō* 'I advise'. 'Shake out the flames you have caught in your maiden heart, if you can, unhappy girl! If I could, I should be saner. But a strange force drags me against my will, desire pulls one way, my mind advises another.'
 
 :::eg Two *if*s
 1. *si potes*: *potes* is **indicative**, 'if you can'. It is a real question: perhaps she can.
