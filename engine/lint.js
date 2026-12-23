@@ -85,6 +85,7 @@ function lintChapter(ch, text, ctx = {}) {
     if (/\s(fill|stroke)="(#|rgb|red|blue|green|black|white)/i.test(svg) || /style="[^"]*(color|fill|stroke)\s*:/i.test(svg)) errors.push('SVG figures must use classes, never colours (fill/stroke/style)');
   }
   for (const w of ch.html.match(/<div class="widget"[^>]*>/g) || []) if (!/data-w="/.test(w)) errors.push('a widget div needs data-w="name"');
+    else if ((w.match(/\sdata-w=/g) || []).length > 1) errors.push(`a widget div has two data-w attributes (${w.slice(0, 80)}…): data-w is the widget's name and the browser drops the second one; give the value another name`);
   for (const img of ch.html.match(/<img\b[^>]*>/g) || []) if (!/\salt="/.test(img)) errors.push(`images need alt text (alt="" only if decorative): ${img.slice(0, 60)}`);
 
   // marks: a "[n marks]" on a try question or a worked example must equal the [M1] [A1] [B1] … shown in its answer
