@@ -240,6 +240,9 @@ function createRenderer(opts = {}) {
     // unary minus/plus after an operator, an opening bracket or at the start: no extra spacing
     // (not after a closing bracket or a factorial: "(x + 2) − 3" is a binary minus)
     s = s.replace(/(<mo[^>]*>[^<)\]}⟩!]*<\/mo>|<mrow>|<math[^>]*>|<mtd[^>]*>)<mo>([−+±∓])<\/mo>/g, '$1<mo lspace="0" rspace="0">$2</mo>');
+    // A bar over a letter: KaTeX uses characters our maths font lacks (ˉ ‾), and browsers set an accent flush on the
+    // letter, where a bar cannot be seen. The font's own macron as a plain over-script leaves a gap.
+    s = s.replace(/<mover accent="true">((?:(?!<mover)[^])*?)<mo([^>]*)>[\u02c9\u203e]<\/mo><\/mover>/g, '<mover>$1<mo$2 scriptlevel="0">\u00af</mo></mover>');
     s = fixTables(s);
     for (const tm of s.matchAll(/>([^<>]+)</g)) for (const ch of tm[1]) st.mathChars.add(ch);
     return display ? `<span class="mb">${s}</span>` : `<span class="mi">${s}</span>`;
@@ -469,6 +472,8 @@ function createRenderer(opts = {}) {
         out.push('', `@@B${st.BLOCKS.length - 1}@@`, '');
       } else {
         if (/^\s+:::\w/.test(line)) err(`indented ::: block is not allowed (blocks must start at column 0): "${line.trim().slice(0, 40)}"`);
+        // numbered lines of working ("Line 1: …") each start a paragraph of their own
+        if (/^Line \d+:/.test(line) && out.length && out[out.length - 1].trim()) out.push('');
         out.push(line);
       }
     }

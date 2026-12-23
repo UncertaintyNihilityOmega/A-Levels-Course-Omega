@@ -127,6 +127,11 @@ const reuseNotes = (text) => lintChapter(build([{ name: 'tst.one.md', text }, { 
 ok(reuseNotes(REUSE).length === 1 && /1200, 450, 36/.test(reuseNotes(REUSE)[0]), 'a try question with a worked example\'s numbers gets a note');
 ok(reuseNotes(REUSE.replace('travels 450 m in 36 s. Find its', 'travels 520 m in 36 s. Find its')).length === 0 && reuseNotes(ONE).length === 0, 'changed numbers get no note');
 
+// lines of working and bars over letters
+const working = [...build([{ name: 'tst.one.md', text: ONE.replace('Why it matters.', 'Why it matters.\n\nLine 1: \\(\\bar x = 2\\)\nLine 2: \\(y = 3\\)') }, { name: 'tst.two.md', text: TWO }]).written.values()].map(c => c.html || '').join('');
+ok(/<p>Line 1: [^]*?<\/p>\s*<p>Line 2: /.test(working), 'consecutive "Line n:" lines are separate paragraphs');
+ok(/<mover><mi>x<\/mi><mo scriptlevel="0">\u00af<\/mo><\/mover>/.test(working) && !/\u02c9/.test(working), 'a bar over a letter is the maths font\'s macron, clear of the letter');
+
 // ---------- things that must be errors ----------
 const errs = (text, name) => { const r = build([{ name: name || 'tst.one.md', text }, { name: 'tst.two.md', text: TWO }]); const c = r.written.get('tst.one'); return r.errors.concat(c ? lintChapter(c, text, { course: 'tst', hasCheck: true }).errors : []).join(' | '); };
 ok(/unknown chapter/.test(errs(ONE.replace('#tst.three', '#tst.nowhere'))), 'link to an unknown id is an error');
