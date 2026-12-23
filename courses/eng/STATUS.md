@@ -1,12 +1,12 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P1 · eng.maths, eng.units, eng.drawings written with checks and figure scripts (data/eng.{maths,units,drawings}.figs.py; drawings views projected from one 3-D bracket with a ray test). No new widgets. Reviewer: reused widgets graph, units, fm-de are placeholders here, so check the chapter text beside them matches the real tools on the full site (maths asks for 1-exp(-x) typed into graph).
+Last: 2026-12-23 · WRITE P2 · eng.statics (7.5k words), eng.trusses (6.2k words); widget eng-truss (test: node data/eng-truss.test.js); figure generators data/eng.statics.figs.py and data/eng.trusses.figs.py. Reviewer: reused resultant and incline show placeholders in preview (incline uses g=10, said in text); no board box in statics (no confident content difference); crane preset is the chapter wall truss upside down; dark mode of figures not looked at; widget not used by hand in a browser (another agent had it): check tap and keyboard.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-23
 - P1: written 2026-12-23
-- P2: writing 2026-12-23
+- P2: written 2026-12-23
 - P3: open
 - P4: open
 - P5: open
