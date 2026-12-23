@@ -14,9 +14,9 @@ eq("w1v", 1.5 * 8, 12); eq("w1s", 0.5 * 1.5 * 64, 48); eq("w2", 5 / 2, 2.5); eq(
 N = 60 * g; F = 0.30 * N; a = (240 - F) / 60
 eq("N", sf(N), 589); eq("F", sf(F), 177); eq("a", sf(a), 1.06); eq("v", sf(3 * a), 3.17); eq("a max", 240 / 60, 4)
 # incline widget (g = 10)
-W = 50 * 10 * sin(radians(20)); Fm = 0.25 * 50 * 10 * cos(radians(20))
-eq("w comp", sf(W), 171); eq("fmax", int(Fm), 117)
-eq("m2 low", round((W - Fm) / 10), 5); eq("m2 high", round((W + Fm) / 10), 29)
+W = 10 * 10 * sin(radians(20)); Fm = 0.25 * 10 * 10 * cos(radians(20))
+eq("w comp", sf(W), 34.2); eq("fmax", sf(Fm), 23.5)
+eq("m2 low", sf((W - Fm) / 10, 2), 1.1); eq("m2 high", sf((W + Fm) / 10, 2), 5.8)
 # car and trailer
 a = (4200 - 400 - 250) / 2100; T = 250 + 600 * a
 eq("a", sf(a), 1.69); eq("T", sf(T), 1260); eq("car side", round(4200 - 400 - T), 2536); eq("car ma", round(1500 * a), 2536); eq("share", round(100 * T / 4200), 30)

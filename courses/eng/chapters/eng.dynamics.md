@@ -73,13 +73,13 @@ Never draw an arrow labelled "ma" on the free-body diagram, and never add a "for
 
 On a slope, take one direction along the slope and one at right angles to it, because the acceleration is along the slope. The weight is the only force you need to split: \(mg\sin\theta\) down the slope and \(mg\cos\theta\) into it.
 
-The widget below shows a block of mass 50 kg on a rough slope of 20° with a coefficient of friction of 0.25, and a second mass hanging on a string to pull it. Change the hanging mass from small to large and watch what the block does. The widget uses \(g = 10\), so its numbers differ slightly from those of this course.
+The widget below shows a block of mass 10 kg on a rough slope of 20° with a coefficient of friction of 0.25, and a second mass hanging on a string to pull it. Change the hanging mass from small to large and watch what the block does. The widget uses \(g = 10\), so its numbers differ slightly from those of this course.
 
 :::html
-<div class="widget" data-w="incline" data-angle="20" data-mu="0.25" data-mass="50" data-force="0" data-m2="15"></div>
+<div class="widget" data-w="incline" data-angle="20" data-mu="0.25" data-mass="10" data-force="0" data-m2="3"></div>
 :::
 
-With \(g = 10\), the part of the weight acting down the slope is 171 N and friction can be at most 117 N, in either direction. So you should have found that the block stays still for hanging masses between about 5 kg and 29 kg, slides down with a smaller one and is dragged up with a larger one. Friction takes whatever value it needs, up to its limit, and it always opposes the sliding that would otherwise happen.
+With \(g = 10\), the part of the weight acting down the slope is 34.2 N and friction can be at most 23.5 N, in either direction. So you should have found that the block stays still for hanging masses between about 1.1 kg and 5.8 kg, slides down with a smaller one and is dragged up with a larger one. Friction takes whatever value it needs, up to its limit, and it always opposes the sliding that would otherwise happen.
 
 ## Connected bodies
 
