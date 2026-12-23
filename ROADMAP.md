@@ -4,9 +4,10 @@
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): all 78 chapters (30 packages) written and reviewed;
-  21 open REVIEW.md items (20 from READER batch 1). Running (run of Dec 23, 05:46 UTC): READER batch 2,
-  lat.f.perfect to lat.g.deponents (8 of 74 chapters read; mocks skipped).
-  Next: the other READER batches (`status` names the next chapters), FIX every ~25 items, REVIEW FINAL, assembly.
+  READER has read 16 of 74 chapters (to lat.g.deponents; mocks skipped). Running (run of Dec 23, 05:46 UTC): FIX of the
+  55 open REVIEW.md items.
+  Next: READER batch 3 from lat.g.caseuses (`status` names the next chapters), FIX every ~25–50 items, REVIEW FINAL,
+  assembly.
   For REVIEW FINAL: `lat.x.mock4` Finish and self-marking were not tried in the preview (mocks 1–3 were).
 - Kit: `widget --probe` now flags a widget that shows its own `.w-err` message at load (Dec 23).
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not

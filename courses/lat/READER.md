@@ -31,3 +31,35 @@ Assumed: nothing.
 ## lat.f.adjectives
 Taught: adjective, agreement in case, number and gender; bonus, miser, pulcher; 3rd declension adjectives (acer, fortis, ingens) and dives, pauper, vetus; the -ius / -i group; alius ... alius, alii alios; adjectives used as nouns; medius, summus, reliquus for a part; thirty adjectives.
 Assumed: nothing (the passive, pronouns and past tenses met in quotations are glossed or translated).
+
+## lat.f.perfect
+Taught: the four principal parts; present and perfect stems; perfect, pluperfect and future perfect active with endings and English; future perfect after cum, ubi, si as an English present; perfect for events, imperfect for scenes; six ways of making a perfect stem, with 68 verbs; compounds lose the doubling; shortened forms and poetic -ēre; the fourth part as a participle (-us) or -ūrus; sum, esse, fuī.
+Assumed: "passive" (never explained); "compound" verb; the pronouns eum, hanc, quam, mihi; the perfect infinitive.
+
+## lat.f.irregular
+Taught: sum, possum, eō, ferō, volō, nōlō, mālō, fīō in all six indicative tenses, with their compounds, infinitives (present and perfect) and imperatives; edō noted; dative of the possessor; praesum, prōsum + dative; prolative infinitive; nōlī/nōlīte + infinitive; vīs verb and noun; 'there is'.
+Assumed: "imperative" (never defined); "deponent"; "ablative absolute" (exam practice); nōs; nam.
+
+## lat.f.pronouns
+Taught: ego, tū, nōs, vōs and the possessives; mēcum; reflexive sē and suus against eius, eōrum, eārum; is, hic, ille, iste, ipse, īdem in full; relative quī, antecedent, agreement and case, linking relative; quis, quid; aliquis, quīdam, quisque, quisquam, quicquid, nēmō, nihil; alii alios.
+Assumed: "ablative absolute" (named and translated, explained later).
+
+## lat.f.comparison
+Taught: adverbs (from adjectives, neuter accusative, ablative, plain); comparative, superlative and their declension; irregular comparisons; adjectives with no positive; 'rather/too' and 'very'; genitive after a superlative; quam and the ablative of comparison; the meanings of quam; ablative of measure; quō ... eō; comparison of adverbs.
+Assumed: nothing (gerundive, historic infinitive, ablative absolute and subjunctives are translated where met).
+
+## lat.f.prepositions
+Taught: prepositions with accusative and ablative, in and sub; towns, domus, rūs and the locative; cardinals, ordinals, Roman numerals, mīlle and mīlia; question words, -ne, nonne, num, utrum ... an; imperative singular and plural; nōlī + infinitive; negatives and double negatives; where joining words stand.
+Assumed: nothing (subjunctives, deponents and ablative absolutes are translated where met).
+
+## lat.f.words
+Taught: the AS word list and how to learn it; word families; verb prefixes; assimilation and the unassimilated spellings; vowel changes in compounds; noun and adjective suffixes; -scō and -itō verbs; take apart, guess, check in the story; false friends, look-alikes and same spellings; about a hundred family words.
+Assumed: nothing (gerundives, deponents and ablative absolutes are translated where met).
+
+## lat.g.passive
+Taught: passive voice and agent; active into passive; the passive endings and the present, imperfect, future of the five model verbs; perfect, pluperfect, future perfect passive with sum and agreement; omitted est; ā/ab agent against ablative of means; passive infinitives; videor, vīsum est; a dative cannot become subject; impersonal passive and coeptum est (first look); -re for -ris.
+Assumed: accusative and infinitive (Livy 1.4.4, section 4); "indicative".
+
+## lat.g.deponents
+Taught: deponents (passive form, active meaning, may take an object), the five models, their participles, infinitives and imperatives; thirty deponents; ablative, dative, genitive after some; semi-deponents; meminī, ōdī, nōvī, coepī, inquit, ait; impersonal verbs with their cases; the impersonal passive, also of dative verbs.
+Assumed: nothing (participles, supine and infinitive constructions are translated where met).
