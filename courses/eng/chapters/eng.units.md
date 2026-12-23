@@ -472,7 +472,9 @@ The ESAT Physics module takes \(g = 10\,\mathrm{N\,kg^{-1}}\). The rest of this 
 A student wrote this answer.
 
 Line 1: \(A = 25 \times 40 = 1000\,\mathrm{mm^2}\)
+
 Line 2: \(A = 1000 \times 10^{-3} = 1.0\,\mathrm{m^2}\)
+
 Line 3: \(\sigma = \dfrac{F}{A} = \dfrac{60\,000}{1.0} = 60\,000\,\mathrm{Pa} = 0.060\,\mathrm{MPa}\)
 
 Line 1 is correct [B1]. **Line 2 is wrong: \(1\,\mathrm{mm^2}\) is \(10^{-6}\,\mathrm{m^2}\), not \(10^{-3}\,\mathrm{m^2}\).** The method in line 3 is right [M1], but the answer is 1000 times too small [A0].

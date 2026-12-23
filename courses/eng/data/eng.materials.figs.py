@@ -118,7 +118,7 @@ def _():
         f.raw('<path class="c1 sw3" d="' + "".join(f"M75 {y + 12 + 16 * k}H255" for k in range(4)) + '"/>')
     f.text(165, 16, "along the fibres: stiff", "tl tb"); block(28)
     f.line(72, 63, 30, 63, "c2 sw2", "ahs"); f.line(258, 63, 300, 63, "c2 sw2", "ahs"); f.text(36, 54, "F"); f.text(294, 54, "F")
-    f.text(165, 120, "fibres (dark lines) in a matrix", "ts")
+    f.text(165, 120, "fibres (thick lines) in a matrix", "ts")
     f.text(165, 144, "across the fibres: much less stiff", "tl tb"); block(188)
     f.line(165, 186, 165, 158, "c2 sw2", "ahs"); f.line(165, 260, 165, 282, "c2 sw2", "ahs"); f.text(180, 168, "F"); f.text(180, 280, "F")
     return f

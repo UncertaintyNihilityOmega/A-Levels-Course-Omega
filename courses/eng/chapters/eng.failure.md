@@ -363,7 +363,7 @@ Temperature is measured **relative to the melting temperature**, in kelvin. Cree
 | Steel (iron) pipe at 500 °C | 773 | 1811 | 0.43 |
 | Nickel alloy turbine blade at 950 °C | 1223 | 1728 | 0.71 |
 
-So lead creeps in a garden, a steel steam pipe creeps in a power station, and a jet turbine blade creeps severely, which is why blades use super-alloys and cooling. Polymers creep even at room temperature.
+So lead creeps in a garden, a steel steam pipe creeps in a power station, and a jet turbine blade creeps severely, which is why blades use super-alloys and cooling. (The table uses the melting temperatures of the pure metals. Alloys begin to melt rather lower, so their true ratios are higher.) Polymers creep even at room temperature.
 
 ### The creep curve
 
@@ -471,7 +471,9 @@ Describe the evidence, name the mechanism, then link it to a cause and a fix: "T
 A student wrote this answer.
 
 Line 1: \(a = 20\,\mathrm{mm} = 0.020\,\mathrm{m}\)
+
 Line 2: \(Y = 1\) for a central crack
+
 Line 3: \(\sigma = \dfrac{K_{IC}}{Y\sqrt{\pi a}} = \dfrac{60}{\sqrt{\pi \times 0.020}} = 239\,\mathrm{MPa}\)
 
 **Line 1 is wrong: for a central crack \(a\) is half the total length**, 10 mm. The choice of \(Y\) is correct [B1] and the formula is correct [M1], but the slip in \(a\) loses the accuracy mark [A0].

@@ -126,7 +126,7 @@ def _():
     f = Fig(330, 150, "A short element of beam of length delta x. On its left face the shear force V acts up and the moment M clockwise; on its right face V plus delta V acts down and M plus delta M anticlockwise. The load w delta x acts down on top.")
     f.raw('<rect class="fm s-ink sw1" x="125" y="52" width="80" height="44"/>'); udl(f, 128, 202, 52, 18)
     f.text(165, 26, "w"); f.line(118, 96, 118, 50, "c1 sw2", "ahs"); f.line(212, 52, 212, 98, "c1 sw2", "ahs")
-    f.text(118, 40, "V"); f.text(222, 112, "V + δV")
+    f.text(109, 42, "V"); f.text(222, 112, "V + δV")
     f.raw('<path class="c2 sw2" d="M105 95A21 21 0 0 1 105 53" marker-end="url(#ahs)"/><path class="c2 sw2" d="M225 95A21 21 0 0 0 225 53" marker-end="url(#ahs)"/>'); f.segs += [(84, 60, 84, 88), (246, 60, 246, 88)]
     f.text(70, 79, "M"); f.text(252, 79, "M + δM", "tl", "start")
     f.line(125, 124, 205, 124, "ln-m thin"); f.line(125, 119, 125, 129, "ln-m thin"); f.line(205, 119, 205, 129, "ln-m thin"); f.text(165, 141, "δx"); return f

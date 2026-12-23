@@ -110,6 +110,15 @@ Three-phase: line and phase values named with subscripts L and ph. Op-amp inputs
 14. Safety: no instructions for mains wiring, pressurised systems, engines or machine tools beyond what a school workshop teaches; practical suggestions use low voltage (up to 12 V d.c.), hand tools and safe loads.
 15. Edit chapters with Write/Edit only; Python figure generators go in data/ and print SVG that you paste.
 
+Added after the review of P1–P4:
+
+16. **Depth check before `done`.** Read the package's outcomes and "Cover" list line by line and point to the place in the chapter that teaches each one. A mention is not teaching: a quantity you define must be used in a worked example or a question, a formula you quote needs its reason, and a case study the package names needs its evidence, its cause and its lesson. A chapter more than about 1,500 words under the package's estimate is nearly always missing something on that list. Add what is missing, never padding.
+17. A `:::proof` shows every step. Never "working this through gives" or "it can be shown that".
+18. Spot the error: put a **blank line between** "Line 1: …", "Line 2: …" and so on, and between the steps of the correct working. Lines that follow each other directly run together into one paragraph. A wrong step **earns** [M0]; it does not "lose" it.
+19. Trace every flowchart and block diagram once round its loop: does it do again what must be done again (such as reading the sensor)?
+20. Do not name parts of a figure or widget by colour or by "dark" and "light" (dark mode swaps them): say thick, dashed, left, or use a label.
+21. When a widget has a filter or a mode, every readout and list must follow it. Try each button once and read the text output as well as the picture.
+
 ## Widgets
 Names start with `eng-`; each belongs to one package (specs in the package files). Never use `data-w` for a value: it is the widget's name, and the browser ignores a second one (`eng-beam` uses `data-u` for its distributed load). `eng-beam` (gold chapter) may be used in P3 and P17 chapters.
 Reuse these from other courses (they show as placeholders in the preview, and work in the full site): `phys-divider`, `phys-rc`, `phys-ac`, `phys-iv`, `phys-shm`, `phys-stretch`, `phys-gas`, `phys-wave`, `resultant`, `incline`, `vt`, `projectile`,
@@ -122,7 +131,7 @@ write the "what to try" and "what you should have seen" text only for what this 
 - `fm-matrix`: a 2 × 2 matrix acting on a shape. `data-m="3,1,2,2" data-shape="square|triangle|L" data-show="grid,det,invariant,eigen"`.
 - `normal`: areas under a normal curve. `data-mu="50" data-sigma="8" data-a="42" data-b="60" data-mode="between"` (or `below` with `data-a` only).
 - `resultant`: adds up to four forces, size@angle. `data-forces="12@0; 10@120"`. No moments, no free-body diagram.
-- `incline`: a block on a rough slope, **g = 10**: say so. `data-angle data-mu data-mass data-force data-fangle data-m2` (hanging mass).
+- `incline`: a block on a rough slope, **g = 10**: say so. `data-angle data-mu data-mass data-force data-fangle data-m2` (hanging mass). Limits: block mass 0.5–20 kg, hanging mass 0–20 kg in steps of 0.5, angle 0–70°, μ 0–1.5, force 0–150 N. Values outside a borrowed widget's limits are cut and show a warning, so choose example numbers that fit.
 - `vt`: velocity–time graph of straight segments with displacement. `data-segs="0,0; 8,20; 38,20; 50,0"`. `projectile`: `data-speed="20" data-angle="45" data-height="0"`.
 - `phys-divider`: potential divider with a sensor. `data-mode="thermistor|ldr" data-pos="top|bottom" data-vin="6" data-r="10"` (kΩ).
 - `phys-rc`: capacitor through a resistor. `data-c="100"` (µF) `data-r="50"` (kΩ) `data-v="9" data-mode="discharge|charge" data-show="v|q|i|ln"`.

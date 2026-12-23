@@ -420,7 +420,7 @@ A composite joins two materials so that each covers the other's weakness. Usuall
 - **Reinforced concrete:** steel bars in concrete.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 330 286" role="img" aria-label="Two blocks of fibre composite with fibres running left to right. Top: pulled from the left and right ends, along the fibres, equal strain. Bottom: pulled from top and bottom, across the fibres, the matrix stretches."><text class="tl tb" x="165" y="16" text-anchor="middle">along the fibres: stiff</text><rect class="f1 s-ink sw1" x="75" y="28" width="180" height="70"/><path class="c1 sw3" d="M75 40H255M75 56H255M75 72H255M75 88H255"/><path class="c2 sw2" d="M72 63L30 63" marker-end="url(#ahs)"/><path class="c2 sw2" d="M258 63L300 63" marker-end="url(#ahs)"/><text class="tl" x="36" y="54" text-anchor="middle">F</text><text class="tl" x="294" y="54" text-anchor="middle">F</text><text class="ts" x="165" y="120" text-anchor="middle">fibres (dark lines) in a matrix</text><text class="tl tb" x="165" y="144" text-anchor="middle">across the fibres: much less stiff</text><rect class="f1 s-ink sw1" x="75" y="188" width="180" height="70"/><path class="c1 sw3" d="M75 200H255M75 216H255M75 232H255M75 248H255"/><path class="c2 sw2" d="M165 186L165 158" marker-end="url(#ahs)"/><path class="c2 sw2" d="M165 260L165 282" marker-end="url(#ahs)"/><text class="tl" x="180" y="168" text-anchor="middle">F</text><text class="tl" x="180" y="280" text-anchor="middle">F</text></svg><figcaption>Loaded along the fibres, both parts stretch by the same amount, so the stiff fibres carry most of the load. Loaded across them, the soft matrix stretches and the composite is far less stiff.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 330 286" role="img" aria-label="Two blocks of fibre composite with fibres running left to right. Top: pulled from the left and right ends, along the fibres, equal strain. Bottom: pulled from top and bottom, across the fibres, the matrix stretches."><text class="tl tb" x="165" y="16" text-anchor="middle">along the fibres: stiff</text><rect class="f1 s-ink sw1" x="75" y="28" width="180" height="70"/><path class="c1 sw3" d="M75 40H255M75 56H255M75 72H255M75 88H255"/><path class="c2 sw2" d="M72 63L30 63" marker-end="url(#ahs)"/><path class="c2 sw2" d="M258 63L300 63" marker-end="url(#ahs)"/><text class="tl" x="36" y="54" text-anchor="middle">F</text><text class="tl" x="294" y="54" text-anchor="middle">F</text><text class="ts" x="165" y="120" text-anchor="middle">fibres (thick lines) in a matrix</text><text class="tl tb" x="165" y="144" text-anchor="middle">across the fibres: much less stiff</text><rect class="f1 s-ink sw1" x="75" y="188" width="180" height="70"/><path class="c1 sw3" d="M75 200H255M75 216H255M75 232H255M75 248H255"/><path class="c2 sw2" d="M165 186L165 158" marker-end="url(#ahs)"/><path class="c2 sw2" d="M165 260L165 282" marker-end="url(#ahs)"/><text class="tl" x="180" y="168" text-anchor="middle">F</text><text class="tl" x="180" y="280" text-anchor="middle">F</text></svg><figcaption>Loaded along the fibres, both parts stretch by the same amount, so the stiff fibres carry most of the load. Loaded across them, the soft matrix stretches and the composite is far less stiff.</figcaption></figure>
 :::
 
 :::def Volume fraction
@@ -503,11 +503,14 @@ Two different metals touching in water can corrode much faster: the more reactiv
 A student wrote this answer.
 
 Line 1: \(A = \pi \times 2.0^2 = 12.6\,\mathrm{mm^2}\)
+
 Line 2: \(\sigma = 250/12.6 = 19.9\,\mathrm{MPa}\)
+
 Line 3: \(\varepsilon = 1.10/1500 = 7.33 \times 10^{-4}\)
+
 Line 4: \(E = \sigma/\varepsilon = 27.1\,\mathrm{GPa}\)
 
-**Line 1 is wrong: it uses the diameter as the radius.** The area formula is \(\pi r^2\) with \(r = 1.0\,\mathrm{mm}\), so the method for the area is wrong and it loses [M0] [A0]. Lines 2 to 4 follow correctly from it and earn the follow-through marks for stress, strain and division [M1] [M1] [A1 FT].
+**Line 1 is wrong: it uses the diameter as the radius.** The area formula is \(\pi r^2\) with \(r = 1.0\,\mathrm{mm}\), so the method for the area is wrong and it earns [M0] [A0]. Lines 2 to 4 follow correctly from it and earn the follow-through marks for stress, strain and division [M1] [M1] [A1 FT].
 
 Correct working: \(A = \pi \times 1.0^2 = 3.14\,\mathrm{mm^2}\) [M1] [A1]
 \(\sigma = 79.6\,\mathrm{MPa}\) [M1], \(\varepsilon = 7.33 \times 10^{-4}\) [M1], so \(E = 109\,\mathrm{GPa}\) [A1]

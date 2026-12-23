@@ -418,16 +418,18 @@ Thin sheets and tubes can also buckle locally: an empty drinks can stands a heav
 
 ## Combining the loads
 
-Real shafts carry torque and bending together, and real columns carry compression and bending. A first-year course combines these with a yield criterion, as you will meet in [Why things break](#eng.failure). For now, check each and keep the safety factor generous.
+Real shafts carry torque and bending together, and real columns carry compression and bending. A first-year degree course combines them with a **yield criterion**, a rule that says when a mixture of normal and shear stress makes a metal yield. For now, check each stress separately and keep the safety factor generous.
 
 :::eg Spot the error: a 5.5 kW motor runs at 960 rev/min. Find the torque on its shaft.
 A student wrote this answer.
 
 Line 1: \(P = T\omega\), so \(T = P/\omega\)
+
 Line 2: \(\omega = 960\)
+
 Line 3: \(T = 5500/960 = 5.73\,\mathrm{N\,m}\)
 
-Line 1 is correct [M1]. **Line 2 is wrong: 960 is in revolutions per minute, not radians per second.** The conversion step is missing, so it loses [M0], and line 3 earns [A0].
+Line 1 is correct [M1]. **Line 2 is wrong: 960 is in revolutions per minute, not radians per second.** The conversion step is missing, so it earns [M0], and line 3 earns [A0].
 
 Correct working: \(\omega = \dfrac{2\pi \times 960}{60} = 100.5\,\mathrm{rad\,s^{-1}}\) [M1]
 \(T = \dfrac{5500}{100.5} = 54.7\,\mathrm{N\,m}\) [A1]

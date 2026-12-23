@@ -533,7 +533,9 @@ In July 1981 two walkways suspended over the lobby of the Hyatt Regency hotel in
 A student wrote this answer.
 
 Line 1: moments about A: \(T \times 2.0 = 600 \times 1.0\), so \(T = 300\,\mathrm{N}\)
+
 Line 2: \(H = T\cos 30^\circ = 260\,\mathrm{N}\)
+
 Line 3: \(V = 600 - T\sin 30^\circ = 450\,\mathrm{N}\)
 
 **Line 1 is wrong: 2.0 m is not the perpendicular distance from A to the cable.** Only the vertical part \(T\sin 30^\circ\) has a moment arm of 2.0 m. The method is wrong, so line 1 earns [M0] [A0]. Lines 2 and 3 use the right method on a wrong \(T\) [B1 FT] [B1 FT].

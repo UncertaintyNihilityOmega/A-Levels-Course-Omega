@@ -162,7 +162,7 @@ The rules for powers of \(t\) are in [Differentiation](#math.p1.diff) and [Integ
 **Stiffness** is the rate of change of force with compression:
 \[\frac{\mathrm dF}{\mathrm dx} = 400 + 27000x^2 = 670\,\mathrm{N\,m^{-1}}\] [M1] [A1]
 
-**Check.** The force at 0.10 m is \(40 + 9 = 49\,\mathrm{N}\). A straight-line spring would need \(\tfrac12 \times 49 \times 0.10 = 2.45\,\mathrm{J}\). This spring needs less, because its force curve sags below the straight line for most of the travel.
+**Check.** The force at 0.10 m is \(40 + 9 = 49\,\mathrm{N}\). A straight-line spring would need \(\tfrac12 \times 49 \times 0.10 = 2.45\,\mathrm{J}\). This spring needs less, because its force curve sags below the straight line all the way between the two ends.
 :::
 
 ## Exponentials and the time constant
@@ -584,7 +584,9 @@ Unit 1 of the Pearson BTEC National in Engineering (Extended Certificate), Engin
 A student wrote this answer.
 
 Line 1: \(e^{-t/2.0} = 0.05\)
+
 Line 2: \(-t/2.0 = \log_{10} 0.05 = -1.30\)
+
 Line 3: \(t = 2.60\,\mathrm s\)
 
 Line 1 is correct [M1]. **Line 2 is wrong: the inverse of \(e^x\) is \(\ln\), not \(\log_{10}\).** The method is wrong, so it earns [M0], and line 3 earns [A0].

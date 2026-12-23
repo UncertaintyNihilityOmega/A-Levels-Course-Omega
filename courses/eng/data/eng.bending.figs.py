@@ -85,7 +85,7 @@ def _():
     f.line(x0, 30, X(u), 30, "ln-m thin"); f.line(x0, 25, x0, 35, "ln-m thin"); f.line(X(u), 25, X(u), 35, "ln-m thin"); f.text((x0 + X(u)) / 2, 22, "x")
     f.text(x0 - 22, y0 + 5, "A"); f.text(x1 + 22, y0 + 5, "B"); return f
 
-@fig("tee", "The T-section of the worked example. Its centroid, where the neutral axis lies, is 90 mm above the bottom: nearer the flange, where most of the area is far from the web's middle.")
+@fig("tee", "The T-section of the worked example. Its centroid, where the neutral axis lies, is 90 mm above the bottom: nearer the top, because the flange holds almost half of the area.")
 def _():
     f = Fig(330, 272, "A T-shaped cross-section: a flange 100 millimetres wide and 12 thick on top of a web 12 millimetres wide and 120 tall. The neutral axis is 90 millimetres above the bottom. The flange centre is 36 millimetres above it and the web centre 30 millimetres below it.")
     k = 1.5; bot = 240; cx = 130

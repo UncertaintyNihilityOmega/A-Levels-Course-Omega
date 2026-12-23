@@ -175,7 +175,7 @@ The middle integral is zero, because \(u\) is measured from the centroid. So \(I
 :::
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 330 272" role="img" aria-label="A T-shaped cross-section: a flange 100 millimetres wide and 12 thick on top of a web 12 millimetres wide and 120 tall. The neutral axis is 90 millimetres above the bottom. The flange centre is 36 millimetres above it and the web centre 30 millimetres below it."><path class="fm s-ink sw1" d="M55 42L205 42L205 60L139 60L139 240L121 240L121 60L55 60Z"/><path class="ln-m dash" d="M40 105L232 105"/><circle class="fi" cx="130" cy="51" r="3"/><circle class="fi" cx="130" cy="150" r="3"/><text class="tl" x="245" y="109">neutral axis</text><path class="ln-m thin" d="M55 28L205 28"/><path class="ln-m thin" d="M55 23L55 33"/><path class="ln-m thin" d="M205 23L205 33"/><text class="tl" x="130" y="22" text-anchor="middle">100</text><text class="tl" x="240" y="55" text-anchor="middle">12 thick</text><text class="tl" x="170" y="220" text-anchor="middle">12 wide</text><path class="ln thin" d="M30 105L30 240" marker-end="url(#ahs)"/><text class="tl" x="12" y="176.5" text-anchor="middle">90</text><path class="ln thin" d="M90 150L90 107"/><text class="tl" x="72" y="132" text-anchor="middle">30</text><path class="ln-m thin" d="M84 150L96 150"/><path class="ln thin" d="M40 51L40 103"/><text class="tl" x="26" y="82" text-anchor="middle">36</text><path class="ln-m thin" d="M34 51L46 51"/><text class="ts" x="130" y="262" text-anchor="middle">dimensions in mm</text></svg><figcaption>The T-section of the worked example. Its centroid, where the neutral axis lies, is 90 mm above the bottom: nearer the flange, where most of the area is far from the web's middle.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 330 272" role="img" aria-label="A T-shaped cross-section: a flange 100 millimetres wide and 12 thick on top of a web 12 millimetres wide and 120 tall. The neutral axis is 90 millimetres above the bottom. The flange centre is 36 millimetres above it and the web centre 30 millimetres below it."><path class="fm s-ink sw1" d="M55 42L205 42L205 60L139 60L139 240L121 240L121 60L55 60Z"/><path class="ln-m dash" d="M40 105L232 105"/><circle class="fi" cx="130" cy="51" r="3"/><circle class="fi" cx="130" cy="150" r="3"/><text class="tl" x="245" y="109">neutral axis</text><path class="ln-m thin" d="M55 28L205 28"/><path class="ln-m thin" d="M55 23L55 33"/><path class="ln-m thin" d="M205 23L205 33"/><text class="tl" x="130" y="22" text-anchor="middle">100</text><text class="tl" x="240" y="55" text-anchor="middle">12 thick</text><text class="tl" x="170" y="220" text-anchor="middle">12 wide</text><path class="ln thin" d="M30 105L30 240" marker-end="url(#ahs)"/><text class="tl" x="12" y="176.5" text-anchor="middle">90</text><path class="ln thin" d="M90 150L90 107"/><text class="tl" x="72" y="132" text-anchor="middle">30</text><path class="ln-m thin" d="M84 150L96 150"/><path class="ln thin" d="M40 51L40 103"/><text class="tl" x="26" y="82" text-anchor="middle">36</text><path class="ln-m thin" d="M34 51L46 51"/><text class="ts" x="130" y="262" text-anchor="middle">dimensions in mm</text></svg><figcaption>The T-section of the worked example. Its centroid, where the neutral axis lies, is 90 mm above the bottom: nearer the top, because the flange holds almost half of the area.</figcaption></figure>
 :::
 
 :::eg A T-section has a flange 100 mm wide and 12 mm thick on top of a web 12 mm wide and 120 mm tall. Find the height of its neutral axis above the bottom, and \(I\) about it.
@@ -315,7 +315,7 @@ The recipe is always the same. Write \(M(x)\), integrate twice, then use the **b
 |---|---|
 | pin or roller | \(\delta = 0\) |
 | built-in end | \(\delta = 0\) and \(\mathrm d\delta/\mathrm dx = 0\) |
-| centre of a symmetrical beam | \(\mathrm d\delta/\mathrm dx = 0\) |
+| centre of a symmetrical beam under a symmetrical load | \(\mathrm d\delta/\mathrm dx = 0\) |
 
 :::eg A cantilever of length \(L\) is built in at its left end and carries a load \(P\) at its free end. Show that the tip deflection is \(\dfrac{PL^3}{3EI}\).
 **Bending moment** at \(x\): the load hogs the beam, so \(M = -P(L - x)\). [B1]
@@ -502,9 +502,20 @@ The bending moment is carried by tension and compression. The shear force \(V\) 
 The shear stress is not uniform. It is zero at the top and bottom faces, which have nothing outside them to push against, and greatest at the neutral axis. In a rectangle it is a parabola with a maximum of \(1.5V/A\).
 
 :::proof examinable The general formula
-Consider the part of the cross-section beyond a horizontal level. As you move along a short length of beam the bending moment changes, so the tension on that part is different at the two ends. The difference must be carried by shear on the horizontal cut. Working this through gives
-\[\tau = \frac{V A' \bar y'}{I b}\]
-where \(A'\) is the area beyond the level, \(\bar y'\) the distance of its centroid from the neutral axis, and \(b\) the width of the section at the level. A first-year course derives it in full.
+Cut a short length \(\delta x\) out of the beam, then cut it again along a horizontal level. Look at the piece beyond that level. Let \(A'\) be the area of its end face, \(y_c\) the distance of the centroid of \(A'\) from the neutral axis, and \(b\) the width of the section at the level.
+
+**Push or pull on one end.** The bending stress is \(\sigma = My/I\), so the total force on the end face is
+\[\int \sigma\,\mathrm dA = \frac{M}{I}\int y\,\mathrm dA = \frac{M A' y_c}{I}\]
+because \(\int y\,\mathrm dA = A'y_c\) is what defines the centroid.
+
+**The other end.** There the moment is \(M + \delta M\), so the force is \(\dfrac{(M + \delta M) A' y_c}{I}\). The two forces differ by \(\dfrac{\delta M\,A' y_c}{I}\).
+
+**Equilibrium.** The outer face is free, so only shear on the horizontal cut, of area \(b\,\delta x\), can balance the difference:
+\[\tau b\,\delta x = \frac{\delta M\,A' y_c}{I}\]
+Divide by \(b\,\delta x\) and use \(\dfrac{\mathrm dM}{\mathrm dx} = V\):
+\[\tau = \frac{V A' y_c}{I b}\]
+
+**Check with a rectangle** of width \(b\) and depth \(d\), at the neutral axis: \(A' = \tfrac12 bd\), \(y_c = \tfrac14 d\) and \(I = \tfrac{1}{12}bd^3\), so \(\tau = \dfrac{V \times \frac18 bd^2}{\frac{1}{12} b^2 d^3} = \dfrac{3V}{2bd} = 1.5\dfrac{V}{A}\), as stated above.
 :::
 
 :::html
@@ -520,11 +531,11 @@ where \(A'\) is the area beyond the level, \(\bar y'\) the distance of its centr
 So the web is not idle. It holds the flanges apart, which gives the beam its \(I\), and it carries the shear.
 
 :::eg Two planks, each 100 mm wide and 50 mm thick, are glued one on top of the other to make a beam 100 mm square. At one section the shear force is 5.0 kN. Find the shear stress in the glue, and say what the glue has gained.
-**The glue line** is at the neutral axis. The area above it is \(A' = 100 \times 50 = 5000\,\mathrm{mm^2}\), with its centroid \(\bar y' = 25\,\mathrm{mm}\) from the axis. [B1]
+**The glue line** is at the neutral axis. The area above it is \(A' = 100 \times 50 = 5000\,\mathrm{mm^2}\), with its centroid \(y_c = 25\,\mathrm{mm}\) from the axis. [B1]
 
 **Whole section:** \(I = \dfrac{100 \times 100^3}{12} = 8.33 \times 10^6\,\mathrm{mm^4}\) [M1]
 
-**Glue stress:** \(\tau = \dfrac{VA'\bar y'}{Ib} = \dfrac{5000 \times 5000 \times 25}{8.333 \times 10^6 \times 100} = 0.75\,\mathrm{MPa}\) [M1] [A1]
+**Glue stress:** \(\tau = \dfrac{VA'y_c}{Ib} = \dfrac{5000 \times 5000 \times 25}{8.333 \times 10^6 \times 100} = 0.75\,\mathrm{MPa}\) [M1] [A1]
 
 **Unglued,** the two planks slide over each other and bend separately: \(I = 2 \times \dfrac{100 \times 50^3}{12} = 2.08 \times 10^6\,\mathrm{mm^4}\). [A1]
 
@@ -541,7 +552,9 @@ A structural engineer sizing a new floor beam often does exactly the loop above:
 A student wrote this answer.
 
 Line 1: \(I = \dfrac{100 \times 50^3}{12} = 1.04 \times 10^6\,\mathrm{mm^4}\)
+
 Line 2: \(y_{max} = 25\,\mathrm{mm}\)
+
 Line 3: \(\sigma = \dfrac{My}{I} = \dfrac{2.0 \times 10^6 \times 25}{1.04 \times 10^6} = 48\,\mathrm{MPa}\)
 
 **Line 1 is wrong: \(b\) and \(d\) are swapped.** The depth in the direction of bending is 100 mm, so the student has found \(I\) for the joist lying flat: [M0]. Line 2 follows from the same slip, and line 3 is a correct method with wrong values, so it earns [M1] [A0].
@@ -658,7 +671,7 @@ This is a **statically indeterminate** beam: the deflection supplies the missing
 - where the shear stress is zero
 > The neutral axis neither stretches nor shortens, so it has no bending stress. Shear stress is actually greatest there.
 
-? A rectangular beam is turned so that its depth doubles and its width halves. Its I becomes
+? A rectangular beam is replaced by one twice as deep and half as wide. Its I becomes
 - the same, since the area is the same
 - twice as large
 - eight times as large

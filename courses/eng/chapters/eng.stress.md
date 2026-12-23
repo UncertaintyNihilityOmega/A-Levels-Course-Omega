@@ -498,7 +498,9 @@ In 1954 two pressurised Comet jet airliners broke up in flight, on 10 January an
 A student wrote this answer.
 
 Line 1: \(A = \dfrac{\pi \times 16^2}{4} = 201\,\mathrm{mm^2}\)
+
 Line 2: \(\tau = \dfrac{30\,000}{201}\)
+
 Line 3: \(\tau = 149\,\mathrm{MPa}\)
 
 Line 1 is correct [M1]. **Line 2 is wrong: a pin in double shear has two shear planes, so the area resisting is \(2 \times 201 = 402\,\mathrm{mm^2}\).** The method is wrong, so it earns [M0], and line 3 earns [A0].

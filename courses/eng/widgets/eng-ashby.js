@@ -125,9 +125,9 @@
       W.h('p', { class: 'w-note', text: 'Ellipses show typical ranges; the ranking uses the middle of each. Try: Tie, then Beam, and push the line up until only a few materials are left.' }));
 
     function update() {
-      const cv = C(), win = above(s.prop, s.idx, cv);
+      const cv = C(), win = above(s.prop, s.idx, cv).filter((m) => s.cls === 'all' || m[1] === s.cls);
       info.textContent = 'Line: ' + formula() + ' = ' + W.fmt(cv, 3) + ' (slope ' + slope() + ' on this chart; E in GPa, σ in MPa, ρ in Mg per cubic metre)';
-      list.textContent = win.length + ' above the line, best first: ' + (win.length ? win.map((m) => m[0]).join(', ') : 'none') + '.';
+      list.textContent = win.length + (s.cls === 'all' ? '' : ' of the chosen class') + ' above the line, best first: ' + (win.length ? win.map((m) => m[0]).join(', ') : 'none') + '.';
       line.input.setAttribute('aria-valuetext', formula() + ' equals ' + W.fmt(cv, 3));
       plot.describe = () => 'Log chart of ' + (s.prop === 'E' ? 'Young modulus' : 'strength') + ' against density with a selection line for ' + formula() + ' = ' + W.fmt(cv, 3) + '. ' + list.textContent;
       plot.redraw();

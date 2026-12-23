@@ -463,7 +463,7 @@ def _():
     f.text(96, 268, "yes"); f.text(244, 268, "no")
     f.line(70, 368, 70, 388, "ln"); f.line(270, 368, 270, 388, "ln"); f.line(70, 388, 270, 388, "ln"); f.line(cx, 388, cx, 406, "ln", "ahs")
     box(f, cx, 424, 96, 32, ["wait 1 s"], rx=0)
-    f.line(cx, 440, cx, 458, "ln"); f.line(cx, 458, 16, 458, "ln"); f.line(16, 458, 16, 231, "ln"); f.line(16, 231, cx - 4, 231, "ln", "ahs")
+    f.line(cx, 440, cx, 458, "ln"); f.line(cx, 458, 16, 458, "ln"); f.line(16, 458, 16, 171, "ln"); f.line(16, 171, cx - 4, 171, "ln", "ahs")
     return f
 
 @fig("circuit", "A circuit diagram uses agreed symbols and shows what is connected to what, not where the parts sit: a 9 V battery, a switch, a resistor and a light-emitting diode (LED) in series.")

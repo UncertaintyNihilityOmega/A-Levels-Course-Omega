@@ -425,7 +425,9 @@ OCR A Level Design and Technology: Design Engineering (H404) covers triangulatio
 A student wrote this answer.
 
 Line 1: each support gives 10 kN
+
 Line 2: at joint A, drawing \(F_{AD}\) pulling away: \(10 + 0.6F_{AD} = 0\), so \(F_{AD} = -16.7\,\mathrm{kN}\)
+
 Line 3: the answer is negative, so I reverse it: \(F_{AD} = 16.7\,\mathrm{kN}\) **tension**
 
 Lines 1 and 2 are correct [B1] [M1] [A1]. **Line 3 is wrong: a negative value means compression.** Reversing the arrow keeps the size 16.7 kN but changes it from a pull to a push, so it cannot be tension. The final statement earns [A0].

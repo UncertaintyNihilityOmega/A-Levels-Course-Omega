@@ -11,7 +11,7 @@ A bicycle, a ladder and an aircraft wing all need to be light and strong, yet th
 
 ## Before you start
 
-You need the families and properties from [Materials: structure and properties](#eng.materials), second moment of area and deflection from [Bending stress and deflection](#eng.bending), and log graphs from [Maths for engineers](#eng.maths).
+You need the families and properties from [Materials: structure and properties](#eng.materials), second moment of area and deflection from [Bending stress and deflection](#eng.bending), and log graphs from [The engineer's maths toolkit](#eng.maths).
 
 :::try Warm-up
 Q: (#eng.materials) Which has the larger Young modulus, a mild steel or a high-strength steel? By roughly how much?
@@ -313,7 +313,7 @@ In the widget below, pick the index and then move the line up with the slider. T
 <div class="widget" data-w="eng-ashby" data-x="density" data-y="E" data-index="tie"></div>
 :::
 
-You should have seen that with the tie index, steel, aluminium and titanium leave the list at about the same setting of the line. With the beam or panel index, steel leaves long before aluminium, and CFRP, wood and alumina stay to the end. Switch the vertical axis to strength and the order changes again.
+You should have seen that with the tie index, steel, aluminium and titanium leave the list at about the same setting of the line. With the beam or panel index, steel leaves long before aluminium, and CFRP and wood stay to the end. Switch the vertical axis to strength and the order changes again.
 
 ## Beyond mass: cost, making and the planet
 
@@ -464,8 +464,11 @@ Choose with the end in mind. A part made of one material is easier to recycle th
 A student wrote this answer.
 
 Line 1: index for a light stiff beam is \(E/\rho\)
+
 Line 2: steel \(= 210/7.85 = 26.8\)
+
 Line 3: wood \(= 12/0.65 = 18.5\)
+
 Line 4: steel has the larger index, so the steel beam is lighter
 
 **Line 1 is wrong: \(E/\rho\) is the index for a tie.** For a square beam it is \(E^{1/2}/\rho\). The method is wrong, so line 1 scores [M0] and the conclusion scores [A0]. The divisions are correct [B1] [B1].

@@ -52,8 +52,8 @@
     const sl = (label, min, max, step, value, unit, fn) => W.slider({ label, min, max, step, value, fmt: (v) => W.fix(v, 1) + ' ' + unit, oninput: (v) => { fn(+v); update(); } });
     const pCtl = sl('Point load P', 0, 40, 1, s.P, 'kN', (v) => { s.P = v; });
     const aCtl = sl('Position of P', 0, s.L, 0.1, s.a, 'm', (v) => { s.a = v; });
-    const wCtl = sl('Distributed load w', 0, 10, 0.5, s.w, 'kN/m', (v) => { s.w = v; });
-    const bCtl = sl('Position of support B', 0.5 * s.L, s.L, 0.1, over, 'm', (v) => { over = v; s.b = v; });
+    const wCtl = sl('UDL w', 0, 10, 0.5, s.w, 'kN/m', (v) => { s.w = v; });
+    const bCtl = sl('Support B', 0.5 * s.L, s.L, 0.1, over, 'm', (v) => { over = v; s.b = v; });
     const xCtl = sl('Section x', 0, s.L, 0.05, x, 'm', (v) => { x = v; });
     bCtl.el.style.display = s.mode === 'overhang' ? '' : 'none';
     row.append(pCtl.el, aCtl.el, wCtl.el, bCtl.el, xCtl.el); body.append(row);
