@@ -201,7 +201,7 @@ In 349 BC a Roman army faced the Gauls in the south of Latium. Both sides stayed
 Q: [30 marks] Translate sections 1 to 6.
 A: Our translation, in six sections of 5.
 
-**Section 1.** 'There, when they were passing the time quietly at their posts, a Gaul came forward, remarkable for his size and his armour;' *quieti* is an adjective, 'quiet', where English has an adverb. *magnitudine* and *armis* are ablatives with *insignis*. 'Weapons' for *armis* is also right. Slight: 'famous' for *insignis*. Major: *quieti* taken with *tempus*; *magnitudine* as 'with a crowd'. **5**
+**Section 1.** 'There, when they were passing the time quietly at their posts, a Gaul came forward, remarkable for his size and his armour;' *ubi* here is not 'when' but a connecting word, 'there' (literally 'where'), and *cum* is 'when'. *quieti* is an adjective, 'quiet', where English has an adverb. *magnitudine* and *armis* are ablatives with *insignis*. 'Weapons' for *armis* is also right. Slight: 'famous' for *insignis*. Major: *quieti* taken with *tempus*; *magnitudine* as 'with a crowd'. **5**
 
 **Section 2.** 'and when he had made silence by beating his shield with his spear, he challenged, through an interpreter, one of the Romans to fight it out with him with the sword.' *provocat* is a historic present, so 'challenges' is right too. *qui … decernat* is a relative clause of purpose, 'someone to fight'. Slight: 'weapon' or 'iron' for *ferro*. Major: 'who was fighting with him'; losing *per interpretem*; *hasta* as the thing beaten. **5**
 
@@ -318,13 +318,13 @@ A: A model, one section at a time.
 
 **Sentence 1.** *Graeci iam decem annos ad Troiam pugnabant.* 'For ten years' is the accusative of duration. The war is still going on when the story starts, so Latin uses *iam* with the imperfect where English says 'had been fighting'. *pugnaverant*, the pluperfect, is a slight error at most: one past tense for another. **5**
 
-**Sentence 2.** *tandem Ulixes, vir summae calliditatis, consilium cepit.* *summae calliditatis* is a genitive of quality; *consilium capere* is 'to form a plan'. **5**
+**Sentence 2.** *tandem Ulixes, vir summae calliditatis, consilium cepit.* *summae calliditatis* is a genitive of description; *consilium capere* is 'to form a plan'. **5**
 
 **Sentence 3.** *suos equum ingentem ligneum aedificare iussit, in quo fortissimi milites se celaverunt.* *iubeo* takes the accusative and infinitive, and *suos* alone means 'his men'. *se celaverunt* needs the reflexive: 'hid themselves'. Also right: *suis imperavit ut … aedificarent*, with a dative and *ut*. **5**
 
 **Sentence 4.** *cum Troiani equum in urbem traxissent, Graeci nocte egressi domos incenderunt.* A *cum* clause with the pluperfect subjunctive and a deponent participle *egressi*, 'having come out'. Also right: *equo in urbem tracto*, 'the horse having been dragged into the city'; *postquam … traxerunt*, with the perfect indicative. Major: *in urbe*, since 'into' needs the accusative. **5**
 
-**Style.** A genitive of quality (*summae calliditatis*), a relative clause (*in quo*), and *cum* or the participle *egressi* each count once. **3**
+**Style.** A genitive of description (*summae calliditatis*), a relative clause (*in quo*), and *cum* or the participle *egressi* each count once. **3**
 :::
 
 :::quiz Mixed quiz

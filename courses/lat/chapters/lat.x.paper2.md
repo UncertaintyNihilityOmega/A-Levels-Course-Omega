@@ -44,7 +44,7 @@ A: Ablative (1): the agent of a passive verb, after *a*, "captured by robbers" (
 Q: [2 marks] Give the present infinitive of *captus est* and of *rapuerunt*.
 A: *capere* (1) and *rapere* (1).
 Q: [2 marks] Why is *festinaret* subjunctive?
-A: It is in a *cum* clause (1) that gives the circumstances, "while he was hurrying" (1).
+A: It is in a circumstantial *cum* clause (1): the clause gives the circumstances, "while he was hurrying" (1).
 :::
 
 :::try Part 2: writing (10 points)

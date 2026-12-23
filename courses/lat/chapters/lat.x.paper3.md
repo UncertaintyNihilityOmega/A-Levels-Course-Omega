@@ -175,7 +175,7 @@ These come from the examiners' advice for June 2025 and from the marking rules.
 | Loss | Cure |
 |---|---|
 | A small word left out, such as *eius* 'of him' | tick every Latin word against your English before moving on |
-| *num* translated as if it expected "yes" | *num* expects the answer "no": [questions](#lat.g.mainsubj) |
+| *num* translated as if it expected "yes" | *num* expects the answer "no": [yes–no questions](#lat.f.prepositions) |
 | A learned translation that does not fit the printed lines | read the Latin on the page first |
 | Short answers full of style comments | answer the question in your own words; style only if asked |
 | Lines outside those named in the question | circle the line or section numbers in the question before you answer |
@@ -435,7 +435,7 @@ A: He had cheated his legion of a share of the glory (1) by refusing the general
 :::steps
 1. **Answer:** not wholly. Women act with force and courage, but almost every action ends in suffering.
 2. **Argument:** they act: Latin, the women with torches on Mona, *in modum Furiarum* ('like Furies', 30), and Boudica's speech, *id mulieri destinatum* ('this was a woman's resolve', 35); English, noblewomen perform in public (15).
-3. **Argument:** they suffer: Latin, *uxor eius Boudicca verberibus adfecta* ('his wife Boudica was flogged', 31) and Octavia's death (64); English, the fall of Burrus and Seneca (51–56), which removes two restraints on Nero.
+3. **Argument:** they suffer: Latin, *uxor eius Boudicca verberibus adfecta* ('his wife Boudica was flogged', 31) and Octavia's death (64); English, the fall of Burrus and Seneca (51–56), which removes two restraints on Nero and so clears the way for his attack on Octavia.
 4. **Argument:** words are a woman's weapon: Latin, the slave girl's answer to Tigellinus, *castiora esse muliebria Octaviae … quam os eius* ('Octavia's private parts were cleaner than his mouth', 60), and Poppaea's speech (61); English, words are a man's weapon too: Tigellinus talks Nero into killing Plautus and Sulla (57).
 5. **Other side:** men decide the outcome: Suetonius in the Latin, Nero and Tigellinus in the English.
 6. **Judgement:** women act, but Tacitus writes their actions so that we remember the price.

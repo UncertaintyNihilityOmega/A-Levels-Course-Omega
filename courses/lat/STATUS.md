@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · READER · 17 reader items
+Last: 2026-12-23 · FIX · 17 READER items (lat.v.lucretius3 to lat.x.mixed); Met. 7.92 quid faciam, video now read the same way in lat.g.mainsubj and lat.v.ovid1
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

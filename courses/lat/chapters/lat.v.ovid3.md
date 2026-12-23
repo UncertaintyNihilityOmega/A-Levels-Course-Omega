@@ -132,7 +132,7 @@ Theseus arrives at Athens, unrecognised by his own father Aegeus. Medea mixes fo
 The rest of the section is Athens celebrating: sacrifices, a feast, and a hymn to Theseus listing his victories over monsters and robbers.
 
 :::tip Use it in an essay
-Medea is now a professional poisoner, acting against a stranger who has done her no harm. She disappears from the poem in a single line, the way she entered the tragedies: by magic. Notice that *ignara*, 'unknowing', now belongs to Theseus (421), not to her.
+Medea is now a professional poisoner, acting against a stranger who has done her no harm. She disappears from the poem in a single line, the way she entered the tragedies: by magic. Notice that Theseus takes the cup in an unknowing hand, *ignara … dextra* (421): Medea had said that ignorance would not be what deceived her (92), and now she uses another person's ignorance.
 :::
 
 :::try Questions on 404–452
@@ -208,7 +208,7 @@ The simplest argument is that Ovid moves us from inside her to outside her. The 
 
 ### Magic and metamorphosis
 
-Magic is the engine of the first half of the book: drugs make the hero, spells move nature, the cauldron makes an old man young. In the second half change comes from the gods: a fox and a hound turned to marble, ants into people. Ask who controls a change, and whether it is good. Ovid's **metamorphoses** can save (Aeson, the Myrmidons), punish (Arne, turned into a jackdaw for greed) or freeze a moment (the fox and hound).
+Magic is the engine of the first half of the book: drugs make the hero, spells move nature, the cauldron makes an old man young. In the second half change comes from the gods: a fox and a hound turned to marble, ants into people. Ask who controls a change, and whether it is good. Ovid's **metamorphoses** can save (Aeson, the Myrmidons), punish (Arne, a woman who betrayed her island, Siphnos, for gold and was turned into a jackdaw, 465–468, in the list of Minos' allies) or freeze a moment (the fox and hound).
 
 ### Love that destroys
 

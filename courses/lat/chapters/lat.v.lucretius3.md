@@ -126,7 +126,7 @@ Lucretius now draws the sharpest line in the poem. *omnis ut est igitur per se n
 
 What about all the other things with names? They are either **properties**, which cannot be separated from a thing without destroying it (the weight of stones, the heat of fire, the wetness of water), or **events**, which come and go while the thing remains: *servitium contra paupertas divitiaeque, libertas bellum concordia* ('slavery, on the other hand, poverty and riches, freedom, war and peace', 455–456). Even time does not exist by itself: *tempus item per se non est* ('time likewise does not exist in itself', 459); we feel it only from things that move or rest.
 
-He applies this to the greatest story of all. When people say that Helen was carried off and the Trojans conquered, do not suppose that these things exist on their own. They were events that happened to bodies in a place. If there had been no matter or space, *numquam Tyndaridis forma conflatus amore ignis Alexandri Phrygio sub pectore gliscens clara accendisset saevi certamina belli* ('never would the fire of love for Tyndareus' daughter's beauty, swelling in the Phrygian heart of Alexander, have kindled the famous struggles of savage war', 473–475). The wooden horse, too, is an event.
+He applies this to the greatest story of all. When people say that Helen was carried off and the Trojans conquered, do not suppose that these things exist on their own. They were events that happened to bodies in a place. If there had been no matter or space, *numquam Tyndaridis forma conflatus amore ignis Alexandri Phrygio sub pectore gliscens clara accendisset saevi certamina belli* ('never would the fire of love for Tyndareus' daughter's beauty, swelling in the Phrygian heart of Alexander, have kindled the famous struggles of savage war', 473–475). (Alexander is another name for Paris, the Trojan who carried off Helen, Tyndareus' daughter.) The wooden horse, too, is an event.
 
 :::tip Use in an essay
 Homer's great war is turned into a question of physics. Lucretius uses the most famous tale in poetry to explain a category of logic: a clear case of **poetry serving philosophy**.
@@ -492,7 +492,7 @@ A: A good answer argues both ways. Honest: Empedocles wrote philosophy in verse,
 - The English parts: matter lasts (225–264); unseen bodies (265–328); void (329–417); only bodies and void (418–482); solid atoms (483–634); against Heraclitus (635–704) and Empedocles (705–796).
 - Best quotations: *tangere enim et tangi, nisi corpus, nulla potest res* (304); *namque est in rebus inane* (330).
 - Essay: answer, arguments with Latin and English, the other side, judgement; 20 marks, about 35 minutes.
-- No English part caps the mark at Level 4; only the Group 3 text caps it at Level 3.
+- An essay with no reference to the parts read in English reaches Level 4 at most (16 marks); one that uses only the Group 3 text reaches Level 3 at most (12 marks).
 :::
 
 :::links
