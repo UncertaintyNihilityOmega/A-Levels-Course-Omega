@@ -64,7 +64,7 @@ for p in ['dēsciscō, -ere, dēscīvī', 'fingō, -ere, fīnxī, fictus', 'nās
     assert p in md, f'principal parts not printed as typed: {p}'
 
 eq('15 marks at 1.6 minutes', (round(15 * 1.6, 1), round(5 * 1.6, 1)), (24.0, 8.0)); has(md, 'about 24 minutes', '8 for each 5-mark translation')
-has(md, 'Level 3, 8/15', 'Level 5, 14/15', 'Level 2, about 5/15', '**Mark: 4/5.**', 'three more times in the poem (in Books 2, 3 and 6)')
+has(md, 'Level 3, 8/15', 'Level 5, 14/15', 'Level 2, about 5/15', '**Mark: 4/5.**', 'three more times in the poem (2.59–61, 3.91–93 and 6.39–41)')
 
 n = quotes(md, 'lucretius', ours=[])
 assert n >= 150, n

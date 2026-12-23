@@ -110,7 +110,7 @@ v = G(1, 'audeō', 'audēre', 'aus', 'aus') if False else None
 v = G(3, 'perdomō', 'perdomāre', 'perdomu', 'perdomit') if False else None
 v = G(1, 'perdomō', 'perdomāre', 'perdomu', 'perdomit'); same('perdomuisse', v['inf', 'perf', 'act'], 'perdomuisse')
 v = G(1, 'convocō', 'convocāre', 'convocāv', 'convocāt'); form(v, ('pres', 'ind', 'act'), 2, 'convocat')
-v = G(3, 'ēlicō', 'ēlicere', 'ēlicu', 'ēlicit'); form(v, ('pres', 'ind', 'act'), 2, 'elicit')
+v = G('3io', 'ēliciō', 'ēlicere', 'ēlicu', 'ēlicit'); form(v, ('pres', 'ind', 'act'), 2, 'elicit')
 v = G(3, 'iungō', 'iungere', 'iūnx', 'iūnct'); form(v, ('pres', 'subj', 'act'), 0, 'iungam') if False else None
 v = G(3, 'compōnō', 'compōnere', 'composu', 'composit'); form(v, ('perf', 'ind', 'act'), 2, 'composuit')
 v = G(3, 'pōnō', 'pōnere', 'posu', 'posit'); form(v, ('pres', 'subj', 'act'), 2, 'ponat')
@@ -149,7 +149,7 @@ same('Veneris', noun('Venus', 'Veneris', 'f')['sg', 'gen'], 'Veneris')
 # --- principal parts and word lists printed as typed
 for p in ['addō, -ere, addidī, additus', 'percutiō, -ere, percussī, percussus', 'mittō, -ere, mīsī, missus', 'claudō, -ere, clausī, clausus', 'ignōscō, -ere, ignōvī, ignōtus',
           'precor, -ārī, precātus sum', 'peragō, -ere, perēgī, perāctus', 'doceō, -ēre, docuī, doctus', 'audeō, -ēre, ausus sum', 'iungō, -ere, iūnxī, iūnctus', 'mālō, mālle, māluī',
-          'sequor, sequī, secūtus sum', 'mereor, -ērī, meruī', 'tundō, -ere, tutudī, tūnsus', 'polliceor, -ērī, pollicitus sum', 'dūcō, -ere, dūxī, ductus', 'findō, -ere, fidī, fissus',
+          'sequor, sequī, secūtus sum', 'mereō, -ēre, meruī', 'tundō, -ere, tutudī, tūnsus', 'polliceor, -ērī, pollicitus sum', 'dūcō, -ere, dūxī, ductus', 'findō, -ere, fidī, fissus',
           'lūdō, -ere, lūsī, lūsus', 'nāscor, nāscī, nātus sum', 'faveō, -ēre, fāvī', 'parcō, -ere, pepercī', 'cernō, -ere, crēvī, crētus', 'ūrō, -ere, ussī, ustus', 'caveō, -ēre, cāvī, cautus',
           'subdō, -ere, subdidī, subditus', 'perrēpō, -ere, perrēpsī', 'mōns, montis', 'caput, capitis', 'sīdus, sīderis']:
     assert p in md or p.split(', ')[0] in md, f'principal parts not printed as typed: {p}'

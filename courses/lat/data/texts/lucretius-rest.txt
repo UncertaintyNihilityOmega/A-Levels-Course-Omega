@@ -413,7 +413,7 @@
 1.636	ignem atque ex igni summam consistere solo,
 1.637	magno opere a vera lapsi ratione videntur.
 1.638	Heraclitus init quorum dux proelia primus,
-1.639	clarus ob obscuram linguam magis inter inanis
+1.639	clarus ob obscuram linguam magis inter inanes
 1.640	quamde gravis inter Graios, qui vera requirunt;
 1.641	omnia enim stolidi magis admirantur amantque,
 1.642	inversis quae sub verbis latitantia cernunt,

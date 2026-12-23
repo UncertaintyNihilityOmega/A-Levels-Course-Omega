@@ -38,7 +38,7 @@ eq('ten translations', len([l for l in md.splitlines() if l.startswith('Our tran
 eq('ten passages in ten lines', 10, len(ranges)); has(md, 'Ten passages, ten lines')
 eq('all lines of the Latin set', len(T), 224); has(md, '224 Latin lines')
 eq('the passage for the 15 marks is eighteen lines', 101 - 84 + 1, 18); has(md, 'all eighteen lines, 84 to 101')
-eq('Venus passage uses ten lines before the request', 28 - 21 + 1, 8); has(md, 'after eight lines of praise')
+eq('Venus passage uses ten lines before the request', 28 - 21 + 1, 8); has(md, 'after twenty-seven lines of praise')
 
 # --- metre (macrons mark long syllables)
 S = [('effice ut intereā fera moenera mīlitiāī', 'DDDDD', 'D D D D D'),

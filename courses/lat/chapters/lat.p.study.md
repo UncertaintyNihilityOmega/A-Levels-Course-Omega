@@ -83,7 +83,7 @@ In most centres the teacher chooses, and the whole class reads the same two text
 | Nepos, *Hannibal* | 1 | 1–13 | 2,079 | none |
 | Cicero, *pro Roscio Amerino* | 2 | 29–32 and 37–57 | 2,001 | 35–36, 58–78 |
 | Tacitus, *Annals* XIV | 2 | 29–37 and 59–65 | 1,896 | 14–15, 20–21, 38–39, 51–57 |
-| Apuleius, *Metamorphoses* VI | 2 | 7–21 | 1,999 | V 28–31; VI 1–6, 21 (rest)–24 |
+| Apuleius, *Metamorphoses* VI | 2 | 7–21 | 1,998 | V 28–31; VI 1–6, 21 (rest)–24 |
 
 The amounts are close: the longest text is 2,079 words and the shortest 1,896, a gap of 183 words, under 9 per cent. So length should not decide your choice. What differs is the kind of Latin and the kind of story.
 

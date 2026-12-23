@@ -6,11 +6,11 @@ from latlib import *
 from latlib import _norm
 md = chapter('lat.p.apuleius1'); T = text('apuleius')
 
-# the prescribed Latin: 6.7 to 6.13, 954 words
+# the prescribed Latin: 6.7 to 6.13, 953 words
 want = [T[f'6.{n}'] for n in range(7, 14)]
-eq('chapter sizes', [wordcount(w) for w in want], [111, 139, 170, 164, 129, 121, 120])
-assert sum(wordcount(w) for w in want) == 954, 'prescribed words'
-has(md, '954 words of Latin')
+eq('chapter sizes', [wordcount(w) for w in want], [111, 138, 170, 164, 129, 121, 120])
+assert sum(wordcount(w) for w in want) == 953, 'prescribed words'
+has(md, '953 words of Latin')
 # the second chapter: 6.14-20 whole and 6.21 down to cadaver
 c21 = T['6.21']; cut = c21.index('cadaver') + len('cadaver')
 second = sum(wordcount(T[f'6.{n}']) for n in range(14, 21)) + wordcount(c21[:cut])
@@ -23,7 +23,7 @@ for l in md.splitlines():
     if inp: lines.append(re.sub(r'^\s*>\s*|<sup>.*?</sup>|<[^>]+>|\*|\\$', '', l))
 printed = _norm(' '.join(lines)); prescribed = _norm(' '.join(want))
 assert printed == prescribed, 'the printed passages are not the prescribed text, word for word'
-eq('printed words', len(printed.split()), 954)
+eq('printed words', len(printed.split()), 953)
 
 # 16 passages, each translated once; the seven chapter markers printed once and in order
 assert len(re.findall(r'^### Passage \d+:', md, re.M)) == 16
@@ -39,8 +39,8 @@ for l in md.splitlines():
         cur.append(wordcount(re.sub(r'<sup>.*?</sup>|\\$', '', l[2:])))
     elif l.startswith('**Words'): cur = None
 passage_words = [sum(s) for s in sizes]
-eq('passage sizes', passage_words, [60, 51, 54, 85, 60, 55, 55, 60, 42, 62, 48, 81, 76, 45, 47, 73])
-assert sum(passage_words) == 954
+eq('passage sizes', passage_words, [60, 51, 54, 84, 60, 55, 55, 60, 42, 62, 48, 81, 76, 45, 47, 73])
+assert sum(passage_words) == 953
 
 # numbers and facts stated in the chapter
 assert 'septem savia suavia et unum' in T['6.8']; has(md, 'seven sweet kisses')
@@ -77,4 +77,4 @@ eq('pergo', ('pergō', 'pergere', 'perrēxī'), ('pergō', 'pergere', 'perrēxī
 # ours: Latin of ours (not Roman)
 n = quotes(md, 'apuleius', 'apuleius-en', ours=['ne hostes veniant, portas claudimus', 'Venus vestem puellae diloricavit'])
 assert n >= 120, n
-print(f'ok: {n} Roman phrases and lines checked, 954 words of Latin printed, {wordcount(md)} words in the file')
+print(f'ok: {n} Roman phrases and lines checked, 953 words of Latin printed, {wordcount(md)} words in the file')

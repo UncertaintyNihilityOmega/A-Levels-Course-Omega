@@ -11,10 +11,10 @@ c21 = T['6.21']; part21 = c21[:c21.index('cadaver') + len('cadaver')]
 want = [T[f'6.{n}'] for n in range(14, 21)] + [part21]
 eq('chapter sizes', [wordcount(w) for w in want], [133, 154, 104, 94, 197, 185, 130, 48])
 assert sum(wordcount(w) for w in want) == 1045, 'prescribed words'
-has(md, '1,045 words of Latin', 'has 954')
+has(md, '1,045 words of Latin', 'has 953')
 assert part21.endswith('dormiens cadaver')
-# with chapter 1 the prescribed Latin is 954 + 1045 = 1999
-eq('whole set text', 954 + 1045, 1999)
+# with chapter 1 the prescribed Latin is 953 + 1045 = 1998
+eq('whole set text', 953 + 1045, 1998)
 
 lines = []; inp = False
 for l in md.splitlines():
@@ -67,6 +67,8 @@ eq('minutes for 15 marks', round(15 * 1.6), 24); eq('minutes for 5 marks', round
 has(md, 'tollō, tollere, sustulī, sublātus', 'dēpromō, dēpromere, dēprompsī, dēpromptus')
 
 # the quotations
-n = quotes(md, 'apuleius', 'apuleius-en', ours=['Psyche pyxidem aperuit et obdormivit'])
+n = quotes(md, 'apuleius', 'apuleius-en', ours=['Psyche pyxidem aperuit et obdormivit', 'sperat se victurum esse',
+    # the reading of other editions (The Latin Library), quoted as such in the note on 6.15
+    'nolentes aquas et ut abiret innoxius praeminantes'])
 assert n >= 150, n
 print(f'ok: {n} Roman phrases and lines checked, 1,045 words of Latin printed, {wordcount(md)} words in the file')

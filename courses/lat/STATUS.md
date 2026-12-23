@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P26 · lat.v.ovid1 (7.1-99, 11640 w, 1 SVG figure), lat.v.ovid2 (7.100-227, 10578 w), lat.v.ovid3 (English parts and essay, 6237 w); no widgets; check and phone pass. Reviewer: Latin as data/texts/met.txt (Magnus; 7.223 certis regionibus); at 7.76/82/92 other editions differ (only 92 mentioned in the text); new data/p26_ovid_rest.py writes data/texts/ovid-rest.txt (1.1-4, 7.228-865) for quote checks; 15-mark questions on 11-21 and 104-119; full essay title is 'Ovid turns a girl into a monster', skeletons on magic and love (Mock 4's title avoided); facts added from memory or web search: Euripides 431 BC and Medea 1078-80, Apollonius Book 3, Heroides 12, Quintilian on the lost Medea (paraphrased), Temesa bronze and eclipse belief
+Last: 2026-12-23 · REVIEW P20, P22, P23, P25 · 4 items (shorten 66 long quotations in Virgil G3 and Tibullus; roscius3 essay time; vowel lengths in earlier chapters; 5 vowel lengths for P24). Fixed: grammar and translation errors in Apuleius (6.8, 6.13, 6.19), Aeneid (insomnia, carpere, quassatae), Tibullus (1.5.7, 1.5.25, 1.5.34, 2.4.35), about 60 vowel lengths, slight/major remarks; Lucretius line order confirmed, note in P30; COURSE rules 14, 15 and the length rule
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,12 +24,12 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: reviewed 2026-12-23
 - P18: reviewed 2026-12-23
 - P19: reviewed 2026-12-23
-- P20: written 2026-12-23
+- P20: reviewed 2026-12-23
 - P21: reviewed 2026-12-23
-- P22: written 2026-12-23
-- P23: written 2026-12-23
+- P22: reviewed 2026-12-23
+- P23: reviewed 2026-12-23
 - P24: written 2026-12-23
-- P25: written 2026-12-23
+- P25: reviewed 2026-12-23
 - P26: written 2026-12-23
 - P27: written 2026-12-23
 - P28: writing 2026-12-23

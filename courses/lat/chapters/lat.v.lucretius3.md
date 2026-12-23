@@ -175,7 +175,7 @@ A: Birds **1**, which always show their own markings, generation after generatio
 
 ## 635–704: against Heraclitus
 
-So much for his own view. Next he deals with rivals. Those who say that fire is the material of everything have gone far astray, led into battle by **Heraclitus**, a Greek thinker of about 500 BC whom the ancients called "the obscure": *Heraclitus init quorum dux proelia primus, clarus ob obscuram linguam magis inter inanis* ('Heraclitus, their leader, first joins the battle, famous for his dark language more among the empty-headed', 638–639). The joke is that fools admire what they cannot understand: *omnia enim stolidi magis admirantur amantque, inversis quae sub verbis latitantia cernunt* ('for fools admire and love more all the things that they see lurking under twisted words', 641–642).
+So much for his own view. Next he deals with rivals. Those who say that fire is the material of everything have gone far astray, led into battle by **Heraclitus**, a Greek thinker of about 500 BC whom the ancients called "the obscure": *Heraclitus init quorum dux proelia primus, clarus ob obscuram linguam magis inter inanes* ('Heraclitus, their leader, first joins the battle, famous for his dark language more among the empty-headed', 638–639). The joke is that fools admire what they cannot understand: *omnia enim stolidi magis admirantur amantque, inversis quae sub verbis latitantia cernunt* ('for fools admire and love more all the things that they see lurking under twisted words', 641–642).
 
 The arguments follow. If everything were fire, how could things be so different? Packing fire tighter would only make it hotter, and thinning it would only make it weaker (645–654). If fire could turn into something else when quenched, it would become nothing and new things would come from nothing: *nam quod cumque suis mutatum finibus exit, continuo hoc mors est illius quod fuit ante* ('for whatever is changed and leaves its own limits, this at once is the death of what it was before', 670–671). Finally, to say that only fire is real is to fight against the senses on which all knowledge rests: *quid nobis certius ipsis sensibus esse potest, qui vera ac falsa notemus?* ('what can be surer to us than the senses themselves, by which to tell true from false?', 699–700).
 
@@ -196,7 +196,7 @@ The same fault, he says, belongs to those who think that air, or water, or earth
 
 Lucretius praises him warmly before attacking him. Sicily, the three-cornered island, with the whirlpool Charybdis and the fire of Etna, a marvel to all nations, never held anything more glorious than this man, nor more holy, wonderful and dear (716–730). *carmina quin etiam divini pectoris eius vociferantur et exponunt praeclara reperta, ut vix humana videatur stirpe creatus* ('the poems of his godlike breast cry aloud and set out his glorious discoveries, so that he scarcely seems born of human stock', 731–733). Yet he and others spoke more holily than the Pythia, the priestess of Apollo, but fell: *principiis tamen in rerum fecere ruinas et graviter magni magno cecidere ibi casu* ('yet in the first principles of things they crashed, and, great men, fell there with a great fall', 740–741).
 
-Their errors are four (742–762): they allow movement without void; they set no limit to the division of bodies; they make the first things soft, so that they would pass into nothing; and they give them elements that war on one another like poisons. Then Lucretius asks why the four elements should be called the first beginnings of things, when they themselves change and could as well be made from things (763–781). Some say fire turns into air, air into rain and rain into earth, and back again: but the first beginnings cannot do that. Something must remain unchanged (782–797).
+Their errors are four (742–762): they allow movement without void; they set no limit to the division of bodies; they make the first things soft, so that they would pass into nothing; and they give them elements that war on one another like poisons. Then Lucretius asks why the four elements should be called the first beginnings of things, when they themselves change and could as well be made from things (763–781). Some say fire turns into air, air into rain and rain into earth, and back again: but the first beginnings cannot do that. Something must remain unchanged (782–796).
 
 :::def Personal attack and praise
 Lucretius attacks Heraclitus with mockery and Empedocles with praise first. Both are rhetorical choices: the first makes a rival look silly, the second makes the writer look fair and lets him borrow the glory of a great poet.
@@ -219,7 +219,7 @@ Four questions come out of the Latin and the English together. Learn one line of
 
 ### Poet or philosopher?
 
-The doctrine is Epicurus', in the second half of the book very dry. Yet the verse is full of pictures, names of gods and Homeric grandeur. Lucretius himself gives the answer in the honey image: the poetry serves the medicine. In lines 931–934 (not set) he calls his task *religionum animum nodis exsolvere pergo* ('I go on to free the mind from the knots of religions'), and says he writes *obscura de re tam lucida … carmina* ('such clear songs about a dark subject'). A good answer can say that he is both: the poetry is not a decoration but the way the philosophy gets in.
+The doctrine is Epicurus', and in the second half of the book it can be very dry. Yet the verse is full of pictures, names of gods and Homeric grandeur. Lucretius himself gives the answer in the honey image: the poetry serves the medicine. In lines 931–934 (not set) he calls his task *religionum animum nodis exsolvere pergo* ('I go on to free the mind from the knots of religions'), and says he writes *obscura de re tam lucida … carmina* ('such clear songs about a dark subject'). A good answer can say that he is both: the poetry is not a decoration but the way the philosophy gets in.
 
 ### Venus and the attack on religion: a contradiction?
 
@@ -252,7 +252,7 @@ Direct address (*tua*, *tibi*, *Memmi*), warnings (*quod si pigraris*, 410), rhe
 
 **What the examiners reward.** The 20 marks are AO2 (knowledge and understanding of the text and its context, 10 marks) and AO3 (analysis and evaluation, 10 marks). The levels run 1–4, 5–8, 9–12, 13–16 and 17–20. Level 5 asks for very detailed knowledge and a thorough understanding of the text and its context, and for a wide range of relevant points that are well supported by precise examples, with cogent conclusions. At Level 3 you have some knowledge and some relevant points. Remember the two ceilings above.
 
-**Time and length.** Paper 4 gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Plan for 5 minutes and write for 27. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
+**Time and length.** Paper 4 gives 2 hours for 75 marks, which is 1.6 minutes a mark, so about 32 minutes for 20 marks. Our advice is 35: plan for 5 minutes, write for 27 and check for 3. At the pace in [The 20-mark essay](#lat.l.essay) that is a little over 800 words.
 
 **Six titles for this text (ours).** These are examples of the kinds of question that can come. The real titles are on the OCR page.
 
@@ -294,7 +294,7 @@ Third, the pictures also attack. The sacrifice of Iphigenia (84–101) is a stor
 
 Fourth, the pictures speak to one reader. In the Latin the poet hopes *clara tuae possim praepandere lumina menti* ('that I may spread out bright lights before your mind', 144), and in the English he compares Memmius to a hound that finds a lair by scent (404–405), then warns him that if he is lazy the arguments may go on until old age (410–411). These images keep the pupil listening, which an argument alone could not do. The poet says as much in the honey image (936–950): the sweetness is there so that the reader can be held.
 
-On the other side, much of 483–634 is abstract: that the two kinds of thing must be pure, that an atom cannot be broken, that there must be a smallest part. No rose or ring can show a minimum, and Lucretius does not try to; he argues from what would follow if it were not so. These passages persuade by reason or not at all, and some readers find them the weakest to follow.
+On the other side, much of 483–634 is abstract: that the two kinds of thing must be pure, that an atom cannot be broken, that there must be a smallest part. No rose or ring can show a minimum, and Lucretius does not try to; he argues from what would follow if it were not so. These passages persuade by reason or not at all, and some readers find them the hardest part of the book to enjoy.
 
 My judgement is that the claim is half true. Lucretius persuades by pictures wherever the senses can test the claim, and by argument where they cannot, and his method is to start with what the reader can see and move to what he cannot. The pictures are the first step of the argument, not a substitute for it, which is why the poem is not only a poem."
 
@@ -364,7 +364,7 @@ My judgement is that the claim is half true. Lucretius persuades by pictures whe
 
 **Marking (an estimate with OCR's grid):** Level 2, about 6/20 if the whole essay were like this paragraph: relevant but thin and one-sided.
 
-**A better paragraph.** "Lucretius is fair to some and harsh to others. Heraclitus is mocked as *clarus ob obscuram linguam magis inter inanis* ('famous for his dark language more among the empty-headed', 639), a sneer that attacks the man's followers before any reason is given, though reasons come. Empedocles, by contrast, is raised first almost to a god, *ut vix humana videatur stirpe creatus* ('so that he scarcely seems born of human stock', 733), before *principiis tamen in rerum fecere ruinas* ('yet in the first principles they crashed', 740). The praise is genuine, since Empedocles also wrote philosophy in verse, and it also makes the refutation look more honest. So Lucretius is fair where he shares the other man's aim, and scornful where he thinks the obscurity is a trick."
+**A better paragraph.** "Lucretius is fair to some and harsh to others. Heraclitus is mocked as *clarus ob obscuram linguam magis inter inanes* ('famous for his dark language more among the empty-headed', 639), a sneer that attacks the man's followers before any reason is given, though reasons come. Empedocles, by contrast, is raised first almost to a god, *ut vix humana videatur stirpe creatus* ('so that he scarcely seems born of human stock', 733), before *principiis tamen in rerum fecere ruinas* ('yet in the first principles they crashed', 740). The praise is genuine, since Empedocles also wrote philosophy in verse, and it also makes the refutation look more honest. So Lucretius is fair where he shares the other man's aim, and scornful where he thinks the obscurity is a trick."
 :::
 
 ## What the papers ask
@@ -377,8 +377,8 @@ In Paper 4 you answer one essay in Section C. In June 2025 the Section A questio
 - Quote whole Latin phrases and translate them. A single word can be strong evidence if you say what it does.
 - Include the other side. It is where analysis and evaluation are earned.
 - Do not retell the book. Each paragraph must make a claim.
-- Lines outside those you have studied earn nothing: 1.1–224 in Latin and 1.225–796 in English. The honey image (936–950) is outside them: use it only as background, never as your only evidence.
-- Plan for about 5 minutes and write for about 27.
+- Take your evidence from the set lines: 1.1–224 in Latin and 1.225–796 in English. The honey image (936–950) is outside them: use it only as background, never as your only evidence.
+- Plan for about 5 minutes, write for about 27 and check for 3.
 :::
 
 ## How to learn the English parts
@@ -491,7 +491,7 @@ A: A good answer argues both ways. Honest: Empedocles wrote philosophy in verse,
 :::recap
 - The English parts: matter lasts (225–264); unseen bodies (265–328); void (329–417); only bodies and void (418–482); solid atoms (483–634); against Heraclitus (635–704) and Empedocles (705–796).
 - Best quotations: *tangere enim et tangi, nisi corpus, nulla potest res* (304); *namque est in rebus inane* (330).
-- Essay: answer, arguments with Latin and English, the other side, judgement; 20 marks, about 32 minutes.
+- Essay: answer, arguments with Latin and English, the other side, judgement; 20 marks, about 35 minutes.
 - No English part caps the mark at Level 4; only the Group 3 text caps it at Level 3.
 :::
 

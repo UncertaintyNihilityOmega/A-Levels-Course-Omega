@@ -135,8 +135,8 @@ same('tumulo', noun('tumulus', 'tumulī', 'm')['sg', 'abl'], 'tumulo'); same('fl
 
 # --- principal parts and word lists printed as typed
 for p in ['ferō, ferre, tulī, lātus', 'loquor, loquī, locūtus sum', 'agō, -ere, ēgī, āctus', 'ūrō, -ere, ussī, ustus', 'torqueō, -ēre, torsī, tortus', 'domō, -āre, domuī, domitus',
-          'parcō, -ere, pepercī', 'conpōnō, -ere, composuī, compositus', 'ēripiō, -ere, ēripuī, ēreptus', 'fruor, fruī, fructus sum', 'ūtor, ūtī, ūsus sum', 'fingō, -ere, fīnxī, fictus',
-          'renuō, -ere, renuī', 'colō, -ere, coluī, cultus', 'terō, -ere, trīvī, trītus', 'premō, -ere, pressī, pressus', 'consuēscō, -ere, consuēvī', 'dētrahō, -ere, dētrāxī, dētractus',
+          'parcō, -ere, pepercī', 'conpōnō, -ere, conposuī, conpositus', 'ēripiō, -ere, ēripuī, ēreptus', 'fruor, fruī, frūctus sum', 'ūtor, ūtī, ūsus sum', 'fingō, -ere, fīnxī, fictus',
+          'renuō, -ere, renuī', 'colō, -ere, coluī, cultus', 'terō, -ere, trīvī, trītus', 'premō, -ere, pressī, pressus', 'cōnsuēscō, -ere, cōnsuēvī', 'dētrahō, -ere, dētrāxī, dētractus',
           'gerō, -ere, gessī, gestus', 'dēdūcō, -ere, dēdūxī', 'vincō, -ere, vīcī, victus', 'percutiō, -ere, percussī, percussus', 'mereō, -ēre, meruī', 'removeō, -ēre, remōvī, remōtus',
           'tundō, -ere, tutudī, tūnsus', 'remittō, -ere, remīsī', 'compleō, -ēre, complēvī, complētus', 'rapiō, -ere, rapuī, raptus', 'tingō, -ere, tīnxī, tīnctus', 'legō, -ere, lēgī, lectus',
           'pariō, -ere, peperī, partus', 'lūgeō, -ēre, lūxī', 'construō, -ere, construxī, constructus', 'vendō, -ere, vendidī, venditus', 'misceō, -ēre, miscuī, mixtus', 'bibō, -ere, bibī',

@@ -15,15 +15,15 @@ eq('B short minutes', round(8 * per), 13); eq('A short minutes', round(7 * per),
 for s in ('| A | the Group 1 text | 27 |', '| B | the Group 2 text | 28 |', '| C | the Group 2 text | 20 |'): has(md, s)
 
 # the texts: prescribed words (FACTS 5) and the gaps
-W = {'cicero1': 2021, 'nepos': 2079, 'cicero2': 2001, 'tacitus': 1896, 'apuleius': 1999}
+W = {'cicero1': 2021, 'nepos': 2079, 'cicero2': 2001, 'tacitus': 1896, 'apuleius': 1998}
 eq('cicero1 split', 828 + 1193, W['cicero1']); eq('nepos split', 860 + 1219, W['nepos']); eq('cicero2 split', 844 + 1157, W['cicero2'])
-eq('tacitus split', 1086 + 810, W['tacitus']); eq('apuleius split', 954 + 1045, W['apuleius'])
+eq('tacitus split', 1086 + 810, W['tacitus']); eq('apuleius split', 953 + 1045, W['apuleius'])
 g1 = pc.roscius_g1(); t1 = ' '.join(g1.values()); t1 = t1[t1.index('forsitan quaeratis'):]
 eq('G1 words', wordcount(t1), W['cicero1'])
 g2 = pc.roscius_g2(); eq('G2 words', wordcount(' '.join(g2.values())), W['cicero2'])
 nep = pc.nepos(1, 13); eq('Nepos words', wordcount(' '.join(nep.values())), W['nepos'])
 eq('gap', max(W.values()) - min(W.values()), 183); assert 183 / max(W.values()) < 0.09
-for s in ('2,021', '2,079', '2,001', '1,896', '1,999', '183 words', 'under 9 per cent'): has(md, s)
+for s in ('2,021', '2,079', '2,001', '1,896', '1,998', '183 words', 'under 9 per cent'): has(md, s)
 # different forms
 w, tok, d, once = pc.stats(' '.join(nep.values())); eq('nepos forms', (w, d, once), (2079, 1219, 921)); has(md, '| Nepos, *Hannibal* 1–13 | 2,079 | 1,219 | 921 |')
 assert round(once / d, 2) >= 0.75, once / d     # three in four
