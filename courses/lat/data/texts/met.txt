@@ -477,6 +477,11 @@
 9.29	verbaque tot reddit: ‘melior mihi dextera lingua.
 9.30	dummodo pugnando superem, tu vince loquendo,’
 9.475	quam nolim rata sit! cur haec ego somnia vidi?
+10.50	hanc simul et legem Rhodopeius accipit Orpheus,
+10.51	ne flectat retro sua lumina, donec Avernas
+10.52	exierit valles: aut inrita dona futura.
+10.53	carpitur acclivis per muta silentia trames,
+10.54	arduus, obscurus, caligine densus opaca.
 10.55	nec procul afuerunt telluris margine summae:
 10.56	hic, ne deficeret, metuens avidusque videndi
 10.57	flexit amans oculos; et protinus illa relapsa est,

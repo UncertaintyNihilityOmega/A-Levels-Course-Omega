@@ -1,6 +1,6 @@
 # STATUS: Latin Language and Literature
 
-Last: 2026-12-23 · WRITE P24 · lat.v.aeneid2a, lat.v.aeneid2b, lat.v.aeneid3; no widgets or figures; check and phone pass; reviewer notes in packages/P24.md (aeneid.txt extended; 4.436 and 4.449 wording)
+Last: 2026-12-23 · WRITE P27 · lat.x.paper1, lat.x.paper2, lat.overview; no new widget (lat-timeline reused); check and phone ok. Reviewer: rehearsal mark schemes and model Latin are ours; new data/texts/sallust-jug.txt; :::try used in the paper guides for hidden answers; see Writer's notes in packages/P27.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -31,7 +31,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P24: written 2026-12-23
 - P25: written 2026-12-23
 - P26: writing 2026-12-23
-- P27: open
+- P27: written 2026-12-23
 - P28: open
 - P29: open
 - P30: open

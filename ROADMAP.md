@@ -3,10 +3,10 @@
 ## Now
 - Automatic runs on: app scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P25 written (64 of 78 chapters, 25 of 30
-  packages); everything reviewed except P20 and P22 to P25; no open REVIEW.md items. Being written (run of
-  Dec 23, 05:46 UTC): P26 and P27; in review: P20, P22, P23, P25.
-  Next: WRITE P28, then REVIEW P24, P26, P27, P28.
+- Now: queue item 20, Latin (`lat`, OCR H443, exams 2027–2029): P1 to P25 and P27 written (67 of 78 chapters, 26 of 30
+  packages); everything reviewed except P20, P22 to P25 and P27; no open REVIEW.md items. Being written (run of
+  Dec 23, 05:46 UTC): P26 and P28; in review: P20, P22, P23, P25.
+  Next: WRITE P29 and P30, REVIEW P24, P26, P27, P28 (judge the depth of `lat.overview`: 2,000 words, other courses 2,800–4,900).
   For that review: P20, P22 and P23 run 17,000–20,000 words a chapter (judge against the new COURSE.md rule of about
   700 words a passage; the Writers suggest cutting Words lists of easy words first); P20's unconfirmed facts and the
   6.13 reading *impaenitendo diligenter* are in `packages/P20.md`; P23 states three readings as open (1.2.67 *ille*,
