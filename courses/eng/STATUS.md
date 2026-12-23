@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · REVIEW P1, P2, P3, P4 · 11 depth items (eng.torsion 3, eng.selection 4, eng.failure 4); also reviewed eng.beams and eng-beam. Fixed: fan flowchart that never re-read the temperature, eng-ashby list ignoring the family filter, run-on Spot-the-error lines in 12 chapters, full derivation of tau = VA'y/(Ib), several wrong or unclear sentences. COURSE.md rules 16-21; incline limits added; 2 new REQUESTS lines
+Last: 2026-12-23 · WRITE P6 · eng.mechanics (7931 words), eng.vibrations (6623 words; package asked ~7500), check + phone pass. Widgets eng-gears, eng-linkage, eng-vibration: probe clean (only intended messages for impossible link lengths); tests data/eng-{gears,linkage,vibration}.test.js and eng-p6.smoke.test.js (every control, fake DOM). For REVIEW: widgets not yet clicked or keyboard-tested in a real browser; try reused phys-shm (shm, x0 0.05, f 0.5, damp light) in eng.vibrations on the full site; 52 tuned mass dampers in the Millennium Bridge box rests on Wikipedia only; gear figures use pitch-circle drawing convention; vibration widget takes data-k in N/m but shows kN/m.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -10,7 +10,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P3: reviewed 2026-12-23
 - P4: reviewed 2026-12-23
 - P5: written 2026-12-23
-- P6: writing 2026-12-23
+- P6: written 2026-12-23
 - P7: writing 2026-12-23
 - P8: open
 - P9: open
