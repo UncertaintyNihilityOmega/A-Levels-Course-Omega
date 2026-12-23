@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-23 · WRITE P2 · eng.statics (7.5k words), eng.trusses (6.2k words); widget eng-truss (test: node data/eng-truss.test.js); figure generators data/eng.statics.figs.py and data/eng.trusses.figs.py. Reviewer: reused resultant and incline show placeholders in preview (incline uses g=10, said in text); no board box in statics (no confident content difference); crane preset is the chapter wall truss upside down; dark mode of figures not looked at; widget not used by hand in a browser (another agent had it): check tap and keyboard.
+Last: 2026-12-23 · WRITE P4 · eng.materials, eng.selection, eng.failure with checks; widgets eng-stressstrain, eng-ashby, eng-fatigue (test: node data/eng-fatigue.test.js; figure generators data/eng.{materials,selection,failure}.figs.py + data/p4figs.py). Reviewer: phys-stretch (data-material=rubber, eng.materials) is a placeholder here, try it on the full site; chapters link eng.stress/bending/torsion (P3); eng-ashby axes narrowed from the package spec to rho 300-20000, E 0.3-1000 GPa, strength 1-3000 MPa (no material outside) and on phones it labels above-line materials under 'All'; S-N, creep, price and load data are invented inside questions; no :::board boxes; some early small chapter number fixes were made with sed (checks pass, no tabs).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -8,7 +8,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P1: written 2026-12-23
 - P2: written 2026-12-23
 - P3: open
-- P4: open
+- P4: written 2026-12-23
 - P5: open
 - P6: open
 - P7: open
