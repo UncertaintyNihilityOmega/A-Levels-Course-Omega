@@ -184,6 +184,10 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 | [Practice ESAT module: Mathematics 1](#eng.mock.admissions) | 27 questions in 40 minutes | [ESAT guide](#eng.exam.esat) |
 | [Practice ESAT module: Mathematics 2](#eng.mock.maths2) | 27 questions in 40 minutes | [ESAT guide](#eng.exam.esat) |
 | [Practice ESAT module: Physics](#eng.mock.physics) | 27 questions in 40 minutes | [ESAT guide](#eng.exam.esat) |
+| [Mock H404 Paper 1](#eng.mock.h404a) | 80 marks in 1 h 30 min | [Answering H404 papers](#eng.exam.design) |
+| [Mock H404 Paper 2](#eng.mock.h404b) | 70 marks in 1 h 45 min, with its own resource booklet | [Answering H404 papers](#eng.exam.design) |
+| [Mock Eduqas Component 1](#eng.mock.eduqas1) | 140 marks in 2 h 45 min | [Answering Eduqas Electronics papers](#eng.exam.electronics) |
+| [Mock Eduqas Component 2](#eng.mock.eduqas2) | 140 marks in 2 h 45 min | [Answering Eduqas Electronics papers](#eng.exam.electronics) |
 
 ## Study paths
 
@@ -226,7 +230,7 @@ Work through the chapters alongside your school course, and finish with the guid
 | Year 12 to 13 | [Mechanisms](#eng.mechanics), [Circuit analysis](#eng.electrical), [AC circuits](#eng.acpower), [Motors](#eng.motors), [Electronics](#eng.electronics), [Op-amps](#eng.opamps), [Microcontrollers](#eng.micro), [Sensors](#eng.sensors), [Signals](#eng.signals), [Control](#eng.control) |
 | Year 13 | [Why things break](#eng.failure), [Energy](#eng.energy), [Quality](#eng.quality), [Safety](#eng.safety) |
 | for coursework | [Your own project](#eng.project) |
-| before the exams | [Answering H404 papers](#eng.exam.design) |
+| before the exams | [Answering H404 papers](#eng.exam.design), then the mocks of [Paper 1](#eng.mock.h404a) and [Paper 2](#eng.mock.h404b), timed |
 
 Some chapters that others here need are left out because you need little of them: from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
 
@@ -241,7 +245,7 @@ The order matters here: digital and microcontroller work builds on circuits, tra
 | Component 2 | [Microcontrollers](#eng.micro), [Motors](#eng.motors), then [Digital](#eng.digital), [Signals](#eng.signals) and [Electronics](#eng.electronics) again |
 | Component 1, after Microcontrollers | [Sensors](#eng.sensors) |
 | Component 3 (coursework) | [Your own project](#eng.project) |
-| before the exams | [Answering Eduqas papers](#eng.exam.electronics), [Mixed problems 2](#eng.problems2) |
+| before the exams | [Answering Eduqas papers](#eng.exam.electronics), [Mixed problems 2](#eng.problems2), then the mocks of [Component 1](#eng.mock.eduqas1) and [Component 2](#eng.mock.eduqas2), timed |
 
 Two chapters that others here need are left out: Motors uses only torque, angular speed and power = torque × angular speed from [Rotating machinery](#eng.rotation), and Sensors uses only strain (change in length divided by length) from [Stress](#eng.stress). In Mixed problems 2, skip the questions on fluids and heat.
 

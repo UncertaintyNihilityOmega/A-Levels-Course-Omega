@@ -7,7 +7,7 @@ text = open(os.path.join(root, "chapters", "eng.overview.md"), encoding="utf-8")
 tmap = text[text.index("## The topic map"):text.index("## Study paths")]
 rows = [re.match(r"\| \[[^\]]+\]\(#([\w.]+)\)", l) for l in tmap.splitlines()]
 rows = [m.group(1) for m in rows if m]
-assert len(ids) == 49, len(ids)
+assert len(ids) == 53, len(ids)
 assert sorted(rows) == sorted(ids), (set(ids) - set(rows), set(rows) - set(ids))
 assert rows == ids, "topic map is not in course order"
 # every chapter in the progress parts appears in the qualification table

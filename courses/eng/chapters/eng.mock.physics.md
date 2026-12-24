@@ -607,3 +607,5 @@ Trap: the ship moves while it waits. \(660\,\mathrm m\) is where it is when the 
 Enter your marks, and the page lists the chapters to revise. For each miss, write one line in your error list: did not know, slipped, or ran out of time. Then try the questions again a few days later without looking at the solutions. The [ESAT guide](#eng.exam.esat) explains what to do with each kind of miss.
 
 This module is practice. It does not give a score on the real scale, so do not turn your mark into one.
+
+Next: [Mock H404 Paper 1: Principles of Design Engineering](#eng.mock.h404a)
