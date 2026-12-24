@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P16 · eng.what 5425 w, eng.routes 3287 w, eng.university 5357 w (six interview problems); check and phone pass; no widgets; reviewer: see packages/P16.md notes (web-checked facts not yet in FACTS.md, incl. Level 7 apprenticeship funding limit)
+Last: 2026-12-24 · WRITE P17 · eng.problems (7,650 words, 21 set problems + 3 open, 10 figs) and eng.problems2 (7,400 words, 21 + 3, 8 figs); no widgets; check and phone pass. Reviewer: word counts a little under the 8,000 estimate; figures from data/eng.problems.figs.py and data/eng.problems2.figs.py; all device and price data is invented inside the questions; C4 uses 15 V/12 V to avoid repeating the eng.electronics 12 V supply
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -21,8 +21,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P14: reviewed 2026-12-24
 - P15: written 2026-12-24
 - P16: written 2026-12-24
-- P17: writing 2026-12-24
-- P18: open
+- P17: written 2026-12-24
+- P18: writing 2026-12-24
 - P19: open
 - P20: open
 - READER: open

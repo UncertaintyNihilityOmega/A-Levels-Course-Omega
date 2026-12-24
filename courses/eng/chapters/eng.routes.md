@@ -158,6 +158,8 @@ A paid job with training that leads to a degree (Level 6) or a master's degree (
 
 You are an employee. Your time is split between work and university study, often one day a week or in blocks of weeks. The employer and government pay the training, so you pay no tuition fees. You finish with a degree, several years of experience and usually an offer of work.
 
+Age matters at Level 7. In England, a Level 7 apprenticeship that starts from 1 January 2026 is government-funded only if you are 16 to 21 when you start (22 to 24 if you are a care leaver or have an Education, Health and Care plan, known as an EHC plan). So it is open to a school leaver but hard to come back to later. Level 6 has no such limit. Funding rules change, so read the current position on the official page, [DfE Update, 28 May 2025](https://www.gov.uk/government/publications/dfe-update-28-may-2025/dfe-update-further-education-28-may-2025), before you plan around it.
+
 You apply to an **employer**, not to a university, so competition can be strong and places are limited. Applications often open many months before the start date, and some employers close early once they have enough applicants. [Applying for engineering](#eng.university) walks through the tests and interviews.
 
 ### HNC and HND
