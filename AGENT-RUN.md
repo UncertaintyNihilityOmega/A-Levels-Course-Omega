@@ -50,10 +50,10 @@ awake (Windows: Sleep "Never" when plugged in).
   |---|---|---|
   | Reader batch | 8 | 4–7, once 13 |
   | FIX round | 8 | 1–10 (about 20 items: 1–2) |
-  | WRITE a package | 14 | 7–12 |
+  | WRITE a package | 14 | 7–12; Dec 24 (Sonnet, 9 packages): 5–8 |
   | FIX + WRITE | 18 | about 10–14 |
   | REVIEW FINAL | 14 | 8–14 |
-  | REVIEW (4 packages) | 20 | 12, 19 |
+  | REVIEW (4 packages) | 20 | 12, 19; Dec 24: 10 |
   | REVIEW, short (up to 3 packages, or named sections) | 12 | 5, 6 (Dec 24) |
   | LEAD | 37 | 17, 37 |
 
