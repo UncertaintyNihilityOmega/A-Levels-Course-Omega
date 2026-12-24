@@ -2,7 +2,7 @@
 @title Manufacturing processes
 @level a2
 @paper H404 section 7 · BTEC Unit 2 (B3) · First-year manufacturing
-@time 8–10 hours
+@time 9–11 hours
 @summary A drawing is not a product until someone can make it. You will learn how materials are cast, formed, moulded, machined, joined and printed, how circuit boards and composites are built, and how to choose a process by shape, material, tolerance, quantity and cost.
 
 :::why
@@ -756,6 +756,51 @@ A shape that a material is bent or laid over to give it that shape.
 **Decision.** A batch of more than 60 justifies it. A jig also makes the holes match from part to part, which is worth money in assembly.
 :::
 
+## Design for manufacture and stock sizes
+
+:::def Design for manufacture (DFM)
+Shaping a product from the start so that it can be made and assembled easily, reliably and at low cost with the chosen processes.
+:::
+
+You have met the rules one at a time. DFM gathers them. Take a desk lamp.
+
+- **Fewer parts:** a one-piece moulded base replaces three glued pieces, so there is less to buy, store and assemble.
+- **Standard parts:** buy screws, bearings, switches and plugs in common sizes instead of making special ones.
+- **Draft and even walls:** slope moulded walls so they release, and keep wall thickness even so they cool without sinking.
+- **Easy assembly:** parts that fit only one way, go together from one direction and snap or screw without awkward tools.
+- **Stock sizes:** design around the sizes that material is sold in.
+
+### Stock forms and sizes
+
+:::def Stock form
+The standard shape in which a material is bought and then cut or formed: sheet, bar, tube or section.
+:::
+
+- **Sheet:** flat material, such as steel, aluminium or plywood, sold in fixed thicknesses and sheet sizes (a common plywood sheet is 2440 mm × 1220 mm).
+- **Bar:** long solid lengths, round, square, flat or hexagonal.
+- **Tube:** hollow lengths, round, square or rectangular.
+- **Section:** long lengths with a special shape, such as angle, channel or I-beam.
+
+Choose a size that the supplier stocks. A shaft designed at 25 mm can be cut from 25 mm bar; one designed at 26.3 mm must be machined down from 30 mm, wasting metal and time.
+
+**Nesting** means arranging the shapes to be cut on a sheet so that as little as possible is wasted. Turning a shape, or fitting a small part into a gap, can save much material. Laser-cutting software does this automatically.
+
+:::eg A lamp maker cuts side panels 450 mm × 350 mm from plywood sheets 2440 mm × 1220 mm. Ignoring the width of the saw cut, find the best layout and the percentage of the sheet wasted.
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 376" role="img" aria-label="Two drawings of a sheet 2440 mm by 1220 mm. Layout A, with the 450 mm side along the length, holds 5 columns and 3 rows of panels, 15 parts. Layout B, with the 350 mm side along the length, holds 6 columns and 2 rows, 12 parts. The unused strips are waste."><text class="tl" x="15" y="19">A: 450 mm along the length, 15 parts</text><rect class="fp s-ink sw2" x="15" y="28" width="310" height="155"/><rect class="fm2 s-acc sw1" x="15" y="28" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="15" y="72.5" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="15" y="116.9" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="72.2" y="28" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="72.2" y="72.5" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="72.2" y="116.9" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="129.3" y="28" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="129.3" y="72.5" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="129.3" y="116.9" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="186.5" y="28" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="186.5" y="72.5" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="186.5" y="116.9" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="243.7" y="28" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="243.7" y="72.5" width="57.2" height="44.5"/><rect class="fm2 s-acc sw1" x="243.7" y="116.9" width="57.2" height="44.5"/><text class="tl" x="15" y="207">B: 350 mm along the length, 12 parts</text><rect class="fp s-ink sw2" x="15" y="216" width="310" height="155"/><rect class="fm2 s-acc sw1" x="15" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="15" y="273.2" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="59.5" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="59.5" y="273.2" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="103.9" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="103.9" y="273.2" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="148.4" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="148.4" y="273.2" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="192.9" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="192.9" y="273.2" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="237.3" y="216" width="44.5" height="57.2"/><rect class="fm2 s-acc sw1" x="237.3" y="273.2" width="44.5" height="57.2"/></svg><figcaption>The same 450 mm by 350 mm panels on a 2440 mm by 1220 mm sheet. Turning them decides how many fit; blank areas are waste.</figcaption></figure>
+:::
+
+**Layout A** (450 mm along the length): \(2440 \div 450 = 5.4\), so 5 across, and \(1220 \div 350 = 3.5\), so 3 down: \(5 \times 3 = 15\) panels. [M1]
+
+**Layout B** (350 mm along the length): \(2440 \div 350 = 7.0\), but \(7 \times 350 = 2450\) is just over, so 6 across, and \(1220 \div 450 = 2.7\), so 2 down: \(6 \times 2 = 12\). [M1]
+
+**Choose A.** Area of sheet \(= 2440 \times 1220 = 2\,976\,800\,\mathrm{mm^2}\). Area of panels \(= 15 \times 450 \times 350 = 2\,362\,500\,\mathrm{mm^2}\). [M1]
+
+Waste \(= \dfrac{2\,976\,800 - 2\,362\,500}{2\,976\,800} \times 100 = 20.6\%\). [A1]
+
+**Check.** Layout B would waste 36.5%. A saw cut of a few millimetres would reduce these counts slightly, so check real layouts with the saw width included.
+:::
+
 ## Choosing a process
 
 Work through five questions, in order.
@@ -887,6 +932,10 @@ A: (a) \(n = \dfrac{12000 - 200}{18 - 2.50}\) [M1] \(= 761\) parts [A1]. (b) Mac
 Q: [5 marks] ★★ A rectangular blank 40 mm by 25 mm is punched from 2 mm sheet of shear strength 250 MPa. (a) Calculate the punching force. (b) State with a reason whether an 80 kN press is suitable.
 H: The whole perimeter is sheared.
 A: (a) Perimeter \(= 2(40 + 25) = 130\,\mathrm{mm}\) [B1]; \(F = 130 \times 2 \times 250\) [M1] \(= 65\,000\,\mathrm{N} = 65\,\mathrm{kN}\) [A1]. (b) Yes [B1], since 65 kN is below 80 kN, with a margin of 1.23. [B1]
+Q: [7 marks] ★★ Flat blanks 420 mm × 260 mm for a drip tray are cut from a 2000 mm × 1000 mm steel sheet. (a) Find the orientation that gives more blanks. (b) Calculate the percentage of sheet wasted. (c) Suggest two design for manufacture changes for a tray made of five welded pieces.
+A: (a) 420 mm along the length: \(4 \times 3 = 12\) blanks. [M1] 260 mm along the length: \(7 \times 2 = 14\) blanks, so turn them this way. [A1]
+(b) Area used \(= 14 \times 420 \times 260 = 1\,528\,800\,\mathrm{mm^2}\) [M1]; waste \(= (2\,000\,000 - 1\,528\,800)/2\,000\,000 = 23.6\%\) [A1]
+(c) Any three points, one mark each: press the tray from one piece, so there are fewer parts and no welding; use a stock sheet thickness; add radii and draft so it leaves the die; use standard fixings. [B1] [B1] [B1]
 Q: [6 marks] ★★ Describe how surface-mount components are fixed to a PCB in mass production, and explain the purpose of the soak stage of the reflow profile.
 A: Solder paste is printed onto pads through a stencil [B1]; a pick-and-place machine places the components [B1]; the board passes through a reflow oven [B1], where the paste melts and solidifies to form joints [B1]. The soak lets the whole board and parts of different sizes reach a similar temperature [B1] and lets the flux clean the surfaces, so joints form evenly. [B1]
 Q: [8 marks] ★★★ A school needs a batch of 200 storage boxes: 300 mm × 200 mm × 100 mm, open at the top, 3 mm walls. Compare vacuum forming with injection moulding and recommend one, with reasons.
@@ -984,6 +1033,7 @@ A: (a) \(T = (300/v)^4\). A tool change costs \(5 + 2 \times 0.75 = £6.50\) [M1
 - [ ] I can describe PCB assembly: stencil, pick-and-place and reflow.
 - [ ] I can choose a process from shape, material, tolerance, quantity and cost, with a break-even calculation.
 - [ ] I can explain CNC, CAM, robots, jigs, fixtures and formers.
+- [ ] I can apply design for manufacture, name stock forms and sizes, and nest shapes on a sheet and calculate the waste.
 :::
 
 ## Limits of the model
@@ -1001,6 +1051,7 @@ A: (a) \(T = (300/v)^4\). A tool change costs \(5 + 2 \times 0.75 = £6.50\) [M1
 - Welding melts the parts; brazing (above 450 °C) and soldering (below) melt only the filler.
 - Print: count shell, infill and supports; filament length = volume ÷ cross-section.
 - SMT: stencil paste, pick-and-place, reflow, inspect.
+- DFM: fewer and standard parts, draft and even walls, easy assembly, stock sizes. Nest shapes on sheet; waste = (sheet − parts) ÷ sheet.
 - Unit cost \(F/n + V\); break-even \(n = (F_1 - F_2)/(V_2 - V_1)\).
 :::
 

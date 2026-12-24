@@ -85,4 +85,6 @@ eq("chain", 4 * 8, 32)
 # pump decision: standby pump found failed at a check; constant rate has no memory
 eq("failed by 5000", sf(1 - exp(-2e-5 * 5000), 2), 0.095)
 eq("no memory", exp(-2e-5 * 15000) / exp(-2e-5 * 10000), exp(-2e-5 * 5000))
+# freight question (values for the question)
+eq("sea kg", 4 * 10000 * 0.015, 600); eq("air kg", 4 * 10000 * 0.6, 24000); eq("saved", 24000 - 600, 23400)
 print("ok")

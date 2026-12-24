@@ -132,4 +132,14 @@ eq("gp a0", sf((Fg - Rr) / 1600), 5.20); eq("gp drag", sf(0.36 * vs ** 2, 2), 50
 eq("gp F30", sf(100000 / 30, 4), 3333); eq("gp R30", sf(Rr + 324), 481); eq("gp a30", sf((100000 / 30 - Rr - 324) / 1600), 1.78)
 # exact fall with drag v^2
 vt = sqrt(20 * g / 1.0); eq("tanh arg", sf(g * 2.5 / vt, 4), 1.751); eq("tanh v", sf(vt * tanh(g * 2.5 / vt)), 13.2); eq("vt", sf(vt), 14.0)
+# projectiles
+def fly(v, th, h):
+    vx, vy = v * cos(radians(th)), v * sin(radians(th))
+    t = (vy + sqrt(vy**2 + 2 * g * h)) / g
+    return vx, vy, t, vx * t
+vx, vy, t, x = fly(1.5, 0, 0.80); eq("p1 t", sf(t), 0.404); eq("p1 x", sf(x), 0.606)
+vx, vy, t, x = fly(2.0, 20, 0.60); eq("p2 vx", sf(vx, 4), 1.879); eq("p2 vy", sf(vy), 0.684); eq("p2 t", sf(t), 0.426); eq("p2 x", sf(x), 0.801)
+eq("level T", sf(2 * 2.0 * sin(radians(20)) / g), 0.139); eq("level R", sf(4 * sin(radians(40)) / g), 0.262)
+vx, vy, t, x = fly(2.5, 30, 0.45); eq("q vx", sf(vx, 4), 2.165); eq("q vy", sf(vy), 1.25); eq("q t", sf(t), 0.456); eq("q x", sf(x), 0.987)
+eq("q flat t", sf(sqrt(0.90 / g)), 0.303); eq("q flat x", sf(2.5 * sqrt(0.90 / g)), 0.757)
 print("ok")

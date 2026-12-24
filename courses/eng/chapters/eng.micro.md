@@ -274,6 +274,23 @@ Writing `b'11111110'` to TRISB here would make RB0 an output and RB1 an input. T
 
 C is quicker to write and read, and the same code can move to another chip. Assembler shows exactly what the chip does and exactly how long it takes, which is why it is still used for very small chips and for tight timing. Most engineers write C and read assembler when something behaves strangely.
 
+## The tools: IDE and prototyping platforms
+
+:::def Integrated development environment (IDE)
+A program that gathers the tools for writing software in one place: an editor, a compiler, an uploader and aids for finding faults.
+:::
+
+An **electronic prototyping platform** is a ready-made microcontroller board with its software, on which you can try an idea quickly. An **Arduino Uno** board with the **Arduino IDE** is the best-known example; the micro:bit is another. You use the tools in order.
+
+:::steps
+1. **Write** the sketch in the editor.
+2. **Compile** it (in the Arduino IDE, "Verify"): the compiler turns your C into machine code and reports mistakes such as a missing semicolon.
+3. **Upload** it to the chip on the board, over a USB cable.
+4. **Debug** it: find and fix faults by watching what the program does. Printing values to the **serial monitor** (a window on the computer that shows what the board sends back) is the simplest way; some boards also let you pause the program and step through it line by line.
+:::
+
+Before you build anything, a **simulator** such as Tinkercad Circuits lets you draw the circuit, run the code and watch the LEDs and readings on screen. A wrong connection costs nothing there. A simulator is not the real board, though: noise, weak batteries, switch bounce and loose wires may not show up, so test on hardware too.
+
 ## Analogue inputs, functions and loops
 
 A temperature, a light level or a knob position is a voltage that can take any value. `analogRead(pin)` measures it.
@@ -836,6 +853,10 @@ A: `bsf STATUS, RP0` then `movlw b'00000110'` and `movwf TRISB`, then `bcf STATU
 Q: [5 marks] ★★ (a) Choose \(N\) so that the single delay loop takes 0.500 ms at 4 MHz, including the call. (b) State the delay with the same \(N\) at 8 MHz.
 A: (a) 0.500 ms is 500 cycles. [B1] \(3N + 5 = 500\) [M1] so \(N = 165\) [A1]
 (b) Each cycle is 0.5 μs at 8 MHz [B1], so the delay is 0.250 ms [A1]
+Q: [6 marks] ★★ A student will build an automatic plant waterer with an Arduino board. (a) State what an IDE is. (b) Describe the steps from writing the sketch to checking that it works. (c) Give one benefit and one limit of testing the circuit in a simulator first.
+A: (a) A program that brings together an editor, compiler, uploader and tools for finding faults. [B1]
+(b) Write the sketch, compile it to check for errors [B1], upload it to the board [B1], then debug by watching the serial monitor. [B1]
+(c) Benefit: mistakes cost nothing and no parts are damaged. [B1] Limit: real noise, bounce or loose wires may not appear. [B1]
 Q: [8 marks] ★★★ A heater controller runs `heaterOn(); delay(30000); heaterOff();` and also has an over-temperature sensor and a stop button. (a) Explain the hazard. (b) Rewrite the timing with `millis()` so both are checked continually. (c) Suggest one further protection that does not rely on software.
 H: Which inputs can the program read during the 30 s?
 H: Store the time when the heater was switched on, and test three conditions on every pass.
@@ -916,6 +937,7 @@ That is exactly the true elapsed time (100 ms before the wrap and 400 ms after),
 - [ ] I can describe the CPU, clock, memories, ports, timers, ADC, serial links and reset of a microcontroller.
 - [ ] I can turn a task into inputs, outputs, a flowchart and a program, and trace it.
 - [ ] I can write short Arduino sketches with digital and analogue inputs and outputs, conditions, loops and functions.
+- [ ] I can say what an IDE does and how to write, compile, upload, debug and simulate a program for a prototyping board.
 - [ ] I can use PWM, time events with millis() and debounce a switch in software.
 - [ ] I can explain interrupts, give the steps of servicing one, and compare them with polling.
 - [ ] I can read and write simple PIC assembler with TRIS, bit tests, loops and delays, and calculate a delay.
@@ -933,6 +955,7 @@ That is exactly the true elapsed time (100 ms before the wrap and 400 ms after),
 :::recap
 - A microcontroller holds a CPU, clock, flash (program), SRAM (variables), EEPROM (saved settings), ports, timers, ADC and serial links on one chip.
 - A pull-up holds an input HIGH; pressing a button to 0 V reads LOW. Never leave an input floating.
+- IDE: write, compile, upload, debug. Simulate first, then test on real hardware.
 - Arduino: `setup()` once, `loop()` for ever. `analogRead` gives 0–1023 for 0–5 V; `analogWrite` takes 0–255.
 - `=` stores, `==` compares. Integer division throws away fractions.
 - Time with `millis()` rather than `delay()`; accept a switch change only after it has been stable for about 20 ms.

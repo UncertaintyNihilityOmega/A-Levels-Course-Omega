@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · FIX · Eduqas specification audit: 10 items closed. digital: multiplexer and transition gate; electronics: MOSFET pinch-off, holding current/minimum gate terms and capacitor commutation, diac phase control, crossover removal by feedback; opamps: tone controls and audio system; signals: PAM/PPM and radio spectrum; exam.electronics: revision map corrected; electrical: Thevenin already taught. Figures in data/eng.audit.figs.py; study times +1 h for digital, electronics, opamps, signals.
+Last: 2026-12-24 · FIX · OCR H404 audit: 15 items closed in eng.design, safety, quality, dynamics, materials, manufacturing, energy, micro (designers, feasibility, UI, system design, funding, consumer rights, safety law, fair trade, projectiles, materials, DFM and nesting, automation, product testing, eco rules, IDE); figures in data/eng.h404.figs.py; study times raised.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

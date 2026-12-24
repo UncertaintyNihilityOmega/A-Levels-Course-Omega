@@ -2,7 +2,7 @@
 @title The design process
 @level as
 @paper H404 sections 1, 2, 4 and 8 · BTEC Units 3 and 4 · First-year design
-@time 7–9 hours
+@time 9–11 hours
 @summary Good products are not guessed. You will follow one design brief from the first question to the market: research the users, write a specification that can be tested, size a product for real bodies with percentiles, choose between ideas with a decision matrix, plan the work, and protect the result.
 
 :::why
@@ -179,6 +179,42 @@ Some requirements can be checked long before anything is built. A desk must not 
 **Check.** With long feet the edge would need \(118 / 0.050 = 2350\,\mathrm{N}\) to tip it, about the weight of three adults.
 :::
 
+## Is it worth doing? The feasibility study
+
+Before anyone spends real money on an idea, someone should ask whether it can be done and whether it should be.
+
+:::def Feasibility study
+A short, early investigation of whether a proposed product can be made and sold successfully, ending with a decision to go ahead, change the plan or stop.
+:::
+
+It works through a list of questions.
+
+| Area | Question to ask |
+|---|---|
+| Performance | Can it meet the key requirements? |
+| Technical difficulty | Have we the skills and machines to make it? |
+| Materials and components | Can we get enough of them, in stock and on time? |
+| Cost and profit | Will the money coming in exceed the money going out? |
+| Timescale | Can it be ready by the date needed? |
+| Supply and demand | How many will people buy, and can we supply that many? |
+| Similar products | What competes with it, and why choose ours? |
+| Promotion | How will buyers hear about it? |
+| Packaging and appeal | Will it survive delivery and look worth buying? |
+
+:::eg The workshop's enterprise group wants to make and sell the desk lamp it has designed. It would sell at £24. Parts and materials cost £9.50 a lamp, and packaging £1.50. A jig, safety testing and printing cost £1040 in total. A survey suggests about 150 sales. Is it feasible?
+Each lamp leaves \(24 - 9.50 - 1.50 = £13\) towards the fixed costs. [M1]
+
+To cover £1040 the group must sell \(1040 / 13 = 80\) lamps: the **break-even** number. [A1]
+
+At 150 sales the profit is \(150 \times 13 - 1040 = £910\). [A1]
+
+**Judgement.** The money works if at least 80 lamps sell, and the survey suggests well above that. Before going ahead, check the other rows: whether the parts can be bought in time, whether the workshop can solder 150 lamps before the deadline, and how they will be tested for electrical safety. [B1]
+
+**Check.** A survey shows what people say, not what they will pay. At 60 sales the group loses \(1040 - 60 \times 13 = £260\), so order parts in two batches.
+:::
+
+Profit is income minus all the costs. [Quality, cost and production](#eng.quality) shows how to draw the break-even graph.
+
 ## Designing for human bodies
 
 A desk, a handle or a doorway has to fit people, and people differ. Two words are often mixed up.
@@ -297,6 +333,45 @@ For 8 marks or more, examiners usually judge the whole answer by level.
 - **Thorough:** a range of features, linked to different users and conditions, with a judgement ("good for short jobs, but overhead work would still tire the arm because of the battery's weight").
 
 To move up a level, add **because** to each point, and finish with a balanced judgement.
+:::
+
+### Looks and lifestyle
+
+People choose with their eyes as well as their bodies.
+
+:::def Aesthetics
+How a product looks and feels to the senses: its form, colour, texture, proportion and finish.
+:::
+
+Take an electric kettle. **Form** is its overall shape: tall and slim, or round and squat. **Colour** can match a kitchen, or warn (a red switch). **Texture** is how a surface feels: a ribbed handle grips better than a glossy one. **Proportion** is how the sizes of the parts relate: a huge lid on a tiny body looks wrong. **Finish** is the surface treatment, such as brushed steel or gloss paint; it also protects and decides how easy the kettle is to wipe clean. Looks must never fight function: a smooth, shiny handle may look good and slip from a wet hand.
+
+A product also has an **impact on the user's lifestyle**: the way it changes daily habits. A cordless kettle can be filled and carried without a trailing cable. A height-adjustable desk lets a student change posture during a long session. A smartphone puts maps, banking and work in one pocket, and can also keep people checking it at night. Ask who benefits and what habits change, good and bad.
+
+### Controls and screens
+
+The controls of a machine, and the screen of an app, are its **user interface**: everything the user touches or reads to use it. The same rules serve both.
+
+- **Grouping:** put controls that do related jobs together, with a gap between groups.
+- **Order of use:** arrange them in the order they are used, left to right or top to bottom.
+- **Size and spacing:** make common and urgent controls large, and leave space so that a finger cannot press two.
+- **Feedback:** show at once that something happened (a light, a click, a reading on screen).
+- **Consistent symbols and words:** the same symbol always means the same thing, in the usual way (▶ to start, ■ to stop).
+- **Not by colour alone:** add a word or a shape, because many people cannot tell some colours apart.
+
+:::eg Improve the control panel of a microwave oven that has two unlabelled lamps and nine identical small buttons with codes such as "ST" and "DF".
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 250" role="img" aria-label="Two control panels for a microwave oven. Before: two unlabelled lamps and nine identical small round buttons in a square, labelled P plus, P minus, T plus, T minus, M1, M2, DF, ST and SP. After: a display reading 800 W and 2 minutes, a row 1 power with minus and plus buttons, a row 2 time with minus and plus buttons, a large button 3 Start with a triangle, and a Stop button with a square."><text class="tl" x="85" y="18" text-anchor="middle">before</text><text class="tl" x="255" y="18" text-anchor="middle">after</text><rect class="f1 s-ink sw1" x="8" y="26" width="154" height="216"/><rect class="f1 s-ink sw1" x="178" y="26" width="154" height="216"/><circle class="fm s-ink sw1" cx="64" cy="48" r="5"/><circle class="fm s-ink sw1" cx="106" cy="48" r="5"/><text class="ts" x="85" y="72" text-anchor="middle">two lamps</text><circle class="f2 s-ink sw1" cx="40" cy="96" r="10"/><text class="tl" x="40" y="121" text-anchor="middle">P+</text><circle class="f2 s-ink sw1" cx="85" cy="96" r="10"/><text class="tl" x="85" y="121" text-anchor="middle">P−</text><circle class="f2 s-ink sw1" cx="130" cy="96" r="10"/><text class="tl" x="130" y="121" text-anchor="middle">T+</text><circle class="f2 s-ink sw1" cx="40" cy="144" r="10"/><text class="tl" x="40" y="169" text-anchor="middle">T−</text><circle class="f2 s-ink sw1" cx="85" cy="144" r="10"/><text class="tl" x="85" y="169" text-anchor="middle">M1</text><circle class="f2 s-ink sw1" cx="130" cy="144" r="10"/><text class="tl" x="130" y="169" text-anchor="middle">M2</text><circle class="f2 s-ink sw1" cx="40" cy="192" r="10"/><text class="tl" x="40" y="217" text-anchor="middle">DF</text><circle class="f2 s-ink sw1" cx="85" cy="192" r="10"/><text class="tl" x="85" y="217" text-anchor="middle">ST</text><circle class="f2 s-ink sw1" cx="130" cy="192" r="10"/><text class="tl" x="130" y="217" text-anchor="middle">SP</text><rect class="fp s-ink sw1" x="192" y="36" width="126" height="34"/><text class="tl tb" x="255" y="58" text-anchor="middle">800 W · 2:00</text><rect class="f2 s-ink sw1" x="188" y="94" width="32" height="26"/><text class="tl" x="204" y="111.5" text-anchor="middle">−</text><rect class="f2 s-ink sw1" x="290" y="94" width="32" height="26"/><text class="tl" x="306" y="111.5" text-anchor="middle">+</text><text class="tl" x="255" y="111.5" text-anchor="middle">1 power</text><rect class="f2 s-ink sw1" x="188" y="132" width="32" height="26"/><text class="tl" x="204" y="149.5" text-anchor="middle">−</text><rect class="f2 s-ink sw1" x="290" y="132" width="32" height="26"/><text class="tl" x="306" y="149.5" text-anchor="middle">+</text><text class="tl" x="255" y="149.5" text-anchor="middle">2 time</text><rect class="fm2 s-acc sw2" x="192" y="170" width="126" height="34"/><text class="tl" x="255" y="191.5" text-anchor="middle">3 Start ▶</text><rect class="f2 s-ink sw1" x="192" y="212" width="126" height="22"/><text class="tl" x="255" y="227.5" text-anchor="middle">Stop ■</text></svg><figcaption>The same microwave oven controls, before and after. After: a display shows what is set, related buttons are grouped and numbered in order of use, and Start and Stop carry both a word and a shape.</figcaption></figure>
+:::
+
+**Faults.** The codes must be learned, the buttons are all alike, and lamps alone do not say what is set. [B1]
+
+**Grouping and order.** Put power first, then time, then Start, top to bottom, with a gap between the groups. [B1]
+
+**Size and feedback.** Make Start large and Stop separate from it, and add a display that shows the power and time, with a beep at the end. [B1] [B1]
+
+**Symbols and colour.** Label Start and Stop with words and shapes, not red and green lamps alone. [B1]
+
+**Check.** Ask a first-time user to heat a cup of water without help, and time them. An interface is only proved by watching it used.
 :::
 
 ## Create: generating and developing ideas
@@ -463,6 +538,32 @@ Looking at a product as a set of connected parts with inputs, processes and outp
 
 For concept B: the **input** is hand force and turning; the **process** is the gears and screws; the **output** is the change of height. The user watching the height is feedback, and the loop [Control systems and feedback](#eng.control) makes automatic. Systems thinking also asks what the desk connects to: the floor, power sockets, the soldering iron's cable, the cleaner's mop.
 
+### System design
+
+When a product has electronics and software, its design is split into three smaller jobs. Take a smart room thermostat, the kind you can set from a phone app.
+
+| Sub-task | The question it answers | For the thermostat |
+|---|---|---|
+| **User-interface design** | What does the user see and do? | shows room and set temperature; a dial or app button changes the set temperature; a symbol shows when heating is on |
+| **Data design** | What is stored, and in what form? | current and set temperature (numbers in °C); a weekly timetable (times with temperatures); heating on or off (a yes/no value); a log of readings |
+| **Process design** | What happens to the data? | read the sensor, compare with the set temperature, switch the boiler on or off, save the reading, then repeat |
+
+The three fit together: a screen can only show what the data holds, and the process needs both. To stop the boiler switching on and off every few seconds, the process uses two thresholds, called hysteresis, as in [Control systems and feedback](#eng.control).
+
+### Working together online
+
+Design teams are often spread across places. **Online collaboration** lets them work on one shared model held on a server, not on copies sent by email. A cloud CAD program such as Onshape shows the ideas.
+
+:::def Version control
+Keeping a record of every saved change to a file or model, with who made it and when, so that any earlier version can be recovered.
+:::
+
+- **Version control:** the team can go back to an earlier state, or try an idea on a separate **branch** (a copy of the history) without spoiling the main design.
+- **Working at the same time:** several designers can edit the same part or assembly at once, and each sees the others' changes.
+- **Comments from stakeholders:** a client or technician can open a shared link, view the model and pin a comment to the exact feature, without being able to change it.
+
+The costs: it needs an internet connection, and someone must control who may see and edit the model.
+
 ### Circular economy
 
 As in [Energy systems and sustainability](#eng.energy), a circular economy keeps products and materials in use. For the desk: use bolts instead of glue so that it can be repaired and taken apart, choose few materials, make worn parts (top, feet) replaceable, and plan where the steel goes at the end. Designing for disassembly is cheapest at this stage.
@@ -536,6 +637,54 @@ Six sigma: \(2 \times 3.4 = 6.8\), about 7 faulty holes. [A1]
 **Check.** The effort to reach six sigma costs money, so it is worth it where one fault is expensive or dangerous, such as brake parts.
 :::
 
+## Designers and movements that changed products
+
+A **movement** is a group of designers who share ideas about what good design is. Knowing a few cases gives you evidence for a long answer: each has an idea, a product and an effect.
+
+### The Arts and Crafts movement
+
+This British movement of the late 19th century, much influenced by the designer William Morris, took its name from the Arts and Crafts Exhibition Society, founded in London in 1887.
+
+- **Idea:** objects should be honestly made, with good materials and skilled handwork, not cheap, over-decorated factory copies.
+- **Product:** wallpapers and furniture sold by Morris's firm, Morris & Co.
+- **Effect:** it aimed to give workers a more varied job, making a thing from start to finish, and it influenced later European modern design. Careful handwork cost more, so many of its goods were beyond ordinary buyers.
+
+### The Bauhaus
+
+The Bauhaus was a German school of art, craft and design, founded by the architect Walter Gropius in Weimar in 1919. It moved to Dessau in 1925 and was closed in 1933 under pressure from the Nazis.
+
+- **Idea:** join art with industry, so that well-designed goods can be made by machine.
+- **Product:** Marcel Breuer's chairs made from bent steel tube, from the mid-1920s.
+- **Effect:** plain forms and industrial materials suited mass production, and shaped much later furniture and architecture.
+
+### Ford and the moving assembly line
+
+In 1913 Henry Ford's company started a moving assembly line at its Highland Park factory near Detroit, to build the Model T car.
+
+- **Idea:** bring the work to the worker, who does one small task over and over.
+- **Product:** the Model T, whose assembly time fell from about 12 hours to about 1 hour 30 minutes.
+- **Effect:** the price fell from $825 in 1908 to $260 by 1925, so many more people could own a car. The work was repetitive, many workers left, and in 1914 Ford offered $5 a day to keep them. More cars also meant more fuel burnt and more pollution.
+
+### Dieter Rams
+
+Rams was head of design at the German maker Braun from 1961. He later set out **ten principles of good design**: for example, good design is long-lasting, environmentally friendly and "as little design as possible".
+
+- **Idea:** remove everything that does not help the user.
+- **Product:** the Braun SK 4 record player and radio (1956, with Hans Gugelot), with its plain case and clear lid; and the 606 shelving system for Vitsoe (1960).
+- **Effect:** clear, quiet products that are easy to understand; a case for keeping things a long time rather than replacing them for fashion.
+
+### James Dyson
+
+The engineer and designer of the story above.
+
+- **Idea:** use a spinning flow of air (a **cyclone**) to fling dust out of the air, and test prototype after prototype.
+- **Product:** the DC01 bagless vacuum cleaner, on sale in 1993.
+- **Effect:** users no longer had to buy and throw away dust bags. It also showed that engineering can be a selling point, with the cyclone on view.
+
+:::exam Using a case in a long answer
+Do not tell the whole history. Use one case to support a point, in four moves: **name** it, give the **idea**, show a **product**, then state the **effect** and link it to the question. "Ford's moving line cut the cost of a car by splitting the work into small tasks, but made the work dull: a gain for buyers and a cost for workers." Finish with a judgement.
+:::
+
 ## Protecting ideas: intellectual property
 
 A new idea can be copied. The law gives some protection to creations of the mind.
@@ -582,6 +731,18 @@ The earlier date applies: the right ends at the **end of 2039**. [A1]
 **Check.** Selling soon after creating gives a shorter life than 15 years, as expected.
 :::
 
+### Consumer rights
+
+Buyers have rights too. Under the **Consumer Rights Act 2015**, goods that a trader sells to a consumer (a private buyer) must be:
+
+- **of satisfactory quality:** what a reasonable person would expect, including safety, finish and durability;
+- **fit for purpose:** able to do their job, including a job you told the seller you wanted them for;
+- **as described:** matching the description, or the sample shown.
+
+If goods fail these tests, the buyer has rights against the seller, such as a refund, repair or replacement. These apply whatever a warranty says.
+
+Copies and fake marks harm buyers. A copied charger may leave out safety parts and overheat, and a false UKCA or CE mark tells the buyer that it meets the law when nobody has shown that it does. The honest maker also loses sales and reputation, which is why intellectual property and consumer rights support each other.
+
 ## Into the market
 
 ### The product life cycle
@@ -622,7 +783,31 @@ Innovation is more than invention: an invention that nobody can make or buy has 
 - **Incremental innovation:** small steady improvements to an existing product.
 - **Radical or disruptive innovation:** a new way of doing the job that changes a whole market.
 
-An enterprising team can pay for development with its own money, a bank loan, grants, investors or **crowdfunding**, where many people pay in advance. It can make the product itself or **license** the patent to another company in return for a fee or a share of sales. Universities often start **spin-out** companies to take research to market.
+A person who sets up a business and takes the financial risk of bringing an idea to market is an **entrepreneur**, as James Dyson did with his vacuum cleaner.
+
+Research comes in two kinds as well. **Blue-sky research** follows curiosity with no product in mind: the isolation of graphene, in [Materials and their structure](#eng.materials), began that way. Incremental innovation starts from a product and a known problem. Blue-sky work is slow and risky, but it can open whole new markets.
+
+An enterprising team needs money to develop an idea.
+
+- **Its own savings, a bank loan or a grant.** A loan must be repaid with interest; a grant usually need not be.
+- **Crowdfunding:** many people each give a small amount, often paying for the product before it is made. It tests demand, and the team usually keeps control.
+- **Venture capital:** investors put in a large sum in exchange for a **share** of the company. They expect it to grow fast, and they usually gain a say in decisions.
+
+:::def Venture capital
+Money invested in a young business that is expected to grow quickly, in exchange for a share of its ownership.
+:::
+
+A team can also form a **commercial partnership** with another firm, for example a maker or a shop chain, sharing the cost, the skills and the risk. It can make the product itself or **license** the patent to another company in return for a fee or a share of sales. Universities often start **spin-out** companies to take research to market.
+
+### Marketing, trends and brands
+
+**Social media** has changed how products are sold. Firms can show a product in short videos, aim adverts at particular groups, pay **influencers** (people with many followers) to use it, launch a crowdfunding campaign and read buyers' comments. Those comments are cheap research, but the loudest voices may not be typical users.
+
+Design also follows what is around it.
+
+- **Trends** (what is popular now) affect colours, shapes and features. A product that chases a trend may soon look dated.
+- **Style** is the recognisable look of a design. It should suit the users and where the product is used.
+- **Branding** is the name, logo and consistent look that make a firm's products recognisable. A new product must fit the family: Dyson's cleaners show their cyclones.
 
 :::eg A firm sells a desk lamp. Sales were 800, 2600, 5100, 5300, 4200 and 3100 units in six years. Which stage is it in, and what would you suggest?
 Sales rose steeply, levelled off near 5300 and are now falling year after year, so it is in **decline**. [B1]
@@ -715,6 +900,32 @@ H: A patent lasts up to 20 years from filing; renewal starts at the fourth anniv
 A: (a) Up to 1 March 2047 [B1] if renewed; the first renewal is due from the fourth anniversary, 1 March 2031, by the end of that month. [B1]
 
 (b) Creation: end of \(2026 + 15 = 2041\) [M1]. Sale: end of \(2028 + 10 = 2038\) [M1]. It ends at the end of 2038. [A1]
+Q: [6 marks] ★★ Choose one designer or design movement you have studied and explain how it influenced products, industry or people.
+A: Model answer (Ford). Ford's company started a moving assembly line in 1913 [B1], splitting the work into small tasks done in turn [B1]. It built the Model T far faster [B1], so the price fell and many more people could own a car [B1]. The work was repetitive and many workers left [B1]. Judgement: a large gain for buyers and industry, at a cost to workers' job satisfaction and, with many more cars, to the environment. [B1] (Any other case marked the same way: idea, product, effects, judgement.)
+Q: [6 marks] ★★ A group plans to sell 500 bicycle lights at £12 each. Parts and packaging cost £7 a light, and tooling and testing £3000. (a) Calculate the profit or loss at 500 sales. (b) Find the number needed to break even. (c) State two other questions a feasibility study should ask.
+A: (a) \(500 \times (12 - 7) - 3000\) [M1] \(= -£500\), a loss of £500 [A1]
+
+(b) \(3000 / 5\) [M1] \(= 600\) lights [A1]
+
+(c) Any two: can the lights be made with the skills and machines available; can the parts be got in time; who will buy them and how many; what competes with them; how will they be promoted. [B1] [B1]
+Q: [6 marks] ★★ A washing machine has 14 identical small buttons with tiny labels, and only a red and a green lamp to show its state. Suggest three improvements to the user interface and explain each.
+A: Any three, two marks each. Group the programme, temperature and spin buttons [B1], so the user finds the right set quickly. [B1] Larger labels with words and symbols [B1], so people with poor sight can read them. [B1] A screen or words that show the stage and time left [B1], giving feedback that does not rely on colour. [B1] (Also: make Start large and set apart; arrange controls in order of use.)
+Q: [6 marks] ★★ A team designs a smart kitchen scale with a phone app. (a) Give one decision for each of user-interface design, data design and process design. (b) State two advantages of working on one shared online CAD model. (c) State what version control allows.
+A: (a) Interface: show the weight in large digits with the unit. [B1] Data: store the weight as a number in grams, and recipes as lists. [B1] Process: read the sensor, subtract the empty-bowl weight (tare), and update the display. [B1]
+
+(b) Any two: several people can work at once; everyone sees the latest model; stakeholders can comment on features. [B1] [B1]
+
+(c) Going back to an earlier saved version of the model. [B1]
+Q: [5 marks] ★★ An inventor has a prototype folding cycle helmet and no money. (a) Explain one difference between crowdfunding and venture capital. (b) Suggest one way social media could help. (c) Explain the difference between blue-sky research and incremental innovation.
+A: (a) Crowdfunding collects many small payments, often for the product in advance, and the inventor usually keeps control. [B1] Venture capital gives a large sum for a share of the company, and the investors gain a say. [B1]
+
+(b) Any one: show the helmet folding in a short video to reach cyclists; read comments to improve it; launch a crowdfunding campaign. [B1]
+
+(c) Blue-sky research follows curiosity with no product in mind. [B1] Incremental innovation makes small improvements to an existing product. [B1]
+Q: [4 marks] ★★ A shopper buys a kettle described as "1.7 litre, stainless steel". (a) State the three things the Consumer Rights Act 2015 requires of the goods. (b) Explain one way a copy with a false UKCA mark could harm a buyer.
+A: (a) Satisfactory quality, fit for purpose and as described. [B1] [B1] [B1]
+
+(b) It may not have been made safely, for example it may overheat, because the mark claims a check of the legal requirements that was never made. [B1]
 Q: [8 marks] ★★★ Discuss the ergonomic features a designer should consider for a pair of garden shears (hedge clippers) used for long periods.
 H: Think about the hands, the forces, the posture and different users.
 H: For each point, say what the feature is, what it does for the user and why it matters.
@@ -809,12 +1020,17 @@ A: (a) \(T_A = 5w_c + w_e + 28 + 20\) and \(T_B = 3w_c + 4w_e + 28 + 16\) [M1], 
 - [ ] I can describe an iterative design process of explore, create and evaluate, and say why it loops.
 - [ ] I can research context, users and stakeholders with interviews, observation, focus groups, market research and SWOT.
 - [ ] I can write a measurable specification with a number and a test for each requirement.
+- [ ] I can carry out a feasibility study, including a break-even and profit check, and reach a judgement.
+- [ ] I can consider aesthetics, lifestyle and the layout of controls and screens, and improve a control panel.
+- [ ] I can describe user-interface, data and process design and how online collaboration works.
+- [ ] I can use a designer or movement (idea, product, effect) as evidence in a long answer.
 - [ ] I can generate and develop ideas with morphological charts, annotated sketches, models, CAD and CAE.
 - [ ] I can compare concepts with a weighted decision matrix and test how sensitive the winner is.
 - [ ] I can use percentiles of body data, choose the right end of the range and design inclusively.
 - [ ] I can explain user-centred design, systems thinking, the circular economy, critical path analysis, scrum and six sigma.
 - [ ] I can tell a patent, a registered design, design right, a trade mark and copyright apart.
-- [ ] I can describe a product's market life cycle, enterprise and routes to innovation.
+- [ ] I can describe a product's market life cycle, enterprise, funding, marketing and routes to innovation.
+- [ ] I can state a buyer's rights under the Consumer Rights Act 2015 and why copies and fake marks harm buyers.
 :::
 
 ## Limits of the model
@@ -834,7 +1050,12 @@ A: (a) \(T_A = 5w_c + w_e + 28 + 20\) and \(T_B = 3w_c + 4w_e + 28 + 16\) [M1], 
 - Choose with a weighted matrix, then test its sensitivity: \(\Delta = (T_W - T_R)/(s_{Rk} - s_{Wk})\).
 - Critical path: longest chain; float = latest start − earliest start.
 - Patent (how it works), registered design and design right (appearance and shape), trade mark (brand), copyright (works).
-- Market life cycle: introduction, growth, maturity, decline. Innovation comes by market pull or technology push.
+- Market life cycle: introduction, growth, maturity, decline. Innovation comes by market pull or technology push, incremental or radical; blue-sky research has no product in mind. Entrepreneurs fund ideas with loans, crowdfunding, venture capital (for a share) or partnerships.
+- Feasibility study: can it be made and sold? Check performance, difficulty, stock, cost and profit, time, demand, rivals, promotion and packaging.
+- Aesthetics: form, colour, texture, proportion, finish. Controls: group, order of use, size and spacing, feedback, consistent symbols, not colour alone.
+- System design: user interface, data, process. Shared cloud CAD gives version control, simultaneous work and comments.
+- Cases: Arts and Crafts (honest handwork), Bauhaus (art with industry), Ford (moving line), Rams (less but better), Dyson (cyclone, prototypes).
+- Consumer Rights Act 2015: satisfactory quality, fit for purpose, as described.
 :::
 
 :::links

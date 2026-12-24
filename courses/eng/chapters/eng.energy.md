@@ -2,7 +2,7 @@
 @title Energy systems and sustainability
 @level a2
 @paper H404 sections 3.1, 3.2 and 3.5 · First-year degree: sustainability
-@time 8–10 hours
+@time 9–11 hours
 @summary How electricity is generated, moved, balanced and stored, what each way of making it costs the planet, and how engineers measure the carbon in a product from raw material to scrap. You will size wind, water and solar devices and storage, and test green claims with numbers.
 
 :::why
@@ -515,6 +515,38 @@ That matches about 20 homes' yearly electricity [B1]
 **Check.** A 95% saving is why aluminium scrap is valuable, and why mixing alloys, which limits what recycled metal can be used for, matters.
 :::
 
+### Recycling and up-cycling
+
+:::def Up-cycling
+Turning a used product or waste material into something of higher value, without first breaking it down into raw material.
+:::
+
+Freitag makes bags from used lorry tarpaulins: the sheet is cut and sewn, not melted. **Recycling** breaks a thing down into material, which takes more energy, and some materials lose quality each time (**down-cycling**, such as drinks bottles becoming lower-grade fibre). On the waste hierarchy, up-cycling sits with reuse, so it usually ranks above recycling. Its limits: supply of the same waste is small and irregular, each piece differs, much hand work is needed, and the product may be hard to recycle afterwards.
+
+### Eco-materials
+
+:::def Eco-material
+A material chosen because its production, use or disposal harms the environment less than the usual alternative.
+:::
+
+| Kind | Example | Limit |
+|---|---|---|
+| Recycled | recycled PET from bottles, recycled aluminium | supply and quality vary; contamination |
+| Bio-based (made from plants) | PLA plastic from maize starch, used in 3D printing | needs farmland; "bio-based" does not mean it rots in a garden |
+| Certified timber | FSC-certified wood from managed forests | still needs transport and finishing; only as good as the checks |
+
+No material is "green" by name. Check its whole life with a life-cycle assessment.
+
+### Rules and incentives
+
+Governments push designers with rules they must follow and money that rewards good choices. A **directive** is a European Union law that each member country turns into its own rules; the UK's electrical waste and hazardous substance regulations began that way. These are the ones to know.
+
+- **WEEE** (Waste Electrical and Electronic Equipment) Regulations: makers and importers must register and help pay for collection and recycling, and mark products with a crossed-out wheeled bin so that they do not go in ordinary waste. Shops must take back old items in certain cases.
+- **RoHS** (Restriction of Hazardous Substances) Regulations: electrical and electronic products must contain no more than tiny set amounts of certain harmful substances, including lead, mercury and cadmium.
+- **Energy labels:** washing machines, fridges, televisions, lamps and some other products show an energy efficiency class, on a scale from A to G for many of them, so buyers can compare.
+- **Grants:** in England and Wales the Boiler Upgrade Scheme gives a grant towards a heat pump (£7,500 in 2026, more for homes heated by oil).
+- **Taxes:** the Plastic Packaging Tax charges packaging with less than 30% recycled plastic (£228.82 a tonne from April 2026).
+
 ## Judging a claim
 
 Adverts and reports are full of claims. Test each one:
@@ -623,6 +655,11 @@ Q: [6 marks] ★★ A manufacturer claims its new packaging "halves our carbon".
 A: Old: \(0.120 \times 1.0 \times 1000 + 30 = 150\,\mathrm{g}\) [M1] [A1]
 New: \(0.060 \times 3.0 \times 1000 + 20 = 200\,\mathrm{g}\) [M1] [A1]
 The new pouch emits 33% **more**, not half [B1]; the claim may only count mass or transport, and ignores the higher factor of plastic [B1].
+Q: [6 marks] ★★ A firm designs a cordless kettle in a new, recycled-plastic casing. (a) State what the WEEE Regulations and the RoHS Regulations ask of it. (b) Give one incentive or label that could affect its design or sales. (c) Explain the difference between up-cycling and recycling. (d) Give one limit of a recycled material.
+A: (a) WEEE: the maker must register and help pay for collection and recycling, and mark the product with the crossed-out bin. [B1] RoHS: keep certain harmful substances such as lead and mercury within tiny set limits. [B1]
+(b) Any one: an energy label; a tax on packaging with less than 30% recycled plastic; a grant for an efficient product. [B1]
+(c) Up-cycling makes something of higher value without breaking the item down [B1]; recycling turns it back into material to make new things. [B1]
+(d) Its supply or quality can vary, or it can be contaminated. [B1]
 :::
 
 :::try Stretch for A*
@@ -701,6 +738,7 @@ A: (a) \(\omega = 7.0 \times 10/40 = 1.75\,\mathrm{rad\,s^{-1}}\) [M1], 16.7 rev
 - [ ] I can explain how a grid keeps balance, and size pumped hydro, battery, hydrogen or heat storage.
 - [ ] I can do a simple life-cycle assessment and an embodied-carbon calculation.
 - [ ] I can apply the circular economy, design for disassembly and the waste hierarchy to a product.
+- [ ] I can compare up-cycling with recycling, weigh eco-materials, and name the WEEE and RoHS rules, energy labels, grants and taxes that shape products.
 - [ ] I can judge a claim about sustainability with numbers.
 :::
 
@@ -718,6 +756,7 @@ The one-day grid model used a single demand curve, a chosen wind and solar day, 
 - Storage: energy, power, C-rate and round trip; pumped hydro, batteries, hydrogen, heat.
 - Embodied and operational carbon; carbon payback; LCA with a functional unit.
 - Waste hierarchy: prevent, reuse, recycle, recover, dispose. Design for disassembly.
+- Up-cycling adds value without breaking down; recycling returns to material. Eco-materials have limits. WEEE, RoHS, energy labels, grants and taxes steer design.
 - Judge claims: quantity, baseline, boundary, assumptions, calculation.
 :::
 

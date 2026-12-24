@@ -111,4 +111,6 @@ eq("quiz ucl", 10 + 3 * 0.2 / 2, 10.3); eq("quiz be", 900 / (9 - 6), 300)
 
 eq("faults3000", sf(3000 * (1 - 0.98 * 0.99), 2), 89); eq("p3000", 1 - 0.98 * 0.99, 0.0298)
 eq("mic prac", 8.47 - (-0.01), 8.48)
+# automation, stock and product testing questions
+eq("reorder eg", 40 * 5 + 100, 300); eq("auto be", round(90000 / (1.20 - 0.30)), 100000); assert 150000 > 100000; eq("reorder screws", 2000 * 4 + 1500, 9500)
 print("ok")

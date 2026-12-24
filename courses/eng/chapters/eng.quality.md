@@ -2,7 +2,7 @@
 @title Quality, cost and production
 @level a2
 @paper H404 sections 7.4, 7.5 and 8.3 · First-year manufacturing
-@time 8–10 hours
+@time 9–11 hours
 @summary A factory makes thousands of parts and no two are identical. You will predict how many will be wrong with the normal distribution, judge a process with \(C_p\) and \(C_{pk}\), watch it with a control chart, and work out what each part costs and how fast a line can run.
 
 :::why
@@ -160,6 +160,26 @@ Some tests break the part and some do not. **Destructive testing** (a tensile te
 | Radiography (X-ray) | internal voids and inclusions | radiation safety; thin tight cracks can be missed |
 
 For circuit boards, **automated optical inspection** (a camera) checks placement and solder, and **in-circuit testing** probes points on the board to check component values and connections.
+
+### Testing products in use
+
+Inspection asks whether a part was made right. A maker must also find out whether the whole product works in real life, for a long time. Take a laptop.
+
+- **Consumer trials:** real users are given prototypes and use them as they normally would. They show how people really handle the product, and faults that no test plan foresaw. They cannot cover a long life quickly, a few users may not be typical, and their opinions can differ from what they do.
+- **Virtual testing:** a computer model **simulates** (imitates) loads, heat, airflow or a drop, before anything is built. It is quick and cheap to change and shows where stress or temperature is high. It is only as good as its model and data, so it must be checked against real tests.
+- **Durability testing:** a rig repeats one action over and over, such as opening and closing the laptop's hinge thousands of times. It squeezes years of use into days and shows what wears out. It tests only the actions chosen, and speeding it up can change how parts heat or wear.
+
+These sit beside destructive and non-destructive testing: together they show what broke, what will wear and what users will do.
+
+### Engineering a lifespan
+
+A product's life does not end at the shop. An engineer who plans its **lifespan** also plans for:
+
+- **Product support:** instructions, software updates, repair help and a way for users to report faults.
+- **Spare parts:** parts that wear out, such as a battery, must be available and able to be fitted. UK rules made in 2021 require this for some appliances, as in [Safety, risk, reliability and ethics](#eng.safety).
+- **End of life:** how the product will be taken back, taken apart, reused or recycled. Screws instead of glue make this possible.
+
+Deciding these at the design stage costs far less than adding them later.
 
 ### Sampling instead of checking everything
 
@@ -454,6 +474,23 @@ The factory is divided into cells, each a small group of different machines and 
 
 In a traditional **process layout**, all lathes stand together and all drills together, and parts travel between departments in batches. Much of their time is spent waiting. In a **product layout** (a line), machines stand in the order of the operations. A **cell** is a compromise: a small line for a family of parts, often laid out in a U shape so that one person can reach several machines. Cells cut travel, waiting and work in progress (half-finished parts waiting between operations), and the team in a cell can see its own faults quickly.
 
+### Automated and digital production
+
+:::def Fully automated manufacture
+Production in which computer-controlled machines make, move and check the parts, with people mainly setting up, watching and maintaining them.
+:::
+
+A car body line where robots weld the panels is a familiar example. Automation **pays** when volumes are large and steady and the design will last, so that a high set-up cost is shared over many parts, or when the work is dangerous, dirty or needs the same accuracy every time. It **needs** parts designed to be picked up and located easily, reliable machines, sensors to check the work, skilled technicians to program and repair them, and steady demand. A short run or a design that keeps changing rarely repays it.
+
+Digital systems change the whole of production, not only the machines.
+
+- **Customised manufacture:** because computer-controlled tools work from a file, each item can be different without new tooling. A hearing aid shell, for example, can be 3D printed to the shape of one wearer's ear.
+- **Stock control:** each part, box or bin carries a **bar code** (printed lines read by a scanner) or an **RFID** tag (radio-frequency identification: a tiny chip read by radio, with no need to see it). Every scan records stock coming in or going out. When stock falls to the **reorder level**, the system places an order by itself.
+- **Purchasing and logistics:** orders go to suppliers electronically, and the system tracks deliveries and plans loads and routes.
+- **Automated handling:** conveyors carry parts between machines, robot arms load and unload them, and automated guided vehicles (driverless trolleys) move pallets around the factory.
+
+A reorder level is usually the stock used while waiting for delivery, plus a safety stock. A line that uses 40 bearings a day, with delivery in 5 days and 100 kept in reserve, reorders when \(40 \times 5 + 100 = 300\) remain.
+
 ### Lean and just-in-time
 
 **Lean production** began in the Toyota Production System. Its aim is to give the customer what they want with the least waste.
@@ -668,6 +705,16 @@ Q: [5 marks] ★★ A jig costs £240. It cuts the time to assemble a shelf from
 A: (a) Saving per shelf \(= \dfrac{2.0}{60} \times 18 = £0.60\) [M1] [A1]
 \(n = 240/0.60 = 400\) shelves [A1]
 (b) \(2000 \times 0.60 - 240\) [M1] \(= £960\) [A1]
+Q: [7 marks] ★★ A firm makes 150 000 door handles a year. By hand each costs £1.20. A fully automated cell costs £90 000 to set up, then £0.30 a handle. (a) Calculate the break-even number and say whether to automate. (b) State two things the automated cell needs. (c) The screws for the handles are fitted at 2000 a day, delivery takes 4 days and a safety stock of 1500 is kept. Calculate the reorder level and explain how an RFID or bar code system would use it.
+A: (a) \(n = 90\,000 / (1.20 - 0.30)\) [M1] \(= 100\,000\) handles [A1]
+150 000 is more than that, so automating saves in the first year. [B1]
+(b) Any two: parts designed to be located and handled; reliable machines and sensors; skilled maintenance staff; steady demand. [B1] [B1]
+(c) \(2000 \times 4 + 1500 = 9500\) screws [B1]
+Each box is scanned as it is used, and at 9500 the system orders more automatically. [B1]
+Q: [6 marks] ★★ A company designs a folding camping chair. (a) State what consumer trials, simulation and durability testing can each show. (b) State one limit of simulation. (c) State two things to plan for the chair's lifespan.
+A: (a) Trials show how real users handle it. [B1] Simulation shows where stress is high before making one. [B1] Durability testing (folding it over and over) shows what wears out. [B1]
+(b) It is only as good as its model and data, so must be checked by real tests. [B1]
+(c) Any two: spare seats or joints; repair instructions or support; how it is taken apart and recycled. [B1] [B1]
 Q: [8 marks] ★★★ Spindles are machined with mean 20.010 mm and standard deviation 0.006 mm. The limits are 19.985 to 20.025 mm. Each reject costs £2.00, and 10 000 spindles are made a month. (a) Calculate the fraction rejected. (b) The process is re-centred on 20.005 mm. Calculate the new fraction. (c) Find the money saved per month. (d) State \(C_{pk}\) after re-centring and judge it.
 H: After re-centring, both limits are the same distance from the mean.
 H: \(\Phi(3.333) = 0.999571\).
@@ -769,6 +816,8 @@ For \(n = 4\): the UCL is \(\mu + 1.5\sigma\), which is 1 standard deviation of 
 - [ ] I can compare one-off, batch, mass, cellular, lean and just-in-time production, with the risks of JIT.
 - [ ] I can calculate unit cost, break-even quantity, takt time, capacity and find a bottleneck.
 - [ ] I can explain standards, gauges and measuring tools, and testing during production, destructive and non-destructive.
+- [ ] I can say when full automation pays and what it needs, and how digital systems change stock control, purchasing, handling and customisation.
+- [ ] I can compare consumer trials, virtual testing and durability testing, and plan support, spare parts and end of life for a product.
 :::
 
 ## Limits of the model
@@ -780,6 +829,8 @@ For \(n = 4\): the UCL is \(\mu + 1.5\sigma\), which is 1 standard deviation of 
 
 :::recap
 - QC checks products; QA checks the system that makes them; TQM makes quality everyone's job.
+- Test in use too: consumer trials (real behaviour), simulation (quick, only as good as the model), durability rigs (wear). Plan support, spare parts and end of life.
+- Automation pays for large, steady volumes; digital systems give customised items, bar code or RFID stock control with automatic reordering, electronic purchasing and logistics, and automated handling.
 - Standards (BS, EN, ISO) make parts and tests compatible; ISO 9001 certifies a management system, not each product.
 - Choose an instrument with resolution about a tenth of the tolerance; calibrate it. Gauges sort; measurements control.
 - Common causes give a stable spread; special causes must be found and removed.

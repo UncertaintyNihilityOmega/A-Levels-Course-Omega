@@ -2,7 +2,7 @@
 @title Materials: structure and properties
 @level as
 @paper H404 sections 5 and 6.3 · First-year degree: materials · BTEC Unit 2 (B1, B2)
-@time 7–9 hours
+@time 8–10 hours
 @summary Why is a car body pressed from one steel and a spring made from another? You will learn the families of engineering materials, read a tensile test curve, connect properties to the way atoms and chains are arranged, and see how engineers change a material to suit a job.
 
 :::why
@@ -228,6 +228,8 @@ Everyday speech mixes up "strong", "stiff", "hard" and "tough". Engineers do not
 | Toughness | How much energy does it take to break it? | impact test (a swinging hammer breaks a sample), area under the curve |
 | Hardness | How well does its surface resist dents and scratches? | indentation test |
 | Resilience | How much energy can it store and return? | \(\sigma_y^2/(2E)\) |
+| Machinability | How easily can it be cut to shape? | cutting tests: tool wear and surface finish |
+| Durability | How well does it last in service? | long-term exposure and wear tests |
 
 :::def Stiffness
 Resistance to elastic deformation. A stiff material deflects little under a given stress.
@@ -243,6 +245,14 @@ Ductility is the ability to deform plastically in tension, for example to be dra
 
 :::def Hardness
 Resistance of a surface to being indented, scratched or worn.
+:::
+
+:::def Machinability
+How easily a material can be cut into shape with a good surface finish and little wear of the tool. Aluminium alloys machine easily; stainless steel and titanium are harder to machine.
+:::
+
+:::def Durability
+The ability of a material or product to keep working over a long life, resisting wear, weather, corrosion and repeated use.
 :::
 
 :::warn Strong is not stiff, and hard is not tough
@@ -385,6 +395,9 @@ A polymer with long coiled chains and a few cross-links, which can stretch to ma
 | Polycarbonate | thermosoftening | clear and very tough | safety visors, lamp lenses |
 | Epoxy resin | thermosetting | strong adhesive, holds fibres | glues, composite matrix (the material that holds the fibres), circuit boards |
 | Urea-formaldehyde | thermosetting | hard, insulating, stays solid when hot | plugs, sockets |
+| HIPS (high-impact polystyrene) | thermosoftening | tough for polystyrene, easy to vacuum form | fridge liners, signs, casings |
+| Polyester resin | thermosetting | cheap, cures at room temperature | glass-fibre boat hulls and panels |
+| Polyimide | does not melt | stays stable at soldering temperatures | flexible circuits, as in a camera |
 | Natural and silicone rubber | elastomer | large elastic stretch | tyres, seals, gaskets |
 
 A thermoplastic also has a **glass transition temperature**. Well below it, an amorphous polymer (one whose chains are tangled with no regular pattern) is hard and glassy; above it, the chains can move and the material turns leathery and soft. So the same plastic can be brittle in a freezer and floppy in a hot car. Polymers also **creep**: under a steady load they keep stretching slowly, even at room temperature. You will meet creep in [Why things break](#eng.failure).
@@ -467,12 +480,19 @@ A material whose properties change in a useful, reversible way when its surround
 - **Thermochromic** materials change colour with temperature: forehead thermometer strips, warning dots on kettles, feeding spoons for babies.
 - **Photochromic** materials change colour with light: spectacle lenses that darken in sunlight.
 - **Self-healing** materials repair small cracks. Some polymers contain tiny capsules of glue that burst when a crack passes; some concretes contain bacteria that fill cracks with limestone.
+- **Electrochromic** materials change how dark they are when a small voltage is applied: the dimmable cabin windows of the Boeing 787 airliner.
+- **Motion control gel** is soft and flexible when moved slowly but stiffens in the instant of a hard hit, which spreads the force: protective pads in motorcycle jackets (D3O is one brand).
 
 Some materials are not "smart" but **modern**:
 
 - **Sandwich panels** bond two thin, stiff skins to a thick, light core of foam or honeycomb. The skins sit far from the neutral axis, so the panel is very stiff in bending for its mass, as in [Bending stress and deflection](#eng.bending). Used in aircraft floors and lorry bodies.
 - **Super-alloys**, mostly based on nickel, keep their strength and resist creep at very high temperatures: jet engine turbine blades.
 - **Graphene** is a single layer of carbon atoms in a honeycomb pattern. Tests on tiny flawless flakes gave a Young modulus of about 1000 GPa and a strength of about 130 GPa. Making large flawless sheets is far harder, so most uses today add graphene to other materials.
+- **Carbon nanotubes** are graphene rolled into tiny tubes. They are very stiff and strong and conduct electricity, so small amounts are added to composites and battery electrodes.
+- **Rare-earth magnets**, such as neodymium–iron–boron, are very strong for their size: earphones, electric car motors and wind turbines.
+- **Self-cleaning surfaces** have coatings that use daylight to loosen dirt and let rain wash it off in a sheet, as on Pilkington Activ glass.
+- **E-textiles** are fabrics with conducting threads or sensors woven in: gloves that work a touchscreen, or a sports top that reads your heart rate.
+- **Geotextiles** are tough porous fabrics laid in the ground. They **separate** layers so that stone does not sink into soft soil, **drain** water through or along the fabric, and **reinforce** weak soil: under roads and behind retaining walls.
 
 :::story Graphene and sticky tape
 In 2004 Andre Geim and Konstantin Novoselov, at the University of Manchester, made graphene by peeling flakes from graphite with sticky tape again and again until only one layer of atoms was left. Their work on its properties won the 2010 Nobel Prize in Physics.
@@ -553,6 +573,13 @@ A: (a) \(100 = 230V_f + 3.5(1 - V_f)\) [M1]
 \(V_f = 96.5/226.5 = 0.426\), about 43% [A1]
 (b) \(V_f E_f / E = 0.426 \times 230/100\) [M1] \(= 98\%\) [A1]
 (c) The resin must surround every fibre; with too little resin there are voids and dry fibres, so load is not passed between them [B1] and the part is weak and damaged easily. [B1]
+Q: [6 marks] ★★ Name a suitable material for each use and give the property that makes it suitable: (a) a circuit that must bend inside a camera and survive soldering; (b) a protective pad in a motorcycle jacket; (c) a layer that keeps stone from sinking into soft soil under a road; (d) a small, strong magnet in an earphone; (e) a cabin window that can be darkened by a switch. (f) State what is meant by machinability.
+A: (a) Polyimide: stays stable at soldering temperatures and bends as a thin film. [B1]
+(b) Motion control gel: soft when worn, stiffens on impact. [B1]
+(c) A geotextile: a strong porous fabric that separates layers but lets water through. [B1]
+(d) A rare-earth (neodymium) magnet: very strong for its size. [B1]
+(e) Electrochromic glass: its darkness changes with a small voltage. [B1]
+(f) How easily a material can be cut to shape with a good finish and little tool wear. [B1]
 Q: [6 marks] ★★ Explain the stages of quenching and tempering a medium-carbon steel axle, and why the second stage is needed.
 H: One stage makes it hard; the other gives back toughness.
 A: Heat the steel to red heat [B1]. Cool it quickly in water or oil [B1], which traps carbon in the lattice and makes it very hard [B1]. In this state it is brittle and would snap under a shock load [B1]. Temper by reheating to a moderate temperature and cooling [B1], which lets some carbon come out as fine carbides (small, hard particles of a compound of iron and carbon), restoring toughness while keeping much of the strength. [B1]
@@ -646,10 +673,11 @@ Divide by \(\sigma\): \(\dfrac{1}{E} = \dfrac{\varepsilon}{\sigma} = \dfrac{V_f}
 - [ ] I can link grains, dislocations, polymer chains and fibres to stiffness, strength and ductility.
 - [ ] I can find \(E\), yield or 0.2% proof stress, tensile strength and elongation from tensile test data.
 - [ ] I can estimate resilience and toughness from the area under a stress–strain curve.
-- [ ] I can tell apart strength, stiffness, hardness, toughness, ductility, malleability and resilience.
+- [ ] I can tell apart strength, stiffness, hardness, toughness, ductility, malleability, resilience, machinability and durability.
 - [ ] I can explain alloying, work hardening, grain size, quenching and tempering, annealing and precipitation hardening.
 - [ ] I can use the rule of mixtures for stiffness along the fibres, and say when it does not apply.
 - [ ] I can describe shape memory alloys, thermochromic and photochromic materials, self-healing materials, sandwich panels, super-alloys and graphene.
+- [ ] I can give a property and a use for HIPS, polyimide, polyester resin, geotextiles, electrochromic materials, motion control gel, self-cleaning surfaces, e-textiles, rare-earth magnets and carbon nanotubes.
 - [ ] I can explain rusting and how galvanising, stainless steel and anodising protect metals.
 :::
 
@@ -667,6 +695,7 @@ Divide by \(\sigma\): \(\dfrac{1}{E} = \dfrac{\varepsilon}{\sigma} = \dfrac{V_f}
 - Stiffness, strength, hardness and toughness are different things. All steels have about the same \(E\).
 - Metals deform by moving dislocations; strengthening means getting in their way.
 - Thermoplastics have no cross-links, thermosets many, elastomers a few.
+- HIPS (casings), polyester resin (boats), polyimide (flexible circuits). Electrochromic (dims with voltage), motion control gel (stiffens on impact), geotextiles (separate, drain, reinforce), rare-earth magnets and nanotubes.
 - Ceramics are stiff, hard and brittle, and strong in compression.
 - Along the fibres, \(E = V_fE_f + V_mE_m\).
 - Rust needs water and oxygen; coatings, zinc, chromium and oxide films protect.

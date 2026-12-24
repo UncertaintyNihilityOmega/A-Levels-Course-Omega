@@ -1,8 +1,8 @@
 @chapter eng.dynamics
 @title Dynamics for engineers
 @level as
-@paper First-year degree: dynamics · BTEC Unit 1 (B2) · ESAT Physics (mechanics)
-@time 7–9 hours
+@paper First-year degree: dynamics · BTEC Unit 1 (B2) · ESAT Physics (mechanics) · H404 appendix 5c
+@time 8–10 hours
 @summary Dynamics is the study of forces that change motion. You will use two diagrams to set up \(\sum F = ma\), size the motor of an electric car, work out stopping distances and recovered braking energy, design against impacts, and follow a force that changes as the speed changes.
 
 :::why
@@ -549,6 +549,54 @@ As \(t\) grows, the exponential dies away and \(v\) tends to the terminal value 
 The ESAT Physics module takes \(g = 10\,\mathrm{N\,kg^{-1}}\). This course takes 9.81. In ESAT practice, use 10.
 :::
 
+## Motion in two directions: projectiles
+
+A **projectile** is an object thrown or launched and then left to move under its weight alone. Parts flying off the end of a conveyor, water from a nozzle and a ball from a machine are all projectiles. If air resistance is ignored, the only force is the weight, straight down. So the two directions can be treated **separately**:
+
+- **Horizontal:** no force, so the velocity stays the same: distance \(x = v_x t\).
+- **Vertical:** constant acceleration \(g\) downwards, so use the usual equations of motion (as in [Projectiles and moments](#math.m.projectiles)).
+
+The **time** \(t\) is the same for both, and it is the link between them.
+
+:::key Components of a launch
+A launch speed \(v\) at angle \(\theta\) above the horizontal has a horizontal component \(v\cos\theta\) and a vertical component \(v\sin\theta\). With upwards positive, after time \(t\) the horizontal distance is \(x = v\cos\theta\; t\) and the height is \(y = v\sin\theta\; t - \tfrac12 g t^2\).
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 350 300" role="img" aria-label="A conveyor tilted upwards releases a part, which follows a curved path down into a bin. The drop h is measured from the release point to the top of the bin, and x is the horizontal distance travelled. A small triangle shows the launch velocity v at angle theta split into v cos theta horizontally and v sin theta vertically."><path class="ln thick" d="M6.8 75.7L50 60"/><path class="c1 sw2 dash" d="M50 60Q170.2 16.3 290.4 240"/><circle class="fi" cx="50" cy="60" r="4"/><path class="ln thick" d="M245 240L245 268 335 268 335 240"/><text class="tl" x="290" y="259" text-anchor="middle">bin</text><path class="ln-m thin dash" d="M50 68L50 240"/><text class="tl" x="58" y="160">h</text><path class="ln-m thin dash" d="M50 240L240 240"/><path class="ln thin" d="M50 280L290.4 280"/><path class="ln thin" d="M50 275L50 285"/><path class="ln thin" d="M290.4 275L290.4 285"/><text class="tl" x="170.2" y="296" text-anchor="middle">x</text><path class="c2 sw2" d="M215 75L290.2 47.6" marker-end="url(#ahs)"/><path class="ln thin" d="M215 75L290.2 75" marker-end="url(#ahs)"/><path class="ln thin" d="M290.2 75L290.2 47.6" marker-end="url(#ahs)"/><text class="tl" x="248" y="52" text-anchor="middle">v</text><text class="tl" x="255" y="91" text-anchor="middle">v cos θ</text><text class="tl" x="295.2" y="66">v sin θ</text><text class="tl" x="274" y="69" text-anchor="middle">θ</text></svg><figcaption>Parts leaving a tilted conveyor. Horizontal motion is steady and vertical motion has acceleration g; the time of flight links the two.</figcaption></figure>
+:::
+
+:::eg Parts leave a horizontal conveyor at \(1.5\,\mathrm{m\,s^{-1}}\), 0.80 m above the top of a bin. Find the time of flight and how far out they land.
+The launch is horizontal, so the vertical velocity starts at zero.
+
+**Vertical.** \(h = \tfrac12 g t^2\), so \(t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \times 0.80}{9.81}} = 0.404\,\mathrm{s}\). [M1] [A1]
+
+**Horizontal.** \(x = v t = 1.5 \times 0.404 = 0.606\,\mathrm{m}\). [M1] [A1]
+
+**Check.** Doubling the belt speed would double \(x\) but leave \(t\) unchanged, because the fall does not depend on the horizontal speed.
+:::
+
+:::eg The same parts now leave a belt tilted up at \(20^\circ\), at \(2.0\,\mathrm{m\,s^{-1}}\), from 0.60 m above the top of a bin. Where should the middle of the bin's opening go?
+Components: \(v\cos\theta = 2.0\cos 20^\circ = 1.879\,\mathrm{m\,s^{-1}}\) and \(v\sin\theta = 0.684\,\mathrm{m\,s^{-1}}\). [M1]
+
+**Vertical** (upwards positive). The parts finish 0.60 m below the start, so \(-0.60 = 0.684t - 4.905t^2\). [M1]
+
+Rearranged, \(4.905t^2 - 0.684t - 0.60 = 0\), so \(t = \dfrac{0.684 + \sqrt{0.684^2 + 4 \times 4.905 \times 0.60}}{9.81} = 0.426\,\mathrm{s}\). [A1] (the negative root is rejected)
+
+**Horizontal.** \(x = 1.879 \times 0.426 = 0.801\,\mathrm{m}\). [A1]
+
+**Decision.** Put the middle of the opening about 0.80 m from the end of the belt, with a wide enough mouth: parts slide and bounce, so real landing spots spread.
+
+**Check.** The tilted belt throws the parts further than the flat one (0.801 m against 0.606 m), partly because it is faster and partly because they rise first.
+:::
+
+:::formula Launch and landing at the same height
+\[T = \frac{2v\sin\theta}{g} \qquad R = \frac{v^2\sin 2\theta}{g}\]
+\(T\) is the time of flight and \(R\) the horizontal range, only when the start and finish are level. For the belt above this gives \(T = 0.139\) s and \(R = 0.262\) m. The range is greatest at \(45^\circ\).
+:::
+
+Air resistance shortens real flights, most for light or fast objects, so test with the real parts.
+
 ## Spot the error
 
 :::eg Spot the error: a car of mass 1000 kg travelling at 72 km/h stops in 40 m. Find the average braking force.
@@ -624,6 +672,13 @@ A: KE \(= \tfrac12 \times 12\,000 \times 14^2 = 1.176\,\mathrm{MJ}\) [M1] [A1]
 Recovered each day: \(0.60 \times 1.176 \times 40 = 28.2\,\mathrm{MJ}\) [M1]
 \(= 7.84\,\mathrm{kWh}\) [A1]
 Saving \(= 7.84 \times 25 = 196\mathrm{p}\), about £1.96 [A1]
+Q: [7 marks] ★★ (#eng.dynamics) Small parts leave a belt at \(2.5\,\mathrm{m\,s^{-1}}\), tilted up at \(30^\circ\), from 0.45 m above the top of a bin. Ignore air resistance. (a) Calculate the horizontal distance to where they land. (b) The belt is now set level at the same speed. Calculate the new distance.
+H: Split the launch speed into two components first.
+H: In the vertical direction, the parts end 0.45 m below the start.
+A: (a) \(v\cos\theta = 2.165\,\mathrm{m\,s^{-1}}\) and \(v\sin\theta = 1.25\,\mathrm{m\,s^{-1}}\) [M1]
+\(-0.45 = 1.25t - 4.905t^2\) [M1], so \(t = \dfrac{1.25 + \sqrt{1.25^2 + 4 \times 4.905 \times 0.45}}{9.81} = 0.456\,\mathrm{s}\) [A1]
+\(x = 2.165 \times 0.456 = 0.987\,\mathrm{m}\) [A1]
+(b) \(t = \sqrt{2 \times 0.45 / 9.81} = 0.303\,\mathrm{s}\) [M1] [A1], so \(x = 2.5 \times 0.303 = 0.757\,\mathrm{m}\) [A1]
 Q: [8 marks] ★★★ (#eng.dynamics) An electric van has a mass of 3000 kg, \(C_{rr} = 0.011\) and \(C_dA = 2.1\,\mathrm{m^2}\). Its drive is 88% efficient and the battery holds 60 kWh of usable energy. The air density is \(1.20\,\mathrm{kg\,m^{-3}}\). (a) Calculate the tractive force needed at a steady \(25\,\mathrm{m\,s^{-1}}\) on a level road. (b) Calculate the power drawn from the battery. (c) Calculate the range. (d) Calculate the range at \(20\,\mathrm{m\,s^{-1}}\) and comment.
 H: Add rolling resistance and drag for (a). Power from the battery is wheel power divided by efficiency.
 H: For the range, every metre takes \(F_t/\eta\) joules from the battery, and 60 kWh is 216 MJ.
@@ -736,6 +791,7 @@ The second derivative is positive, so this is a minimum: driving slower than abo
 - [ ] I can find stopping distance and braking energy, and explain regenerative braking.
 - [ ] I can use impulse and momentum for impacts and explain how crumple zones and airbags protect.
 - [ ] I can handle a varying force with a step-by-step table or a differential equation.
+- [ ] I can solve a projectile problem by splitting the launch velocity into horizontal and vertical components.
 :::
 
 ## Limits of the model
@@ -750,6 +806,7 @@ The second derivative is positive, so this is a minimum: driving slower than abo
 - Connected bodies: one equation each; same \(a\), and same tension only over a light free pulley.
 - Lift rope: \(T = m(g + a)\) accelerating up, \(m(g - a)\) accelerating down.
 - Energy for distances and heights; momentum for collisions; impulse for short forces.
+- Projectiles (no air resistance): horizontal velocity \(v\cos\theta\) is constant; vertical starts at \(v\sin\theta\) with acceleration \(g\) downwards; the time links them.
 - \(F_t = ma + mg\sin\theta + C_{rr}mg\cos\theta + \tfrac12\rho C_dAv^2\), \(P = F_tv\); divide by efficiency to get motor power.
 - The driving force is at most \(\mu N\) on the driven wheels (the limit at low speed) and \(P/v\) (at high speed).
 - Braking distance \(u^2/(2a)\) grows as speed squared.

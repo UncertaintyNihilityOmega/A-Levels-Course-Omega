@@ -2,7 +2,7 @@
 @title Safety, risk, reliability and ethics
 @level as
 @paper H404 sections 3 and 9 · BTEC Unit 2 · Every engineering degree (professional practice)
-@time 8–10 hours
+@time 9–11 hours
 @summary Things break, people make mistakes and software has bugs. You will learn to find hazards before they hurt anyone, to calculate how likely a system is to fail and how to make it fail safely, to learn from real disasters, and to decide what a responsible engineer should do.
 
 :::why
@@ -120,6 +120,80 @@ All five levels correct [B3] (one mark lost for each error).
 :::warn PPE is not the first answer
 An answer that starts with "wear goggles" misses the point. Ask first whether the hazard can be removed or replaced, then guarded or enclosed.
 :::
+
+## Safety law: who must do what
+
+Risk assessment is not only good practice. In Great Britain it is a legal duty. An **Act** is a law passed by Parliament, and **regulations** are more detailed rules made under an Act. You need the idea of each rule below, not its wording.
+
+### The Health and Safety at Work etc. Act 1974
+
+This is the main Act. It puts duties on the employer **and** on the employee. Picture a joinery firm with a pillar drill (a drill held on an upright column).
+
+:::cols
+:::col The employer must, so far as is reasonably practicable
+- provide safe machines and safe ways of working, such as a drill with a guard;
+- make sure substances are used, stored and moved safely;
+- give information, instruction, training and supervision;
+- keep the workplace, and the ways in and out, safe;
+- protect other people the work affects, such as visitors.
+:::
+:::col The employee must
+- take reasonable care for their own health and safety and that of others;
+- co-operate with the employer on safety duties;
+- not misuse or interfere with anything provided for safety, such as a guard;
+- use machines, substances and safety devices as trained;
+- tell the employer about serious dangers and gaps in the safety arrangements.
+:::
+:::
+
+The last two employee duties, and the legal duty to make a **risk assessment**, come from the Management of Health and Safety at Work Regulations 1999. An employer's assessment must be "suitable and sufficient" and reviewed when things change.
+
+### COSHH: substances that harm health
+
+:::def COSHH
+The Control of Substances Hazardous to Health Regulations 2002: the rules that require employers to control substances that can harm health, such as solvents, fumes and dusts.
+:::
+
+:::def Safety data sheet
+A document from the supplier of a chemical that gives its hazards, how to handle and store it, and what to do in an emergency.
+:::
+
+Apply COSHH to the solvent used to clean metal parts.
+
+:::steps
+1. **Find the hazard.** Read the label and the safety data sheet. The sheet helps you assess the risk, but it is not a risk assessment.
+2. **Assess.** Who breathes the vapour or gets the liquid on their skin, how much and how often?
+3. **Prevent or control exposure.** Prevent it if you can (no cleaning step, or a water-based cleaner). If not, control it: extraction hood first, then less time, then gloves and masks.
+4. **Keep controls working.** Check and test the hood, and record the results.
+5. **Monitor.** Where needed, measure the vapour in the air and check workers' health.
+6. **Inform and train** everyone who uses it.
+:::
+
+### Protective equipment and machinery
+
+Under the **Personal Protective Equipment at Work Regulations** (1992, extended in 2022), where a risk cannot be controlled well enough in other ways, the employer must provide suitable PPE **free of charge**, with training, and must maintain and replace it. The worker uses it as trained and reports any loss or obvious defect at once.
+
+Under the **Provision and Use of Work Equipment Regulations 1998** (often called PUWER), machines and tools must be kept in efficient working order and good repair. Where a machine has a **maintenance log**, the log must be kept up to date. For the pillar drill, a log line records the date, what was checked, what was found and who did it. The next person can then see that a worn belt was spotted and replaced.
+
+### Safety information on a product: labels, marks and warranties
+
+A product carries safety information to its user. Look at a phone charger.
+
+- **Warnings** say what could go wrong and how to avoid it: "indoor use only", "do not open". A warning relies on the user reading and obeying it, so design the hazard out first.
+- **Ratings** give the limits the product is made for, such as "Input 100–240 V, 50/60 Hz. Output 5 V, 2 A" (example values). Using it outside them can overheat it or break it.
+- **Conformity marks** show that the product meets legal rules.
+
+:::def UKCA and CE marks
+Marks by which a manufacturer shows that it believes a product meets the legal requirements that apply to it: UKCA (UK Conformity Assessed) is the British mark, and CE is the European one.
+:::
+
+Great Britain accepts the CE mark for many kinds of product, alongside or in place of UKCA. Only some kinds of product must carry a mark. A mark is not a prize for quality, and it does not mean that the government has tested the item.
+
+:::def Warranty
+A promise by the maker or seller to repair or replace a product, free of charge, if a fault appears within a stated time.
+:::
+
+A two-year warranty on the charger adds to your legal rights as a buyer; it does not replace them (see consumer rights in [The design process](#eng.design)). Read its conditions: what is covered, for how long, and what cancels it, such as opening the case. For the maker, a warranty is a reason to remove early failures, which you will meet on the bathtub curve below, because it pays for each one.
 
 ## Reliability
 
@@ -517,6 +591,33 @@ A moral duty also covers things the law may not require. Think about **foreseeab
 OCR A Level Design Engineering (H404) marks some extended answers, shown with an asterisk, for the quality of the written argument as well as its content. Write linked sentences, not a list of single words.
 :::
 
+### Making and selling across the world
+
+:::def Globalisation
+The growth of trade and links between countries, so that one product can be designed in one country, made from materials and parts from many others and sold across the world.
+:::
+
+A smartphone is a good example. Making it where large specialist factories and lower wages are found keeps the price down and brings jobs and skills to those places. The costs are real too. Long **supply chains** (the line of firms from raw material to shop) can be stopped by one flood or blocked shipping route. Parts travel a long way, with the emissions that brings. A distant factory is harder to inspect, so poor conditions can be hidden. Jobs may also leave the buyers' own country.
+
+:::def Fair trade
+Trading arranged so that producers and workers, mainly in poorer countries, get a fairer price and decent conditions.
+:::
+
+The **Fairtrade** mark certifies some products. Its producers get at least a minimum price, which protects them when the market price falls, and an extra sum (the **premium**) that they decide together how to spend, for example on a school or better equipment. The phone maker Fairphone set up the first supply of Fairtrade gold for consumer electronics, for the gold in its phones.
+
+:::def Ethical Trading Initiative (ETI)
+An alliance of companies, trade unions and non-governmental organisations (such as charities) whose Base Code sets out how workers in a supply chain should be treated. (H404 calls it the Ethical Trade Initiative.)
+:::
+
+A company that joins agrees to work towards the code at its suppliers. Its nine points include: work is freely chosen (no forced labour); no child labour; safe and healthy conditions; a living wage (enough to meet basic needs); hours that are not excessive; no discrimination; freedom to join a trade union. Fair trade certifies a **product**; the ETI code is a standard for the **workplaces** that supply a company.
+
+**Responsible distribution** means getting goods to buyers with less harm.
+
+- **Full loads:** fewer half-empty lorries and containers.
+- **Sea, not air,** when time allows: a ship emits far less CO₂ than an aircraft for each tonne carried each kilometre.
+- **Local making:** make near the buyer, so goods travel less and jobs stay close.
+- **Flat packing:** furniture packed flat takes less space, so more fits in each load.
+
 ## Engineering ethics
 
 :::def Ethics
@@ -614,6 +715,17 @@ A: (a) Flying particles; the rotating wheel (or noise, or a wheel breaking). [B1
 (b) The user's eyes could be injured by particles. [B1]
 (c) Engineering: fit and adjust the eye shield and the tool rest. [B1] PPE: safety glasses. [B1]
 (d) After an incident or near miss, or when the machine or its use changes. [B1]
+Q: [6 marks] ★★ A furniture workshop sprays a solvent-based varnish on chairs, using an air compressor. (a) Explain how the COSHH Regulations apply to the varnish. (b) State two duties of an employee who sprays it. (c) State what a CE or UKCA mark on the compressor shows.
+A: (a) The employer finds the hazard from the label and safety data sheet and assesses who breathes the spray and how much. [B1]
+The employer prevents exposure if possible, for example with a water-based varnish. [B1]
+If not, the employer controls it, for example with an extracted spray booth, and keeps the controls maintained and checked. [B1]
+(b) Any two: take reasonable care for themselves and others; use the booth and PPE as trained; report a fault or damaged PPE; do not interfere with safety equipment. [B1] [B1]
+(c) The manufacturer believes the product meets the legal requirements that apply to it. [B1]
+Q: [6 marks] ★★ A lamp maker moves assembly to a factory 10 000 km away and ships 4 t of lamps to the UK. Sea freight emits 0.015 kg CO₂e per tonne per kilometre and air freight 0.6 kg (values for this question). (a) Calculate the emissions saved by using sea. (b) State two points of the ETI Base Code that the factory should meet. (c) Give one benefit and one drawback of making the lamps far from the buyers.
+A: (a) Sea: \(4 \times 10\,000 \times 0.015 = 600\) kg. Air: \(4 \times 10\,000 \times 0.6 = 24\,000\) kg. [M1]
+Saving \(= 23\,400\) kg CO₂e [A1]
+(b) Any two: no forced labour; no child labour; safe and healthy conditions; living wages; hours not excessive; no discrimination; freedom to join a union. [B1] [B1]
+(c) Benefit: lower cost of making, or jobs where they are made. [B1] Drawback: a long supply chain that is easy to disrupt, transport emissions, or weaker checks on conditions. [B1]
 Q: [5 marks] ★★ A sensor has a constant failure rate of \(4.0 \times 10^{-5}\,\mathrm{h^{-1}}\). (a) Calculate the probability that it survives 5000 h. (b) Calculate the time at which half of a large batch would have failed.
 A: (a) \(R = e^{-4.0 \times 10^{-5} \times 5000}\) [M1] \(= 0.819\) [A1]
 (b) \(0.5 = e^{-\lambda t}\) [M1], \(t = \dfrac{\ln 2}{4.0 \times 10^{-5}}\) [M1] \(= 17\,300\) h [A1]
@@ -731,10 +843,11 @@ A: (a) \(R = 1 - (1 - e^{-\lambda t})^2 = 2e^{-\lambda t} - e^{-2\lambda t}\) [M
 :::checklist What you can now do
 - [ ] I can tell hazard from risk and carry out a risk assessment with the five HSE steps, and explain ALARP.
 - [ ] I can apply the hierarchy of control to a situation, and explain why PPE comes last.
+- [ ] I can say what health and safety law asks of employers and employees, including COSHH, PPE and machine maintenance, and explain product warnings, ratings, UKCA and CE marks and warranties.
 - [ ] I can use \(R = e^{-\lambda t}\), MTBF, availability and series and parallel rules, and spot common-cause failure.
 - [ ] I can carry out a simple FMEA with risk priority numbers and calculate a fault tree with AND and OR gates.
 - [ ] I can explain redundancy, fail-safe, interlocks, safety factors and defence in depth with examples.
-- [ ] I can discuss sourcing, planned obsolescence, inclusivity and environmental responsibility, and reach a judgement.
+- [ ] I can discuss sourcing, fair trade, globalisation, distribution, planned obsolescence, inclusivity and environmental responsibility, and reach a judgement.
 - [ ] I can apply the principles of engineering ethics to a case.
 :::
 
@@ -752,7 +865,8 @@ A: (a) \(R = 1 - (1 - e^{-\lambda t})^2 = 2e^{-\lambda t} - e^{-2\lambda t}\) [M
 - FMEA: \(RPN = S \times O \times D\), act on high severity first. Fault tree: AND multiplies, OR combines.
 - Design with redundancy, fail-safe states, interlocks, safety factors and layers of defence.
 - Cases: Hyatt (an unchecked change doubled a load), Quebec (buckling and ignored warnings), Therac-25 (software without interlocks), Comet (fatigue). "Human error" is never the whole story.
-- Sourcing, obsolescence, inclusion and environment are design responsibilities.
+- Law: employers make work safe so far as is reasonably practicable (Health and Safety at Work Act, COSHH, free PPE, maintained machines); employees take care, use what is provided and report faults. Products carry warnings, ratings, UKCA or CE marks and warranties.
+- Sourcing, fair trade (the ETI Base Code), globalisation, distribution, obsolescence, inclusion and environment are design responsibilities.
 - Five ethical principles: honesty; responsibility to society; accuracy; leadership and communication; responsibility for the future.
 :::
 
