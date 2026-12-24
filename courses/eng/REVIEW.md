@@ -205,3 +205,10 @@ No open items. Fixed during the review:
 - [x] eng.problems2: (reader) "Open problems", O2: the sum uses an efficiency of 0.6 that is not among the assumptions. Add to "Assume": "and take the turbine and generator together as 60% efficient".
 - [x] eng.exam.esat: (reader) "The test on one page", warn box: "The next sitting is in October 2027" seems to contradict the table's sitting of 4-8 January 2027. Write "The next sitting you can still book is in October 2027".
 - [x] eng.exam.esat: (reader) same warn box: "access arrangements or a bursary" is not explained. Add: access arrangements are changes such as extra time for a disabled candidate; a bursary is help with paying the test fee.
+
+## Review of P19, P20 (2026-12-24): fixed by the reviewer
+- [x] eng.exam.electronics: Q9 had its assembler code inside the answer; moved into the question.
+- [x] eng.exam.electronics: Q12 used V_S = 12 V for a ±12 V push-pull stage (2.25 W). V_S is rail to rail (24 V), as in eng.electronics: 9.0 W. Check file, hint and booklet table changed too.
+- [x] eng.exam.electronics: QER supply minimum is 14.66 V, so "above 14.6 V"; map rows C2.1 and C2.4 completed; command words marked as the guide's own.
+- [x] eng.exam.design: command-word table and level descriptors say plainly that they are not OCR's; map row 7 links eng.design.
+- [x] eng.overview: ESAT booking dates; "first three groups with GCSE maths" was wrong; matrix ticks for Motors (C2), Selection (3) and Design (3, 7); circular motion linked.

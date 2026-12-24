@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P20 · eng.exam.design, eng.exam.electronics, eng.overview written (7435/6704/3294 words), check and phone pass; no widgets; SVG figures from data/eng.exam.design.figs.py and data/eng.exam.electronics.figs.py. Reviewer: command-word meanings and H404 level descriptors are this guide's own (the guide says so); H404 section titles 1-9 from OCR's spec-at-a-glance page, Eduqas topic numbers from search summaries and chapter @paper lines; OCR/Eduqas spec and paper PDFs not read, exam facts from FACTS.md; dark mode not viewed.
+Last: 2026-12-24 · REVIEW P19, P20 · 0 open items; fixed: electronics guide Q9 (code was only in the answer) and Q12 (push-pull 9.0 W, not 2.25 W), QER minimum voltage, revision-map rows, own-wording notes in both guides, overview booking dates, starting advice and matrix ticks. All 54 mock questions solved independently, no change needed.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -23,7 +23,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P16: reviewed 2026-12-24
 - P17: reviewed 2026-12-24
 - P18: reviewed 2026-12-24
-- P19: written 2026-12-24
-- P20: written 2026-12-24
+- P19: reviewed 2026-12-24
+- P20: reviewed 2026-12-24
 - READER: open
 - FINAL: open

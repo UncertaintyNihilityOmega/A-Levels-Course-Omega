@@ -42,7 +42,7 @@ Mark lines such as [M1] and [A1] show where a mark would be earned: M for method
 
 ## What to know first
 
-You can start the first three groups with GCSE maths and science. Later chapters use A Level ideas. Learn these alongside, not all before you begin.
+You can start [What engineers do](#eng.what), [Units](#eng.units) and [Drawings](#eng.drawings) with GCSE maths and science. The other chapters use A Level ideas. Learn these alongside, not all before you begin.
 
 | From | You need | For |
 |---|---|---|
@@ -111,7 +111,7 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 | [Stress, strain and safety factors](#eng.stress) | stresses in rods, pins, joints and pressure vessels | [solids](#phys.solids), [Statics](#eng.statics), [Units](#eng.units) |
 | [Beams](#eng.beams) | shear force and bending moment diagrams | [Statics](#eng.statics), [differentiation](#math.p1.diff), [integration](#math.p1.integ) |
 | [Bending stress and deflection](#eng.bending) | second moment of area, choosing a section | [Beams](#eng.beams), [Stress](#eng.stress), [differential equations](#math.p3.diffeq) |
-| [Torsion and buckling](#eng.torsion) | shafts, springs, struts | [Stress](#eng.stress), [Bending](#eng.bending), circular motion |
+| [Torsion and buckling](#eng.torsion) | shafts, springs, struts | [Stress](#eng.stress), [Bending](#eng.bending), [circular motion](#phys.circular) |
 | [Materials](#eng.materials) | families, tensile test, structure, strengthening | [solids](#phys.solids), [Stress](#eng.stress), [bonding](#chem.bonding) |
 | [Choosing a material](#eng.selection) | performance indices and selection charts | [Materials](#eng.materials), [Bending](#eng.bending) |
 | [Why things break](#eng.failure) | fracture, fatigue, creep, inspection | [Materials](#eng.materials), [Stress](#eng.stress) |
@@ -240,7 +240,7 @@ The order matters here: digital and microcontroller work builds on circuits, tra
 
 ### I apply with the ESAT
 
-Booking closes two weeks before each sitting. Both sittings for 2027 entry are now closed; the next window is October 2027. The facts about modules, timing and dates are in the [ESAT guide](#eng.exam.esat), so check there.
+Booking closes two weeks before each sitting. For 2027 entry it closed on 28 September 2026 (October sitting) and 21 December 2026 (January sitting). The next sitting after those is in October 2027. The facts about modules, timing and dates are in the [ESAT guide](#eng.exam.esat), so check there.
 
 | Step | What to do |
 |---|---|
@@ -275,7 +275,7 @@ A tick means the chapter teaches content the qualification uses. The words and n
 | [Bending](#eng.bending) | ✓ 6 | — | — |
 | [Torsion](#eng.torsion) | ✓ 6 | — | ✓ |
 | [Materials](#eng.materials) | ✓ 5, 6 | — | — |
-| [Selection](#eng.selection) | ✓ 5 | — | — |
+| [Selection](#eng.selection) | ✓ 3, 5 | — | — |
 | [Why things break](#eng.failure) | ✓ 6, 8 | — | — |
 | [Dynamics](#eng.dynamics) | — | — | ✓ |
 | [Rotating machinery](#eng.rotation) | — | — | ✓ |
@@ -289,7 +289,7 @@ A tick means the chapter teaches content the qualification uses. The words and n
 | [Energy](#eng.energy) | ✓ 3 | — | — |
 | [Circuits](#eng.electrical) | — | ✓ core | ✓ |
 | [AC circuits](#eng.acpower) | ✓ 9 | ✓ C1 | ✓ |
-| [Motors](#eng.motors) | ✓ 6 | — | ✓ |
+| [Motors](#eng.motors) | ✓ 6 | ✓ C2 | ✓ |
 | [Electronics](#eng.electronics) | ✓ 6 | ✓ C1, C2 | — |
 | [Op-amps](#eng.opamps) | — | ✓ C1, C2 | — |
 | [Signals](#eng.signals) | ✓ 6 | ✓ C1, C2 | — |
@@ -297,7 +297,7 @@ A tick means the chapter teaches content the qualification uses. The words and n
 | [Microcontrollers](#eng.micro) | ✓ 6 | ✓ C2 | — |
 | [Sensors](#eng.sensors) | ✓ 6 | ✓ core, C1 | — |
 | [Control](#eng.control) | ✓ 6 | — | — |
-| [Design](#eng.design) | ✓ 1, 2, 4, 8 | — | — |
+| [Design](#eng.design) | ✓ 1 to 4, 7, 8 | — | — |
 | [Manufacturing](#eng.manufacturing) | ✓ 7 | — | — |
 | [Quality](#eng.quality) | ✓ 7, 8 | — | — |
 | [Safety](#eng.safety) | ✓ 3, 9 | — | — |

@@ -55,6 +55,8 @@ A question often joins several of these: a sensor, an amplifier, a comparator an
 
 ### Read the command word
 
+The meanings below are this guide's own wording, not the board's.
+
 | Word | What to give |
 |---|---|
 | state | the fact, value or name, with no reasons |
@@ -84,7 +86,7 @@ The same booklet is given for both written papers. It is a help with formulae, n
 | logic | \(A + \bar A \cdot B = A + B\) and \(A \cdot B + A = A\) | every other identity, de Morgan, gate symbols, truth tables |
 | timing | charge and discharge equations, \(T = RC\), Schmitt astable, 555 formulae | \(0.69RC\) to half the supply |
 | conversion and communication | ADC resolution, data rate, dB, modulation depth, FM bandwidth, \(c = f\lambda\) | when each applies |
-| power supplies | \(V_r = I/(f_r C)\), \(V_L\), \(\varphi = \tan^{-1}(R/X_C)\), \(P_{MAX} = V_S^2/(8R_L)\) | the job of each stage |
+| power supplies | \(V_r = I/(f_r C)\), \(V_L\), \(\varphi = \tan^{-1}(R/X_C)\), \(P_{MAX} = V_S^2/(8R_L)\) | the job of each stage; in \(P_{MAX}\), \(V_S\) is the voltage from rail to rail |
 | microcontrollers | PIC16F88 pinout, instruction list, number notation, INTCON and STATUS registers | how to use the instructions |
 | circuits | no circuit diagrams | every standard circuit, drawn from memory |
 
@@ -471,7 +473,7 @@ Plan before you write. List the stages or points, put them in order, then write 
 
 A **bridge rectifier** of four diodes turns it into a full-wave rectified voltage that never goes negative. Two diodes conduct at a time, so about 1.4 V is lost, and the peak is about 15.6 V. The output now pulses at 100 Hz.
 
-A large **smoothing capacitor** across the output charges to near the peak and supplies the load between peaks. The voltage falls slightly each half-cycle; this ripple is about \(V_r = I/(f_r C)\). With a load of 0.20 A and \(C = 2200\,\mathrm{\mu F}\), \(V_r = 0.91\,\mathrm{V}\), so the voltage stays above about 14.7 V.
+A large **smoothing capacitor** across the output charges to near the peak and supplies the load between peaks. The voltage falls slightly each half-cycle; this ripple is about \(V_r = I/(f_r C)\). With a load of 0.20 A and \(C = 2200\,\mathrm{\mu F}\), \(V_r = 0.91\,\mathrm{V}\), so the voltage stays above 14.6 V.
 
 A **regulator** then holds the output steady. A zener diode, fed through a resistor, gives a fixed reference of 4.7 V. An op-amp compares it with a fraction of the output, taken by a potential divider, and drives a transistor that passes the load current. If the output falls, the difference grows and the transistor conducts more, restoring it. With \(R_F = 10\,\mathrm{k\Omega}\) and \(R_1 = 11\,\mathrm{k\Omega}\), \(V_L \approx V_Z(1 + R_F/R_1) = 4.7 \times (1 + 10/11) = 8.97\,\mathrm{V}\).
 
@@ -557,15 +559,15 @@ Choose \(R_1 = 2.2\,\mathrm{k\Omega}\) [B1], so \(R_2 = 34.9\,\mathrm{k\Omega}\)
 Check: \(f = \dfrac{1.44}{74.2 \times 10^3 \times 10 \times 10^{-6}} = 1.94\,\mathrm{Hz}\), within 5% [B1]
 On to off \(= \dfrac{38.2}{36} = 1.06\), nearly equal [B1]
 Q: [5 marks] (#eng.micro) Question 9. This subroutine is called on a PIC16F88 running at 4 MHz. (a) State what `decfsz` does. (b) Calculate the delay, including the call and return.
-H: An instruction cycle at 4 MHz is 1 μs; a `goto`, a `call`, a `return` and a skip take 2 cycles, other instructions 1.
-A: ```
+```
 delay   movlw  d'200'
         movwf  count
 d1      decfsz count, f
         goto   d1
         return
 ```
-(a) It subtracts 1 from `count` and skips the next instruction if the result is zero. [B1]
+H: An instruction cycle at 4 MHz is 1 μs; a `goto`, a `call`, a `return` and a skip take 2 cycles, other instructions 1.
+A: (a) It subtracts 1 from `count` and skips the next instruction if the result is zero. [B1]
 (b) `call` 2, `movlw` 1, `movwf` 1 [M1]. The loop: 199 passes of 3 cycles, then a last `decfsz` of 2 [M1]. `return` 2.
 Total \(= 4 + 597 + 2 + 2 = 605\) cycles [A1] \(= 605\,\mathrm{\mu s}\) [A1]
 Q: [4 marks] (#eng.electronics) Question 10. A full-wave rectified supply (ripple frequency 100 Hz) delivers 150 mA. The ripple must not exceed 0.50 V. Choose the smoothing capacitor from E24 multiples and find the ripple with your choice.
@@ -576,7 +578,8 @@ A: (a) \(I_D = g_M(V_{GS} - 3) = 1.5 \times 2.0 = 3.0\,\mathrm{A}\) [B1]
 (b) \(P = I_D^2\, r_{DSon} = 9.0 \times 0.10 = 0.90\,\mathrm{W}\) [M1] [A1]
 (c) When the MOSFET switches off, the motor's coil tries to keep the current flowing and produces a large voltage; the diode gives the current a path and protects the MOSFET. [B1]
 Q: [5 marks] (#eng.electronics) Question 12. A push-pull output stage on ±12 V supplies drives an 8.0 Ω loudspeaker. (a) Find the maximum output power. (b) State the cause of crossover distortion and one way to reduce it.
-A: (a) \(P_{MAX} = \dfrac{V_S^2}{8R_L} = \dfrac{144}{64}\) [M1] \(= 2.25\,\mathrm{W}\) [A1]
+H: In \(P_{MAX} = V_S^2/(8R_L)\), \(V_S\) is the whole voltage between the two supply rails.
+A: (a) \(V_S = 24\,\mathrm{V}\) from rail to rail, so \(P_{MAX} = \dfrac{V_S^2}{8R_L} = \dfrac{24^2}{8 \times 8.0}\) [M1] \(= 9.0\,\mathrm{W}\) [A1]. Check: a sine wave of 12 V peak gives \(\dfrac{12^2}{2 \times 8.0} = 9.0\,\mathrm{W}\).
 (b) Each transistor needs about 0.7 V between base and emitter before it conducts [B1], so near zero neither conducts and the waveform is flattened [B1]. Reduce it by placing the stage inside an op-amp's feedback loop, or by biasing the bases with a small standing voltage. [B1]
 :::
 
@@ -640,10 +643,10 @@ On the day, read each question to the end before you calculate. The last part of
 | C1.6 communications systems | [Signals](#eng.signals), [Op-amps and filters](#eng.opamps) |
 | C1.7 wireless transmission | [Signals](#eng.signals) |
 | C1.8 instrumentation systems | [Sensors](#eng.sensors), [Op-amps and filters](#eng.opamps) |
-| C2.1 timing circuits | [Digital electronics](#eng.digital) |
+| C2.1 timing circuits | [Digital electronics](#eng.digital), [Circuit analysis](#eng.electrical) |
 | C2.2 sequential logic systems | [Digital electronics](#eng.digital) |
 | C2.3 microcontrollers | [Microcontrollers and programming](#eng.micro) |
-| C2.4 digital communications | [Signals](#eng.signals) |
+| C2.4 digital communications | [Signals](#eng.signals), [Op-amps and filters](#eng.opamps) for the Schmitt trigger |
 | C2.5 optical communication | [Signals](#eng.signals) |
 | C2.6 mains power supply systems | [Electronics](#eng.electronics) |
 | C2.7 high power switching systems | [Electronics](#eng.electronics), [Motors](#eng.motors) |

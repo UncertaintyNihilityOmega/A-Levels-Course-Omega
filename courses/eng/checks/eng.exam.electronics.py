@@ -61,7 +61,7 @@ eq("sec peak", round(peak), 17)
 eq("rect peak", sf(peak - 1.4), 15.6)
 vr = 0.20 / (100 * 2200e-6)
 eq("ripple", sf(vr, 2), 0.91)
-eq("min", sf(peak - 1.4 - vr), 14.7)
+assert 14.6 < peak - 1.4 - vr < 14.7
 eq("VL", sf(4.7 * (1 + 10 / 11)), 8.97)
 
 # Q1 boolean
@@ -130,7 +130,8 @@ eq("ripple 3300", sf(0.15 / (100 * 3300e-6), 2), 0.45)
 eq("ID", 1.5 * (5.0 - 3), 3.0)
 eq("PD", 3.0 ** 2 * 0.10, 0.90, 1e-12)
 # Q12
-eq("Pmax", 12 ** 2 / (8 * 8.0), 2.25)
+eq("Pmax, V_S rail to rail", (2 * 12) ** 2 / (8 * 8.0), 9.0)
+eq("Pmax from 12 V peak", 12 ** 2 / (2 * 8.0), 9.0)
 # pacing
 eq("s per mark", sf(165 * 60 / 140, 2), 71)
 for m, t70, aim in [(35, 41, 37), (70, 83, 75), (105, 124, 112), (140, 165, 150)]:

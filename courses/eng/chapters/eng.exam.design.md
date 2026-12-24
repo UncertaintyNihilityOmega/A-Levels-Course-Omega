@@ -51,7 +51,7 @@ The front page tells you the time, the marks and what you may use. Check the num
 
 ## Paper 1: how the marks work
 
-Every question starts with a **command word**. It tells you what kind of answer scores. The table gives the meaning to work with and what a full answer contains.
+Every question starts with a **command word**. It tells you what kind of answer scores. The table gives a working meaning and what a full answer contains. The wording is this guide's own, not OCR's.
 
 | Command word | What to write | Typical trap |
 |---|---|---|
@@ -351,7 +351,7 @@ Then a decision "button released?" whose "no" exit loops back to itself, before 
 
 A question marked with an asterisk is judged as a whole piece of writing. The examiner reads it all, decides which **level** of answer it is, then picks a mark inside that level. Ten isolated facts do not add up to a top answer. A few points that are developed, linked and weighed do.
 
-These are **this guide's** levels for marking your own practice on a 12-mark question. They are not copied from a mark scheme.
+These are **this guide's** levels for marking your own practice on a 12-mark question. They are not OCR's level descriptors: for those, open a published OCR mark scheme.
 
 | Level | Marks | What the answer is like |
 |---|---|---|
@@ -589,7 +589,7 @@ Find the specification section on the left and revise the chapters on the right.
 | 6 Technical understanding: mechanisms | [Machines and mechanisms](#eng.mechanics) |
 | 6 Technical understanding: electronics and control | [Electronics](#eng.electronics), [Motors](#eng.motors), [Signals](#eng.signals), [Sensors and actuators](#eng.sensors), [Control systems](#eng.control) |
 | 6 Technical understanding: programmable systems and smart materials | [Microcontrollers](#eng.micro), [Materials](#eng.materials) |
-| 7 Manufacturing processes and techniques | [Manufacturing processes](#eng.manufacturing), [Quality, cost and production](#eng.quality), [Drawings and tolerances](#eng.drawings) |
+| 7 Manufacturing processes and techniques | [Manufacturing processes](#eng.manufacturing), [Quality, cost and production](#eng.quality), [Drawings and tolerances](#eng.drawings), [The design process](#eng.design) for models |
 | 8 Viability of design solutions | [The design process](#eng.design), [Quality, cost and production](#eng.quality), [Why things break](#eng.failure) |
 | 9 Health and safety | [Safety, risk, reliability and ethics](#eng.safety), [AC circuits and power](#eng.acpower) |
 | maths used throughout | [The engineer's maths toolkit](#eng.maths), [Units, dimensions and estimation](#eng.units) |
