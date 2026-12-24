@@ -575,6 +575,9 @@ A: Auxiliary. It helps the main verb *lost*.
 Q: *I **have** a spare key.*
 A: Main verb. There is no other verb; it means *own*.
 
+Q: Give the kind of each pronoun in bold: *I made it **myself**.* ***Somebody** rang.* ***What** did they want?* *The girl **who** rang left no name.*
+A: *myself* is reflexive (it points back to *I*). *Somebody* is indefinite (no particular person). *What* is interrogative (it asks the question). *who* is relative (it stands for *the girl* and joins a clause that describes her).
+
 Q: *Her **kindness** surprised me.*
 A: Abstract noun. It follows a possessive determiner and ends in *-ness*.
 
@@ -661,7 +664,7 @@ A: Grouping 1: *un-* + (*lock* + *-able*): it is **not able** to be locked. Grou
 - [ ] I can name the main open and closed word classes.
 - [ ] I can find a word's class with position, ending and combination tests.
 - [ ] I can tell the main kinds of noun, adjective and adverb apart.
-- [ ] I can explain how pronouns and determiners, including *we*, *you* and *the*, steer a reader.
+- [ ] I can name the kinds of pronoun (personal, possessive, reflexive, demonstrative, indefinite, interrogative, relative) and explain how pronouns and determiners, including *we*, *you* and *the*, steer a reader.
 - [ ] I can split a word into morphemes and tell inflection from derivation.
 - [ ] I can connect a word-class choice to its effect in a short explanation.
 :::

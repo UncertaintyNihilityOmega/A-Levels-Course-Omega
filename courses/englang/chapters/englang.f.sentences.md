@@ -522,7 +522,7 @@ A: Complexity is not a value on its own. Text C is not better, only different: i
 + *The bus stopped because a goat stood in the road.*
 - *What a day!*
 - *The long red bus stopped suddenly in the middle of the road.*
-> Only the second has a subordinate clause. The last is simple, though long.
+> Only *The bus stopped because a goat stood in the road* has a subordinate clause. *The long red bus stopped suddenly in the middle of the road* is simple, though long.
 
 ? In *The news made her happy*, what is *happy*?
 - a subject

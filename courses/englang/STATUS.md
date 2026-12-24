@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · WRITE P9 · englang.write.short, englang.write.commentary (check and phone pass); lang-markit set commentary1 (probe clean, all buttons pressed by script); reviewer: judge models, level paragraphs and widget levels, Tab through widgets; notes in packages/P9.md
+Last: 2026-12-24 · FIX · 6 items closed: pronoun-kinds question and checklist; quiz names sentences; blame row confirmed (kept); cohesion column comma; directed type 1 now bus-company email; compare has a full 404-word Level 5 diary answer
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

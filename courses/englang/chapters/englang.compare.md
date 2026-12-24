@@ -393,7 +393,7 @@ The model answer below is about 570 words long. In the margin notes, look for wh
 :::
 
 :::tip Your own answer need not be this long
-About 400 to 450 words is a realistic aim in 22 minutes. An answer of that length with four precise comparisons can reach the top level. A longer one that drifts from comparison cannot. In the model, the sentences that compare do the earning.
+About 400 to 450 words is a realistic aim in 22 minutes. An answer of that length with four precise comparisons can reach the top level. A longer one that drifts from comparison cannot. In the model, the sentences that compare do the earning. You will find a complete answer of this length below, in the second comparison.
 :::
 
 ## Spot the weak answer: one text, then the other
@@ -458,10 +458,34 @@ Don't tell Mum about the boxes.
 | Structure | a night in order | a moment, then back and forward |
 | Language | figurative, explained | fragments, unexplained |
 
-:::eg Two comparative paragraphs
-> The article explains the market to outsiders; my diary assumes it. The journalist introduces Nkechi Obiora as someone who ‘has run a stall for sixteen years’, a fact that a stranger needs. In the diary she is simply ‘Mrs Obiora’, who comes ‘like she does’. This familiarity follows from the audience: a writer does not explain her own workplace to herself, and the reader of the diary must work to follow, which makes it feel private.
+This is one complete answer, at the length you can write in the time.
 
-> Both texts use the furniture joke, but to different ends. The article reports it in the third person, telling the reader that Amina ‘remarks without smiling’ that it is now the warmest thing at the market, which frames the line as evidence of the workers' wit. In the diary the same thought is compressed into ‘being warm’, with no one to smile at. The joke becomes a grievance so familiar that it needs no explaining, and it is followed at once by the pavement, where she is cold again.
+:::eg Compare Amina's diary with the feature article, analysing form, structure and language (15 marks)
+> Both texts describe nights at the same flower market, with its roses, cold and missing bus. The difference is the reader. The article must show strangers a hidden workplace, whereas the diary is Amina talking to herself after one shift, so it can leave much unexplained.
+
+**Margin · AO1:** both audiences and purposes understood, and linked.
+
+> Form and voice show this at once. The headline ‘Cold hands, fresh roses’ advertises a story, while the diary's heading, ‘Friday, half past five’, merely dates a moment. The journalist introduces Nkechi Obiora as someone who ‘has run a stall for sixteen years’, a fact a stranger needs. In the diary she is simply ‘Mrs Obiora’, and ‘Lina’ gets no introduction at all. Writers need not explain workmates to themselves, so the public is guided, but anyone reading the diary would have to guess.
+
+**Margin · AO3:** form and naming compared through exact words, and explained by audience.
+
+> Their structures differ too. The article frames its argument with a single night, opening at ‘twenty to three’ and closing near ‘five o'clock’, and moves from the cold to the journey home and then to remedies, so readers meet the problems before hearing that the fixes are modest. The diary is written at one moment. It looks back to the cold ‘around two’, returns to ‘Now the pavement’ and ends on ‘Tomorrow’ and a warning to herself. Its order follows a tired mind rather than a case.
+
+**Margin · AO3:** whole-text structure compared, with a reason for each order.
+
+> The language follows the same divide. The article shapes figurative sentences for someone who was not there: the floor is ‘a meadow’ and sunflowers lean ‘like tired commuters’. The diary is clipped, as in ‘Fingers still won't bend’ and the verbless ‘Twenty more minutes’, which suggests exhaustion. Teo's ‘Red is heavy’ gives the article's readers a memorable explanation. Amina's ‘Red roses, red roses, red’ explains nothing: its repetition makes us hear work that continues behind her eyelids.
+
+**Margin · AO3:** imagery, sentence form and repetition analysed across both texts. **AO1:** the shared roses are understood.
+
+> Finally, the same hardships do different work. The article's ‘Some sleep on flattened boxes’ is a calm, general statement, chosen to disturb a comfortable reader. In the diary the boxes become something to hide: ‘I said no. I was.’ The failed street lights, evidence of neglect in the article, become a sour counting game, in which a seventh dead lamp is ‘something to look forward to’. One text turns hardship into an argument; the other shows someone coping with it, a night at a time.
+
+**Margin · AO3:** two shared details, each given a different job and tone. **AO1:** the irony is read correctly.
+
+> In short, the article explains a night so that others might change it, while the diary records one so that Amina can face the next.
+
+**Margin · AO1:** the close draws the two purposes together.
+
+**The mark.** AO1 5/5: both texts understood in detail and treated equally. AO3 10/10: form, structure and language are all compared, and every difference is explained by reader or purpose. It is still not perfect: the company and the article's last words are passed over. Top marks do not ask for everything, only for well-chosen points proved closely.
 :::
 
 :::tip A diary gives you new features

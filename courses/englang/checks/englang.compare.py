@@ -33,6 +33,14 @@ others = {"diary": c.length(diary, 150, 200), "leaflet": c.length(leaflet, 100, 
 n = c.answer("Compare your email with the feature article", 500, 600)
 assert abs(n - 570) <= 15, f"model answer is {n} words, chapter says about 570"
 
+# the complete short answer on the diary: 400-450 words, one margin line per paragraph
+DIARY_TASK = "Compare Amina's diary with the feature article"
+n2 = c.answer(DIARY_TASK, 400, 450)
+blk = c.block(DIARY_TASK)
+paras = [l for l in blk.splitlines() if l.startswith(">")]
+assert len(paras) == 6 and len(re.findall(r"^\*\*Margin ·", blk, re.M)) == 6, "overview, four paragraphs, close, a margin each"
+assert "AO1 5/5" in blk and "AO3 10/10" in blk
+
 # marks and timing: AO1 5 + AO3 10 = 15; (a) 10 + (b) 15 = 25; 12 + 22 + 30 + 3 = 67; 5 + 22 + 3 = 30
 assert 5 + 10 == 15 and 10 + 15 == 25 and 12 + 22 + 30 + 3 == 67 and 5 + 22 + 3 == 30
 
@@ -72,4 +80,4 @@ for i, p in enumerate(data["paras"], 1):
         for part in re.split(r"\s*…\s*", q.lower()):
             part = part.strip(" .,;:!?")
             assert not part or part in hay, f"widget paragraph {i}: quotation not in Text A or the email: {q}"
-print(f"ok (Text A {na}, email {ne}, others {others}, model answer {n}, widget paragraphs {lengths})")
+print(f"ok (Text A {na}, email {ne}, others {others}, model answer {n}, short answer {n2}, widget paragraphs {lengths})")

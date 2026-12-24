@@ -5,9 +5,10 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P8 written Dec 24 (all of Paper 1 and Paper 2 except P9;
-  20 chapters with the gold one). P1–P4 reviewed; the review of P5–P8 is running. **Next: one Writer for FIX (open items in
-  courses/englang/REVIEW.md) + WRITE P9, one for P10** (the A Level theory starts there), then P11 and P12.
+  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P9 written Dec 24 (foundations, Paper 1, Paper 2; 22 chapters).
+  P1–P8 reviewed and fixed, no open items. **Next: Writers on P10 and P11** (A Level theory starts), then P12, then the review
+  of P9–P12 (P9: judge the models, level paragraphs, marks and widget set `commentary1`; Tab through its two writing desks).
+- Waiting for the reset at 22:20 UTC Dec 24 (01:20 on this PC): 5-hour limit at 93%, weekly at 90%, no agent running.
 - English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
   use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
   (FACTS.md "Not verified", and any date there without a source). After this course: Literature in English (`englit`).
@@ -82,11 +83,10 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 Things only you can do. None of them stops the automatic runs.
 - **Free usage-limit reset (holiday gift): use it before Dec 25, 10:59 AM your time.** It clears the 5-hour **and** the
   weekly limit, once (Anthropic's help page), so it gives the most when the weekly limit is nearly full.
-  1. Let the runs use the week first. Watch the weekly limit on the app's usage card.
-  2. Use the reset when the weekly limit is nearly full, or on Dec 25 before 10:59 AM, whichever comes first: an unused
-     reset is lost. In the Claude app: Settings → Usage.
+  1. The time is right: on Dec 24, 23:05 your time, the weekly limit was at 90% and the 5-hour limit at 93%.
+  2. Use the reset now, or at the latest on Dec 25 before 10:59 AM: an unused reset is lost. In the Claude app: Settings → Usage.
   3. Both limits should then show about 0%. The usual reset times stay the same.
-  4. Tell the Organizer, or delete this item, once it is used or expired.
+  4. Then press "Run now" on the task `zta-agent-run` (or tell the Organizer) so that the next packages start.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.

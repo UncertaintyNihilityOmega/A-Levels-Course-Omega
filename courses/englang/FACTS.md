@@ -194,6 +194,9 @@ capital letters, no apostrophes and no punctuation (*its*, *dont*).
 - Goffman, "On Face-Work", *Psychiatry* 18(3) (**1955**). Brown and Levinson, *Politeness* (**1987**, CUP; first version 1978 in Goody's collection): positive and negative face, five
   strategies, weight = distance, power, imposition. Critics: Matsumoto (1988) and Ide (1989), too centred on the individual for Japanese (WP Politeness theory).
 - Sacks, Schegloff and Jefferson, turn-taking, *Language* 50(4) (**1974**) (Project MUSE). Malinowski: phatic communion (**1923**, supplement to Ogden and Richards).
+- Replies to blame: denial preferred, admission dispreferred (table in M. Wolska's Saarland University slides "Conversation structure", 2007,
+  slide 25: https://www.coli.uni-saarland.de/courses/pragmatics-07/Slides/PD.07.4.ConversationStructure.pdf). The slide names no author; Levinson 1983
+  is the usual reference, not opened, so the chapter gives no name for it.
 - Halliday and Hasan, *Cohesion in English* (**1976**): reference, substitution, ellipsis, conjunction, lexical cohesion; exophoric reference is not itself cohesive.
 - Iser, implied reader (German **1972**, English **1974**; Living Handbook of Narratology). Ethos, pathos, logos: Aristotle, *Rhetoric* (SEP).
 - Transcriptions in P1 agree with the RP entries of Wiktionary and, for a sample, Longman (LDOCE). Traditional RP *happy* ended in /ɪ/; modern speech is nearer /iː/ (WP Received Pronunciation).
@@ -290,5 +293,5 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
 Lowth's grammar (1762 is usual; one source says 1761) · the "fis" phenomenon (Berko and Brown 1960) · Saks 62% (the other two figures and the sample
 were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
-Tajfel and Turner (1979) · Butler (1990) · preferred and dispreferred replies to blame (Levinson 1983 is usual) · Achebe on English (1965) · Krauss (1992) ·
+Tajfel and Turner (1979) · Butler (1990) · Achebe on English (1965) · Krauss (1992) ·
 Skutnabb-Kangas (2000) · Fishman's scale (1991) · Pennycook, Seidlhofer dates beyond those above · any exact words by a named person.

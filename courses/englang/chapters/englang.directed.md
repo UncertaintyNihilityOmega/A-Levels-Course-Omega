@@ -414,13 +414,13 @@ These are the kinds of task that fit the text types on the syllabus. All the exa
 
 ### 1. An email to a company
 
-- **Task:** an email to the managing director of Sollis Estates, urging the company to improve conditions.
-- **Reader and purpose:** one powerful reader; to urge action.
-- **Signals:** subject line, *Dear Ms Haddad*, short paragraphs, *Yours sincerely*.
-- **Use:** cold, canteen, bus, lights, shared van.
-- **Four moves:** who I am and what I ask; cold; journey home; three small requests and a meeting.
-- **First line:** *I buy from your market, and I am writing about the people who work there at night.*
-- **Trap:** describing problems without asking for anything; threatening.
+- **Task:** an email to the city's bus company, urging it to restore a late bus for the night shift at Calder Lane.
+- **Reader and purpose:** a manager who has to watch the costs; to win one decision.
+- **Signals:** subject line, *Dear Sir or Madam*, short paragraphs, *Yours faithfully*.
+- **Use** (paragraphs 5 to 8 only): the number 14 withdrawn in April; eighty minutes of waiting; the walk to the station past dead lamps; the lift group; the fish market next door with the same hours.
+- **Four moves:** who I am and what I ask; the gap between the end of the shift and the first bus; how people fill it now; why two markets could fill a bus, and a request for a trial and a reply.
+- **First line:** *I shop at Calder Lane, and I am asking you to bring back a bus that meets the end of the night shift.*
+- **Trap:** bringing in the cold and the canteen, which a bus company cannot mend; forgetting that the bus was cut to save money, so you must show that people would use it.
 
 ### 2. A letter to an editor
 

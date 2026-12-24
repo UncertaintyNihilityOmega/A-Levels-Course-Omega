@@ -10,6 +10,8 @@
   const P = function (t, ch, b) { return { k: 'Rp', t: t, ch: ch, b: b === undefined ? t : b }; };
   const S = function (t, ch, b) { return { k: 'S', t: t, ch: ch, b: b === undefined ? t : b }; };
   const E = function (full, b, ch) { return { k: 'E', t: '', full: full, b: b, ch: ch }; };
+  /* G: punctuation that changes when a tie is cut (not a tie, so never marked or counted) */
+  const G = function (t, b) { return { k: 'G', t: t, b: b }; };
 
   const TYPES = [
     { k: 'R', name: 'Reference', tag: 'R', line: 'underline solid' },
@@ -27,7 +29,7 @@
         '. No ', S('singing', 'sound'), E('is allowed', ' is allowed', 'after “No singing”'), '. No “breathing like that”. (I have asked what “like that” is. ',
         R('She', 'Noor (named earlier in the column)', 'Noor'), ' demonstrated', C(', ', 'and', ' ', '. ', 'adds'), R('it', 'the demonstration', 'The demonstration'), ' was extraordinary.) The ',
         P('window', 'window'), ' opens exactly two fingers. ', C('', 'If', ' ', '', 'condition'), 'I cross the ', S('line', 'rules'), ' to shut ', R('it', 'the window', 'the window'),
-        ', the ', P('alarm', 'alarm'), ' goes', C(', ', 'and', ' the ', '. The ', 'adds'), P('alarm', 'alarm'), ' is Noor. Last week ', R('she', 'Noor (named earlier in the column)', 'Noor'),
+        G(', the ', '. The '), P('alarm', 'alarm'), ' goes', C(', ', 'and', ' the ', '. The ', 'adds'), P('alarm', 'alarm'), ' is Noor. Last week ', R('she', 'Noor (named earlier in the column)', 'Noor'),
         ' was at a sleepover. I had the whole ', S('room', 'the room'), ': the ', P('window', 'window'), ', the ', S('silence', 'sound'), ', all the fingers I wanted. I opened the ',
         P('window', 'window'), ' as far as ', R('it', 'the window', 'the window'), ' went. I ', S('sang', 'sound'), '. I put my socks on ', R('her', 'Noor (named earlier in the column)', 'Noor\'s'), ' ', S('side', 'the room'),
         '. Around midnight I caught myself saying goodnight to a jar of teeth', C(', ', 'and', ' ', '. ', 'adds'), 'I closed the ', P('window', 'window'), ' to two', E('fingers', ' fingers', 'after “to two”'), '.'
@@ -113,6 +115,7 @@
     }
 
     function renderItem(x) {
+      if (x.k === 'G') return [broken ? x.b : x.t];
       const ty = tagFor(x.k);
       const lit = !!on[x.k];
       if (!broken) {
