@@ -396,6 +396,7 @@ A stepladder, a trestle and the A-shaped legs of a swing are frames. You cannot 
 \(R_B = 233\,\mathrm{N}\) and \(R_A = 700 - 233 = 467\,\mathrm{N}\) [A1]
 
 **Leg BC alone.** Forces: \(R_B\) at B, the tie tension \(T\) at E pulling towards D, and the pin at C.
+
 **Moments about C.** \(R_B\) acts 0.6 m to the side; \(T\) acts \(1.8 - 0.6 = 1.2\,\mathrm{m}\) below.
 \[T \times 1.2 = 233.3 \times 0.6\] [M1]
 \(T = 117\,\mathrm{N}\) [A1]

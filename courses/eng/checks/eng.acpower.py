@@ -98,6 +98,14 @@ eq("m1", 100 / 200, 0.5); eq("m2", sf(abs(10 / (100 + 30j)) ** 2 * 50, 2), 0.46)
 # exam: parallel resonance and site loads
 C = 1 / ((2 * pi * 1e5) ** 2 * 0.002); eq("x1", sf(C * 1e9), 1.27); eq("x2", sf(0.002 / (5 * C) / 1000), 316); Qx = XL(1e5, 0.002) / 5; eq("x3", sf(Qx), 251); eq("x4", sf(1e5 / Qx), 398)
 S = sqrt(48 ** 2 + 18 ** 2); eq("y1", sf(S), 51.3); eq("y2", sf(S * 1000 / (sqrt(3) * 400)), 74.0); eq("y3", sf(48 / S, 2), 0.94)
+# instantaneous power of the motor and of the practice load; capacitor current in the correction figure
+S = 230 * 8.0; ph = acos(0.70); ps = [S * (0.70 - cos(2 * 2 * pi * 50 * t * 1e-6 - ph)) for t in range(0, 20000)]
+eq("p max", max(ps), 3130, 3); eq("p min", min(ps), -552, 0.5); eq("p mean", sum(ps) / 20000, 1288, 0.5); eq("p neg", sum(p < 0 for p in ps) / 2000, 2.5, 0.05)
+eq("pr", 200 * cos(radians(60)), 100); eq("pr max", 200 * 1.5, 300); eq("pr min", 200 * (0.5 - 1), -100)
+eq("cap I", sf(8298 / 230), 36.1); assert abs(abs(complex(12000 / 230, -12000 / 230 * tan(acos(.7)) + 8298 / 230)) - 54.9) < 0.05
+# bandwidth proof: half-power edges of the 20 ohm plot found numerically
+f0 = 1 / (2 * pi * sqrt(0.1 * 1e-5)); zz = lambda f: abs(20 + 1j * (XL(f, 0.1) - XC(f, 1e-5))) - 20 * sqrt(2)
+edges = [f / 100 for f in range(10000, 22000) if zz(f / 100) * zz((f + 1) / 100) <= 0]; eq("bw", edges[1] - edges[0], 20 / (2 * pi * 0.1), 0.02)
 # quiz
 eq("q1", abs(3 + 4j), 5); eq("q5", 5 / 0.5, 10); eq("q7", sf(400 / sqrt(3)), 231)
 print("ok")

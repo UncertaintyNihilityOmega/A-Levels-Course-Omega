@@ -85,6 +85,12 @@ eq("20ms", avg(0.02), 0, 1e-6); eq("30ms", avg(0.03), 2 / (3 * pi), 1e-6); eq("0
 eq("tc", 8.2 / 0.041, 200, 1e-9); eq("hot", 200 + 25, 225); eq("maxmV", sf((500 - 25) * 0.041), 19.5); eq("G", round(4.5 / 0.0195), 231)
 par = 5 * 10 / 15; eq("par", sf(par), 3.33); eq("loaded", 5 * par / (5 + par), 2.0, 1e-9); eq("pct", (2.5 - 2.0) / 5 * 100, 10)
 eq("rss", sf(sqrt(0.30 ** 2 + 0.20 ** 2 + 0.08 ** 2), 2), 0.37); eq("sum sq", 0.30 ** 2 + 0.20 ** 2 + 0.08 ** 2, 0.1364)
+# bridges: exact dividers against the quarter, half and full formulas; kitchen scale; added practice
+def br(tl, bl, tr, br_): return br_ / (tr + br_) - bl / (tl + bl)
+x = 0.001; eq("quarter", br(1, 1, 1, 1 + x) / (x / 4), 1, 0.00051); eq("half", br(1, 1, 1 - x, 1 + x), x / 2, 1e-12); eq("full", br(1 + x, 1 - x, 1 - x, 1 + x), x, 1e-12)
+eq("ks v", 5.0 * 2.1 * 400e-6 * 1000, 4.2, 1e-9); eq("ks q", 4.2 / 4, 1.05, 1e-9); n = 4.2 / (5 / 1024); eq("ks n", sf(n), 860); eq("ks N", sf(50 / n, 2), 0.058); eq("ks g", sf(50 / n / 9.81 * 1000, 2), 5.9); eq("ks g12", sf(50 / n / 4 / 9.81 * 1000, 2), 1.5)
+eq("12bit", sf(20 / 4, 2), 5.0); eq("pr t", sf(80 - 60 * exp(-1.5)), 66.6); eq("pr hb", 8 * 2 * 250e-6 / 2 * 1000, 2.0, 1e-9); eq("pr N", 8 ** 2 * 0.1, 6.4, 1e-9)
+eq("pr rss", sf(sqrt(.36 + .09 + .04), 2), 0.70); eq("pr rss2", sf(sqrt(.09 + .09 + .04), 2), 0.47); eq("pr rss3", sf(sqrt(.36 + .09), 2), 0.67)
 # quiz
 eq("echo", sf(343 * 0.0029 / 2, 2), 0.50)
 print("ok")

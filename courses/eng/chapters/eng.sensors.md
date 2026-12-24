@@ -11,7 +11,7 @@ A car has dozens of sensors and a factory line thousands. A wrong or badly chose
 
 ## Before you start
 
-You need the potential divider from [D.C. circuits](#phys.dc), uncertainty and graphs from [Practical skills](#phys.practical), amplifiers and the Wheatstone bridge from [Op-amps, comparators and active filters](#eng.opamps), stress and strain from [Stress, strain and safety factors](#eng.stress), and the ADC from [Microcontrollers and programming](#eng.micro).
+You need the potential divider from [D.C. circuits](#phys.dc), uncertainty and graphs from [Practical skills](#phys.practical), amplifiers and the Wheatstone bridge from [Op-amps and filters](#eng.opamps), stress and strain from [Stress, strain and safety factors](#eng.stress), and the ADC from [Microcontrollers and programming](#eng.micro).
 
 :::try Warm-up
 Q: (#phys.dc) A 12 kΩ resistor and an 18 kΩ resistor are in series across 5.0 V. Find the voltage across the 18 kΩ.
@@ -89,11 +89,12 @@ A 10-bit ADC splits 5 V into steps of 4.88 mV. A sensor that drifts by 50 mV is 
 :::
 
 :::eg A temperature probe is placed in a sudden flow of hot water. It has a time constant of 8.0 s and starts at 20 °C; the water is at 100 °C. Find the reading after 10 s, and how long it takes to be within 1 °C.
-The reading follows the first-order law from [Engineering mathematics](#eng.maths):
+The reading follows the first-order law from [The engineer's maths toolkit](#eng.maths):
 \[\theta = 100 - (100 - 20)\,e^{-t/8.0}\] [M1]
 At 10 s: \(\theta = 100 - 80e^{-1.25} = 77.1\,\mathrm{°C}\) [A1]
 Within 1 °C when \(80e^{-t/8.0} = 1\) [M1]
 so \(t = 8.0\ln 80 = 35\,\mathrm{s}\) [A1]
+
 **Decide.** A reading taken after 10 s is 23 °C low. For a process that changes every few seconds, this probe is far too slow: choose a thinner one, with less mass and more surface.
 :::
 
@@ -193,8 +194,11 @@ An **IC temperature sensor** does the signal conditioning inside the chip and gi
 
 :::eg A type K thermocouple gives about 41 μV per °C of difference. Its reference junction is at 25 °C, and the meter reads 8.2 mV. Find the hot temperature, and the gain needed for a 5 V ADC to cover up to 500 °C.
 **Difference.** \(8.2\,\mathrm{mV}/0.041 = 200\,\mathrm{°C}\) above the reference. [M1] [A1]
+
 **Hot temperature.** \(200 + 25 = 225\,\mathrm{°C}\). [B1]
+
 **Gain.** The largest difference is \(500 - 25 = 475\,\mathrm{°C}\), giving \(475 \times 0.041 = 19.5\,\mathrm{mV}\). [M1] For about 4.5 V, \(G = 4.5/0.0195 = 231\): choose 220. [A1]
+
 **Check.** Forgetting the reference junction would read 200 °C instead of 225 °C. Thermocouple voltage is not perfectly linear, so a good instrument uses published tables.
 :::
 
@@ -212,8 +216,11 @@ An **encoder** uses slots or coded rings, as in the next section. It gives digit
 
 :::eg A 10 kΩ potentiometer on 5.0 V measures a slider's position. The ADC input takes a negligible current, but a student adds a 10 kΩ load from the slider to 0 V. Find the voltage with the slider at the middle, with and without the load.
 **Without load.** Half the supply, \(2.5\,\mathrm{V}\). [B1]
+
 **With load.** The lower half (5 kΩ) is now in parallel with 10 kΩ: \(5 \times 10/15 = 3.33\,\mathrm{k\Omega}\). [M1] [A1]
+
 \(V = 5.0 \times 3.33/(5 + 3.33) = 2.0\,\mathrm{V}\). [M1] [A1]
+
 **Decide.** The load has spoiled the straight line: an error of 0.5 V, or 10% of full scale. Feed the slider into a voltage follower, or use a much larger input resistance. This is a **loading error**, as in [Circuit analysis](#eng.electrical).
 :::
 
@@ -260,6 +267,7 @@ So choose \(R\) near the sensor's resistance **at the temperature that matters m
 | R / kΩ | 33.6 | 25.9 | 20.2 | 15.8 | 12.5 | 10.0 |
 
 Design a 5.0 V divider and find the ADC threshold.
+
 **Fixed resistor.** At 5 °C the thermistor is 25.9 kΩ, so choose the nearest E24 value, **27 kΩ**, above the thermistor. [B1]
 
 **Voltage at 5 °C.** \(V = 5.0 \times 25.9/(27 + 25.9)\) [M1]
@@ -280,7 +288,7 @@ Current through a resistive sensor warms it, so it reports a temperature above i
 
 ## The Wheatstone bridge and strain gauges
 
-A strain gauge changes its resistance by only a tiny fraction. A single divider would give a large voltage with a tiny change on top. The bridge subtracts a second divider so that only the change remains. You met it in [Op-amps, comparators and active filters](#eng.opamps); here is why it balances.
+A strain gauge changes its resistance by only a tiny fraction. A single divider would give a large voltage with a tiny change on top. The bridge subtracts a second divider so that only the change remains. You met it in [Op-amps and filters](#eng.opamps); here is why it balances.
 
 A bridge is two dividers across the same supply \(V_s\). With \(R_1\) above \(R_2\) on the left and \(R_3\) above \(R_4\) on the right,
 
@@ -294,6 +302,16 @@ A balanced bridge ignores changes in the supply voltage to first order, which is
 :::formula Strain gauge
 \[\frac{\Delta R}{R} = GF\,\varepsilon \qquad V_{out} \approx \frac{V_s\,GF\,\varepsilon}{4}\ \text{(quarter bridge)}\]
 \(GF\) is the gauge factor (about 2 for metal foil) and \(\varepsilon\) the strain (no units). Strains are often quoted in **microstrain**: \(1\,\mathrm{\mu\varepsilon} = 10^{-6}\).
+:::
+
+:::proof Where the factor of 4 comes from
+Start with four equal resistors \(R\), so the bridge is balanced. Straining the active gauge at the bottom right changes it to \(R(1 + x)\), where \(x = GF\,\varepsilon\).
+
+The right-hand divider now gives \(\dfrac{V_sR(1 + x)}{R + R(1 + x)} = V_s\dfrac{1 + x}{2 + x}\), while the left one still gives \(\tfrac12V_s\).
+
+Subtract: \(V_{out} = V_s\left(\dfrac{1 + x}{2 + x} - \dfrac12\right) = V_s\dfrac{2(1 + x) - (2 + x)}{2(2 + x)} = \dfrac{V_s\,x}{2(2 + x)}\).
+
+A metal gauge has \(x\) of about 0.001, so \(2 + x\) is very nearly 2 and \(V_{out} \approx \dfrac{V_s\,x}{4}\). The error in this last step is only about 0.05%.
 :::
 
 A gauge is also sensitive to temperature. The cure is a **dummy gauge**: an identical gauge on an unloaded piece of the same metal, in the next arm of the bridge. Both change by the same temperature amount, which the bridge cancels, while only the active gauge is strained.
@@ -318,7 +336,39 @@ Now follow one signal through the whole chain.
 
 **ADC.** \(2.50/4.883\,\mathrm{mV} = 512\) counts for 10 kN, so one count is \(10\,000/512 = 20\,\mathrm{N}\). [A1]
 
-**Check and decide.** A resolution of 20 N in 10 kN is 0.2%. For a luggage scale that is poor. A **full bridge** (four active gauges) or a 12-bit ADC would give a few newtons. The amplifier's own offset and noise must be far below \(20\,\mathrm{N} \times 0.125\,\mathrm{\mu V\,N^{-1}} = 2.5\,\mathrm{\mu V}\) at its input, which is why load cells use good instrumentation amplifiers.
+**Check and decide.** A resolution of 20 N in 10 kN is 0.2%. For a luggage scale that is poor. A 12-bit ADC would cut it to 5 N, and more active gauges in the bridge would cut it further. The amplifier's own offset and noise must be far below \(20\,\mathrm{N} \times 0.125\,\mathrm{\mu V\,N^{-1}} = 2.5\,\mathrm{\mu V}\) at its input, which is why load cells use good instrumentation amplifiers.
+:::
+
+### More active gauges: half and full bridges
+
+Most small load cells are **beams that bend**. The top surface stretches and the bottom surface is squashed by the same strain. So one gauge can grow while another shrinks, and the bridge can use both.
+
+| Bridge | Gauges that work | Output |
+|---|---|---|
+| quarter | one | \(V_sGF\varepsilon/4\) |
+| half | one stretched, one squashed, in the same divider | \(V_sGF\varepsilon/2\) |
+| full | two stretched, two squashed, in opposite places | \(V_sGF\varepsilon\) |
+
+:::proof Why the half and full bridges give more
+Put the stretched gauge \(R(1 + x)\) below the squashed one \(R(1 - x)\) in the right-hand divider. Their sum is exactly \(2R\), so this divider gives \(V_s\dfrac{1 + x}{2}\).
+
+Subtract the left divider's \(\tfrac12V_s\): \(V_{out} = \tfrac12V_sx\), exactly proportional to the strain.
+
+In the full bridge the left divider has the two gauges the other way up and gives \(V_s\dfrac{1 - x}{2}\). The difference is \(V_{out} = V_sx\).
+:::
+
+If the temperature changes, all the gauges in a divider change together, so its output stays the same. A half or full bridge therefore needs no dummy gauge.
+
+:::eg A kitchen scale has a bending beam with four gauges (\(GF = 2.1\)) in a full bridge on 5.0 V. At its full load of 50 N the surface strain is 400 με. Find the bridge output, choose a gain, and find the smallest mass step with a 10-bit and with a 12-bit ADC (5.0 V range).
+**Bridge output.** \(V = V_sGF\varepsilon = 5.0 \times 2.1 \times 400 \times 10^{-6} = 4.2\,\mathrm{mV}\). [M1] [A1] A quarter bridge would give only 1.05 mV.
+
+**Gain.** \(G = 1000\) gives 4.2 V at full load, with some room left for overload. [B1]
+
+**10-bit.** \(4.2/0.004883 = 860\) counts, so one count is \(50/860 = 0.058\,\mathrm{N}\), or 5.9 g. [M1] [A1]
+
+**12-bit.** Each step is four times finer: 1.5 g. [A1]
+
+**Decide.** Cooks weigh flour to the nearest few grams, so choose the 12-bit ADC. The full bridge costs three more gauges, but it gives four times the signal and cancels temperature.
 :::
 
 ## Matching the sensor to the ADC
@@ -359,8 +409,11 @@ rather than their straight sum, because they are unlikely all to be at their wor
 
 :::eg A temperature measurement has a thermistor uncertainty of ±0.30 °C, a divider resistor tolerance equivalent to ±0.20 °C, self-heating of +0.12 °C and an ADC step of 0.08 °C. Estimate the total and say what to improve.
 **Self-heating** is a one-sided, predictable error, so correct for it in software or calibrate it out. [B1]
+
 **Random parts:** \(\sqrt{0.30^2 + 0.20^2 + 0.08^2} = \sqrt{0.1364} = 0.37\,\mathrm{°C}\) [M1] [A1]
+
 **Improve** the biggest term: a better thermistor, or a calibration of the whole chain at one known temperature. [B1]
+
 **Note.** The ADC step is almost irrelevant here: buying a 16-bit converter would not help.
 :::
 
@@ -376,7 +429,7 @@ Each reading is the true value plus noise of variance \(\sigma^2\), where the no
 
 Averaging over exactly **20 ms**, one mains period, also removes 50 Hz hum, because a whole cycle of a sine wave averages to zero.
 
-**RC low-pass filter.** A resistor and capacitor let slow changes through and weaken fast ones, with break frequency \(f_b = 1/(2\pi RC)\), as in [Op-amps, comparators and active filters](#eng.opamps).
+**RC low-pass filter.** A resistor and capacitor let slow changes through and weaken fast ones, with break frequency \(f_b = 1/(2\pi RC)\), as in [Op-amps and filters](#eng.opamps).
 
 :::eg A weighing signal changes slowly but carries 50 Hz hum. Design an RC filter with a break near 5 Hz using \(R = 10\,\mathrm{k\Omega}\), and check the hum and the delay.
 \(C = 1/(2\pi f_b R) = 1/(2\pi \times 5 \times 10\,000) = 3.18\,\mathrm{\mu F}\), so choose 3.3 μF. [M1]
@@ -395,7 +448,7 @@ An ultrasonic sensor sends a short burst of sound above human hearing (about 40 
 
 :::formula Distance from an echo
 \[d = \frac{vt}{2}\]
-\(v\) is the speed of sound in air and \(t\) the time from sending to receiving. The division by 2 is there because the sound goes **there and back**. In air, \(v \approx 331 + 0.6\theta\) in m s⁻¹, with \(\theta\) in °C.
+\(v\) is the speed of sound in air and \(t\) the time from sending to receiving. The division by 2 is there because the sound goes **there and back**. In air, \(v \approx 331.3 + 0.606\theta\) in m s⁻¹, with \(\theta\) in °C.
 :::
 
 :::eg A sensor mounted 1.50 m above the floor of an empty water tank measures an echo time of 5.20 ms at 20 °C. Find the depth of water.
@@ -453,6 +506,7 @@ A binary code in which successive numbers differ in **one bit only**.
 :::eg (a) Write sector 5 in Gray code. (b) A disc reads the Gray code 110. Which sector is that?
 (a) 5 is 101 in binary. First bit 1. Second: binary 0 differs from 1, so 1. Third: binary 1 differs from 0, so 1. Gray code **111**. [M1] [A1]
 (b) First bit 1. Second: \(1 \oplus 1 = 0\). Third: \(0 \oplus 0 = 0\). Binary 100, so sector **4**. [M1] [A1]
+
 **Check** on the disc: sector 4 is labelled 110.
 :::
 
@@ -477,7 +531,7 @@ A device that turns an electrical or pressure signal into movement or force.
 
 Motors, servos and steppers are covered in [Transformers, motors and generators](#eng.motors). In short, a **d.c. motor** turns as long as it is powered and needs a sensor if its speed or position matters. A **servo** contains that sensor and its own controller, and goes to the angle you command. A **stepper** moves one fixed step for each pulse, so it can be positioned by counting, as long as the load never makes it miss a step.
 
-A **relay** is a switch worked by a coil: a small current in the coil closes contacts that carry a larger or separate circuit, with no electrical connection between the two. Relays and the flyback diode that protects the driving transistor are in [Electronic components and power supplies](#eng.electronics). A **solenoid** is a coil with a sliding iron core: current pulls the core in, and a spring returns it. Its force falls quickly as the gap grows, so strokes are short, and holding it needs continuous current, which warms it.
+A **relay** is a switch worked by a coil: a small current in the coil closes contacts that carry a larger or separate circuit, with no electrical connection between the two. Relays and the flyback diode that protects the driving transistor are in [Diodes, transistors and power supplies](#eng.electronics). A **solenoid** is a coil with a sliding iron core: current pulls the core in, and a spring returns it. Its force falls quickly as the gap grows, so strokes are short, and holding it needs continuous current, which warms it.
 
 A **piezoelectric** actuator works the piezoelectric sensor backwards: a voltage makes the crystal change shape by a tiny amount, very quickly. A thin disc bonded to metal makes a buzzer, and stacks of crystals position things to fractions of a micrometre.
 
@@ -568,6 +622,16 @@ Q: A 36-slot disc gives 90 pulses per second. Find the speed of the shaft in rev
 A: \(90/36 = 2.5\,\mathrm{rev\,s^{-1}} = 150\,\mathrm{rev\,min^{-1}}\).
 Q: A scale reads 102.1, 102.0 and 102.2 g for a 100.0 g mass. Describe its precision and accuracy.
 A: Precise (readings agree within 0.2 g) but not accurate (about 2 g high). Calibration can remove the offset.
+Q: A probe with a time constant of 2.0 s moves from air at 20 °C into water at 80 °C. What does it read after 3.0 s?
+A: \(80 - 60e^{-3.0/2.0} = 66.6\,\mathrm{°C}\).
+Q: A bending beam has one gauge on top and one underneath, joined as a half bridge on 8.0 V, with \(GF = 2.0\). Find the output at 250 με. Why does warming the beam not change it?
+A: \(V = 8.0 \times 2.0 \times 250 \times 10^{-6}/2 = 2.0\,\mathrm{mV}\). Warming changes both gauges by the same fraction, so the voltage at their midpoint stays the same.
+Q: A reading has random noise of 8.0 mV. How many readings must be averaged to bring it to 1.0 mV, and how long does that take at 0.10 ms per reading?
+A: \(\sqrt N = 8\), so \(N = 64\), which takes 6.4 ms.
+Q: A pressure reading has independent errors of ±0.6 kPa (sensor), ±0.3 kPa (amplifier) and ±0.2 kPa (ADC). Estimate the total. Which one would you improve first?
+A: \(\sqrt{0.6^2 + 0.3^2 + 0.2^2} = 0.70\,\mathrm{kPa}\). The sensor: halving its error brings the total to 0.47 kPa, while removing the ADC error altogether leaves 0.67 kPa.
+Q: Choose an actuator, with a reason, for (a) firing tiny drops of ink thousands of times a second; (b) holding a greenhouse window at any angle between 0° and 60°; (c) letting a 5 V microcontroller switch a separate 24 V heater circuit; (d) lifting a loaded digger arm; (e) moving a printer's paper by exact small steps.
+A: (a) Piezoelectric: tiny but very fast movement. (b) A geared servo: it has its own position sensor and goes to the angle commanded. (c) A relay, with a transistor and a flyback diode: its contacts are separate from the coil circuit. (d) A hydraulic cylinder: very large force, and the oil hardly squashes, so it holds its position. (e) A stepper: one fixed step for each pulse, so no position sensor is needed.
 Q: A door latch needs a 5 mm pull for one second. Choose an actuator and give a reason.
 A: A solenoid: short stroke, fast, simple on/off drive. Remember a flyback diode.
 :::

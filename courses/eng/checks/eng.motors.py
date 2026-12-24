@@ -110,6 +110,9 @@ eq("bl f", 7 * 6000 / 60, 700); eq("bl s", 6 * 700, 4200); eq("teeth", 50 * 4, 2
 eq("servo", 1.0 + 90 / 120, 1.75); eq("servo d", 100 * 1.75 / 20, 8.75)
 # new practice
 eq("n1", 5 ** 2 * 0.5 * 4 + 25, 75); eq("n2", sf(sqrt(0.1 * 16 + 0.9)), 1.58)
+eq("match", sqrt(200 / 8), 5); eq("wire d", sf(sqrt(5 / 0.261), 2), 4.4)
+hb = Motor(24, 0.5, 0.04); eq("hb V", 0.04 * 400 + 4 * 0.5, 18); eq("hb D", 18 / 24, 0.75); eq("hb brake", 0.04 * 400 / 0.5, 32)
+best = max(range(1, 1001), key=lambda k: k / (k * 100 + 250 + (k / 1000) ** 2 * 1200) if k else 0); assert abs(best / 1000 - sqrt(250 / 1200)) < 0.002, best
 # quiz
 eq("q1", 2 * 400 / 100, 8)
 print("ok")

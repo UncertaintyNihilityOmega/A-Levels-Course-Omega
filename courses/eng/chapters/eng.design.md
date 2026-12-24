@@ -661,6 +661,10 @@ Q: Explain the difference between a linear design process and an iterative one, 
 A: A linear process goes through each stage once, in order. An iterative one returns to earlier stages with what testing has shown. Advantage: faults are found early, while they are cheap to fix.
 Q: A team wants to know how students really adjust the desks they have now. Which research method fits best, and why not rely on interviews alone?
 A: Observation. People often report what they think they do, not what they do; watching shows the real behaviour. Follow up with interviews to learn why.
+Q: Two students plan to sell repaired bicycles. Sort these into a SWOT table, then say how one of them should change the plan: they are skilled at repairs; a large shop nearby may start a repair service; they have no storage; the council is building new cycle lanes.
+A: Strength: skilled at repairs. Weakness: no storage. Opportunity: new cycle lanes, so more cyclists. Threat: the large shop. For example, with no storage they should repair bicycles to order rather than buy a stock of them.
+Q: A process makes 50 000 joints a month at about 6200 faults per million. (a) How many faulty joints is that a month? (b) Name the five steps of DMAIC and say what the first would produce here.
+A: (a) \(50\,000 \times 6200/10^6 = 310\). (b) Define, measure, analyse, improve, control. Define gives a clear statement of the problem and target, for example "cut faulty joints from 310 a month to under 30".
 Q: Rewrite "the desk lamp must be bright" as a measurable requirement with a test.
 A: For example: "At least 500 lux on the desk surface at the centre of the work area, measured with a light meter with the room lights off." (The number is a design choice: state it and the test.)
 Q: A sketch and a card model of a kettle are shown to users. What would a works-like model add, and name one thing CAE could test on a kettle handle.
@@ -708,7 +712,7 @@ A: (a) Earliest: A 0–4, B 4–7, C 4–10, D 10–12, E 7–12 [M1]. Shortest 
 (c) B's delay pushes E to 9–14 [M1], so the project takes 14 days. [A1]
 Q: [5 marks] ★★ A company files a patent on 1 March 2027 for a clip mechanism. It first sells the product, whose shape is new, in 2028. The shape was created in 2026. (a) State the latest date the patent can protect the invention and when the first renewal is due. (b) Find when the unregistered design right in the shape ends.
 H: A patent lasts up to 20 years from filing; renewal starts at the fourth anniversary.
-A: (a) Up to 1 March 2047 [B1] if renewed; first renewal on 1 March 2031. [B1]
+A: (a) Up to 1 March 2047 [B1] if renewed; the first renewal is due from the fourth anniversary, 1 March 2031, by the end of that month. [B1]
 
 (b) Creation: end of \(2026 + 15 = 2041\) [M1]. Sale: end of \(2028 + 10 = 2038\) [M1]. It ends at the end of 2038. [A1]
 Q: [8 marks] ★★★ Discuss the ergonomic features a designer should consider for a pair of garden shears (hedge clippers) used for long periods.

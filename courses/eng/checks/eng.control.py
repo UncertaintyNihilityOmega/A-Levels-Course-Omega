@@ -143,6 +143,10 @@ eq("dov", (max(data) - 50) / 50 * 100, 12); t10d = 5 / 16; t90d = 2 + (45 - 39) 
 assert max(t for t, v in enumerate(data) if not 49 <= v <= 51) == 5
 eq("routh", (0.5 + 3.7) * (1 + 8), 37.8); assert 37.8 > 4
 o = mass(8, 4, 3.7, 20); assert over(o, 1) < 20 and abs(o[-1][1] - 1) < 1e-3
+# exam: ultimate gain of the water heater; edge of the third-order loop
+w = 0.343; eq("wh d", w * 5, 1.715, 1e-9); eq("wh p", sf(atan(w * 20), 4), 1.426); eq("wh s", w * 5 + atan(w * 20), 3.141, 5e-4); ku = sqrt(1 + (w * 20) ** 2) / 2; tu = 2 * pi / w
+eq("wh ku", sf(ku), 3.47); eq("wh tu", sf(tu), 18.3); eq("wh kp", sf(0.45 * ku), 1.56); eq("wh ti", sf(tu / 1.2), 15.3)
+a, b, c1 = 1.0, 4.2, 9.0; d = b * c1 / a; lam = 1j * sqrt(c1 / a); assert abs(a * lam ** 3 + b * lam ** 2 + c1 * lam + d) < 1e-9
 # quiz
 eq("q ov", (130 - 100) / 100 * 100, 30)
 print("ok")

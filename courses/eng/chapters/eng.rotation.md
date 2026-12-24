@@ -332,7 +332,9 @@ A **clutch** is a pair of friction faces that connects a spinning shaft to a sta
 \(\omega = 149.6\,\mathrm{rad\,s^{-1}}\), which is 1430 rev/min [A1]
 
 **Energy before:** \(\tfrac12 \times 0.25 \times 209.4^2 = 5480\,\mathrm{J}\) [M1]
+
 **After:** \(\tfrac12 \times 0.35 \times 149.6^2 = 3920\,\mathrm{J}\)
+
 **Lost as heat:** 1570 J [A1]
 
 **Time.** The 60 N m gives the gearbox side its angular momentum: \(60t = 0.10 \times 149.6\) [M1]

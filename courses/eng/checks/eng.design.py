@@ -111,4 +111,5 @@ for wc in range(11):
         eq("A-B", t["A"] - t["B"], 2 * wc - 3 * we + 4); eq("C-A", t["C"] - t["A"], -4 * wc + 4 * we - 19); eq("C-B", t["C"] - t["B"], -2 * wc + we - 15)
         assert t["C"] < t["B"]
 assert T([0, 8, 7, 4])["C"] > T([0, 8, 7, 4])["A"]
+eq("dmaic", 50000 * 6200 / 1e6, 310)
 print("ok")

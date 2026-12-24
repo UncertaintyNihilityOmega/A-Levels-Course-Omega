@@ -122,6 +122,16 @@ The last place to freeze is where shrinkage holes form. The thin parts freeze fi
 \(t\) is the freezing time, \(V\) the volume, \(A\) the cooling surface area and \(B\) a constant for the metal and mould. \(V/A\) is called the **modulus** of the shape.
 :::
 
+:::proof Why the modulus is squared
+To freeze, the metal must give out its heat, which is proportional to its mass and so to its volume: \(Q \propto V\).
+
+The heat leaves through the surface into the sand. At first only the sand next to the metal is hot. As time passes the heat must travel through a growing layer of warm sand. The thickness \(x\) of that layer grows as \(\sqrt{t}\): the flow of heat is proportional to \(1/x\), and it is this flow that warms new sand, so \(\dfrac{dx}{dt} \propto \dfrac{1}{x}\), which gives \(x^2 \propto t\).
+
+The heat stored in the warm sand is therefore \(Q \propto A\,x \propto A\sqrt{t}\).
+
+Set the two equal at the moment of freezing: \(A\sqrt{t} \propto V\), so \(\sqrt{t} \propto V/A\) and \(t = B(V/A)^2\).
+:::
+
 A riser must stay liquid longer than the casting, so it needs a **larger** modulus. A common rule of thumb is at least 1.2 times the casting's.
 
 :::eg A sand-cast plate is 200 mm × 100 mm × 20 mm. A cylindrical riser has its height equal to its diameter \(D\). Would a 40 mm riser do? Choose a suitable size.
@@ -232,6 +242,8 @@ Punching shears the metal all round the cut edge.
 \(P\) is the length of the cut edge (the perimeter), \(t\) the sheet thickness and \(\tau\) the shear strength of the sheet.
 :::
 
+This is only *force = stress × area*. The metal that shears is the wall of the hole: a strip as long as the perimeter \(P\) and as high as the thickness \(t\), so its area is \(Pt\). It is not the area of the hole itself.
+
 :::eg Can a 100 kN press punch a 30 mm diameter hole in 3 mm steel of shear strength 300 MPa?
 **Perimeter:** \(\pi \times 30 = 94.2\,\mathrm{mm}\). Area sheared \(= 94.2 \times 3 = 283\,\mathrm{mm^2}\). [M1]
 
@@ -251,13 +263,15 @@ The line through a bent sheet whose length stays the same during bending. It lie
 :::
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 214" role="img" aria-label="A sheet of thickness t bent through 90 degrees with inside radius R. A straight flange A runs horizontally, then a quarter circle, then a straight flange B upwards. A dashed neutral line runs inside the thickness, a distance k times t from the inner face."><path class="fm s-ink sw1" d="M60 140H200A40 40 0 0 0 240 100V26H260V100A60 60 0 0 1 200 160H60Z"/><path class="c1 sw2 dash" d="M60 148H200A48 48 0 0 0 248 100V26"/><path class="ln-m" d="M200 100L228 128" marker-end="url(#ahs)"/><circle class="fi" cx="200" cy="100" r="3"/><path class="ln-m thin dash" d="M200 100L200 134"/><path class="ln-m thin dash" d="M200 100L234 100"/><text class="tl" x="198" y="128" text-anchor="end">R</text><path class="ln thin" d="M42 140L42 160"/><path class="ln thin" d="M36 140L56 140"/><path class="ln thin" d="M36 160L56 160"/><text class="tl" x="24" y="154" text-anchor="middle">t</text><text class="tl" x="130" y="128" text-anchor="middle">flange A</text><text class="tl" x="290" y="60" text-anchor="middle">flange B</text><text class="tl" x="110" y="190" text-anchor="middle">neutral line</text><path class="ln-m thin" d="M120 176L134 153" marker-end="url(#ahs)"/><text class="tl" x="286" y="190" text-anchor="middle">bend arc</text><path class="ln-m thin" d="M272 176L246 140" marker-end="url(#ahs)"/></svg><figcaption>A 90° bend. The outside stretches and the inside is squashed; the neutral line between them keeps its length, so it sets the size of the flat blank.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 214" role="img" aria-label="A sheet of thickness t bent through 90 degrees with inside radius R. A straight flange A runs horizontally, then a quarter circle, then a straight flange B upwards. A dashed neutral line runs inside the thickness, a distance k times t from the inner face."><path class="fm s-ink sw1" d="M60 140H200A40 40 0 0 0 240 100V26H260V100A60 60 0 0 1 200 160H60Z"/><path class="c1 sw2 dash" d="M60 148H200A48 48 0 0 0 248 100V26"/><path class="ln-m" d="M200 100L228 128" marker-end="url(#ahs)"/><circle class="fi" cx="200" cy="100" r="3"/><path class="ln-m thin dash" d="M200 100L200 134"/><path class="ln-m thin dash" d="M200 100L234 100"/><text class="tl" x="192" y="122" text-anchor="end">R</text><path class="ln thin" d="M42 140L42 160"/><path class="ln thin" d="M36 140L56 140"/><path class="ln thin" d="M36 160L56 160"/><text class="tl" x="24" y="154" text-anchor="middle">t</text><text class="tl" x="130" y="128" text-anchor="middle">flange A</text><text class="tl" x="290" y="60" text-anchor="middle">flange B</text><text class="tl" x="110" y="190" text-anchor="middle">neutral line</text><path class="ln-m thin" d="M120 176L134 153" marker-end="url(#ahs)"/><text class="tl" x="286" y="190" text-anchor="middle">bend arc</text><path class="ln-m thin" d="M272 176L246 140" marker-end="url(#ahs)"/></svg><figcaption>A 90° bend. The outside stretches and the inside is squashed; the neutral line between them keeps its length, so it sets the size of the flat blank.</figcaption></figure>
 :::
 
 :::formula Bend allowance
 \[\mathrm{BA} = \theta\,(R + kt), \qquad \theta \text{ in radians}\]
 \(R\) is the inside radius and \(t\) the thickness. For a 90° bend, \(\theta = \pi/2\). The blank length is the sum of the straight parts plus one BA for each bend.
 :::
+
+The formula is the length of an arc, \(s = r\theta\). The neutral line bends round the same centre as the inside face but lies \(kt\) further out, so its radius is \(r = R + kt\).
 
 :::eg A U-shaped aluminium chassis has a base 150 mm wide and two sides 50 mm high (outside dimensions). It is 1.5 mm thick, with inside radius 2 mm and \(k = 0.40\). Find the flat blank width.
 **Straight parts.** Each outside dimension includes the corner, which reaches \(R + t = 3.5\,\mathrm{mm}\) from the outer face. Base: \(150 - 2 \times 3.5 = 143\,\mathrm{mm}\). Each side: \(50 - 3.5 = 46.5\,\mathrm{mm}\). [M1]
@@ -354,7 +368,7 @@ Four cavities: \(4 \times 394 = 1575\,\mathrm{kN}\) [A1]
 **Check.** Four cavities make four cases per cycle but need a bigger machine and a costlier mould: worthwhile only at high volume.
 :::
 
-Cooling usually takes most of an injection cycle, and cooling time grows roughly with the **square** of wall thickness. Going from a 2 mm to a 3 mm wall makes cooling about \((3/2)^2 = 2.25\) times longer. That is another reason for thin, even walls with ribs.
+Cooling usually takes most of an injection cycle, and cooling time grows roughly with the **square** of wall thickness. There are two reasons, and they multiply. A wall twice as thick holds twice the heat. That heat also has twice as far to travel to the cold mould, so it flows at half the rate. Twice the heat at half the rate takes four times as long. Going from a 2 mm to a 3 mm wall makes cooling about \((3/2)^2 = 2.25\) times longer. That is another reason for thin, even walls with ribs.
 
 ## Machining
 
@@ -432,12 +446,16 @@ The speed at which the cutting edge moves relative to the surface being cut, usu
 \(D\) is the diameter **in metres** (the work in turning, the tool in drilling and milling), \(N\) in rev/min and \(v\) in m/min.
 :::
 
+In one turn a point on the surface travels one circumference, \(\pi D\). In \(N\) turns, which is one minute, it travels \(\pi D N\).
+
 The right cutting speed depends on the pair of work and tool materials. Too fast wears the tool out; too slow wastes time and can tear the surface. The tool maker's data gives it.
 
 :::formula Time for a turning or drilling pass
 \[t = \frac{L}{f N}\]
 \(L\) is the length the tool travels (mm), \(f\) the **feed** per revolution (mm) and \(N\) in rev/min, so \(t\) is in minutes. In milling, the table feed is \(f_z z N\) mm/min, with \(f_z\) the feed per tooth and \(z\) the number of teeth.
 :::
+
+The tool moves \(f\) millimetres in each turn and there are \(N\) turns a minute, so it moves at \(fN\) mm/min. Time is distance divided by speed. A milling cutter with \(z\) teeth moves on by \(f_z\) for each tooth, so by \(f_z z\) in each turn.
 
 :::eg A 40 mm diameter mild steel bar is to be turned down to 34 mm over 200 mm. The data sheet gives a cutting speed of 30 m/min for a high-speed steel tool. The lathe has speeds of 150, 225, 340 and 500 rev/min. Use a feed of 0.20 mm/rev and a depth of cut of 1 mm. Choose a speed and find the machining time.
 **Speed:** \(N = \dfrac{30}{\pi \times 0.040} = 239\,\mathrm{rev\,min^{-1}}\) [M1]
@@ -627,6 +645,18 @@ A composite is made *in the shape of the part*: the fibres and resin are placed 
 :::
 
 Wood cannot be melted, so it is cut (sawing, routing, turning), joined (screws, glued joints) or **laminated**: thin strips are glued together while held against a curved **former**, and keep the curve when the glue sets. Steam bending softens solid wood for the same purpose. Manufactured boards (plywood, MDF) give large flat, stable sheets.
+
+| Wood process | How it works | Products | Watch for |
+|---|---|---|---|
+| Sawing and planing | a toothed blade cuts to size; a rotating cutter smooths the faces | boards, frames | wood splits and tears if cut the wrong way across the grain |
+| Routing | a fast spinning cutter follows a guide, template or CNC path | grooves, shaped edges, joints | too slow a feed burns the wood |
+| Turning | the wood spins on a lathe and a hand-held or guided tool shapes it | table legs, bowls, handles | round shapes only |
+| Laminating | glued veneers are pressed on a former until the glue sets | chair backs, curved beams | slow: the former is busy until the glue sets |
+| Steam bending | steam softens the wood (a common rule of thumb is up to an hour for each 25 mm of thickness); it is clamped to a former and dried | chair hoops, boat ribs | springs back a little; some wood cracks |
+
+Wood has no single strength. It is several times stronger along the grain than across it, so a part is cut with the grain along its longest or most heavily loaded direction. Wood also swells across the grain in damp air and shrinks in dry air. A wide solid panel therefore needs room to move, while plywood and MDF stay nearly the same size.
+
+A plain glued butt joint on the end of a board is weak, because glue holds end grain poorly. A **mortise and tenon**, **dowel** or **finger joint** gives a larger glued area on the sides of the grain, and the shape itself locks the parts.
 
 :::eg A chair back 18 mm thick is laminated from 1.5 mm veneers on a former. How many layers are needed, and why do thin layers help?
 \(18 / 1.5 = 12\) layers [B1]
@@ -827,6 +857,8 @@ Q: Choose a joint for (a) copper water pipe, (b) a car body panel, (c) a cover r
 A: (a) soldering; (b) spot welding; (c) screws; (d) adhesive.
 Q: A panel has 3 layers of 300 g/m² mat with 2.5 g resin per 1 g glass. Using 2550 and 1200 kg m⁻³, find the thickness.
 A: Glass 900 g: \(0.9/2550 = 3.53 \times 10^{-4}\,\mathrm{m^3}\). Resin 2250 g: \(2.25/1200 = 1.875 \times 10^{-3}\,\mathrm{m^3}\). Thickness 2.23 mm.
+Q: A curved wooden skateboard deck is 10.5 mm thick, made from 1.5 mm veneers. (a) How many veneers are needed? (b) Describe how the curve is made and kept. (c) Why might a maker cross the grain of some layers?
+A: (a) \(10.5/1.5 = 7\). (b) Spread glue on the veneers, stack them on a former of the right shape, press them (clamps, a press or a vacuum bag) and leave them until the glue sets; the set glue lines hold the curve. (c) Wood is weak and splits easily across its grain, so layers turned through 90° give strength across the deck as well as along it.
 Q: State one difference between a jig and a fixture, and name what a former is used for.
 A: A jig guides the tool as well as holding the work; a fixture only holds it. A former gives a bent or laid-up material its shape.
 Q: Describe how a CAD model of a bracket becomes a part cut on a CNC mill, and give one advantage and one risk of CNC.

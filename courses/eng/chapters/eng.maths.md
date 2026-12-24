@@ -223,6 +223,7 @@ Some fields quote a **half-life** \(t_{1/2}\) instead: the time for the gap to h
 :::eg A temperature sensor has a time constant of 0.80 s. It is moved suddenly from a room-temperature bath into a hot one. How long must you wait until the reading is within 2% of the step?
 **Within 2%** means the gap left is 0.02 of the whole step.
 \[e^{-t/0.80} = 0.02\] [M1]
+
 **Take natural logs:** \(-\dfrac{t}{0.80} = \ln 0.02\) [M1]
 \(t = 0.80 \times \ln 50 = 3.13\,\mathrm{s}\) [A1]
 

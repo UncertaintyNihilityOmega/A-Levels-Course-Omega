@@ -194,8 +194,6 @@
         if (w < 160 || h < 160) return;
         const cx = w / 2, cy = h / 2, R = Math.min(w, h) / 2 - 30, r = 19;
         const pos = Array.from({ length: 8 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 4; return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; });
-        const inLoop = new Set();
-        loops(s.table)[0].forEach((v) => inLoop.add(v));
         const head = (x, y, ux, uy) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 9 * ux + 4.5 * uy, y - 9 * uy - 4.5 * ux); ctx.lineTo(x - 9 * ux - 4.5 * uy, y - 9 * uy + 4.5 * ux); ctx.closePath(); ctx.fill(); };
         s.table.forEach((to, from) => {
           const [x0, y0] = pos[from], [x1, y1] = pos[to], now = from === state;

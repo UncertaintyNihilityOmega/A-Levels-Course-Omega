@@ -87,6 +87,10 @@ eq("e8 a", sf(30 ** 2 / 64), 14.1); p = 14.3 ** 2 / 16; eq("e8 b", sf(p), 12.8);
 pk = sqrt(2) * 9 - 1.4; eq("s1 pk", sf(pk, 4), 11.33); eq("s1 ripple", sf(pk - 9), 2.33); eq("s1 C", round(0.15 / (100 * (pk - 9)) * 1e6), 644)
 pk = 0.94 * sqrt(2) * 9 - 1.4; eq("s1 pkl", sf(pk, 4), 10.56); eq("s1 rl", sf(pk - 9), 1.56); eq("s1 Cl", round(0.15 / (100 * (pk - 9)) * 1e6), 959)
 eq("a110", sf(frac(radians(110))), 0.287); eq("a115", sf(frac(radians(115))), 0.239); eq("a114", sf(frac(radians(114))), 0.248)
+# added in review: zener worst case, follower practice, shed alarm
+eq("rz i", sf(6.4 / 220 * 1000, 2), 29); eq("rz P", sf(5.6 * 6.4 / 220, 2), 0.16)
+ib = 5.3 / (4700 + 151 * 220); eq("pf d", sf(6 * 220 / 4920, 2), 0.27); eq("pf ib", sf(ib * 1000), 0.140); eq("pf v", sf(151 * ib * 220, 2), 4.6)
+eq("sh i", sf(11 / 240 * 1000, 2), 46); eq("sh R", 11.2 / 0.005, 2240, 1e-6); eq("sh e", down(2240), 2200); eq("sh g", sf(11.2 / 2.2, 2), 5.1)
 # quiz
 eq("quiz ib", 5 * 0.2 / 50, 0.02)
 print("ok")

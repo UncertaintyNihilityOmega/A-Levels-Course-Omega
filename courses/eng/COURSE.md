@@ -114,7 +114,7 @@ Added after the review of P1–P4:
 
 16. **Depth check before `done`.** Read the package's outcomes and "Cover" list line by line and point to the place in the chapter that teaches each one. A mention is not teaching: a quantity you define must be used in a worked example or a question, a formula you quote needs its reason, and a case study the package names needs its evidence, its cause and its lesson. A chapter more than about 1,500 words under the package's estimate is nearly always missing something on that list. Add what is missing, never padding.
 17. A `:::proof` shows every step. Never "working this through gives" or "it can be shown that".
-18. Spot the error: put a **blank line between** "Line 1: …", "Line 2: …" and so on, and between the steps of the correct working. Lines that follow each other directly run together into one paragraph. A wrong step **earns** [M0]; it does not "lose" it.
+18. Spot the error: put a **blank line between** "Line 1: …", "Line 2: …" and so on, and between the steps of the correct working. Lines that follow each other directly run together into one paragraph. **The same holds in every worked example and answer:** each step that starts with a bold name ("**Gain.** …", "**Check.** …") needs a blank line before it. A wrong step **earns** [M0]; it does not "lose" it.
 19. Trace every flowchart and block diagram once round its loop: does it do again what must be done again (such as reading the sensor)?
 20. Do not name parts of a figure or widget by colour or by "dark" and "light" (dark mode swaps them): say thick, dashed, left, or use a label.
 21. When a widget has a filter or a mode, every readout and list must follow it. Try each button once and read the text output as well as the picture.

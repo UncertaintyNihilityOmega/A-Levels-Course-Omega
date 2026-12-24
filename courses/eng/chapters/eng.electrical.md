@@ -11,7 +11,7 @@ A phone charger, a car's wiring and the sensor board in a washing machine are al
 
 ## Before you start
 
-You need current, charge and potential difference from [Electricity](#phys.electricity), series and parallel resistors from [D.C. circuits](#phys.dc), and capacitors from [Capacitance](#phys.capacitance). The exponential curves come back from [Engineering mathematics](#eng.maths).
+You need current, charge and potential difference from [Electricity](#phys.electricity), series and parallel resistors from [D.C. circuits](#phys.dc), and capacitors from [Capacitance](#phys.capacitance). The exponential curves come back from [The engineer's maths toolkit](#eng.maths).
 
 :::try Warm-up
 Q: (#phys.electricity) A wire carries 0.25 A for 2.0 minutes. How much charge passes a point in it?
@@ -60,7 +60,7 @@ Round any closed loop, the sum of the potential rises equals the sum of the pote
 
 ### Series and parallel, precisely
 
-Two words cause more lost marks than any formula.
+Two everyday words need an exact meaning here.
 
 :::def Series and parallel
 Components are **in series** when the same current must flow through both, because nothing else is connected between them. They are **in parallel** when both ends of one are joined to both ends of the other, so they have the same potential difference.
@@ -150,7 +150,7 @@ Then \(V_B = \dfrac{2 + 2V_A}{3} = 4.55\,\mathrm{V}\). [A1]
 **Check.** Current in from the 10 V source: \((10 - 5.818) \div 1 = 4.18\,\mathrm{mA}\). Out of A: \(2.91\) to ground and \(1.27\) to B. Into B: \(1.27 + 1.00 = 2.27\,\mathrm{mA}\), which leaves through \(B\)'s 2 kΩ: \(4.545 \div 2 = 2.27\,\mathrm{mA}\). Everything balances.
 :::
 
-Large circuits give many simultaneous equations. A computer solves them as a matrix equation, as in [Engineering mathematics](#eng.maths). Circuit simulation programs build node equations like these for you.
+Large circuits give many simultaneous equations. A computer solves them as a matrix equation, as in [The engineer's maths toolkit](#eng.maths). Circuit simulation programs build node equations like these for you.
 
 ## Loop currents
 
@@ -347,7 +347,7 @@ When a source with output resistance \(R_{th}\) drives a load \(R_L\), the load 
 So \(R_L = 10R_{th}\) loses about 9%, and \(R_L = 100R_{th}\) loses about 1%. A good signal connection has a **load resistance much larger than the source resistance**.
 :::
 
-The divider below is the kind used with sensors in [Sensors and data acquisition](#eng.sensors). It has a thermistor in one arm, so its output changes with temperature. Before you touch it, predict which way the output moves when the sensor's resistance falls. Then check, and compare with the sensor in the other arm. The divider formula here assumes that no load is connected.
+The divider below is the kind used with sensors in [Sensors, actuators and instrumentation](#eng.sensors). It has a thermistor in one arm, so its output changes with temperature. Before you touch it, predict which way the output moves when the sensor's resistance falls. Then check, and compare with the sensor in the other arm. The divider formula here assumes that no load is connected.
 
 :::html
 <div class="widget" data-w="phys-divider" data-mode="thermistor" data-pos="top" data-vin="6" data-r="10"></div>
@@ -505,7 +505,7 @@ A 470 µF capacitor at 12 V stores \(\tfrac12 \times 470 \times 10^{-6} \times 1
 
 ### Charging and discharging through a resistor
 
-Connect a capacitor to a source through a resistor, and it does not charge at once. The current starts large and dies away as the capacitor voltage rises and leaves less voltage across the resistor. The result is the first-order response you met in [Engineering mathematics](#eng.maths).
+Connect a capacitor to a source through a resistor, and it does not charge at once. The current starts large and dies away as the capacitor voltage rises and leaves less voltage across the resistor. The result is the first-order response you met in [The engineer's maths toolkit](#eng.maths).
 
 :::formula RC charging and discharging
 Time constant \(\tau = RC\) (seconds, with \(R\) in ohms and \(C\) in farads).
@@ -596,11 +596,23 @@ The reason mirrors the capacitor: the power going in is \(vi = L i\,\dfrac{\math
 
 ### The RL time constant
 
-Switch a coil of inductance \(L\) and resistance \(R\) on to a voltage \(V\). The supply is shared, \(V = iR + L\,\mathrm di/\mathrm dt\), which has the same form as the capacitor equation.
+Switch a coil of inductance \(L\) and resistance \(R\) on to a voltage \(V\). The supply is shared: \(V = iR + L\,\mathrm di/\mathrm dt\). At first the current is zero, so the whole supply voltage appears across the inductance. As the current grows, the resistance takes a larger share and the growth slows down.
 
 :::formula RL circuit
 Time constant \(\tau = \dfrac{L}{R}\).
 \[\text{switching on: } i = \frac{V}{R}\left(1 - e^{-t/\tau}\right) \qquad \text{current dying: } i = I_0\,e^{-t/\tau}\]
+:::
+
+:::proof Solving the coil equation
+Let \(I = V/R\), the current when nothing changes any more. Divide \(V = iR + L\,\dfrac{\mathrm di}{\mathrm dt}\) by \(R\): \(I - i = \tau\,\dfrac{\mathrm di}{\mathrm dt}\), with \(\tau = L/R\).
+
+Separate the variables: \(\dfrac{\mathrm di}{I - i} = \dfrac{\mathrm dt}{\tau}\).
+
+Integrate from \(i = 0\) at \(t = 0\): \(-\ln(I - i) + \ln I = \dfrac t\tau\), so \(\dfrac{I - i}{I} = e^{-t/\tau}\).
+
+Rearrange: \(i = I\left(1 - e^{-t/\tau}\right)\).
+
+With the supply replaced by a plain connection, \(V = 0\) and \(\tau\,\dfrac{\mathrm di}{\mathrm dt} = -i\). Separating and integrating from \(I_0\) gives \(\ln\dfrac{i}{I_0} = -\dfrac t\tau\), so \(i = I_0e^{-t/\tau}\).
 :::
 
 :::eg A relay coil has resistance 120 Ω and inductance 0.48 H and is switched on to 12 V. The data sheet gives 50 mA as the current at which the contacts close. Find the final current, the time constant, the time to close and the energy stored. [6 marks]
@@ -687,6 +699,8 @@ Q: A 9.0 V source drives 150 Ω and 300 Ω in series. Use KVL to find the curren
 A: \(9.0 = 150I + 300I\), so \(I = 20\,\mathrm{mA}\). The p.d.s are 3.0 V and 6.0 V.
 Q: A 10 V source with 2.0 Ω in series and a 4.0 V source with 2.0 Ω in series both feed node X. A 3.0 Ω resistor joins X to ground. Find the voltage of X and the current from each source.
 A: \(\dfrac{V - 10}{2} + \dfrac{V - 4}{2} + \dfrac{V}{3} = 0\) gives \(8V = 42\), so \(V = 5.25\,\mathrm{V}\). The 10 V source gives \(2.375\,\mathrm{A}\); the 4 V source takes \(0.625\,\mathrm{A}\); the load carries \(1.75\,\mathrm{A}\).
+Q: Solve the same circuit with loop currents: \(I_a\) clockwise round the 10 V source and the 3.0 Ω resistor, \(I_b\) clockwise round the 3.0 Ω resistor and the 4.0 V source. Compare with the node-voltage answer.
+A: Loop a: \(10 - 2I_a - 3(I_a - I_b) = 0\), so \(5I_a - 3I_b = 10\). Loop b: \(-3(I_b - I_a) - 2I_b - 4 = 0\), so \(3I_a - 5I_b = 4\). Solving, \(I_a = 2.375\,\mathrm{A}\) and \(I_b = 0.625\,\mathrm{A}\). The 3.0 Ω resistor carries \(I_a - I_b = 1.75\,\mathrm{A}\), the same as before. \(I_b\) flows into the 4.0 V source, which is being charged.
 Q: Find the Thévenin equivalent of a 24 V divider with 6.0 kΩ above 2.0 kΩ, seen at the junction. Then find the p.d. across a 4.5 kΩ load.
 A: \(V_{th} = 24 \times \tfrac28 = 6.0\,\mathrm{V}\), \(R_{th} = 6 \parallel 2 = 1.5\,\mathrm{k\Omega}\). Load p.d. \(= 6.0 \times \dfrac{4.5}{6.0} = 4.5\,\mathrm{V}\).
 Q: A node has a 4.0 Ω resistor to ground and a 12 Ω resistor to a 24 V source. A current source pushes 2.0 A into it. Use superposition to find the node voltage.

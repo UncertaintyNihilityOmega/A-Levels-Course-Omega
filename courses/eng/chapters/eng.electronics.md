@@ -469,7 +469,7 @@ The base sits at \(V_Z\), so the emitter, and the load, sit at \(V_Z - 0.7\). Th
 
 Transistor, worst case at 12 V: \(P = (V_{in} - V_L)I_L = (12 - 4.9) \times 0.50 = 3.55\,\mathrm{W}\). [M1] [A1] A heat sink is needed.
 
-**Check.** A zener alone for 0.50 A would need \(R \approx 8\,\mathrm{\Omega}\) and would heat with about 4.5 W at no load. Here the zener handles a few tens of milliwatts.
+**Check.** A zener alone for 0.50 A would need \(R \approx 8\,\mathrm{\Omega}\) and would heat with about 4.5 W at no load. Here the worst case for the zener is 12 V in with no load: it takes \((12 - 5.6)/220 = 29\,\mathrm{mA}\) and heats with only 0.16 W.
 :::
 
 Better still, an amplifier compares a fraction of the output, taken by a potential divider \(R_F\) over \(R_1\), with the zener voltage, and drives the transistor until the two agree. The output is then
@@ -633,7 +633,7 @@ Correct working: peak \(= \sqrt2 \times 12 - 1.4 = 15.6\,\mathrm{V}\) [M1] [A1]
 
 lowest voltage \(= 15.6 - 2.27 = 13.3\,\mathrm{V}\) [A1]
 
-Check: an rms value is always the smallest of the two, so a peak of less than 12 V from a 12 V supply is impossible.
+Check: the rms value of a sine wave is always smaller than its peak, so a peak of less than 12 V from a 12 V supply is impossible.
 :::
 
 ## Practice
@@ -653,6 +653,8 @@ Q: A half-wave supply uses a 9.0 V rms transformer and a 4700 μF capacitor, wit
 A: Peak \(= \sqrt2 \times 9.0 - 0.7 = 12.0\,\mathrm{V}\). \(f_r = 50\,\mathrm{Hz}\), so \(V_r = 0.20/(50 \times 4700 \times 10^{-6}) = 0.85\,\mathrm{V}\). Lowest \(= 11.2\,\mathrm{V}\).
 Q: A 6.2 V zener has a 220 Ω series resistor, a 470 Ω load and a 15 V input. Find the resistor current, the load current, the zener current and the zener power.
 A: \(I_R = (15 - 6.2)/220 = 40\,\mathrm{mA}\). \(I_L = 6.2/470 = 13.2\,\mathrm{mA}\). \(I_Z = 40 - 13.2 = 26.8\,\mathrm{mA}\). \(P_Z = 6.2 \times 0.0268 = 0.17\,\mathrm{W}\).
+Q: A sensor gives 6.0 V behind an output resistance of 4.7 kΩ and must drive a 220 Ω load. Find the load voltage with a direct connection, and through an emitter follower with \(h_{FE} = 150\).
+A: Direct: \(6.0 \times 220/4920 = 0.27\,\mathrm{V}\). Follower: \(I_B = (6.0 - 0.7)/(4700 + 151 \times 220) = 0.140\,\mathrm{mA}\), so \(V = 151 \times I_B \times 220 = 4.6\,\mathrm{V}\).
 Q: A push–pull stage runs from ±12 V into a 4.0 Ω load. Find the greatest sine-wave power, ignoring the 0.7 V drop.
 A: \(V_S = 24\,\mathrm{V}\), so \(P = 24^2/(8 \times 4.0) = 18\,\mathrm{W}\).
 :::
@@ -677,6 +679,11 @@ A: (a) \(\sqrt2 \times 15 - 1.4\) [M1] \(= 19.8\,\mathrm{V}\) [A1].
 (c) \(19.8 - 1.21 = 18.6\,\mathrm{V}\) [A1].
 
 (d) At least 25 V [B1], because it must exceed the peak voltage with no load, about 19.8 V, with a margin [B1].
+Q: [7 marks] ★★ A shed alarm runs from 12 V. A thyristor is in series with a 240 Ω siren and drops 1.0 V when it conducts. Opening the door joins the gate to +12 V through a resistor \(R_G\). Data: holding current 15 mA; the gate needs at least 5.0 mA at 0.8 V. (a) Show that the siren keeps sounding when the door is closed again. (b) Choose an E24 value for \(R_G\). (c) Explain how the owner can silence the siren, and why closing the door does not.
+H: Compare the siren's current with the holding current.
+A: (a) \(I = (12 - 1.0)/240\) [M1] \(= 46\,\mathrm{mA}\) [A1], well above the 15 mA holding current, so the thyristor stays on without gate current. [B1]
+(b) \(R_G \le (12 - 0.8)/0.0050 = 2240\,\mathrm{\Omega}\) [M1], so choose 2.2 kΩ, which gives 5.1 mA. [A1]
+(c) Interrupt the current through the thyristor, for example with a normally closed reset switch in series [B1]. Closing the door only removes the gate signal, and the gate cannot switch a conducting thyristor off. [B1]
 Q: [6 marks] ★★ Design a 3.3 V zener regulator for an input that varies from 8.0 V to 10 V and a load of 0 to 15 mA. The zener needs 5.0 mA. State the resistor and the greatest zener power.
 H: Use the lowest input with the largest load to choose \(R\).
 A: \(R \le (8.0 - 3.3)/0.020\) [M1] \(= 235\,\mathrm{\Omega}\) [A1], so choose 220 Ω [B1]. Greatest zener current at 10 V with no load: \((10 - 3.3)/220\) [M1] \(= 30.5\,\mathrm{mA}\) [A1]. \(P_Z = 3.3 \times 0.0305 = 0.10\,\mathrm{W}\) [B1].

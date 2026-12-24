@@ -11,7 +11,7 @@ Your phone turns your voice into numbers, sends them by radio and turns them bac
 
 ## Before you start
 
-You need waves and frequency from [Waves](#phys.waves), logarithms from [Logarithms and exponentials](#math.p3.logs), binary numbers from [Number systems and binary arithmetic](#cs.data), and the op-amp circuits of [Operational amplifiers and filters](#eng.opamps): the comparator, the summing amplifier, the Schmitt trigger, decibels and RC filters.
+You need waves and frequency from [Waves](#phys.waves), logarithms from [Logarithms and exponentials](#math.p3.logs), binary numbers from [Number systems and binary arithmetic](#cs.data), and the op-amp circuits of [Op-amps and filters](#eng.opamps): the comparator, the summing amplifier, the Schmitt trigger, decibels and RC filters.
 
 :::try Warm-up
 Q: (#phys.waves) A radio station broadcasts at 100 MHz. Find the wavelength, taking the speed of the waves as \(3.00 \times 10^8\,\mathrm{m\,s^{-1}}\).
@@ -184,7 +184,7 @@ An analogue low-pass filter placed before an analogue-to-digital converter to re
 :::eg A heart monitor needs the parts of the signal up to 40 Hz and samples at 80 Hz. Mains wiring adds 50 Hz hum. A designer suggests an RC low-pass filter with \(R = 39\,\mathrm{k\Omega}\) and \(C = 100\,\mathrm{nF}\) before the converter. Is this enough? Suggest a better design.
 **Where the hum goes:** 50 Hz is above the Nyquist frequency of 40 Hz, so it appears at \(80 - 50 = 30\,\mathrm{Hz}\), inside the heart signal. [M1] [A1]
 
-**The filter's break frequency** (from [Operational amplifiers and filters](#eng.opamps)):
+**The filter's break frequency** (from [Op-amps and filters](#eng.opamps)):
 \[f_b = \frac{1}{2\pi RC} = \frac{1}{2\pi \times 39\,000 \times 100 \times 10^{-9}} = 40.8\,\mathrm{Hz}\] [M1] [A1]
 
 **Its effect on 50 Hz:** the output is \(1/\sqrt{1 + (50/40.8)^2} = 0.63\) of the input. [A1] It removes barely a third of the hum, because a single RC filter cuts off very gently.
@@ -295,7 +295,7 @@ Divide by 8 to get bytes per second. A byte is 8 bits: kbit/s and kB/s differ by
 
 ## Digital to analogue: the summing-amplifier DAC
 
-A **digital-to-analogue converter** (DAC) turns a binary number back into a voltage. The simplest uses the summing amplifier of [Operational amplifiers and filters](#eng.opamps). Each bit drives one input resistor, and each resistor is twice the one before, so each bit counts for half as much as the one above it.
+A **digital-to-analogue converter** (DAC) turns a binary number back into a voltage. The simplest uses the summing amplifier of [Op-amps and filters](#eng.opamps). Each bit drives one input resistor, and each resistor is twice the one before, so each bit counts for half as much as the one above it.
 
 :::html
 <figure class="fig small"><svg viewBox="0 0 300 218" role="img" aria-label="Four digital inputs b3, b2, b1 and b0 feed resistors R, 2R, 4R and 8R, which all join the minus input of an op-amp. A feedback resistor R F connects the output to the minus input. The plus input is at 0 volts."><path class="f1 s-ink sw1" d="M180 140L230 164 180 188Z"/><text class="tl" x="189" y="156" text-anchor="middle">−</text><text class="tl" x="189" y="180" text-anchor="middle">+</text><circle class="fp s-ink sw1" cx="32" cy="44" r="3"/><text class="tl" x="24" y="48" text-anchor="end">b<tspan class="ts" dy="3">3</tspan></text><path class="ln" d="M35 44L64 44"/><rect class="f2 s-ink sw1" x="64" y="38" width="32" height="12"/><path class="ln" d="M96 44L128 44"/><text class="tl" x="80" y="32" text-anchor="middle">R</text><circle class="fp s-ink sw1" cx="32" cy="80" r="3"/><text class="tl" x="24" y="84" text-anchor="end">b<tspan class="ts" dy="3">2</tspan></text><path class="ln" d="M35 80L64 80"/><rect class="f2 s-ink sw1" x="64" y="74" width="32" height="12"/><path class="ln" d="M96 80L128 80"/><text class="tl" x="80" y="68" text-anchor="middle">2R</text><circle class="fp s-ink sw1" cx="32" cy="116" r="3"/><text class="tl" x="24" y="120" text-anchor="end">b<tspan class="ts" dy="3">1</tspan></text><path class="ln" d="M35 116L64 116"/><rect class="f2 s-ink sw1" x="64" y="110" width="32" height="12"/><path class="ln" d="M96 116L128 116"/><text class="tl" x="80" y="104" text-anchor="middle">4R</text><circle class="fp s-ink sw1" cx="32" cy="152" r="3"/><text class="tl" x="24" y="156" text-anchor="end">b<tspan class="ts" dy="3">0</tspan></text><path class="ln" d="M35 152L64 152"/><rect class="f2 s-ink sw1" x="64" y="146" width="32" height="12"/><path class="ln" d="M96 152L128 152"/><text class="tl" x="80" y="140" text-anchor="middle">8R</text><path class="ln" d="M128 44L128 152"/><path class="ln" d="M128 152L180 152"/><circle class="fi" cx="128" cy="80" r="2.8"/><circle class="fi" cx="128" cy="116" r="2.8"/><circle class="fi" cx="128" cy="152" r="2.8"/><circle class="fi" cx="156" cy="152" r="2.8"/><path class="ln" d="M156 152L156 92 180 92"/><rect class="f2 s-ink sw1" x="180" y="86" width="32" height="12"/><path class="ln" d="M212 92L250 92 250 164"/><text class="tl" x="196" y="80" text-anchor="middle">R<tspan class="ts" dy="3">F</tspan></text><circle class="fi" cx="250" cy="164" r="2.8"/><path class="ln" d="M230 164L275 164"/><circle class="fp s-ink sw1" cx="278" cy="164" r="3"/><text class="tl" x="276" y="152" text-anchor="middle">V<tspan class="ts" dy="3">out</tspan></text><path class="ln" d="M180 176L166 176 166 190"/><path class="ln" d="M166 190L166 197"/><path class="ln" d="M157 197L175 197"/><path class="ln" d="M160.5 201L171.5 201"/><path class="ln" d="M164 205L168 205"/></svg><figcaption>A 4-bit digital-to-analogue converter: a summing amplifier whose input resistors double from one bit to the next.</figcaption></figure>
@@ -553,7 +553,7 @@ In FM the carrier frequency moves above and below its resting value. The greates
 
 **1.0 kHz:** \(\beta = 75\), bandwidth \(= 2(75 + 1) = 152\,\mathrm{kHz}\) [A1]
 
-**Check.** The bandwidth is set mainly by the deviation, not by the message. FM takes about twenty times the bandwidth of AM with the same audio, which is why it is used at VHF, around 100 MHz, where there is room.
+**Check.** The bandwidth is set mainly by the deviation, not by the message. AM with the same 15 kHz audio would need only \(2 \times 15 = 30\,\mathrm{kHz}\), one sixth as much. That is why broadcast FM is used at VHF, around 100 MHz, where there is room.
 :::
 
 :::cols

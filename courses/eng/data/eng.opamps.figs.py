@@ -176,10 +176,11 @@ def active(f, dy, low):
     else:
         f.wire((24, dy + 68), (47, dy + 68)); f.cap(50, dy + 68, False); f.wire((53, dy + 68), (68, dy + 68)); f.res(84, dy + 68); f.wire((100, dy + 68), (154, dy + 68))
         f.text(50, dy + 52, "C"); f.text(84, dy + 55, sub("R", "in"))
-    f.dot(122, dy + 68); f.wire((122, dy + 68), (122, dy + 30), (174, dy + 30)); f.res(190, dy + 30); f.wire((206, dy + 30), (232, dy + 30), (232, dy + 80))
+    y = dy + (23 if low else 30)   # the low-pass resistor is lifted clear of the capacitor plates
+    f.dot(122, dy + 68); f.wire((122, dy + 68), (122, y), (174, y)); f.res(190, y); f.wire((206, y), (232, y), (232, dy + 80))
     if low:
         f.dot(122, dy + 44); f.dot(232, dy + 44); f.wire((122, dy + 44), (187, dy + 44)); f.cap(190, dy + 44, False); f.wire((193, dy + 44), (232, dy + 44))
-        f.text(190, dy + 18, sub("R", "F")); f.text(204, dy + 60, "C")
+        f.text(220, dy + 16, sub("R", "F")); f.text(204, dy + 60, "C")
     else:
         f.text(190, dy + 18, sub("R", "F"))
 

@@ -11,7 +11,7 @@ Motors run fans, pumps, washing machines, electric cars and robots, and transfor
 
 ## Before you start
 
-You need the force on a current from [Magnetic fields](#phys.magnetic), induced e.m.f. from [Electromagnetic induction](#phys.induction), rms values from [Alternating currents](#phys.ac), torque and power from [Rotation, gears and flywheels](#eng.rotation), and three-phase power from [AC circuits, power and three-phase](#eng.acpower).
+You need the force on a current from [Magnetic fields](#phys.magnetic), induced e.m.f. from [Electromagnetic induction](#phys.induction), rms values from [Alternating currents](#phys.ac), torque and power from [Rotating machinery](#eng.rotation), and three-phase power from [AC circuits, power and three-phase](#eng.acpower).
 
 :::try Warm-up
 Q: (#phys.induction) The flux through a coil of 200 turns falls by 3.0 mWb in 0.10 s. Find the average induced e.m.f.
@@ -46,7 +46,7 @@ The current ratio is upside down because energy is conserved: a transformer that
 
 **Primary current:** \(I_p = 60/230 = 0.26\,\mathrm{A}\) [M1] [A1]
 
-**Check.** \(230 \times 0.261 = 12 \times 5.0 = 60\,\mathrm{W}\). The secondary wire must be about 19 times thicker than you would need for the primary current.
+**Check.** \(230 \times 0.261 = 12 \times 5.0 = 60\,\mathrm{W}\). The secondary current is about 19 times the primary current, so its wire needs about 19 times the cross-section (a little over 4 times the diameter).
 :::
 
 ### The flux a core needs
@@ -105,6 +105,20 @@ Together the last two are the **iron** (or core) loss. At a fixed voltage and fr
 :::formula Transformer efficiency
 \[\eta = \frac{P_{out}}{P_{out} + P_{\text{iron}} + P_{\text{copper}}}\]
 If the load is a fraction \(x\) of full load, the copper loss is \(x^2P_{\text{cu,full}}\).
+:::
+
+At what load is the efficiency greatest? The answer is short enough to remember: **where the copper loss equals the iron loss**.
+
+:::proof The most efficient load
+At a fraction \(x\) of full load the output is \(xP\), where \(P\) is the full-load output power. The efficiency is
+\[\eta = \frac{xP}{xP + P_i + x^2P_c} = \frac{P}{P + \dfrac{P_i}{x} + xP_c}\]
+with iron loss \(P_i\) and full-load copper loss \(P_c\).
+
+\(P\) is fixed, so \(\eta\) is greatest when \(f = \dfrac{P_i}{x} + xP_c\) is smallest.
+
+Differentiate: \(\dfrac{\mathrm df}{\mathrm dx} = -\dfrac{P_i}{x^2} + P_c = 0\), so \(x^2P_c = P_i\): copper loss equals iron loss.
+
+The second derivative, \(2P_i/x^3\), is positive, so this is a minimum of the loss term and a maximum of \(\eta\).
 :::
 
 :::eg A 100 kV A distribution transformer has an iron loss of 250 W and a full-load copper loss of 1200 W. Find its efficiency at full load and at half load, both at unity power factor, and the load that gives the greatest efficiency. [8 marks]
@@ -295,7 +309,7 @@ For this motor the best current is \(\sqrt{0.2 \times 6.0} = 1.10\,\mathrm{A}\),
 
 At the instant of switch-on the rotor is still, so there is **no back e.m.f.** The current is \(V/R = 6.0\,\mathrm{A}\), more than four times the hoisting current. Big motors are started through extra resistance, at reduced voltage, or with an electronic controller that limits current.
 
-The speed then rises like a charging capacitor. With the rotor's inertia \(I_m\) (and any load inertia reflected through gears, as in [Rotation, gears and flywheels](#eng.rotation)):
+The speed then rises like a charging capacitor. With the rotor's inertia \(I_m\) (and any load inertia reflected through gears, as in [Rotating machinery](#eng.rotation)):
 
 \[I_m\frac{\mathrm d\omega}{\mathrm dt} = \frac{K(V - K\omega)}{R} - T_f - T_L\]
 
@@ -628,6 +642,8 @@ Check: the stall current is 48 A, so a running current of 6 A at most of the no-
 :::try Practice
 Q: A transformer changes 400 V to 24 V and has 500 primary turns. Find the secondary turns and both currents when it supplies 120 W.
 A: \(N_s = 500 \times 24/400 = 30\). \(I_s = 120/24 = 5.0\,\mathrm{A}\), \(I_p = 120/400 = 0.30\,\mathrm{A}\).
+Q: An audio amplifier delivers most power into 200 Ω, but the loudspeaker is 8.0 Ω. What transformer turns ratio matches them?
+A: \((N_p/N_s)^2 \times 8.0 = 200\), so \(N_p/N_s = \sqrt{25} = 5\): a 5 : 1 step-down transformer.
 Q: A motor has \(K = 0.020\,\mathrm{N\,m\,A^{-1}}\), \(R = 1.5\,\Omega\) and negligible friction on 6.0 V. Find its stall torque and no-load speed.
 A: \(T_s = KV/R = 0.080\,\mathrm{N\,m}\). \(\omega_0 = V/K = 300\,\mathrm{rad\,s^{-1}}\).
 Q: A 24 V motor with \(R = 0.80\,\Omega\) takes 3.0 A at 360 rad s⁻¹. Find the back e.m.f. and \(K\).
@@ -662,6 +678,13 @@ Q: [7 marks] ★★ A motor with \(K = 0.040\,\mathrm{N\,m\,A^{-1}}\), \(R = 1.0
 A: \(I = 0.20/0.040 = 5.0\,\mathrm{A}\) [M1] [A1]. \(\omega = (18 - 5.0)/0.040 = 325\,\mathrm{rad\,s^{-1}}\) [M1] [A1]. \(P_{out} = 0.20 \times 325 = 65\,\mathrm{W}\) [B1]. \(P_{in} = 90\,\mathrm{W}\) [B1], \(\eta = 72\%\) [B1]
 Q: [6 marks] ★★ A 6-pole induction motor on 50 Hz has a slip of 3.0% and delivers 7.5 kW. Find its speed, shaft torque and the frequency of the rotor currents.
 A: \(n_s = 1000\,\mathrm{rev/min}\) [B1], \(n = 970\,\mathrm{rev/min}\) [B1]. \(T = 7500/(970 \times 2\pi/60)\) [M1] \(= 73.8\,\mathrm{N\,m}\) [A1]. Rotor frequency \(= 0.030 \times 50\) [M1] \(= 1.5\,\mathrm{Hz}\) [A1]
+Q: [8 marks] ★★ A trolley's motor (\(K = 0.040\,\mathrm{V\,s\,rad^{-1}}\), \(R = 0.50\,\Omega\)) is driven from a 24 V battery by an H-bridge with switches S1 (top left), S2 (top right), S3 (bottom left) and S4 (bottom right). It must run at 400 rad s⁻¹ while taking 4.0 A. (a) State which switches are closed to drive it forward, to reverse it and to brake it. (b) Find the duty cycle needed. (c) Find the current at the moment braking starts from this speed. (d) Explain why a dead time is needed.
+H: The mean voltage is \(E + IR\).
+H: In braking there is no supply in the circuit: only the back e.m.f. and the winding resistance.
+A: (a) Forward: S1 and S4. Reverse: S2 and S3. [B1] Brake: S3 and S4 (both bottom switches). [B1]
+(b) \(V = 0.040 \times 400 + 4.0 \times 0.50 = 18\,\mathrm{V}\) [M1] [A1], so \(D = 18/24 = 0.75\) [A1]
+(c) \(I = E/R = 16/0.50 = 32\,\mathrm{A}\), in the opposite direction to the driving current. [B1]
+(d) A switch takes a short time to turn off. If the other switch on the same side closes before that, both conduct at once [B1] and short the battery, and the large current destroys them. [B1]
 Q: [8 marks] ★★★ A 10 kV A transformer has an iron loss of 100 W and a full-load copper loss of 240 W. At power factor 0.80 find its efficiency at full load and at half load, and the load (in kV A) at which efficiency is greatest.
 H: At half load the current is halved, so the copper loss is a quarter.
 H: Iron loss does not change with load.

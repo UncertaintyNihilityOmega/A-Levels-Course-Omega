@@ -11,7 +11,7 @@ Most engineered products now decide things for themselves, and the part that dec
 
 ## Before you start
 
-You need variables, `if` and loops from [Programming basics](#cs.programming), binary numbers from [Data representation](#cs.data), and the LED and transistor circuits of [Electronic components and power supplies](#eng.electronics). A little of the processor idea from [Processor fundamentals](#cs.processor) helps but is not essential.
+You need variables, `if` and loops from [Programming basics](#cs.programming), binary numbers from [Data representation](#cs.data), and the LED and transistor circuits of [Diodes, transistors and power supplies](#eng.electronics). A little of the processor idea from [Processor fundamentals](#cs.processor) helps but is not essential.
 
 :::try Warm-up
 Q: (#cs.data) Write the binary number 1010 0110 in decimal.
@@ -31,7 +31,7 @@ A single integrated circuit containing a processor, memory and input and output 
 :::
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 330 250" role="img" aria-label="Block diagram of a microcontroller. The CPU at the top is joined by a bus to flash program memory, SRAM, EEPROM and the clock on the left, and to input and output ports, timers, the analogue to digital converter and the serial links on the right. A reset block feeds the CPU."><rect class="f1 s-ink sw1" x="110" y="10" width="110" height="34"/><text class="tl" x="165" y="31" text-anchor="middle">CPU</text><rect class="f2 s-ink sw1" x="250" y="10" width="66" height="34"/><text class="tl" x="283" y="31" text-anchor="middle">reset</text><path class="ln" d="M250 27L224 27" marker-end="url(#ahs)"/><path class="ln thick" d="M165 44L165 222"/><text class="tl" x="173" y="62">bus</text><rect class="f2 s-ink sw1" x="10" y="74" width="128" height="32"/><text class="tl" x="74" y="94" text-anchor="middle">flash: program</text><rect class="f2 s-ink sw1" x="192" y="74" width="124" height="32"/><text class="tl" x="254" y="94" text-anchor="middle">I/O ports</text><path class="ln" d="M138 90L165 90"/><path class="ln" d="M165 90L192 90"/><rect class="f2 s-ink sw1" x="10" y="120" width="128" height="32"/><text class="tl" x="74" y="140" text-anchor="middle">SRAM: variables</text><rect class="f2 s-ink sw1" x="192" y="120" width="124" height="32"/><text class="tl" x="254" y="140" text-anchor="middle">timers</text><path class="ln" d="M138 136L165 136"/><path class="ln" d="M165 136L192 136"/><rect class="f2 s-ink sw1" x="10" y="166" width="128" height="32"/><text class="tl" x="74" y="186" text-anchor="middle">EEPROM: settings</text><rect class="f2 s-ink sw1" x="192" y="166" width="124" height="32"/><text class="tl" x="254" y="186" text-anchor="middle">ADC</text><path class="ln" d="M138 182L165 182"/><path class="ln" d="M165 182L192 182"/><rect class="f2 s-ink sw1" x="10" y="212" width="128" height="32"/><text class="tl" x="74" y="232" text-anchor="middle">clock</text><rect class="f2 s-ink sw1" x="192" y="212" width="124" height="32"/><text class="tl" x="254" y="232" text-anchor="middle">serial links</text><path class="ln" d="M138 228L165 228"/><path class="ln" d="M165 228L192 228"/></svg><figcaption>Inside a microcontroller. The processor reaches every other part over a shared set of wires, the bus.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 330 250" role="img" aria-label="Block diagram of a microcontroller. The CPU at the top is joined by a bus to flash program memory, SRAM, EEPROM and the clock on the left, and to input and output ports, timers, the analogue to digital converter and the serial links on the right. A reset block feeds the CPU."><rect class="f1 s-ink sw1" x="110" y="10" width="110" height="34"/><text class="tl" x="165" y="31" text-anchor="middle">CPU</text><rect class="f2 s-ink sw1" x="250" y="10" width="66" height="34"/><text class="tl" x="283" y="31" text-anchor="middle">reset</text><path class="ln" d="M250 27L224 27" marker-end="url(#ahs)"/><path class="ln thick" d="M165 44L165 229"/><text class="tl" x="173" y="62">bus</text><rect class="f2 s-ink sw1" x="10" y="74" width="128" height="32"/><text class="tl" x="74" y="94" text-anchor="middle">flash: program</text><rect class="f2 s-ink sw1" x="192" y="74" width="124" height="32"/><text class="tl" x="254" y="94" text-anchor="middle">I/O ports</text><path class="ln" d="M138 90L165 90"/><path class="ln" d="M165 90L192 90"/><rect class="f2 s-ink sw1" x="10" y="120" width="128" height="32"/><text class="tl" x="74" y="140" text-anchor="middle">SRAM: variables</text><rect class="f2 s-ink sw1" x="192" y="120" width="124" height="32"/><text class="tl" x="254" y="140" text-anchor="middle">timers</text><path class="ln" d="M138 136L165 136"/><path class="ln" d="M165 136L192 136"/><rect class="f2 s-ink sw1" x="10" y="166" width="128" height="32"/><text class="tl" x="74" y="186" text-anchor="middle">EEPROM: settings</text><rect class="f2 s-ink sw1" x="192" y="166" width="124" height="32"/><text class="tl" x="254" y="186" text-anchor="middle">ADC</text><path class="ln" d="M138 182L165 182"/><path class="ln" d="M165 182L192 182"/><rect class="f2 s-ink sw1" x="10" y="212" width="128" height="32"/><text class="tl" x="74" y="232" text-anchor="middle">clock</text><rect class="f2 s-ink sw1" x="192" y="212" width="124" height="32"/><text class="tl" x="254" y="232" text-anchor="middle">serial links</text><path class="ln" d="M138 228L165 228"/><path class="ln" d="M165 228L192 228"/></svg><figcaption>Inside a microcontroller. The processor reaches every other part over a shared set of wires, the bus.</figcaption></figure>
 :::
 
 The **CPU** (central processing unit) fetches one instruction at a time from memory, works out what it says, and carries it out, as in [Processor fundamentals](#cs.processor). The **clock** is a steady square wave that paces it. A 16 MHz clock ticks 16 million times a second.
@@ -116,7 +116,7 @@ A resistor from an input pin to the positive supply, so the pin reads HIGH whene
 
 So with a pull-up, **pressed reads 0** and released reads 1. This is the usual wiring, and it surprises everyone once. A **pull-down** resistor to 0 V works the other way. The resistor is usually about 10 kΩ. Many chips also have pull-ups built in, which you can switch on from the program.
 
-The LED is wired from an output pin through a series resistor to 0 V, so writing 1 lights it. An output pin can supply only a small current: about 20 mA on an Arduino Uno. Motors and lamps need a transistor or relay, as in [Electronic components and power supplies](#eng.electronics).
+The LED is wired from an output pin through a series resistor to 0 V, so writing 1 lights it. An output pin can supply only a small current: about 20 mA on an Arduino Uno. Motors and lamps need a transistor or relay, as in [Diodes, transistors and power supplies](#eng.electronics).
 
 :::eg A fridge-door alarm should beep if the door is left open for more than 30 s, and stop as soon as the door shuts. Choose the input, the outputs and the process.
 **Input.** A magnetic switch on the door, from the pin to 0 V, with a pull-up. A magnet in the door holds it closed, so **shut reads 0 and open reads 1**. [B1]
@@ -281,6 +281,7 @@ Each step of the reading is one resolution step. A single reading takes about 10
 
 :::eg A temperature sensor's data sheet gives 10 mV per °C, with 0 V at 0 °C. It is on pin A0. A fan on pin 9 (through a transistor) should run above 30 °C. Find the reading that marks 30 °C, and write the sketch.
 **Voltage at 30 °C.** \(30 \times 10\,\mathrm{mV} = 300\,\mathrm{mV}\) [B1]
+
 **Reading.** \(300/4.883 = 61.4\), so readings of 62 and above mean more than 30 °C. [M1] [A1]
 
 ```
@@ -422,7 +423,7 @@ Press a real switch and its metal contacts bounce apart several times before the
 The rapid making and breaking of a switch contact for a few milliseconds after it is operated, giving several pulses instead of one.
 :::
 
-You can cure it with a resistor, capacitor and Schmitt trigger, as in [Op-amps, comparators and active filters](#eng.opamps). Or cure it in software: accept a new state only when the pin has **stayed** the same for about 20 ms.
+You can cure it with a resistor, capacitor and Schmitt trigger, as in [Op-amps and filters](#eng.opamps). Or cure it in software: accept a new state only when the pin has **stayed** the same for about 20 ms.
 
 ```
 const unsigned long WAIT = 20;  // ms
@@ -530,7 +531,7 @@ void loop() {
 **Decision.** Use the interrupt. Polling is only safe when the loop time is shorter than the shortest pulse (here under 2 ms) on every single pass.
 :::
 
-On a PIC you set up the interrupt and clear the flag yourself. The **INTCON** register holds the control bits: `GIE` enables interrupts in general, `INTE` enables the one on pin RB0, and `INTF` is its flag. When an interrupt happens the PIC jumps to address 0x04. This program latches an alarm LED on RB1 when RB0 falls:
+On a PIC you set up the interrupt and clear the flag yourself. The **INTCON** register holds the control bits: `GIE` enables interrupts in general, `INTE` enables the one on pin RB0, and `INTF` is its flag (some data sheets call these two `INT0IE` and `INT0IF`). When an interrupt happens the PIC jumps to address 0x04. This program latches an alarm LED on RB1 when RB0 falls:
 
 ```
         org    0x00
@@ -741,8 +742,11 @@ On the Arduino, `wdt_enable(WDTO_1S)` (from `avr/wdt.h`) starts a one-second wat
 
 :::eg A conveyor controller's loop normally takes at most 120 ms, but a sensor read can sometimes add 300 ms. The motor must be stopped within 1.5 s if the program hangs. The watchdog offers 0.25 s, 0.5 s, 1 s, 2 s. Choose.
 **Longest healthy loop:** \(120 + 300 = 420\,\mathrm{ms}\). The timeout must be well above this, or the watchdog will reset a working program. [B1]
+
 **Latest safe stop:** 1.5 s, so 2 s is too slow. [B1]
+
 **Choose 1 s.** [B1] It is 2.4 times the worst healthy loop and inside the 1.5 s limit. 0.5 s would leave only 80 ms of margin.
+
 **Also:** after reset the outputs must start OFF, and the program must not restart the belt without a fresh start command. [B1]
 :::
 

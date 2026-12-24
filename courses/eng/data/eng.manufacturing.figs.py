@@ -128,7 +128,7 @@ def _():
     f.line(200, 100, 228, 128, "ln-m", "ahs")
     f.raw('<circle class="fi" cx="200" cy="100" r="3"/>')
     f.line(200, 100, 200, 134, "ln-m thin dash", None, False); f.line(200, 100, 234, 100, "ln-m thin dash", None, False)
-    f.text(198, 128, "R", "tl", "end")
+    f.text(192, 122, "R", "tl", "end")
     f.line(42, 140, 42, 160, "ln thin", None, False); f.line(36, 140, 56, 140, "ln thin"); f.line(36, 160, 56, 160, "ln thin")
     f.text(24, 154, "t"); f.text(130, 128, "flange A"); f.text(290, 60, "flange B")
     f.text(110, 190, "neutral line"); lead(f, 120, 176, 134, 153)

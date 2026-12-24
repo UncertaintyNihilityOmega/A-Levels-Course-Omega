@@ -11,7 +11,7 @@ Almost every engineered system that must hold a value steady, or follow one, is 
 
 ## Before you start
 
-You need differential equations from [Differential equations](#math.p3.diffeq), the time constant from [Engineering mathematics](#eng.maths), the damping ratio from [Vibrations](#eng.vibrations), sensors from [Sensors, actuators and instrumentation](#eng.sensors), motors from [Transformers, motors and generators](#eng.motors) and programs from [Microcontrollers and programming](#eng.micro).
+You need differential equations from [Differential equations](#math.p3.diffeq), the time constant from [The engineer's maths toolkit](#eng.maths), the damping ratio from [Vibrations](#eng.vibrations), sensors from [Sensors, actuators and instrumentation](#eng.sensors), motors from [Transformers, motors and generators](#eng.motors) and programs from [Microcontrollers and programming](#eng.micro).
 
 :::try Warm-up
 Q: (#eng.maths) A first-order sensor has a time constant of 2.0 s. What fraction of a step change has it shown after 2.0 s?
@@ -71,7 +71,9 @@ The blocks in a real loop change units. The sensor turns a speed into a voltage;
 
 :::eg A motor speed sensor gives 20 mV per rad s⁻¹. The controller subtracts its signal from a setpoint voltage. What setpoint asks for 150 rad s⁻¹, and what error voltage means the motor is running 5 rad s⁻¹ slow?
 **Setpoint.** \(150 \times 0.020 = 3.0\,\mathrm{V}\). [M1] [A1]
+
 **Error voltage.** \(5 \times 0.020 = 0.10\,\mathrm{V}\). [A1]
+
 **Check the range.** A 5 V system can ask for up to \(5.0/0.020 = 250\,\mathrm{rad\,s^{-1}}\). [B1] A motor that must go faster needs a sensor with a smaller gain, or the program must do the scaling in numbers.
 :::
 
@@ -136,8 +138,11 @@ So a 10% change in the plant changes the closed-loop gain by only about \(10\%/(
 
 :::eg A heated bath has a plant gain of 0.80 °C per % of power, a perfect sensor and a controller of 24% per °C. (a) By how much does a 25% change in plant gain (a part-empty bath) change the response? (b) A cold draught acts like −15% of power. What temperature change does it cause, with and without feedback?
 **Loop gain.** \(CG = 24 \times 0.80 = 19.2\), so \(1 + CGH = 20.2\). [B1]
+
 **(a)** The small-change rule gives about \(25/20.2 = 1.2\%\). [M1] An exact check with \(G = 0.60\): \(T = 14.4/15.4 = 0.935\) instead of \(19.2/20.2 = 0.950\), a fall of 1.6%. [A1]
+
 **(b)** Open loop: \(0.80 \times 15 = 12\,\mathrm{°C}\) colder. [B1] Closed loop: \(12/20.2 = 0.59\,\mathrm{°C}\). [A1]
+
 **Check.** The small-change rule and the exact figure differ because 25% is not small, but both show the loop shrinking the effect about twentyfold. [B1]
 :::
 
@@ -145,8 +150,11 @@ Loops can be nested. Reduce the **inner** loop first, then treat it as one block
 
 :::eg A motor drive has an inner loop: a gain of 10 with feedback 0.1. In series before it is a controller of gain 2, and an outer unity feedback (\(H = 1\)) wraps the whole. Find the overall gain.
 **Inner loop.** \(10/(1 + 10 \times 0.1) = 5.0\). [M1] [A1]
+
 **Series.** \(2 \times 5.0 = 10\). [B1]
+
 **Outer loop.** \(10/(1 + 10) = 0.91\). [M1] [A1]
+
 **Check.** The overall gain is below 1 and near it, as a unity-feedback loop with gain 10 should be.
 :::
 
@@ -158,7 +166,7 @@ The simplest controller is a switch.
 Control in which the actuator is either fully on or fully off, according to which side of the setpoint the output is.
 :::
 
-With a single threshold, noise makes the switch chatter on and off many times a second. So two thresholds are used, a little apart: **hysteresis**, as in the Schmitt trigger of [Op-amps, comparators and active filters](#eng.opamps). The thermostat switches on below the lower value and off above the upper one.
+With a single threshold, noise makes the switch chatter on and off many times a second. So two thresholds are used, a little apart: **hysteresis**, as in the Schmitt trigger of [Op-amps and filters](#eng.opamps). The thermostat switches on below the lower value and off above the upper one.
 
 :::eg A room cools towards 10 °C outside, and with the heater on would settle at 30 °C. Both behave as first-order systems with \(\tau = 30\) minutes. The thermostat turns on below 19.5 °C and off above 20.5 °C. Find the on and off times.
 For a first-order change towards a target, \(t = \tau \ln\dfrac{\text{starting gap}}{\text{finishing gap}}\). [B1]
@@ -184,7 +192,9 @@ Real rooms also have **delay**: after the thermostat switches, the radiator goes
 
 :::eg In the room above, the heat keeps arriving for 1.0 min after each switch, and keeps staying away for 1.0 min after switch-on. Find the true highest and lowest temperatures.
 **Highest.** Switch-off happens at 20.5 °C, but heating continues towards 30 °C for 1 min: \(\theta = 30 - (30 - 20.5)e^{-1/30}\) [M1] \(= 20.81\,\mathrm{°C}\). [A1]
+
 **Lowest.** Switch-on happens at 19.5 °C, but cooling continues towards 10 °C for 1 min: \(\theta = 10 + (19.5 - 10)e^{-1/30}\) [M1] \(= 19.19\,\mathrm{°C}\). [A1]
+
 **Result.** The swing is about ±0.8 °C, not the ±0.5 °C on the thermostat. [B1] Delay makes every on–off loop swing wider than its thresholds.
 :::
 
@@ -202,9 +212,13 @@ This has exactly the form of the first-order plant below, with \(\tau = R_hC_h\)
 
 :::eg An aluminium hotplate has a heat capacity of 600 J K⁻¹ and a thermal resistance of 0.50 K W⁻¹. Find its plant model for a heater of power \(P\), and the power needed to hold it 40 °C above the room.
 **Time constant.** \(\tau = R_hC_h = 0.50 \times 600 = 300\,\mathrm{s}\). [B1]
+
 **Gain.** \(K = R_h = 0.50\,\mathrm{°C\,W^{-1}}\). [B1]
+
 **Model.** \(300\,\dot\theta + \theta = 0.50\,P\). [B1]
+
 **Holding power.** In the steady state \(\dot\theta = 0\), so \(P = 40/0.50 = 80\,\mathrm{W}\). [M1] [A1]
+
 **Decide.** A 100 W heater would hold it, but with little to spare for a cold draught. Choose 150 W so that the controller has room to act.
 :::
 
@@ -224,7 +238,9 @@ where \(y\) is the change in output from its starting value and \(u\) the change
 
 :::eg A heater is stepped from 0 to 40% power. The temperature rises from 20 °C to a steady 100 °C, passing 70.6 °C at 150 s. Find the plant gain and time constant.
 **Gain.** \(K = \dfrac{100 - 20}{40} = 2.0\,\mathrm{°C}\) per % of power. [M1] [A1]
+
 **Time constant.** The 63% point is \(20 + 0.632 \times 80 = 70.6\,\mathrm{°C}\), reached at \(\tau = 150\,\mathrm{s}\). [B1]
+
 **Model.** \(150\,\dfrac{\mathrm dy}{\mathrm dt} + y = 2.0\,u\). This is called a **step test**, and it is how engineers find a plant before designing its controller.
 :::
 
@@ -264,8 +280,11 @@ Why is there an error? The heater needs some power to hold the higher temperatur
 
 :::eg The oven of the step test (\(K = 2.0\), \(\tau = 150\,\mathrm{s}\)) is given proportional control with \(K_p = 4.5\)% per °C and asked to warm by 50 °C. Find the new time constant, the final temperature rise and the initial control signal.
 **Loop gain.** \(KK_p = 2.0 \times 4.5 = 9\). [B1]
+
 **Time constant.** \(\tau_{cl} = 150/10 = 15\,\mathrm{s}\): ten times faster. [M1] [A1]
+
 **Final rise.** \(y_{ss} = 50 \times 9/10 = 45\,\mathrm{°C}\), so the error is 5 °C (10%). [M1] [A1]
+
 **Initial signal.** \(u = K_pe = 4.5 \times 50 = 225\%\). [B1]
 
 **Check and decide.** The heater cannot give 225%. It runs flat out at 100% until the error is below \(100/4.5 = 22\,\mathrm{°C}\), so the start is slower than the model predicts. The model is only linear while the actuator is inside its limits. [B1]
@@ -281,6 +300,7 @@ A disturbance that would move an open-loop output by \(Kd\) now moves it only \(
 \(KK_p = 20 \times 0.2 = 4\). \(\tau_{cl} = 0.5/5 = 0.10\,\mathrm{s}\). [M1] [A1]
 Error \(= 100/5 = 20\,\mathrm{rad\,s^{-1}}\): the speed is 80. [A1]
 Load: the closed loop drops \(Kd/(1 + KK_p) = 20/5 = 4\,\mathrm{rad\,s^{-1}}\) [M1] [A1]. Open loop, it would drop \(20 \times 1.0 = 20\,\mathrm{rad\,s^{-1}}\). [B1]
+
 **Decide.** Feedback cuts the effect of the load by five, but 20 rad s⁻¹ short of the setpoint is too much. Raise \(K_p\), or add integral action.
 :::
 
@@ -347,6 +367,7 @@ so \(K_d\) simply adds to the damping, and \(K_p\) adds to the stiffness.
 P alone: \(\zeta = c/(2m\omega_n) = 0.50/6.0 = 0.083\), very lightly damped. [M1] [A1]
 Steady state \(y = K_pr/(k + K_p) = 8r/9\), an error of 11%. [B1]
 With \(K_d\): \(\zeta = (0.50 + K_d)/6.0 = 0.70\), so \(K_d = 3.7\,\mathrm{N\,s\,m^{-1}}\). [M1] [A1]
+
 **Decide.** The swings are now well damped, but the 11% error remains: add integral action.
 :::
 
@@ -375,7 +396,7 @@ The units follow from the equation. If \(u\) is a voltage and \(e\) an angle in 
 <figure class="fig small"><svg viewBox="0 0 340 356" role="img" aria-label="Two graphs of position against time in seconds for a step to 1. Both show P control with Kp 8, which oscillates and settles below the target at 0.89. The upper graph adds integral action, PI, which ends at 1 but oscillates even more. The lower graph shows PID, which overshoots by about 14 percent and settles on 1 in about 4 seconds."><text class="tl" x="40" y="14">P (solid) and PI (dashed)</text><path class="ax" d="M40 154L40 30"/><path class="ax" d="M40 154L326 154"/><path class="ln-m thin dash" d="M40 84L324 84"/><text class="ts" x="34" y="88" text-anchor="end">1</text><text class="ts" x="34" y="158" text-anchor="end">0</text><path class="ax" d="M40 154L40 158"/><text class="ts" x="40" y="171" text-anchor="middle">0</text><path class="ax" d="M134 154L134 158"/><text class="ts" x="134" y="171" text-anchor="middle">4</text><path class="ax" d="M228 154L228 158"/><text class="ts" x="228" y="171" text-anchor="middle">8</text><path class="ax" d="M322 154L322 158"/><text class="ts" x="322" y="171" text-anchor="middle">12</text><path class="c1 sw2" d="M40 154L44.2 145.4 48.5 123 52.7 94 56.9 66.9 61.2 48.9 65.4 44.1 69.6 52.7 73.8 71.2 78.1 93.7 82.3 113.8 86.5 126.1 90.8 128 95 119.9 99.2 104.8 103.5 87.5 107.7 72.8 111.9 64.6 116.1 64.4 120.4 71.7 124.6 83.9 128.8 97.1 133.1 107.8 137.3 113.1 141.5 112.2 145.8 105.9 150 96.2 154.2 86.1 158.4 78.5 162.7 75.1 166.9 76.6 171.1 82 175.4 89.7 179.6 97.2 183.8 102.6 188 104.6 192.3 103 196.5 98.4 200.7 92.4 205 86.8 209.2 83 213.4 81.9 217.7 83.6 221.9 87.4 226.1 92.1 230.3 96.2 234.6 98.8 238.8 99.3 243 97.7 247.3 94.6 251.5 91 255.7 87.9 260 86.2 264.2 86.1 268.4 87.6 272.6 90.1 276.9 92.8 281.1 95 285.3 96.2 289.6 96 293.8 94.7 298 92.7 302.3 90.7 306.5 89.1 310.7 88.3 315 88.6 319.2 89.7"/><path class="c2 sw2 dash" d="M40 154L44.2 145.3 48.5 122 52.7 91.3 56.9 61.8 61.2 41.6 65.4 35.8 69.6 45.1 73.8 66.2 78.1 92.7 82.3 116.9 86.5 132.2 90.8 134.8 95 124.5 99.2 104.7 103.5 81.4 107.7 61 111.9 49 116.1 48.2 120.4 58.4 124.6 76 128.8 95.9 133.1 112.5 137.3 121.2 141.5 120 145.8 109.7 150 93.6 154.2 76.3 158.4 62.7 162.7 56.2 166.9 58.4 171.1 68.1 175.4 82.3 179.6 96.9 183.8 107.7 188 112 192.3 108.8 196.5 99.5 200.7 86.8 205 74.3 209.2 65.6 213.4 62.8 217.7 66.3 221.9 74.9 226.1 86 230.3 96.3 234.6 103.1 238.8 104.5 243 100.6 247.3 92.5 251.5 82.8 255.7 74.2 260 68.9 264.2 68.3 268.4 72.3 272.6 79.6 276.9 87.9 281.1 95 285.3 98.9 289.6 98.7 293.8 94.7 298 88 302.3 80.8 306.5 75 310.7 72.1 315 72.7 319.2 76.6"/><text class="tl" x="40" y="186">P (solid) and PID (dashed)</text><path class="ax" d="M40 320L40 196"/><path class="ax" d="M40 320L326 320"/><path class="ln-m thin dash" d="M40 250L324 250"/><text class="ts" x="34" y="254" text-anchor="end">1</text><text class="ts" x="34" y="324" text-anchor="end">0</text><path class="ax" d="M40 320L40 324"/><text class="ts" x="40" y="337" text-anchor="middle">0</text><path class="ax" d="M134 320L134 324"/><text class="ts" x="134" y="337" text-anchor="middle">4</text><path class="ax" d="M228 320L228 324"/><text class="ts" x="228" y="337" text-anchor="middle">8</text><path class="ax" d="M322 320L322 324"/><text class="ts" x="322" y="337" text-anchor="middle">12</text><path class="c1 sw2" d="M40 320L44.2 311.4 48.5 289 52.7 260 56.9 232.9 61.2 214.9 65.4 210.1 69.6 218.7 73.8 237.2 78.1 259.7 82.3 279.8 86.5 292.1 90.8 294 95 285.9 99.2 270.8 103.5 253.5 107.7 238.8 111.9 230.6 116.1 230.4 120.4 237.7 124.6 249.9 128.8 263.1 133.1 273.8 137.3 279.1 141.5 278.2 145.8 271.9 150 262.2 154.2 252.1 158.4 244.5 162.7 241.1 166.9 242.6 171.1 248 175.4 255.7 179.6 263.2 183.8 268.6 188 270.6 192.3 269 196.5 264.4 200.7 258.4 205 252.8 209.2 249 213.4 247.9 217.7 249.6 221.9 253.4 226.1 258.1 230.3 262.2 234.6 264.8 238.8 265.3 243 263.7 247.3 260.6 251.5 257 255.7 253.9 260 252.2 264.2 252.1 268.4 253.6 272.6 256.1 276.9 258.8 281.1 261 285.3 262.2 289.6 262 293.8 260.7 298 258.7 302.3 256.7 306.5 255.1 310.7 254.3 315 254.6 319.2 255.7"/><path class="c2 sw2 dash" d="M40 320L44.2 312.8 48.5 297.3 52.7 280.1 56.9 265 61.2 253.5 65.4 245.9 69.6 241.7 73.8 239.9 78.1 239.9 82.3 240.8 86.5 242.1 90.8 243.5 95 244.8 99.2 245.8 103.5 246.6 107.7 247.2 111.9 247.6 116.1 247.9 120.4 248.1 124.6 248.3 128.8 248.4 133.1 248.6 137.3 248.7 141.5 248.8 145.8 248.9 150 249 154.2 249.1 158.4 249.2 162.7 249.3 166.9 249.3 171.1 249.4 175.4 249.5 179.6 249.5 183.8 249.6 188 249.6 192.3 249.7 196.5 249.7 200.7 249.7 205 249.7 209.2 249.8 213.4 249.8 217.7 249.8 221.9 249.8 226.1 249.8 230.3 249.9 234.6 249.9 238.8 249.9 243 249.9 247.3 249.9 251.5 249.9 255.7 249.9 260 249.9 264.2 249.9 268.4 249.9 272.6 250 276.9 250 281.1 250 285.3 250 289.6 250 293.8 250 298 250 302.3 250 306.5 250 310.7 250 315 250 319.2 250"/><text class="tl" x="328" y="351" text-anchor="end">t / s</text></svg><figcaption>A lightly damped 1 kg slider on a spring under three controllers. Solid: P only, in both panels. Dashed: PI above, PID below.</figcaption></figure>
 :::
 
-The top graph shows why integral action alone is not enough on a lightly damped plant: it removes the error but makes the swinging worse. Adding derivative action (\(K_p = 8\), \(K_i = 4\), \(K_d = 3.7\)) gives a smooth response with about 15% overshoot that settles in about 4 s.
+The top graph shows why integral action alone is not enough on a lightly damped plant: it removes the error but makes the swinging worse. Adding derivative action (\(K_p = 8\), \(K_i = 4\), \(K_d = 3.7\)) gives a smooth response with about 14% overshoot that settles in about 4 s.
 
 ## Choosing P, PI or PID
 
@@ -391,8 +412,11 @@ Not every loop needs all three terms. Fewer terms are easier to tune and harder 
 
 :::eg A water tank's level controller may sit 2% away from its setpoint, the level sensor is noisy from ripples, and the valve can be set between 0 and 100%. Choose a controller and justify it.
 **Error.** A small error is acceptable, so integral action is not essential. [B1]
+
 **Noise.** Ripples make the derivative wild, so leave out D. [B1]
+
 **Choose P control** (perhaps with a filtered sensor) [B1] with a gain high enough to meet the 2%: the error is \(1/(1 + KK_p)\), so \(KK_p \ge 49\). [M1] [A1]
+
 **Check.** A gain that large may hit the valve's limits and can cause oscillation if the valve is slow. If so, use PI with a modest gain instead: the integral removes the error without needing \(KK_p = 49\). [B1]
 :::
 
@@ -444,9 +468,12 @@ The settling-time rule comes from the envelope \(e^{-\zeta\omega_nt}\), which fa
 :::eg A temperature loop is stepped from 20 °C to 60 °C. It peaks at 66.4 °C, 40 s after the step. Treating it as second order, find \(\zeta\), \(\omega_n\) and the settling time.
 **Overshoot** \(= (66.4 - 60)/(60 - 20) = 16\%\). [M1] [A1] The base is the **change**, 40 °C, not the final value.
 From the table, \(\zeta \approx 0.5\). [B1]
+
 **Frequency.** \(\omega_d = \pi/t_{peak} = \pi/40 = 0.0785\,\mathrm{rad\,s^{-1}}\), and \(\omega_n = \omega_d/\sqrt{1 - 0.25} = 0.0907\,\mathrm{rad\,s^{-1}}\). [M1] [A1]
+
 **Settling** \(\approx 4/(0.5 \times 0.0907) = 88\,\mathrm{s}\). [A1]
-**Check.** The settling time is about two periods of the peak time, which fits a lightly damped response.
+
+**Check.** The settling time is about twice the peak time, so only one or two visible swings follow the peak, as you expect for \(\zeta = 0.5\).
 :::
 
 :::eg A logger records a step from 0 to 50 units, sampled every second.
@@ -456,10 +483,15 @@ From the table, \(\zeta \approx 0.5\). [B1]
 | \(y\) | 0 | 16 | 39 | 54 | 56 | 52 | 49 | 49.5 | 50 |
 
 Estimate the final value, overshoot, rise time and 2% settling time.
+
 **Final value.** The last readings approach 50. [B1]
+
 **Overshoot.** The peak is 56, so \((56 - 50)/50 = 12\%\). [M1] [A1]
+
 **Rise time.** 10% of the step is 5, reached at about \(5/16 = 0.31\,\mathrm{s}\). 90% is 45, between 2 s (39) and 3 s (54): \(2 + 6/15 = 2.4\,\mathrm{s}\). Rise time \(\approx 2.1\,\mathrm{s}\). [M1] [A1]
+
 **Settling.** The 2% band is 49 to 51. The reading 52 at 5 s is outside it; from 6 s on every reading is inside. So it settles between 5 and 6 s. [B1]
+
 **Check.** With only one sample a second, the true peak may be higher and the times are rough. Sample several times per rise time.
 :::
 
@@ -519,13 +551,31 @@ For a first-order plant with a delay, the edge of stability is where the signal 
 
 :::eg Tune the slider of the derivative section (mass 1.0 kg, \(c = 0.50\), \(k = 1.0\)) by hand. The target: overshoot under 20% and no error.
 **Step 1, P only.** \(K_p = 8\) gives \(\zeta = 0.083\): it swings wildly and stops at 89% of the target. [B1]
+
 **Step 2, add D.** \(K_d = 3.7\) gives \(\zeta = 0.70\), a smooth approach, still with 11% error. [B1]
+
 **Step 3, add I.** \(K_i = 4\) removes the error. A run shows about 14% overshoot and a settling time of about 4 s. [B1]
-**Check the limit.** The loop must satisfy \((c + K_d)(k + K_p) > K_i\) to stay stable: \(4.2 \times 9 = 37.8\), far above 4. [B1]
+
+**Check the limit.** The loop must satisfy \((c + K_d)(k + K_p) > mK_i\) to stay stable: \(4.2 \times 9 = 37.8\), far above 4. [B1]
+
 **Decide.** The targets are met. If the overshoot had been too high, reduce \(K_i\) first, since it is the slow term.
 :::
 
-That stability test comes from the third-order equation that PID gives on this plant: \(m\dddot y + (c + K_d)\ddot y + (k + K_p)\dot y + K_i y = K_i r\). For an equation \(a\lambda^3 + b\lambda^2 + c_1\lambda + d = 0\) with positive coefficients, the loop is stable only if \(bc_1 > ad\); a first control course derives this rule.
+That stability test comes from the third-order equation that PID gives on this plant: \(m\dddot y + (c + K_d)\ddot y + (k + K_p)\dot y + K_i y = K_i r\). For an equation \(a\lambda^3 + b\lambda^2 + c_1\lambda + d = 0\) with positive coefficients, the loop is stable only if \(bc_1 > ad\).
+
+:::proof Where the edge of stability is
+At the edge between dying and growing swings, the output swings for ever at some frequency \(\omega\), so \(\lambda = j\omega\) must be a root (\(j^2 = -1\)).
+
+Substitute: \(-ja\omega^3 - b\omega^2 + jc_1\omega + d = 0\).
+
+The real parts must cancel: \(b\omega^2 = d\), so \(\omega^2 = d/b\).
+
+The imaginary parts must cancel: \(a\omega^3 = c_1\omega\), so \(\omega^2 = c_1/a\).
+
+Both hold together only when \(d/b = c_1/a\), that is \(bc_1 = ad\). This is the only place where the loop can change from stable to unstable.
+
+With \(d\) (here \(K_i\)) very small the loop is stable, and then \(bc_1 > ad\). So the stable side is \(bc_1 > ad\).
+:::
 
 A classic recipe, published by Ziegler and Nichols in 1942, uses the ultimate gain: with P only, raise \(K_p\) until the output oscillates steadily, note that gain \(K_u\) and the period \(T_u\), then set:
 
@@ -539,7 +589,9 @@ A classic recipe, published by Ziegler and Nichols in 1942, uses the ultimate ga
 \(K_p = 0.6 \times 10.1 = 6.04\). [B1]
 \(T_i = T_u/2 = 18.8\,\mathrm{s}\), so \(K_i = K_p/T_i = 0.32\,\mathrm{s^{-1}}\). [M1] [A1]
 \(T_d = T_u/8 = 4.7\,\mathrm{s}\), so \(K_d = K_pT_d = 28\,\mathrm{s}\). [M1] [A1]
+
 **Judge.** A simulation gives about 56% overshoot and a settling time of about 96 s. Those gains are lively. A gentler set, \(K_p = 4\), \(K_i = 0.05\), \(K_d = 20\), overshoots under 1% and settles in about 50 s. [B1]
+
 **Decide.** Use Ziegler–Nichols as a starting point, then reduce the gains. For an oven, a big overshoot spoils the food.
 :::
 
@@ -560,7 +612,9 @@ You should have seen that the P-only loop oscillates more as \(K_p\) rises and g
 | 9 | 92% | about 500 s | 10% |
 
 **Kp = 9** gives the smallest error but rings for about 8 minutes, so it is too close to \(K_u = 10\). [B1]
+
 **Kp = 2** is calm but stops at two thirds of the target. [B1]
+
 **Keep** about 4 or 5 and **add integral action** to remove the error instead of pushing \(K_p\) higher. [B1] [B1]
 Check the error values: \(1/(1 + 2) = 33\%\), \(1/6 = 17\%\), \(1/10 = 10\%\).
 :::
@@ -616,8 +670,11 @@ Trace the loop by hand with a simple case, to check that the code does what you 
 
 :::eg The sketch's logic is run with \(K_p = 4\), \(K_i = 0.5\), \(K_d = 0\), limits 0 to 255, \(\Delta t = 1\) s and setpoint 60. The sensor reads 0, then 20, then 45. Find the outputs and the integral.
 **Sample 1.** \(e = 60\). Trial \(u = 4 \times 60 + 0.5 \times (0 + 60) = 270\). [M1] It is above 255, so \(u = 255\) and the integral stays **0**. [A1]
+
 **Sample 2.** \(e = 40\). \(u = 160 + 0.5 \times 40 = 180\). [M1] Within limits, so the integral becomes **40**. [A1]
+
 **Sample 3.** \(e = 15\). \(u = 60 + 0.5 \times 55 = 87.5\), and the integral becomes **55**. [A1]
+
 **Without anti-windup** the first sample would have left an integral of 60, and later outputs would be \(0.5 \times 60 = 30\) higher for no reason. [B1]
 :::
 
@@ -626,7 +683,9 @@ Sampling is itself a small delay. A hand calculation shows what can go wrong.
 :::eg A plant \(10\,\dot y + y = u\) has \(K_p = 4\), setpoint 50, and is computed with the simple update \(y_{k+1} = y_k + \dfrac{\Delta t}{10}(u_k - y_k)\). Find four steps with \(\Delta t = 1\), then with \(\Delta t = 5\).
 **\(\Delta t = 1\).** \(u_0 = 4 \times 50 = 200\), \(y_1 = 0 + 0.1 \times 200 = 20\). [M1]
 \(u_1 = 4 \times 30 = 120\), \(y_2 = 20 + 0.1 \times 100 = 30\). \(y_3 = 35\), \(y_4 = 37.5\). [A1] They approach 40, which is \(50 \times 4/5\). [B1]
+
 **\(\Delta t = 5\).** \(y_1 = 100\), \(y_2 = -50\), \(y_3 = 175\). [M1] [A1] The swings grow. [B1]
+
 **Why.** Each step multiplies the gap from 40 by \(1 - (\Delta t/10)(1 + 4)\), which is 0.5 when \(\Delta t = 1\) and \(-1.5\) when \(\Delta t = 5\). Sample fast compared with the closed-loop time constant (2 s here).
 :::
 
@@ -672,6 +731,10 @@ Q: A setpoint is changed from 40 to 70. The output peaks at 76. Find the percent
 A: \((76 - 70)/(70 - 40) = 20\%\).
 Q: For a pure delay loop with \(G = 0.8\) and \(r = 1\), find the first four values of \(y\) and the value it settles to.
 A: 0.800, 0.160, 0.672, 0.262, settling at \(0.8/1.8 = 0.444\).
+Q: Describe the block diagram of a fridge's temperature loop. Say what the setpoint, controller, plant and sensor are, where the heat let in by opening the door enters, and which sign the feedback has at the summing junction.
+A: The setpoint (say 4 °C) enters a summing junction with a plus sign. The sensor's signal enters it with a **minus** sign, so the junction gives the error. The error goes to the controller (the thermostat), which drives the plant: the compressor and the cold cabinet. The heat from the open door is a disturbance added between the controller and the output, at the input of the plant. The output, the cabinet temperature, goes back through the sensor (a thermistor) to the junction.
+Q: The PID sketch is changed to a PI controller for a fan, with the fan speed in rev/min as `y`. Write the lines that compute `u`, limit it to 0 to 255 and stop the integral winding up.
+A: `float u = KP*e + KI*(integral + e*dt);` then `if (u > 255) u = 255;` then `else if (u < 0) u = 0;` then `else integral += e*dt;`. The derivative line and `lastY` are no longer needed. The total grows only when the output is inside its limits.
 Q: Explain what anti-windup prevents.
 A: The integral growing while the actuator is at its limit, which would cause a large overshoot later.
 Q: A loop has \(\zeta = 0.4\). What overshoot do you expect?
@@ -700,6 +763,12 @@ H: At rest, what force must the controller supply?
 A: (a) \(2\ddot y + (3 + K_d)\dot y + 50y = 50r\), so \(\zeta = (3 + K_d)/(2\sqrt{100})\) [M1]. \(\zeta = 0.7\) gives \(3 + K_d = 14\) [A1], \(K_d = 11\,\mathrm{N\,s\,m^{-1}}\) [A1]
 (b) At rest the spring-free carriage needs no force to stay put, so the controller settles with \(u = 0\), which means \(e = 0\). [B1] The integration is already inside the plant. [B1]
 (c) The controller must supply 5.0 N, so \(e = 5.0/50\) [M1] \(= 0.10\,\mathrm{m}\) [A1]
+Q: [7 marks] ★★★ A water heater behaves as a first-order plant with \(K = 2.0\) and \(\tau = 20\,\mathrm{s}\), followed by a pipe that delays the water by \(L = 5.0\,\mathrm{s}\). (a) Show that at \(\omega = 0.343\,\mathrm{rad\,s^{-1}}\) the lags of the delay and the plant add to \(\pi\). (b) Find the ultimate gain and the ultimate period. (c) Find the Ziegler–Nichols settings \(K_p\) and \(T_i\) for a PI controller.
+H: Work in radians. The lags are \(\omega L\) and \(\tan^{-1}\omega\tau\).
+H: At the edge of stability \(KK_u = \sqrt{1 + \omega^2\tau^2}\).
+A: (a) \(\omega L = 1.715\) and \(\tan^{-1}(0.343 \times 20) = \tan^{-1}6.86 = 1.426\) [M1]; the sum is 3.141, which is \(\pi\) to 3 significant figures. [A1]
+(b) \(K_u = \sqrt{1 + 6.86^2}/2.0\) [M1] \(= 3.47\) [A1]; \(T_u = 2\pi/0.343 = 18.3\,\mathrm{s}\) [B1]
+(c) \(K_p = 0.45K_u = 1.56\) [B1]; \(T_i = T_u/1.2 = 15.3\,\mathrm{s}\) [B1]
 Q: [8 marks] ★★★ A plant \(25\,\dot y + y = 2u\) is controlled by \(u = 2\,(40 - y)\), updated every \(\Delta t = 2.5\) s with \(y_{k+1} = y_k + \dfrac{\Delta t}{25}(2u_k - y_k)\), from \(y_0 = 0\). (a) Find \(y_1\), \(y_2\), \(y_3\). (b) Find the value it tends to. (c) Find the largest \(\Delta t\) for which it does not oscillate with growing size.
 H: Find the multiplier of the gap from the final value at each step.
 A: (a) \(u_0 = 80\), \(y_1 = 16\) [M1] [A1]; \(u_1 = 48\), \(y_2 = 24\) [A1]; \(y_3 = 28\) [A1]

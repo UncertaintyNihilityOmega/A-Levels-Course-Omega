@@ -86,4 +86,25 @@ def stardelta():
     f.text(254, 188, "delta (Δ)", "tl tb")
     return f, "The same three loads connected in star and in delta. In star each load has the phase voltage across it; in delta each has the line voltage."
 
-run({"phasors": phasors, "triangles": triangles, "waves": waves, "stardelta": stardelta})
+def currents():
+    """parallel branches: heater + capacitor; then the workshop's correction (numbers from the worked examples)"""
+    f = Fig(340, 330, "Two current phasor diagrams with the voltage drawn horizontally. Top, heater and capacitor in parallel: the heater current of 5.00 amps lies along the voltage, the capacitor current of 2.89 amps points straight up from its tip, and the supply current of 5.78 amps closes the triangle, 30 degrees ahead of the voltage. Bottom, power factor correction: the workshop current of 74.5 amps lags the voltage by 45.6 degrees, the capacitor current of 36.1 amps points straight up from its tip, and the supply current of 54.9 amps lags by only 18.2 degrees.")
+    ox = 50
+    f.text(170, 16, "heater and capacitor", "tl tb")
+    u, oy = 36, 142
+    f.line(ox, oy, 304, oy, "ln-m thin dash", True); f.text(317, oy + 4, "V")
+    a, b = 5.0 * u, 230 * 2 * math.pi * 50 * 40e-6 * u
+    arrow(f, ox, oy, ox + a, oy); arrow(f, ox + a, oy, ox + a, oy - b); arrow(f, ox, oy, ox + a, oy - b, "c3 sw2")
+    f.text(ox + a / 2, oy + 16, sub("I", "R") + '<tspan dy="-3"> = 5.00 A</tspan>' ); f.text(ox + a + 8, oy - b / 2, sub("I", "C") + '<tspan dy="-3"> = 2.89 A</tspan>', "tl", "start"); f.text(ox + a / 2 - 14, oy - b / 2 - 16, "5.78 A", "tl", "end")
+    f.text(170, 184, "correcting a workshop", "tl tb")
+    u, oy = 3.0, 206
+    f.line(ox, oy, 304, oy, "ln-m thin dash", True); f.text(317, oy + 4, "V")
+    I1 = 12000 / 230 / .7; p1 = math.acos(.7); p2 = math.acos(.95); x = 12000 / 230 * u; y1 = I1 * math.sin(p1) * u; y2 = x * math.tan(p2)
+    assert abs((y1 - y2) / u - 8298 / 230) < .05
+    # draw at an enlarged horizontal scale of 1 : 1 (same u both ways), so the angles are true
+    u2 = 2.05 / 3.0; x, y1, y2 = x * u2 * 1.0, y1 * u2, y2 * u2
+    arrow(f, ox, oy, ox + x, oy + y1); arrow(f, ox + x, oy + y1, ox + x, oy + y2, "c2 sw2"); arrow(f, ox, oy, ox + x, oy + y2, "c3 sw2")
+    f.text(ox + x / 2 - 8, oy + y1 / 2 + 22, "74.5 A", "tl", "end"); f.text(ox + x + 8, oy + (y1 + y2) / 2 + 4, sub("I", "C") + '<tspan dy="-3"> = 36.1 A</tspan>', "tl", "start"); f.text(ox + x + 8, oy + y2 - 8, "54.9 A (new supply)", "tl", "start")
+    return f, "Current phasors for loads in parallel, with the voltage as the reference. Top: the heater and capacitor of the first example. Bottom: a capacitor turns the workshop's lagging current of 74.5 A into a supply current of 54.9 A, as worked out under power factor correction."
+
+run({"phasors": phasors, "triangles": triangles, "waves": waves, "stardelta": stardelta, "currents": currents})

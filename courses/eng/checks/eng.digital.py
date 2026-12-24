@@ -150,7 +150,7 @@ def run(fn, s, n):
 assert run(lambda q1, q0: 2 * q0 + (1 - q1), 0, 4) == [0, 1, 3, 2, 0]
 m3 = lambda q1, q0: 2 * q0 + ((1 - q1) & (1 - q0))
 assert run(m3, 0, 3) == [0, 1, 2, 0] and m3(1, 1) == 2
-eq("base", sf((4.5 - 0.7) / 0.004), 950); eq("ib", sf(3.8 / 1000 * 1000, 2), 3.8)
+eq("base min", 100 / 200 * 5, 2.5); eq("base", sf((4.5 - 0.7) / 0.0025), 1520, 1e-6); eq("ib", sf(3.8 / 1500 * 1000, 2), 2.5)
 eq("sch", sf(1 / (47000 * 10e-6), 2), 2.1); eq("hex", int("2F", 16), 47); assert format(0x2F, "08b") == "00101111"
 print("ok")
 # closing checks and last practice items

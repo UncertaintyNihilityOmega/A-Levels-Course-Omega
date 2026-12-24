@@ -137,4 +137,10 @@ eq("s2 V", 1800 / 500, 3.6); eq("s2 E0", 0.5 * 200e-6 * 81, 8.1e-3); eq("s2 E1",
 
 # quiz
 eq("q4", 4 / 5, 0.8); eq("q7", sf(exp(-1), 2), 0.37)
+# practice: the same circuit by loop currents
+Ia, Ib = solve([[5, -3], [3, -5]], [10, 4]); eq("loop a", Ia, 2.375); eq("loop b", Ib, 0.625); eq("loop load", Ia - Ib, 1.75)
+# RL proof: step the coil equation and compare with the closed form
+i, dt = 0.0, 1e-7
+for _ in range(40000): i += (12 - i * 120) / 0.48 * dt
+eq("RL step", i, 0.1 * (1 - exp(-1)), 1e-5)
 print("ok")

@@ -346,6 +346,7 @@ This gives a worst case. Random errors that are independent partly cancel; [Engi
 
 :::eg A tension test uses a round bar of diameter \(10.00 \pm 0.05\,\mathrm{mm}\) under a load of \(12.0 \pm 0.1\,\mathrm{kN}\). Find the stress \(\sigma = F/A\) with its uncertainty.
 **Area:** \(A = \dfrac{\pi d^2}{4} = 78.54\,\mathrm{mm^2}\)
+
 **Stress:** \(\sigma = \dfrac{12\,000}{78.54} = 152.8\,\mathrm{MPa}\) [M1] [A1]
 
 **Percentage uncertainties.** Load: \(\dfrac{0.1}{12.0} = 0.83\%\). Diameter: \(\dfrac{0.05}{10.00} = 0.50\%\), doubled for \(d^2\): 1.0%. [M1]

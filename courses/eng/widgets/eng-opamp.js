@@ -126,6 +126,22 @@
     return 'Input ' + v2(i.v1) + (i.v2 === undefined ? '' : ', second input ' + v2(i.v2)) + ', plus node ' + v2(n.p) + ', minus node ' + v2(n.m) + ', output ' + v2(vo) + '.';
   }
 
+  // axes with every number and name outside the plotting area, so no label sits on a curve
+  function frame(ctx, w, h, col, view, xlabel) {
+    const L = 34, R = 10, T = 20, B = 36;
+    const X = (x) => L + (x - view.x0) / (view.x1 - view.x0) * (w - L - R), Y = (y) => h - B - (y - view.y0) / (view.y1 - view.y0) * (h - T - B);
+    const tidy = (v) => String(+v.toPrecision(3)).replace('-', '−');
+    ctx.font = '12px ' + col.font; ctx.lineWidth = 1; ctx.strokeStyle = col.rule; ctx.fillStyle = col.ink2;
+    ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+    W.ticks(view.y0, view.y1, 4).forEach((v) => { if (v < view.y0 || v > view.y1) return; ctx.beginPath(); ctx.moveTo(L, Y(v)); ctx.lineTo(w - R, Y(v)); ctx.stroke(); ctx.fillText(tidy(v), L - 5, Y(v)); });
+    ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+    W.ticks(view.x0, view.x1, 4).forEach((v) => { if (v > view.x1 * 1.0001) return; ctx.beginPath(); ctx.moveTo(X(v), h - B); ctx.lineTo(X(v), h - B + 4); ctx.stroke(); ctx.fillText(tidy(v), Math.min(X(v), w - 14), h - B + 6); });
+    ctx.strokeStyle = col.ink2; ctx.beginPath(); ctx.moveTo(L, T); ctx.lineTo(L, h - B); ctx.moveTo(L, Y(0)); ctx.lineTo(w - R, Y(0)); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.textBaseline = 'bottom'; ctx.fillText(xlabel, w - R, h - 1);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillText('V / V', 4, 2);
+    return { X, Y };
+  }
+
   W.register('eng-opamp', function (el, opts) {
     const { body } = W.frame(el, 'Op-amp lab', 'Change the circuit, the signal and the real-world limits');
     const num = (v, d, lo, hi) => { const n = parseFloat(v); return isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d; };
@@ -179,7 +195,7 @@
       const view = { x0: 0, x1: 2 / s.f * 1000, y0: -m, y1: m };
       let unit = 'ms';
       if (view.x1 < 0.1) { view.x1 *= 1000; unit = 'µs'; }
-      const A = W.axes(ctx, w, h, view, c, { xlabel: 't / ' + unit, ylabel: 'V / V', nx: 4, ny: 4 });
+      const A = frame(ctx, w, h, c, view, 't / ' + unit);
       const X = (k) => A.X(k / sim.out.length * view.x1);
       const line = (get, colour, width, dash) => {
         ctx.beginPath(); ctx.strokeStyle = colour; ctx.lineWidth = width; ctx.setLineDash(dash || []);

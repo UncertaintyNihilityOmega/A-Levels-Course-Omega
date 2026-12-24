@@ -11,7 +11,7 @@ The mains, almost every large motor and every radio run on alternating current. 
 
 ## Before you start
 
-You need rms values from [Alternating currents](#phys.ac), complex numbers from [Complex numbers](#math.p3.complex), inductors and capacitors from [Circuit analysis](#eng.electrical), and the rotating arrows of [Engineering mathematics](#eng.maths).
+You need rms values from [Alternating currents](#phys.ac), complex numbers from [Complex numbers](#math.p3.complex), inductors and capacitors from [Circuit analysis](#eng.electrical), and the rotating arrows of [The engineer's maths toolkit](#eng.maths).
 
 :::try Warm-up
 Q: (#phys.ac) A sinusoidal voltage has a peak value of 325 V. Find its rms value.
@@ -104,7 +104,7 @@ Adding two sinusoids with a phase difference using trigonometry is slow. Draw th
 An arrow that represents a sinusoid of a given frequency: its length is the rms value (some books use the peak) and its angle is the phase. All phasors in one diagram turn together at \(\omega\), so their angles to each other stay fixed.
 :::
 
-As in [Engineering mathematics](#eng.maths), a phasor can be written as a complex number with \(j^2 = -1\). Engineers use \(j\), because \(i\) means current. Adding sinusoids of the same frequency is then adding arrows **tip to tail**: add the real parts and add the imaginary parts.
+As in [The engineer's maths toolkit](#eng.maths), a phasor can be written as a complex number with \(j^2 = -1\). Engineers use \(j\), because \(i\) means current. Adding sinusoids of the same frequency is then adding arrows **tip to tail**: add the real parts and add the imaginary parts.
 
 :::eg Two generators of the same frequency are in series. One gives 60 V rms; the other gives 80 V rms, leading the first by 90°. What does a voltmeter across both read? [3 marks]
 Take the 60 V as the reference, along the real axis: \(\mathbf V = 60 + j80\) [M1]
@@ -285,6 +285,20 @@ For a series resonant circuit, the ratio of the voltage across the inductor (or 
 
 A high \(Q\) gives a sharp peak. The width of the peak, between the two frequencies where the current has fallen to \(1/\sqrt2\) of its maximum, is the **bandwidth** \(= f_0/Q\).
 
+:::proof Why the bandwidth is f₀/Q
+The current is \(I = V/\sqrt{R^2 + X^2}\), with \(X = X_L - X_C\). It has fallen to \(1/\sqrt2\) of \(V/R\) when \(R^2 + X^2 = 2R^2\), that is when \(X = \pm R\).
+
+Write \(X = 2\pi f L - \dfrac{1}{2\pi f C}\). At the upper edge \(f_2\), \(X = R\); at the lower edge \(f_1\), \(X = -R\).
+
+Use \(\dfrac1C = (2\pi f_0)^2L\) to replace \(C\): \(X = 2\pi L\left(f - \dfrac{f_0^2}{f}\right)\).
+
+So \(f_2^2 - f_0^2 = \dfrac{R}{2\pi L}f_2\) and \(f_0^2 - f_1^2 = \dfrac{R}{2\pi L}f_1\).
+
+Add the two: \(f_2^2 - f_1^2 = \dfrac{R}{2\pi L}(f_2 + f_1)\). Divide by \(f_2 + f_1\): \(f_2 - f_1 = \dfrac{R}{2\pi L}\).
+
+Since \(Q = \dfrac{2\pi f_0L}{R}\), this is \(\dfrac{f_0}{Q}\).
+:::
+
 :::plot Current against frequency for 10 V across a 100 mH inductor, a 10 µF capacitor and a resistance of 20 Ω or 50 Ω. Both peak at 159 Hz; the smaller resistance gives a taller, narrower peak.
 --f "10/sqrt(400+(2*pi*x*0.1-1/(2*pi*x*0.00001))**2)+0*sqrt(x-20)+0*sqrt(400-x)" --f "10/sqrt(2500+(2*pi*x*0.1-1/(2*pi*x*0.00001))**2)+0*sqrt(x-20)+0*sqrt(400-x)" --label "R = 20 Ω" --label "R = 50 Ω" --x 0 450 --y 0 0.65 --vline 159 --legend tr --xlabel "frequency / Hz" --ylabel "current / A" --alt "Two resonance curves, both peaking at 159 hertz. The 20 ohm curve reaches 0.5 amps and is narrow. The 50 ohm curve reaches 0.2 amps and is wider."
 :::
@@ -411,6 +425,14 @@ The three powers form a triangle, the impedance triangle scaled by \(I^2\): \(S^
 **Check.** \(\sqrt{1288^2 + 1314^2} = 1840\).
 :::
 
+What does this motor's power look like from moment to moment? The proof above gives \(p = VI[\cos\varphi - \cos(2\omega t - \varphi)]\), so the power swings about its mean of 1.29 kW, up to \(1840(0.70 + 1) = 3130\,\mathrm{W}\) and down to \(1840(0.70 - 1) = -552\,\mathrm{W}\).
+
+:::plot Power taken by the motor over one 20 ms cycle of the supply. The dashed line is the mean, 1.29 kW. Where the curve is below zero, the motor's magnetic field is giving energy back.
+--f "1.84*(0.7-cos(0.628318*x-0.7954))+0*sqrt(x)+0*sqrt(20-x)" --x 0 26 --y -1 4 --hline 1.288 --xstep 5 --ystep 1 --xlabel "time / ms" --ylabel "power / kW" --alt "A wave with two complete cycles in 20 milliseconds. It swings between a maximum of 3.13 kilowatts and a minimum of minus 0.55 kilowatts about a mean of 1.29 kilowatts, and dips below zero twice for about 2.5 milliseconds each time."
+:::
+
+The curve goes through two cycles for each cycle of the voltage, and it is negative for about 2.5 ms in every 10 ms. With \(\varphi = 0\) it would only touch zero; with \(\varphi = 90^\circ\) it would be equally above and below, and the mean would be zero.
+
 ### Complex power
 
 With phasors as complex numbers, all three powers come out of one multiplication.
@@ -496,6 +518,12 @@ Setting the two equal and solving for \(C\) gives the formula.
 **Losses:** \(I^2R\) falls from 278 W to 151 W [M1], a saving of 46% [A1]
 
 **Decision.** Fit about 500 µF, rated for continuous a.c. well above 230 V rms (the peak is 325 V), across the supply near the motors. Fitting far more would push the power factor to leading and raise the current again.
+:::
+
+The phasors below show both parallel examples. In parallel circuits the voltage is the reference and the currents add tip to tail. Follow the lower one: the capacitor's arrow lifts the tip of the motor current towards the voltage line, so the new supply current is shorter, while its part **along** the voltage (the part that delivers real power) has not changed.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 330" role="img" aria-label="Two current phasor diagrams with the voltage drawn horizontally. Top, heater and capacitor in parallel: the heater current of 5.00 amps lies along the voltage, the capacitor current of 2.89 amps points straight up from its tip, and the supply current of 5.78 amps closes the triangle, 30 degrees ahead of the voltage. Bottom, power factor correction: the workshop current of 74.5 amps lags the voltage by 45.6 degrees, the capacitor current of 36.1 amps points straight up from its tip, and the supply current of 54.9 amps lags by only 18.2 degrees."><text class="tl tb" x="170" y="16" text-anchor="middle">heater and capacitor</text><path class="ln-m thin dash" d="M50 142L304 142" marker-end="url(#ahs)"/><text class="tl" x="317" y="146" text-anchor="middle">V</text><path class="c1 sw2" d="M50 142L230 142" marker-end="url(#ahs)"/><path class="c1 sw2" d="M230 142L230 38" marker-end="url(#ahs)"/><path class="c3 sw2" d="M50 142L230 38" marker-end="url(#ahs)"/><text class="tl" x="140" y="158" text-anchor="middle">I<tspan class="ts" dy="3">R</tspan><tspan dy="-3"> = 5.00 A</tspan></text><text class="tl" x="238" y="90">I<tspan class="ts" dy="3">C</tspan><tspan dy="-3"> = 2.89 A</tspan></text><text class="tl" x="126" y="74" text-anchor="end">5.78 A</text><text class="tl tb" x="170" y="184" text-anchor="middle">correcting a workshop</text><path class="ln-m thin dash" d="M50 206L304 206" marker-end="url(#ahs)"/><text class="tl" x="317" y="210" text-anchor="middle">V</text><path class="c1 sw2" d="M50 206L157 315.1" marker-end="url(#ahs)"/><path class="c2 sw2" d="M157 315.1L157 241.2" marker-end="url(#ahs)"/><path class="c3 sw2" d="M50 206L157 241.2" marker-end="url(#ahs)"/><text class="tl" x="95.5" y="282.6" text-anchor="end">74.5 A</text><text class="tl" x="165" y="282.1">I<tspan class="ts" dy="3">C</tspan><tspan dy="-3"> = 36.1 A</tspan></text><text class="tl" x="165" y="233.2">54.9 A (new supply)</text></svg><figcaption>Current phasors for loads in parallel, with the voltage as the reference. Top: the heater and capacitor of the first example. Bottom: a capacitor turns the workshop's lagging current of 74.5 A into a supply current of 54.9 A.</figcaption></figure>
 :::
 
 ## Three-phase supply
@@ -683,6 +711,8 @@ Q: Find the resonant frequency of 10 mH and 100 nF in series, and the Q with 10 
 A: \(f_0 = 1/(2\pi\sqrt{0.010 \times 10^{-7}}) = 5.03\,\mathrm{kHz}\); \(Q = 2\pi f_0L/R = 31.6\).
 Q: A load takes 400 W from 230 V at a lagging power factor of 0.50. Find S, Q and the current.
 A: \(S = 400/0.50 = 800\,\mathrm{V\,A}\), \(Q = \sqrt{800^2 - 400^2} = 693\,\mathrm{var}\), \(I = 800/230 = 3.48\,\mathrm{A}\).
+Q: A load takes 2.0 A from 100 V with the current lagging by 60°. Find the mean, the largest and the smallest instantaneous power, and say what the smallest one means.
+A: Mean \(100 \times 2.0 \times \cos 60^\circ = 100\,\mathrm{W}\). From \(p = VI[\cos\varphi - \cos(2\omega t - \varphi)]\), the largest is \(200(0.5 + 1) = 300\,\mathrm{W}\) and the smallest \(200(0.5 - 1) = -100\,\mathrm{W}\). Negative power means that energy is flowing back to the supply at that moment.
 Q: Three 23 Ω resistors are connected in star to a 400 V supply. Find the line current and total power.
 A: \(V_{ph} = 230.9\,\mathrm{V}\), \(I_L = 10.0\,\mathrm{A}\), \(P = 3 \times 230.9^2/23 = 6.96\,\mathrm{kW}\).
 Q: Three 80 Ω resistors are connected in delta to a 400 V supply. Find the phase and line currents and the power.

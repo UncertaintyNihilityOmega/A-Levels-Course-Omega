@@ -12,7 +12,7 @@ def _():
     block(f, 110, 10, 110, 34, "CPU", c="f1 s-ink sw1")
     block(f, 250, 10, 66, 34, "reset")
     f.line(250, 27, 224, 27, "ln", "ahs")
-    f.line(165, 44, 165, 222, "ln thick")
+    f.line(165, 44, 165, 229, "ln thick")
     f.text(173, 62, "bus", anchor="start")
     for i, (a, b) in enumerate((("flash: program", "I/O ports"), ("SRAM: variables", "timers"), ("EEPROM: settings", "ADC"), ("clock", "serial links"))):
         y = 74 + 46 * i

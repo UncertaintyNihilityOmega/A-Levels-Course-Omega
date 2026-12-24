@@ -311,6 +311,7 @@ A mobile crane lifts at a long reach. Its own weight and a heavy **counterweight
 \(W = \dfrac{810 - 10}{7.5} = 107\,\mathrm{kN}\) [A1]
 
 **(c)** The load is \(8000 \times 9.81 = 78.5\,\mathrm{kN}\). The rule allows \(0.75 \times 106.7 = 80.0\,\mathrm{kN}\). [M1]
+
 **Decision:** yes, but only just. At a longer reach it would not be allowed. [A1]
 
 **Check.** With no load at all, moments about A show the counterweight (60 kN at 1.0 m behind A) is far too small to tip the crane backwards, which is the other way it could fail.

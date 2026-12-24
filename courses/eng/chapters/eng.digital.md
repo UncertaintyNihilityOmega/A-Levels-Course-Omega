@@ -11,7 +11,7 @@ A washing machine, a lift, a traffic light and a microwave oven all have to reme
 
 ## Before you start
 
-You need the gates and truth tables of [Logic gates and logic circuits](#cs.logic), Boolean algebra and Karnaugh maps from [Boolean algebra, Karnaugh maps, adders and flip-flops](#cs.boolean), binary from [Number systems and binary arithmetic](#cs.data), RC charging from [DC circuit analysis](#eng.electrical), transistor switches from [Diodes, transistors and power electronics](#eng.electronics) and the Schmitt trigger of [Operational amplifiers and filters](#eng.opamps).
+You need the gates and truth tables of [Logic gates and logic circuits](#cs.logic), Boolean algebra and Karnaugh maps from [Boolean algebra, Karnaugh maps, adders and flip-flops](#cs.boolean), binary from [Number systems and binary arithmetic](#cs.data), RC charging from [Circuit analysis](#eng.electrical), transistor switches from [Diodes, transistors and power supplies](#eng.electronics) and the Schmitt trigger of [Op-amps and filters](#eng.opamps).
 
 :::try Warm-up
 Q: (#cs.logic) What is the output of a two-input NAND gate when both inputs are 1?
@@ -63,7 +63,7 @@ An output supplies current to a load, which is connected between the output and 
 An output takes current from a load, which is connected between the positive supply and the output. The load is on when the output is low.
 :::
 
-A 74HC output is rated at about 25 mA at the very most, and only a few milliamps while keeping the voltages in the table. For more, the output drives a transistor or a MOSFET, as in [Diodes, transistors and power electronics](#eng.electronics).
+A 74HC output is rated at about 25 mA at the very most, and only a few milliamps while keeping the voltages in the table. For more, the output drives a transistor or a MOSFET, as in [Diodes, transistors and power supplies](#eng.electronics).
 
 :::eg An LED (forward voltage 2.0 V) must take no more than 5.0 mA from a gate on a 5.0 V supply. At this current the output is 4.6 V when high and 0.2 V when low. Choose an E24 resistor for sourcing and for sinking.
 **Sourcing:** the resistor drops \(4.6 - 2.0 = 2.6\,\mathrm{V}\), so \(R \ge 2.6/0.0050 = 520\,\mathrm{\Omega}\). Choose 560 Ω. [M1] [A1]
@@ -73,16 +73,16 @@ A 74HC output is rated at about 25 mA at the very most, and only a few milliamps
 **Check.** With 560 Ω the currents are 4.6 mA and 5.0 mA. When sinking, the LED lights when the output is **low**, so the logic must be turned round.
 :::
 
-:::eg A 5 V buzzer takes 100 mA, and it must sound when a 74HC output is high (at least 4.5 V with a light load). A transistor with a current gain of at least 100 is available. Design the drive circuit.
+:::eg A 5 V buzzer takes 100 mA, and it must sound when a 74HC output is high (at least 4.5 V with a light load). A transistor with a current gain of at least 200 is available. Design the drive circuit.
 **Circuit:** the buzzer goes between +5 V and the collector, the emitter to 0 V, and a resistor \(R_B\) from the gate output to the base. [B1]
 
-**Base current needed:** \(100/100 = 1.0\,\mathrm{mA}\) at the least. Aim for about four times this, so the transistor is fully on even if its gain is low or it is cold. [M1]
+**Base current needed:** \(100/200 = 0.50\,\mathrm{mA}\) at the least. Aim for five times this, 2.5 mA, as in [Diodes, transistors and power supplies](#eng.electronics), so the transistor is fully on even when it is cold and its gain is low. [M1]
 
-**Resistor:** the base sits at about 0.7 V, so \(R_B = (4.5 - 0.7)/0.0040 = 950\,\mathrm{\Omega}\). Choose 1.0 kΩ, giving 3.8 mA. [M1] [A1]
+**Resistor:** the base sits at about 0.7 V, so \(R_B = (4.5 - 0.7)/0.0025 = 1520\,\mathrm{\Omega}\). Round down to 1.5 kΩ, giving 2.5 mA. [M1] [A1]
 
 **Protection.** A buzzer or relay with a coil needs a diode across it, to absorb the voltage spike when it switches off. [B1]
 
-**Check.** The gate supplies 3.8 mA, well within its rating, while the buzzer draws 100 mA from the supply.
+**Check.** The gate supplies 2.5 mA, well within its rating, while the buzzer draws 100 mA from the supply.
 :::
 
 ### Pull-up and pull-down resistors
@@ -661,7 +661,7 @@ The widget opens with this sequence as a table. Change the next state of 000 to 
 
 You should have found that with the original table each unused state reaches 001 in one clock, and that a state pointing to itself traps the machine.
 
-:::eg A pedestrian-crossing traffic light uses a 3-bit counter clocked every 5 s: red for 15 s, red and amber for 5 s, green for 15 s, amber for 5 s. Find logic for the red, amber and green lamps.
+:::eg A traffic light at a road junction uses a 3-bit counter clocked every 5 s: red for 15 s, red and amber for 5 s, green for 15 s, amber for 5 s. Find logic for the red, amber and green lamps.
 **States 0 to 7:** red in 0, 1, 2; red and amber in 3; green in 4, 5, 6; amber in 7. [B1]
 
 **Red** is on in 0 to 3, when \(Q_2 = 0\): \(R = \overline{Q_2}\). [A1]

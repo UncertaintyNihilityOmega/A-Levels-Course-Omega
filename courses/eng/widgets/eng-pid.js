@@ -100,8 +100,9 @@
       sliders.textContent = '';
       [['kp', 'Kp (proportional)'], ['ki', 'Ki (integral, per s)'], ['kd', 'Kd (derivative, s)'], ['delay', 'Delay L (s)']].forEach(([key, label]) => {
         const r = p.r[key];
-        sliders.append(W.sliderNum({ label, min: r[0], max: r[1], step: r[2], value: s[key], oninput: (v) => {
-          const x = parseFloat(v); if (isFinite(x)) { s[key] = Math.min(r[1], Math.max(r[0], x)); update(); } } }).el);
+        const one = W.sliderNum({ label, min: r[0], max: r[1], step: r[2], value: s[key], oninput: (v) => {
+          const x = parseFloat(v); if (isFinite(x)) { s[key] = Math.min(r[1], Math.max(r[0], x)); update(); } } }).el;
+        one.style.flex = '1 1 220px'; sliders.append(one);   // two in a row, so the sliders stay long enough to use
       });
     }
 

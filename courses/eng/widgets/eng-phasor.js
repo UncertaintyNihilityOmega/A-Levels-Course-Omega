@@ -84,7 +84,7 @@
           const xs = P.map((p) => p[0]), ys = P.map((p) => p[1]);
           const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
           scale = Math.min((w - 90) / Math.max(x1 - x0, 1e-9), (h - 60) / Math.max(y1 - y0, 1e-9));
-          ox = 24 + (w - 90 - (x1 - x0) * scale) / 2 - x0 * scale;
+          ox = 36 + (w - 90 - (x1 - x0) * scale) / 2 - x0 * scale;
           oy = 30 + (h - 60 - (y1 - y0) * scale) / 2 + y1 * scale;
         } else {
           const rad = Math.max(...P.map((p) => Math.hypot(p[0], p[1])), m.v);
@@ -112,8 +112,10 @@
         const normal = (p, q, side) => { const dx = q[0] - p[0], dy = q[1] - p[1], len = Math.hypot(dx, dy) || 1; return [side * dy / len, -side * dx / len]; };
         const spot = (p, q, side, off, at) => { if (Math.hypot(q[0] - p[0], q[1] - p[1]) < 16) return null; const mm = along(p, q, at), n = normal(p, q, side); return [mm[0] + n[0] * off, mm[1] + n[1] * off]; };
         const label = (t, p, q, side, color, off) => { const at = spot(p, q, side, off, 0.5); if (at) put(t, at[0], at[1], color); };
-        label('VR', a, b, -1, col.sc, 12);
-        const vlAt = spot(b, c, -1, 14, 0.5), vcAt = spot([c[0] + nx, c[1] + ny], [d[0] + nx, d[1] + ny], 1, 14, 0.8); // V_C: right-hand side, near its tip
+        // V_R: on the side away from the arc and V; behind the tail when the arrow is short
+        if (Math.hypot(b[0] - a[0], b[1] - a[1]) >= 44) label('VR', a, b, m.phi >= 0 ? -1 : 1, col.sc, 12);
+        else put('VR', a[0] - 18 * Math.cos(alpha), a[1] + 18 * Math.sin(alpha), col.sc);
+        const vlAt = spot(b, c, -1, s.hasC ? 21 : 14, 0.5), vcAt = spot([c[0] + nx, c[1] + ny], [d[0] + nx, d[1] + ny], 1, 14, 0.8); // V_C: right-hand side, near its tip
         if (vlAt) put('VL', vlAt[0], vlAt[1], col.sc2);
         if (vcAt) {
           if (vlAt && Math.abs(vcAt[0] - vlAt[0]) < 26 && Math.abs(vcAt[1] - vlAt[1]) < 16) vcAt[1] = vlAt[1] + 17;
