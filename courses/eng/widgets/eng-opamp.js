@@ -44,8 +44,10 @@
       else u = ideal(s, i);
       if (sw) { const st = u > 0; if (rec && last !== null && st !== last) switches++; last = st; }
       let z = useBw ? y + (u - y) * k : u;
-      if (s.slew && Math.abs(z - y) > lim * 1.000001) { z = y + Math.sign(z - y) * lim; if (rec) slewed = true; }
+      if (s.slew && Math.abs(z - y) > lim * 1.000001) z = y + Math.sign(z - y) * lim;
       if ((s.sat || sw) && Math.abs(z) > s.vs) { z = Math.sign(z) * s.vs; if (rec && !sw) clipped = true; }
+      // held at the supply, the output is not slewing, however fast the ideal output is still moving
+      if (rec && s.slew && Math.abs(z - y) > lim * 0.999) slewed = true;
       y = z;
       if (rec) { out.push(z); inp.push(i); peak = Math.max(peak, Math.abs(z)); }
     }

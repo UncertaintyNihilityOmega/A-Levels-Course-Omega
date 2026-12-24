@@ -160,7 +160,7 @@
     const out = W.readout([['xl', 'Inductive reactance X_L'], ['xc', 'Capacitive reactance X_C'], ['z', 'Impedance Z'], ['i', 'Current I (rms)'], ['phi', 'Phase angle φ'],
       ['v', 'V_R, V_L, V_C (rms)'], ['p', 'Real power P'], ['q', 'Reactive power Q'], ['s', 'Apparent power S'], ['pf', 'Power factor'], ['f0', 'Resonant frequency f₀']]);
     const play = W.h('button', { class: 'btn btn-sm', type: 'button', text: 'Play', onclick: () => {
-      if (anim.running()) { anim.stop(); play.textContent = 'Play'; return; }
+      if (anim.running) { anim.stop(); play.textContent = 'Play'; return; }
       if (theta === null) theta = 0;
       play.textContent = 'Pause'; anim.start();
       if (W.reducedMotion()) play.textContent = 'Play';
@@ -170,7 +170,7 @@
     body.append(W.h('div', { class: 'w-row' }, play, reset), out.el,
       W.h('p', { class: 'w-note', text: 'Try: change the frequency until the phase angle is nearly zero. The supply is ' + sig(s.v) + ' V rms. Parts are ideal; Play turns the arrows far more slowly than the real circuit.' }));
 
-    const running = () => !!(anim.running && anim.running());
+    const running = () => anim.running;
     function redraw() { phasor.redraw(); wave.redraw(); }
     function update() {
       m = now();

@@ -134,12 +134,19 @@
         ctx.beginPath(); ctx.moveTo(a.X(m.nyq), a.Y(0)); ctx.lineTo(a.X(m.nyq), a.Y(1.25)); ctx.stroke(); ctx.setLineDash([]);
         ctx.font = '12px ' + col.font; ctx.textBaseline = 'top'; ctx.textAlign = 'left';
         ctx.fillStyle = col.ink2; ctx.fillText('fs/2', a.X(m.nyq) + 4, a.Y(1.27));
-        const used = [];
+        const used = [{ x: a.X(m.nyq) + 16, y: a.Y(1.27) + 13, half: 12 }]; // the fs/2 label, then the rings
+        const ring = (p) => ({ x: a.X(p.f) + 3, y: a.Y(Math.min(1.2, Math.abs(p.a))) });
+        m.out.forEach((p) => { const q = ring(p); used.push({ x: q.x, y: q.y + 7, half: 5 }); });
+        const top = a.Y(1.2) - 2;
         const label = (x, y, text, colour) => {
-          let yy = y - 4;
-          while (used.some((u) => Math.abs(u.x - x) < 26 && Math.abs(u.y - yy) < 13)) yy -= 13;
-          used.push({ x, y: yy });
-          ctx.fillStyle = colour; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.fillText(text, x, Math.max(12, yy));
+          let yy = y - 7;
+          const half = ctx.measureText(text).width / 2;
+          x = Math.min(w - half - 2, Math.max(a.X(0) + half + 2, x));
+          const clash = (v) => used.some((u) => Math.abs(u.x - x) < u.half + half + 3 && Math.abs(u.y - v) < 13);
+          while (clash(yy) && yy > top) yy -= 13;
+          if (clash(yy) || yy < top) return; // no room: the frequency is in the table below
+          used.push({ x, y: yy, half });
+          ctx.fillStyle = colour; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom'; ctx.fillText(text, x, yy);
         };
         m.parts.forEach((p) => {
           const x = a.X(p.f), y = a.Y(Math.abs(p.a));
@@ -147,7 +154,7 @@
           label(x, y, String(p.f), col.ink);
         });
         m.out.forEach((p) => {
-          const x = a.X(p.f) + 3, y = a.Y(Math.min(1.2, Math.abs(p.a)));
+          const { x, y } = ring(p);
           ctx.strokeStyle = col.red; ctx.lineWidth = 2; ctx.setLineDash([5, 3]); ctx.beginPath(); ctx.moveTo(x, a.Y(0)); ctx.lineTo(x, y); ctx.stroke(); ctx.setLineDash([]);
           ctx.beginPath(); ctx.arc(x, y, 4, 0, 2 * Math.PI); ctx.stroke();
           if (!m.parts.some((q) => Math.abs(q.f - p.f) < 1e-6)) label(x, y, 'alias ' + p.f, col.ink);

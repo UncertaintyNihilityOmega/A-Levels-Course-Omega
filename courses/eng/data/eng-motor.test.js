@@ -49,7 +49,7 @@ function run(widget, attrs, reduced) {
     readout: (rows) => ({ el: node('div'), set: (k, v) => { assert(rows.some((r) => r[0] === k), 'row ' + k); assert(!bad(v), k + ' ' + v); got[k] = v; } }),
     fmt: (x, n) => String(Number(x.toPrecision(n || 3))), fix: (x, d) => x.toFixed(d),
     reducedMotion: () => reduced, say: () => {},
-    animate: (f, opt) => { tick = f; still = opt.still; return { start() { if (reduced) still(); else running = true; }, stop() { running = false; }, running: () => running }; }
+    animate: (f, opt) => { tick = f; still = opt.still; return { start() { if (reduced) still(); else running = true; }, stop() { running = false; }, get running() { return running; } }; }
   };
   global.W = W;
   new Function('W', fs.readFileSync(file(widget + '.js'), 'utf8'))(W);

@@ -32,8 +32,15 @@ class Node {
   addEventListener(k, f) { this.listeners[k] = f; }
   querySelectorAll(q) { return walk(this).filter((n) => n.tag === q); }
 }
+// one checking function per canvas method, made once, because eng-opamp makes millions of calls
+const calls = {};
+const checked = (k) => calls[k] || (calls[k] = (...a) => {
+  for (const x of a) {
+    if (typeof x === 'number') { if (!Number.isFinite(x)) assert.fail('bad number passed to ' + String(k)); } else if (typeof x === 'string') see(x);
+  }
+});
 const ctx = new Proxy({}, {
-  get: (o, k) => (k === 'measureText' ? (t) => ({ width: 7 * String(t).length }) : k in o ? o[k] : (...a) => { a.forEach((x) => { if (typeof x === 'number') assert(Number.isFinite(x), 'bad number passed to ' + String(k)); if (typeof x === 'string') see(x); }); }),
+  get: (o, k) => (k === 'measureText' ? (t) => ({ width: 7 * String(t).length }) : k in o ? o[k] : checked(k)),
   set: (o, k, v) => { o[k] = v; return true; }
 });
 const colors = new Proxy({}, { get: () => '#000' });
@@ -44,6 +51,7 @@ const slider = ({ min, max, value, fmt, oninput, label }) => {
   return el.ctl;
 };
 let uid = 0;
+// W must match the real engine (kit/WIDGETS.md): animate().running is a true/false property, not a function
 const W = {
   register: (name, f) => { makers[name] = f; }, uid: (p) => p + (++uid), say: (el, t) => said.push(see(t)), esc: String,
   frame: () => { root = new Node('div'); return { body: root }; },
@@ -58,7 +66,7 @@ const W = {
   readout: () => ({ el: new Node('div'), set: (k, v) => { shown[k] = see(v); } }),
   axes: (c, w, h, v) => ({ X: (x) => w * (x - v.x0) / (v.x1 - v.x0), Y: (y) => h * (v.y1 - y) / (v.y1 - v.y0) }),
   animate: (step, o = {}) => {
-    const a = { on: false, running: () => a.on, stop: () => { a.on = false; },
+    const a = { on: false, get running() { return a.on; }, reset: () => {}, stop: () => { a.on = false; },
       start: () => { if (W.reduced) { if (o.still) o.still(); return; } a.on = true; for (let i = 0; i < W.frames && a.on; i++) if (step(0.05) === false) a.on = false; } };
     return a;
   },
@@ -66,7 +74,8 @@ const W = {
   fmt: (x, sf) => String(Number(Number(x).toPrecision(sf))), fix: (x, dp) => Number(x).toFixed(dp)
 };
 const NAMES = ['eng-phasor', 'eng-motor', 'eng-opamp', 'eng-sampling', 'eng-counter', 'eng-matrix'];
-for (const name of NAMES) vm.runInNewContext(fs.readFileSync(path.join(WIDGETS, name + '.js'), 'utf8'), { W, console });
+// not runInNewContext: in a separate context every use of Math is a slow lookup, and eng-opamp's simulation then takes minutes on a busy machine
+for (const name of NAMES) vm.runInThisContext('(function (W) {' + fs.readFileSync(path.join(WIDGETS, name + '.js'), 'utf8') + '\n})', { filename: name + '.js' })(W);
 
 const open = (name, opts) => { canvases.length = 0; shown = {}; said = []; makers[name](new Node('div'), opts); };
 const live = () => walk(root);

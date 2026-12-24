@@ -78,7 +78,7 @@ are listed at the end of kit/LINKS.md: use them freely in chapters, but never re
   `W.esc(str)`, `W.store.get/set`, `W.onTheme(fn)`.
 
 Use these instead of writing your own (shorter widgets, fewer bugs):
-- `W.sliderNum({label, min, max, step, value, oninput})` → `{el, get, set}`: slider plus a typed number box, in step.
+- `W.sliderNum({label, min, max, step, value, oninput})` → `{el, get, set}`: slider plus a typed number box, in step (when the reader leaves the box, a number outside min–max becomes the limit).
 - `W.readout([['area', 'Area'], ['err', 'Error']])` → `{el, set(key, text)}`: a two-column readout table.
 - `W.palette(el)`: `W.colors` plus `series` (six theme colours for several curves, in order).
 - `W.drag(el, {hit(x, y), move(thing, x, y), end(thing)})`: pointer dragging (mouse, pen, touch). `hit` returns

@@ -122,6 +122,7 @@ Added after the review of P1–P4:
 23. "Turns out to be", "integrating gives" and "by analogy" before a result count as a missing proof: write the steps in a `:::proof`. Rule 17 covers formulas in the running text too.
 24. Check every everyday comparison with a number before you write it (30 °C water does not scald). When two sources disagree on a detail of a story, leave the detail out.
 25. Labels on a widget's canvas: look at the lowest and highest slider settings and at every mode; a label may not touch a curve, a tick label or the frame. Give each mode a `data-` attribute, so `shot` can show it.
+26. A node test's stand-in for `W` must behave as kit/WIDGETS.md says: `W.animate(…).running` is a true/false property, so `anim.running()` throws in the page (a wrong stand-in hid a dead Play button in eng-phasor). Press every button once in the real preview; neither the probe nor a node test does that.
 
 ## Widgets
 Names start with `eng-`; each belongs to one package (specs in the package files). Never use `data-w` for a value: it is the widget's name, and the browser ignores a second one (`eng-beam` uses `data-u` for its distributed load). `eng-beam` (gold chapter) may be used in P3 and P17 chapters.

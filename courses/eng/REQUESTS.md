@@ -12,3 +12,5 @@ Engine bugs, new block types, design changes, or anything that needs another cou
 - [x] 2026-12-23 · Inline `\(\bar y\)` shows as a plain y: raise the bar above the letter (`<mover accent="true">` with ˉ) in inline maths · measured in the preview, the bar's box ends where the letter's box begins, about 1 px high, and it cannot be seen even at 200% zoom; displayed `\[\bar y\]` is faint but visible. Seen in eng.bending "Centroid" (eng.statics also uses it); it matters most for x̄ in the statistics chapters of other courses.
   Organizer: done in the engine, for all courses. The bar now sits clear of the letter, inline and displayed.
 
+- [x] 2026-12-24 · `W.sliderNum`: when a typed number is outside min–max, put the limited value in the box on `change` (when the reader leaves it) · the widget uses the limit but the box keeps the typed number, so in eng-sampling a typed 50 Hz stays on show while the graphs use 20 Hz. It affects every widget with typed values.
+  Organizer: done in the engine, for all courses. On leaving the box, a number outside min–max becomes the limit and an empty box goes back to the slider's value. Tried in eng-sampling: a typed 50 becomes 20.

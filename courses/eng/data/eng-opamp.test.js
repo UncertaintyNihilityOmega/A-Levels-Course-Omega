@@ -32,4 +32,6 @@ let i = inputs(s, 1), vo = 10 * (i.v2 - i.v1), n = nodes(s, i, vo); near(n.p, n.
 s.c = 'summing'; i = inputs(s, 1); vo = -10 * (i.v1 + i.v2); near(nodes(s, i, vo).m, 0, 1e-9, 'virtual earth');
 s.c = 'inverting'; near(nodes(s, { v1: 0.5 }, -5).m, 0, 1e-9, 'inv virtual earth');
 assert.strictEqual(step(10, 1), 11); assert.strictEqual(step(10, -1), 9.1); assert.strictEqual(step(91, 1), 100); assert.strictEqual(step(1000, 1), 1000); assert.strictEqual(step(0.1, -1), 0.1);
+// 5 V in at 1 kHz clips; it needs 0.31 V per us at most, so it must not also be called slew limited
+r = run({ vin: 5 }); assert(r.clipped && !r.slewed, 'clipped only'); r = run({ f: 20000 }); assert(r.slewed && !r.clipped, 'slew limited only');
 console.log('ok');

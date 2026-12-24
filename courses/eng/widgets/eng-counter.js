@@ -192,7 +192,7 @@
       draw(ctx, w, h, col) {
         ctx.clearRect(0, 0, w, h);
         if (w < 160 || h < 160) return;
-        const cx = w / 2, cy = h / 2, R = Math.min(w, h) / 2 - 30, r = 19;
+        const cx = w / 2, cy = h / 2, R = Math.min(w, h) / 2 - 39, r = 19; // 39 leaves room for a loop outside a state
         const pos = Array.from({ length: 8 }, (_, i) => { const a = -Math.PI / 2 + i * Math.PI / 4; return [cx + R * Math.cos(a), cy + R * Math.sin(a)]; });
         const head = (x, y, ux, uy) => { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - 9 * ux + 4.5 * uy, y - 9 * uy - 4.5 * ux); ctx.lineTo(x - 9 * ux - 4.5 * uy, y - 9 * uy + 4.5 * ux); ctx.closePath(); ctx.fill(); };
         s.table.forEach((to, from) => {

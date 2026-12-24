@@ -708,7 +708,7 @@ At resonance the gain size is \(R_D/R_{in} = 20\), or 26 dB. [B1]
 :::
 
 :::plot The gain of the tuned amplifier of the last example, Q = 20. The dashed line is 0.707 of the peak, 3 dB down, and the curve is above it over about 0.8 kHz.
---f "20/sqrt(1+400*(x/15.9155-15.9155/x)**2)" --x 11 20 --y 0 26 --xstep 2 --ystep 5 --hline 14.14 --label "gain" --legend tr --xlabel "frequency / kHz" --ylabel "gain" --alt "Gain against frequency. A sharp peak of 20 at 15.9 kHz, falling to 14 at about 15.5 and 16.3 kHz."
+--f "20/sqrt(1+400*(x/15.9155-15.9155/x)**2)" --x 0 26 --y 0 26 --xstep 5 --ystep 5 --hline 14.14 --label "gain" --legend tr --xlabel "frequency / kHz" --ylabel "gain" --alt "Gain against frequency. A sharp peak of 20 at 15.9 kHz, falling to 14 at about 15.5 and 16.3 kHz."
 :::
 
 :::story The idea on the ferry

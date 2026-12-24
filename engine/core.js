@@ -328,6 +328,13 @@
       range.value = Math.min(+max, Math.max(+min, v));
       fire(v);
     });
+    // leaving the box: an empty box goes back to the slider's value, a number outside min–max becomes the limit
+    num.addEventListener('change', () => {
+      const v = +num.value;
+      if (num.value === '' || !isFinite(v)) { num.value = range.value; return; }
+      const lim = Math.min(+max, Math.max(+min, v));
+      if (lim !== v) { num.value = lim; fire(lim); }
+    });
     const el = W.h('div', { class: 'w-ctl w-sn' }, W.h('label', {}, label), W.h('div', { class: 'w-sn-row' }, range, num));
     return { el, get: () => +num.value, set: (v) => { range.value = v; num.value = v; } };
   };

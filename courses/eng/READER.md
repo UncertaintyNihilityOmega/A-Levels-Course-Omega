@@ -59,3 +59,31 @@ Assumed: circular motion, centre of mass, centripetal force, vectors, calculus.
 ## eng.mechanics
 Taught: machine, mechanism, four types of motion, effort and load, MA, VR, efficiency, levers, pulleys, ramp, screw and self-locking, gear trains, idler, compound, module, pitch circle, worm, rack and pinion, chains, timing belts, epicyclic, belt tensions and wrap angle, cams and followers, simple harmonic cam motion, slider-crank, TDC/BDC, four-bar and Grashof, bearings and L10 life, lubrication, couplings, pneumatic cylinders.
 Assumed: moments, work and power, torque and omega, cosine rule, ln and e^x, binomial series (linked).
+
+## eng.vibrations
+Taught: mass-spring-damper model and m x'' + c x' + k x = F, dot notation, stiffness of rods and beams, springs in series and parallel, equivalent stiffness through a lever, natural frequency omega_n and f_n (also from static deflection), drop/knock response, damping coefficient c, critical damping, damping ratio zeta, damped frequency, logarithmic decrement, frequency ratio r, magnification M and phase lag, resonance, rotating out of balance, critical speed, transmissibility and isolation (r > root 2), base excitation, tuned mass damper, degrees of freedom, diagnosing from vibration peaks.
+Assumed: SHM and resonance in words, second-order auxiliary equation (linked), complex exponentials with j for one proof, deflection formulas and I from bending.
+
+## eng.fluids
+Taught: fluid, pressure, Pascal and hydraulic force, p = p_atm + rho g h, gauge and absolute pressure, head, barometer, manometer, force and centre of pressure on flat submerged surfaces, Archimedes, draught, floating stability (B, G, M, GM, BM = b^2/12d), steady flow, streamline, volume and mass flow rate, continuity, Bernoulli and its conditions, static/dynamic/total pressure, Venturi and orifice meters with C_d, cavitation, Pitot-static tube, Torricelli and drain time, wing lift.
+Assumed: density, upthrust, gas pressure, moments, integration, separating variables, second moment of area and parallel axes.
+
+## eng.flow
+Taught: viscosity (dynamic, kinematic), Newton's law tau = mu du/dy, no slip, laminar/turbulent and pipe Reynolds limits, head loss, Darcy-Weisbach and Darcy f (64/Re, Haaland, roughness, Moody chart), iteration for flow, hydraulic diameter, loss coefficient K, system head, pipes in series and parallel, extended Bernoulli, pump head and power and efficiency, cavitation at pump inlet, pump and system curves, operating point, pump speed laws, momentum equation for jets and bends, boundary layer, separation, wake, friction and pressure drag, C_D and C_L, stall, terminal velocity, Stokes' law, dynamic similarity and model scaling.
+Assumed: Bernoulli and continuity, Reynolds number and dimensionless groups, momentum and Newton's laws, base-10 logs, integration.
+
+## eng.thermo
+Taught: system, boundary, closed/open (control volume), property, state, process, cycle, specific/extensive/intensive, pV = mRT and specific gas constant, internal energy, first law dU = Q - W, boundary work as area on a p-V diagram, reversible/irreversible, c_v, c_p, gamma, constant V, constant p, isothermal, adiabatic and polytropic processes, flow work, specific enthalpy, steady-flow energy equation, turbine, compressor, nozzle, heater, throttle, heat exchanger balance, isentropic efficiency, second law, heat engine and heat pump, thermal and Carnot efficiency, entropy (dS = Q/T).
+Assumed: temperature, specific heat capacity, moles, ln and integration, fluid density and speed from eng.fluids.
+
+## eng.cycles
+Taught: cycle, net work as loop area, four-stroke and two-stroke, TDC/BDC, compression ratio, swept and clearance volume, air-standard Otto and Diesel cycles (cut-off ratio), mean effective pressure, knock, indicator diagram and pumping loop, indicated/brake/friction power, thermal/mechanical/overall efficiency, calorific value, specific fuel consumption, Sankey diagram, Brayton cycle, pressure ratio, back work ratio, regenerator and effectiveness, intercooling, reheat, jet thrust, T-s diagram and mean temperatures, Rankine cycle with enthalpies, wet steam and dryness fraction, combined cycle, CHP, refrigerator and heat pump cycle, COP and Carnot limits.
+Assumed: first law, the four processes, SFEE, isentropic efficiency, second law and entropy, torque and power, latent heat.
+
+## eng.heat
+Taught: conduction, convection, radiation, heat flux, conductivity, Fourier's law, thermal resistance (series, parallel, thermal bridge), heat transfer coefficient, U-value and surface resistances, temperatures through a wall, dew point and condensation, black body, emissivity, Stefan-Boltzmann, radiation coefficient and parallel surfaces, cylindrical resistance and critical radius, lumped cooling, time constant, Biot number, heat exchangers (parallel, counter-flow, heat capacity rate, LMTD), junction temperature and heat sinks.
+Assumed: temperature and kelvin, specific heat capacity, power and kWh, resistors in series and parallel, exponential decay, geometric series, separating variables.
+
+## eng.energy
+Taught: power against energy, capacity, load factor, UK generation mix, wind power (Betz limit, power coefficient, cut-in/rated/cut-out), hydro, solar irradiance and kWp, comparing sources (dispatchable/variable, life-cycle carbon), levelised cost, transmission losses, grid balance, frequency, inertia and RoCoF, demand response, storage (round trip, C-rate, pumped hydro, batteries, hydrogen, heat), operational and embodied carbon, carbon payback, life-cycle assessment and functional unit, circular economy, waste hierarchy, design for disassembly, testing claims.
+Assumed: work, power and efficiency, kinetic and potential energy, Bernoulli and momentum, V = IR and P = VI, heat pump COP, CO2e (from selection), mass moment of inertia.

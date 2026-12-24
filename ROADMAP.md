@@ -5,16 +5,16 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written: the gold chapter `eng.beams` and P1–P14 (34 chapters); P1–P9 and `eng.beams` are reviewed, their fixes closed.
-  Running (Dec 24): the Specialist finishes REVIEW P10–P14 (last edits, unseen figures and widgets, the smoke test, `done`),
-  a Writer has P15, and the Readers have started on the reviewed chapters (READER.md shows how far they are).
-  Next: FIX the open (reader) items in REVIEW.md, then P16–P20.
+  Written: the gold chapter `eng.beams` and P1–P14 (34 chapters), all reviewed. A Writer has P15.
+  Readers have read eng.maths to eng.energy; the open (reader) items are in REVIEW.md. Next: the Reader batch eng.electrical
+  to eng.digital, a FIX round, then P16–P20.
   **Hold back P16–P20 until P1–P15 are written** (they draw on them; `status` lists them as free).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
-  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P9; those of P10–P14 only
-  probed headless with their exact attributes, all clean).
+  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P14).
+- A review with the preview server found dead or wrong controls that every headless probe had passed (P10–P14: a Play button
+  that did nothing). When the user allows the server, use it for reviews; else have every button pressed by script.
 - The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
