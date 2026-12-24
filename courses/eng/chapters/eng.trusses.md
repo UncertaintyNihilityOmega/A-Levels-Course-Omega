@@ -61,7 +61,7 @@ A member in tension: it is being stretched, and it pulls each joint towards the 
 A member in compression: it is being squashed, and it pushes each joint away from the other end.
 :::
 
-Real joints are bolted or welded, not true pins. A stiff joint does bend the members a little, but in a triangulated truss with loads at the joints the axial forces are very close to those of the pin model, which is why the model is used.
+Real joints are bolted or welded, not true pins. A stiff joint does bend the members a little, but in a triangulated truss with loads at the joints the forces along the members are very close to those of the pin model, which is why the model is used.
 
 :::warn A load between joints breaks the model
 A load hung from the middle of a member bends it. The member is then no longer a two-force member. Add a joint there, or treat the structure as a frame (see the end of this chapter).
@@ -136,7 +136,7 @@ Draw **every unknown member force pulling away from the joint**, as if it were a
 <figure class="fig small"><svg viewBox="0 0 340 232" role="img" aria-label="Roof truss with span 8 metres and height 3 metres carrying 12 kilonewtons at the apex D. Reactions 6 kilonewtons at A and B. Rafters AD and DB carry 10 kilonewtons compression, bottom members AC and CB 8 kilonewtons tension, and the vertical CD carries nothing."><path class="c2 dash" style="stroke-width:3.9" d="M34 160L170 58"/><path class="c2 dash" style="stroke-width:3.9" d="M170 58L306 160"/><path class="c1" style="stroke-width:3.4" d="M34 160L170 160"/><path class="c1" style="stroke-width:3.4" d="M170 160L306 160"/><path class="ln-m" style="stroke-width:1.2" d="M170 160L170 58"/><circle class="fp s-ink sw1" cx="34" cy="160" r="3"/><circle class="fp s-ink sw1" cx="170" cy="160" r="3"/><circle class="fp s-ink sw1" cx="306" cy="160" r="3"/><circle class="fp s-ink sw1" cx="170" cy="58" r="3"/><path class="f2 s-ink sw1" d="M34 163L26 176L42 176Z"/><path class="ln thin" d="M21 176L47 176"/><circle class="f2 s-ink sw1" cx="306" cy="169.5" r="6"/><path class="ln thin" d="M293 176L319 176"/><path class="ln sw2" d="M170 26.2L170 55" marker-end="url(#ahs)"/><text class="tl" x="178" y="38.2">12 kN</text><path class="c3 sw2" d="M34 193.4L34 179" marker-end="url(#ahs)"/><text class="tl" x="34" y="207.4" text-anchor="middle">6 kN</text><path class="c3 sw2" d="M306 193.4L306 179" marker-end="url(#ahs)"/><text class="tl" x="306" y="207.4" text-anchor="middle">6 kN</text><text class="tl" x="24" y="160" text-anchor="end">A</text><text class="tl" x="316" y="160">B</text><text class="tl" x="160" y="56" text-anchor="end">D</text><text class="tl" x="164" y="177" text-anchor="end">C</text><text class="tl" x="94" y="99" text-anchor="end">10.0 C</text><text class="tl" x="246" y="99">10.0 C</text><text class="tl" x="108.8" y="177" text-anchor="middle">8.0 T</text><text class="tl" x="231.2" y="177" text-anchor="middle">8.0 T</text><text class="tl" x="177" y="126">0</text></svg><figcaption>The 3-4-5 roof truss solved. Solid members are in tension (T), dashed members in compression (C), and the thin vertical carries nothing under this load.</figcaption></figure>
 :::
 
-The rafters push down and outwards on the supports, so the roof wants to spread. The bottom chord AB is a tie that stops it. Old roofs without a tie push their walls outwards.
+The rafters push down and outwards on the supports, so the roof wants to spread. The bottom chord AB (the chords are the top and bottom members of a truss) is a tie that stops it. Old roofs without a tie push their walls outwards.
 
 :::eg The same roof now also carries a ceiling load of 6 kN hanging at C. Find the forces.
 **Reactions:** \((12 + 6)/2 = 9\,\mathrm{kN}\) each. [B1]
@@ -163,10 +163,10 @@ At a joint with **no load and no support**:
 - if only **two** members meet and they are not in a straight line, **both** are zero;
 - if **three** members meet and two of them are in a straight line, the **third** is zero.
 
-And if a load acts along one of two members at a joint, the **other** member is zero.
+And if a load acts along one of two members at a joint, and the two are not in a straight line, the **other** member is zero.
 :::
 
-Why? At a two-member joint, neither force can have a part at right angles to the other member, so each must be zero. At a three-member joint, only the odd member can have a part at right angles to the straight line, so it must be zero.
+Why? At a two-member joint, neither force can have a part at right angles to the other member, so each must be zero. At a three-member joint, only the odd member can have a part at right angles to the straight line, so it must be zero. For the loaded joint, the load and the first member share a line, so nothing can balance a sideways part of the other member's force: it must be zero.
 
 Once a member is found to be zero, cross it out and look again. One zero often reveals another.
 
@@ -184,7 +184,7 @@ Once a member is found to be zero, cross it out and look again. One zero often r
 **Check.** What is left is the plain triangle ADB with a bottom chord, the same as the first roof truss: the rafters carry 10 kN compression and the bottom chord 8 kN tension.
 :::
 
-Zero-force members are not wasted steel. They carry loads in other cases, such as wind or a hanging load, and they hold long struts in place so that they are less likely to buckle.
+Zero-force members are not wasted steel. They carry loads in other cases, such as wind or a hanging load, and they hold long struts in place so that they are less likely to buckle (bend sideways and give way under a push; more in Choosing a layout, below).
 
 ## A footbridge, joint by joint
 

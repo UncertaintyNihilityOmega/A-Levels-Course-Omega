@@ -122,3 +122,9 @@ eq("s2 smooth", round(degrees(atan(1 / (2 * mf))), 1), 55.0); eq("s2 diff", roun
 # spot the error
 T6 = 600 * 1.0 / (2.0 * S(30)); eq("se T", T6, 600); eq("se H", sf(T6 * C(30), 2), 520); eq("se V", 600 - T6 * S(30), 300); eq("se wrong H", sf(300 * C(30), 2), 260); eq("se wrong V", 600 - 300 * S(30), 450)
 print("ok")
+
+# bracket force triangle (angles to 1 d.p. from the unrounded pin-force angle)
+a3 = degrees(atan(0.30 * Tn(35) / 0.9))
+eq("tri T-W", 90 - 35, 55); eq("tri R-W", round(90 - a3, 1), 76.9); eq("tri T-R", round(35 + a3, 1), 48.1)
+eq("tri T", sf(2.00 * S(90 - a3) / S(35 + a3)), 2.62); eq("tri R", sf(2.00 * S(55) / S(35 + a3)), 2.20)
+print("ok")

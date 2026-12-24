@@ -92,7 +92,7 @@ Machines are rarely one lump. A car pulls a trailer, a rope runs over a pulley, 
 - You may treat several bodies that move together as one system to find \(a\). The forces between them then cancel. To find one of those forces, look at one body alone.
 :::
 
-:::eg A car of mass 1500 kg tows a trailer of mass 600 kg along a level road. The tractive force is 4200 N. The resistances to motion are 400 N on the car and 250 N on the trailer. Find the acceleration and the force in the tow bar.
+:::eg A car of mass 1500 kg tows a trailer of mass 600 kg along a level road. The tractive force (the forward force from the road on the driven wheels) is 4200 N. The resistances to motion are 400 N on the car and 250 N on the trailer. Find the acceleration and the force in the tow bar.
 **Whole system** (the tow bar forces cancel):
 \[4200 - 400 - 250 = (1500 + 600)a\] [M1]
 \(a = 1.69\,\mathrm{m\,s^{-2}}\) [A1]
@@ -248,7 +248,7 @@ The force from the air on a moving body, opposing its motion: \(D = \tfrac12 \rh
 <figure class="fig small"><svg viewBox="0 0 340 215" role="img" aria-label="A vehicle on a slope of angle theta. The tractive force F t points up the slope; rolling resistance plus drag, labelled R and D, point down the slope; the weight mg points vertically down; the normal force N is at right angles to the slope."><path class="ln thick" d="M25 190L315 112"/><path class="ln-m thin dash" d="M25 190L150 190"/><path class="ln-m thin" d="M87 190A62 62 0 0 0 84.9 173.9"/><text class="tl" x="118" y="183" text-anchor="middle">θ</text><circle class="f2 s-ink sw1" cx="138.5" cy="150.1" r="9"/><circle class="f2 s-ink sw1" cx="202.3" cy="133" r="9"/><path class="fm s-ink sw1" d="M117.2 147.6L219.5 120.1L214.1 99.8L186.2 88.7L130.2 103.7L111.7 127.3Z"/><path class="c3 sw2" d="M218.1 107L276 91.4" marker-end="url(#ahs)"/><text class="tl" x="282" y="88.4">F<tspan class="ts" dy="3">t</tspan></text><path class="c2 sw2" d="M111.8 135.6L52 151.7" marker-end="url(#ahs)"/><text class="tl" x="50" y="137.7" text-anchor="middle">R + D</text><circle class="fi" cx="163.4" cy="115.5" r="3"/><path class="c1 sw2" d="M163.4 115.5L163.4 189.5" marker-end="url(#ahs)"/><text class="tl" x="172.4" y="191.5">mg</text><path class="c1 sw2" d="M157.7 94.3L144.7 46" marker-end="url(#ahs)"/><text class="tl" x="132.7" y="52" text-anchor="middle">N</text></svg><figcaption>Forces on a vehicle driving up a slope: the tractive force at the tyres works against rolling resistance, drag and the part of the weight that acts down the slope.</figcaption></figure>
 :::
 
-Resolve along the slope: \(F_t - mg\sin\theta - R - D = ma\). Rearranged, with each resistance written out, this is the working formula of vehicle design.
+Resolve along the slope, with \(R\) the rolling resistance and \(D\) the drag: \(F_t - mg\sin\theta - R - D = ma\). (In the figure, \(F\) is the tractive force.) Rearranged, with each resistance written out, this is the working formula of vehicle design.
 
 :::formula Tractive force and power of a road vehicle
 \[F_t = ma + mg\sin\theta + C_{rr}\,mg\cos\theta + \tfrac12\rho C_d A v^2\]
@@ -634,7 +634,7 @@ A: (a) Rolling resistance plus drag:
 (c) Range \(= \dfrac{216 \times 10^6}{1111/0.88} = 171\,\mathrm{km}\) [M1] [A1]
 (d) At \(20\,\mathrm{m\,s^{-1}}\), drag is 504 N and \(F_t = 828\,\mathrm{N}\), giving a range of 230 km [A1]
 Driving more slowly increases the range by about a third, because drag depends on \(v^2\) (ignoring the power used by heating and electronics) [B1]
-Q: [6 marks] ★★★ (#phys.dynamics) A pile driver drops a hammer of mass 500 kg from 2.0 m onto a pile of mass 300 kg. The two move together and drive the pile 80 mm into the ground. Calculate the average resistance of the ground.
+Q: [6 marks] ★★★ (#phys.dynamics) A pile driver drops a hammer of mass 500 kg from 2.0 m onto a pile (a post that is being hammered into the ground) of mass 300 kg. The two move together and drive the pile 80 mm into the ground. Calculate the average resistance of the ground.
 H: There are three stages: a fall (energy), a collision (momentum) and a slowing down (energy).
 H: In the last stage, gravity still does work on the pile and hammer as they move down.
 A: Speed of hammer: \(\sqrt{2 \times 9.81 \times 2.0} = 6.26\,\mathrm{m\,s^{-1}}\) [B1]

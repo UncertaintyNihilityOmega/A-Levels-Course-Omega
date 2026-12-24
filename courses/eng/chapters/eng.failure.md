@@ -77,7 +77,9 @@ Above a certain temperature the steel is tough; below it, the same steel is brit
 The temperature range below which a metal changes from breaking in a ductile way to breaking in a brittle way, seen as a sharp drop in impact energy.
 :::
 
-Many steels and other metals with a similar atom arrangement (body-centred cubic) show this. Aluminium, copper and austenitic stainless steels do not, so they are used for very cold equipment such as liquid gas tanks.
+The atoms in a metal crystal stack in a repeating pattern, and two common ones matter here. **Body-centred cubic** has atoms at the corners of a cube and one in its middle. **Face-centred cubic** has them at the corners and in the middle of each face. Ordinary structural steels are body-centred cubic and are called **ferritic**. **Austenitic** stainless steels, which contain nickel, are face-centred cubic, and so are aluminium and copper.
+
+Many steels and other body-centred cubic metals show this. Aluminium, copper and austenitic stainless steels do not, so they are used for very cold equipment such as liquid gas tanks.
 
 The reason lies in the [dislocations](#eng.materials) that let a metal yield. In ferritic (body-centred cubic) steel they need the help of thermal energy to move, so the yield stress rises steeply as the steel cools, until the metal cracks before it can yield. In aluminium and austenitic stainless steel (face-centred cubic) they move easily at any temperature, so these metals still yield, and stay tough, in the cold.
 
@@ -183,7 +185,7 @@ This example shows a trap. A very high strength alloy is only useful if it is al
 
 ### Leak before break
 
-A pressure vessel holds stored energy, so a sudden fracture is very dangerous. Designers try to make sure that a crack will grow right through the wall and **leak** before it is long enough to run. Then the leak is noticed and the vessel is repaired. For a through-wall crack of half-length \(a = t\) (the wall thickness), the vessel is safe in this sense if the critical size \(a_c\) is **larger than \(t\)**.
+A pressure vessel holds stored energy, so a sudden fracture is very dangerous. Designers try to make sure that a crack will grow right through the wall and **leak** before it is long enough to run. Then the leak is noticed and the vessel is repaired. A surface crack grows about as far sideways each way as it grows deep. So when it gets through a wall of thickness \(t\) it is about \(2t\) long: a through-wall crack of half-length \(a = t\). The vessel is safe in this sense if the critical size \(a_c\) is **larger than \(t\)**.
 
 :::eg A cylinder with wall 10 mm has a hoop stress of 200 MPa. Should it be made of aluminium alloy (\(K_{IC} = 30\)) or of steel (\(K_{IC} = 60\,\mathrm{MPa\,m^{1/2}}\))? Use a central crack with \(Y = 1\).
 **Aluminium:** \(a_c = \dfrac{1}{\pi}\left(\dfrac{30}{200}\right)^2 = 7.2\,\mathrm{mm}\) [M1] [A1], smaller than the 10 mm wall.
@@ -316,7 +318,7 @@ You should have seen that a small increase in amplitude shortens \(N\) dramatica
 
 ### How a fatigue crack starts, grows and ends
 
-1. **Initiation.** A tiny crack starts where the stress is highest: a scratch, a corrosion pit, a sharp corner, a thread root, a weld toe or an inclusion. Even a smooth surface can start one. Under repeated load, layers of atoms in a few badly placed grains slip back and forth, although the stress is below the yield stress. The slip never quite reverses, so the surface becomes roughened into tiny ridges and notches, until one of them is a crack.
+1. **Initiation.** A tiny crack starts where the stress is highest: a scratch, a corrosion pit, a sharp corner, a thread root, a weld toe (the edge where a weld meets the plate) or an inclusion (a speck of foreign material trapped in the metal). Even a smooth surface can start one. Under repeated load, layers of atoms in a few badly placed grains slip back and forth, although the stress is below the yield stress. The slip never quite reverses, so the surface becomes roughened into tiny ridges and notches, until one of them is a crack.
 2. **Growth.** Each cycle opens and closes the crack tip and extends it a little. This stage often takes most of the life.
 3. **Final fracture.** When the crack is so large that \(K\) reaches \(K_{IC}\), or the remaining area yields, the part breaks suddenly.
 
@@ -350,7 +352,7 @@ Since cracks start at the surface and at stress raisers, designers:
 
 - make corners **rounded** (large fillet radii), and avoid holes and notches where stress is high (see the stress concentration factor \(K_t\));
 - give surfaces a **smooth** finish;
-- leave the surface in **compression**, for example by shot peening or by rolling threads, so that cycles cannot open a crack;
+- leave the surface in **compression**, for example by shot peening (blasting the surface with small hard balls) or by rolling threads (pressing the thread into shape with hard rollers instead of cutting it), so that cycles cannot open a crack;
 - stop **corrosion**, which starts pits;
 - lower the stress amplitude by using a bigger section.
 
@@ -427,7 +429,7 @@ Hold a test piece at constant load and temperature, and plot strain against time
 | Stage | Strain rate | What is happening |
 |---|---|---|
 | Primary | falls | the metal hardens as it deforms |
-| Secondary | steady and smallest | hardening and recovery balance |
+| Secondary | steady and smallest | hardening and recovery (heat letting the metal soften again) balance |
 | Tertiary | rises | voids and necking; rupture follows |
 
 Designers care most about the **secondary creep rate**, because it covers most of the life, and about the time to a limit on strain.

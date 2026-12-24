@@ -104,8 +104,10 @@ Cut a loaded beam at a distance \(x\) from its left end and look at the left par
 <figure class="fig small"><svg viewBox="0 0 340 128" role="img" aria-label="A beam cut into two parts. On the cut face of the left part the shear force V points down and the bending moment M turns anticlockwise. On the cut face of the right part V points up and M turns clockwise."><rect class="fm s-ink sw1" x="10" y="47" width="98" height="22"/><rect class="fm s-ink sw1" x="232" y="47" width="98" height="22"/><text class="ts" x="59" y="63" text-anchor="middle">left part</text><text class="ts" x="281" y="63" text-anchor="middle">right part</text><path class="c1 sw2" d="M114 40L114 86" marker-end="url(#ahs)"/><path class="c1 sw2" d="M226 76L226 30" marker-end="url(#ahs)"/><path class="c2 sw2" d="M124 79A21 21 0 0 0 124 37" marker-end="url(#ahs)"/><path class="c2 sw2" d="M216 79A21 21 0 0 1 216 37" marker-end="url(#ahs)"/><text class="tl" x="114" y="106" text-anchor="middle">V</text><text class="tl" x="226" y="20" text-anchor="middle">V</text><text class="tl" x="155" y="63" text-anchor="middle">M</text><text class="tl" x="185" y="63" text-anchor="middle">M</text><text class="ts" x="59" y="112" text-anchor="middle">cut at x</text><text class="ts" x="281" y="112" text-anchor="middle">same cut</text></svg><figcaption>Cut the beam and each part needs a force V and a moment M on its cut face. All the arrows are drawn in the positive directions; the pairs are equal and opposite.</figcaption></figure>
 :::
 
+Below, \(V\) and \(M\) are worked out as sums of the forces on the left part and of their moments. The force and moment on its cut face must balance those forces, so they point the opposite way to the sum that defines them: positive \(V\) is drawn downwards and positive \(M\) anticlockwise on the left part.
+
 :::def Shear force, \(V\)
-The internal force acting along the face of a cut section, at right angles to the beam. Its size equals the resultant of all the external transverse forces on one side of the section. Unit: N or kN.
+The internal force acting along the face of a cut section, at right angles to the beam. Its size equals the resultant of all the external forces across the beam (transverse forces) on one side of the section. Unit: N or kN.
 :::
 
 :::def Bending moment, \(M\)

@@ -86,6 +86,23 @@ Notice that "safe", "waterproof" and "will not rust" are constraints, while "lig
 
 Here is a common mistake. "Steel is stronger than aluminium, so a steel part is better." Stronger at the **same size** says nothing about a light design, because you can make the aluminium part bigger. The fair comparison is between parts that do **the same job**, each made just big enough, and then weighed.
 
+To size a part you need a stiffness or a strength, and to weigh it you need a density. These are the typical values this chapter uses. The **failure stress** \(\sigma_f\) is the stress at which the part counts as failed: the yield stress if the material yields, otherwise the tensile strength.
+
+| Material | \(\rho\) / \(\mathrm{kg\,m^{-3}}\) | \(E\) / GPa | \(\sigma_f\) / MPa |
+|---|---|---|---|
+| Steel S275 | 7850 | 210 | 275 |
+| Steel S355 | 7850 | 210 | 355 |
+| Aluminium 6082-T6 | 2700 | 70 | 260 |
+| Ti-6Al-4V | 4430 | 114 | 880 |
+| CFRP | 1550 | 110 | 600 |
+| GFRP | 1850 | 20 | 180 |
+| Wood, along grain | 650 | 12 | 40 |
+| Nylon | 1130 | 2.9 | 60 |
+| Grey cast iron | 7200 | 110 | 250 |
+| Concrete | 2400 | 30 | 40 in compression, 3 in tension |
+| Alumina | 3800 | 350 | 400 |
+| Soda-lime glass | 2460 | 70 | 33 |
+
 :::eg A tie rod 2.0 m long must carry 40 kN without yielding, with a safety factor of 2. It must also stretch by no more than 2.0 mm. Find the mass of the lightest solid rod in S355 steel, aluminium 6082-T6 and Ti-6Al-4V.
 **Strength** needs \(A \ge \dfrac{SF \times F}{\sigma_y} = \dfrac{80\,000}{\sigma_y}\). **Stiffness** needs \(A \ge \dfrac{FL}{E\,\delta} = \dfrac{40\,000 \times 2000}{E \times 2.0}\), with \(E\) in MPa. [M1] [M1]
 
@@ -322,7 +339,7 @@ To draw a line yourself, work out two points on it and join them.
 
 **Above the line** (index greater than 3.1): CFRP (6.77) and wood (5.33). From the chart, alumina (4.92) is above it too; glass (3.40, not plotted) is just above it as well. [B1]
 
-**Screen.** Alumina and glass are brittle (\(K_{IC}\) of only 4 and 0.6 MPa m\(^{1/2}\)): reject them for a beam that may be knocked. [B1]
+**Screen.** Alumina and glass are brittle. Their fracture toughness \(K_{IC}\), a measure of how well a material resists a crack growing (explained in [Why things break](#eng.failure), the next chapter), is only 4 and 0.6 MPa m\(^{1/2}\). Reject them for a beam that may be knocked. [B1]
 
 **Check.** Steel (1.85) lies well below the line, as the bar chart showed. CFRP and wood are the two materials that real designers use for light stiff beams.
 :::
@@ -375,7 +392,7 @@ Steel £11.70, aluminium £15.40, wood £3.70, titanium £100 [A1] [A1]
 **Check.** The lightest bar (titanium) is the dearest, about 27 times the cost of timber. "Lightest" and "cheapest" are different objectives and give different answers.
 :::
 
-These are only material costs. The cost of making the part (tooling, machining time, joining) can be larger than the cost of the material, so ask a supplier for a price for the finished part.
+These are only material costs. The cost of making the part (tooling, meaning the moulds, dies and cutters made for the job; machining time; joining) can be larger than the cost of the material, so ask a supplier for a price for the finished part.
 
 ### Data, limits and the environment of use
 
@@ -415,6 +432,8 @@ The table below gives typical **2020 values**, from raw materials to the factory
 | Plywood | 0.681 |
 | Reinforcement steel bar (UK) | 0.684 |
 | Steel open sections (UK) | 2.45 |
+
+An **open section** is a length of rolled metal whose cross-section does not close into a loop, such as an I-beam, a channel (U-shaped) or an angle (L-shaped).
 
 Comparing **per kilogram** is misleading, because a job does not need the same mass of each material. Compare **carbon per job**: multiply the mass you need by the carbon per kg.
 
@@ -474,7 +493,7 @@ A strong answer links **requirement → property → material → evidence**, an
 
 ## Four short case studies
 
-**Bicycle frame.** Frames are tubes, which bend and twist. Steel is cheap, tough and easy to braze or weld. Aluminium gives a lighter frame with fatter tubes. CFRP is lightest and can be shaped exactly where stiffness is needed, but is costly and can be damaged without showing it. Titanium does not rust and lasts well, at a high price. The "best" frame depends on the rider.
+**Bicycle frame.** Frames are tubes, which bend and twist. Steel is cheap, tough and easy to braze (join with a melted filler metal, without melting the steel) or weld. Aluminium gives a lighter frame with fatter tubes. CFRP is lightest and can be shaped exactly where stiffness is needed, but is costly and can be damaged without showing it. Titanium does not rust and lasts well, at a high price. The "best" frame depends on the rider.
 
 **Ladder.** The side rails are beams, so \(E^{1/2}/\rho\) and \(\sigma_f^{2/3}/\rho\) matter. Aluminium is the usual choice: light, stiff enough, cheap and resistant to corrosion. Near electricity, GFRP replaces it.
 
@@ -528,7 +547,7 @@ GFRP: \(b = 57.3\,\mathrm{mm}\) and mass \(= 18.2\,\mathrm{kg}\) [A1]
 
 **Decision.** Aluminium saves 4.0 kg per rail. Near overhead cables or electrical work, GFRP is required whatever the mass, because it does not conduct. [B1]
 
-**Check.** The mass ratio \(14.2/18.2 = 0.78\) equals the ratio of the indices, \(2.42/3.10\). Real rails are thin channels or tubes, which are far lighter than solid bars, but the ranking of the materials stays much the same.
+**Check.** The mass ratio \(14.2/18.2 = 0.78\) equals the ratio of the indices, \(2.42/3.10\). Real rails are thin channels (lengths with a U-shaped cross-section) or tubes, which are far lighter than solid bars, but the ranking of the materials stays much the same.
 :::
 
 ### The end of the product's life

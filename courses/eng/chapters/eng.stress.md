@@ -111,7 +111,7 @@ The designer chooses \(n\), or a design standard sets it. It is larger when the 
 
 **Decision:** choose the 24 mm rod. [B1]
 
-**Check.** Its area is 452 mm², so \(\sigma = 48\,000/452.4 = 106\,\mathrm{MPa}\) and the safety factor is \(275/106.1 = 2.59\). The 20 mm rod would have run at 153 MPa. If the rod ends are threaded, the area at the thread root is smaller than 452 mm², so the threads need their own check.
+**Check.** Its area is 452 mm², so \(\sigma = 48\,000/452.4 = 106\,\mathrm{MPa}\) and the safety factor is \(275/106.1 = 2.59\). The 20 mm rod would have run at 153 MPa. If the rod ends are threaded, the area at the thread root (the bottom of the groove of the screw thread) is smaller than 452 mm², so the threads need their own check.
 :::
 
 :::warn Use the safety factor once
@@ -394,7 +394,7 @@ The hoop stress is **twice** the longitudinal stress. So a thin cylinder that bu
 **Check.** \(p\) in MPa with \(r\) and \(t\) in mm gives MPa. The stress is 30 times the pressure, because the wall is 30 times thinner than the radius.
 :::
 
-:::eg A workshop compressed-air receiver is a steel cylinder of inside diameter 400 mm working at 1.0 MPa gauge. Using S275 steel and a safety factor of 4 on yield, what is the least wall thickness for the cylindrical part?
+:::eg A workshop compressed-air receiver (the tank that stores the compressed air) is a steel cylinder of inside diameter 400 mm working at 1.0 MPa gauge. Using S275 steel and a safety factor of 4 on yield, what is the least wall thickness for the cylindrical part?
 **Allowable stress:** \(\sigma_{allow} = \dfrac{275}{4} = 68.8\,\mathrm{MPa}\) [M1]
 
 **Hoop stress governs**, being the larger: \(t \ge \dfrac{pr}{\sigma_{allow}} = \dfrac{1.0 \times 200}{68.75} = 2.91\,\mathrm{mm}\) [M1] [A1]
@@ -520,7 +520,7 @@ Q: A chain breaks at 84 kN and is used to lift loads of up to 12 kN. Find its sa
 A: \(n = 84/12 = 7\).
 Q: A 10 mm bolt in single shear carries 7.0 kN. Find the average shear stress.
 A: \(\tau = 7000/78.54 = 89.1\,\mathrm{MPa}\).
-Q: A 20 mm hole is punched through aluminium sheet 3.0 mm thick whose shear strength is 180 MPa. Find the force the punch must exert.
+Q: A 20 mm hole is punched through aluminium sheet 3.0 mm thick whose shear strength (the shear stress at which it fails) is 180 MPa. Find the force the punch must exert.
 A: The sheared face is the curved surface of a disc: \(A = \pi d t = \pi \times 20 \times 3.0 = 188.5\,\mathrm{mm^2}\). \(F = 180 \times 188.5 = 33.9\,\mathrm{kN}\).
 Q: A pin in double shear must carry 40 kN with an average shear stress of at most 90 MPa. Choose from 12, 16, 18 and 20 mm.
 A: Area per plane \(\ge 40\,000/(2 \times 90) = 222\,\mathrm{mm^2}\), so \(d \ge 16.8\,\mathrm{mm}\). Choose 18 mm.
@@ -570,7 +570,7 @@ A: (a) The forces in the core and tube add up to 150 kN (equilibrium) [B1] and t
 \(\varepsilon = \dfrac{150\,000}{210\,000 \times 706.9 + 70\,000 \times 1257}\) [M1]
 \(= 6.35 \times 10^{-4}\) [A1]
 \(\sigma_s = 133\,\mathrm{MPa}\) [A1] and \(\sigma_a = 44.4\,\mathrm{MPa}\) [A1]
-Q: [9 marks] ★★★ A steel air receiver has an inside diameter of 500 mm and works at 0.80 MPa gauge. The steel yields at 275 MPa and a safety factor of 5 is required. (a) State which of the two wall stresses is larger and by what factor. (b) Calculate the least whole number of millimetres for the wall. (c) State both stresses at that thickness. (d) A small opening in the wall has \(K_t = 2.5\) on the hoop stress. Find the peak stress and the safety factor on yield at the opening.
+Q: [9 marks] ★★★ A steel air receiver (a tank that stores compressed air) has an inside diameter of 500 mm and works at 0.80 MPa gauge. The steel yields at 275 MPa and a safety factor of 5 is required. (a) State which of the two wall stresses is larger and by what factor. (b) Calculate the least whole number of millimetres for the wall. (c) State both stresses at that thickness. (d) A small opening in the wall has \(K_t = 2.5\) on the hoop stress. Find the peak stress and the safety factor on yield at the opening.
 H: Size the wall with the hoop stress and the allowable stress.
 H: For (d), multiply the hoop stress by \(K_t\), then compare with 275 MPa.
 A: (a) The hoop stress is larger [B1], twice the longitudinal stress [B1].

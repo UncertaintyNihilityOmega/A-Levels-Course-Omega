@@ -33,7 +33,7 @@ There are tens of thousands of engineering materials. Nobody learns them all. In
 | Polymers | polythene, nylon, rubber | light, easy to mould, insulating | not stiff, soften with heat |
 | Ceramics and glasses | alumina, glass, concrete | hard, resist heat and chemicals | brittle |
 | Timber and boards | oak, pine, plywood | light, renewable, easy to work | weak across the grain, absorbs water |
-| Composites | GFRP, CFRP | very stiff or strong for their mass | cost, hard to repair and recycle |
+| Composites | GFRP and CFRP (glass- and carbon-fibre reinforced polymer) | very stiff or strong for their mass | cost, hard to repair and recycle |
 
 :::def Ferrous and non-ferrous metals
 A ferrous metal is one whose main element is iron, such as steel or cast iron. A non-ferrous metal is any other metal, such as aluminium, copper or titanium.
@@ -137,7 +137,7 @@ The stress that leaves a permanent strain of 0.2% when the load is removed. It i
 3. Read the stress where the line meets the curve.
 :::
 
-:::eg A test piece of an aluminium alloy has a diameter of 10.0 mm and a gauge length of 50.0 mm. The table gives the load and the extension. The greatest load reached was 25.9 kN, and after fracture the two halves, fitted together, measured 55.8 mm between the marks. Find (a) the Young modulus, (b) the 0.2% proof stress, (c) the tensile strength, (d) the percentage elongation.
+:::eg A test piece of an aluminium alloy, sold as 6082-T6, has a diameter of 10.0 mm and a gauge length of 50.0 mm. The table gives the load and the extension. The greatest load reached was 25.9 kN, and after fracture the two halves, fitted together, measured 55.8 mm between the marks. Find (a) the Young modulus, (b) the 0.2% proof stress, (c) the tensile strength, (d) the percentage elongation.
 
 | load / kN | 0 | 5.5 | 11.0 | 16.5 | 20.0 | 22.0 | 23.5 |
 |---|---|---|---|---|---|---|---|
@@ -225,7 +225,7 @@ Everyday speech mixes up "strong", "stiff", "hard" and "tough". Engineers do not
 | Strength | How much stress can it carry before yield or fracture? | \(\sigma_y\), \(\sigma_{ts}\) |
 | Ductility | How far can it stretch plastically before breaking? | elongation |
 | Malleability | Can it be hammered or rolled into sheet without cracking? | bending and forming tests |
-| Toughness | How much energy does it take to break it? | impact test, area under the curve |
+| Toughness | How much energy does it take to break it? | impact test (a swinging hammer breaks a sample), area under the curve |
 | Hardness | How well does its surface resist dents and scratches? | indentation test |
 | Resilience | How much energy can it store and return? | \(\sigma_y^2/(2E)\) |
 
@@ -314,7 +314,7 @@ This explains two things. Metals are **ductile** because dislocations move easil
 | Precipitation | heat, quench, then age | tiny hard particles pin dislocations | less ductile |
 
 :::def Work hardening
-The increase in strength and hardness of a metal when it is deformed plastically below its recrystallisation temperature (cold working).
+The increase in strength and hardness of a metal when it is deformed plastically below its recrystallisation temperature (the temperature at which new, unstrained grains grow in the metal). This is called cold working.
 :::
 
 :::def Annealing
@@ -369,7 +369,7 @@ A polymer with no permanent cross-links between its chains, so it softens when h
 :::
 
 :::def Thermosetting polymer (thermoset)
-A polymer whose chains are joined by many strong cross-links formed during moulding or curing. It does not soften on reheating; heated strongly enough, it chars.
+A polymer whose chains are joined by many strong cross-links formed during moulding or curing (the chemical reaction that sets it hard). It does not soften on reheating; heated strongly enough, it chars.
 :::
 
 :::def Elastomer
@@ -383,11 +383,11 @@ A polymer with long coiled chains and a few cross-links, which can stretch to ma
 | ABS | thermosoftening | tough, good finish | device cases, toy bricks |
 | Nylon | thermosoftening | strong, low friction, wears well | gears, bearings, ropes |
 | Polycarbonate | thermosoftening | clear and very tough | safety visors, lamp lenses |
-| Epoxy resin | thermosetting | strong adhesive, holds fibres | glues, composite matrix, circuit boards |
+| Epoxy resin | thermosetting | strong adhesive, holds fibres | glues, composite matrix (the material that holds the fibres), circuit boards |
 | Urea-formaldehyde | thermosetting | hard, insulating, stays solid when hot | plugs, sockets |
 | Natural and silicone rubber | elastomer | large elastic stretch | tyres, seals, gaskets |
 
-A thermoplastic also has a **glass transition temperature**. Well below it, an amorphous polymer is hard and glassy; above it, the chains can move and the material turns leathery and soft. So the same plastic can be brittle in a freezer and floppy in a hot car. Polymers also **creep**: under a steady load they keep stretching slowly, even at room temperature. You will meet creep in [Why things break](#eng.failure).
+A thermoplastic also has a **glass transition temperature**. Well below it, an amorphous polymer (one whose chains are tangled with no regular pattern) is hard and glassy; above it, the chains can move and the material turns leathery and soft. So the same plastic can be brittle in a freezer and floppy in a hot car. Polymers also **creep**: under a steady load they keep stretching slowly, even at room temperature. You will meet creep in [Why things break](#eng.failure).
 
 :::tip Recycling follows structure
 Thermoplastics can be melted and moulded again, though each cycle may shorten the chains. Thermosets cannot be remelted, so they are usually ground up as filler or thrown away. A design that uses one polymer, not a glued mixture, is much easier to recycle.
@@ -555,8 +555,8 @@ A: (a) \(100 = 230V_f + 3.5(1 - V_f)\) [M1]
 (c) The resin must surround every fibre; with too little resin there are voids and dry fibres, so load is not passed between them [B1] and the part is weak and damaged easily. [B1]
 Q: [6 marks] ★★ Explain the stages of quenching and tempering a medium-carbon steel axle, and why the second stage is needed.
 H: One stage makes it hard; the other gives back toughness.
-A: Heat the steel to red heat [B1]. Cool it quickly in water or oil [B1], which traps carbon in the lattice and makes it very hard [B1]. In this state it is brittle and would snap under a shock load [B1]. Temper by reheating to a moderate temperature and cooling [B1], which lets some carbon come out as fine carbides, restoring toughness while keeping much of the strength. [B1]
-Q: [7 marks] ★★★ A bolt in a light frame carries a tension of 20.0 kN on a diameter of 8.00 mm over a gripped length of 40.0 mm. (a) Calculate the stress. (b) Show that an S355 steel bolt would yield but a Ti-6Al-4V bolt (\(\sigma_y = 880\,\mathrm{MPa}\), \(E = 114\,\mathrm{GPa}\)) would not, and find the safety factor for the titanium bolt. (c) Calculate the extension of the titanium bolt over the grip. (d) Suggest one disadvantage of titanium.
+A: Heat the steel to red heat [B1]. Cool it quickly in water or oil [B1], which traps carbon in the lattice and makes it very hard [B1]. In this state it is brittle and would snap under a shock load [B1]. Temper by reheating to a moderate temperature and cooling [B1], which lets some carbon come out as fine carbides (small, hard particles of a compound of iron and carbon), restoring toughness while keeping much of the strength. [B1]
+Q: [7 marks] ★★★ A bolt in a light frame carries a tension of 20.0 kN on a diameter of 8.00 mm over a gripped length (the part being stretched, between the bolt head and the nut) of 40.0 mm. (a) Calculate the stress. (b) Show that an S355 steel bolt would yield but a Ti-6Al-4V bolt (\(\sigma_y = 880\,\mathrm{MPa}\), \(E = 114\,\mathrm{GPa}\)) would not, and find the safety factor for the titanium bolt. (c) Calculate the extension of the titanium bolt over the grip. (d) Suggest one disadvantage of titanium.
 H: The area uses the radius, 4.00 mm.
 H: The safety factor is the yield stress divided by the working stress.
 A: (a) \(\sigma = 20\,000/(\pi \times 4.00^2)\) [M1] \(= 398\,\mathrm{MPa}\) [A1]
@@ -608,7 +608,7 @@ Divide by \(\sigma\): \(\dfrac{1}{E} = \dfrac{\varepsilon}{\sigma} = \dfrac{V_f}
 ? Which material can be softened by heat and reshaped again?
 + Polyethylene
 - Epoxy resin
-- Vulcanised rubber
+- Car tyre rubber
 - Urea-formaldehyde
 > Polyethylene is a thermoplastic. The others are cross-linked.
 

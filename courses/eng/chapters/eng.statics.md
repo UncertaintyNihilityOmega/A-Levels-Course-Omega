@@ -155,7 +155,7 @@ A drawing of one body on its own, cut free from everything that touches it, show
 :::
 
 :::steps
-1. **Choose the body.** Say what is inside your boundary: the whole crane, or just its boom.
+1. **Choose the body.** Say what is inside your boundary: the whole crane, or just its boom (the long arm that carries the load).
 2. **Draw it alone**, as a simple outline or line.
 3. **Go round the boundary.** Everywhere you cut a contact (a pin, a floor, a rope), draw the force that the removed thing put on your body.
 4. **Add the weight** at the centre of gravity, unless the question says the body is light.
@@ -265,7 +265,13 @@ This gives you the direction of an unknown pin force without any equations. Take
 <figure class="fig small"><svg viewBox="0 0 340 290" role="img" aria-label="The bracket arm with its own weight ignored. The line of the tie, the line of the 2 kilonewton load and the line of the pin force at A, all dashed, meet at one point P above the arm. Below, the load, the tie tension and the pin force are drawn nose to tail and form a closed triangle."><path class="ln thick" d="M40 100L268 100"/><path class="ln-m thin dash" d="M268 100L173.3 33.7"/><path class="ln-m thin dash" d="M211 20.1L211 100"/><path class="ln-m thin dash" d="M40 100L255.8 49.6"/><path class="c1 sw2" d="M268 100L220.9 67" marker-end="url(#ahs)"/><path class="c3 sw2" d="M40 100L87.1 89" marker-end="url(#ahs)"/><path class="c1 sw2" d="M211 102L211 146" marker-end="url(#ahs)"/><circle class="fi" cx="211" cy="60.1" r="4"/><text class="tl" x="202" y="78.1" text-anchor="end">P</text><text class="tl" x="226" y="92" text-anchor="end">T</text><text class="tl" x="74" y="117" text-anchor="middle">R</text><text class="tl" x="219" y="134">W</text><text class="tl" x="31" y="105" text-anchor="end">A</text><text class="tl" x="277" y="105">B</text><path class="c1 sw2" d="M214 188L214 260" marker-end="url(#ahs)"/><path class="c1 sw2" d="M214 260L136.9 206" marker-end="url(#ahs)"/><path class="c3 sw2" d="M136.9 206L214 188" marker-end="url(#ahs)"/><text class="tl" x="222" y="228">W = 2.00 kN</text><text class="tl" x="160.9" y="258" text-anchor="end">T = 2.62 kN</text><text class="tl" x="167.4" y="189" text-anchor="end">R = 2.20 kN</text></svg><figcaption>Three forces in equilibrium: their lines of action meet at one point P, and the three arrows placed nose to tail close into a triangle.</figcaption></figure>
 :::
 
-The point P is directly above the load, \(0.30\tan 35^\circ = 0.210\,\mathrm{m}\) above the arm. So the pin force makes \(\tan^{-1}(0.210/0.90) = 13.1^\circ\) with the horizontal. Three forces that add to zero form a closed triangle, so you can then find their sizes by drawing to scale or with the sine rule: \(T = 2.62\,\mathrm{kN}\) and \(R_A = 2.20\,\mathrm{kN}\).
+The point P is directly above the load, \(0.30\tan 35^\circ = 0.210\,\mathrm{m}\) above the arm. So the pin force makes \(\tan^{-1}(0.210/0.90) = 13.1^\circ\) with the horizontal. Three forces that add to zero form a closed triangle, so you can then find their sizes by drawing to scale or with the sine rule.
+
+The angles of the triangle come from the directions. The tie is at \(35^\circ\) to the horizontal, so it makes \(55^\circ\) with the vertical line of the weight. The pin force makes \(90^\circ - 13.1^\circ = 76.9^\circ\) with that line. The third angle, between \(T\) and \(R_A\), is \(180^\circ - 55^\circ - 76.9^\circ = 48.1^\circ\).
+
+In the sine rule each side goes with the angle opposite it:
+\[\frac{2.00}{\sin 48.1^\circ} = \frac{T}{\sin 76.9^\circ} = \frac{R_A}{\sin 55^\circ}\]
+This gives \(T = 2.62\,\mathrm{kN}\) and \(R_A = 2.20\,\mathrm{kN}\).
 
 :::tip Two-force members first
 Before writing any equation, look for two-force members. Each one tells you the direction of a force for free, and that removes an unknown.
@@ -388,7 +394,7 @@ It acts \(\tfrac13 \times 2.0 = 0.667\,\mathrm{m}\) above the bottom, that is \(
 \[F = \tfrac12 \times 1000 \times 9.81 \times 2.3 \times (1.5 \times 2.3) = 38.9\,\mathrm{kN}\] [M1]
 acting \(\tfrac23 \times 2.3\) below the hinge, so \(R = 38.9 \times \tfrac23 = 25.9\,\mathrm{kN}\) [A1]
 
-**Decision.** 25.9 kN is more than 25 kN, so **no**: fit a stronger stop or a spillway that keeps the water below about 2.2 m. [B1]
+**Decision.** 25.9 kN is more than 25 kN, so **no**: fit a stronger stop or a spillway (a channel that lets surplus water over) that keeps the water below about 2.2 m. [B1]
 
 **Check.** The water height rose by 15%, but the force rose by 32% (it goes with the square of the depth). That is why floods are so hard on gates.
 :::
@@ -439,7 +445,7 @@ You should have seen friction grow with the slope while the block stays still, a
 \[280.4 \times 5.0\sin 70^\circ = (150 \times 2.5 + 785\,d)\cos 70^\circ\] [M1]
 \(d = 4.43\,\mathrm{m}\) [A1]
 
-**Decide.** The top 0.57 m is not safe at this angle. HSE guidance advises a "1 in 4" angle, one unit out for every four up, about 75°. At 75° the floor force needed with the person at the very top is only 230 N, so it holds. [B1]
+**Decide.** The top 0.57 m is not safe at this angle. HSE (the Health and Safety Executive, Britain's regulator of safety at work) guidance advises a "1 in 4" angle, one unit out for every four up, about 75°. At 75° the floor force needed with the person at the very top is only 230 N, so it holds. [B1]
 :::
 
 :::html
@@ -494,6 +500,8 @@ A wedge turns a small sideways push into a large lifting force. Door stops, chis
 \(P = 3.27\,\mathrm{kN}\) [A1]
 
 **Decide.** The wedge lifts 5 kN with 3.3 kN. When you let go, it stays in, because its angle (8°) is less than twice the angle of friction, \(2\tan^{-1}0.25 = 28^\circ\). A wedge that holds itself like this is called **self-locking**.
+
+**Why twice?** With no push, only two forces act on the light wedge: the total force from the floor and the total force from the block. To balance, they must lie along one line. Friction lets each of them tilt by up to the angle of friction \(\varphi\) from the line at right angles to its face, and those two lines are \(8^\circ\) apart. So the two forces can line up, and the wedge stays put, as long as the wedge angle is no more than \(\varphi + \varphi = 2\varphi\). Friction on both faces would have to be overcome for it to slide out.
 :::
 
 ## Can statics solve it at all?
@@ -539,7 +547,7 @@ Line 2: \(H = T\cos 30^\circ = 260\,\mathrm{N}\)
 
 Line 3: \(V = 600 - T\sin 30^\circ = 450\,\mathrm{N}\)
 
-**Line 1 is wrong: 2.0 m is not the perpendicular distance from A to the cable.** Only the vertical part \(T\sin 30^\circ\) has a moment arm of 2.0 m. The method is wrong, so line 1 earns [M0] [A0]. Lines 2 and 3 use the right method on a wrong \(T\) [B1 FT] [B1 FT].
+**Line 1 is wrong: 2.0 m is not the perpendicular distance from A to the cable.** Only the vertical part \(T\sin 30^\circ\) has a moment arm of 2.0 m. The method is wrong, so line 1 earns [M0] [A0]. Lines 2 and 3 use the right method on a wrong \(T\) [B1 FT] [B1 FT]. (FT means follow through: right working on an earlier wrong number still earns the mark.)
 
 Correct working: \(T\sin 30^\circ \times 2.0 = 600 \times 1.0\) [M1]
 \(T = 600\,\mathrm{N}\) [A1]
@@ -558,9 +566,9 @@ Q: A light beam AB, 4.0 m long, has a pin at A and a roller at B. A 6.0 kN force
 A: Moments about A: \(4.0R_B = 6.0\sin 60^\circ \times 3.0\), so \(R_B = 3.90\,\mathrm{kN}\).
 The roller gives no horizontal force, so the pin gives \(H = 6.0\cos 60^\circ = 3.00\,\mathrm{kN}\) to the left.
 \(V = 6.0\sin 60^\circ - 3.90 = 1.30\,\mathrm{kN}\) up. The pin force is \(3.27\,\mathrm{kN}\) at 23.4° above the horizontal, up and to the left.
-Q: A T-shaped section has a web 20 mm wide and 80 mm tall with a flange 100 mm wide and 20 mm thick on top of it. Find the height of the centroid above the bottom of the web.
+Q: A T-shaped section has a web (the upright part) 20 mm wide and 80 mm tall with a flange (the flat cross-piece) 100 mm wide and 20 mm thick on top of it. Find the height of the centroid above the bottom of the web.
 A: Areas \(1600\) at 40 mm and \(2000\) at 90 mm. \(\bar y = \dfrac{1600 \times 40 + 2000 \times 90}{3600} = 67.8\,\mathrm{mm}\).
-Q: Soil presses on a retaining wall 1.8 m high. The load per metre of wall grows from zero at the top to 12 kN per metre of height at the base. Find the force on a 1 m length of wall and its moment about the base.
+Q: Soil presses on a retaining wall 1.8 m high. On a 1 m length of wall the load per metre of height grows from zero at the top to 12 kN/m at the base. Find the force on a 1 m length of wall and its moment about the base.
 A: \(F = \tfrac12 \times 12 \times 1.8 = 10.8\,\mathrm{kN}\), acting \(0.60\,\mathrm{m}\) above the base. Moment \(= 10.8 \times 0.60 = 6.48\,\mathrm{kN\,m}\).
 Q: A 45 kg crate stands on a floor with \(\mu = 0.35\). Find the friction force when it is pushed horizontally with (a) 120 N, (b) 180 N.
 A: \(\mu N = 0.35 \times 45 \times 9.81 = 155\,\mathrm{N}\). (a) 120 N is less, so it stays still and friction is **120 N**. (b) 180 N is more, so it slides and friction is **155 N**.
@@ -613,7 +621,7 @@ Triangle: \(\tfrac12 \times 11.77 \times 2.0 \times 1.2 = 14.1\,\mathrm{kN}\), \
 Moments about the hinge: \(R \times 1.2 = 18.84 \times 0.60 + 14.13 \times 0.80\) [M1]
 catch force \(R = 18.8\,\mathrm{kN}\) [A1]
 hinge force \(= 32.96 - 18.84 = 14.1\,\mathrm{kN}\) [A1]
-Q: [9 marks] ★★★ A horizontal jib 3.0 m long, weighing 1.2 kN, is pinned to a post. A cable from its free end makes 30° with the jib. A trolley and load of 8.0 kN runs along it at distance \(x\) from the pin. (a) Show that the tension is \(T = (8x + 1.8)/1.5\) kN. (b) Choose a cable from working loads of 12, 16 and 20 kN. (c) Find the pin force with the trolley at the free end.
+Q: [9 marks] ★★★ A horizontal jib (the arm of a small crane) 3.0 m long, weighing 1.2 kN, is pinned to a post. A cable from its free end makes 30° with the jib. A trolley and load of 8.0 kN runs along it at distance \(x\) from the pin. (a) Show that the tension is \(T = (8x + 1.8)/1.5\) kN. (b) Choose a cable from working loads of 12, 16 and 20 kN. (c) Find the pin force with the trolley at the free end.
 H: Take moments about the pin so that the pin force drops out.
 H: The tension is largest when the trolley is furthest from the pin.
 A: (a) \(T\sin 30^\circ \times 3.0 = 8x + 1.2 \times 1.5\) [M1] [A1]
@@ -724,7 +732,7 @@ With a smooth wall \(\tan\theta = \dfrac{1}{2\mu_f}\), so \(\theta = 55.0^\circ\
 - Draw the free-body diagram first: one body, every force **on** it, including its weight.
 - Supports give forces only where they stop motion: roller 1, pin 2, fixed 3, cable 1, rough surface 2.
 - Moment = force × perpendicular distance. A couple has the same moment about every point.
-- Two-force members act along the line of their two points; three forces in equilibrium are concurrent or parallel.
+- Two-force members act along the line of their two points; three forces in equilibrium are concurrent (their lines meet at one point) or parallel.
 - Composite centroid: \(\bar x = \sum A_i x_i / \sum A_i\). Triangular load: \(\tfrac12 wL\) at \(\tfrac13 L\) from the big end.
 - \(F \le \mu N\), with equality only when sliding or about to slide. Compare sliding with toppling.
 - Count unknowns against equations, and check that the supports are well placed.

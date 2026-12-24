@@ -133,3 +133,12 @@ print("ok")
 # glass is also above the line
 eq("glass idx", sf(sqrt(70) / 2.46), 3.40)
 print("ok")
+
+# property table at the start of "Comparing at equal performance" (course values): rho kg/m3, E GPa, failure stress MPa
+TAB = {"S275": (7850, 210, 275), "S355": (7850, 210, 355), "Al": (2700, 70, 260), "Ti": (4430, 114, 880), "CFRP": (1550, 110, 600),
+       "GFRP": (1850, 20, 180), "wood": (650, 12, 40), "nylon": (1130, 2.9, 60), "cast iron": (7200, 110, 250),
+       "concrete": (2400, 30, 40), "alumina": (3800, 350, 400), "glass": (2460, 70, 33)}
+# the index table above uses the same values
+for a, b in (("steel", "S275"), ("al", "Al"), ("ti", "Ti"), ("cfrp", "CFRP"), ("gfrp", "GFRP"), ("wood", "wood"), ("nylon", "nylon")):
+    eq(a + " rho", M[a][0] * 1000, TAB[b][0]); eq(a + " E", M[a][1], TAB[b][1]); eq(a + " sf", M[a][2], TAB[b][2])
+print("ok")

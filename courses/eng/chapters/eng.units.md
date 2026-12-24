@@ -314,7 +314,7 @@ Engineers cannot always test the real thing. A dam, a ship or a skyscraper is te
 
 For flow around a body, the key group is the **Reynolds number**, \(Re = \dfrac{\rho v L}{\mu}\), where \(L\) is a length of the body and \(\mu\) the viscosity. It compares how much the fluid's momentum matters with how much its stickiness matters. You can check that \([\rho vL] = [\mu]\), so \(Re\) has no dimensions.
 
-:::eg A car 30 m/s on the road is tested as a one-fifth-scale model. Find the test speed needed to match the Reynolds number (a) in air and (b) in water. Use air \(\rho = 1.20\,\mathrm{kg\,m^{-3}}\), \(\mu = 1.8 \times 10^{-5}\,\mathrm{Pa\,s}\); water \(\rho = 1000\,\mathrm{kg\,m^{-3}}\), \(\mu = 1.00 \times 10^{-3}\,\mathrm{Pa\,s}\).
+:::eg A car that travels at 30 m/s on the road is tested as a one-fifth-scale model. Find the test speed needed to match the Reynolds number (a) in air and (b) in water. Use air \(\rho = 1.20\,\mathrm{kg\,m^{-3}}\), \(\mu = 1.8 \times 10^{-5}\,\mathrm{Pa\,s}\); water \(\rho = 1000\,\mathrm{kg\,m^{-3}}\), \(\mu = 1.00 \times 10^{-3}\,\mathrm{Pa\,s}\).
 **Match** \(\dfrac{\rho_m v_m L_m}{\mu_m} = \dfrac{\rho vL}{\mu}\), with \(L_m = L/5\). [M1]
 
 **(a) In air** the fluid is the same, so \(v_m = 5v = 150\,\mathrm{m\,s^{-1}}\) [A1]

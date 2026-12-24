@@ -137,7 +137,7 @@ where \(\theta\) is the angle of the slope. The wedge and the screw thread are r
 
 ### Screws
 
-Turn a screw once and it advances by its **lead** \(L\) (equal to the pitch, the thread spacing, for the usual single-start thread). If you turn it with a handle of radius \(R\), your hand travels \(2\pi R\) in that time:
+Turn a screw once and it advances by its **lead** \(L\) (equal to the pitch, the thread spacing, for the usual single-start thread). The number of **starts** is the number of separate threads wound side by side; with several, the lead is that many pitches. If you turn it with a handle of radius \(R\), your hand travels \(2\pi R\) in that time:
 
 \[VR_{\text{screw}} = \frac{2\pi R}{L}\]
 
@@ -488,7 +488,15 @@ The crank pin is at \((r\cos\theta,\ r\sin\theta)\) and the rod has length \(l\)
 
 At \(\theta = 0\) the slider is furthest out, \(x = l + r\): **top dead centre** (TDC). At \(\theta = 180^\circ\) it is closest, \(x = l - r\): **bottom dead centre** (BDC). The **stroke** is \(2r\), whatever the rod length.
 
-For \(r\) much smaller than \(l\), the [binomial series](#math.p3.partial) gives \(x \approx l + r\cos\theta - \dfrac{r^2\sin^2\theta}{2l}\). Differentiating twice with \(\theta = \omega t\) gives the acceleration, largest at TDC:
+For \(r\) much smaller than \(l\), the [binomial series](#math.p3.partial) gives \(x \approx l + r\cos\theta - \dfrac{r^2\sin^2\theta}{2l}\). To differentiate this, first write \(\sin^2\theta = \tfrac12(1 - \cos 2\theta)\):
+
+\[x \approx l - \frac{r^2}{4l} + r\cos\theta + \frac{r^2}{4l}\cos 2\theta\]
+
+Put \(\theta = \omega t\), with \(\omega\) constant, and differentiate twice:
+
+\[\begin{aligned} \frac{\mathrm dx}{\mathrm dt} &= -r\omega\sin\theta - \frac{r^2\omega}{2l}\sin 2\theta \\ \frac{\mathrm d^2x}{\mathrm dt^2} &= -r\omega^2\left(\cos\theta + \frac{r}{l}\cos 2\theta\right) \end{aligned}\]
+
+The acceleration is largest at TDC. Put \(\theta = 0\): the minus sign says it points back towards the crank, and its size is
 
 \[a_{\text{TDC}} = r\omega^2\left(1 + \frac{r}{l}\right)\]
 
@@ -591,7 +599,7 @@ A **bearing** supports a moving part, usually a shaft, and lets it move with lit
 | Type | How it works | Good for |
 |---|---|---|
 | Plain (journal) bearing | the shaft slides in a bush | cheap, quiet, shock loads, very high speed with a full oil film |
-| Ball bearing | balls roll between two rings | low friction, radial and some axial load |
+| Ball bearing | balls roll between two rings | low friction, radial (at right angles to the shaft) and some axial (along the shaft) load |
 | Roller and needle bearings | cylinders roll, touching along a line | heavier radial loads; needle types where space is tight |
 | Tapered roller | conical rollers | large radial and axial loads together, such as wheel hubs |
 | Thrust bearing | balls or rollers between flat rings | axial load along the shaft |
@@ -625,7 +633,7 @@ Lubricant keeps surfaces apart, carries heat away and protects against corrosion
 A **coupling** joins two shafts end to end.
 
 - A **rigid** coupling is simple but demands exact alignment; any error bends the shafts once every turn.
-- A **flexible** coupling (with a rubber or bellows element) takes up small misalignment and softens shocks.
+- A **flexible** coupling (with a rubber element, or a bellows: a thin metal tube folded like a concertina) takes up small misalignment and softens shocks.
 - A **universal joint** (Hooke's joint) joins shafts at an angle. A single joint makes the output speed rise and fall twice each turn; a correctly set pair cancels this.
 - A **clutch** is a coupling that can engage and disengage while running.
 
@@ -776,7 +784,7 @@ A steeper S-shaped return from 210° to 300°, then a flat dwell at zero [B1]
 :::
 (b) The cam turns \(120 \times 360/60 = 720^\circ\) each second, so 60° takes 0.083 s [B1]
 (c) \(\omega = 120 \times 2\pi/60 = 12.57\,\mathrm{rad\,s^{-1}}\) and \(\beta = 5\pi/6\), so \(v_{\max} = \dfrac{\pi \times 30 \times 12.57}{2 \times 2.618}\) [M1] \(= 226\,\mathrm{mm\,s^{-1}}\) [A1]
-Q: [6 marks] ★★ An electric motor drives a centrifugal pump at 1440 rev/min. Motor and pump are bolted separately to a floor frame, so their shafts may be out of line by up to 0.3 mm. The pump bearing next to the impeller carries a steady radial load of 3.0 kN and a small thrust along the shaft; together they are equivalent to 3.0 kN. (a) Choose a type of bearing and give a reason. (b) Choose a type of coupling and give a reason. (c) The chosen ball bearing has \(C = 30\,\mathrm{kN}\). Calculate its rating life \(L_{10}\) in hours.
+Q: [6 marks] ★★ An electric motor drives a centrifugal pump at 1440 rev/min. Motor and pump are bolted separately to a floor frame, so their shafts may be out of line by up to 0.3 mm. The pump bearing next to the impeller (the spinning wheel that drives the water) carries a steady radial load of 3.0 kN and a small thrust along the shaft; together they are equivalent to 3.0 kN. (a) Choose a type of bearing and give a reason. (b) Choose a type of coupling and give a reason. (c) The chosen ball bearing has \(C = 30\,\mathrm{kN}\). Calculate its rating life \(L_{10}\) in hours.
 H: Which bearing takes a radial load and some axial load, at this speed, with little friction?
 H: \(L_{10} = (C/F)^3\) million revolutions for a ball bearing. Then divide by revolutions per hour.
 A: (a) A ball bearing [B1]: it takes a radial load together with some axial load and runs with low friction at this speed [B1] (a tapered roller would also carry both, but is meant for larger loads)
@@ -796,7 +804,9 @@ H: Try \(\omega_s = \omega_r = \omega_c\) in the power equation, then put in any
 A: (a) \(\omega_s \times 30 + 1500 \times 78 = 2000 \times 108\) [M1] \(\omega_s = 3300\,\mathrm{rev/min}\) [A1]
 (b) \(\omega_s = 2000 \times 108/30 = 7200\,\mathrm{rev/min}\) [A1]
 (c) Let the output torques taken from sun and ring be \(T_s\) and \(T_r\). Equilibrium: \(T_c = T_s + T_r\). Power: \(T_c \omega_c = T_s\omega_s + T_r\omega_r\) [M1]
-Both hold for every speed pair allowed by \(\omega_c = \dfrac{30\omega_s + 78\omega_r}{108}\), so \(T_s = \dfrac{30}{108}T_c\) and \(T_r = \dfrac{78}{108}T_c\) [M1] [A1]
+The speeds are linked by \(\omega_c = \dfrac{30\omega_s + 78\omega_r}{108}\). Put this into the power equation:
+\[\frac{30}{108}T_c\,\omega_s + \frac{78}{108}T_c\,\omega_r = T_s\omega_s + T_r\omega_r\]
+This holds for every pair of speeds, so the terms in \(\omega_s\) must match, and so must the terms in \(\omega_r\): \(T_s = \dfrac{30}{108}T_c\) and \(T_r = \dfrac{78}{108}T_c\) [M1] [A1]
 \(T_r = 100 \times 78/108 = 72.2\,\mathrm{N\,m}\) [A1]
 :::
 
@@ -850,7 +860,7 @@ Both hold for every speed pair allowed by \(\omega_c = \dfrac{30\omega_s + 78\om
 - change-point linkage that always jams
 > With the shortest link fixed, both links joined to it can turn all the way round (a drag link).
 
-? Two spur gears will mesh properly only if they have the same
+? Two spur gears (ordinary gears, with teeth parallel to the shaft) will mesh properly only if they have the same
 - number of teeth
 - outside diameter
 - shaft diameter

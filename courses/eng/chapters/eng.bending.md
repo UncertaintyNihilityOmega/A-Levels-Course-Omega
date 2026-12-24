@@ -30,6 +30,8 @@ Bend a long foam sponge, or a stack of paper held tightly at the ends. The outsi
 The neutral surface is the layer of a bent beam whose length does not change. The neutral axis is the line where it crosses the cross-section: the bending stress there is zero.
 :::
 
+Picture the beam as made of **fibres**: thin strips of the material running along it, side by side and layer on layer.
+
 A sagging beam (positive \(M\)) is stretched on the bottom and squashed on the top. The stretching grows steadily as you move away from the neutral surface, and so, while the material stays elastic, does the stress.
 
 :::html
@@ -55,9 +57,9 @@ The radius of the circle that the bent neutral surface follows at a point. A lar
 \[\varepsilon = \frac{(R + y)\theta - R\theta}{R\theta} = \frac{y}{R}\]
 **Stress.** For an elastic material \(\sigma = E\varepsilon\), so \(\sigma = \dfrac{Ey}{R}\). It is proportional to \(y\).
 
-**No net force.** A beam in pure bending has no axial force, so the stresses over the section add to zero:
+**No net force.** Take **pure bending**: the beam is bent by moments alone, with no shear or axial force. With no axial force, the stresses over the section add to zero:
 \[\int \sigma\,\mathrm dA = \frac{E}{R}\int y\,\mathrm dA = 0\]
-The first moment of area about the neutral axis is zero, so the neutral axis passes through the **centroid** of the section.
+The integral \(\int y\,\mathrm dA\) is called the **first moment of area**. It is zero only about an axis through the **centroid**, so the neutral axis passes through the centroid of the section.
 
 **Moment.** Each small area \(\mathrm dA\) carries a force \(\sigma\,\mathrm dA\) with lever arm \(y\). Adding them gives the bending moment:
 \[M = \int \sigma y\,\mathrm dA = \frac{E}{R}\int y^2\,\mathrm dA = \frac{EI}{R}\]
@@ -215,14 +217,14 @@ Which way up a section goes matters too, when the material is not equally strong
 
 A good habit is to estimate a tabulated \(I\) from the dimensions. It shows you where the stiffness lives.
 
-:::eg The 203 × 133 × 25 UB is 203.2 mm deep, with flanges 133.2 mm by 7.8 mm and a web 5.7 mm thick. Estimate \(I\) from three rectangles and compare it with the table.
+:::eg A 203 × 133 × 25 universal beam (UB, a standard I-shaped steel section) is 203.2 mm deep, with flanges 133.2 mm by 7.8 mm and a web 5.7 mm thick. Estimate \(I\) from three rectangles and compare it with the maker's tabulated value, 2340 cm⁴.
 **Each flange** is 97.7 mm from the neutral axis to its centre: \((203.2 - 7.8)/2\). [B1]
 
 **Two flanges:** \(2\left(\dfrac{133.2 \times 7.8^3}{12} + 133.2 \times 7.8 \times 97.7^2\right) = 19.84 \times 10^6\,\mathrm{mm^4}\) [M1] [A1]
 
 **Web,** 187.6 mm deep and centred on the axis: \(\dfrac{5.7 \times 187.6^3}{12} = 3.14 \times 10^6\,\mathrm{mm^4}\) [A1]
 
-**Total:** \(22.98 \times 10^6\,\mathrm{mm^4} = 2298\,\mathrm{cm^4}\), within 2% of the table's 2340. [A1]
+**Total:** \(22.98 \times 10^6\,\mathrm{mm^4} = 2298\,\mathrm{cm^4}\), within 2% of the tabulated 2340. [A1]
 
 **Check.** The flanges give 86% of the total with only about two thirds of the area. The small shortfall is the metal in the curved corners where web meets flange, which three rectangles leave out.
 :::
@@ -254,12 +256,14 @@ The tool below draws a section to scale, with its stress distribution under a be
 
 You should have found that depth beats width: for the same extra millimetres, depth adds more \(Z\) while adding only half as much metal. You should also have seen that thin flanges far from the axis, joined by a thin web, give several times the \(Z\) of a solid square of the same area.
 
+A design must leave a margin of safety. The **load factor** is the number the expected loads are multiplied by for the strength check. The multiplied loads are called **factored**; the expected loads themselves are **unfactored**.
+
 :::key The design loop for a beam
 1. Find the loads and multiply them by the load factor for strength.
 2. Find \(M_{max}\) and calculate the required \(Z \ge M_{max}/\sigma_y\).
 3. Pick a section from the table.
 4. Check **deflection** with the loads **without** the factor.
-5. Check shear in the web, and include the beam's self-weight if it matters.
+5. Check shear in the web (explained in Shear stress in a beam, below), and include the beam's self-weight if it matters.
 :::
 
 :::eg A floor beam is simply supported over 6.0 m and carries \(8.0\,\mathrm{kN\,m^{-1}}\). The design uses a load factor of 1.5 for strength, S275 steel, and a deflection limit of span/360 under the unfactored load. Choose a UB.
@@ -277,7 +281,7 @@ The limit is \(6000/360 = 16.7\,\mathrm{mm}\), so the 203 UB **fails**. [B1]
 
 **Self-weight:** \(31 \times 9.81 = 0.304\,\mathrm{kN\,m^{-1}}\) makes \(w = 8.30\) and \(\delta = 15.1\,\mathrm{mm}\): still passes. Factored, \(M = 56.1\,\mathrm{kN\,m}\), far below \(Z\sigma_y = 96.5\,\mathrm{kN\,m}\). [A1]
 
-**Web shear:** \(V = 1.5 \times 8.30 \times 3 = 37.4\,\mathrm{kN}\), average \(\tau = \dfrac{V}{Dt} = \dfrac{37\,400}{251.4 \times 6.0} = 24.8\,\mathrm{MPa}\), very low. [A1]
+**Web shear** (explained in Shear stress in a beam, below): \(V = 1.5 \times 8.30 \times 3 = 37.4\,\mathrm{kN}\), average \(\tau = \dfrac{V}{Dt} = \dfrac{37\,400}{251.4 \times 6.0} = 24.8\,\mathrm{MPa}\), very low. [A1]
 
 **Decision:** use a 254 × 146 × 31 UB. Stiffness, not strength, chose it.
 :::
@@ -302,7 +306,7 @@ The product of Young modulus and second moment of area. It measures a beam's res
 <figure class="fig small"><svg viewBox="0 0 330 182" role="img" aria-label="A simply supported beam under a distributed load, drawn in its deflected shape below the straight unloaded line. At distance x from the left end the deflection downwards is delta. A tangent at the left end shows the slope."><path class="ln-m thin dash" d="M40 60L290 60"/><path class="ln thick" d="M40 60L50.4 69.3L60.8 78.4L71.2 87.2L81.7 95.4L92.1 103L102.5 109.9L112.9 115.8L123.3 120.8L133.8 124.8L144.2 127.7L154.6 129.4L165 130L175.4 129.4L185.8 127.7L196.2 124.8L206.7 120.8L217.1 115.8L227.5 109.9L237.9 103L248.3 95.4L258.8 87.2L269.2 78.4L279.6 69.3L290 60"/><path class="f2 s-ink sw1" d="M40 60L32 73L48 73Z"/><path class="ln thin" d="M27 73L53 73"/><circle class="f2 s-ink sw1" cx="290" cy="66.5" r="6"/><path class="ln thin" d="M277 73L303 73"/><path class="c3 sw2 dash" d="M40 60L140 149.6"/><text class="tl" x="114" y="165.6" text-anchor="middle">slope at A</text><path class="c1 sw2" d="M205 62L205 119.5" marker-end="url(#ahs)"/><text class="tl" x="215" y="94.8" text-anchor="middle">δ</text><path class="ln-m thin" d="M40 30L205 30"/><path class="ln-m thin" d="M40 25L40 35"/><path class="ln-m thin" d="M205 25L205 35"/><text class="tl" x="122.5" y="22" text-anchor="middle">x</text><text class="tl" x="18" y="65" text-anchor="middle">A</text><text class="tl" x="312" y="65" text-anchor="middle">B</text></svg><figcaption>The bent shape of a simply supported beam, much exaggerated. δ is the deflection at distance x, and the slope of the bent beam is dδ/dx.</figcaption></figure>
 :::
 
-For a gently bent beam, the slope \(\mathrm d\delta/\mathrm dx\) is small, and then the curvature \(1/R\) is very nearly \(\mathrm d^2\delta/\mathrm dx^2\) in size. A sagging beam, with positive \(M\), curves so that its downward deflection has a **negative** second derivative. So:
+Curvature is how fast the slope angle of the beam turns per unit length along it: on a circle of radius \(R\), the direction turns through \(1/R\) radians in each unit of length. For a gently bent beam the slope \(\mathrm d\delta/\mathrm dx\) is small. Then the slope angle in radians is very nearly \(\mathrm d\delta/\mathrm dx\), and the length along the beam is very nearly \(x\). So the curvature \(1/R\), the rate of change of that angle, is very nearly \(\mathrm d^2\delta/\mathrm dx^2\) in size. A sagging beam, with positive \(M\), curves so that its downward deflection has a **negative** second derivative. So:
 
 :::formula The deflection equation
 \[EI\,\frac{\mathrm d^2\delta}{\mathrm dx^2} = -M(x)\]
@@ -421,7 +425,7 @@ Turn it round: measure \(\delta\) and calculate \(E = PL^3/(3\delta I)\). Measur
 **Superpose** at the tip, with \(EI = 70\,000 \times 2.0 \times 10^6 = 1.4 \times 10^{11}\,\mathrm{N\,mm^2}\):
 \[\delta = \frac{PL^3}{3EI} + \frac{wL^4}{8EI} = 10.9 + 1.47 = 12.4\,\mathrm{mm}\] [M1] [A1] [A1]
 
-**Moment at the root:** \(PL + \dfrac{wL^2}{2} = 1.67 \times 10^6\,\mathrm{N\,mm}\) [M1]
+**Moment at the root** (the built-in end): \(PL + \dfrac{wL^2}{2} = 1.67 \times 10^6\,\mathrm{N\,mm}\) [M1]
 
 **Stress:** \(\sigma = \dfrac{My}{I} = \dfrac{1.667 \times 10^6 \times 25}{2.0 \times 10^6} = 20.8\,\mathrm{MPa}\) [A1]
 
@@ -492,12 +496,12 @@ A column loaded off-centre, or a tie with a kink, is in bending and in direct st
 
 **Faces:** nearest the load \(-4.0 - 7.2 = -11.2\,\mathrm{MPa}\) (compression); farthest \(-4.0 + 7.2 = +3.2\,\mathrm{MPa}\) (**tension**) [A1]
 
-**Check and decide.** An off-centre load of only 30 mm has nearly tripled the peak stress, and put one face into tension. For a rectangle there is no tension only if \(e \le d/6\), here 16.7 mm. Designers of masonry, which cannot take tension, keep the force inside this "middle third".
+**Check and decide.** An off-centre load of only 30 mm has nearly tripled the peak stress, and put one face into tension. There is no tension only if the bending stress \(M/Z\) is no bigger than the direct stress \(N/A\). With \(M = Ne\) that means \(e \le Z/A\). For a rectangle \(Z/A = d/6\), so \(e \le d/6\), here 16.7 mm. Designers of masonry, which cannot take tension, keep the force inside this "middle third".
 :::
 
 ## Shear stress in a beam
 
-The bending moment is carried by tension and compression. The shear force \(V\) is carried by **shear stress** on the section. Because shear on a vertical face always comes with equal shear on a horizontal face, the layers of a beam try to slide over one another. Bend a stack of loose cards and you can see them slip.
+The bending moment is carried by tension and compression. The shear force \(V\) is carried by **shear stress** on the section. Shear on a vertical face always comes with equal shear on a horizontal face. Picture a small square of material in the beam: shear forces on its two vertical faces alone would form a couple and spin it, so its top and bottom faces must carry shear forces that give an equal and opposite couple. That is why the layers of a beam try to slide over one another. Bend a stack of loose cards and you can see them slip.
 
 The shear stress is not uniform. It is zero at the top and bottom faces, which have nothing outside them to push against, and greatest at the neutral axis. In a rectangle it is a parabola with a maximum of \(1.5V/A\).
 
@@ -585,11 +589,11 @@ Q: A rectangular beam 40 mm wide and 120 mm deep carries a shear force of 12 kN.
 A: \(\tau_{max} = 1.5 \times 12\,000/4800 = 3.75\,\mathrm{MPa}\).
 Q: A section is made of two flat plates, each 80 mm wide and 10 mm thick, one above the other with a gap of 100 mm between them, joined by thin webs. Find \(I\), ignoring the webs.
 A: Each centre is 55 mm from the neutral axis: \(I = 2\left(80 \times 10^3/12 + 800 \times 55^2\right) = 4.85 \times 10^6\,\mathrm{mm^4}\).
-Q: A steel flat 40 mm wide and 80 mm deep is bent by 3.0 kN m. Find the radius of curvature.
+Q: A steel flat (a bar with a rectangular cross-section) 40 mm wide and 80 mm deep is bent by 3.0 kN m. Find the radius of curvature.
 A: \(I = 1.707 \times 10^6\,\mathrm{mm^4}\), \(R = EI/M = 210\,000 \times 1.707 \times 10^6/(3.0 \times 10^6) = 119\,000\,\mathrm{mm} = 119\,\mathrm m\).
 Q: A timber beam 50 mm by 150 mm on edge (\(E = 12\,\mathrm{GPa}\)) spans 3.0 m and carries 5.0 kN at 1.0 m from one end. Find the deflection under the load.
 A: \(\delta = \dfrac{Pa^2b^2}{3EIL} = \dfrac{5000 \times 1000^2 \times 2000^2}{3 \times 12\,000 \times 1.406 \times 10^7 \times 3000} = 13.2\,\mathrm{mm}\).
-Q: A flat steel tie 40 mm wide and 10 mm thick carries 20 kN, acting 5.0 mm from the centre line across the width. Find the greatest stress.
+Q: A flat steel tie (a flat bar in tension) 40 mm wide and 10 mm thick carries 20 kN, acting 5.0 mm from the centre line across the width. Find the greatest stress.
 A: \(N/A = 20\,000/400 = 50\,\mathrm{MPa}\). \(M = 20\,000 \times 5.0 = 1.0 \times 10^5\,\mathrm{N\,mm}\), \(Z = 10 \times 40^2/6 = 2667\,\mathrm{mm^3}\), so \(M/Z = 37.5\,\mathrm{MPa}\). Greatest \(= 87.5\,\mathrm{MPa}\): a small offset has added three quarters to the stress.
 :::
 

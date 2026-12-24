@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P14 · eng.design (8767 words), eng.manufacturing (8137), widget eng-matrix (node test data/eng-matrix.test.js; probe clean light/dark/phone; its bad-attribute probes show only the intended message). No borrowed widgets. Figures: data/eng.design.figs.py and data/eng.manufacturing.figs.py. For the reviewer: body sizes are labelled example data; H404 spec PDF not read (terms follow the package outcomes); keyboard use of the widget not clicked in a browser.
+Last: 2026-12-24 · REVIEW P10, P11, P12, P13, P14 · 0 open items; fixed eng-phasor (Play button threw an error), eng-opamp (false slew-limited report when clipped), eng-sampling (overlapping alias labels), eng-counter (self-loop cut off), eng.opamps tuned-amplifier plot axis; smoke test now takes 3 s and passes; every figure looked at, 8 widgets used by mouse and keyboard; sliderNum request filed; borrowed widgets not tried
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -14,12 +14,12 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P7: reviewed 2026-12-24
 - P8: reviewed 2026-12-24
 - P9: reviewed 2026-12-24
-- P10: written 2026-12-24
-- P11: written 2026-12-24
-- P12: written 2026-12-24
-- P13: written 2026-12-24
-- P14: written 2026-12-24
-- P15: open
+- P10: reviewed 2026-12-24
+- P11: reviewed 2026-12-24
+- P12: reviewed 2026-12-24
+- P13: reviewed 2026-12-24
+- P14: reviewed 2026-12-24
+- P15: writing 2026-12-24
 - P16: open
 - P17: open
 - P18: open

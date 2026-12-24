@@ -69,7 +69,7 @@ For vectors in three dimensions and their products, see [Vectors](#math.p3.vecto
 | 250 N at 135° | \(250\cos 135^\circ = -176.8\) | \(250\sin 135^\circ = 176.8\) |
 | Total | 223.2 | 350.0 |
 
-The two totals come from [M1] [A1]
+The two totals come from adding each column, keeping the signs. [M1] [A1]
 
 **Recombine.**
 \[R = \sqrt{223.2^2 + 350.0^2} = 415\,\mathrm{N}\] [M1] [A1]
@@ -174,7 +174,7 @@ A change in which the rate is proportional to the amount present (growth) or to 
 :::
 
 :::def Time constant, \(\tau\)
-The time a first-order system would take to finish its change if it carried on at its starting rate. In exactly one time constant, about 63% of the change has happened.
+The time a first-order system (one in which the gap to the final value shrinks at a rate proportional to the gap itself) would take to finish its change if it carried on at its starting rate. In exactly one time constant, about 63% of the change has happened.
 :::
 
 :::formula The approach to a final value
@@ -314,6 +314,7 @@ A weight of 600 N hangs from a small ring held by two cables. One goes up and to
 :::key Two equations, two unknowns
 - **Elimination:** make one unknown's coefficient the same in both equations, then subtract or add.
 - **Matrix form:** \(\mathbf{A}\mathbf{x} = \mathbf{b}\), where \(\mathbf{A}\) holds the coefficients, \(\mathbf{x}\) the unknowns and \(\mathbf{b}\) the right-hand sides.
+- **Matrix times column:** take each row times the column and add. With unknowns \(x_1\) and \(x_2\), row one of the matrix below gives \(ax_1 + bx_2\) and row two gives \(cx_1 + dx_2\), so each row of \(\mathbf{A}\mathbf{x} = \mathbf{b}\) is one of your equations.
 - For \(\mathbf{A} = \begin{pmatrix}a & b\\ c & d\end{pmatrix}\), the determinant is \(\det\mathbf{A} = ad - bc\) and, if it is not zero,
   \[\mathbf{x} = \frac{1}{ad - bc}\begin{pmatrix}d & -b\\ -c & a\end{pmatrix}\mathbf{b}\]
 :::
@@ -362,7 +363,11 @@ Let \(z = y - K\), the gap from the final value. Then \(\dot z = \dot y\), and t
 
 So the gap falls at a rate proportional to itself: \(\dfrac{\mathrm dz}{\mathrm dt} = -\dfrac{z}{\tau}\).
 
-Separate the variables and integrate, as in [Differential equations](#math.p3.diffeq): \(\ln z = -\dfrac{t}{\tau} + c\), so \(z = z_0 e^{-t/\tau}\).
+Separate the variables, as in [Differential equations](#math.p3.diffeq): put everything with \(z\) on one side and everything with \(t\) on the other, \(\dfrac{\mathrm dz}{z} = -\dfrac{\mathrm dt}{\tau}\).
+
+Integrate both sides. The integral of \(\dfrac1z\) is \(\ln z\), so \(\ln z = -\dfrac{t}{\tau} + c\). (If the gap is negative, use \(-z\) instead; the result is the same.)
+
+At \(t = 0\) the gap is \(z_0\), so \(c = \ln z_0\). Then \(\ln\dfrac{z}{z_0} = -\dfrac{t}{\tau}\), and taking exponentials gives \(z = z_0 e^{-t/\tau}\).
 
 At \(t = 0\) the rate is \(\dot y = \dfrac{K - y_0}{\tau}\). A straight line at that rate covers the whole gap \(K - y_0\) in exactly time \(\tau\).
 :::

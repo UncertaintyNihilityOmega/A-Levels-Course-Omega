@@ -106,7 +106,9 @@ Work in N and mm: \(T\) in N mm, \(J\) in mm⁴, \(G\) in MPa (steel: 81 000), s
 
 ### Why chalk breaks in a spiral
 
-Twist a stick of chalk until it snaps and the break runs round it as a slanting spiral, not straight across. In a twisted shaft the material is in pure shear on the cross-section. On a surface at 45° to the axis the same stress state appears as a **pure tension**, of the same size \(\tau\). Chalk is brittle and weak in tension, so it tears along that 45° surface. A ductile steel bar, weaker in shear than in tension, shears straight across its section instead. One broken part can tell you how it failed.
+Twist a stick of chalk until it snaps and the break runs round it as a slanting spiral, not straight across. In a twisted shaft the material is in **pure shear**: shear stress only, with no direct pull or push, on the cross-section.
+
+Picture a small square on the surface, with its sides along and across the shaft. The shear on its four sides pushes it into a diamond shape: one diagonal is stretched and the other is squeezed. Cut the square along the squeezed diagonal and balance one half: the two shear forces add to a force at right angles to the cut, \(\sqrt2\) times as large as either, on a face \(\sqrt2\) times as long as a side. So on a surface at 45° to the axis the same stress state appears as a **pure tension**, of the same size \(\tau\). Chalk is brittle and weak in tension, so it tears along that 45° surface. A ductile steel bar, weaker in shear than in tension, shears straight across its section instead. One broken part can tell you how it failed.
 
 ### Several torques on one shaft
 
@@ -128,7 +130,7 @@ A real shaft often carries gears or pulleys at several places, each putting torq
 
 Two shafts are often joined by a pair of flanges bolted together. Each bolt is in shear, and they act on a circle of radius \(R\), so with \(n\) bolts of area \(A_b\) the coupling carries \(T = n\,\tau A_b R\).
 
-:::eg A flange coupling has six 10 mm bolts on a pitch circle of 120 mm diameter. The allowable shear stress in a bolt is 80 MPa. Find the torque it can carry.
+:::eg A flange coupling has six 10 mm bolts on a pitch circle (here, the circle through the bolt centres) of 120 mm diameter. The allowable shear stress in a bolt is 80 MPa. Find the torque it can carry.
 **One bolt:** \(F = 80 \times \dfrac{\pi \times 10^2}{4} = 6283\,\mathrm N\) [M1] [A1]
 
 **Torque:** each acts at \(R = 60\,\mathrm{mm}\): \(T = 6 \times 6283 \times 60 = 2.26 \times 10^6\,\mathrm{N\,mm} = 2.26\,\mathrm{kN\,m}\) [M1] [A1]
@@ -136,7 +138,7 @@ Two shafts are often joined by a pair of flanges bolted together. Each bolt is i
 **Check.** This assumes the bolts share the load equally, which needs close-fitting holes. It is the shear check of [Stress, strain and safety factors](#eng.stress), with a lever arm.
 :::
 
-Steps in diameter, keyways and grooves concentrate shear stress just as holes concentrate tensile stress. Multiply the nominal value by a **stress concentration factor** \(K_t\) read from a chart, \(\tau_{max} = K_t \times 16T/(\pi d^3)\), where \(d\) is the smaller diameter at the step. A sharp inside corner gives a large \(K_t\). A **fillet**, the rounded corner between the two diameters, gives a smaller one, and the bigger its radius the better.
+Steps in diameter, keyways and grooves concentrate shear stress just as holes concentrate tensile stress. Multiply the nominal value by a **stress concentration factor** \(K_t\) read from a chart, \(\tau_{max} = K_t \times 16T/(\pi d^3)\) (the nominal part is \(Tr/J\) for a solid shaft), where \(d\) is the smaller diameter at the step. A sharp inside corner gives a large \(K_t\). A **fillet**, the rounded corner between the two diameters, gives a smaller one, and the bigger its radius the better.
 
 :::eg A shaft carrying 200 N m steps down from 45 mm to 30 mm diameter. The chart gives \(K_t = 1.65\) for a fillet of radius 1 mm and \(K_t = 1.25\) for a radius of 5 mm. The allowable shear stress is 55 MPa. Which radius should you use?
 **Nominal stress at the step,** from the smaller diameter: \(\tau = \dfrac{16 \times 200\,000}{\pi \times 30^3} = 37.7\,\mathrm{MPa}\) [M1] [A1]
@@ -236,7 +238,7 @@ This chapter writes it \(k_s\), because \(k\) alone is used for something else i
 
 :::formula Helical spring stiffness
 \[k_s = \frac{Gd^4}{8nD^3}\]
-\(G\) shear modulus of the wire, \(d\) wire diameter, \(D\) mean coil diameter, \(n\) number of **active** coils.
+\(G\) shear modulus of the wire, \(d\) wire diameter, \(D\) mean coil diameter, \(n\) number of **active** coils: the coils that are free to twist, not the flattened end coils.
 :::
 
 :::proof Where Gd⁴/8nD³ comes from
@@ -428,7 +430,7 @@ Euler says the second reading should be about **four times** the first. Why migh
 :::
 
 :::story The Quebec Bridge, 1907
-In 1907 the Quebec Bridge in Canada collapsed while it was still being built, when a compression member in one arm, a lower chord, buckled. A Royal Commission blamed the weak latticing that held the parts of the compression chords together, and poor oversight of the work. It is a lasting lesson that a strut is not safe just because its stress is low.
+In 1907 the Quebec Bridge in Canada collapsed while it was still being built, when a compression member in one arm, a lower chord, buckled. A Royal Commission blamed the weak latticing (the criss-cross bars) that held the parts of the compression chords together, and poor oversight of the work. It is a lasting lesson that a strut is not safe just because its stress is low.
 :::
 
 Thin sheets and tubes can also buckle locally: an empty drinks can stands a heavy, even load on top, but one dent in its wall makes it crumple in ripples. First-year courses study this **local buckling** separately.
@@ -525,7 +527,7 @@ Q: A 50 mm diameter steel shaft carries 800 N m over its first 400 mm and 350 N 
 A: \(J = \pi \times 50^4/32 = 6.136 \times 10^5\,\mathrm{mm^4}\). 
 \[\theta = \frac{800\,000 \times 400 + 350\,000 \times 600}{81\,000 J} = 0.0107\,\mathrm{rad} = 0.61^\circ\]
 The greatest stress is in the first part: \(800\,000 \times 25/J = 32.6\,\mathrm{MPa}\).
-Q: A coupling has four 12 mm bolts on a 100 mm diameter pitch circle, with an allowable shear stress of 60 MPa. Find its torque capacity.
+Q: A coupling has four 12 mm bolts on a 100 mm diameter pitch circle (the circle through their centres), with an allowable shear stress of 60 MPa. Find its torque capacity.
 A: \(F = 60 \times \pi \times 12^2/4 = 6786\,\mathrm N\) each. \(T = 4 \times 6786 \times 50 = 1.36\,\mathrm{kN\,m}\).
 :::
 
@@ -559,7 +561,9 @@ H: The brace halves the length for one axis only.
 A: (a) Weak axis \(I = 60 \times 20^3/12 = 40\,000\,\mathrm{mm^4}\) [B1]
 \(P_{cr} = \pi^2 \times 210\,000 \times 40\,000/1500^2 = 36.8\,\mathrm{kN}\) [M1] [A1]; yield \(275 \times 1200 = 330\,\mathrm{kN}\), so it buckles [B1]
 
-(b) Weak axis, \(L = 750\,\mathrm{mm}\): \(P_{cr} = 147\,\mathrm{kN}\) [M1] [A1]
+(b) The brace makes the middle a point that cannot move, so about the weak axis the bar now bows in two half waves, each 750 mm long.
+
+Weak axis, \(L = 750\,\mathrm{mm}\): \(P_{cr} = 147\,\mathrm{kN}\) [M1] [A1]
 Strong axis, \(I = 360\,000\,\mathrm{mm^4}\) and \(L = 1500\,\mathrm{mm}\): 332 kN [A1]
 The weak axis still governs: \(147\,\mathrm{kN}\), still below yield. [B1]
 Q: [9 marks] ★★★ A truss strut 1.8 m long with pinned ends carries 20 kN. A factor of at least 3 against buckling is needed. Check (a) a 42.4 mm tube with a 3.2 mm wall and then (b) a 48.3 mm tube with a 3.2 mm wall, and (c) state the yield factor of the tube you choose (S275).
