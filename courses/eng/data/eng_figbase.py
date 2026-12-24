@@ -1,4 +1,4 @@
-# data/eng.figbase for the H404 mock figures: the Fig class (lines, shapes, labels and a label-clash check).
+# data/eng_figbase.py: the Fig class for the H404 mock figures (lines, shapes, labels and a label-clash check).
 import sys, re
 from math import sin, cos, radians, sqrt, pi
 sys.stdout.reconfigure(encoding="utf-8")
