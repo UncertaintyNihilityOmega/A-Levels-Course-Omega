@@ -28,7 +28,7 @@ tone, blocks and marking pattern. Your package file has everything else.
   analysing at every level. Avoid school-worksheet topics written blandly.
 - Lengths: Paper 1 texts **550–750 words**; Paper 3 Text A **300–400**; Paper 4 texts **400–500**; transcripts 35–50 lines in exam tasks; short practice
   extracts 30–120 words. The check script proves every length.
-- Put each in `:::note Text A: <one line saying what it is and where it appeared>`. Number the paragraphs in bold (`**1** …`). The page has no line numbers:
+- Put each in `:::text Text A: <one line saying what it is and where it appeared>`. Number the paragraphs in bold (`**1** …`). The page has no line numbers:
   refer to paragraphs or, in a transcript, to its Line column. Explain once per exam chapter that the real paper prints line numbers.
 - Say that it was written for this course (once per chapter is enough). Never give an invented text a real publication, person or organisation as its source.
 - Historical texts: either a **genuine extract** out of copyright, with author, title, date and place, its spelling kept, checked against a scan or scholarly edition you
@@ -51,7 +51,7 @@ Never use mark tokens (`[M1]`, `[E1]`, `[AO1]`): marks here come from levels. Ev
 1. **The task**, with its text or data, marks and objectives.
 2. **A plan**: overview, then ideas, with evidence under each.
 3. **One paragraph through the levels**: the same point at Level 2, 3, 4, 5, each followed by one or two lines on what holds it back or lifts it.
-4. **A full model answer** at Level 5 in blockquotes (`> …`), one paragraph at a time, each followed by `**Margin · AO1:** … **AO3:** …` naming what earns credit.
+4. **A full model answer** at Level 5 in blockquotes (`> …`), one paragraph at a time, each followed by `**Margin · AO1:** … **AO3:** …` naming what earns credit. In the short graded paragraphs of `:::eg` and `:::try` answers, use the margin tokens instead: `[AO1]`, `[AO3]`, `[L4]` at the end of the sentence that earns it.
    Close with **The mark**: marks per objective and the reason. Its length must be possible in the time (about 700–850 words for 25 marks).
 5. **A weak paragraph repaired** (`:::eg Spot the error: …`): what is wrong line by line, then the repair with the same evidence.
 6. **Practice** with new texts: `Q: [25 marks] ★★★ …`, hints, and an answer that gives possible points under headings, one model paragraph and how to mark yourself.

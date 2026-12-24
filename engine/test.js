@@ -139,6 +139,14 @@ ok(/marks: a try question says \[3 marks\]/.test(errs(ONE.replace('[A1] [A1]', '
 ok(/marks: worked example/.test(errs(ONE.replace('[M1]\n', '\n'))), 'worked-example marks that do not add up are an error');
 ok(/role="img"/.test(errs(ONE.replace(' role="img" aria-label="A dot"', ''))), 'an unlabelled SVG is an error');
 ok(/never colours/.test(errs(ONE.replace('class="f-ink"', 'fill="red"'))), 'a coloured SVG is an error');
+{
+  const { createRenderer, sumMarks, splitMarks } = require('./lib');
+  ok(sumMarks('[M1] [AO1] [L4] [A1]') === 2, 'objective and level tokens are not marks');
+  ok(splitMarks('[AO2 AO4]') === '[AO2] [AO4]', 'objective tokens written together are split');
+  const html = createRenderer().renderFile('@chapter t.x\n@title T\n@level as\n\n:::eg A\nGood point. [AO1 L4]\n\nSum. [M1]\n:::\n\n:::text Text A\nOne.\n\nTwo.\n:::\n', 't', 't.x.md').chapters[0].html;
+  ok(/mk-o">AO1<\/span><span class="mk mk-o">L4</.test(html) && /mk mk-M">M1</.test(html), 'objective tokens sit in the examiner margin beside marks');
+  ok(/co-text/.test(html), 'a source text block');
+}
 ok(/rename it/.test(errs(ONE, 'wrong.md')), 'a file not named after its chapter is an error');
 ok(/must start with "tst\."/.test(build([], {}, { chapters: [{ id: 'other.one', title: 'x' }] }).errors.join(' | ')), 'a chapter id outside its course is an error');
 ok(/alias .* unknown id/.test(build([], {}, { aliases: { 'tst.old': 'tst.none' } }).errors.join(' | ')), 'an alias to an unknown id is an error');

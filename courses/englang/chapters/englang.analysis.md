@@ -68,7 +68,7 @@ Examiners say that comments such as "this persuades the reader" or "this helps t
 
 Read the article once for pleasure. Then read it again with the four questions beside you. The paragraphs are numbered here so that we can refer to them; the exam prints line numbers instead.
 
-:::note Text A: an article from the travel pages of a magazine, about an island that can be reached only by boat
+:::text Text A: an article from the travel pages of a magazine, about an island that can be reached only by boat
 **Missing the boat**
 
 *Skerrin has no airport, no bridge and no hurry. Go before somebody fixes that.*
@@ -366,15 +366,15 @@ AQA's A Level English Language (7702) also sets unseen texts in Paper 1, but in 
 
 Short extracts first. Each was written for this course.
 
-:::note Extract 1: from a leaflet about cycling to school
+:::text Extract 1: from a leaflet about cycling to school
 Two wheels. Ten minutes. No queue. Swap one car journey a week and you will arrive awake, on time and slightly smug. We will even lend you the bike.
 :::
 
-:::note Extract 2: from a review of a neighbourhood restaurant
+:::text Extract 2: from a review of a neighbourhood restaurant
 The menu runs to eleven pages, which is nine more than the kitchen can manage. Order the lentils. They come in a dented steel bowl, dark, smoky and unapologetic, and for four minutes nobody at our table said a word. Then order them again.
 :::
 
-:::note Extract 3: from a diary
+:::text Extract 3: from a diary
 Letter came. Did not open it. Made tea, swept the step, swept it again. At four I put it behind the clock, where it has been looking at me ever since.
 :::
 
@@ -398,7 +398,7 @@ H: Who or what does the looking in the last sentence?
 A: The subject *I* is missing from the first sentences (‘Did not open it’), which is a convention of private diaries and also sounds tense and controlled. The repetition in ‘swept the step, swept it again’ shows a person inventing jobs to avoid the letter. Finally the letter is personified (‘it has been looking at me ever since’), so the reader sees who is really in charge. The fear is shown by actions and never named.
 :::
 
-:::note Text B: the opening of a podcast script, from a series about everyday objects
+:::text Text B: the opening of a podcast script, from a series about everyday objects
 **Episode 12: The Drawer**
 
 **1** Go on, admit it. You've got one. Second drawer down, maybe third, somewhere near the kettle. It doesn't open properly, because something at the back is standing up. I'm talking about the drawer of broken things.

@@ -6,7 +6,7 @@ const { plot } = require('./plot');
 
 const CALLOUTS = {
   tip: 'Tip', warn: 'Common mistake', exam: 'Exam technique', analogy: 'Think of it like this', key: 'Key facts',
-  note: 'Note', board: 'Board differences', why: 'Why this matters', recap: 'Summary', story: 'Background', lab: 'Practical skills',
+  note: 'Note', text: 'Text', board: 'Board differences', why: 'Why this matters', recap: 'Summary', story: 'Background', lab: 'Practical skills',
   formula: 'Formula', career: 'Where this leads'
 };
 const BLOCK_TYPES = new Set(['def', 'eg', 'try', 'quiz', 'html', 'plot', 'cols', 'col', 'steps', 'links', 'proof', 'checklist', 'progress', ...Object.keys(CALLOUTS)]);
@@ -84,9 +84,12 @@ function fixTables(s) {
 // "[M1 A1]" is written as shorthand for "[M1] [A1]"; the marks code only knows the separate form.
 // A mark token is [M1] [A1] [B1] [C1] [E1], optionally dependent ([DM1]) or follow-through ([A1 FT], [B1ft]).
 const MARK_TOKEN = String.raw`\[D?[MABCE]\d(?: ?(?:FT|ft))?\]`;
+// Objective and level tokens for papers marked by levels: [AO1], [AO2 AO4], [L4]. They sit in the examiner's margin like
+// marks but carry no number: sumMarks, markRe and lint never count them.
+const OBJ_TOKEN = String.raw`\[(?:AO[1-6]|L[1-6])\]`;
 const markRe = (flags = 'g') => new RegExp(MARK_TOKEN, flags);
 const sumMarks = (s) => [...String(s).matchAll(/\[D?[MABCE](\d)(?: ?(?:FT|ft))?\]/g)].reduce((a, x) => a + +x[1], 0);
-const splitMarks = (s) => s.replace(/\[(D?[MABCE]\d(?:[ ,]+D?[MABCE]\d)+)\]/g, (m, x) => x.split(/[ ,]+/).map(k => `[${k}]`).join(' '));
+const splitMarks = (s) => s.replace(/\[((?:D?[MABCE]\d|AO[1-6]|L[1-6])(?:[ ,]+(?:D?[MABCE]\d|AO[1-6]|L[1-6]))+)\]/g, (m, x) => x.split(/[ ,]+/).map(k => `[${k}]`).join(' '));
 
 // Split inline TeX after each relation at the top level (outside braces, brackets, \left…\right and environments).
 // Short formulas and anything with unbalanced brackets (e.g. the interval [0, 1)) stay whole.
@@ -277,8 +280,8 @@ function createRenderer(opts = {}) {
   }
   // Examiner marks: a run like "[M1] [A1]" becomes one group. A group written after display maths moves in front
   // of it, so the page's examiner margin can show the marks level with the line that earns them.
-  const addMarks = (html) => html.replace(new RegExp(String.raw`(@@D\d+@@)?\s*((?:${MARK_TOKEN}\s*)+)`, 'g'), (m, disp, run) => {
-    const group = `<span class="mks">${[...run.matchAll(/\[(D?)([MABCE])(\d)( ?(?:FT|ft))?\]/g)].map(x => `<span class="mk mk-${x[2]}">${x[1]}${x[2]}${x[3]}${x[4] ? '<span class="mk-ft">ft</span>' : ''}</span>`).join('')}</span>`;
+  const addMarks = (html) => html.replace(new RegExp(String.raw`(@@D\d+@@)?\s*((?:(?:${MARK_TOKEN}|${OBJ_TOKEN})\s*)+)`, 'g'), (m, disp, run) => {
+    const group = `<span class="mks">${[...run.matchAll(/\[(?:(AO|L)([1-6])|(D?)([MABCE])(\d)( ?(?:FT|ft))?)\]/g)].map(x => x[1] ? `<span class="mk mk-o">${x[1]}${x[2]}</span>` : `<span class="mk mk-${x[4]}">${x[3]}${x[4]}${x[5]}${x[6] ? '<span class="mk-ft">ft</span>' : ''}</span>`).join('')}</span>`;
     return disp ? group + disp : ' ' + group + (/\s$/.test(run) ? ' ' : '');
   });
   const mdInline = (s) => md.renderInline(s);

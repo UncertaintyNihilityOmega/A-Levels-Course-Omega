@@ -347,6 +347,7 @@ math { font-family: var(--f-math); font-size: 1.08em; }
 }
 .mk-ft { font-size: .78em; font-weight: 700; margin-left: 1px; }
 .mk-B { border-color: color-mix(in srgb, var(--red) 55%, transparent); border-radius: 40% 50% 45% 50%; }
+.mk-o { color: var(--sc); border-color: color-mix(in srgb, var(--sc) 45%, transparent); transform: none; }   /* objectives and levels */
 .mks { display: inline-flex; gap: 1px; vertical-align: .05em; margin: 0 2px; }
 /* in a worked example the marks leave the text and sit in the margin column, level with their line */
 .eg-b .mks, .ta-b .mks {
@@ -390,6 +391,9 @@ math { font-family: var(--f-math); font-size: 1.08em; }
 .co-lab .co-l { color: var(--sc2); }
 .co-career .co-l, .co-story .co-l { color: var(--sc); }
 .co-note { background: var(--sheet); }
+/* a source text to analyse (essay and language papers) */
+.co-text { background: var(--sheet); border-left: 4px solid var(--sc-mid); }
+.co-text .co-l { color: var(--sc); }
 .co .tw, .eg .tw { background: var(--sheet); }
 
 /* practice: numbered questions, answers folded away */
