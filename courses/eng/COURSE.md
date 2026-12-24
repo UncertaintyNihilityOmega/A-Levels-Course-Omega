@@ -124,6 +124,13 @@ Added after the review of P1–P4:
 25. Labels on a widget's canvas: look at the lowest and highest slider settings and at every mode; a label may not touch a curve, a tick label or the frame. Give each mode a `data-` attribute, so `shot` can show it.
 26. A node test's stand-in for `W` must behave as kit/WIDGETS.md says: `W.animate(…).running` is a true/false property, so `anim.running()` throws in the page (a wrong stand-in hid a dead Play button in eng-phasor). Press every button once in the real preview; neither the probe nor a node test does that.
 
+Added after the review of P15–P18:
+
+27. A free-body diagram must balance in **moments** as well as in forces: put equal and opposite arrows on one line, and check the distances of the others. A "bottom edge" or "pivot" named in the text must be visible in the figure. A shaft enters a drum or wheel along its axis: draw the drum from the side.
+28. Before you write "without this part it would fail", remove the part from the model and check. (In a truss a zero-force member may brace a joint, but so may its neighbour.) Before you write "n times more shaking", say of what: force, movement or stress; stiffness changes them differently.
+29. Substitute the number the question gives, not a more exact one you know (0.0222, not 0.02218). Use the FACTS.md value for exactly that material (glulam 0.512 kg CO₂e per kg, not softwood 0.263).
+30. A practical setting must be safe as described: no stored hot tap water below 60 °C, no loose lithium cells in student projects.
+
 ## Widgets
 Names start with `eng-`; each belongs to one package (specs in the package files). Never use `data-w` for a value: it is the widget's name, and the browser ignores a second one (`eng-beam` uses `data-u` for its distributed load). `eng-beam` (gold chapter) may be used in P3 and P17 chapters.
 Reuse these from other courses (they show as placeholders in the preview, and work in the full site): `phys-divider`, `phys-rc`, `phys-ac`, `phys-iv`, `phys-shm`, `phys-stretch`, `phys-gas`, `phys-wave`, `resultant`, `incline`, `vt`, `projectile`,

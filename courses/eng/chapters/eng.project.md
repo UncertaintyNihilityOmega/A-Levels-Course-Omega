@@ -148,7 +148,7 @@ No measurement is exact. State how far it might be out.
 
 The load is \(P = mg\), so \(\dfrac{\delta}{m} = \dfrac{gL^3}{3EI}\), and the gradient \(k = 22.2 \times 10^{-3}\,\mathrm{m\,kg^{-1}}\).
 
-\[E = \frac{gL^3}{3Ik} = \frac{9.81 \times 0.300^3}{3 \times 5.625 \times 10^{-11} \times 0.02218} = 7.08 \times 10^{10}\,\mathrm{Pa}\]
+\[E = \frac{gL^3}{3Ik} = \frac{9.81 \times 0.300^3}{3 \times 5.625 \times 10^{-11} \times 0.0222} = 7.07 \times 10^{10}\,\mathrm{Pa}\]
 
 **Uncertainty.** Width 0.4%. Thickness 0.33%, cubed: 1.0%. Length 0.33%, cubed: 1.0%. Gradient 3%. Total \(0.4 + 1.0 + 1.0 + 3 = 5.4\%\), which is about 4 GPa.
 
@@ -294,6 +294,7 @@ The strip is clamped flat, so the fixed end can be treated as built in. If the c
 
 :::warn Project safety
 - Use low voltage only, up to 12 V d.c., from batteries or a ready-made power adapter. Never work on mains wiring.
+- Use ordinary AA cells (alkaline or rechargeable NiMH) in a holder. Do not use loose lithium cells or packs: they can catch fire if they are short-circuited, damaged or charged wrongly.
 - Use hand tools and school-workshop tools you have been taught. Do not use engines, pressurised containers or machine tools without trained supervision.
 - Keep loads small and close to the ground, and stand clear of anything that could fall or spring.
 - Wear safety glasses when cutting, breaking or spinning things.
@@ -346,7 +347,7 @@ If your project is part of a qualification, its rules come first. In outline:
 
 An **Extended Project Qualification** (EPQ) is a separate qualification in which you choose your own topic and can produce a made artefact with a report, or a longer essay. Your school decides whether it offers it.
 
-For the exact requirements, marks bands, hours and deadlines, read the current specification and ask your teacher. In all of them, **the work must be your own**. Say what help you had, cite every source, follow your centre's rules on the use of AI and other tools, and never present someone else's design, code or data as yours.
+For the exact requirements, mark bands, hours and deadlines, read the current specification and ask your teacher. In all of them, **the work must be your own**. Say what help you had, cite every source, follow your centre's rules on the use of AI and other tools, and never present someone else's design, code or data as yours.
 
 ## Talking about your project in an interview
 

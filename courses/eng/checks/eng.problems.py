@@ -73,7 +73,7 @@ def strip(tt):
 I, k, fn, r, mag, s = strip(10)
 eq("b8I", sf(I, 4), 6667); eq("b8k", sf(k/1000), 33.6); eq("b8f", sf(fn), 4.21); eq("b8r", sf(r), 3.68); eq("b8mag", sf(mag, 2), 0.080); eq("b8M", sf(48*g*0.5), 235); eq("b8s", sf(s), 177); eq("b8sf", sf(275/s), 1.56); eq("b8hz", 930/60, 15.5)
 I2_, k2, f2, r2, mag2, s2 = strip(20)
-eq("b8f2", sf(f2), 11.9); eq("b8r2", sf(r2), 1.30); eq("b8mag2", sf(mag2), 1.44); eq("b8s2", sf(s2, 2), 44); eq("b8x", round(mag2/mag), 18)
+eq("b8f2", sf(f2), 11.9); eq("b8r2", sf(r2), 1.30); eq("b8mag2", sf(mag2), 1.44); eq("b8s2", sf(s2, 2), 44); eq("b8x", round(mag2/mag), 18); eq("b8move", sf(mag2/mag/(k2/k), 2), 2.3); eq("b8alt", sf(mag2/mag/4, 2), 4.5)
 I5, k5, f5, r5, mag5, s5 = strip(15); eq("b8s15", sf(s5, 2), 78); eq("b8r15", sf(r5), 2.00); assert r5 > sqrt(2)
 
 # C1 footbridge
@@ -91,7 +91,7 @@ eq("c1mt", sf(mt), 57.9); eq("c1swt", sf(mt*g/1000), 0.568); eq("c1wt", sf(wt), 
 dt = 5*wt*L_**4/(384*12000*It); eq("c1dt", sf(dt), 23.4); assert dt < 30
 Mt = 1.5*wt*span**2/8; eq("c1Mt", sf(Mt), 90.6); eq("c1Zt", sf(Zt), 7.35e6, 1); eq("c1st", sf(Mt*1e6/Zt), 12.3)
 eq("c1ft", sf(pi/2*sqrt(12e9*It*1e-12/((900/g + mt)*span**4)), 2), 7.4)
-cs, ct = 2*span*40*2.45, 2*span*mt*0.263; eq("c1cs", sf(cs), 1760); eq("c1ct", sf(ct), 274); eq("c1save", round(100*(1 - ct/cs), -1), 80); eq("c1depth", round(495 - 303.4, -1), 190)
+cs, ct = 2*span*40*2.45, 2*span*mt*0.512; eq("c1cs", sf(cs), 1760); eq("c1ct", sf(ct), 534); eq("c1save", round(100*(1 - ct/cs), -1), 70); eq("c1depth", round(495 - 303.4, -1), 190)
 # C2 crank
 F = 75*g; T = F*0.170; r = 44*12.7/(2*pi); eq("c2F", sf(F), 736); eq("c2T", sf(T), 125); eq("c2r", sf(r), 88.9); eq("c2Tc", sf(T*1000/r/1000), 1.41)
 F2 = 2*F; M = F2*0.130; Z = 14*30**2/6; s = M*1000/Z; a = s/2; n = 1/(a/95 + a/310)

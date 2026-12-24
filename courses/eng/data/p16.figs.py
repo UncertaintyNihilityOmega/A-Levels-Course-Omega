@@ -25,7 +25,7 @@ def _():
              ("Electrical", "and electronic:", "lights, e-bike motor"), ("Chemical", "tyre rubber,", "paint, battery cells"),
              ("Aerospace", "air drag on", "rider and wheels"), ("Materials", "a frame that is", "light and strong"),
              ("Biomedical", "the rider's knees,", "a helmet that fits"), ("Software", "and systems:", "the ride computer")]
-    f.line(170, 120, 170, 160 + 3 * 68 - 12, "ln-m")
+    f.line(170, 120, 170, 132 + 66 * 3 + 29, "ln-m")
     for i, (t, a, b) in enumerate(boxes):
         col, row = i % 2, i // 2
         x = 6 if col == 0 else 182
@@ -72,23 +72,23 @@ def _():
     for w, h in [(22, 34), (18, 30), (26, 36), (20, 28), (24, 34), (18, 32), (26, 30), (18, 35)]:
         f.rect(x, 70 - h, w - 2, h, "fm s-ink sw1", check=False)
         x += w
-    f.line(120, 76, 120, 240, "ln thick", check=False)
-    f.line(120, 200, 200, 78, "ln", check=True)
+    f.rect(122, 76, 7, 164, "fm s-ink sw1", check=False)
+    f.line(129, 228, 204, 78, "ln sw2", check=True)
     f.line(120, 20, 230, 20, "ln-m thin")
     for xx in (120, 230):
         f.line(xx, 15, xx, 25, "ln-m thin")
     f.text(175, 13, "110 mm")
     f.line(230, 78, 230, 128, "c1 sw2", arrow="ahs")
     f.text(244, 116, "W", "tl", "start")
-    f.line(174, 100, 125, 100, "c3 sw2", arrow="ahs")
-    f.text(148, 93, "F")
+    f.line(180, 100, 133, 100, "c3 sw2", arrow="ahs")
+    f.text(156, 93, "F")
     f.line(80, 240, 115, 240, "c3 sw2", arrow="ahs")
     f.text(100, 258, "R")
     f.line(64, 100, 64, 240, "ln-m thin")
     for yy in (100, 240):
         f.line(59, yy, 69, yy, "ln-m thin")
     f.text(58, 174, "140 mm", "tl", "end")
-    f.raw('<circle class="fi" cx="120" cy="240" r="4"/>')
+    f.raw('<circle class="fi" cx="122" cy="240" r="4"/>')
     f.text(130, 258, "pivot", "tl", "start")
     return f
 

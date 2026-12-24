@@ -38,6 +38,12 @@ g = S.signals([24.999, 24.998, 24.999, 24.998, 24.999, 24.998, 24.999], lim);
 assert(g[6].run === 'below' && !g[5].run);
 assert(S.signals([25, 25, 25, 25, 25, 25, 25, 25], lim).every((x) => !x.run && !x.trend && !x.out), 'on the line is no run');
 
+// after an adjustment (index 6 here) runs and trends count from one again
+g = S.signals([1, 2, 3, 4, 5, 6, 7, 8].map((k) => 25 + k * 0.001), lim, [6]);
+assert(!g[6].run && !g[7].run && !g[6].trend && !g[7].trend, 'an adjustment restarts the run');
+g = S.signals([1, 2, 3, 4, 5, 6, 7, 8, 9].map((k) => 25 + k * 0.001), lim, [2]);
+assert(!g[7].run && g[8].run === 'above' && g[8].trend === 'rising', 'seven after the adjustment signal again');
+
 // ---------- settings and bad attributes ----------
 let s = S.settings({ mean: '25.000', sigma: '0.007', lsl: '24.980', usl: '25.020', n: '4' });
 assert(s.bad.length === 0 && s.n === 4 && s.usl === 25.02);

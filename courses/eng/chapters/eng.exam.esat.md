@@ -28,6 +28,7 @@ The **Engineering and Science Admissions Test (ESAT)** is run by UAT-UK. You sit
 | Result | each module reported on its own, from 1.0 to 9.0, to one decimal place |
 | Pass mark | none |
 | Sittings | 12–16 October 2026 and 4–8 January 2027 |
+| Booking closed | 28 September 2026 for October; 21 December 2026 for January |
 
 Time left over in one module cannot be carried into the next. Each module is a fresh 40 minutes, so a bad start in one does no damage to the others.
 
@@ -46,6 +47,8 @@ Most Cambridge and Oxford applicants must sit in October. The next window after 
 
 :::warn Check the course list every year
 The list of courses that use the ESAT, and the modules each one asks for, changes every year. Read the current course list on the [UAT-UK ESAT page](https://esat-tmua.ac.uk/about-the-tests/esat-test/) and your university's own page before you book.
+
+For 2027 entry, booking closed two weeks before each sitting, and requests for access arrangements or a bursary closed earlier still. The next sitting is in October 2027. Its dates will be on the [UAT-UK deadlines page](https://esat-tmua.ac.uk/deadlines) in late spring 2027.
 :::
 
 The ESAT replaced two older tests, the ENGAA (engineering) and the NSAA (natural sciences). Their past papers are still useful for practice, as the last part of this guide explains. More about the whole application is in [Applying for engineering](#eng.university).

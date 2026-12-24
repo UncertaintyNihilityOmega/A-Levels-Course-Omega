@@ -562,7 +562,7 @@ The break-even formula comes from setting revenue equal to cost: \(Pn = F + Vn\)
 :::
 
 :::plot Cost and revenue for the phone stand. Below the crossing the club loses money; above it, it gains £4.50 for every extra stand.
---f "1200+3.5*x+0*sqrt(500-x)" --label "total cost" --f "8*x+0*sqrt(500-x)" --label "revenue" --x 0 575 --y 0 5200 --pt "266.7,2133,break-even@se" --xlabel "stands sold" --ylabel "£" --xstep 100 --ystep 1000 --legend tl
+--f "1200+3.5*x+0*sqrt(500-x)" --label "total cost" --f "8*x+0*sqrt(500-x)" --label "revenue" --x 0 575 --y 0 5200 --pt "266.7,2133,break-even@se" --xlabel "stands sold" --ylabel "£" --xstep 100 --ystep 1000 --legend tr
 :::
 
 A **jig** is a device that holds the work and guides the tool, as described in [Manufacturing processes](#eng.manufacturing). It is a fixed cost that buys a lower variable cost.

@@ -141,3 +141,13 @@ Everything found was corrected in the review (chapters, checks, figures and widg
 
 ## Organizer (2026-12-24)
 - [x] eng.routes: where degree apprenticeships (Level 6–7) are described, add the funding limit from FACTS.md "Level 7 funding" in one or two sentences: in England, a Level 7 apprenticeship that starts from 1 January 2026 is funded only if you are 16 to 21 when you start (22 to 24 for care leavers or with an EHC plan), so it is still open to a school leaver but hard to come back to later; Level 6 has no such limit. Say that funding rules change and link the official page.
+
+## Review of P15–P18 (2026-12-24)
+No open items. Fixed during the review:
+- [x] eng.problems: B8(d) separated force (18 times), movement (2.3) and stress (4.5); C1(e) uses the glulam carbon factor (534 kg CO2e, about 70% less); C5(e) rewritten, because BC still braces C when only CE is removed; figures B2 (label) and C3 (drum drawn from the side) corrected.
+- [x] eng.problems2: C2 order of heat losses (ventilation, walls, windows); C4 heat sink limit at 1.0 A just under 4.0 K/W; C5 is a parts-rinsing tank with a Legionella note; figures B4 (thermistor symbol, supply line) and C4 (stray stub) corrected.
+- [x] eng.project: Young modulus uses the given gradient 0.0222 (7.07 x 10^10 Pa); safety box rules out loose lithium cells.
+- [x] eng.safety: walkway free-body diagrams now balance in moments as well as forces.
+- [x] eng.what: shelf and "Spot the error" wording; the shelf figure shows the bracket's back plate and bottom edge; branch line reaches the last boxes.
+- [x] eng.quality: eng-spc restarts runs and trends after "Adjust the machine"; break-even legend moved off the axis label.
+- [x] eng.university, eng.exam.esat: ESAT booking closing dates added; one unsupported interview claim removed.

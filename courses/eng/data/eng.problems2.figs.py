@@ -35,9 +35,9 @@ def _():
 @fig("ntc", "Problem B4: a thermistor in a potential divider, read by a microcontroller.")
 def _():
     f = Fig(320, 196, "A 4.7 kilohm resistor from plus 5 volts to a junction, and a thermistor from the junction to 0 volts. The junction connects to the input of a 10-bit analogue to digital converter.")
-    wire(f, (60, 20), (130, 20)); f.text(52, 24, "+5 V", "tl", "end"); node(f, 130, 20, "fp s-ink sw1")
-    wire(f, (100, 20), (100, 30)); res_v(f, 100, 20, 92); node(f, 100, 92); res_v(f, 100, 92, 164)
-    f.line(88, 144, 112, 112, "ln thin"); wire(f, (100, 164), (100, 172)); wire(f, (86, 172), (114, 172))
+    wire(f, (86, 20), (114, 20)); f.text(78, 24, "+5 V", "tl", "end")
+    res_v(f, 100, 20, 92); node(f, 100, 92); res_v(f, 100, 92, 164)
+    f.line(80, 144, 88, 144, "ln thin"); f.line(88, 144, 112, 112, "ln thin"); wire(f, (100, 164), (100, 172)); wire(f, (86, 172), (114, 172))
     f.text(86, 60, "4.7 kΩ", "tl", "end"); f.text(80, 132, "thermistor", "tl", "end")
     wire(f, (100, 92), (190, 92)); block(f, 190, 68, 110, 48, "10-bit ADC", "0 to 5 V"); return f
 
@@ -86,7 +86,7 @@ def _():
 def _():
     f = Fig(340, 160, "A 15 volt rms transformer secondary feeds a bridge rectifier. A reservoir capacitor C sits across the rectifier output, followed by a 12 volt linear regulator on a heat sink and a load taking 0.60 amps.")
     block(f, 8, 40, 66, 48, "15 V", "rms a.c."); wire(f, (74, 50), (90, 50)); wire(f, (74, 78), (90, 78))
-    block(f, 90, 40, 60, 48, "bridge"); wire(f, (150, 50), (206, 50)); wire(f, (150, 130), (316, 130)); wire(f, (120, 88), (120, 98)) if False else None
+    block(f, 90, 40, 60, 48, "bridge"); wire(f, (150, 50), (206, 50)); wire(f, (160, 130), (316, 130)); wire(f, (120, 88), (120, 98)) if False else None
     wire(f, (150, 78), (160, 78), (160, 130)); node(f, 182, 50); cap_v(f, 182, 50, 130); node(f, 182, 130); f.text(200, 110, "C", "tl", "start")
     block(f, 206, 34, 72, 34, "12 V reg"); wire(f, (242, 68), (242, 130)); node(f, 242, 130); f.text(242, 20, "on a heat sink")
     wire(f, (278, 50), (316, 50)); res_v(f, 316, 50, 130); f.text(300, 150, "load 0.60 A"); return f

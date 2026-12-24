@@ -51,6 +51,9 @@ awake (Windows: Sleep "Never" when plugged in).
     35–55 items about 10, FIX of 20 items + WRITE about 33, a REVIEW FINAL about 14, the Latin LEAD 37 (start a LEAD only
     at 60% or less).
   - The holiday numbers (18 and 10) ended on Dec 24 2026: REVIEW P10–P14, alone, took the window from 81% to 100%.
+  - Measured on Dec 24 2026 (one window, 1% to 76% in 95 minutes): 11 agents (4 Reader batches, 1 FIX round, 2 packages, 2 FIX + package,
+    2 reviews) and the Organizer took 75 points, about 7 per agent; the review of 4 packages took 12. The numbers above stay until the user
+    decides otherwise.
 - Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the

@@ -57,6 +57,9 @@ Planned snapshots:
   with green rings in dark-green bark; the star and Ω in crimson).
 - Settings: your own picture as the icon in the top bar and on the browser tab; sections in boxes; "On this page"
   (the list at the side, or the round button on a phone) lists the sections.
+- Widgets with typed values: a number outside the allowed range becomes the nearest limit when you leave the box, so the
+  box always shows the value the widget uses.
+
 
 ## 0.6.0 (2026-11-13)
 - Biology complete: 64 chapters (Cambridge 9700), 17 widgets, five mock papers, links page; read through by a beginner Reader.

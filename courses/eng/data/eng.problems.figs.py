@@ -66,7 +66,7 @@ def _():
     f.line(cx, ay + 6, cx, ay + 58, "c1 sw2", "ahs"); f.text(cx, ay + 76, "5.4 kN")
     f.text(ax + 8, ay - 9, "A"); f.text(ax + 6, by + 19, "B"); f.text(cx + 14, ay - 6, "C")
     dim(f, ax, cx, 16, "", 30) if False else None
-    f.text(126, ay - 10, "0.6 m"); vdim(f, ay, by, 244, "0.8 m"); f.text(182, 140, "square tube"); return f
+    f.text(126, ay - 10, "0.6 m"); vdim(f, ay, by, 244, "0.8 m"); f.text(108, 172, "square tube", "tl", "start"); return f
 
 @fig("canopy", "Problem B3: one arm of an entrance canopy, built into the wall.")
 def _():
@@ -129,15 +129,16 @@ def _():
 
 @fig("hoist", "Problem C3: the workshop hoist.")
 def _():
-    f = Fig(330, 240, "An electric motor drives a gearbox, which turns a drum of 200 millimetre diameter. A wire rope from the side of the drum holds a load of 260 kilograms.")
+    f = Fig(330, 240, "An electric motor drives a gearbox, which turns a drum of 200 millimetre diameter. A wire rope wound on the drum holds a load of 260 kilograms.")
     rect(f, 14, 40, 62, 46); f.text(45, 68, "motor")
     rect(f, 98, 34, 72, 58); f.text(134, 68, "gearbox")
-    f.line(76, 63, 98, 63, "ln thick"); f.line(170, 63, 234, 63, "ln thick")
-    circle(f, 234, 63, 30, "fm s-ink sw1"); circle(f, 234, 63, 4, "fi", False)
-    f.text(234, 22, "drum, 200 mm")
-    f.line(264, 63, 264, 160, "c2 sw2"); rect(f, 236, 160, 56, 40); f.text(264, 185, "260 kg")
-    f.text(272, 122, "rope", "tl", "start")
-    f.line(212, 190, 212, 154, "c1 sw2", "ahs"); f.text(204, 178, "lift", "tl", "end"); return f
+    f.line(76, 63, 98, 63, "ln thick"); f.line(170, 63, 206, 63, "ln thick"); f.line(262, 63, 278, 63, "ln thick")
+    rect(f, 206, 33, 56, 60, "fm s-ink sw1")  # the drum seen from the side: its axis lies along the shaft
+    f.text(234, 22, "drum, 200 mm diameter")
+    for x in (219, 224, 229): f.line(x, 33, x, 93, "c2 sw2")
+    f.line(234, 33, 234, 160, "c2 sw2"); rect(f, 206, 160, 56, 40); f.text(234, 185, "260 kg")
+    f.text(242, 126, "rope", "tl", "start")
+    f.line(182, 190, 182, 154, "c1 sw2", "ahs"); f.text(174, 178, "lift", "tl", "end"); return f
 
 @fig("jib", "Problem C5: a wall-mounted jib crane. All joints are pinned.")
 def _():

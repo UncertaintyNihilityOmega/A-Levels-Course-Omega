@@ -18,6 +18,8 @@ January 2027" (PDF linked from esat-tmua.ac.uk/prepare/) · "Course List 2027 En
 - All modules assume Mathematics 1. Physics assumes the P and M topics; Mathematics 2 assumes the M and MM topics.
 - Sittings for 2027 entry: 12–16 October 2026 and 4–8 January 2027. Most Cambridge and Oxford applicants must sit in October.
   The next window after that is October 2027 (dates to be published in late spring 2027).
+- Booking for 2027 entry (esat-tmua.ac.uk/deadlines, read 24 Dec 2026; all times 18:00 UK): October sitting: booking 20 July to 28 September 2026, access arrangements by 14 September, bursary by
+  21 September. January sitting: booking 28 October to **21 December 2026 (now closed)**, access arrangements by 7 December, bursary by 14 December. Results 16 November 2026 and 8 February 2027.
 - Modules for engineering, 2027 entry: **Mathematics 1 + Mathematics 2 + Physics** for Cambridge Engineering (H100), Oxford Engineering Science
   and Imperial Aeronautics, Mechanical, and Electrical and Electronic Engineering. Cambridge Chemical Engineering and Biotechnology
   (H810): Mathematics 1 + any two. UCL Electronic and Electrical Engineering: ESAT, Mathematics 1 + any two. UCL Mechanical Engineering
@@ -37,7 +39,7 @@ January 2027" (PDF linked from esat-tmua.ac.uk/prepare/) · "Course List 2027 En
   (F = BIL, induction, transformers, transmission), mechanics (speed, a, graphs, v² − u² = 2as, forces, Hooke's law and ½kx², Newton's laws, **g = 10 N kg⁻¹**, terminal
   velocity, momentum and F = rate of change of momentum, work, mgh, ½mv², power, efficiency), thermal physics (conduction, convection, radiation, specific heat
   capacity), matter (PV = constant, latent heat, density, pressure, hρg), waves (v = fλ, reflection, refraction, Doppler, sound, ultrasound, electromagnetic spectrum), radioactivity
-  (nuclides, α β γ, nuclear equations, half-life). **Moments and levers are not on the list.** SI prefixes nano to giga; index notation for units (m s⁻¹).
+  (nuclides, α β γ, nuclear equations, half-life). **Moments and levers are not on the list** (this and the exclusions above checked again in the specification PDF, 24 Dec 2026). SI prefixes nano to giga; index notation for units (m s⁻¹).
 
 ### OCR A Level Design and Technology: Design Engineering (H404)
 Read 23 Dec 2026: specification v2.1 (ocr.org.uk, 2026) and the June 2025 question papers (front pages and contents).
@@ -82,9 +84,19 @@ Read 23 Dec 2026: specification (eduqas.co.uk), Summer 2025 papers A490U10-1 and
   manages applications of current and developing technology; CEng develops solutions using new or existing technologies, through innovation, creativity and change. An accredited MEng
   meets the academic requirement for CEng in full; an accredited bachelor's meets it in part, or meets IEng. There is also ICTTech.
 - **Level 7 funding** (gov.uk, DfE Update 28 May 2025; read 24 Dec 2026): for apprenticeships starting from 1 January 2026, England funds Level 7 only for people aged 16–21 at the start, and for care leavers or people with an EHC plan aged 22–24. Level 6 is not affected.
+- **Levels** (gov.uk list of qualification levels, read 24 Dec 2026): 3 = A Level, T Level, advanced apprenticeship; 4 = HNC, higher apprenticeship; 5 = HND, foundation degree; 6 = honours degree, degree apprenticeship; 7 = integrated
+  master's such as MEng, master's degree.
+- **T Levels, size** (gov.uk "Introduction of T Levels", page read 24 Dec 2026): two years, broadly equal in size to three A Levels, industry placement of at least 315 hours (about 45 days).
+- **Apprentices in England** (gov.uk/become-apprentice, read 24 Dec 2026): 16 or over, living in England, not in full-time education; at least 20% of working hours for training.
+- **UCAS choices** (ucas.com, when to apply, read 24 Dec 2026): five choices in total. 2027 entry: Extra choices can be added until 1 July 2027; Clearing opens 2 July 2027; final date for applications 23 September 2027.
+- **Washington Accord** (engc.org.uk and internationalengineeringalliance.org, read 24 Dec 2026 through search summaries, which agree): signed 1989; its signatories treat each other's accredited degrees as substantially equivalent. The Engineering Council (UK) is a founding signatory.
+- **Southampton BEng Mechanical Engineering**, year 1, 2027–28 (southampton.ac.uk course page, read 24 Dec 2026): An Introduction to Engineering Design; Data Science and Computing for Engineers; Electrical and Electronics Systems; Engineering
+  Mathematics Workshop; Mathematics for Engineering and the Environment; Mechanical Systems Analysis; Mechanics, Structures and Materials; ThermoFluids.
+- **Stored hot water** (hse.gov.uk/legionnaires/hot-and-cold.htm, read 24 Dec 2026): store at 60 °C or more (Legionella). A design problem with warmer-than-room water must not be a domestic hot-water store below this.
 - **Cambridge Engineering** (course page, 2027 entry): offer A*A*A with A Levels in Mathematics and Physics; Further Mathematics recommended; ESAT. First-year papers: Design and Data-Centric Engineering; Electrical and
   Information Engineering; Materials and Civil Engineering; Mechanical and Thermofluids Engineering; Engineering Mathematics. T Levels are not accepted there.
 - **Oxford Engineering Science** (eng.ox.ac.uk): ESAT Mathematics 1, Mathematics 2 and Physics; shortlisted applicants have problem-based interviews in December.
+- **Oxford or Cambridge, not both**, in the same year (undergraduate.study.cam.ac.uk/apply/how, read 24 Dec 2026).
 - UCAS deadlines for 2027 entry: 15 October 2026 (18:00) for Oxford and Cambridge; 13 January 2027 (18:00) for most courses.
 
 - **UCAS personal statement** (2026 entry onwards): three questions: "Why do you want to study this course or subject?"; "How have your qualifications and studies helped you to prepare for this course or subject?"; "What else have you done to prepare outside of education, and why are

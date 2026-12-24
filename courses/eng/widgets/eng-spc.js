@@ -20,12 +20,15 @@
   const limits = (mean, sigma, n) => { const h = 3 * sigma / Math.sqrt(n); return { lcl: mean - h, cl: mean, ucl: mean + h, h }; };
 
   // signals in a list of sample means: for each point the reasons it completes
-  function signals(xs, lim) {
+  // (fresh: indices of the first sample after an adjustment, where runs and trends start again)
+  function signals(xs, lim, fresh) {
     let side = 0, run = 0, dir = 0, trend = 1;
     return xs.map((x, i) => {
+      const restart = !!fresh && fresh.includes(i);
+      if (restart) { side = 0; run = 0; dir = 0; trend = 1; }
       const s = x > lim.cl ? 1 : x < lim.cl ? -1 : 0;
       run = s !== 0 && s === side ? run + 1 : s !== 0 ? 1 : 0; side = s;
-      if (i > 0) {
+      if (i > 0 && !restart) {
         const d = x > xs[i - 1] ? 1 : x < xs[i - 1] ? -1 : 0;
         trend = d !== 0 && d === dir ? trend + 1 : d !== 0 ? 2 : 1; dir = d;
       }
@@ -55,18 +58,18 @@
 
   // the simulated machine: mu is its true mean, which only the simulation knows
   function machine(s, rng) {
-    const m = { mu: s.mean, wear: false, xs: [], first: 1 };
+    const m = { mu: s.mean, wear: false, xs: [], first: 1, fresh: [] };
     m.sample = () => {
       if (m.wear) m.mu = Math.min(m.mu + WEAR * s.sigma, s.mean + 6 * s.sigma);
       let sum = 0;
       for (let i = 0; i < s.n; i++) sum += rng.normal(m.mu, s.sigma);
       m.xs.push(sum / s.n);
-      if (m.xs.length > MAX) { m.xs.shift(); m.first++; }
+      if (m.xs.length > MAX) { m.xs.shift(); m.first++; m.fresh = m.fresh.map((k) => k - 1).filter((k) => k >= 0); }
       return m.xs[m.xs.length - 1];
     };
     m.jump = () => { m.mu = Math.min(m.mu + JUMP * s.sigma, s.mean + 6 * s.sigma); };
-    m.adjust = () => { m.mu = s.mean; m.wear = false; };
-    m.clear = () => { m.xs = []; m.first = 1; };
+    m.adjust = () => { m.mu = s.mean; m.wear = false; if (!m.fresh.includes(m.xs.length)) m.fresh.push(m.xs.length); };
+    m.clear = () => { m.xs = []; m.first = 1; m.fresh = []; };
     return m;
   }
 
@@ -101,7 +104,7 @@
 
     const view = () => {
       const from = Math.max(0, m.xs.length - SHOW);
-      return { from, xs: m.xs.slice(from), sig: signals(m.xs, lim).slice(from) };
+      return { from, xs: m.xs.slice(from), sig: signals(m.xs, lim, m.fresh).slice(from) };
     };
 
     const chart = W.canvas(body, { height: 230, label: 'Control chart of sample means', describe: () => describeChart(), draw: drawChart });

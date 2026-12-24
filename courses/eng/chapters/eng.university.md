@@ -52,7 +52,7 @@ Dates and requirements change every year. Every date below carries its entry yea
 :::exam Deadlines for 2027 entry
 - **15 October 2026 at 18:00** (UK time): Oxford and Cambridge (and most medicine, dentistry and veterinary courses).
 - **13 January 2027 at 18:00**: most other courses.
-- **ESAT sittings:** 12–16 October 2026 and 4–8 January 2027. Most Cambridge and Oxford applicants must sit in October. The next window after January is October 2027, with dates published in late spring 2027.
+- **ESAT sittings:** 12–16 October 2026 and 4–8 January 2027. Most Cambridge and Oxford applicants must sit in October. Booking closed two weeks earlier, on 28 September and 21 December 2026. The next window after January is October 2027, with dates published in late spring 2027.
 
 For 2028 entry or later, look up that year's dates. Put them in your calendar, and give yourself a personal deadline two weeks earlier.
 :::
@@ -130,7 +130,7 @@ A weak answer:
 
 > I have always been fascinated by engineering ever since I was a child. Engineering is everywhere and it changes the world. I am passionate about it and I want to make a difference.
 
-It could be written by anyone about anything technical. It gives no evidence, and the examiner learns nothing about you.
+It could be written by anyone about anything technical. It gives no evidence, and the reader learns nothing about you.
 
 A stronger answer (an invented student):
 
@@ -201,7 +201,7 @@ To prepare, work without a calculator, practise mental arithmetic with standard 
 
 Not every university interviews. Where one does, engineering interviews are often **problem-based**: you are given a problem you have not seen and talk your way through it. Oxford, for example, invites shortlisted applicants for Engineering Science to problem-based interviews in December.
 
-The interviewer is not waiting for a perfect answer. They want to see how you think when you do not know: whether you can start, state what you assume, use a hint and check yourself. A problem that stretches you is normal, and it usually means the interview is going well.
+The interviewer is not waiting for a perfect answer. They want to see how you think when you do not know: whether you can start, state what you assume, use a hint and check yourself. A problem that stretches you is normal: it is there to show how you think beyond what you have been taught.
 
 ### How to think aloud
 

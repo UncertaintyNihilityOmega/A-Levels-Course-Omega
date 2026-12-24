@@ -5,13 +5,15 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written: the gold chapter `eng.beams` and P1–P18 (44 chapters); `eng.beams` and P1–P14 are reviewed; REVIEW P15–P18 is running.
-  Readers have read eng.maths to eng.digital, and those items are closed. Next: the Reader batch eng.micro to
-  eng.manufacturing; WRITE P19 (needs P18's ESAT guide for its style), then P20 (the course map, last).
+  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters); no open fixes, no agent running.
+  Readers have read eng.maths to eng.digital, and those items are closed.
+  Waiting for the reset at 09:30 UTC Dec 24 (12:30 on this PC): 5-hour limit at 76%, so the usage gate blocks every start.
+  Next: WRITE P19 and the Reader batch eng.micro to eng.manufacturing; then WRITE P20 (the course map, last), the Reader batch
+  eng.quality to eng.university with eng.what and eng.routes, REVIEW P19–P20, the last Reader batch, FIX, REVIEW FINAL, assembly.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
-  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P14).
+  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P18).
 - A review with the preview server found dead or wrong controls that every headless probe had passed (P10–P14: a Play button
   that did nothing). When the user allows the server, use it for reviews; else have every button pressed by script.
 - The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
