@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · REVIEW P5, P6, P7, P8 · 2 items; Level 5 email and its comparison corrected (owner, not employer), source misreadings and lifted lines removed, essay 24/25 with reasons, Kingsley taught fairly, original travel text added, lang-draft now catches however/then splices
+Last: 2026-12-24 · WRITE P9 · englang.write.short, englang.write.commentary (check and phone pass); lang-markit set commentary1 (probe clean, all buttons pressed by script); reviewer: judge models, level paragraphs and widget levels, Tab through widgets; notes in packages/P9.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -13,7 +13,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P6: reviewed 2026-12-24
 - P7: reviewed 2026-12-24
 - P8: reviewed 2026-12-24
-- P9: open
+- P9: written 2026-12-24
 - P10: open
 - P11: open
 - P12: open
