@@ -6,11 +6,9 @@
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written: the gold chapter `eng.beams` and P1–P14 (34 chapters); P1–P9 and `eng.beams` are reviewed, their fixes closed.
-  Waiting for the reset at 04:30 UTC Dec 24 (07:30 on this PC): the usage limit stopped REVIEW P10–P14 at its end.
-  Its fixes are committed (chapters pass check and phone) and REVIEW.md says nothing is open, but `done` was not run and no
-  report came. Next: a short Specialist run finishes it: check the last edits (eng.manufacturing), look at the
-  figures and widgets not yet seen, make `data/eng-p10-p14.smoke.test.js` finish (it ran over 2 minutes and was stopped,
-  so it has no result), then `done "REVIEW P10, P11, P12, P13, P14"`. With it: WRITE P15, then P16–P20.
+  Running (Dec 24): the Specialist finishes REVIEW P10–P14 (last edits, unseen figures and widgets, the smoke test, `done`),
+  a Writer has P15, and the Readers have started on the reviewed chapters (READER.md shows how far they are).
+  Next: FIX the open (reader) items in REVIEW.md, then P16–P20.
   **Hold back P16–P20 until P1–P15 are written** (they draw on them; `status` lists them as free).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
