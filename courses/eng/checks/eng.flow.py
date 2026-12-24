@@ -135,6 +135,8 @@ eq("aff in t", round(Pt / 0.6), 1385); eq("aff in s", round(Ps / 0.6), 612); eq(
 eq("glider", sf(sqrt(2 * 350 * g / (ra * 11 * 1.4))), 19.3)
 q = 0.5 * 1.0 * 50 ** 2; CL = 900 * g / (q * 15); eq("ac q", q, 1250); eq("ac CL", sf(CL), 0.471); eq("ac D", q * 0.04 * 15, 750); eq("ac P", sf(750 * 50 / 0.8 / 1000), 46.9)
 eq("sim air", 30 * 10, 300); eq("sim water", 30 * 10 * 1.0e-6 / 1.5e-5, 20, 1e-9); eq("sim F", 1600 * (1.20 / 1000) * (30 / 20) ** 2 * 100, 432, 1e-6)
+# FIX (reader): pump at 80% speed
+eq("H at n=0.8", 30 * 0.8 ** 2, 19.2, 1e-9); eq("similar point", (30 - 0.5 * (2.0 / 0.8) ** 2) * 0.8 ** 2, 19.2 - 0.5 * 2.0 ** 2, 1e-9)
 print("ok")
 
 # finding the flow rate by iteration

@@ -409,7 +409,9 @@ The heat is not zero now, so find it from the first law, \(Q = \Delta U + W\).
 **Work:**
 \[W = \frac{100\,000 \times 0.0010 - 600\,000 \times 2.385 \times 10^{-4}}{0.25} = -172\,\mathrm J\] [M1] [A1]
 
-**Internal energy:** \(\Delta U = \dfrac{p_2V_2 - p_1V_1}{\gamma - 1} = \dfrac{143.1 - 100}{0.40} = 108\,\mathrm J\) [M1] [A1]
+**Internal energy:** \(\Delta U = mc_v(T_2 - T_1)\). Put in \(c_v = R/(\gamma - 1)\), then use \(mRT = pV\) at each end, so the mass is not needed:
+
+\[\Delta U = \frac{mRT_2 - mRT_1}{\gamma - 1} = \frac{p_2V_2 - p_1V_1}{\gamma - 1} = \frac{143.1 - 100}{0.40} = 108\,\mathrm J\] [M1] [A1]
 
 **Heat:** \(Q = \Delta U + W = 108 - 172 = -65\,\mathrm J\) [A1]
 

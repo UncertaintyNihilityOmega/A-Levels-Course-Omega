@@ -155,3 +155,20 @@ eq("sch", sf(1 / (47000 * 10e-6), 2), 2.1); eq("hex", int("2F", 16), 47); assert
 print("ok")
 # closing checks and last practice items
 eq("chk gray", gray(9), 0b1101); eq("R100n", sf(5e-3 / (log(5 / 2.3) * 100e-9) / 1000), 64.4); assert format(5, "04b") + " " + format(8, "04b") == "0101 1000"
+# reader fix: 24-hour counter, tens clear = NAND(T1,U2), units clear = AND(NAND(T1,U2), NAND(U3,U1)), active low
+def _day():
+    u, t, seen = 0, 0, []
+    for _ in range(48):
+        seen.append((t, u))
+        old3 = (u >> 3) & 1; u = (u + 1) % 16
+        for _settle in range(4):
+            nt = 1 - ((t >> 1) & 1 & (u >> 2))
+            nu = 1 - ((u >> 3) & (u >> 1) & 1)
+            if nt == 0: t = 0
+            if nt == 0 or nu == 0: u = 0
+            new3 = (u >> 3) & 1
+            if old3 == 1 and new3 == 0: t = (t + 1) % 16
+            old3 = new3
+    return seen
+assert _day() == [(h // 10, h % 10) for h in range(24)] * 2, "24-hour counter wiring"
+print("ok")

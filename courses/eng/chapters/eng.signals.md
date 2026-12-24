@@ -211,7 +211,7 @@ A conversion takes time. If the input moves during that time, the number you get
 
 **Time:** \(2\pi fA\,t \le \dfrac{2A}{256}\), so \(t \le \dfrac{1}{256\pi f} = \dfrac{1}{256 \times \pi \times 1000} = 1.24\,\mathrm{\mu s}\) [M1] [A1]
 
-**Decision.** A digital-ramp converter at 1 MHz would take up to 255 µs, far too long. Add a sample-and-hold, and only the switch has to be fast. [B1]
+**Decision.** A simple converter that counts up to the answer (the digital-ramp converter, below) with a 1 MHz clock would take up to 255 µs, far too long. Add a sample-and-hold, and only the switch has to be fast. [B1]
 :::
 
 ## Quantisation and resolution
@@ -427,7 +427,7 @@ The second rule gives the greatest rate, in bit/s, for a two-level signal in a c
 
 **Total:** \(16 \times 25 = 400\,\mathrm{kbit/s}\), which is twice the whole bandwidth, as it must be. [B1]
 
-**Check.** 16 channels of 12.5 kHz fill 200 kHz exactly; a real system would leave guard bands and fit fewer.
+**Check.** 16 channels of 12.5 kHz fill 200 kHz exactly; a real system would leave guard bands (unused gaps of frequency between neighbouring channels) and fit fewer.
 :::
 
 ### Gain, attenuation and noise in decibels
@@ -440,7 +440,7 @@ The reduction in the power of a signal as it travels, usually given in decibels,
 
 Recall that a power gain is \(G = 10\log_{10}(P_{out}/P_{in})\), in decibels. A loss is a negative gain. Because logarithms turn multiplication into addition, you **add** the gains and losses of the stages in turn.
 
-:::eg A transmitter sends 1.0 mW into 12 km of fibre that loses 0.35 dB per km, through two connectors of 0.50 dB each and four splices of 0.10 dB each. The receiver needs 0.40 mW, and the designer wants 3.0 dB to spare. Amplifiers of 3, 6 or 10 dB are available. Choose one.
+:::eg A transmitter sends 1.0 mW into 12 km of fibre that loses 0.35 dB per km, through two connectors of 0.50 dB each and four splices (permanent joins between two lengths of fibre) of 0.10 dB each. The receiver needs 0.40 mW, and the designer wants 3.0 dB to spare. Amplifiers of 3, 6 or 10 dB are available. Choose one.
 **Total loss:** \(12 \times 0.35 + 2 \times 0.50 + 4 \times 0.10 = 5.6\,\mathrm{dB}\) [M1] [A1]
 
 **Without an amplifier** the power arriving is \(1.0 \times 10^{-5.6/10} = 0.28\,\mathrm{mW}\): too little. [B1]
@@ -524,7 +524,7 @@ They span from \(f_c - f_i\) to \(f_c + f_i\), a width of \(2f_i\).
 
 :::key AM bandwidth
 \[\text{bandwidth} = 2f_i\]
-where \(f_i\) is the highest message frequency. The two side bands carry the message; the carrier itself carries none.
+where \(f_i\) is the highest message frequency. A real message holds many frequencies, so each side frequency becomes a whole band of them, a **side band**. The two side bands carry the message; the carrier itself carries none.
 :::
 
 :::eg An oscilloscope shows an AM signal whose envelope swings between 6.0 V and 2.0 V (peak values). The carrier is at 810 kHz and the message is a 4.5 kHz tone. Find the depth of modulation, the side frequencies and their amplitude, and the bandwidth.

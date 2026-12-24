@@ -51,7 +51,7 @@ The largest noise voltage that can be added to a signal between one chip's outpu
 **Meaning.** A spike of 0.5 V on the wire changes nothing. A 1.2 V spike could turn a 0 into a 1.
 :::
 
-Mixing families needs care. Older **TTL** chips, and the TTL-compatible 74HCT family, read anything above 2.0 V as 1 and below 0.8 V as 0.
+Logic chips use one of two main kinds of transistor circuit. **CMOS** chips, such as the 74HC family, are built from MOSFETs; older **TTL** chips are built from bipolar transistors. Mixing families needs care. TTL chips, and the 74HCT family (CMOS made to accept TTL voltages), read anything above 2.0 V as 1 and below 0.8 V as 0.
 
 ### Sourcing and sinking current
 
@@ -289,7 +289,7 @@ The supply voltage cancels because both the charging curve and the threshold are
 
 E24 offers 43 kΩ (4.73 s) and 47 kΩ. **Choose 47 kΩ:** \(T = 1.1 \times 47\,000 \times 100 \times 10^{-6} = 5.17\,\mathrm{s}\). [M1] [A1]
 
-**Comment.** A large electrolytic capacitor may be ±20%, so the time could be anywhere from about 4.1 to 6.2 s. For a porch light that is fine; for a timer that must be exact, use a crystal and a counter instead. [B1]
+**Comment.** A large electrolytic capacitor (the kind that packs a large capacitance into a small can) may be ±20%, so the time could be anywhere from about 4.1 to 6.2 s. For a porch light that is fine; for a timer that must be exact, use a crystal (a small quartz part that gives a very exact frequency) and a counter instead. [B1]
 :::
 
 ### Astable: it repeats
@@ -449,7 +449,7 @@ The catch is delay. Each stage waits for the one before. Going from 7 (0111) to 
 **Decision.** Below that, the wrong states last only a fraction of each period. If a decoder or another counter must never see them, use a synchronous counter.
 :::
 
-The widget lets you watch this. Press **Clock** (or focus it and press Enter) to count. In ripple mode an enlarged view shows each intermediate state. Set **modulus** to 10 for a decade counter, then switch to **Sync** and compare.
+The widget lets you watch this. Press **Clock** (or focus it and press Enter) to count. In ripple mode an enlarged view shows each intermediate state. Set **modulus** (the number of states before the count repeats) to 10 for a decade counter (one that counts 0 to 9), then switch to **Sync** and compare.
 
 :::html
 <div class="widget" data-w="eng-counter" data-type="ripple" data-n="4" data-mod="16"></div>
@@ -482,9 +482,15 @@ A clock that shows hours from 00 to 23 needs two decade-style stages: units 0 to
 
 **Detect it:** tens bit \(T_1 = 1\) **and** units bit \(U_2 = 1\). [M1]
 
-A NAND of \(T_1\) and \(U_2\), ANDed with the units counter's own decade reset, drives the clear inputs. In active-low terms, the units are cleared when **either** reset is low: an AND gate of the two NAND outputs. [M1] [A1]
+**Two separate connections**, because the clear inputs are active low (a 0 clears). The tens clear inputs are driven by NAND(\(T_1\), \(U_2\)) alone. The units clear inputs are driven by AND(NAND(\(T_1\), \(U_2\)), NAND(\(U_3\), \(U_1\))), so the units clear when **either** NAND output is low: at 10 and at 24. [M1] [A1]
 
-**Check.** \(T_1 = 1\) only when the tens digit is 2, so units 4 to 7 with tens 0 or 1 do nothing.
+**Trace 09 to 10.** The units reach 1010, so NAND(\(U_3\), \(U_1\)) goes low and clears the units only. As \(U_3\) falls from 1 to 0, it clocks the tens to 1. The count reads 10.
+
+**Trace 19 to 20.** The same happens: the units clear and the tens are clocked to 2. Now \(T_1 = 1\), but \(U_2 = 0\), so nothing clears the tens. The count reads 20.
+
+**Trace 23 to 00.** The next pulse makes the units 0100 with the tens still 2. Both \(T_1\) and \(U_2\) are 1, so NAND(\(T_1\), \(U_2\)) goes low and clears both counters. The count reads 00.
+
+**Check.** \(T_1 = 1\) only when the tens digit is 2, so units 4 to 7 with tens 0 or 1 clear nothing.
 :::
 
 ### Synchronous counters
@@ -511,7 +517,7 @@ The design method is a table: write the present state and the next state, and th
 
 **Each D from the table.** \(D_2\) is 1 only when now = 011: \(D_2 = \overline{Q_2}\,Q_1\,Q_0\). [A1]
 
-\(D_1\) is 1 for now = 001 and 010: \(D_1 = \overline{Q_2}\,(Q_1 \oplus Q_0)\). [A1]
+\(D_1\) is 1 for now = 001 and 010: \(D_1 = \overline{Q_2}\,(Q_1 \oplus Q_0)\), where \(\oplus\) means exclusive OR: 1 when the two bits differ. [A1]
 
 \(D_0\) is 1 for now = 000 and 010: \(D_0 = \overline{Q_2}\,\overline{Q_0}\). [A1]
 
@@ -717,7 +723,7 @@ A binary code in which successive values differ in exactly one bit.
 Start from the most significant bit, which is the same in both: \(g_{n-1} = b_{n-1}\).
 :::
 
-Gray code suits position sensors. A binary disc at the boundary from 3 to 4 changes all three bits (011 to 100). If the light sensors are not perfectly in line, for an instant the disc might read 111 or 000, far from the true position. With Gray code only one bit changes, so the reading is always one of the two neighbours. Coded discs are used with [sensors](#eng.sensors).
+Gray code suits position sensors. A position sensor can be a disc printed with a binary code in light and dark tracks, read by a row of light sensors, one for each bit. At the boundary from 3 to 4, a disc printed in ordinary binary changes all three bits (011 to 100). If the light sensors are not perfectly in line, for an instant the disc might read 111 or 000, far from the true position. With Gray code only one bit changes, so the reading is always one of the two neighbours. Coded discs are used with [sensors](#eng.sensors).
 
 :::eg Write the number 179 in binary, hexadecimal and BCD.
 **Binary:** \(179 = 128 + 32 + 16 + 2 + 1\), so 10110011. [M1] [A1]
@@ -746,7 +752,7 @@ The converter below shows a number's binary pattern. Try 89, and compare it with
 :::
 
 :::board
-Eduqas A Level Electronics prints the 555 formulae (\(T = 1.1RC\), \(t_H\), \(t_L\), \(f\) and the mark–space ratio), \(f \approx 1/(RC)\) for a Schmitt astable and two Boolean identities in its Data Booklet. It does not print De Morgan's theorem, so learn it.
+Eduqas A Level Electronics prints the 555 formulae (\(T = 1.1RC\), \(t_H\), \(t_L\), \(f\) and the mark–space ratio \(t_H : t_L\)), \(f \approx 1/(RC)\) for a Schmitt astable and two Boolean identities in its Data Booklet. It does not print De Morgan's theorem, so learn it.
 :::
 
 :::eg Spot the error: a student designs a decade ripple counter with active-low clear inputs.

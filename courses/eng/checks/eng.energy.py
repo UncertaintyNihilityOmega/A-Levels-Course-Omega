@@ -104,4 +104,6 @@ w1 = 7 * 10 / 40; eq("w1", w1, 1.75); eq("rpm1", sf(w1 * 60 / (2 * pi)), 16.7); 
 Pb = 0.5 * 1.2 * A8 * 1000 * 0.48; eq("Pb", sf(Pb / 1e6), 1.45); eq("T", sf(Pb / w1 / 1000), 827)
 # quiz
 eq("q1", 200 * 0.35, 70, 1e-9); eq("q2", (10 / 5) ** 3, 8); eq("q6", 2 / 8, 0.25)
+# FIX (reader): home batteries compared with the energy delivered
+eq("batteries", sf(32e6 / 13.5, 2), 2400000.0)
 print("ok")

@@ -73,10 +73,10 @@ The phase of a sinusoid is the angle \(\omega t + \phi\) that says where it is i
 The \(\sqrt2\) belongs to sine waves only. The rms value is always the square **root** of the **mean** of the **square**, so work it out from the shape:
 
 - a square wave switching between \(+V_0\) and \(-V_0\): the square is always \(V_0^2\), so the rms value is \(V_0\);
-- a triangular wave of peak \(V_0\): the square of a straight ramp averages one third of its peak, so the rms value is \(V_0/\sqrt3\);
+- a triangular wave of peak \(V_0\): the square of a straight ramp from 0 to \(V_0\) averages one third of \(V_0^2\), so the rms value is \(V_0/\sqrt3\);
 - a steady voltage \(V_{dc}\) with a sinusoid of rms value \(V_{ac}\) on top: \(V_{rms} = \sqrt{V_{dc}^2 + V_{ac}^2}\), because the product term averages to zero.
 
-So 5.0 V d.c. with 3.0 V rms of ripple on it has an rms value of \(\sqrt{25 + 9} = 5.8\,\mathrm{V}\). A cheap multimeter on its a.c. range assumes a sine wave and reads a square wave wrongly; a **true rms** meter computes the definition.
+So 5.0 V d.c. with 3.0 V rms of ripple (a small alternating part left on a d.c. supply) on it has an rms value of \(\sqrt{25 + 9} = 5.8\,\mathrm{V}\). A cheap multimeter on its a.c. range assumes a sine wave and reads a square wave wrongly; a **true rms** meter computes the definition.
 
 ### Reading an oscilloscope
 
@@ -314,7 +314,7 @@ Since \(Q = \dfrac{2\pi f_0L}{R}\), this is \(\dfrac{f_0}{Q}\).
 
 **Capacitor voltage:** \(V_C = QV = 157 \times 2.0 = 314\,\mathrm{mV}\) [M1] [A1]
 
-**Decision.** The circuit magnifies the wanted station about 157 times and rejects frequencies more than a few kilohertz away. A trimmer capacitor lets it be adjusted onto the exact frequency.
+**Decision.** The circuit magnifies the wanted station about 157 times and rejects frequencies more than a few kilohertz away. A trimmer capacitor (a small adjustable capacitor) lets it be adjusted onto the exact frequency.
 :::
 
 :::lab Find a resonance yourself
@@ -571,7 +571,9 @@ With \(\mathbf V_1 = V\) and \(\mathbf V_2 = V(-\tfrac12 - j\tfrac{\sqrt3}{2})\)
 
 Its length is \(V\sqrt{\tfrac94 + \tfrac34} = V\sqrt3\).
 
-The same argument with currents shows that in a balanced delta the line current is \(\sqrt3\) times the phase current.
+For delta currents, look at one corner. By Kirchhoff's current law, the current in that line is the current leaving into one load minus the current arriving from the other load: the difference of two phase currents.
+
+In a balanced load those two have the same size \(I\) and are 120° apart, so the line current is \(I\left(\tfrac32 + j\tfrac{\sqrt3}{2}\right)\) in size and angle, the same sum as for the voltages. So in a balanced delta the line current is \(\sqrt3\) times the phase current.
 :::
 
 :::key Balanced three-phase

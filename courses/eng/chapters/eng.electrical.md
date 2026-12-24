@@ -441,7 +441,7 @@ A common design habit is to choose a rating at least **twice** the calculated po
 
 Values set by ratios need a tolerance check.
 
-:::eg A 12 V signal must be reduced to feed a microcontroller input that must never exceed 5.0 V. Design an E24 divider with 5% resistors. The input draws negligible current. [7 marks]
+:::eg A 12 V signal must be reduced to feed an input of a microcontroller (a small computer on a chip) that must never exceed 5.0 V. Design an E24 divider with 5% resistors. The input draws negligible current. [7 marks]
 **Target ratio.** A first idea is \(R_{\text{bottom}} = 15\,\mathrm{k\Omega}\) with \(R_{\text{top}} = 22\,\mathrm{k\Omega}\): \(V = 12 \times \dfrac{15}{37} = 4.86\,\mathrm{V}\). [M1]
 
 **Worst case.** The output is highest when the bottom resistor is 5% high and the top one 5% low:
@@ -451,7 +451,7 @@ That is over 5.0 V, so reject it.
 **Try** \(R_{\text{top}} = 24\,\mathrm{k\Omega}\): nominal \(12 \times \dfrac{15}{39} = 4.62\,\mathrm{V}\). [M1]
 Worst case: \(12 \times \dfrac{15.75}{22.8 + 15.75} = 4.90\,\mathrm{V}\) [A1]
 
-**Check the low side too:** \(12 \times \dfrac{14.25}{25.2 + 14.25} = 4.33\,\mathrm{V}\), which the input must still read as "high". [B1]
+**Check the low side too:** \(12 \times \dfrac{14.25}{25.2 + 14.25} = 4.33\,\mathrm{V}\), which the input must still count as logic 1 (a clear "on" signal). [B1]
 
 **Decision.** Use 24 kΩ over 15 kΩ. It is safe even with both resistors at their worst. [B1]
 :::
@@ -581,7 +581,7 @@ Wind a wire into a coil and you get a component with a different habit: it resis
 An inductor is a coil of wire that stores energy in its magnetic field. Its inductance \(L\), in henrys (H), is the voltage across it per rate of change of current: \(v = L\,\dfrac{\mathrm di}{\mathrm dt}\).
 :::
 
-Motor windings, relay coils, solenoids and transformers are all inductors. Read the formula in two ways:
+Motor windings, the coils of relays (switches worked by an electromagnet), solenoids and transformers are all inductors. Read the formula in two ways:
 
 - a **steady** current gives \(\mathrm di/\mathrm dt = 0\), so no voltage: an ideal inductor in a d.c. steady state is a **wire** (a real coil is its winding resistance);
 - a **sudden** change of current needs a huge voltage.
@@ -637,7 +637,7 @@ Now open the switch. The coil's current of 0.10 A cannot stop instantly. Suppose
 The coil would never reach 48 kV: long before then, the voltage punches through the transistor, or sparks across the switch contacts, and the stored energy goes into damaging them. The cure costs a few pence.
 
 :::def Flyback diode
-A diode connected across a coil, reverse biased in normal use, which gives the coil's current a path to circulate when the supply is switched off. Also called a freewheeling or snubber diode.
+A diode connected across a coil, reverse biased in normal use (connected so that the supply tries to push current the blocked way), which gives the coil's current a path to circulate when the supply is switched off. Also called a freewheeling or snubber diode.
 :::
 
 :::html
@@ -652,7 +652,7 @@ A diode passes current one way only, and only once the forward voltage is about 
 
 With the diode in place, the switch never sees more than the supply plus the diode drop, here \(12 + 0.7 = 12.7\,\mathrm{V}\). The current dies away with \(\tau = L/R\), and the stored energy turns into heat in the coil and diode.
 
-The price is time: the relay takes a little longer to release, because the current decays slowly. Where that matters, designers add a zener diode in series with the flyback diode. It lets the coil develop a larger reverse voltage, which stops the current sooner while still keeping within what the transistor can stand. You will use diodes and transistors to drive coils in [Diodes, transistors and power supplies](#eng.electronics).
+The price is time: the relay takes a little longer to release, because the current decays slowly. Where that matters, designers add a zener diode (a diode that also conducts backwards at a set voltage) in series with the flyback diode. It lets the coil develop a larger reverse voltage, which stops the current sooner while still keeping within what the transistor can stand. You will use diodes and transistors to drive coils in [Diodes, transistors and power supplies](#eng.electronics).
 
 :::lab Try it safely
 Build these circuits on a breadboard with a battery or a current-limited supply of **no more than 12 V d.c.** Never connect anything you have built to the mains. Measure the divider with and without a load, then time an RC charge with a phone stopwatch and compare it with \(5RC\). Discharge large capacitors through a resistor, not by shorting the leads.

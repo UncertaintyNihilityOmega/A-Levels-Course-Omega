@@ -130,7 +130,7 @@ Rounding a resistor **up** gives less current; rounding **down** gives more. For
 
 In reverse bias, light striking the junction frees extra electrons and holes, and each one adds to the leakage current. The current is proportional to the light level over a very wide range and responds in microseconds or less, so photodiodes read the flashes on optical fibres. To turn the current into a voltage, pass it through a resistor: \(V = IR\).
 
-:::eg A data sheet gives a photodiode current of 80 nA per lux. The diode is reverse biased with a 56 kΩ resistor in series. Find the voltage across the resistor in an office at 500 lux.
+:::eg A data sheet gives a photodiode current of 80 nA per lux (the lux is the unit of light level). The diode is reverse biased with a 56 kΩ resistor in series. Find the voltage across the resistor in an office at 500 lux.
 \(I = 500 \times 80 \times 10^{-9} = 40\,\mathrm{\mu A}\). [B1]
 
 \(V = IR = 40 \times 10^{-6} \times 56 \times 10^{3} = 2.24\,\mathrm{V}\). [M1] [A1]
@@ -220,11 +220,11 @@ You should have seen the output climb as the light falls. Now connect that junct
 
 **Daylight:** if the base takes nothing, the junction is at \(9.0 \times 0.5/10.5 = 0.43\,\mathrm{V}\). That is below 0.7 V, so the transistor is off and the assumption holds. [A1]
 
-**Darkness:** the unloaded junction would be near 9 V, so the base clamps it at 0.7 V. Current through the 10 kΩ resistor is \((9.0 - 0.7)/10 = 0.83\,\mathrm{mA}\). The LDR takes \(0.7/200 = 0.004\,\mathrm{mA}\), leaving \(I_B = 0.83\,\mathrm{mA}\). [M1]
+**Darkness:** the unloaded junction would be near 9 V. But the base and emitter form a diode, so the base cannot rise much above 0.7 V: it holds (clamps) the junction there. Current through the 10 kΩ resistor is \((9.0 - 0.7)/10 = 0.83\,\mathrm{mA}\). The LDR takes \(0.7/200 = 0.004\,\mathrm{mA}\), leaving \(I_B = 0.83\,\mathrm{mA}\). [M1]
 
 This exceeds 0.53 mA, so the transistor is saturated and the LED is fully on. [A1]
 
-**Decide.** The LED starts to glow when the LDR reaches \(0.7 \times 10/8.3 = 0.84\,\mathrm{k\Omega}\), and is fully on only above about 2.3 kΩ. At dusk the LED fades up rather than switching. To make it snap on, use the Schmitt trigger in [Op-amps and filters](#eng.opamps).
+**Decide.** The LED starts to glow when the LDR reaches \(0.7 \times 10/8.3 = 0.84\,\mathrm{k\Omega}\), and is fully on only above about 2.3 kΩ: saturation design needs 0.53 mA into the base, which leaves \(0.83 - 0.53 = 0.30\,\mathrm{mA}\) for the LDR, so \(R = 0.7/0.30 = 2.3\,\mathrm{k\Omega}\). At dusk the LED fades up rather than switching. To make it snap on, use the Schmitt trigger in [Op-amps and filters](#eng.opamps).
 :::
 
 Notice that the 10 kΩ resistor also protects the base: however dark it gets, the base current cannot exceed 0.83 mA. Without a resistor, a base connected straight to a supply would take a huge current and be destroyed.
@@ -442,7 +442,7 @@ Check: \(I_R = 3.9/150 = 26\,\mathrm{mA}\), leaving \(I_Z = 6.0\,\mathrm{mA}\) a
 **Decide.** The circuit works but wastes power: at 12 V and full load the load takes \(5.1 \times 20 = 102\,\mathrm{mW}\) while the supply gives \(12 \times 46 = 552\,\mathrm{mW}\). Zener regulators suit only small loads.
 :::
 
-A real zener is not perfectly flat. Its voltage rises slightly with current, by \(r_Z\) volts per amp (its **slope resistance**). Model it as a fixed voltage in series with \(r_Z\). For small changes, the effect of a load change is \(\Delta V \approx (R \parallel r_Z)\,\Delta I_L\), and a change in input passes through the divider formed by \(R\) and \(r_Z\): \(\Delta V_{out}/\Delta V_{in} = r_Z/(R + r_Z)\). Here \(R \parallel r_Z\) means the two resistances in parallel.
+A real zener is not perfectly flat. Its voltage rises slightly with current, by \(r_Z\) volts per amp (its **slope resistance**). Model it as a fixed voltage in series with \(r_Z\). For small changes, the effect of a load change is \(\Delta V \approx (R \parallel r_Z)\,\Delta I_L\), and a change in input passes through the divider formed by \(R\) and \(r_Z\): \(\Delta V_{out}/\Delta V_{in} = r_Z/(R + r_Z)\). Here \(R \parallel r_Z\) means the two resistances in parallel. They are in parallel because, seen from the load with the input held steady, both \(R\) and \(r_Z\) run to voltages that do not change, which for small changes act as 0 V. So \(R \parallel r_Z\) is the Thévenin resistance of the regulator, as in [Circuit analysis](#eng.electrical).
 
 :::eg The zener above has \(r_Z = 10\,\mathrm{\Omega}\) and \(R = 150\,\mathrm{\Omega}\). Estimate the load regulation and line regulation.
 \(R \parallel r_Z = 150 \times 10/160 = 9.4\,\mathrm{\Omega}\). Going from no load to 20 mA: \(\Delta V = 9.4 \times 0.020 = 0.19\,\mathrm{V}\), which is \(3.7\%\) of 5.1 V. [M1] [A1]
@@ -564,7 +564,7 @@ Follower: the loop from the sensor through the base and emitter gives \(5.0 - 0.
 **Check.** Much better, but not the full 4.3 V, because \(h_{FE} R_L = 20\,\mathrm{k\Omega}\) is only twice the sensor's resistance. A MOSFET follower or an op-amp buffer would load the sensor far less.
 :::
 
-An npn follower can push current into a load, but it cannot pull it out. A signal that goes both positive and negative needs a second transistor.
+An npn follower can push current into a load, but it cannot pull it out. A signal that goes both positive and negative needs a second transistor, of the other kind. A **pnp** transistor is the mirror image of the npn: it conducts when its base is about 0.7 V below its emitter, and its current flows the opposite way, so it can take current out of the load.
 
 :::def Push–pull output stage
 Two complementary transistors, npn and pnp, as followers, so that one supplies current to the load on positive half cycles and the other takes it away on negative ones.
@@ -600,7 +600,7 @@ With the drop, the amplitude is \(9.0 - 0.7 = 8.3\,\mathrm{V}\): \(P = 8.3^2/(2 
 
 Each rail supplies current for half of each cycle, so the average current from each is \(I_p/\pi\), where \(I_p = 8.3/8.0 = 1.04\,\mathrm{A}\). Power from the supplies: \(2 \times 9.0 \times 1.04/\pi = 5.94\,\mathrm{W}\). Efficiency: \(4.31/5.94 = 72\%\). [M1] [A1]
 
-**Check.** The most a class B stage can reach is \(\pi/4 = 79\%\), at full swing. The missing \(1.6\,\mathrm{W}\) heats the two transistors, so they need a heat sink.
+**Check.** The most a class B stage (a push–pull stage in which each transistor works for half of each cycle) can reach is \(\pi/4 = 79\%\), at full swing. The missing \(1.6\,\mathrm{W}\) heats the two transistors, so they need a heat sink.
 :::
 
 :::story The first transistor

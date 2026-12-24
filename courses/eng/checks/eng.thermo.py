@@ -76,5 +76,7 @@ eq("poT", T2, 415, 3); eq("poV", V2, 2.38e-4, 3); eq("poV4", V2, 2.385e-4, 4); e
 Q = 0.2 * 1100 * 250; dT = Q / (0.15 * 4180); eq("hxQ", Q / 1000, 55.0, 3); eq("hxd", dT, 87.7, 3); eq("hxT", 15 + dT, 103, 3); eq("hxm", Q / (4180 * 65), 0.202, 3)
 # compressor practice
 T2s = 290 * 6 ** a; T2 = 290 + (T2s - 290) / 0.82; eq("pc_s", T2s, 484, 3); eq("pc_T", T2, 526, 3); eq("pc_w", cp * (T2 - 290) / 1000, 238, 3)
+# FIX (reader): c_v = R/(gamma - 1) for air
+eq("cv from R", 287 / (1.4 - 1), 718, 3)
 print("ok")
 

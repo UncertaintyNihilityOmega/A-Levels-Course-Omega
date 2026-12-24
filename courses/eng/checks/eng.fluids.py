@@ -131,4 +131,6 @@ eq("hemi num", s, (4 / 3 - 2 / 5) * 0.3 ** 2.5, 1e-6)
 
 # widget sentence: fourfold speed in 50 mm throat
 eq("widget ratio", (100 / 50) ** 2, 4)
+# FIX (reader): KB = d/2 for a box hull
+eq("kb half draught", 0.50 / 2, 0.25)
 print("ok")

@@ -81,3 +81,6 @@ eq("hp80", sf(0.1 / sqrt(1.01)), 0.0995); eq("hp80db", sf(db(0.1 / sqrt(1.01))),
 eq("chain", 40 - 6 + 26, 60); eq("chainV", 10 ** 3 * 2e-3, 2.0)
 eq("RDQ", 20 ** 2 * 5, 2000)
 print("ok")
+# reader fix: two equal first-order stages
+_x = sqrt(sqrt(2) - 1); eq("2stage x", sf(_x, 2), 0.64); eq("2stage limit", 1 / (1 + _x ** 2), 1 / sqrt(2))
+eq("2stage kHz", sf(_x * 1000 / 31, 2), 21); eq("40dB", 10 ** (40 / 20), 100)

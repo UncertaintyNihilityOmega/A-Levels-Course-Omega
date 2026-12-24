@@ -383,6 +383,8 @@ A small shift of \(B\) by \(BM \times \theta\) defines \(M\), so \(BM = b^2/(12d
 
 Width is what gives stability: \(BM\) grows with \(b^2\). A narrow canoe tips easily; a wide raft hardly tips at all.
 
+Heights are measured from the bottom of the hull, the **keel**, \(K\). So \(KB\) means the height of \(B\) above the keel. For a flat-bottomed box, \(B\) is halfway down the draught, so \(KB = d/2\).
+
 :::eg A pontoon 8.0 m long and 1.5 m wide, of mass 4.0 t, has its centre of gravity 0.60 m above its bottom. A 2.0 t crane is bolted on with its centre of gravity 3.0 m above the bottom. Is the loaded pontoon stable? If not, would a 2.5 m wide pontoon (same masses) be?
 **Combined centre of gravity** above the bottom: \(\dfrac{4.0 \times 0.60 + 2.0 \times 3.0}{6.0} = 1.40\,\mathrm{m}\) [M1] [A1]
 
@@ -395,8 +397,6 @@ So \(M\) is 0.625 m above the bottom, **below** \(G\): \(GM = -0.775\,\mathrm{m}
 
 **Decision.** Use the 2.5 m pontoon. (A real wider pontoon would weigh a little more, which barely changes the answer.) [B1]
 :::
-
-Here \(KB\) means the height of \(B\) above the bottom (the keel, \(K\)).
 
 :::story The warship that fell over
 On 10 August 1628 the new Swedish warship Vasa set out from Stockholm on her first voyage. After about 1300 m a gust made her heel, water poured in through the open lower gunports, and she sank. About 30 people died. She carried heavy guns high up and was top-heavy: her centre of gravity was too high for the narrow hull. She was raised in 1961 and is now displayed in the Vasa Museum in Stockholm.
@@ -524,7 +524,7 @@ Turn Bernoulli round. If a change in speed causes a change in pressure, then mea
 
 ### The Venturi meter
 
-A Venturi meter is a smooth narrowing, the **throat**, in a pipe, with pressure tappings before it and at it. Take section 1 before the throat and section 2 at the throat, both at the same height. Bernoulli and continuity (\(v_1 = v_2 A_2/A_1\)) give
+A Venturi meter is a smooth narrowing, the **throat**, in a pipe, with **pressure tappings** before it and at it: small holes in the pipe wall where a pressure gauge or manometer is connected. Take section 1 before the throat and section 2 at the throat, both at the same height. Bernoulli and continuity (\(v_1 = v_2 A_2/A_1\)) give
 
 \[p_1 - p_2 = \tfrac12\rho(v_2^2 - v_1^2) = \tfrac12\rho v_2^2\left(1 - \left(\frac{A_2}{A_1}\right)^2\right)\]
 

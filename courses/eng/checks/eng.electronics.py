@@ -94,3 +94,6 @@ eq("sh i", sf(11 / 240 * 1000, 2), 46); eq("sh R", 11.2 / 0.005, 2240, 1e-6); eq
 # quiz
 eq("quiz ib", 5 * 0.2 / 50, 0.02)
 print("ok")
+# reader fix: night light, LDR current left at saturation
+eq("nl left", sf(0.83 - 0.53, 2), 0.30); eq("nl R", sf(0.7 / 0.30, 2), 2.3)
+print("ok")

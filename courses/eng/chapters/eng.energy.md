@@ -112,7 +112,7 @@ Treat the rotor as a thin disc in a tube of air. Upstream the air moves at \(v\)
 
 The most important feature is the \(v^3\). **Doubling the wind speed gives eight times the power.** A site with a little more wind is worth a great deal, which is why turbines are tall and why so many are offshore.
 
-A turbine does not follow \(v^3\) for ever. Below the **cut-in speed** there is too little power to turn it usefully. Above the **rated speed** the blades are pitched to shed the extra power, so the output stays at the rated value. Above the **cut-out speed** the turbine stops to protect itself.
+A turbine does not follow \(v^3\) for ever. Below the **cut-in speed** there is too little power to turn it usefully. Above the **rated speed** the blades are **pitched** (turned about their own long axis, so that they catch less of the wind) to shed the extra power, so the output stays at the rated value. Above the **cut-out speed** the turbine stops to protect itself.
 
 :::eg A turbine has a rotor 120 m in diameter and \(C_p = 0.45\). Take \(\rho = 1.20\,\mathrm{kg\,m^{-3}}\). Find its power at 8.0 m s⁻¹ and at 16 m s⁻¹, given that its rated power is 5.0 MW.
 \(A = \pi \times 60^2 = 11\,310\,\mathrm{m^2}\) [B1]
@@ -362,12 +362,14 @@ Energy to deliver: \(8.0 \times 4.0 = 32\,\mathrm{GWh}\) [B1]
 
 Rated capacity: \(\dfrac{32}{0.90 \times 0.90} = 39.5\,\mathrm{GWh}\) [M1] [A1]
 
-That is \(39.5/9 = 4.4\), so **five** stores like Dinorwig's, or the delivery from about 2.4 million home batteries of 13.5 kWh usable [A1] [B1]
+**Pumped hydro:** \(39.5/9 = 4.4\), so **five** stores like Dinorwig's [A1]
+
+**Home batteries:** the 13.5 kWh is what one battery can deliver, so compare it with the 32 GWh delivered, not with the rated 39.5 GWh: \(\dfrac{32 \times 10^6\,\mathrm{kWh}}{13.5\,\mathrm{kWh}}\) is about 2.4 million batteries [B1]
 
 **Check.** And this covers one evening. A windless **week** needs far more energy than any battery fleet now planned, which is why grids also keep dispatchable plant, build interconnectors and study hydrogen.
 :::
 
-Now put it together. The widget simulates one day with a fixed demand curve and example wind and solar days. Choose how much wind, solar, nuclear and storage to build; gas fills every gap. Press **Wind only** and look at the evening. Then press **A mix**. Then set storage to zero and raise it in steps of 50 GWh, watching the gas used and the surplus that goes unstored.
+Now put it together. The widget simulates one day with a fixed demand curve and example wind and solar days. Choose how much wind, solar, nuclear and storage to build; gas fills every gap. Press **Wind only** and look at the evening. Then press **A mix**. Then set storage to zero and raise it in steps of 50 GWh, watching the gas used and the readout **Surplus stored / exported**. Its second number, the exported energy, is the surplus that goes unstored.
 
 :::html
 <div class="widget" data-w="eng-grid"></div>
@@ -389,7 +391,7 @@ The emissions from running a product or building: fuel burned and electricity us
 The emissions from making it: extracting and processing materials, manufacturing, transporting and building, and dealing with it at the end of its life.
 :::
 
-For materials a common slice is **cradle to gate**: from raw material to the factory gate. For construction materials, using 2020 values from the Institution of Structural Engineers (kg CO₂e per kg): steel open sections 2.45 in the UK (world average 1.55), glulam 0.512, cross-laminated timber 0.437, softwood 0.263, plywood 0.681, unreinforced concrete 0.103, reinforcing bar 0.684, brick 0.213. The timber values do not count the carbon the tree absorbed. These values are updated often, so always state the year and source.
+For materials a common slice is **cradle to gate**: from raw material to the factory gate. For construction materials, using 2020 values from the Institution of Structural Engineers (kg CO₂e per kg): steel open sections 2.45 in the UK (world average 1.55), glulam (glued laminated timber: boards glued into one large beam) 0.512, cross-laminated timber 0.437, softwood 0.263, plywood 0.681, unreinforced concrete 0.103, reinforcing bar 0.684, brick 0.213. The timber values do not count the carbon the tree absorbed. These values are updated often, so always state the year and source.
 
 :::formula Embodied carbon
 \[\text{carbon} = \text{mass} \times \text{carbon factor}\]
@@ -630,7 +632,7 @@ H: The battery must deliver 400 kW for 10 hours.
 A: (a) Wind \(= 900 \times 14 = 12\,600\,\mathrm{kWh}\); demand \(= 400 \times 24 = 9600\,\mathrm{kWh}\) [M1] [A1]
 (b) Deliver \(400 \times 10 = 4000\,\mathrm{kWh}\), so usable stored energy \(= 4000/\sqrt{0.85} = 4339\,\mathrm{kWh}\) [M1] [A1]
 Input needed \(= 4000/0.85 = 4706\,\mathrm{kWh}\) [A1]
-(c) Over 14 hours, at least \(4706/14 = 336\,\mathrm{kW}\) [M1] [A1]; the surplus is \(900 - 400 = 500\,\mathrm{kW}\), so yes, with some wind left over for losses or curtailment [B1].
+(c) Over 14 hours, at least \(4706/14 = 336\,\mathrm{kW}\) [M1] [A1]; the surplus is \(900 - 400 = 500\,\mathrm{kW}\), so yes, with some wind left over for losses, or for turning the turbines down (**curtailment**) [B1].
 Q: [8 marks] ★★★ The Betz proof used an ideal disc. A real rotor of radius 40 m has \(C_p = 0.48\) at its best tip speed ratio \(\lambda = \omega R/v = 7.0\). (a) Find the rotational speed in rev/min in a wind of 10 m s⁻¹ and in 6 m s⁻¹. (b) Find the torque at 10 m s⁻¹ (\(\rho = 1.20\)). (c) Explain why modern turbines vary their speed.
 H: \(\omega = \lambda v/R\), and \(P = T\omega\).
 A: (a) \(\omega = 7.0 \times 10/40 = 1.75\,\mathrm{rad\,s^{-1}}\) [M1], 16.7 rev/min [A1]; at 6 m s⁻¹, 1.05 rad s⁻¹ or 10.0 rev/min [A1]

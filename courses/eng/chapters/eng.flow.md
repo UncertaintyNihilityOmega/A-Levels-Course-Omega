@@ -158,7 +158,7 @@ The work of real flow is all in finding \(f\). Everything else is bookkeeping.
 
 ### Laminar flow: an exact result
 
-For laminar flow, the pressure drop can be worked out from Newton's law of viscosity alone.
+For laminar flow, the pressure drop can be worked out from Newton's law of viscosity alone. The result is for **fully developed** flow: far enough from the pipe entrance that the velocity profile (the way the speed varies across the pipe) has stopped changing along the pipe.
 
 :::formula Laminar pipe flow (Hagen–Poiseuille)
 \[\Delta p = \frac{128\,\mu L \dot V}{\pi D^4} \qquad\text{equivalently}\qquad f = \frac{64}{Re}\]
@@ -269,7 +269,7 @@ Ventilation ducts are usually rectangles. Use the **hydraulic diameter** in plac
 
 :::key Hydraulic diameter
 \[D_h = \frac{4A}{P}\]
-\(A\) is the flow area and \(P\) the wetted perimeter. For a round pipe it gives back \(D\). The velocity is still the real flow rate divided by the real area. It works well for turbulent flow; for laminar flow it is only rough.
+\(A\) is the flow area and \(P\) the **wetted perimeter**: the length of wall that the fluid touches, measured round one cross-section. For a round pipe it gives back \(D\). The velocity is still the real flow rate divided by the real area. It works well for turbulent flow; for laminar flow it is only rough.
 :::
 
 :::eg Air (\(\rho = 1.20\,\mathrm{kg\,m^{-3}}\), \(\mu = 1.8 \times 10^{-5}\,\mathrm{Pa\,s}\)) flows at \(4.0\,\mathrm{m\,s^{-1}}\) along 20 m of rectangular duct 400 mm by 200 mm of galvanised steel (\(\varepsilon = 0.15\,\mathrm{mm}\)). Find the pressure drop.
@@ -446,7 +446,7 @@ A: \(\dot V = 2.67\,\mathrm{L\,s^{-1}}\). B: \(\dot V = 3.92\,\mathrm{L\,s^{-1}}
 Think of a car climbing a hill. The engine can give only so much force at each speed (its own curve), and the hill plus air resistance demands a certain force at each speed. The car settles where the two match. You cannot choose the speed directly: you change the hill (the system) or the engine (the pump).
 :::
 
-There are two ways to reduce the flow. A valve makes the system curve steeper. With \(k\) raised to 2.0 the operating point moves to \(2.83\,\mathrm{L\,s^{-1}}\) at 26.0 m: the pump works against a head that the valve then throws away. Running the pump more slowly is kinder. At a speed of \(n\) times full speed, flow scales with \(n\) and head with \(n^2\), so at 80% speed pump B becomes \(H = 19.2 - 0.5\dot V^2\) and delivers \(2.66\,\mathrm{L\,s^{-1}}\) against only 15.7 m. To give that flow by throttling instead, the pump would hold 26.5 m, and the water power would be 690 W instead of 408 W.
+There are two ways to reduce the flow. A valve makes the system curve steeper. With \(k\) raised to 2.0 the operating point moves to \(2.83\,\mathrm{L\,s^{-1}}\) at 26.0 m: the pump works against a head that the valve then throws away. Running the pump more slowly is kinder. At a speed of \(n\) times full speed, flow scales with \(n\) and head with \(n^2\), so each point \((\dot V, H)\) of the slow pump matches the point \((\dot V/n, H/n^2)\) on the full-speed curve. That gives \(H/n^2 = 30 - 0.5(\dot V/n)^2\), so \(H = 30n^2 - 0.5\dot V^2\): the \(n^2\) cancels in the last term, which keeps its 0.5. At 80% speed pump B therefore becomes \(H = 19.2 - 0.5\dot V^2\) and delivers \(2.66\,\mathrm{L\,s^{-1}}\) against only 15.7 m. To give that flow by throttling instead, the pump would hold 26.5 m, and the water power would be 690 W instead of 408 W.
 
 Where do those speed laws come from? Every fluid speed inside the pump scales with the speed of the impeller tip, which is proportional to \(n\). Flow is a speed times an area, so it scales with \(n\). Head is a speed squared over \(2g\), so it scales with \(n^2\). Water power is \(\rho g\dot VH\), so at the same efficiency it scales with \(n \times n^2 = n^3\).
 
@@ -642,7 +642,7 @@ A falling object speeds up until drag (plus upthrust) equals its weight.
 The constant velocity reached by a body falling through a fluid when the drag and upthrust together balance its weight.
 :::
 
-For a sphere of diameter \(d\), \(mg - U = \tfrac12 \rho_f v^2 C_D A\) with \(A = \pi d^2/4\) and \(mg - U = (\rho_s - \rho_f) g \pi d^3/6\). Rearranged:
+For a sphere of diameter \(d\), \(mg - U = \tfrac12 \rho_f v^2 C_D A\) with \(A = \pi d^2/4\) and \(mg - U = (\rho_s - \rho_f) g \pi d^3/6\), where \(U\) here is the upthrust (not the speed of the moving plate at the start of the chapter). Rearranged:
 
 :::formula Terminal velocity of a sphere
 \[v_t = \sqrt{\frac{4 d\,(\rho_s - \rho_f)\,g}{3 \rho_f C_D}}\]

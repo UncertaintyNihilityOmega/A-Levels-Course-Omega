@@ -375,6 +375,8 @@ More gain means less bandwidth: you trade one for the other. A gain of 10 with a
 
 Why should the product be constant? The op-amp's own open-loop gain is huge only at very low frequency. Above about 10 Hz it falls steadily, halving each time the frequency doubles. A closed-loop gain can only be held while the open-loop gain is well above it. The two meet where \(G \times f = \mathrm{GBP}\).
 
+The graph below gives gain in **dB** (decibels), a logarithmic scale in which every 20 dB is a factor of 10 in voltage gain, so 40 dB is a gain of 100: see "Decibels" below.
+
 :::plot The open-loop gain of an op-amp with a GBP of 1 MHz, and a closed-loop gain of 40 dB (a factor of 100). They meet at 10 kHz, the bandwidth.
 --f "100-10*log(1+10**(2*(x-1)))/log(10)+0*sqrt(5.2-x)" --f "40+0*sqrt(4-x)" --x 0 7 --y 0 120 --xstep 1 --ystep 20 --label "open loop" --label "closed loop" --legend tr --xlabel "log₁₀(frequency / Hz)" --ylabel "gain / dB" --pt "4,40,10 kHz@ne" --alt "Open-loop gain is 100 dB up to 10 Hz, then falls 20 dB per decade, heading for 0 dB at 1 MHz. A flat closed-loop gain of 40 dB meets it at 10 kHz."
 :::
@@ -386,9 +388,11 @@ A related effect is the small **input offset voltage**: a few millivolts that th
 
 **Two stages:** each has \(G = 1 + 30 = 31\), so \(31 \times 31 = 961\). [M1] [A1] Each has bandwidth \(10^6/31 = 32.3\,\mathrm{kHz}\). [A1]
 
+**How the gain falls.** Above its bandwidth \(f_b\), a stage with low-frequency gain \(G\) gives only \(G/\sqrt{1 + (f/f_b)^2}\). This is a first-order response, explained under "RC filters" later in this chapter.
+
 At 20 kHz each stage gives \(31/\sqrt{1 + (20/32.3)^2} = 26.3\), [M1] so together 694, which is 72% of 961. That is just inside the \(1/\sqrt2\) limit, so the bandwidth is at least 20 kHz. [A1]
 
-**Check.** Two equal stages reach their combined limit at about \(0.64\) times one stage's bandwidth, here 21 kHz. Two smaller gains beat one big gain.
+**Check.** Two equal stages multiply their gains: \(G^2/(1 + (f/f_b)^2)\). This falls to \(G^2/\sqrt2\) when \(1 + (f/f_b)^2 = \sqrt2\), that is \(f = \sqrt{\sqrt2 - 1}\,f_b = 0.64f_b\), here 21 kHz. Two smaller gains beat one big gain.
 :::
 
 ### Slew rate
@@ -493,7 +497,7 @@ As the input rises through \(+1.1\) V the output jumps to \(+9\) V. It stays the
 **Check.** The input must reach at least 1.1 V each way for any switching at all. A 0.8 V sine would leave the output stuck.
 :::
 
-Because a Schmitt trigger turns any slowly varying signal into a clean square wave, it is used to clean up sensor pulses, to debounce switches, and to build oscillators (see [Digital electronics](#eng.digital)).
+Because a Schmitt trigger turns any slowly varying signal into a clean square wave, it is used to clean up sensor pulses, to debounce switches (remove the rapid on-off bounces of a switch's contacts), and to build oscillators (see [Digital electronics](#eng.digital)).
 
 Try the widget in Schmitt mode, with noise added to the input. Count how often the output switches per cycle, then change the circuit to comparator and compare.
 
@@ -571,7 +575,7 @@ Each is a potential divider with a frequency-dependent part. Use the impedance o
 :::
 
 :::def Break (corner) frequency, \(f_b\)
-The frequency at which the gain of a first-order filter has fallen by 3 dB from its passband value: for an RC filter, \(f_b = 1/(2\pi RC)\).
+The frequency at which the gain of a first-order filter has fallen by 3 dB from its passband value (the passband is the range of frequencies passed almost unchanged): for an RC filter, \(f_b = 1/(2\pi RC)\).
 :::
 
 :::formula First-order RC filters

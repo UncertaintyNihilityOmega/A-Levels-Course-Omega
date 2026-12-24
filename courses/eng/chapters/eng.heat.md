@@ -256,7 +256,7 @@ You should have found that moving a layer does not change the U-value (series re
 
 ## Windows: a first estimate that goes wrong
 
-A single pane of 4.0 mm glass has \(\Sigma R_u = 0.13 + 0.004/0.8 + 0.04 = 0.175\), so \(U = 5.71\,\mathrm{W\,m^{-2}\,K^{-1}}\). The glass itself contributes almost nothing: nearly all the resistance is in the two air films.
+A single pane of 4.0 mm glass has \(\Sigma R_u = 0.13 + 0.004/0.8 + 0.04 = 0.175\), so \(U = 5.71\,\mathrm{W\,m^{-2}\,K^{-1}}\). The glass itself contributes almost nothing: nearly all the resistance is in the two **air films**. A film is the thin layer of slow-moving fluid against a surface, and its **film resistance** is the convection resistance \(1/(hA)\), or \(1/h\) for one square metre.
 
 :::eg Double glazing has two 4.0 mm panes with a 12 mm air gap. Estimate its U-value, treating the air in the gap as still.
 Panes: \(2 \times 0.004/0.8 = 0.010\). Gap: \(0.012/0.024 = 0.50\). Surfaces: \(0.17\). [M1]
@@ -334,7 +334,9 @@ Two large flat surfaces facing each other (the two panes of a window, the two wa
 :::
 
 :::eg Back to double glazing. Glass has \(\varepsilon = 0.84\). A **low-emissivity coating** (a very thin metal-oxide film) can bring one inner face to \(\varepsilon = 0.10\). Find the U-value with the gap near 283 K, without and with the coating.
-**Radiation across the gap**, \(h_r \approx \dfrac{4\sigma T_m^3}{1/\varepsilon_1 + 1/\varepsilon_2 - 1}\):
+**Radiation across the gap.** Take the result for parallel surfaces above, \(q = \dfrac{\sigma(T_1^4 - T_2^4)}{1/\varepsilon_1 + 1/\varepsilon_2 - 1}\) per square metre, and divide by \(T_1 - T_2\) to get \(h_r\). When the two temperatures are close, \(T_1^4 - T_2^4 \approx 4T_m^3(T_1 - T_2)\), so
+
+\[h_r \approx \frac{4\sigma T_m^3}{1/\varepsilon_1 + 1/\varepsilon_2 - 1}\]
 
 Plain glass: \(4 \times 5.67\times10^{-8} \times 283^3 = 5.14\), divided by \(2/0.84 - 1 = 1.381\), gives \(h_r = 3.72\,\mathrm{W\,m^{-2}\,K^{-1}}\) [M1] [A1]
 
@@ -689,7 +691,7 @@ Separate: \(s\,\mathrm ds = \dfrac{k\,\Delta T}{\rho L_f}\mathrm dt\) [M1], inte
 For 100 mm: \(t = \dfrac{917 \times 3.34\times10^5 \times 0.10^2}{2 \times 2.2 \times 10}\) [M1] \(= 6.96 \times 10^4\,\mathrm{s}\), about 19 hours [A1]
 
 For 200 mm the time is four times as long, about 77 hours [M1] [A1], because \(t \propto s^2\).
-Q: [7 marks] ★★★ A flat spacecraft panel faces the Sun. It absorbs the fraction \(\alpha\) of sunlight of intensity \(1360\,\mathrm{W\,m^{-2}}\) on one face and radiates from **both** faces with emissivity 0.85 into space (take space as 0 K). Find its steady temperature with a dark coating, \(\alpha = 0.90\), and with a white paint, \(\alpha = 0.25\). Which would you choose for a panel holding batteries that work between −10 °C and 40 °C?
+Q: [7 marks] ★★★ A flat spacecraft panel faces the Sun. It absorbs the fraction \(\alpha\) of sunlight, with intensity \(G = 1360\,\mathrm{W\,m^{-2}}\), on one face and radiates from **both** faces with emissivity 0.85 into space (take space as 0 K). Find its steady temperature with a dark coating, \(\alpha = 0.90\), and with a white paint, \(\alpha = 0.25\). Which would you choose for a panel holding batteries that work between −10 °C and 40 °C?
 H: In the steady state, power absorbed per square metre equals power radiated per square metre.
 H: There are two radiating faces.
 A: \(\alpha G = 2\varepsilon\sigma T^4\) [M1], so \(T = \left(\dfrac{\alpha G}{2\varepsilon\sigma}\right)^{1/4}\) [A1]

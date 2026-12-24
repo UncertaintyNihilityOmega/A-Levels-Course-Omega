@@ -415,7 +415,7 @@ Every other cycle has sloping or curved tops and bottoms. It is useful to replac
 **Check.** \(1 - 626/1574 = 0.602\), the Otto efficiency. The greatest temperature was 2840 K, but heat went in at an average of only 1570 K. That gap is why the cycle falls short of a Carnot engine between its extreme temperatures.
 :::
 
-This one idea explains most improvements to real plants: **take heat in at a higher average temperature, and reject it at a lower one**. Superheating, reheating and regeneration all do the first.
+This one idea explains most improvements to real plants: **take heat in at a higher average temperature, and reject it at a lower one**. Three steam-plant tricks, all met in the next section, do the first. **Superheating** heats steam beyond its boiling temperature, after all the water has evaporated. **Reheating** heats the steam again partway through its expansion. **Regeneration** uses heat from inside the cycle to warm the water before it reaches the boiler.
 
 Here is the Otto cycle again, drawn on the temperature–entropy diagram. The area of the loop is the net work per kilogram. Move the heat added: the axes rescale, so read their numbers. The loop reaches higher and further right, and the net work rises with it. Then press Diesel and compare the top edges: heat added at constant pressure traces a flatter curve than heat added at constant volume, because \(c_p\) is bigger than \(c_v\) and the slope is \(T/c\).
 
@@ -433,6 +433,10 @@ Most of the world's large thermal power stations, whether they burn fuel or spli
 
 :::def Rankine cycle
 The ideal cycle of a steam plant: the pump raises the pressure of liquid water (1 to 2), the boiler heats and evaporates it at constant pressure (2 to 3), the steam expands isentropically in a turbine (3 to 4) and the condenser turns it back to liquid at constant pressure (4 to 1).
+:::
+
+:::def Superheated steam
+Steam that has been heated above its boiling temperature at that pressure, after all the water has evaporated. **Superheating** is that extra heating, done in the boiler before the turbine.
 :::
 
 With the steady-flow energy equation, each part is one difference of enthalpy:
@@ -456,7 +460,7 @@ With the steady-flow energy equation, each part is one difference of enthalpy:
 **Check.** The plant throws away more power than it sends out. To carry 769 MW with a 10 K rise needs about 18 000 kg of cooling water each second, which is why big stations stand by the sea or a river, or have cooling towers.
 :::
 
-At the turbine exit the steam in that example is **wet**: it is a mixture of vapour and droplets. The fraction that is vapour, the **dryness fraction**, is \((2130 - 192)/2392 = 0.81\), where 2392 kJ kg⁻¹ is the latent heat at 10 kPa. Droplets erode the last blades, so designers superheat the steam more, or take it out partway and **reheat** it.
+At the turbine exit the steam in that example is **wet**: it is a mixture of vapour and droplets. The fraction of its mass that is vapour is the **dryness fraction**. At 10 kPa, liquid water has an enthalpy of \(h_{\text{liquid}} = 192\,\mathrm{kJ\,kg^{-1}}\), and turning 1 kg of it wholly into vapour takes the latent heat, 2392 kJ kg⁻¹. So the dryness fraction is \((h - h_{\text{liquid}})/\text{latent heat} = (2130 - 192)/2392 = 0.81\). Droplets erode the last blades, so designers superheat the steam more, or take it out partway and **reheat** it.
 
 To raise the efficiency, take heat in at a higher temperature (higher boiler pressure, hotter superheat) or reject it at a lower one (a lower condenser pressure). Materials set the upper limit and the cooling water sets the lower.
 

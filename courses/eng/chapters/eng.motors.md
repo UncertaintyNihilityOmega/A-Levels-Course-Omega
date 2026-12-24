@@ -71,7 +71,7 @@ Dividing by \(\sqrt2\) gives the rms value \(E = \dfrac{2\pi}{\sqrt2}fN\Phi_{\ma
 
 \(B_{\max} = \dfrac{1.126 \times 10^{-3}}{9.0 \times 10^{-4}} = 1.25\,\mathrm{T}\) [M1] [A1]
 
-**Decision.** This is below saturation for ordinary transformer steel. A smaller core would need more turns, or it would saturate and draw a large current.
+**Decision.** This is below saturation (the point where the iron can carry hardly any more flux) for ordinary transformer steel. A smaller core would need more turns, or it would saturate and draw a large current.
 :::
 
 Notice that the voltage fixes the flux, whatever the load. When the secondary supplies current, the primary automatically draws more current to cancel the secondary's effect on the flux.
@@ -97,7 +97,7 @@ because the voltage scales up by \(N_p/N_s\) and the current down by the same ra
 | Loss | Grows with | Reduced by |
 |---|---|---|
 | copper | current squared (load) | thick copper wire, short windings |
-| eddy current | voltage and frequency | **laminations** (thin insulated sheets), or ferrite at high frequency |
+| eddy current | voltage and frequency | **laminations** (thin insulated sheets), or ferrite (an iron-based ceramic that hardly conducts) at high frequency |
 | hysteresis | frequency and flux density | soft magnetic materials with a narrow magnetisation loop |
 
 Together the last two are the **iron** (or core) loss. At a fixed voltage and frequency it is nearly the same at any load, even zero load. Copper loss rises with the square of the load.
@@ -170,7 +170,7 @@ A wire carrying a current in a magnetic field feels a force, \(F = BIL\), from [
 <figure class="fig small"><svg viewBox="0 0 340 210" role="img" aria-label="A coil seen end on between a north pole on the left and a south pole on the right. The magnetic field B points from left to right. The left side of the coil carries current into the page and is pushed down; the right side carries current out of the page and is pushed up. The two forces turn the coil anticlockwise."><rect class="f1 s-ink sw1" x="10" y="56" width="38" height="100"/><rect class="f2 s-ink sw1" x="292" y="56" width="38" height="100"/><text class="tl tb" x="29" y="111" text-anchor="middle">N</text><text class="tl tb" x="311" y="111" text-anchor="middle">S</text><path class="ln-m thin" d="M58 64L282 64" marker-end="url(#ahs)"/><path class="ln-m thin" d="M58 148L282 148" marker-end="url(#ahs)"/><text class="tl" x="170" y="58" text-anchor="middle">field B</text><path class="ln thick" d="M120 106L220 106"/><circle class="fp s-ink sw1" cx="120" cy="106" r="11"/><path class="ln sw2" d="M114 100L126 112M126 100L114 112"/><circle class="fp s-ink sw1" cx="220" cy="106" r="11"/><circle class="fi" cx="220" cy="106" r="3.5"/><path class="c1 sw3" d="M120 118L120 184" marker-end="url(#ahs)"/><text class="tl" x="106" y="176" text-anchor="end">F</text><path class="c1 sw3" d="M220 94L220 28" marker-end="url(#ahs)"/><text class="tl" x="234" y="40">F</text><path class="c2 sw2" d="M184 82A28 28 0 0 0 148 90" marker-end="url(#ahs)"/><text class="tl" x="150" y="76" text-anchor="middle">turns</text><text class="tl" x="92" y="100" text-anchor="end">I in</text><text class="tl" x="248" y="130">I out</text></svg><figcaption>A motor seen end on. The current in each side of the coil is at right angles to the field, so each side feels a force F = BIL per turn. The forces are opposite and form a turning couple.</figcaption></figure>
 :::
 
-A coil of \(N\) turns, area \(A\), gives a torque of about \(NBAI\) when its plane lies along the field, and none when it is at right angles. A **commutator**, a split ring on the shaft touched by sliding **brushes**, reverses the current in each coil every half turn so the push is always the same way round. Real motors have many coils spread round the rotor, so the torque is nearly steady and simply proportional to current.
+A coil of \(N\) turns, area \(A\), gives a torque of about \(NBAI\) when its plane lies along the field, and none when it is at right angles. A **commutator**, a split ring on the shaft touched by sliding **brushes**, reverses the current in each coil every half turn so the push is always the same way round. Real motors have many coils spread round the **rotor** (the part that turns), so the torque is nearly steady and simply proportional to current.
 
 :::def Commutator and brushes
 A segmented ring on a motor's shaft, with stationary carbon contacts (brushes) pressing on it, which switches the current into the rotating coils so that the torque always acts in the same direction.
@@ -401,14 +401,22 @@ At that speed the motor can give \(0.015 \times (1 - 375/703) = 0.0070\,\mathrm{
 
 ## A.c. motors: synchronous and induction
 
-Connect a three-phase supply to three sets of windings spaced round a stator, and something remarkable happens.
+Connect a three-phase supply to three sets of windings spaced round a **stator** (the fixed outer part of the motor, which surrounds the rotor), and something remarkable happens.
 
 :::proof Three phases make a rotating field
 Let the three windings point at angles \(\theta_k = 0^\circ, 120^\circ, 240^\circ\), each making a field \(B\sin(\omega t - \theta_k)\) along its own direction.
 
-The \(x\) part of the total is \(\sum B\sin(\omega t - \theta_k)\cos\theta_k = \tfrac32 B\sin\omega t\), because the other terms, \(\tfrac12B\sin(\omega t - 2\theta_k)\), are equally spaced and cancel.
+For the \(x\) part, multiply each field by \(\cos\theta_k\) and use a product formula:
 
-The \(y\) part is \(\sum B\sin(\omega t - \theta_k)\sin\theta_k = -\tfrac32 B\cos\omega t\).
+\[\sin(\omega t - \theta)\cos\theta = \tfrac12\left[\sin\omega t + \sin(\omega t - 2\theta)\right]\]
+
+Add the three. The first terms give \(\tfrac32 B\sin\omega t\). The second terms have angles \(2\theta_k = 0^\circ, 240^\circ, 480^\circ\) (that is, \(120^\circ\)): three equally spaced sinusoids, which add to zero.
+
+The \(y\) part uses the matching formula, and the same cancelling:
+
+\[\sin(\omega t - \theta)\sin\theta = \tfrac12\left[\cos(\omega t - 2\theta) - \cos\omega t\right]\]
+
+So the \(y\) total is \(-\tfrac32 B\cos\omega t\).
 
 So the total field has constant size \(\tfrac32 B\) and turns steadily at \(\omega\).
 :::
@@ -470,7 +478,7 @@ Switched straight on to the mains, the motor draws several times its full-load c
 **Decision.** Fine for a fan, which needs little torque at low speed. A loaded conveyor would not start, and needs another method, such as a variable frequency drive.
 :::
 
-To change the speed of an induction or synchronous motor you change the frequency. A **variable frequency drive** rectifies the mains and rebuilds three-phase a.c. at any frequency: at 30 Hz a 4-pole motor's field turns at 900 rev/min. A single-phase supply gives no rotating field by itself, so small single-phase motors (fans, pumps) use an extra winding, often fed through a capacitor, to get started.
+To change the speed of an induction or synchronous motor you change the frequency. A **variable frequency drive** rectifies the mains (turns its a.c. into d.c.) and rebuilds three-phase a.c. at any frequency: at 30 Hz a 4-pole motor's field turns at 900 rev/min. A single-phase supply gives no rotating field by itself, so small single-phase motors (fans, pumps) use an extra winding, often fed through a capacitor, to get started.
 
 ## Brushed, brushless, stepper and servo motors
 
@@ -483,7 +491,7 @@ To change the speed of an induction or synchronous motor you change the frequenc
 
 ### Inside a brushless motor
 
-A **brushless** motor is really a small synchronous motor driven by electronics. The controller energises two of the three stator windings at a time, in six steps per electrical revolution, and Hall sensors (or the back e.m.f. of the idle winding) tell it where the rotor is, so that each switch happens at the right moment. To the user it behaves like a d.c. motor: speed rises with voltage and torque with current.
+A **brushless** motor is really a small synchronous motor driven by electronics. The controller energises two of the three stator windings at a time, in six steps per electrical revolution, and Hall sensors (small sensors that detect a magnetic field), or the back e.m.f. of the idle winding, tell it where the rotor is, so that each switch happens at the right moment. To the user it behaves like a d.c. motor: speed rises with voltage and torque with current.
 
 With several pole pairs the switching is fast. A drone motor with 7 pole pairs turning at 6000 rev/min (100 rev/s) needs an electrical frequency of \(7 \times 100 = 700\,\mathrm{Hz}\), which is \(6 \times 700 = 4200\) switching steps every second.
 

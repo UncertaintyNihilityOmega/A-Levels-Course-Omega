@@ -436,9 +436,9 @@ You should have seen that damping matters enormously near \(r = 1\) and hardly a
 
 ### Rotating out of balance
 
-The most common source of a harmonic force is a rotor whose centre of mass is not on its axis. A small mass \(m_u\) at radius \(e\), turning at \(\omega\), produces a force of amplitude \(m_u e\omega^2\) (see balancing in [Rotating machinery](#eng.rotation)). Put this in place of \(F_0\), with \(m\) the whole vibrating mass:
+The most common source of a harmonic force is a rotor whose centre of mass is not on its axis. A small mass \(m_u\) at radius \(e\), turning at \(\omega\), produces a force of amplitude \(m_u e\omega^2\) (see balancing in [Rotating machinery](#eng.rotation)). Put this in place of \(F_0\) in \(X = (F_0/k)M\), with \(m\) the whole vibrating mass, and use \(k = m\omega_n^2\):
 
-\[X = \frac{m_u e}{m} \times r^2 M\]
+\[\begin{aligned} X &= \frac{F_0}{k}\,M = \frac{m_u e\,\omega^2}{k}\,M \\ &= \frac{m_u e}{m} \times \frac{\omega^2}{\omega_n^2}\,M = \frac{m_u e}{m} \times r^2 M \end{aligned}\]
 
 The force now grows with the **square** of the speed. At very high speed \(r^2M \to 1\) and the amplitude settles at \(m_u e/m\): the machine shakes about its common centre of mass.
 
@@ -609,7 +609,7 @@ The system now has two masses, so **two degrees of freedom**, and two natural fr
 
 \[r^2 = 1 + \frac\beta2 \pm \sqrt{\beta + \frac{\beta^2}{4}}\]
 
-A first-year course derives this with matrices, as in [Matrices](#math.fm.matrices).
+In this formula \(r\) is not the forcing frequency over \(\omega_n\): it is each **new** natural frequency divided by the original one. A first-year course derives this with matrices, as in [Matrices](#math.fm.matrices).
 
 :::eg A 60 kg machine frame has its natural frequency at the running speed, 25 Hz, where the force amplitude is 100 N. Design an undamped absorber with a 3.0 kg mass.
 \[k_a = 3.0 \times (2\pi \times 25)^2 = 74.0\,\mathrm{kN\,m^{-1}}\] [M1] [A1]
@@ -730,7 +730,7 @@ A: \(r^2 = 11\), \(r = 3.317\) [M1] [A1]
 \(k = 30 \times 30.3^2 = 27.6\,\mathrm{kN\,m^{-1}}\), so \(6.89\,\mathrm{kN\,m^{-1}}\) per mount [A1]
 \(\delta_{st} = 9.81/30.3^2 = 10.7\,\mathrm{mm}\) [M1] [A1]
 Real damping would raise \(TR\) a little, so choose mounts slightly softer than this. [B1]
-Q: [9 marks] ★★★ A footbridge has a first vertical mode that behaves like a 20 000 kg mass on a spring of \(3.2\,\mathrm{MN\,m^{-1}}\), with \(\zeta = 0.0070\). A group walking in step applies a harmonic force of amplitude 500 N at 2.0 Hz. Calculate (a) the natural frequency, (b) the steady amplitude, (c) the greatest acceleration. Dampers raise \(\zeta\) to 0.050: (d) find the new amplitude and comment.
+Q: [9 marks] ★★★ At its lowest vertical natural frequency, a footbridge behaves like a 20 000 kg mass on a spring of \(3.2\,\mathrm{MN\,m^{-1}}\), with \(\zeta = 0.0070\). A group walking in step applies a harmonic force of amplitude 500 N at 2.0 Hz. Calculate (a) the natural frequency, (b) the steady amplitude, (c) the greatest acceleration. Dampers raise \(\zeta\) to 0.050: (d) find the new amplitude and comment.
 H: The forcing is very close to resonance, but use the full formula for \(M\).
 H: The greatest acceleration in harmonic motion is \(\omega^2 X\), with \(\omega\) the forcing frequency.
 A: (a) \(f_n = \dfrac{1}{2\pi}\sqrt{\dfrac{3.2 \times 10^6}{20\,000}} = 2.01\,\mathrm{Hz}\) [M1] [A1]
