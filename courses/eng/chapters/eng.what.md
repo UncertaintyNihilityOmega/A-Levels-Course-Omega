@@ -271,7 +271,7 @@ Here are two more estimates that end in decisions, as most engineering ones do.
 
 **Decision.** 322 W is far more than 200 W, so the gear is too high. A 30-tooth chainring with a 36-tooth sprocket gives a ratio of 0.833, a speed of \(2.34\,\mathrm{m\,s^{-1}}\) and a power of 195 W. Fit those. [A1]
 
-**Check.** We ignored air drag and rolling resistance. At walking pace they are small compared with the climb, but they make the real power a little higher.
+**Check.** We ignored air drag and rolling resistance. At this low speed they are small compared with the climb, but they make the real power a little higher.
 :::
 
 :::eg A lift car has a mass of 900 kg and carries up to 600 kg of people. It rises 15 m in 10 s. A counterweight of 1200 kg hangs on the other end of the cable. The drive is 80% efficient. Which motor would you choose: 5.5, 7.5 or 11 kW (mechanical output)?

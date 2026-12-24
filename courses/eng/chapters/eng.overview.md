@@ -365,7 +365,7 @@ There is no single grade for this course, but the same habits earn top marks in 
 
 ## Your progress
 
-Each chapter has a "What you can now do" list. Tick its lines as you go; the bars below collect them, saved in your browser.
+Each topic chapter ends with a "What you can now do" list. Tick its lines as you go. The bars below collect them by group, and your ticks are saved in your browser.
 
 ### Structures and materials
 

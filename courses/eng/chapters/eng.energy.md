@@ -11,7 +11,7 @@ Almost every engineering decision now comes with an energy and carbon question. 
 
 ## Before you start
 
-You need work, power and efficiency from [Work, energy and power](#phys.energy), and it helps to have met heat engines and heat pumps in [Engines, power stations and heat pumps](#eng.cycles), generators in [Transformers, motors and generators](#eng.motors), and Bernoulli and momentum in [Fluid mechanics](#eng.fluids).
+You need work, power and efficiency from [Work, energy and power](#phys.energy), and it helps to have met heat engines and heat pumps in [Engines, power stations and heat pumps](#eng.cycles), and Bernoulli and momentum in [Fluid mechanics](#eng.fluids). How a generator works comes later, in [Transformers, motors and generators](#eng.motors); here you need only know that it turns shaft power into electrical power.
 
 :::try Warm-up
 Q: (#phys.energy) A 3.0 kW kettle runs for 2.0 minutes. Find the energy transferred in kJ.
