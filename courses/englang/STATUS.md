@@ -1,12 +1,12 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · LEAD · 56 chapters in 24 packages for 9093 (2027-2028), 2029 changes covered; FACTS, COURSE, helpers (langcheck, ngram); gold chapter englang.analysis with widget lang-annotate
+Last: 2026-12-24 · WRITE P2 · englang.f.sounds and englang.f.meaning with checks; widget lang-ipa (chart + build, tested); reviewer: transcriptions are RP, happy-vowel written /ɪ/, mouth figure has 8 places, etymologies worth a spot check (see packages/P2.md notes)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-24
-- P1: open
-- P2: open
+- P1: writing 2026-12-24
+- P2: written 2026-12-24
 - P3: open
 - P4: open
 - P5: open
