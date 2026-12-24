@@ -4,14 +4,12 @@
 - Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 11, Engineering (`eng`): 49 chapters written, reviewed, read and through REVIEW FINAL. Being added: four
-  mocks, P21 (H404 Papers 1 and 2), P22 and P23 (Eduqas Components 1 and 2). P21 and P22 are being written.
-  Next: P23, REVIEW P21–P23 (it also adds the mocks to eng.overview and the two guides), assembly, 0.7.0 notes in CHANGELOG.md.
-  Then item 19: LEAD for English Language (`englang`).
+- Now: queue item 19, English Language (`englang`, Cambridge 9093): LEAD running since 14:15 UTC Dec 24 (preview server on).
+  Next: its packages (Writers), reviews every 4 packages; then Literature in English (`englit`).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
-- Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
-  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P18).
+- Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
+  full site.
 - A review with the preview server found dead or wrong controls that every headless probe had passed (P10–P14: a Play button
   that did nothing). When the user allows the server, use it for reviews; else have every button pressed by script.
 - The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
@@ -50,10 +48,7 @@
 ## Queue
 **Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
 students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
-Order of work (user, Dec 24): 11 with its four new mocks, 19, then 12, 18, 13, 14, 15, 16.
-11. **Engineering** (`eng`): 49 chapters, from A Level Maths and Physics to first-year degree level; ESAT practice modules,
-   guides to the OCR H404 and Eduqas Electronics papers. No single syllabus. Added Dec 24 (user): four original mocks, H404/01,
-   H404/02 (with its resource booklet), Eduqas Components 1 and 2.
+Order of work (user, Dec 24): 19, then 12, 18, 13, 14, 15, 16.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other A Levels at a glance** (`other`; a guide section, not a course): 15 short summaries, including Psychology
@@ -74,36 +69,8 @@ Order of work (user, Dec 24): 11 with its four new mocks, 19, then 12, 18, 13, 1
      but not the check; measured Nov 15: 94–97% of expected numbers are found, the rest are format differences).
 
 ## Done
-Since 0.6.0 (Nov 13 2026). Earlier work: CHANGELOG.md; what readers see of the items below: its "Unreleased".
-- 6 Site loading (Nov 14 2026; numbers in engine/README.md "Build").
-- 7 Findable pages (Nov 14 2026).
-- 8 Phone reading (Nov 15 2026).
-- 9 Study aids and checks (Nov 15 2026). Left out on purpose: a smaller search index (the search files are the
-  chapters' plain text; only giving up full-text search would shrink them) and the maths font in `p/page.css` (do it
-  if a device shows the plain pages wrongly).
-- User checks, Nov 15 2026: phone reading works on the user's phone; screen readers work on PC and phone, site and
-  app; the site is verified in Google Search Console; the `new-project` skill shows in the app's skill list; the
-  user's Nov 15 list (wordmark, name, sidebar order and lines, Graph plotter and Periodic table, Settings) is checked.
-  The installed app keeps the published icon (tried on Android Chrome; the user accepts it).
-- Project folder renamed to `A Levels Course Omega` (Nov 18 2026): docs and the scheduled task prompt updated.
-- 5 Computer Science, 9618 (Nov 19 2026): 49 chapters, 16 widgets, 4 mocks; 125 reader items closed; links page
-  `tools.l.cs` and a Computer Science section on the resources page. Left as they are: cs.assembly's 16-bit
-  instruction format (6 + 10) is the chapter's own (real papers give no bit layout; the chapter says so);
-  `ico.org.uk/for-organisations/` shows a bot check to scripts but is live.
-- 10 Further Mathematics, 9231 (Nov 27 2026): 50 chapters inside the Maths course (math 112 chapters), four mocks
-  matching the June 2026 papers; 154 review and reader items closed; its links are on `tools.l.math` (linkSheets
-  takes the whole math course). The June 2026 9231 papers stay in courses/math/scratch/papers/ (git-ignored).
-- 17 Italian Language and Literature, Pearson Edexcel 9IN0 (Dec 16 2026): 57 chapters, 6 widgets, mocks of Papers 1 and
-  2 matching the June 2025 papers (Paper 3, speaking, is practised in `ita.sp.card`, `ita.sp.irp` and `ita.x.mixed`);
-  328 review and reader items closed; links page `tools.l.ita` and an Italian section on the resources page. Left as it
-  is: ita.w.pantaloni does not say whether the narrator speaks as *io* or *lei* (no source settles it; the student
-  looks at the first page of the book).
-- 20 Latin Language and Literature, OCR H443, exams 2027–2029 (Dec 23 2026): 78 chapters, 7 widgets, mocks of all four
-  papers matching the June 2025 papers; 305 review and reader items closed; links page `tools.l.lat` and a Latin section
-  on the resources page. Left as it is: mock answers are written on paper (the mock pages time, reveal and add up marks).
-- 21 One course = one A Level (Dec 24 2026, user rule): Further Mathematics (`fm`) split from Maths with its addresses
-  (`math.fm.*`) and saved progress kept; `sci` split into `it`, `marine`, `pe`, `envm`; `engl` into `englang`, `englit`;
-  `other` is a guide section. The FM packages, facts and rules moved with it (courses/fm; shared Maths rules in MATHS.md).
+Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions behind it.
+- Nothing yet.
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.

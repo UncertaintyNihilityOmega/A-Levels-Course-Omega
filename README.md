@@ -23,7 +23,7 @@ interactive widgets, paper guides and full mock papers, plus a study roadmap and
 | Chemistry | Cambridge International 9701 | complete |
 | Biology | Cambridge International 9700 | complete |
 | Computer Science | Cambridge International 9618 | complete |
-| Engineering | Maths and Physics routes (no single syllabus) | planned |
+| Engineering | For the exams closest to it: ESAT, OCR Design Engineering (H404), Eduqas Electronics (there is no Cambridge Engineering A Level) | complete |
 | Information Technology | Cambridge International 9626 | planned |
 | Marine Science | Cambridge International 9693 | planned |
 | Environmental Management | Cambridge International 8291 (AS Level only) | planned |

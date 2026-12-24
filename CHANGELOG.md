@@ -4,12 +4,17 @@ Versions: the guide is a snapshot (0.x, notes in this file only) until every cou
 at v1 and go up in whole numbers (v1, v2, …).
 
 Planned snapshots:
-- 0.7.0: Computer Science and Engineering complete.
 - 0.8.0: Business, Economics, Accounting and "Other A Levels at a glance" complete.
 - 0.9.0: the English courses, Information Technology, Marine Science, Physical Education and Environmental Management
   complete.
 
 ## Unreleased
+
+## 0.7.0 (2026-12-24)
+- Engineering complete: 53 chapters, from A Level Maths and Physics to first-year degree level (structures and
+  materials, machines, thermofluids, electronics, control, design and making), 24 widgets, guides to the ESAT, OCR H404
+  and Eduqas Electronics papers, seven mock papers (three ESAT modules, both H404 papers, both Eduqas components), and an
+  "Engineering: learn more online" page in the Toolbox.
 - New logo: the end of a log, "AΩ" in dark green Caudex on a white face with tree rings (app icons, favicon, top bar).
 - Settings page (last in the sidebar): theme, text size, course colours, background and highlighter colours, return
   to default; export, import and clear progress; protect stored data; offline downloads (everything, core pages only,
