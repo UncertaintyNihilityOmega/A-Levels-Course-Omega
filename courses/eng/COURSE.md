@@ -118,6 +118,10 @@ Added after the review of P1–P4:
 19. Trace every flowchart and block diagram once round its loop: does it do again what must be done again (such as reading the sensor)?
 20. Do not name parts of a figure or widget by colour or by "dark" and "light" (dark mode swaps them): say thick, dashed, left, or use a label.
 21. When a widget has a filter or a mode, every readout and list must follow it. Try each button once and read the text output as well as the picture.
+22. **Every outcome needs a question, not only an example.** Before `done`, write the outcome numbers beside your Practice and Exam practice questions: each outcome of the package appears at least once, in practice or exam practice.
+23. "Turns out to be", "integrating gives" and "by analogy" before a result count as a missing proof: write the steps in a `:::proof`. Rule 17 covers formulas in the running text too.
+24. Check every everyday comparison with a number before you write it (30 °C water does not scald). When two sources disagree on a detail of a story, leave the detail out.
+25. Labels on a widget's canvas: look at the lowest and highest slider settings and at every mode; a label may not touch a curve, a tick label or the frame. Give each mode a `data-` attribute, so `shot` can show it.
 
 ## Widgets
 Names start with `eng-`; each belongs to one package (specs in the package files). Never use `data-w` for a value: it is the widget's name, and the browser ignores a second one (`eng-beam` uses `data-u` for its distributed load). `eng-beam` (gold chapter) may be used in P3 and P17 chapters.

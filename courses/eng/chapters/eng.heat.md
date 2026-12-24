@@ -174,7 +174,7 @@ Because \(h\) depends on the flow, it is measured or taken from correlations. Ro
 | air driven by a fan or wind | roughly 10 to 200 |
 | water (still to fast-flowing) | hundreds to thousands |
 
-So 30 °C water can scald where 30 °C air feels pleasant: the water delivers heat far faster.
+So a swim in 15 °C water chills you far faster than a walk in 15 °C air: the temperature difference is the same, but the water carries heat away from your skin many times faster.
 
 :::eg A flat electric panel heater has a total surface area of 1.4 m² at 55 °C. The room air is at 20 °C. Find the convective heat output with natural convection, \(h = 8\,\mathrm{W\,m^{-2}\,K^{-1}}\), and with a fan that raises \(h\) to 25.
 Natural: \(\dot Q = 8 \times 1.4 \times (55 - 20)\) [M1]
@@ -344,7 +344,7 @@ Plain glass: \(4 \times 5.67\times10^{-8} \times 283^3 = 5.14\), divided by \(2/
 
 **With the coating:** the denominator becomes \(1/0.10 + 1/0.84 - 1 = 10.19\), so \(h_r = 0.504\). Gap conductance 2.50, \(\Sigma R_u = 0.579\), \(U = 1.73\,\mathrm{W\,m^{-2}\,K^{-1}}\) [A1]
 
-**Check and decide.** The plain glazing now agrees with the measured figure. A coating thinner than a wavelength of light cuts the loss by almost 40%, far more than a wider gap could. Filling the gap with argon (\(k = 0.016\)) as well lowers \(U\) to about 1.38.
+**Check and decide.** The plain glazing now agrees with the measured figure. A coating far thinner than a hair cuts the loss by almost 40%, far more than a wider gap could. Filling the gap with argon (\(k = 0.016\)) as well lowers \(U\) to about 1.38.
 :::
 
 A **vacuum flask** attacks all three routes. The double wall has a vacuum between, so there is almost no conduction or convection across it. The facing walls are silvered, so \(\varepsilon\) is small and radiation is weak. The only routes left are the neck and the stopper, which are kept narrow and made from poor conductors.

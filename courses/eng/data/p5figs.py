@@ -134,7 +134,7 @@ def _():
     f.text(85, 368, "solid sphere"); f.text(85, 386, I("⅖mr²"))
     # parallel axis
     f.ellipse(232, 314, 38, 22); axis(f, 232, 270, 346); axis(f, 298, 270, 346)
-    f.text(232, 264, "G"); f.line(232, 336, 298, 336, "ln-m thin", None, False); f.text(282, 329, "d", "tl halo")
+    f.text(220, 284, "G"); f.line(232, 336, 298, 336, "ln-m thin", None, False); f.text(282, 329, "d", "tl halo")
     f.text(255, 368, "parallel axis"); f.text(255, 386, sub("I", "m", " = ") + sub("I", "G", " + md²"))
     return f
 

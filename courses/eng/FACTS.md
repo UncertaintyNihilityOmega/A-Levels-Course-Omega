@@ -148,6 +148,12 @@ Steel grades (EN 10025): S275 has minimum yield stress 275 MPa, S355 has 355 MPa
   52.1% (153.0 TWh); fossil fuels 32.3% (94.9 TWh); low carbon (nuclear + renewables) 64.3%. 2025 was the first full year with no coal generation (coal ended in 2024). Nuclear load factor 64.0%.
 - Carbon factor of UK grid electricity (DESNZ GHG conversion factors 2026, methodology report): 0.131 kg CO₂e per kWh generated, 0.144 kg CO₂e per kWh consumed (with network losses). 2025 factor: 0.177 generated.
 
+- Britain's transmission network runs at 400 kV and 275 kV (and 132 kV in Scotland) (NESO). Legal limits on steady frequency 49.5 to 50.5 Hz (NESO).
+- Storage round trip: pumped hydro 79%, batteries 82% as operated in the US in 2019 (EIA); design values about 80% (PNNL) and 85–90%. Hydrogen back to electricity: below 40%.
+- Burning natural gas: about 0.18 kg CO₂ per kWh of fuel (from methane, 44 g per 890 kJ; the UK conversion factor is close to 0.183 kg CO₂e, not read from the official table).
+- Life-cycle medians, g CO₂e/kWh (IPCC 2014, Annex III, read through secondary tables): coal 820, gas 490, biomass 230, solar farm 48, rooftop solar 41, hydro 24, nuclear 12, offshore wind 12, onshore wind 11.
+- Typical h / W m⁻² K⁻¹: still air 2–25, moving air 25–250, moving water 100–20 000 (Incropera, through SimScale). Double glazing with a 12 mm air gap: U about 2.8 (SEAI, SAP tables).
+
 ### Embodied carbon, cradle to factory gate (A1–A3), kg CO₂e per kg
 (IStructE, "A brief guide to calculating embodied carbon", 2020, Table 2.) Unreinforced concrete C30/37 UK average 0.103; reinforcement bars (UK) 0.684; steel open sections, UK 2.45, world average 1.55; glulam 0.512,
 CLT 0.437, softwood 0.263 (timber without stored carbon); plywood 0.681; brick 0.213. Values are updated often: quote them as "2020 values".
@@ -161,10 +167,13 @@ No verified price table: a question that needs a price gives it in the question 
 - **Hyatt Regency walkways**, Kansas City, 17 July 1981: a change from one continuous hanger rod to two offset rods doubled the load on the fourth-floor beam connections; 114 people died (NBS report NBSIR 82-2465: even the original connection had only about 60% of the capacity the code required).
 - **Comet**, 1954: two pressurised jet airliners broke up in flight (G-ALYP on 10 January, G-ALYY on 8 April). The inquiry found metal fatigue of the pressure cabin from repeated pressurisation, with cracks starting at cut-outs in the skin (Court of Inquiry; Science Museum).
 - **Tacoma Narrows Bridge**: opened 1 July 1940, collapsed 7 November 1940 through wind-driven twisting oscillation (torsional flutter), not simple resonance.
-- **London Millennium Bridge**: opened 10 June 2000, closed on 12 June because walkers made it sway sideways; dampers were fitted and it reopened in February 2002.
+- **London Millennium Bridge**: opened 10 June 2000, closed on 12 June because walkers made it sway sideways; dampers were fitted and it reopened in February 2002. Up to 2000 people on it at once (Cornell news), 37 viscous dampers and over 50 tuned mass dampers (Newland, IJAV 2003; University of Manchester); the exact figure 52 and the 70 mm sway are from Wikipedia. Synchronised steps are a result of the sway, not its first cause (University of Bristol, 2021).
 - **Mars Climate Orbiter**, lost September 1999: one team's software gave impulse in pound-force seconds, the other expected newton seconds (NASA).
 - **Therac-25**, 1985–87: a radiotherapy machine gave six known massive overdoses; a software race condition was one cause, and hardware interlocks used on the earlier model had been removed (Leveson and Turner, IEEE Computer, 1993).
 - **Hornsea 2** offshore wind farm: about 1.3 GW, fully operational 31 August 2022 (Ørsted).
+- **Power cut of 9 August 2019**: 4:52 pm, lightning; Hornsea One and Little Barford tripped; lowest frequency 48.8 Hz; about 5% of demand, over 1 million customers cut off (Ofgem, ESO, ORR, UKERC). Sources disagree on when supplies were back (45 minutes or 6:30 pm): say "early the same evening".
+- **Dinorwig** pumped storage: 1728 MW, opened 1984 (ENGIE); about 9.1 GWh (Wikipedia only).
+- **Vacuum flask**: James Dewar first showed it at the Royal Institution on Christmas Day 1892; silvering came later (Royal Institution).
 - Offshore wind produced a record 52 TWh, 17.7% of UK generation, in 2025 (DUKES 2026).
 
 ## Syllabus learning outcomes

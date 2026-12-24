@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P10 · eng.electrical (7340 words), eng.acpower (7154), eng.motors (7218): checks + phone pass; package asked ~8000/8500/8000, all outcomes and Cover items taught. Widgets eng-phasor, eng-motor: probe clean light/dark/phone; node test data/eng-motor.test.js drives every control of both on a fake DOM; NOT clicked or keyboard-tested in a real browser, dark not looked at. Figures: data/p10fig.py + data/eng.{electrical,acpower,motors}.figs.py. Borrowed, try on full site: phys-divider and phys-iv(diode) and phys-rc (charge; text expects about 3.3 s to half voltage) in eng.electrical; argand (ops 3 + 4i, tens of ohms) in eng.acpower; phys-ac not used. Web-checked: HSE 30 mA/50 V, National Grid 400/275 kV, Faraday 1821, Steinmetz 1893, Helmholtz 1853/Thevenin 1883. From memory, please check: Kirchhoff 1845, UK wire colours and 3/13 A plug fuses, copper 0.39 %/K, core flux density 1.2-1.7 T.
+Last: 2026-12-24 · REVIEW P5, P6, P7, P8, P9 · 15 depth items open (dynamics 3, rotation 4, mechanics 2, vibrations 2, fluids 1, flow 2, cycles 1); fixed 30 C water scald claim, 2019 power-cut time, Dinorwig 1.73 GW, a marking mismatch, label clashes in eng-flywheel, eng-cycle and eng-wall, eng-vibration slider, eng-pipe layout; new test data/eng-p5-p9.smoke.test.js; COURSE.md rules 22-25
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,11 +9,11 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: reviewed 2026-12-23
 - P3: reviewed 2026-12-23
 - P4: reviewed 2026-12-23
-- P5: written 2026-12-23
-- P6: written 2026-12-23
-- P7: written 2026-12-23
-- P8: written 2026-12-23
-- P9: written 2026-12-23
+- P5: reviewed 2026-12-24
+- P6: reviewed 2026-12-24
+- P7: reviewed 2026-12-24
+- P8: reviewed 2026-12-24
+- P9: reviewed 2026-12-24
 - P10: written 2026-12-24
 - P11: written 2026-12-24
 - P12: open

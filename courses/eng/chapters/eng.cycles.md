@@ -11,7 +11,7 @@ Cars, ships, aircraft, power stations and fridges all repeat one loop of process
 
 ## Before you start
 
-You need the first law, the four processes, the steady-flow energy equation and the second law from [Engineering thermodynamics](#eng.thermo). Torque and power of a rotating shaft come from [Rotation: torque, inertia and power](#eng.rotation).
+You need the first law, the four processes, the steady-flow energy equation and the second law from [Engineering thermodynamics](#eng.thermo). Torque and power of a rotating shaft come from [Rotating machinery](#eng.rotation).
 
 :::try Warm-up
 Q: (#eng.thermo) What is the work done by a gas in a constant-volume process?
@@ -372,7 +372,7 @@ Two other changes help. **Intercooling** cools the air part way through compress
 
 ### The three cycles side by side
 
-The widget below draws the Otto, Diesel and Brayton cycles to scale from the equations of this chapter. Choose the Otto cycle and move the compression ratio from 4 to 14, watching the efficiency and the shape of the loop. Then change the heat added: the loop grows but the Otto efficiency should not move. Switch to Diesel and do the same. Last, switch the diagram to T–s, temperature against entropy, where the two isentropic processes appear as vertical lines. If the low-pressure corners crowd together on the p–V diagram, tick the logarithmic pressure axis.
+The widget below draws the Otto, Diesel and Brayton cycles to scale from the equations of this chapter. Choose the Otto cycle and move the compression ratio from 4 to 14, watching the efficiency and the shape of the loop. Then change the heat added: the loop grows but the Otto efficiency should not move. Switch to Diesel and do the same. Last, switch the diagram to T–s, temperature against entropy, where the two isentropic processes appear as vertical lines (the section after the jet engine explains how to read it). If the low-pressure corners crowd together on the p–V diagram, tick the logarithmic pressure axis.
 
 :::html
 <div class="widget" data-w="eng-cycle" data-cycle="otto" data-r="8" data-q="1200" data-t1="300"></div>

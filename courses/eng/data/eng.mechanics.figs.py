@@ -70,14 +70,14 @@ def _():
 
 @fig("levers", "The three classes of lever. What matters is which of the three points is in the middle.")
 def _():
-    f = Fig(330, 290, "Three levers. First class: the fulcrum is between the effort and the load, as in a crowbar. Second class: the load is between the fulcrum and the effort, as in a wheelbarrow. Third class: the effort is between the fulcrum and the load, as in the forearm.")
+    f = Fig(330, 310, "Three levers. First class: the fulcrum is between the effort and the load, as in a crowbar. Second class: the load is between the fulcrum and the effort, as in a wheelbarrow. Third class: the effort is between the fulcrum and the load, as in the forearm.")
     def ful(x, y): f.poly([(x, y + 1), (x - 9, y + 16), (x + 9, y + 16)], "f2 s-ink sw1", True)
     def load(x, y): f.line(x, y - 30, x, y - 4, "c1 sw2", "ahs"); f.text(x, y - 40, "load")
     def down(x, y): f.line(x, y - 30, x, y - 4, "c3 sw2", "ahs"); f.text(x, y - 40, "effort")
     def up(x, y): f.line(x, y + 30, x, y + 5, "c3 sw2", "ahs"); f.text(x, y + 46, "effort")
     y = 56; f.line(40, y, 230, y, "ln thick"); ful(100, y); load(45, y); down(225, y); f.text(284, y - 2, "1st class"); f.text(284, y + 14, "crowbar", "ts")
     y = 134; f.line(40, y, 230, y, "ln thick"); ful(45, y); load(115, y); up(225, y); f.text(284, y - 2, "2nd class"); f.text(284, y + 14, "wheelbarrow", "ts")
-    y = 240; f.line(40, y, 230, y, "ln thick"); ful(45, y); up(105, y); load(225, y); f.text(284, y - 2, "3rd class"); f.text(284, y + 14, "forearm", "ts")
+    y = 260; f.line(40, y, 230, y, "ln thick"); ful(45, y); up(105, y); load(225, y); f.text(284, y - 2, "3rd class"); f.text(284, y + 14, "forearm", "ts")
     return f
 
 @fig("tackle", "A rope tackle, drawn simply. Four lengths of rope hold up the lower block, so the effort end must move four times as far as the load.")
@@ -106,7 +106,6 @@ def _():
     for x in (x1, x2, x4): f.circle(x, y, 3.5, "fi", False)
     arc(f, x1, y, 34, 140, 40, "c1 sw2")
     arc(f, x2, y, 44, 60, 120, "c1 sw2")
-    arc(f, x2, y, 12, 60, 130, "c1", True, False)
     arc(f, x4, y, 40, 140, 40, "c1 sw2")
     f.text(x1, 168, "1: 15"); f.text(x2 - 30, 196, "2: 45"); f.text(x2, y + 40, "3: 15", "tl halo"); f.text(x4 + 36, y + 30, "4: 60", "tl halo")
     f.text(x1, 182, "driver", "ts"); f.text(x4, 226, "output", "ts")

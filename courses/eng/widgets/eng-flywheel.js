@@ -111,8 +111,13 @@
         if (ax.X(r.b) - ax.X(r.a) < 36 || (done[word] && w < 520)) return;
         const d = (r.a + r.b) / 2;
         // above the load line for a gain, below the curves for a loss, so the words never sit on a line
-        let y = r.up ? ax.Y(Math.max(D(d), L(d))) - 7 : ax.Y(Math.min(D(d), L(d))) + 15;
         let text = word;
+        // the curve slopes, so look at its highest (or lowest) point over the whole width of the word
+        const half = (ctx.measureText(word).width / 2 + 3) * 360 / (ax.X(360) - ax.X(0));
+        let y = r.up ? Infinity : -Infinity;
+        for (let u = Math.max(r.a + 0.5, d - half); u <= Math.min(r.b - 0.5, d + half); u += 1) {
+          y = r.up ? Math.min(y, ax.Y(Math.max(D(u), L(u))) - 7) : Math.max(y, ax.Y(Math.min(D(u), L(u))) + 15);
+        }
         if (!r.up && L(d) - D(d) > 2 * T0) { // the press stroke: a tall area, so the words go inside it
           y = ax.Y((D(d) + L(d)) / 2);
           if (ctx.measureText(word).width > ax.X(r.b) - ax.X(r.a) - 6) text = 'slows';
@@ -127,7 +132,7 @@
         ctx.fillStyle = c.ink; ctx.font = '13px ' + c.font; ctx.textAlign = 'center';
         ctx.fillText('The shaft stalls: no steady speed curve.', w / 2, h / 2); return;
       }
-      const R = Math.max(0.02 * s.N, 0.6 * (rpm(m.wMax) - rpm(m.wMin)));
+      const R = Math.max(0.02 * s.N, 0.75 * (rpm(m.wMax) - rpm(m.wMin)));
       const ax = W.axes(ctx, w, h, { x0: 0, x1: 360, y0: s.N - R, y1: s.N + R }, c, { ylabel: 'speed / rev/min', fx: () => '', ny: 4 });
       degrees(ctx, ax, s.N - R, c);
       ctx.lineWidth = 1.5; ctx.strokeStyle = c.ink3; ctx.setLineDash([5, 4]); ctx.beginPath();

@@ -36,10 +36,11 @@
         if (!isFinite(x)) return;
         s[key] = Math.min(max, Math.max(min, x)); update();
       } });
+      if (['eps', 'dz', 'K', 'eta'].includes(key)) q.el.style.flex = '1 1 240px'; // two per line, so the number boxes fit
       return q.el;
     };
     const row1 = W.h('div', { class: 'w-row' }, ctl('Diameter D / mm', 'D', 10, 300, 1), ctl('Flow / L/s', 'Q', 0.01, Math.max(20, 2 * s.Q), 0.01), ctl('Length L / m', 'L', 1, Math.max(500, 2 * s.L), 1));
-    const row2 = W.h('div', { class: 'w-row' }, ctl('Roughness ε / mm', 'eps', 0, 3, 0.0005), ctl('Rise Δz / m', 'dz', -50, Math.max(50, s.dz), 0.5), ctl('Fittings ΣK', 'K', 0, Math.max(50, s.K), 0.05), ctl('Pump efficiency', 'eta', 0.2, 0.95, 0.01));
+    const row2 = W.h('div', { class: 'w-row' }, ctl('Roughness ε / mm', 'eps', 0, 3, 0.0005), ctl('Rise Δz / m', 'dz', Math.min(-50, s.dz), Math.max(50, s.dz), 0.5), ctl('Fittings ΣK', 'K', 0, Math.max(50, s.K), 0.05), ctl('Pump efficiency', 'eta', 0.2, 0.95, 0.01));
     body.append(row1, row2);
 
     const fm = (v, n) => String(W.fmt(v, n || 3));
@@ -133,7 +134,7 @@
       rd.set('pin', sol.H > 0 ? (sol.Pin < 1000 ? fm(sol.Pin) + ' W' : fm(sol.Pin / 1000) + ' kW') : 'no pump needed');
       let msg = '';
       if (sol.regime === 'transitional') msg = 'Transitional flow: f is uncertain here. The Haaland value is shown.';
-      else if (sol.H <= 0) msg = 'The fall gives more head than the losses use, so gravity alone would push an even larger flow.';
+      if (sol.H <= 0) msg += (msg ? ' ' : '') + 'The fall gives more head than the losses use, so gravity alone would push an even larger flow.';
       else if (sol.v > 5) msg = 'Speeds above a few metres per second make noise and wear; designers usually use a bigger pipe.';
       if (sol.eD > 0.05) msg += (msg ? ' ' : '') + 'Roughness above ε/D = 0.05 is outside the usual range of the formula.';
       warn.textContent = msg;

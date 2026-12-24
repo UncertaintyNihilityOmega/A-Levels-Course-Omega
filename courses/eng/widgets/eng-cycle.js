@@ -1,5 +1,5 @@
 /* eng-cycle: air-standard Otto, Diesel and Brayton cycles on p-V and T-s diagrams. Owner: package P8 (eng.cycles).
-   data-cycle="otto|diesel|brayton", data-r (compression or pressure ratio), data-q (heat in, kJ/kg), data-t1 (K).
+   data-cycle="otto|diesel|brayton", data-r (compression or pressure ratio), data-q (heat in, kJ/kg), data-t1 (K), data-view="pv|ts" (default pv).
    All values come from the ideal gas equations for 1 kg of air. Node test: data/eng-cycle.test.js. */
 (function () {
   'use strict';
@@ -62,7 +62,7 @@
     };
     const cycle = Object.prototype.hasOwnProperty.call(RANGE, String(opts.cycle || '').toLowerCase()) ? String(opts.cycle).toLowerCase() : 'otto';
     if (opts.cycle !== undefined && cycle !== String(opts.cycle).toLowerCase()) bad.push('unknown cycle');
-    const s = { cycle, view: 'pv', log: false, r: { otto: 8, diesel: 18, brayton: 10 }, q: 0, t1: 0, u: 0 };
+    const s = { cycle, view: opts.view === 'ts' ? 'ts' : 'pv', log: false, r: { otto: 8, diesel: 18, brayton: 10 }, q: 0, t1: 0, u: 0 };
     s.r[cycle] = num(opts.r, RANGE[cycle][3], RANGE[cycle][0], RANGE[cycle][1], 'data-r');
     s.q = num(opts.q, 1200, 200, 2500, 'data-q');
     s.t1 = num(opts.t1, 300, 250, 400, 'data-t1');
@@ -123,6 +123,7 @@
         const P = cs.map((c) => [ax.X(xOf(c)), ax.Y(yOf(c))]);
         const gx = P.reduce((a, p) => a + p[0], 0) / 4, gy = P.reduce((a, p) => a + p[1], 0) / 4;
         const L = P.map((p) => { const dx = p[0] - gx, dy = p[1] - gy, d = Math.hypot(dx, dy) || 1; return [clamp(p[0] + 15 * dx / d, 10, w - 10), clamp(p[1] + 15 * dy / d, 12, h - 12)]; });
+        if (!pv) L[1] = [P[1][0] + 13, P[1][1] - 13]; // right of the axis, clear of the temperature tick labels
         for (let k = 0; k < 4; k++) for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) {
           const dx = L[j][0] - L[i][0], dy = L[j][1] - L[i][1];
           if (Math.abs(dx) < 14 && Math.abs(dy) < 15) { const push = (15 - Math.abs(dy)) / 2, dir = (dy || P[j][1] - P[i][1]) >= 0 ? 1 : -1; L[i][1] -= dir * push; L[j][1] += dir * push; }

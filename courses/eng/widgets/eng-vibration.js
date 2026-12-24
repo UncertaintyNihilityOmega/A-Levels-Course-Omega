@@ -42,8 +42,8 @@
 
     const row = W.h('div', { class: 'w-row' });
     const sm = W.sliderNum({ label: 'Mass m (kg)', min: 0.5, max: 500, step: 0.5, value: s.m, oninput: (v) => { if (+v >= 0.5) { s.m = Math.min(500, +v); update(); } } });
-    const sk = W.sliderNum({ label: 'Stiffness k (kN/m)', min: 0.1, max: 500, step: 0.1, value: s.k / 1000, oninput: (v) => { if (+v >= 0.1) { s.k = Math.min(500, +v) * 1000; update(); } } });
-    const sz = W.slider({ label: 'Damping ratio ζ', min: 0, max: 2, step: 0.005, value: Math.min(2, s.z), fmt: (v) => W.fix(+v, 3), oninput: (v) => { s.c = 2 * +v * Math.sqrt(s.k * s.m); update(); } });
+    const sk = W.sliderNum({ label: 'Stiffness k (kN/m)', min: 0.1, max: 500, step: 0.1, value: s.k / 1000, oninput: (v) => { if (+v >= 0.1) { s.k = Math.round(Math.min(500, +v) * 10) * 100; update(); } } });
+    const sz = W.slider({ label: 'Damping ratio ζ', min: 0, max: 2, step: 0.001, value: Math.min(2, s.z), fmt: (v) => W.fix(+v, 3), oninput: (v) => { s.c = 2 * +v * Math.sqrt(s.k * s.m); update(); } });
     const sw = W.slider({ label: 'Forcing frequency ω', min: 0, max: 100, step: 0.1, value: s.w, fmt: (v) => W.fix(+v, 1) + ' rad/s', oninput: (v) => { s.w = +v; update(); } });
     row.append(sm.el, sk.el, sz.el, sw.el);
     body.append(row);

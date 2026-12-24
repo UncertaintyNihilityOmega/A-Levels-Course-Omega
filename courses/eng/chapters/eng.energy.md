@@ -61,12 +61,12 @@ Households: \(\dfrac{4.56 \times 10^9\,\mathrm{kWh}}{2700\,\mathrm{kWh}} = 1.7\)
 **Efficiency** compares useful power out with power in **at the same moment**. **Load factor** compares energy actually made with the most that could have been made **over a period**. A wind turbine can convert the wind efficiently and still have a load factor of 30%, because the wind is often weak.
 :::
 
-## Where Britain's electricity comes from
+## Where the UK's electricity comes from
 
 In 2025 the UK generated 293.6 TWh of electricity. Gas was the largest single source, wind a close second. Renewables (wind, solar, hydro and bioenergy) supplied 52.1% and low-carbon sources (renewables plus nuclear) 64.3%. It was the first full year with no coal-fired generation: coal ended in 2024.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 224" role="img" aria-label="Bar chart of UK electricity generation in 2025. Gas 31.8 per cent, wind 29.5, bioenergy 14.0, nuclear 12.2, solar 6.9, hydro 1.8, everything else 3.8."><rect class="f2 s-ink sw1" x="130" y="10" width="159" height="20"/><text class="tl" x="122" y="25" text-anchor="end">gas (fossil)</text><text class="tl" x="295" y="25">31.8%</text><rect class="f1 s-ink sw1" x="130" y="40" width="147.5" height="20"/><text class="tl" x="122" y="55" text-anchor="end">wind</text><text class="tl" x="283.5" y="55">29.5%</text><rect class="f1 s-ink sw1" x="130" y="70" width="70" height="20"/><text class="tl" x="122" y="85" text-anchor="end">bioenergy</text><text class="tl" x="206" y="85">14.0%</text><rect class="f1 s-ink sw1" x="130" y="100" width="61" height="20"/><text class="tl" x="122" y="115" text-anchor="end">nuclear</text><text class="tl" x="197" y="115">12.2%</text><rect class="f1 s-ink sw1" x="130" y="130" width="34.5" height="20"/><text class="tl" x="122" y="145" text-anchor="end">solar</text><text class="tl" x="170.5" y="145">6.9%</text><rect class="f1 s-ink sw1" x="130" y="160" width="9" height="20"/><text class="tl" x="122" y="175" text-anchor="end">hydro</text><text class="tl" x="145" y="175">1.8%</text><rect class="f1 s-ink sw1" x="130" y="190" width="19" height="20"/><text class="tl" x="122" y="205" text-anchor="end">everything else</text><text class="tl" x="155" y="205">3.8%</text><path class="ax" d="M130 4L130 218"/></svg><figcaption>Where Britain's electricity came from in 2025, as a percentage of 293.6 TWh generated (Digest of UK Energy Statistics 2026).</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 224" role="img" aria-label="Bar chart of UK electricity generation in 2025. Gas 31.8 per cent, wind 29.5, bioenergy 14.0, nuclear 12.2, solar 6.9, hydro 1.8, everything else 3.8."><rect class="f2 s-ink sw1" x="130" y="10" width="159" height="20"/><text class="tl" x="122" y="25" text-anchor="end">gas (fossil)</text><text class="tl" x="295" y="25">31.8%</text><rect class="f1 s-ink sw1" x="130" y="40" width="147.5" height="20"/><text class="tl" x="122" y="55" text-anchor="end">wind</text><text class="tl" x="283.5" y="55">29.5%</text><rect class="f1 s-ink sw1" x="130" y="70" width="70" height="20"/><text class="tl" x="122" y="85" text-anchor="end">bioenergy</text><text class="tl" x="206" y="85">14.0%</text><rect class="f1 s-ink sw1" x="130" y="100" width="61" height="20"/><text class="tl" x="122" y="115" text-anchor="end">nuclear</text><text class="tl" x="197" y="115">12.2%</text><rect class="f1 s-ink sw1" x="130" y="130" width="34.5" height="20"/><text class="tl" x="122" y="145" text-anchor="end">solar</text><text class="tl" x="170.5" y="145">6.9%</text><rect class="f1 s-ink sw1" x="130" y="160" width="9" height="20"/><text class="tl" x="122" y="175" text-anchor="end">hydro</text><text class="tl" x="145" y="175">1.8%</text><rect class="f1 s-ink sw1" x="130" y="190" width="19" height="20"/><text class="tl" x="122" y="205" text-anchor="end">everything else</text><text class="tl" x="155" y="205">3.8%</text><path class="ax" d="M130 4L130 218"/></svg><figcaption>Where the UK's electricity came from in 2025, as a percentage of 293.6 TWh generated (Digest of UK Energy Statistics 2026).</figcaption></figure>
 :::
 
 :::warn Electricity is not all energy
@@ -304,7 +304,7 @@ Spread over 7 hours: \(20/7 = 2.9\,\mathrm{GW}\) [M1] [A1]
 :::
 
 :::story The afternoon the frequency fell, 9 August 2019
-At 4:52 pm a lightning strike hit a transmission line. The line's protection dealt with it, but within seconds the Hornsea One offshore wind farm lost 737 MW and units at Little Barford gas station tripped, a steam turbine (244 MW) and then a gas turbine (210 MW). Some small local generators also switched off. The system was holding fast back-up sized for losing about 1000 MW, its largest single source. The frequency fell to 48.8 Hz, and automatic protection disconnected about 5% of demand: more than a million customers. Trains were badly disrupted. All demand was restored by about 6:30 pm. Ofgem found that the two large power stations had failed to stay connected after the lightning strike. The lessons: several losses can come at once, small generators matter, and critical loads such as railway signalling need their own protection.
+At 4:52 pm a lightning strike hit a transmission line. The line's protection dealt with it, but within seconds the Hornsea One offshore wind farm lost 737 MW and units at Little Barford gas station tripped, a steam turbine (244 MW) and then a gas turbine (210 MW). Some small local generators also switched off. The system was holding fast back-up sized for losing about 1000 MW, its largest single source. The frequency fell to 48.8 Hz, and automatic protection disconnected about 5% of demand: more than a million customers. The network companies restored supplies early the same evening, but the disruption to trains lasted much longer. Ofgem found that the two large power stations had failed to stay connected after the lightning strike. The lessons: several losses can come at once, small generators matter, and critical loads such as railway signalling need their own protection.
 :::
 
 ## Storing energy
@@ -331,12 +331,12 @@ Cheap surplus electricity pumps water uphill; when it is needed, the water runs 
 
 Time \(= 7.0\times10^6 / 385 = 18\,200\,\mathrm{s}\), about 5.0 hours [A1]
 
-**Check.** These are close to the figures for Dinorwig in north Wales, opened in 1984: about 1.8 GW and 9 GWh. Its round trip, pumping up and generating again, returns roughly three quarters of the energy.
+**Check.** These are close to the figures for Dinorwig in north Wales, opened in 1984: 1.73 GW and about 9 GWh. The round trip of a pumped-storage plant, pumping up and generating again, typically returns 75 to 80% of the energy.
 :::
 
 ### Batteries, hydrogen and heat
 
-**Batteries** (mostly lithium-ion) respond in a fraction of a second and have high round-trip efficiency, often 85 to 90%, but cost a lot per kWh stored. A home battery of 13.5 kWh delivering 5 kW runs at \(5/13.5 = 0.37\,\mathrm{C}\) and lasts 2.7 hours.
+**Batteries** (mostly lithium-ion) respond in a fraction of a second and have high round-trip efficiency, often 80 to 90%, but cost a lot per kWh stored. A home battery of 13.5 kWh delivering 5 kW runs at \(5/13.5 = 0.37\,\mathrm{C}\) and lasts 2.7 hours.
 
 **Hydrogen** made by splitting water (electrolysis) can be stored for months in large quantities and burned or used in a fuel cell later. The penalty is the two conversions: with an electrolyser 65% efficient and a generator 55% efficient, only \(0.65 \times 0.55 = 36\%\) comes back.
 
@@ -599,7 +599,7 @@ H: Find the current from \(I = P/V\).
 A: At 132 kV: \(I = 909\,\mathrm{A}\) [M1], loss \(= 909^2 \times 8.0 = 6.61\,\mathrm{MW}\) [A1]
 At 33 kV: \(I = 3636\,\mathrm{A}\) [M1], loss \(= 106\,\mathrm{MW}\) [A1]
 The loss goes as \(I^2\), so quartering the voltage gives sixteen times the loss [B1]; a high voltage with transformers at each end wastes far less [B1].
-Q: [7 marks] ★★ A grid at 50 Hz has 150 GJ of rotational kinetic energy. (a) Find the initial rate of fall of frequency when 1.8 GW of generation is lost. (b) Find the time to fall 0.8 Hz with no response. (c) Explain two ways the operator can limit the fall.
+Q: [7 marks] ★★ A grid at 50 Hz has 150 GJ of rotational kinetic energy. (a) Find the initial rate of fall of frequency when 1.8 GW of generation is lost. (b) Find the time to fall 0.8 Hz with no response. (c) Explain three ways the operator can limit the fall.
 H: Use \(\mathrm df/\mathrm dt = -\Delta P f/(2E_k)\).
 A: (a) \(\dfrac{1.8\times10^9 \times 50}{2 \times 150\times10^9} = 0.30\,\mathrm{Hz\,s^{-1}}\) [M1] [A1]
 (b) \(0.8/0.30 = 2.7\,\mathrm{s}\) [M1] [A1]

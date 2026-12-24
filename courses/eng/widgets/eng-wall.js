@@ -201,10 +201,11 @@
       if (s.dew) {
         ctx.strokeStyle = c.ink; ctx.lineWidth = 1.2; ctx.setLineDash([5, 4]);
         ctx.beginPath(); ctx.moveTo(left, Y(DEW)); ctx.lineTo(w - right, Y(DEW)); ctx.stroke(); ctx.setLineDash([]);
-        ctx.textAlign = 'right';
+        // at the outside end, where the temperature line is usually far below
+        ctx.textAlign = 'left';
         const txt = '12 °C', tw = ctx.measureText(txt).width;
-        ctx.fillStyle = c.card; ctx.fillRect(w - right - tw - 4, Y(DEW) - 15, tw + 4, 13);
-        ctx.fillStyle = c.ink; ctx.fillText(txt, w - right - 2, Y(DEW) - 8);
+        ctx.fillStyle = c.card; ctx.fillRect(left + 2, Y(DEW) - 15, tw + 4, 13);
+        ctx.fillStyle = c.ink; ctx.fillText(txt, left + 4, Y(DEW) - 8);
       }
       // temperature line: air, then each node, then air
       ctx.strokeStyle = c.sc; ctx.lineWidth = 3; ctx.lineJoin = 'round';

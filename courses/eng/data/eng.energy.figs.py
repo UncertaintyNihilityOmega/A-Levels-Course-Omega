@@ -14,7 +14,7 @@ def fig(name, cap, cls="fig small"):
     def d(fn): FIGS[name] = (fn, cap, cls); return fn
     return d
 
-@fig("mix", "Where Britain's electricity came from in 2025, as a percentage of 293.6 TWh generated (Digest of UK Energy Statistics 2026).")
+@fig("mix", "Where the UK's electricity came from in 2025, as a percentage of 293.6 TWh generated (Digest of UK Energy Statistics 2026).")
 def _():
     f = Fig(340, 224, "Bar chart of UK electricity generation in 2025. Gas 31.8 per cent, wind 29.5, bioenergy 14.0, nuclear 12.2, solar 6.9, hydro 1.8, everything else 3.8.")
     x0 = 130

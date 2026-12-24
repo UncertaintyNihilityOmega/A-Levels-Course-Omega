@@ -355,7 +355,7 @@ The steady amplitude divided by the static deflection that the force amplitude w
 :::formula Steady-state response
 \[x = X\sin(\omega t - \varphi) \qquad X = \frac{F_0}{k} \times M\]
 \[M = \frac{1}{\sqrt{(1 - r^2)^2 + (2\zeta r)^2}} \qquad \tan\varphi = \frac{2\zeta r}{1 - r^2}\]
-\(\varphi\) is the **phase lag** of the displacement behind the force, between 0° and 180°.
+\(\varphi\) is the **phase lag** of the displacement behind the force, between 0° and 180°. When \(r > 1\) the tangent is negative and the lag is more than 90°: add 180° to the negative angle your calculator gives.
 :::
 
 :::proof Deriving the response with complex numbers
@@ -585,7 +585,7 @@ The large peak is at once per turn: **out of balance**. Clean the blades and bal
 :::
 
 :::story The wobbling bridge
-London's Millennium Bridge opened on 10 June 2000 with up to 2000 people on it at a time, and began to sway sideways by about 70 mm. Walkers on a swaying deck adjust their steps to keep their balance, and in doing so push in time with the sway, which feeds it. The bridge was closed on 12 June. Engineers fitted 37 viscous dampers, mainly to stop the sideways motion, and 52 tuned mass dampers for vertical motion, and it reopened in February 2002.
+London's Millennium Bridge opened on 10 June 2000 with up to 2000 people on it at a time, and began to sway sideways by about 70 mm. Walkers on a swaying deck adjust their steps to keep their balance, and in doing so push the deck sideways in a way that feeds energy into the sway. The bridge was closed on 12 June. Engineers fitted 37 viscous dampers, mainly to stop the sideways motion, and 52 tuned mass dampers for vertical motion, and it reopened in February 2002.
 :::
 
 :::warn Tacoma Narrows was not simple resonance
@@ -614,7 +614,7 @@ Line 1: \(\dfrac1k = \dfrac{4}{2000}\), so \(k = 500\,\mathrm{N\,m^{-1}}\)
 Line 2: \(\omega_n = \sqrt{500/20} = 5.0\,\mathrm{rad\,s^{-1}}\)
 Line 3: \(f_n = 5.0/2\pi = 0.80\,\mathrm{Hz}\)
 
-**Line 1 is wrong:** the four springs all deflect by the same amount, so they are in parallel, not in series. It loses [M0] [A0]. Lines 2 and 3 use a correct method on the wrong number and would earn follow-through marks.
+**Line 1 is wrong:** the four springs all deflect by the same amount, so they are in parallel, not in series. It earns [M0] [A0]. Lines 2 and 3 use a correct method on the wrong number and would earn follow-through marks.
 
 Correct working: \(k = 4 \times 2000 = 8000\,\mathrm{N\,m^{-1}}\) [M1] [A1]
 \(\omega_n = \sqrt{8000/20} = 20\,\mathrm{rad\,s^{-1}}\) and \(f_n = 3.18\,\mathrm{Hz}\) [M1] [A1]
