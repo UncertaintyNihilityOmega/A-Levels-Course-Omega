@@ -6,7 +6,7 @@
 @summary What A Level English Language is, what you study, how Cambridge International examines it (9093), how it differs from Literature in English, and who it suits. The full course in this guide is planned.
 
 :::why
-**English Language** studies how language works: how texts persuade and inform, how children learn to speak, how English has changed and how it is used around the world. It is a separate A Level from [Literature in English](#about.englit), and you can take either or both.
+**English Language** studies how language works: how texts persuade and inform, how children learn to speak, how English has changed and how it is used around the world. It is a separate A Level from [Literature in English](#englit.overview), and you can take either or both.
 :::
 
 ## What you study

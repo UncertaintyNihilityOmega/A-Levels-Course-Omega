@@ -6,7 +6,7 @@
 @summary What A Level Literature in English is, what you study, how Cambridge International examines it (9695), how it differs from English Language, and who it suits. The full course in this guide is planned.
 
 :::why
-**Literature in English** studies poetry, prose and drama closely and asks how writers make meaning. It is a separate A Level from [English Language](#about.englang), and you can take either or both.
+**Literature in English** studies poetry, prose and drama closely and asks how writers make meaning. It is a separate A Level from [English Language](#englang.overview), and you can take either or both.
 :::
 
 ## What you study
