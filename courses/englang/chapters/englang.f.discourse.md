@@ -80,7 +80,7 @@ A word that points outside the text, to something in the situation or in shared 
 The thing referred back to is the **antecedent**. A chain of words that all point to one thing (*a greyhound … he … the poor animal … him*) is a **reference chain**.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 345 225" role="img" aria-label="Three kinds of reference. Anaphoric: in Zara came in. She sat down, an arrow runs from She back to Zara. Cataphoric: in When it arrived, the parcel was wet, an arrow runs from it forward to the parcel. Exophoric: in Look at that, an arrow runs from that out of the sentence to a box labelled something in the room."><text class="tb" x="20" y="16">anaphoric: looks back</text><text class="tl" x="20" y="60">Zara</text><text class="tl" x="62" y="60">came in.</text><text class="tl" x="150" y="60">She</text><text class="tl" x="182" y="60">sat down.</text><path class="c1" fill="none" d="M161 44 C 140 22, 60 22, 37 44" marker-end="url(#ah)"/><text class="tb" x="20" y="94">cataphoric: looks forward</text><text class="tl" x="20" y="136">When</text><text class="tl" x="66" y="136">it</text><text class="tl" x="88" y="136">arrived,</text><text class="tl" x="166" y="136">the parcel</text><text class="tl" x="248" y="136">was wet.</text><path class="c1" fill="none" d="M72 122 C 96 98, 170 98, 198 122" marker-end="url(#ah)"/><text class="tb" x="20" y="174">exophoric: looks outside the text</text><text class="tl" x="20" y="205">Look at</text><text class="tl" x="84" y="205">that</text><text class="tl" x="112" y="205">!</text><path class="c1" fill="none" d="M126 200 L 166 200" marker-end="url(#ah)"/><rect class="fp ln dash" x="176" y="184" width="160" height="32" rx="6"/><text class="tl" x="256" y="205" text-anchor="middle">something in the room</text></svg><figcaption>Anaphoric and cataphoric words find their meaning elsewhere in the text. Exophoric words find it in the world around the speakers.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 345 225" role="img" aria-label="Three kinds of reference. Anaphoric: in Zara came in. She sat down, an arrow runs from She back to Zara. Cataphoric: in When it arrived, the parcel was wet, an arrow runs from it forward to the parcel. Exophoric: in Look at that, an arrow runs from that out of the sentence to a box labelled something in the room."><text class="tb" x="20" y="16">anaphoric: looks back</text><text class="tl" x="20" y="60">Zara</text><text class="tl" x="52" y="60">came in.</text><text class="tl" x="150" y="60">She</text><text class="tl" x="177" y="60">sat down.</text><path class="c1" fill="none" d="M161 44 C 140 22, 60 22, 37 44" marker-end="url(#ah)"/><text class="tb" x="20" y="94">cataphoric: looks forward</text><text class="tl" x="20" y="136">When</text><text class="tl" x="66" y="136">it</text><text class="tl" x="88" y="136">arrived,</text><text class="tl" x="166" y="136">the parcel</text><text class="tl" x="248" y="136">was wet.</text><path class="c1" fill="none" d="M72 122 C 96 98, 170 98, 198 122" marker-end="url(#ah)"/><text class="tb" x="20" y="174">exophoric: looks outside the text</text><text class="tl" x="20" y="205">Look at</text><text class="tl" x="84" y="205">that</text><text class="tl" x="112" y="205">!</text><path class="c1" fill="none" d="M126 200 L 166 200" marker-end="url(#ah)"/><rect class="fp ln dash" x="176" y="184" width="160" height="32" rx="6"/><text class="tl" x="256" y="205" text-anchor="middle">something in the room</text></svg><figcaption>Anaphoric and cataphoric words find their meaning elsewhere in the text. Exophoric words find it in the world around the speakers.</figcaption></figure>
 :::
 
 Anaphora does the everyday work. Cataphora creates a small delay: the reader meets a pointer before the thing, and reads on to find it. A news story may begin *He has never owned a car, but Rashid Omar has mended more than a thousand*. Exophora assumes that the reader can see what the writer sees. Adverts and speeches use it to make you feel present.
@@ -263,6 +263,19 @@ Whole texts, like paragraphs, have shapes. Recognise them and you can describe s
 
 For narrative, the best known model is **Freytag's pyramid**, a rise to a climax and a fall. It is taught with stories in [Imaginative writing](#englang.imaginative).
 
+### What each pattern does
+
+Naming a pattern earns little on its own. Say what the order does for the reader.
+
+- **Problem–solution.** *Your gutters are full of leaves. One afternoon and a ladder will fix that.* The reader is made to feel a need before being offered the answer, which is why adverts and charity leaflets like it. Ask who decided that this is a problem.
+- **General to particular.** *Cities are getting hotter. In Karim's street, the tar softened last July.* A large claim is followed by a case that makes it believable. The reverse order, from the case to the claim, lets a writer win sympathy first and argue second.
+- **Chronological.** *We left at six. By nine the road had vanished.* Time supplies the links, so the reader follows easily. Look for where the writer speeds up, slows down or jumps.
+- **List.** *Three reasons to keep a diary: memory, honesty, company.* Items sit side by side, and the reader can skim. The order still matters: the last item is often the one the writer cares about.
+- **Comparison.** *The old pool was cold and free; the new one is warm and costs five pounds.* Each thing is judged against the other. It may move point by point or thing by thing, and the choice of points can tilt the verdict.
+- **Dialectical.** *Phones should be banned in class. Yet a pupil who reads slowly may rely on one. A rule with exceptions is better than a ban.* A view meets its opposite and the writer weighs them. It suits an argument that wants to seem fair.
+
+Narrative and the inverted pyramid are treated below. Many texts combine patterns: a leaflet may be problem–solution as a whole and a list inside one part. Say which pattern governs the whole, and where another appears.
+
 ### The inverted pyramid
 
 A news reporter does not know where you will stop reading. So the story puts what matters most at the top, and each paragraph after it matters less.
@@ -381,7 +394,7 @@ A **serif** typeface has small strokes at the ends of letters and is often chose
 :::
 
 :::warn Graphology is not orthography
-**Graphology** is how the page looks. **Orthography** is how words are spelt. On Paper 3, mixing them up is a known weakness: the long s in an old text is a matter of spelling and print, and a column layout is graphology. See [spelling, print, grammar and sound](#englang.change.grammar).
+**Graphology** is how the page looks. **Orthography** is how words are spelt. On Paper 3, mixing them up is a known weakness: an old spelling such as *musick* is orthography, while a column layout or a large headline is graphology. See [spelling, print, grammar and sound](#englang.change.grammar).
 :::
 
 :::exam Only what is on the page
@@ -548,7 +561,7 @@ A: Closer to speech: it assumes shared context (where the writer is going), uses
 
 :::try Exam practice ★ to ★★★
 Q: [3 marks] ★ Identify three cohesive ties in Extract 2.
-A: ‘it’ refers back to ‘The new garden’ [AO1]. ‘Some’ and ‘others’ are substitutes for groups of pupils [AO1]. ‘and’ adds the third group, and ‘Some … others … a few’ is a list that divides the pupils [AO1].
+A: ‘it’ refers back to ‘The new garden’ [AO1]. ‘Some’ stands for *some pupils*, with the noun left out (ellipsis), and ‘others’ works as a substitute for another group of them [AO1]. ‘and’ adds the third group, and ‘Some … others … a few’ is a list that divides the pupils [AO1].
 
 Q: [4 marks] ★★ How is the narrator of Extract 3 presented as unreliable?
 H: What does the narrator insist on before we know what happened?

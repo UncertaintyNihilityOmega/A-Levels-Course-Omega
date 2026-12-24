@@ -146,7 +146,7 @@
       });
       return order.map(function (c) {
         if (k === 'R') return c + ' → ' + by[c].join(' → ');
-        return c + ': ' + by[c].join(' → ') + (by[c].length > 1 ? '' : ' (tied to the words around it)');
+        return c + ': ' + by[c].join(' → ') + (by[c].length > 1 ? '' : k === 'Rp' ? ' (repeats a word used earlier)' : ' (tied to the words around it)');
       });
     }
 

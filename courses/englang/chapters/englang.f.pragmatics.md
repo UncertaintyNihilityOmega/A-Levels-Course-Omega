@@ -210,6 +210,8 @@ A speaker can also **opt out**, announcing that they will not cooperate fully: *
 1. What did the listener expect? 2. What did they get, in the exact words? 3. What are they meant to infer? 4. What does the speaker gain by not saying it outright?
 :::
 
+**The problem with the theory.** The maxims are broad, and one reply can often be described under two of them, as with Sanjay's answer in (c). The theory also does not say how strongly speakers in every culture or setting expect each one: how much information is polite to give, for example, varies a great deal. And not all talk is cooperative. A speaker under cross-examination may give as little as possible on purpose. So use Grice to explain a gap you can show, and not as a list of rules that people ought to follow.
+
 ## Doing things with words: speech acts
 
 *I promise I'll be there.* This sentence does not describe a promise. Saying it **is** the promise. The philosopher J. L. Austin explored sentences like this in lectures published as *How to Do Things with Words* (1962). Apologising, warning, naming, betting and thanking are all actions that can be done by speaking.
@@ -264,6 +266,8 @@ You met this gap between form and use in [Phrases, clauses and sentences](#engla
 | *There's a draught.* | declarative | a hint: the door is not even mentioned |
 
 Indirectness costs extra words and risks being missed. People pay that price for a reason, and the reason is the subject of the next section.
+
+**The limits of the idea.** One utterance can do several things at once: *I'll be watching you* may be a promise to a nervous swimmer and a threat to a thief. The five types overlap, and no sentence carries its force written on it. You can name the act only after looking at who says it, to whom, and what happens next. In a transcript, the listener's reply is often your best evidence of how an utterance was taken.
 
 ## Face and politeness
 
