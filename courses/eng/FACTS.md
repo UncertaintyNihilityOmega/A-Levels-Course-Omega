@@ -522,4 +522,4 @@ Generated from packages/*.md by data/outcomes.py (run it after changing a packag
 4. Use a failure mode and effects analysis and a simple fault tree. (first-year design)
 5. Explain redundancy, fail-safe, interlocks, safety factors and defence in depth. (C, first-year design)
 6. Discuss social, moral and environmental responsibility: sourcing, planned obsolescence, inclusivity. (D 3.1, 3.2)
-7. Apply the four ethical principles of the engineering profession to a case. (UK-SPEC, D 3.4)
+7. Apply the five ethical principles of the engineering profession to a case. (UK-SPEC, D 3.4) Source: Statement of Ethical Principles, February 2026 (engc.org.uk): honesty and integrity; responsibility to society; accuracy and rigour; leadership and communication; responsibility for the future of technology, society and the environment. Earlier versions had four.

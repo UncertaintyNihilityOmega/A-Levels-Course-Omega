@@ -14,3 +14,5 @@ Engine bugs, new block types, design changes, or anything that needs another cou
 
 - [x] 2026-12-24 · `W.sliderNum`: when a typed number is outside min–max, put the limited value in the box on `change` (when the reader leaves it) · the widget uses the limit but the box keeps the typed number, so in eng-sampling a typed 50 Hz stays on show while the graphs use 20 Hz. It affects every widget with typed values.
   Organizer: done in the engine, for all courses. On leaving the box, a number outside min–max becomes the limit and an empty box goes back to the slider's value. Tried in eng-sampling: a typed 50 becomes 20.
+- [x] 2026-12-24 · FACTS.md and P15 outcome 7 said "four ethical principles" (from the P15 Writer) · the statement was revised in February 2026.
+  Organizer: checked in the published PDF: five principles, as eng.safety teaches. FACTS.md and P15.md corrected; one wording slip ("lift eyes") fixed in eng.safety.
