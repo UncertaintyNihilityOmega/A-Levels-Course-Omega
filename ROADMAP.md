@@ -1,9 +1,9 @@
 # ROADMAP: build queue and current state
 
 ## Now
-- Automatic runs: the schedule is on (seen enabled in the app at the Dec 23 21:32 UTC run, after the pause earlier that
-  day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
-  `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
+- Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
+  Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
+  mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters). P19 is written, not reviewed.
   Readers have read eng.what, eng.routes and eng.maths to eng.university (READER.md); no open fixes, no agent running.
