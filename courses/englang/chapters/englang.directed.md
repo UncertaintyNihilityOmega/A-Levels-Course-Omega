@@ -9,7 +9,7 @@
 Question 1(a) is the only place on Paper 1 where you write something of your own, and it is short. Every word has to do a job. The skill also comes back in Paper 2 and in your own life: a complaint, a letter to a paper, a speech, a post that has to persuade somebody who is busy.
 :::
 
-**Before you start:** this chapter uses [register](#englang.f.meaning), [sentence types](#englang.f.sentences), [modality](#englang.f.verbs) and the idea of an [audience](#englang.skills). The forms of persuasive writing are taught in [Persuasive texts](#englang.text.persuade), and close analysis of an article in [Analysing texts](#englang.analysis).
+**Before you start:** this chapter uses [register](#englang.f.meaning), [sentence types](#englang.f.sentences), [modality](#englang.f.verbs) and the idea of an [audience](#englang.skills). The forms of persuasive writing are taught in [Texts that persuade](#englang.text.persuade), and close analysis of an article in [Analysing texts](#englang.analysis).
 
 :::try Warm-up
 Q: What is the register of a text, in one sentence? (#englang.f.meaning)
@@ -64,7 +64,7 @@ Underline five things in the task.
 2. **Writer's role**: who are you? Sometimes named; if not, choose a believable one.
 3. **Reader**: who will read it, and what do they already know, want and fear?
 4. **Purpose**: the verb in the task (*urge*, *explain*, *persuade*, *report*, *reflect*), and anything it asks you to include.
-5. **Length**: 150–200 words. That is three or four short paragraphs.
+5. **Length**: 150–200 words. That is three to five short paragraphs.
 :::
 
 :::eg Decoding a task
@@ -140,17 +140,20 @@ There are three moves that turn a source line into your own.
 | Move | Source line | Reshaped for the email to Ms Haddad |
 |---|---|---|
 | **Compress**: say in a clause what took a paragraph | paragraph 5, five sentences about the bus | *Since the night bus was withdrawn, many wait eighty minutes to get home.* |
-| **Change viewpoint**: speak as your writer, to your reader | ‘The people are not watched at all.’ | *Your staff have no warm room to go to.* |
-| **Turn a fact into a reason**: show what it means for this reader | ‘could, presumably, share the cost’ | *Sharing a van with the fish market would halve the cost.* |
+| **Change viewpoint**: speak as your writer, to your reader | ‘The people are not watched at all.’ | *The people who work in your building have no warm room to go to.* |
+| **Turn a fact into a reason**: show what it means for this reader | ‘could, presumably, share the cost’ | *The fish market has the same problem, so you might not have to pay for a van alone.* |
 
-Notice the third row. A careless reshaping claims more than the source says: the article says the fish market *could, presumably,* share; *would halve* invents a figure. Keep the certainty the source gives you, and change the words.
+Two kinds of accuracy matter here.
+
+- **Keep the certainty the source gives you.** The article says that the fish market *could, presumably,* share the cost. *You might not have to pay alone* is fair. *Sharing would halve the cost* invents a figure.
+- **Keep people in their real roles.** Sollis Estates **owns** the market. The article never says that it employs the people who work there, and it tells us that Nkechi Obiora runs a stall of her own. A careful email asks the owner to look after the building's *night workers*; *your staff* is a guess.
 
 :::eg Lifting and reshaping
 **Source:** ‘The great doors stand open for the lorries, so the night wind walks straight through’
 
 **Lifted:** *The great doors stand open for the lorries, so the night wind walks straight through.* The words are the journalist's, and the personified wind sounds odd in a business email.
 
-**Half reshaped:** *The doors are open for lorries so the wind walks through them.* One word has been added and the odd image kept.
+**Half reshaped:** *The doors are open for lorries so the wind walks through them.* A few small words have changed, but the order and the odd image are still the journalist's.
 
 **Reshaped:** *Because the hall is open to the loading bay all night, the people inside are never out of the wind.* The fact is kept, the image is gone, and the sentence is now about **people**, which is what the reader needs to act on.
 :::
@@ -182,7 +185,7 @@ A [convention](#englang.analysis) is a feature that readers expect because texts
 | Form | Opening signal | Shape | Closing signal |
 |---|---|---|---|
 | Email or letter | subject line or address; *Dear* + name | short paragraphs; request early | sign-off and name |
-| Letter to an editor | *Dear Editor* or *Sir* | one issue, one argument, a public reader | *Yours faithfully* and name |
+| Letter to an editor | *Dear Editor* | one issue, one argument, a public reader | *Yours faithfully* and name |
 | Leaflet section | heading (and subheadings) | short blocks, lists, *you* | a call to act, with a detail |
 | Diary entry | a date, sometimes a time | *I*, fragments allowed, shifts of thought | a thought left open |
 | Speech opening | greeting and a hook | signposts, repetition | a turn into the main argument |
@@ -206,7 +209,7 @@ Register depends on the reader and the purpose. Decide it before you write, and 
 
 | Too informal | About right for a director | Too formal |
 |---|---|---|
-| *Your market is freezing and that's not on.* | *The market is very cold, and your night staff have nowhere warm to go.* | *It has come to our notice that the thermal conditions obtaining at the premises are suboptimal.* |
+| *Your market is freezing and that's not on.* | *The market is very cold, and the night workers have nowhere warm to go.* | *It has come to our notice that the thermal conditions obtaining at the premises are suboptimal.* |
 
 A formal register is not a long one. The right-hand version sounds like a machine and hides the problem.
 
@@ -276,16 +279,7 @@ Two hundred words is very little. A plan keeps you from spending half of them on
 4. **Close**: a specific, small next step and a polite or memorable last line. About 35 words.
 :::
 
-For a greeting and sign-off add about ten words. The four numbers add to 190, which leaves a margin. In the 22 minutes we suggest: **5 to plan**, **14 to write**, **3 to check**.
-
-The plan for the email, in note form, takes about two minutes:
-
-| Move | Note |
-|---|---|
-| Open | customer; ask for warmth and a safe way home |
-| Point 1 | cold: flowers protected, people not; canteen locked October |
-| Point 2 | bus cut: eighty minutes; dark walk |
-| Ask and close | one room; lights; shared van; ask to meet |
+The four numbers add to 190, so the greeting and the sign-off have to be short. In the 22 minutes we suggest: **5 to plan**, **14 to write**, **3 to check**. A plan in note form is enough: you will see the one for the email to Ms Haddad just before the four answers below.
 
 :::warn Do not pour in every fact
 A detail earns its place by making your reader more likely to act. Three well-chosen facts persuade more than eight.
@@ -335,7 +329,7 @@ A first draft is often too long. Cutting is a skill, and it usually improves the
 **Line 5** (22 words to 18): the article needs no introduction.
 
 - Before: *Your article explains that until April there was a night bus, the number 14, which stopped just after most shifts had finished.*
-- After: *Until April, the number 14 night bus stopped at the market gate ten minutes after most shifts ended.*
+- After: *Until April, the number 14 bus reached the market gate ten minutes after most of the workers finished.*
 
 **Line 6** (23 words to 23): give the figures and drop the explaining phrases.
 
@@ -345,7 +339,7 @@ A first draft is often too long. Cutting is a skill, and it usually improves the
 **Line 7** (21 words to 11): state the fact and let the reader feel the danger.
 
 - Before: *Some of them walk past warehouses where the lights have not worked since summer, which is obviously very dangerous for anybody.*
-- After: *Along that road, the street lights have been out since summer.*
+- After: *That road has been without working street lights since the summer.*
 
 **Line 8** (10 words to 7): one short sentence is enough.
 
@@ -362,15 +356,15 @@ A first draft is often too long. Cutting is a skill, and it usually improves the
 - Before: *It could bring back the night bus, or it could think about running a small shuttle that leaves at the end of the shift.*
 - After: *It could restore the number 14, or fund a small shuttle that leaves when the shift ends.*
 
-**Line 11** (20 words to 18): say it once.
+**Line 11** (20 words to 18): say it once, and stop leaning on the journalist's wording (*keeps the same hours*).
 
 - Before: *The fish market next door keeps the same hours, so it might be possible to share the cost between them.*
-- After: *The fish market next door keeps the same hours and could, presumably, share the cost of a van.*
+- After: *The fish market next door works the same hours and might well split the cost of a van.*
 
 **Line 12** (28 words to 27): turn a complaint into a fact.
 
 - Before: *I would also like to say that the owners should not be allowed to do nothing, because the cold is serious too and they have locked the canteen.*
-- After: *The market's owners have a duty too. Since October the canteen, the only heated room on the site, has been locked, while porters work beside open doors.*
+- After: *The market's owners have a duty too. Since October there has been no heated room on site, although porters and stem-strippers work beside open doors all night.*
 
 **Line 13** (24 words to 18): end on an image and an action.
 
@@ -382,7 +376,7 @@ A first draft is often too long. Cutting is a skill, and it usually improves the
 - Before: *Yours faithfully, Sam Okafor*
 - After: *Yours faithfully, Sam Okafor*
 
-Put the "after" lines together and you have the letter. It is shorter, firmer and better. The cuts came from five habits: announcing that you are writing; reporting your own feelings; using long phrases for one idea (*in order to*); adding *really*, *very*, *actually*; and explaining what the reader can see for themselves.
+Put the "after" lines together and you have the letter. It is shorter, firmer and better. The cuts came from five habits: announcing that you are writing; reporting your own feelings; using long phrases for one idea (*in order to*); adding *really*, *very*, *actually*; and explaining what the reader can see for themselves. One thing in the letter is not in the article: that the council runs the buses. A local reader would know who runs them, so this small invention fits the writer's role.
 
 :::tip Cut in this order
 Whole sentences that say nothing new, then phrases (*in order to* becomes *to*), then single words. If you are under 150, you have the opposite problem: add a **reason**, a **detail** or a **next step**, never a repeat.
@@ -535,7 +529,7 @@ First list five habits of the original. Then copy the **habits**, not the senten
 >
 > At a quarter past four, Beni Adeyemo is folding her three hundredth sheet. She does not look at it. After twelve years, she says, your eyes give up on white and your hands take over, finding corners in the dark of the folding table.
 >
-> The laundry is a small weather system in a basement. Steam rolls off the presses, trolleys rumble past like short trains, and the air tastes of hot cotton. Somewhere above, three hundred people are asleep on what left this room an hour ago.
+> The laundry is a small weather system in a basement. Steam rolls off the presses, trolleys rumble past like short trains, and the air tastes of hot cotton. Somewhere above, eight wards are asleep on what left this room an hour ago.
 >
 > The linen is treated beautifully. It is washed, pressed, counted by a sensor, wrapped and labelled. The women are counted by nothing. Their only break room became a store for old monitors in May.
 >
@@ -640,7 +634,7 @@ Now the whole task, with a plan and one answer at each level from 2 to 5. Every 
 > Yours sincerely,
 > Sam Okafor
 
-**AO1: 4 out of 5.** Detailed, accurate understanding: the doors, the date, the fish market. The features of a formal email are used well.
+**AO1: 4 out of 5.** Detailed understanding: the doors, the date, the fish market. The features of a formal email are used well. One detail is assumed and not read: *your night staff* makes the company their employer, although the article says only that it owns the market.
 
 **AO2: 4 out of 5.** Effective and accurate. The two-part structure is easy to follow, and a likely objection is answered. It is not quite Level 5 because the argument is a tidy list: nothing in it makes the company's own behaviour the reason, and the closing line could end any email.
 
@@ -654,7 +648,7 @@ Now the whole task, with a plan and one answer at each level from 2 to 5. Every 
 >
 > Dear Ms Haddad,
 >
-> I buy for my shop at Calder Lane every Friday, and I am writing to ask for something modest: somewhere warm, and a safe way home, for your overnight workers.
+> I buy for my shop at Calder Lane every Friday, and I am writing to ask for something modest: somewhere warm, and a safe way home, for the people who work there overnight.
 >
 > Your company already knows how to protect what is delicate. Its cold rooms keep flowers at exactly three degrees and sound an alarm if that changes. The people who carry them have had nowhere heated to go since the canteen was locked in October.
 >
@@ -667,7 +661,7 @@ Now the whole task, with a plan and one answer at each level from 2 to 5. Every 
 > Yours sincerely,
 > Sam Okafor
 
-**AO1: 5 out of 5.** The writer has understood more than the facts: the article's argument (care for flowers, not for people) is turned on the company. The writer sees that lights on the road to the station are probably not the company's to repair (so it is asked to *press the council*), that the fish market has the same hours and that traders are filling a gap.
+**AO1: 5 out of 5.** The writer has understood more than the facts: the article's argument (care for flowers, not for people) is turned on the company. The writer treats the company as the owner of the building, not as the workers' employer, and sees that lights on the road to the station are probably not the company's to repair (so it is asked to *press the council*), that the fish market has the same hours and that traders are filling a gap.
 
 **AO2: 5 out of 5.** Wide range, accurate, and fully shaped to the reader: a subject line that is a polite challenge, a *modest* request before the problems, a triad of actions, a final picture of the van. There is no threat, and every sentence urges.
 
@@ -701,7 +695,7 @@ This is about **Level 2** for both objectives. The sentences are accurate becaus
 >
 > Dear Ms Haddad,
 >
-> I am a customer at Calder Lane, and I am writing about something that your screens cannot measure: how cold your night workers are.
+> I am a customer at Calder Lane, and I am writing about something that your screens cannot measure: how cold the night workers are.
 >
 > Your cold rooms protect flowers to the degree. Since the canteen was locked in October, however, the people who handle them have had nowhere heated to rest. Would you open one room for them, with a heater and a kettle?
 >
@@ -738,7 +732,7 @@ Two new texts, four tasks. Both were written for this course. Give yourself 22 m
 
 **7** Parents are divided too. Some have written to thank the school, saying that their children talk more at home. Others worry that they cannot reach a child in an emergency, although the office can pass on a message within a few minutes. One father, who prefers not to be named, says the rule treats sixteen-year-olds like children. His daughter, he adds, thinks it is wonderful and will not admit it.
 
-**8** On the last day of term, Mrs Dhillon watched a boy who usually sat alone being taught a card trick by two girls from the year above. She is not sentimental about it. “Maybe he'd have been taught it anyway,” she says. “Maybe not.” The boy asked for the trick again the next day. She saw that too, and she did not need a phone to record it.
+**8** In the last week of term, Mrs Dhillon watched a boy who usually sat alone being taught a card trick by two girls from the year above. She is not sentimental about it. “Maybe he'd have been taught it anyway,” she says. “Maybe not.” The boy asked for the trick again the next day. She saw that too, and she did not need a phone to record it.
 :::
 
 :::text Text C: an item from a community newsletter about a river clean-up
@@ -756,16 +750,16 @@ Our next session is the second Saturday of next month, again at the footbridge a
 :::try Practice task 1
 Q: [10 marks] ★★★ Read Text B. You are a student on the school council. Write the opening of your speech to the council, arguing that the phone-free lunch should continue with one change. Use 150–200 words.
 H: Your listeners are students and staff who know the rule. Do not explain it at length.
-H: Choose one change the article suggests or supports: a marked corner, or an exception for people with a good reason.
-A: **Possible points.** *Form:* greeting, a hook, spoken rhythm, a clear position, a signpost. *Use of the text:* louder canteen, faster queue, fewer fights about photographs, the friend abroad, the committee. *Change:* a narrow exception or a marked corner.
+H: Choose one change the article suggests or supports: a marked corner, or a fair way to ask for an exception. Read paragraph 2 again first: two exceptions exist already.
+A: **Possible points.** *Form:* greeting, a hook, spoken rhythm, a clear position, a signpost. *Use of the text:* louder canteen, faster queue, fewer fights about photographs, the friend abroad, the committee. *Change:* a fair way to ask for an exception, or a marked corner. Asking for an exception for the translators would show that you had missed paragraph 2: they have one.
 
 **Model answer (Level 5):**
 
-> Good afternoon, everyone. Stand at the canteen door at five past twelve and you will hear something we had nearly lost: noise. Chairs, forks, a card game, somebody singing badly. That is what lunch sounds like when we are actually in it.
+> Good afternoon, everyone. Stand at the canteen door at five past twelve and you will hear something we had nearly lost: each other. Arguing over cards. Laughing with our mouths full. Murdering a song. That is what lunch sounds like when we are actually in it.
 >
 > I want the pouches to stay. Food is served faster, and fewer students now end up in Mr Obi's office because of a photograph nobody wanted taken. Those are small gains, and I will not pretend they prove anything about exam results.
 >
-> But a rule that treats everyone the same can be unfair to the few. For some of us, lunch is the only hour when a friend in another time zone is awake. Some students translate for parents at work. So I am asking for one change: an exception, agreed with a member of staff, for students with a real reason.
+> But a rule that treats everyone the same can be unfair to the few. For some of us, lunch is the only time a friend abroad is awake. The school already bends for medical needs and, once it had heard about them, for three students who translate for their parents. So I am asking for one change: a proper way for anyone with a real reason to ask.
 >
 > Not a corner of phones. Not a loophole for anyone who is bored. A door for the people who need it. Let me explain why that would work.
 
@@ -773,14 +767,14 @@ A: **Possible points.** *Form:* greeting, a hook, spoken rhythm, a clear positio
 :::
 
 :::try Practice task 2
-Q: [10 marks] ★★★ Read Text B. Write a diary entry by Mrs Dhillon at the end of the last day of term. Use 150–200 words.
+Q: [10 marks] ★★★ Read Text B. Write a diary entry by Mrs Dhillon on the evening after she sees the card trick. Use 150–200 words.
 H: She sees the canteen and hears students. Which facts would she know from her own day?
 H: Her voice is practical and a little dry. Avoid speeches.
-A: **Possible points.** *Voice:* first person, plain, dry, tired. *Knows:* noise, queue, earplugs, pouches, the boy and the card trick. *Does not say:* exam results, what the head said to the reporter.
+A: **Possible points.** *Voice:* first person, plain, dry, tired. *Knows:* noise, queue, earplugs, pouches, the boy and the card trick. *Does not say:* exam results, what the head said to the reporter, or that the boy asked for the trick again: that happens the next day.
 
 **Model answer (Level 5):**
 
-> Friday, end of term. Feet up at last.
+> Tuesday. Three more days of term. Feet up at last.
 >
 > I said in September that the noise would kill me. It has not, but it has had a good go. Thirty-odd at a table, all talking at once, and somebody who thinks he can sing. I keep the earplugs in my apron just to feel prepared.
 >
@@ -790,7 +784,7 @@ A: **Possible points.** *Voice:* first person, plain, dry, tired. *Knows:* noise
 >
 > Would it have happened anyway? Could be. I am not going to claim a miracle over a deck of cards.
 >
-> Still, I hope he asks them again after the holiday. I will be watching from the hatch.
+> Still, I hope he asks them again tomorrow. I will be watching from the hatch.
 
 **How to mark yourself.** AO1: did she know only what she could know? AO2: is there a clear voice, natural fragments and a real shape (arrival, complaint, moment, thought)?
 :::
@@ -842,7 +836,7 @@ A: **Possible points.** *Form:* subject, greeting by role or name, request early
 >
 > I volunteered at last Saturday's clean-up, and I am writing about something that carries your name and ended up in our stream.
 >
-> We pulled out eleven trolleys, nine of them carrying Pennyfield's logo. I am not suggesting that your staff put them there. But once in the water they catch branches and plastic, and after heavy rain the path floods. Removing just two took three adults and a rope an hour.
+> We pulled out eleven trolleys, nine of them carrying Pennyfield's logo. I am not suggesting that your staff put them there. But once in the water they trap whatever floats past, and the next downpour ends up on the path. It took three of us an hour, with a rope, to free just two.
 >
 > Would you consider two things? First, a coin lock or a wheel lock on trolleys that leave the car park. Second, a van from your store to collect what we pull out at our next session, on the second Saturday of next month.
 >
@@ -907,7 +901,7 @@ A: AO1 rewards understanding, shown by choosing well. Listing that Teo has carri
 ? Which opening fits an email to a director?
 - *Hey, so I read this thing.*
 - *O Sir, most honoured Sir, I beg leave to trouble you.*
-+ *Dear Ms Haddad, I am writing about your night staff.*
++ *Dear Ms Haddad, I am writing about the people who work at Calder Lane at night.*
 - *HELLO EVERYONE!*
 > Formal, direct and named.
 

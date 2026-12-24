@@ -92,7 +92,7 @@ Here is the article from [Directed response](#englang.directed), printed again i
 
 Dear Ms Haddad,
 
-**1** I buy for my shop at Calder Lane every Friday, and I am writing to ask for something modest: somewhere warm, and a safe way home, for your overnight workers.
+**1** I buy for my shop at Calder Lane every Friday, and I am writing to ask for something modest: somewhere warm, and a safe way home, for the people who work there overnight.
 
 **2** Your company already knows how to protect what is delicate. Its cold rooms keep flowers at exactly three degrees and sound an alarm if that changes. The people who carry them have had nowhere heated to go since the canteen was locked in October.
 
@@ -151,7 +151,7 @@ The last row is the surprising similarity, and it is where the best answers go f
 :::eg Choosing rows
 **A weak choice:** *The article has nine paragraphs and my email has five.* True, and it says nothing.
 
-**A good choice:** *The article holds back its list of fixes until paragraph 8, whereas my email puts its requests in the fourth of five paragraphs, after only two problems.* A difference with a reason: a magazine reader can wait to the end, a director must see the request early.
+**A good choice:** *The article holds back its list of fixes until paragraph 8, whereas my email makes its request in the first sentence and returns to it, in detail, in paragraph 4.* A difference with a reason: a magazine reader can wait to the end, a director must see the request early.
 :::
 
 ## Step 3: paragraph by topic
@@ -358,7 +358,7 @@ A single idea (who is made responsible) organises the paragraph, pronouns and ve
 
 ## A full model answer
 
-The model answer below is about 540 words long. In the margin notes, look for where AO1 (understanding, comparatively) and AO3 (analysis and comparison) are earned.
+The model answer below is about 570 words long. In the margin notes, look for where AO1 (understanding, comparatively) and AO3 (analysis and comparison) are earned.
 
 :::eg Compare your email with the feature article, analysing form, structure and language (15 marks)
 > The article and my email defend the same people with the same central contrast, between flowers that are cared for and workers who are not. The difference lies in their readers. The feature asks a weekend public to notice, while the email asks one director to act, and that single difference shapes their form, structure and language.
@@ -373,11 +373,11 @@ The model answer below is about 540 words long. In the margin notes, look for wh
 
 **Margin · AO3:** structure compared by order and reason, with the same remedies traced across both. **AO1:** clear grasp of the article's sequence.
 
-> Address shows the same divide. The article's *you*, in ‘if you have bought a bunch of anything’, makes every reader a participant, although none of them can reopen a canteen. My email's *you* is one person with that power, and the possessive ‘your overnight workers’ makes the staff her concern. The journalist, meanwhile, quotes the owners at arm's length, in ‘values everyone who uses the site’, and follows it with the dry ‘She did not say when.’ My email avoids accusation altogether.
+> Address shows the same divide. The article's *you*, in ‘if you have bought a bunch of anything’, makes every reader a participant, although none of them can reopen a canteen. My email's *you* is one person with that power, and it begins from praise: ‘Your company already knows how to protect what is delicate’ turns her own good practice into a reason to do more. The journalist, meanwhile, quotes the owners as ‘reviewing the use of space’ and adds the dry ‘She did not say when.’ My email avoids that tone, since a reader who feels accused rarely agrees.
 
-**Margin · AO3:** pronouns analysed across both, with an effect on each reader. **AO1:** understands the article's irony about the company.
+**Margin · AO3:** pronouns analysed across both, with an effect on each reader. **AO1:** understands the article's irony about the company, and why the email cannot afford it.
 
-> Evidence differs too. The article persuades through voices and detail: Teo's ‘Red is heavy’, Amina's blunt ‘It was’ and exact times such as ‘ten to six’. These make the reader feel present. My email keeps only two figures, ‘three degrees’ and ‘eighty minutes’, and offers the sender's own position as a customer who visits ‘every Friday’. A director is more likely to be moved by a customer with something at stake than by a reporter's scene.
+> Evidence differs too. The article persuades through voices and detail: Teo's ‘Red is heavy’, Amina's blunt ‘It was’ and exact times such as ‘ten to six’. Only someone standing in the hall could collect these, so they vouch for the reporter. My email keeps only two figures, ‘three degrees’ and ‘eighty minutes’, and offers the sender's own position as a customer who visits ‘every Friday’. A director is more likely to be moved by a customer with something at stake than by a reporter's scene.
 
 **Margin · AO3:** selection of evidence explained by what each reader needs. **AO1:** the figures are accurate.
 
@@ -389,11 +389,11 @@ The model answer below is about 540 words long. In the margin notes, look for wh
 
 **Margin · AO3:** a conclusion that adds an insight about the two endings rather than repeating the paragraphs.
 
-**The mark.** AO1 5/5: sophisticated comparative understanding of audience, context and features, with both texts treated equally. AO3 10/10: form, structure and language all compared, each difference explained by audience or purpose, and the answer is one argument. At about 540 words it can be written in about 22 minutes after a short plan.
+**The mark.** AO1 5/5: sophisticated comparative understanding of audience, context and features, with both texts treated equally. AO3 10/10: form, structure and language all compared, each difference explained by audience or purpose, and the answer is one argument. At about 570 words it is longer than most people can write in 22 minutes, because it is here to show you every kind of comparison.
 :::
 
 :::tip Your own answer need not be this long
-A shorter answer with four precise comparisons can reach the top level. A longer one that drifts from comparison cannot. In the model, the sentences that compare do the earning.
+About 400 to 450 words is a realistic aim in 22 minutes. An answer of that length with four precise comparisons can reach the top level. A longer one that drifts from comparison cannot. In the model, the sentences that compare do the earning.
 :::
 
 ## Spot the weak answer: one text, then the other
@@ -415,7 +415,7 @@ This is about **Level 2**: some features are picked out, understanding is partia
 
 **The repair, with the same evidence**
 
-> Both texts speak in the first person, but to different effect. The journalist's *I* is a witness who reports what others say, as in ‘I am told’, which lends the account a sense of having been there. The *I* of my email is the one asking: ‘I am writing to ask’ puts the sender's own request at the centre, and ‘I buy for my shop’ gives it a reason to be heard. The article's first figure of speech, a floor that is ‘a meadow that someone has dropped from a great height’, pictures plenty and disorder for readers who have never seen the hall, whereas my email paints no such picture, because its reader owns the building. The article's tone is wry and quietly angry; mine is courteous, using ‘Could you’ and ‘May I’ to ask without accusing.
+> Both texts speak in the first person, but to different effect. The journalist's *I* is a witness who reports what others say, as in ‘he tells me’ and ‘I am told’, which makes clear that the story belongs to the workers. The *I* of my email is the one asking: ‘I am writing to ask’ puts the sender's own request at the centre, and ‘I buy for my shop’ gives it a reason to be heard. The article's metaphor for the floor, ‘a meadow that someone has dropped from a great height’, pictures plenty and disorder for readers who have never seen the hall, whereas my email paints no such picture, because its reader owns the building. The article's tone is wry and quietly angry; mine is courteous, using ‘Could you’ and ‘May I’ to ask without accusing.
 
 The same evidence now compares in every sentence and gives a reason for each difference.
 :::
@@ -461,7 +461,7 @@ Don't tell Mum about the boxes.
 :::eg Two comparative paragraphs
 > The article explains the market to outsiders; my diary assumes it. The journalist introduces Nkechi Obiora as someone who ‘has run a stall for sixteen years’, a fact that a stranger needs. In the diary she is simply ‘Mrs Obiora’, who comes ‘like she does’. This familiarity follows from the audience: a writer does not explain her own workplace to herself, and the reader of the diary must work to follow, which makes it feel private.
 
-> Both texts use the furniture joke, but to different ends. The article reports it in the third person, telling the reader that Amina ‘remarks without smiling’ that it is now the warmest thing at the market, which frames the line as evidence of the workers' wit. In the diary the same thought is compressed into ‘being warm’, with no one to smile at. The joke becomes a small grievance that she keeps returning to, so that the diary shows the cold as something lived rather than described.
+> Both texts use the furniture joke, but to different ends. The article reports it in the third person, telling the reader that Amina ‘remarks without smiling’ that it is now the warmest thing at the market, which frames the line as evidence of the workers' wit. In the diary the same thought is compressed into ‘being warm’, with no one to smile at. The joke becomes a grievance so familiar that it needs no explaining, and it is followed at once by the pavement, where she is cold again.
 :::
 
 :::tip A diary gives you new features
@@ -500,7 +500,7 @@ The hall doors stay open for lorries. The only heated room was locked in October
 Find us at the flower stalls on Saturday mornings.
 :::
 
-:::text Text C: a notice posted by a town council at the entrance to a small park
+:::text Text B: a notice posted by a town council at the entrance to a small park
 **Changes to Holly Gardens**
 
 From the first of next month, Holly Gardens will close at dusk every day of the week. The gates will be locked at the following approximate times: in winter, a quarter to five; in summer, half past eight.
@@ -544,7 +544,7 @@ A: **Possible points.** *Form:* headline question, subheadings, bullet points, b
 :::
 
 :::try Practice task 2
-Q: [15 marks] ★★★ Compare your blog post with the notice (Text C), analysing form, structure and language.
+Q: [15 marks] ★★★ Compare your blog post with the notice (Text B), analysing form, structure and language.
 H: One writer is an institution. What does it do with the word *I*?
 H: Look at the passive verbs in the notice and the verbs in the post.
 A: **Possible points.** *Form:* a notice with a heading, dates and formal closing; a post with a title, conversational opening and invitation to act. *Structure:* decision, reasons, concession, procedure, thanks; against reaction, objection, proposal, call to action. *Person:* third person and *the council*; against *I*, *us*, *you*. *Grammar:* passive (‘gates will be locked’, ‘may be sent’) against active imperatives (‘Fix’, ‘Put’, ‘Keep’). *Similarity:* both mention lights and both speak of comments being read.
@@ -562,13 +562,13 @@ A: The leaflet's readers are shoppers at a till who read for seconds; the articl
 
 Q: [3 marks] ★ Improve this comparison: *One is a notice and one is a blog, so they are different.*
 H: Choose one feature and say what each does with it.
-A: For example: *The notice opens with a plain heading that states what will change, while the blog title, ‘They're locking the gate on us’, takes a side before the reader knows the details.*
+A: For example: *The notice's heading, ‘Changes to Holly Gardens’, admits that something will change but not that anything will be lost, while the blog title, ‘They're locking the gate on us’, names a loss and takes a side.*
 
 Q: [4 marks] ★★ Write one comparative sentence on the endings of the article and the email.
 H: One ends with a voice, the other with a request.
 A: *Whereas the article ends on Amina's quiet ‘Somebody went to a lot of trouble’, leaving the reader to feel a debt, my email ends on ‘May I come and discuss this before winter ends?’, which turns the debt into a date and an action.*
 
-Q: [4 marks] ★★ Find one surprising similarity between Text C and the post, and say what differs inside it.
+Q: [4 marks] ★★ Find one surprising similarity between Text B and the post, and say what differs inside it.
 A: Both mention reading comments: the notice promises that ‘All comments will be read’ and the post repeats that ‘The notice says all comments will be read’. The notice offers this to close the matter; the post quotes it to show that reading is not answering and so demands pressure.
 
 Q: [5 marks] ★★★ Turn these two observations into a comparative paragraph of about 60 words: the article quotes workers; the email quotes nobody.
@@ -595,7 +595,7 @@ Grid, five rows, topic paragraphs, link words and reasons: all the same. The ext
 
 Here is a taster with two texts of about 200 words each, shorter than the exam will set.
 
-:::text Text D: an advertisement for a new night tram, on the side of a bus shelter
+:::text Text C: an advertisement for a new night tram, on the side of a bus shelter
 **Get home before the birds do.**
 
 The Line 7 night tram runs every twenty minutes, all night, all week, from the harbour to the hospital and back. No more waiting on a cold bench for a bus that may never come.
@@ -615,7 +615,7 @@ Line 7: because the city doesn't stop when you do.
 *Timetables at every stop and on the Line 7 page. Services may be affected by weather or works.*
 :::
 
-:::text Text E: from the blog of a hospital porter, about the first week of the night tram
+:::text Text D: from the blog of a hospital porter, about the first week of the night tram
 **Week one on the seven**
 
 I did not expect to like it. I have been burned by timetables before. But on Monday at quarter past four the thing turned up, humming, with its lights on like a small café, and there was a woman in a yellow jacket who said good morning as though it was a real time of day.
@@ -631,7 +631,7 @@ By Friday I had a seat I think of as mine. That is a bad sign. It means I have s
 The company says the city doesn't stop when you do. I'd put it differently. For one week, somebody noticed I was still up.
 :::
 
-| Row | Text D | Text E |
+| Row | Text C | Text D |
 |---|---|---|
 | Form | advertisement | blog |
 | Voice | *we* to *you* | *I*, self-mocking |
@@ -640,7 +640,7 @@ The company says the city doesn't stop when you do. I'd put it differently. For 
 | Structure | features in blocks | a week, day by day |
 
 :::eg Two comparative paragraphs (2029 style)
-> Both texts praise the same service through the image of light and company, but they make their case in opposite ways. Text D asserts: its triple fragment ‘Bright. Warm. Watched.’ offers three qualities as facts, the last of which reassures a traveller who is alone. Text E shows: the lights are ‘like a small café’, and the reassurance arrives as a person, ‘a woman in a yellow jacket’, who wakes the writer ‘one stop early’. An advertisement must compress its evidence into a word, while a blog has room for an incident, and the incident persuades because it was not planned to.
+> Both texts praise the same tram for its light and its companionship, but they make their case in opposite ways. Text C asserts: its triple fragment ‘Bright. Warm. Watched.’ offers three qualities as facts, the last of which reassures a traveller who is alone. Text D shows: the lights are ‘like a small café’, and the reassurance arrives as a person, ‘a woman in a yellow jacket’, who wakes the writer ‘one stop early’. An advertisement must compress its evidence into a word, while a blog has room for an incident, and the incident persuades because it was not planned to.
 
 > The difference in reliability is where the two part company. The advertisement promises a tram ‘every twenty minutes, all night, all week’, and confines doubt to small italic print: ‘Services may be affected by weather or works’. The blogger admits the failure openly, ‘On Wednesday it did not come’, and follows it with the absurd lobster, so that the fault is absorbed into affection. Honesty about one bad night makes the praise on Friday believable in a way that a fixed timetable claim cannot.
 :::

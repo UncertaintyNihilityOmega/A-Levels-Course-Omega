@@ -9,7 +9,7 @@
 A story task looks like the friendly option, and it is where many answers go wrong: too much plot, too many people, feelings announced, an ending that collapses. A good exam story is small and exact. It is also the best place to show the range and control that the top levels ask for.
 :::
 
-**Before you start:** this chapter builds on [narrative perspective](#englang.f.discourse), [free indirect style](#englang.voice), the narrative section of [Life writing, travel and narrative](#englang.text.lives) and the sentence control of [The craft of writing](#englang.write.craft).
+**Before you start:** this chapter builds on [narrative perspective](#englang.f.discourse), [free indirect style](#englang.voice), the narrative section of [Personal and literary texts](#englang.text.lives) and the sentence control of [The craft of writing](#englang.write.craft).
 
 :::try Warm-up
 Q: What is a narrative hook? (#englang.text.lives)
@@ -430,7 +430,7 @@ Release plan: the key in the first line; the separation by hints, never named; t
 
 **Margin · AO2:** setting given in a few exact strokes (sound, one chair, one coat); comedy in the repeated *standing*; the separation arrives as a fact inside an argument about a key.
 
-> That was not a thing we said. We said the boiler was temperamental and the bus stop was handy. We said the landlord seemed all right. I looked hard at the salt. On the doorstep that morning Mum had done up my top button, which she has not done since I was little. “He'll try to give you things,” she said. “You can take them or not. I'm not going to ask.” Then she asked what time I'd be back, and then she asked me again.
+> That was not a thing we said. We said the boiler was temperamental and the bus stop was handy. We said the landlord seemed all right. I looked hard at the salt. On the doorstep that morning Mum had done up my top button, which she had not done since I was little. “He'll try to give you things,” she said. “You can take them or not. I'm not going to ask.” Then she asked what time I'd be back, and then she asked me again.
 >
 > He was making rice. I knew which rice from the smell of the butter, and I knew from the noise that it was going wrong. Mum's rice whispers. Hers goes in rinsed and half boiled, the flame goes down to almost nothing, and she wraps the lid in a tea towel, knotted on top like a headscarf, so that the steam can't drip back. Forty minutes later she turns the whole pot upside down on to a dish and there it is, a golden crust, and we fight over it. My father has eaten that crust perhaps a thousand times. He had never once, it turned out, watched where it came from.
 >
@@ -464,7 +464,7 @@ Release plan: the key in the first line; the separation by hints, never named; t
 
 > We ate the top of the rice out of the pot, standing up, both of us, with the chair between us for a table. It tasted of bonfire. He said it wasn't bad, I said it was terrible, and he agreed that it was terrible and ate some more. At five he walked me to the stop. He talked about the boiler. He talked about the number 53, which he said was handy. The key was in my coat pocket. I had taken it while he was washing up, and he had dried the pot, hung up the cloth, wiped the table and wiped it again, all round the place where it had been, without a word. I'd like to say I had thought about it.
 >
-> At home the porch light was on. Mum's shape moved behind the glass, big, then small. I had the key in the lock before I noticed the label swinging, and it wouldn't turn, of course it wouldn't, it was for another door altogether. I tried it again anyway.
+> At home the porch light was on. Mum's shape moved behind the glass, big, then small. I had the key in the lock before I noticed the label swinging, and it wouldn't turn. Of course it wouldn't; it was for another door altogether. I tried it again anyway.
 
 **Margin · AO2:** the father's restraint shown through cleaning; the ending turns on an ordinary mistake that says she already thinks of the new key as a way home. No sentence explains it.
 
@@ -512,7 +512,7 @@ It uses third person limited, so that the reader stands just behind one person a
 >
 > She went back to row D. She swept with enormous care, a thing she had never done before, and kept her back to the upper rows for almost a full minute. Behind her, not loudly, a seat creaked down.
 >
-> “We're closed,” said Tendai, in her cheerful voice for customers, which was horrible. Nothing answered. The projector was off. The only light came from the two green exit signs and the little strip along the aisle.
+> “We're closed,” said Tendai, in her cheerful voice for customers, which was horrible. Nothing answered. The projector was off, and Ray did not waste house lights on a broom. The only light came from the two green exit signs and the little strip along the aisle.
 >
 > She rang Ray. He picked up on the sixth ring, thick with sleep.
 >
@@ -628,7 +628,7 @@ A: **A possible plan.** The narrator takes the wrong coat from a party; finds th
 
 Q: [25 marks] ★★★ Write a story in which something is returned to its owner after many years. Write between 600 and 900 words.
 H: The interesting person may be the one who does not want it back.
-A: **A possible plan.** A man of seventy is brought the library book he stole as a boy, by the thief's own granddaughter, who found it. Exposition: the knock. Rising: he denies it is his. Climax: she reads aloud the dedication he wrote inside. Falling: he asks her to stop, then to go on. Ending: he asks what the fine would be. One place (the doorway), two people, one change. **Check:** the past should arrive in pieces inside the present scene, not as one long flashback.
+A: **A possible plan.** A man of seventy is brought a book that a friend stole from him when they were boys; the friend's granddaughter has found it and stands at his door with it. Exposition: the knock. Rising: he denies that it was ever his. Climax: she reads aloud what is written inside the cover, in his own young handwriting. Falling: he asks her to stop, then to go on. Ending: he asks whether her grandfather ever finished it. One place (the doorway), two people, one change. **Check:** the past should arrive in pieces inside the present scene, not as one long flashback.
 
 Q: [15 marks] ★★ Write the opening of a story in which someone refuses to open a door. Create tension. Use no more than 400 words.
 H: Which side of the door is your reader on?

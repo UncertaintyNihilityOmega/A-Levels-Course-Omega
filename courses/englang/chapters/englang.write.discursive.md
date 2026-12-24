@@ -28,7 +28,7 @@ Section B of Paper 2 offers **three tasks** and you choose **one**. There is one
 
 | The fact | What it means for you |
 |---|---|
-| Write between 600 and 900 words | About two to three sides of handwriting. Falling short costs marks |
+| Write between 600 and 900 words | About two to three sides of handwriting. A shorter answer has not fully done the task, and its ideas are usually underdeveloped |
 | 25 marks, all for **AO2** (writing) | No marks for analysis, only for what you write |
 | Paper 2 lasts 2 hours and has two sections | Give Section B about 60 minutes |
 | No source text | The task is a few lines. You supply everything else |
@@ -213,7 +213,7 @@ The first sentence is the topic sentence ([The craft of writing](#englang.write.
 
 ### Discourse markers that show thinking
 
-A discourse marker tells the reader how one step joins the last ([Cohesion and discourse](#englang.f.discourse)). *Firstly*, *secondly* and *finally* only count your points. The markers below show how the ideas relate.
+A discourse marker tells the reader how one step joins the last ([Discourse, cohesion and graphology](#englang.f.discourse)). *Firstly*, *secondly* and *finally* only count your points. The markers below show how the ideas relate.
 
 | Job | Markers |
 |---|---|
@@ -434,7 +434,7 @@ One idea, that the bill moves, is developed all the way. Two short sentences set
 
 **Margin · AO2 content:** the form, the article and the position are all clear in one paragraph, and the reader is drawn in by a small, specific fact. **AO2 expression:** ‘part company’ is a precise, less common phrase; the last two sentences balance agreement and disagreement.
 
-> Let me begin where we agree. At my school the blazer carries an embroidered crest, the crest is sold by a single shop on the High Street, and the shop knows it. My mother has bought two of these blazers in three years, because I grew, as children will. I have watched her do the sum at the kitchen table, and then do it again, as though it might come out differently. For a household with three growing children, that is not a small matter; it is the sort of bill that gets paid by leaving another one unpaid. If your writer wants to be angry about this, I will stand beside them and be angry too. But look closely at what has gone wrong. The problem is not that pupils wear the same navy jumper. It is that the jumper may only come from one place.
+> Let me begin where we agree. At my school the blazer carries an embroidered crest, the crest is sold by a single shop on the High Street, and the shop knows it. My mother has bought two of these blazers in three years, because I grew, as children will. I have watched her do the sum at the kitchen table, and then do it again, as though it might come out differently. For a household with three growing children, that is not a small matter; it is the sort of bill that gets paid by leaving another one unpaid. If your writer wants to be angry about this, I will stand beside them and be angry too. But look closely at what has gone wrong. The problem is not that pupils wear the same navy blazer. It is that the blazer may only come from one place.
 
 **Margin · AO2 content:** a concession made before the case against it, which then finds the real cause. **AO2 expression:** the run of clauses ending ‘and the shop knows it’ is controlled and witty; the semicolon is used correctly.
 
@@ -463,6 +463,8 @@ One idea, that the bill moves, is developed all the way. Two short sentences set
 **Margin · AO2 content:** the ending takes the article's idea of free expression and redefines ‘freedom’. **AO2 expression:** a comic, balanced final sentence; the correct sign-off after *Dear Editor*.
 
 **The mark.** AO2 25/25. Expression is wide, varied and accurate. The content is organised as a clear weave, every point is developed, the article is answered throughout and the reader is kept in view. It is about 750 words, comfortably inside the range and possible in 42 minutes.
+
+**Is it perfect?** No. The fifth paragraph hurries past three groups of students who each deserved a sentence more. Full marks go to an answer that meets every description of the top level, not to a faultless one, and another examiner might settle on 24. What decides it is that no paragraph falls below Level 5.
 :::
 
 :::tip What to steal
@@ -501,7 +503,7 @@ Not the sentences: the moves. Grant something real. Find the cause under the com
 
 **Margin · AO2 content:** a concrete scene gives the specialist's case before any abstraction, and the last sentence promises complication.
 
-> The case for specialising is strong, and it begins with how difficult real skill is. Playing the violin well, reading an X-ray or laying a floor that stays flat are not things one picks up over a free weekend. They take years of doing the same thing badly, then less badly, until hand and eye notice what a beginner cannot see. A person who spreads those years across ten activities may never reach the point at which any one of them becomes more than a hobby. Specialists also earn something that dabblers rarely do, which is trust. We let a surgeon operate because surgery is what she does, not one of several things she is rather keen on.
+> The case for specialising is strong, and it begins with how difficult real skill is. Playing the violin well, reading an X-ray and laying a floor that stays flat are not things one picks up over a free weekend. They take years of doing the same thing badly, then less badly, until hand and eye notice what a beginner cannot see. A person who spreads those years across ten activities may never reach the point at which any one of them becomes more than a hobby. Specialists also earn something that dabblers rarely do, which is trust. We let a surgeon operate because surgery is what she does, not one of several things she is rather keen on.
 
 **Margin · AO2 content:** the thesis side is given real strength: reason, examples, consequence, then a second reason. **AO2 expression:** ‘badly, then less badly’ is precise and funny.
 
@@ -529,7 +531,7 @@ Not the sentences: the moves. Grant something real. Find the cause under the com
 
 **Margin · AO2 content:** the synthesis is tested against its strongest objection, then qualified by context, and the ending returns to the opening with the argument packed into one detail.
 
-**The mark.** AO2 25/25. The title is answered directly, both sides are developed, the synthesis is original and the voice is personal without losing control. It is about 800 words: comfortably inside the range, and no longer than it needs to be. In the exam, aim at least 50 words above the minimum, so that a slip in your counting does not matter.
+**The mark.** AO2 24/25, high in Level 5. The title is answered directly, both sides are developed, the synthesis is original and the voice is personal without losing control. What keeps back the last mark is the paragraph on teams: it brings in a new idea late and leaves it after four sentences, just when the essay should be closing. It is about 800 words: comfortably inside the range, and no longer than it needs to be. In the exam, aim at least 50 words above the minimum, so that a slip in your counting does not matter.
 :::
 
 :::exam Stay inside the range
@@ -560,15 +562,7 @@ This is about Level 2: the task is generally recognisable, but ideas are hardly 
 > Your article argued that homework teaches self-discipline. Sometimes it does. When my cousin Leila was given a week to plan a short talk, she learned, painfully, that Sunday night is a poor time to begin. But the same cousin was also given three worksheets due the next morning, and cried over the third at half past ten. Nobody learns to manage time that she has not been given. If self-discipline is the aim, then the useful homework is not the longest but the kind that leaves a student something to manage: one task, a few days and a clear reason. Anything more teaches mostly how to stay up late.
 :::
 
-:::key Five faults to search for when you check
-- The same point again in new words.
-- No answer to the article, the question or the reader.
-- An opening with a dictionary definition or *Since the dawn of time*.
-- Questions piled up without answers.
-- Insults for people who disagree.
-
-Then read once more for accuracy alone, starting with where each sentence ends ([The craft of writing](#englang.write.craft)).
-:::
+When you check your own argument, hunt for these faults first. Then read once more for accuracy alone, starting with where each sentence ends ([The craft of writing](#englang.write.craft)).
 
 ## Write one yourself
 
@@ -621,7 +615,7 @@ Every Saturday I take my two children into town, and every Saturday I hold their
 
 **Plan.** *Yes, keep cars out from ten to five, with exceptions.* 1 The fear for trade (A). 2 Who actually visits (C). 3 What walking there is like (B). 4 A closure with exceptions that answers A.
 
-> Shop owners have good reason to worry, and one hardware seller warns that customers with heavy goods will simply drive elsewhere. For a sack of cement he may well be right. Most visits to the centre, however, are not made like that. In a survey of local shoppers, those who walked formed the largest group and came about twelve times a month, three times as often as drivers. It is these frequent visitors that a narrow, busy street pushes away: one parent describes gripping two children tightly all the way and leaving as soon as possible. Nor must the town choose between the two. If lorries and collections were allowed in before ten and disabled drivers kept their places, the street could be given to people for the rest of the day without asking anyone to carry cement to a bus stop.
+> Shop owners have good reason to worry, and one hardware seller warns that customers with heavy goods will simply drive elsewhere. For a sack of cement he may well be right. Most visits to the centre, however, are not made like that. In a survey of local shoppers, those who walked formed the largest group and came about twelve times a month, three times as often as drivers. It is these frequent visitors that a narrow, busy street treats worst: one parent describes gripping two children tightly all the way and leaving as soon as possible. Nor must the town choose between the two. If lorries and collections were allowed in before ten and disabled drivers kept their places, the street could be given to people for the rest of the day without asking anyone to carry cement to a bus stop.
 
 **Why it works.** All three sources appear, none is copied, the other side is answered and not just mentioned, and the last sentence is a solution that takes up the shop owner's own image. A full answer would add an introduction, a second argument (perhaps about the winter fair) and a short conclusion, reaching about 450 words.
 

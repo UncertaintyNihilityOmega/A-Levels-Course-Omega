@@ -59,13 +59,15 @@ assert.deepEqual(op.counts, [['she', 3]]);
 assert.deepEqual(op.runs, [['she', 3]]);
 // comma splices: flagged
 const bad = ['The bus was late, we walked home.', 'I opened the door, there was nobody there.', 'He laughed at me, I did not care.',
-  'The lights went out, the whole street was black.', 'When I got home, the door was open, it was very dark.', 'She kept the key, it was hers now.'];
+  'The lights went out, the whole street was black.', 'When I got home, the door was open, it was very dark.', 'She kept the key, it was hers now.',
+  'I knocked, then the door opened.', 'It was late, however we stayed.', 'The queue was long, however the queue moved.'];
 for (const s of bad) assert.equal(L.splices(L.sentences(s)).length >= 1, true, 'missed: ' + s);
 // not flagged
 const good = ['When the bus was late, we walked home.', 'If I am honest, it was my fault.', 'In the morning, she was gone.',
   'The bus was late, so we walked.', 'The bus was late, and we walked.', '“Go now,” she said.', 'Turning the key, I heard a voice.',
   'The next day, it rained.', 'However, we were not ready.', 'The key, which was new, would not turn.', 'I bought bread, a lamp and a map.',
-  'Because the lift had stopped, he was late.', 'The bus was late; we walked.'];
+  'Because the lift had stopped, he was late.', 'The bus was late; we walked.',
+  'The bus was late; however, we walked.', 'The shop, however, was shut.', 'If it rains, then the match is off.', 'I knocked, and then the door opened.'];
 for (const s of good) assert.equal(L.splices(L.sentences(s)).length, 0, 'false alarm: ' + s);
 // whole report
 const r = L.analyse('The key is small. The key is brass.\n\nIt opens nothing that I know of, and yet I keep it.');

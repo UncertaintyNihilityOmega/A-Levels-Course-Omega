@@ -9,7 +9,7 @@
 A review is the one kind of exam writing you have probably done all your life: every time you told a friend whether a film, a shop or a game was worth it. The skill is to do it on the page, with reasons, in a voice, for a reader who was not there. That is also the heart of all critical writing.
 :::
 
-**Before you start:** this chapter builds on the review form in [Texts that inform and judge](#englang.text.inform), the word choices in [Meaning](#englang.f.meaning) and the arguing skills of [Discursive and argumentative writing](#englang.write.discursive).
+**Before you start:** this chapter builds on the review form in [Texts that inform and judge](#englang.text.inform), the word choices in [Lexis and semantics](#englang.f.meaning) and the arguing skills of [Discursive and argumentative writing](#englang.write.discursive).
 
 :::try Warm-up
 Q: What is meant by a critic's persona, and why does it matter to a reader? (#englang.text.inform)
@@ -139,9 +139,9 @@ Your facts must stay true to each other: if the museum opened in April, you cann
 | Section | Its job | Rough size in a 750-word review |
 |---|---|---|
 | **Introduction** | the thing, the place, your angle | 80 words |
-| **Description and evaluation** | two or three features, each judged | 400 words |
+| **Description and evaluation** | three or four features, each judged | 450 words |
 | **Comparison** | set it beside something the reader knows | 100 words |
-| **Verdict** | who it is for, and your rating | 100 words or so |
+| **Verdict** | who it is for, and your rating | 120 words |
 
 The order is a guide, not a rule. A sharp review may open with its verdict. What matters is that the reader always knows what you think and why.
 
@@ -397,6 +397,8 @@ The verdict rests on a criterion the writer states and argues. The structure is 
 **Margin · AO2 content:** a verdict that names who should and should not go, gives the practical facts and returns to the writer's change of mind. **AO2 expression:** imperatives to the reader; a two-sentence ending that lands.
 
 **The mark.** AO2 25/25. A clear voice, accurate and varied language, detail that always serves a judgement and a structure that moves from doubt to conviction. It is about 730 words, comfortably inside the range and possible in 42 minutes.
+
+**Is it perfect?** No. The paragraph about the building spends its two longest sentences on description and says why it matters only at the end. Full marks mean that an answer meets every description of the top level, not that nothing could be better, and another examiner might choose 24.
 :::
 
 :::tip What to steal
@@ -501,7 +503,7 @@ Q: *The film was really good.*
 A: *The last twenty minutes repay every slow one that came before, and nobody in my row moved until the lights came up.*
 
 Q: *The food was nice.*
-A: *The rice comes out fluffy and smoking with cumin, in a portion that would feed two.*
+A: *The rice comes out fluffy, steaming and smelling of cumin, in a portion that would feed two.*
 
 Q: *The game is fun to play.*
 A: *A round lasts ten minutes, which is why we played six.*

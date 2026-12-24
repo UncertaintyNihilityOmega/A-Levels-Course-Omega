@@ -23,7 +23,7 @@
           ['A tag question', false, 'There is no question here.'],
           ['Three similes', false, 'Nothing is compared using like or as.']],
         comments: [
-          ['The repeated word hammers home what went wrong, and the closing sound, crunch, suggests that nothing can be sorted afterwards.', true, 'It joins the pattern to the sound word and to the meaning of this story.'],
+          ['The repeated word insists that nothing was kept apart, and the closing sound, crunch, suggests that nothing can be sorted afterwards.', true, 'It joins the pattern to the sound word and to the meaning of this story.'],
           ['The list of three emphasises the point and engages the reader.', false, 'Emphasis of what? Engages is true of any text.'],
           ['It makes the lorry sound large and frightening.', false, 'The point is not the size of the lorry. Look at what is repeated.']]
       },

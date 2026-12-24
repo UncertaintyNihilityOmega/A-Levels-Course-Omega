@@ -38,6 +38,9 @@ tone, blocks and marking pattern. Your package file has everything else.
 - An invented text must agree with itself and with its title: days, dates, times, ages, sums, who is where. Letter or number the texts in the order they appear.
 - A comment may claim only what the text shows. Recount every "n words", "n modals", "n times", and test each grammar label on its own sentence (is *tomorrow* the subject here, or an adverb?).
 - Say that it was written for this course (once per chapter is enough). Never give an invented text a real publication, person or organisation as its source.
+- An answer about a text keeps people in the roles the text gives them (who owns, who employs, who only reported it), keeps the text's degree of certainty, and does not ask
+  for something the text says exists already. A Level 5 directed response lifts no sentence or image from the source; plain facts, figures and names may repeat.
+- Old texts that describe other peoples: give the context, then read the words (who is named, who speaks, what a passive hides), fairly in both directions. No verdict without evidence.
 - Historical texts: either a **genuine extract** out of copyright, with author, title, date and place, its spelling kept, checked against a scan or scholarly edition you
   opened; or a **text written in the style of a period**, labelled exactly so ("written for this course in the style of about 1720"). An invented period text
   must be right for its date: check each spelling, word and construction (first dates in the OED or Johnson).
@@ -67,6 +70,9 @@ Never use mark tokens (`[M1]`, `[E1]`, `[AO1]`): marks here come from levels. Ev
 - Level names: 5 sophisticated, 4 detailed or effective, 3 clear, 2 limited, 1 basic. Descriptors are always in **our own words** (FACTS.md "Levels").
 - Marks per objective per question: FACTS.md table. Worked-example titles give the total in words: "(25 marks)".
 - Model answers sound like a very good 18-year-old, not a professor. No perfect-sounding nonsense: every claim must be true of the text.
+- **Full marks are explained.** Say in a line what is still imperfect, or give 23 or 24 and the reason. If a model is longer than a student can write in the time (about 18 words a minute),
+  say so and give a realistic length.
+- Model stories and descriptions keep standard punctuation: no comma splice for the sake of a voice, because the course teaches students to hunt for them.
 - Banned in model answers, and mocked gently elsewhere: "engages the reader", "makes the reader want to read on", "creates a vivid image", "flows".
 
 ## Theories and names
@@ -82,6 +88,7 @@ mark totals and any figures. Foundation chapters with example sentences only sti
 ## Other rules
 - `:::board`: one box, one sure difference (AQA 7702 is the best known). Leave it out if you are not sure.
 - Paper guides point to real papers by date and component; they never reproduce the board's texts, questions or mark schemes.
+- The words of a link to a chapter are its title, or the first part of it, so that a reader can find it in the menu.
 - Warm-ups (three questions) come from earlier chapters and name them with `(#id)`. `Next:` follows course.json order.
 - No "how often this comes up" claims, no predicted topics.
 - Figures: hand SVG or `:::plot`; label everything. Do not draw decorative figures.

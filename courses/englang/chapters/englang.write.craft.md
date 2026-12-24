@@ -405,7 +405,7 @@ A **cliché** is a phrase used so often that it has lost its freshness, as [Lexi
 
 ## Planning on one page
 
-Ten minutes of planning is not ten minutes lost from writing. It is what stops you discovering in the sixth paragraph that you have nothing left to say.
+Eight minutes of planning are not eight minutes lost from writing. They are what stops you discovering in the sixth paragraph that you have nothing left to say.
 
 ### Choosing the question
 
@@ -530,7 +530,7 @@ There are exactly **10** errors. Cover the list, find as many as you can, then c
 
 > The bus station closes its ticket office at six, but nobody tells the pigeons. They walk between the benches as if they were waiting for the last service to the coast. A woman with two bags of onions sits by the timetable. She has been there since before the lamps came on, and she checks the road every few seconds. The drivers know her. One of them brings her tea in a paper cup; she holds it without drinking it. Above the doors, the clock is five minutes slow, which everyone has stopped mentioning. When the number nine finally swings into the bay, its headlights sweep across the floor and the pigeons lift all at once. The woman doesn't move. It is not her bus.
 
-Read the repaired version again. The writing underneath was good all along: the pigeons, the cold tea, the last line. Ten small errors had buried a strong voice under frequent errors.
+Read the repaired version again. The writing underneath was good all along: the pigeons, the cold tea, the last line. Ten small slips had buried it.
 :::
 
 ## Practice

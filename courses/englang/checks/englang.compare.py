@@ -11,10 +11,10 @@ a = c.text(A_TITLE)
 email = c.text("My email: the Level 5 answer")
 diary = c.text("My diary entry")
 leaflet = c.text("My leaflet section")
-notice = c.text("Text C: a notice")
+notice = c.text("Text B: a notice")
 blog = c.text("My blog post")
-d = c.text("Text D: an advertisement")
-e = c.text("Text E: from the blog")
+d = c.text("Text C: an advertisement")
+e = c.text("Text D: from the blog")
 
 # Text A is printed identically in both chapters (the raw block, not only the words)
 directed = Chapter(__file__.replace("englang.compare.py", "englang.directed.py"))
@@ -29,9 +29,9 @@ others = {"diary": c.length(diary, 150, 200), "leaflet": c.length(leaflet, 100, 
           "notice": c.length(notice, 120, 200), "blog": c.length(blog, 150, 200),
           "D": c.length(d, 180, 220), "E": c.length(e, 180, 220)}
 
-# the full model answer: 500-600 words, and about 540 as the text says
+# the full model answer: 500-600 words, and about 570 as the text says
 n = c.answer("Compare your email with the feature article", 500, 600)
-assert abs(n - 540) <= 15, f"model answer is {n} words, chapter says about 540"
+assert abs(n - 570) <= 15, f"model answer is {n} words, chapter says about 570"
 
 # marks and timing: AO1 5 + AO3 10 = 15; (a) 10 + (b) 15 = 25; 12 + 22 + 30 + 3 = 67; 5 + 22 + 3 = 30
 assert 5 + 10 == 15 and 10 + 15 == 25 and 12 + 22 + 30 + 3 == 67 and 5 + 22 + 3 == 30

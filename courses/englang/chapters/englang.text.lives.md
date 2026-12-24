@@ -9,7 +9,7 @@
 These are the texts that sound most like a person talking to you, which makes them the easiest to read and the easiest to analyse badly. A diary that seems artless has been shaped. A story told as *I* may not be true of anyone. Paper 1 can print any of these forms, and Paper 2 invites you to write stories and descriptions of your own.
 :::
 
-**Before you start:** this chapter builds on narrative perspective from [Cohesion and discourse](#englang.f.discourse), persona and free indirect style from [Audience, voice and rhetoric](#englang.voice), and the method of [Analysing texts](#englang.analysis).
+**Before you start:** this chapter builds on narrative perspective from [Discourse, cohesion and graphology](#englang.f.discourse), persona and free indirect style from [Audience, voice and rhetoric](#englang.voice), and the method of [Analysing texts](#englang.analysis).
 
 :::try Warm-up
 Q: A story uses *he* and *she* and knows only one character's thoughts. Name the perspective. (#englang.f.discourse)
@@ -75,7 +75,7 @@ The sense that events are being told close to the moment they happen, before the
 | **Structure** | the order of the day or the order of worry; abrupt ending | What does the writer keep coming back to? |
 | **Language** | ellipsis, initials, private references, exclamations, self-address | What does the writer not bother, or not dare, to say? |
 
-**Ellipsis** (leaving out words that can be understood, met in [Cohesion and discourse](#englang.f.discourse)) is the diary's signature. *Went to town* drops *I*, because there is nobody else it could be.
+**Ellipsis** (leaving out words that can be understood, met in [Discourse, cohesion and graphology](#englang.f.discourse)) is the diary's signature. *Went to town* drops *I*, because there is nobody else it could be.
 
 A diary also works as a **private code**. An initial, a nickname or *that business on Friday* means a great deal to the writer and nothing to anyone else. The outsider reads round the gaps and guesses. When you analyse a diary, quote a gap like this and say what it shows the writer takes for granted, or cannot bring themselves to write.
 
@@ -159,7 +159,7 @@ With all my love, and the pan,
 Grandpa
 :::
 
-**Notes.** The affectionate greeting is followed by a small, concrete worry (the ‘one window’) in place of a statement of love. The pan is a gift disguised as tidying, and its habit of sticking turns into gentle advice. The third paragraph is the true reason for writing: it moves to the future with ‘You will have an evening’ and ends on an imperative with a warning against a proud word, ‘independence’. The close jokes with the formula by adding ‘and the pan’.
+**Notes.** The affectionate greeting is followed by a small, concrete worry (the ‘one window’) in place of a statement of love. The pan is a gift disguised as tidying, and its habit of sticking turns into gentle advice. The third paragraph is the true reason for writing: it looks ahead with the modal *will*, in ‘You will have an evening’, as calmly as if the evening had been booked, and ends on an imperative with a warning against a proud word, ‘independence’. The close jokes with the formula by adding ‘and the pan’.
 
 :::try
 Q: [3 marks] Why does the writer say ‘Do not thank me, it has been in my way for years’?
@@ -244,9 +244,29 @@ A **stereotype** is a fixed, simplified idea of a group. Watch for plural nouns 
 
 One popular persona is the **comic traveller**, who loses, falls and misreads, so that the joke is on the visitor rather than on the people visited. You met one in Text A of [Analysing texts](#englang.analysis), the narrator on the island of Skerrin.
 
+:::text Travel: from a magazine piece about a visit to an invented island, written for this course
+The ferry timetable on Vessa is a man called Anselm. He stands at the end of the jetty in a cardigan, and when he walks back up the hill there will be no more boats.
+
+On my first morning I asked him when he expected the next one. He looked at my sandals, my hat and my very large rucksack.
+
+“For people,” he said, “or for cement?”
+
+I said people. He thought not, then. So I sat down on a bollard to wait, in the patient manner that I believed to be the custom of the island, and nodded at everyone who passed. They nodded back. This went on until noon, when a girl of about ten with a cello case stopped in front of me and explained, slowly and kindly, that it was Sunday.
+
+I had been admiring the calm of Vessa all morning. Everyone else, it turned out, was late for a concert.
+:::
+
+**Notes.** The first sentence is a metaphor that seems to smile at a sleepy place. Then the view turns round: ‘my sandals, my hat and my very large rucksack’ is a list of what Anselm sees, so for a moment the visitor is the strange sight. ‘the custom of the island’ is a stereotype, slow islanders with all day to spare, and ‘I believed’ warns us that it is only the visitor's idea. The girl speaks ‘slowly and kindly’, as tourists often speak to the people they visit. The last sentence gives the islanders a busy life of their own, which the narrator had taken for ‘calm’.
+
+:::try
+Q: [3 marks] Who is this passage laughing at, and how do you know?
+H: Compare what the narrator thinks is happening with what is happening.
+A: It laughs at the narrator, who copies a ‘patient manner’ that nobody on the island has while the people passing are ‘late for a concert’. The islanders are given the sensible lines (‘or for cement?’) and the facts, and a child has to explain what day it is. Telling the story afterwards, the narrator lets us see the mistake.
+:::
+
 ### A real traveller: Mary Kingsley
 
-Mary Kingsley (1862–1900) was an English traveller who made two journeys to West Africa in the 1890s, collecting fish and studying customs, in the long skirts of a respectable Englishwoman. *Travels in West Africa* appeared in 1897. Here she is walking ahead of her local guides through forest.
+Mary Kingsley (1862–1900) was an English traveller who made two journeys to West Africa in the 1890s, collecting fish and studying customs, in the long skirts of a respectable Englishwoman. *Travels in West Africa* appeared in 1897. Here she is crossing forest in what is now Gabon with a small party of African companions, and has walked on ahead of them.
 
 :::text Kingsley: from Mary H. Kingsley, Travels in West Africa (1897), chapter VIII
 About five o'clock I was off ahead and noticed a path which I had been told I should meet with, and, when met with, I must follow. The path was slightly indistinct, but by keeping my eye on it I could see it. Presently I came to a place where it went out, but appeared again on the other side of a clump of underbush fairly distinctly. I made a short cut for it and the next news was I was in a heap, on a lot of spikes, some fifteen feet or so below ground level, at the bottom of a bag-shaped game pit.
@@ -258,7 +278,7 @@ Source: text of the abridged edition, [Project Gutenberg eBook 5891, gutenberg.o
 
 **Old words.** A *game pit* is a trap dug to catch animals. *Meet with* means 'come across'. *Lustily* means 'loudly and with energy'. *Fulness* is an older spelling of *fullness*.
 
-**Notes.** The first paragraph is calm and exact, with a dry joke (‘by keeping my eye on it I could see it’), and the fall arrives in a plain phrase, ‘the next news was’. The second turns from story to a general claim in the second person (‘you realise’), as if falling on spikes were an everyday nuisance. ‘in comparative comfort’ is understatement. The comedy also argues: a woman explorer defends her skirt against advice from people at home who had never done what she was doing. Elsewhere, travel books of this period often describe African people in terms that readers now rightly question. Judge each passage by its own words.
+**Notes.** The first paragraph is calm and exact, with a dry joke (‘by keeping my eye on it I could see it’), and the fall arrives in a plain phrase, ‘the next news was’. The second turns from story to a general claim in the second person (‘you realise’), as if falling on spikes were an everyday nuisance. ‘in comparative comfort’ is understatement. The comedy also argues: a woman explorer defends her skirt against advice from people at home who, she says, did not follow it themselves.
 
 :::try
 Q: [4 marks] How does Kingsley present herself in this extract?
@@ -266,12 +286,32 @@ H: Look for what she does wrong, how she reports it, and what she claims.
 A: She is capable and comic at once. She is ‘off ahead’ of her party and then in a pit, and reports the fall without drama. The list ‘spiked to the bone, and done for’ admits real danger, while ‘howling lustily’ refuses any dignity. She also has authority: she knows better than the people in England, because she has been there. The self-mockery makes that claim easy to accept.
 :::
 
-:::eg Seeing people, or seeing scenery
-**Question.** Compare these two openings.
+:::eg Who is missing? People in the Kingsley extract
+**Question.** How does the extract represent the people Kingsley is travelling with?
 
+**Step 1: read what is there.** Nobody else is named, and two passives hide them. Somebody told her about the path (‘I had been told’), and somebody will have to pull her out (‘to be hauled out’), but the grammar mentions neither.
+
+**Step 2: look again at the joke.** She was told that she ‘must follow’ the path. She falls when she makes ‘a short cut’. The people who gave the advice were right, and the text lets us see it, although it does not say so.
+
+**Step 3: know the context.** In the lines that follow in the book, her companions do appear. They look down at her, one of them, Wiki, goes to find a forest creeper strong enough to serve as a rope, and she is soon out. Several were Fang men (she writes *Fans*), and she shows their skill in the forest many times. She also gives some of her companions comic nicknames, such as *the Duke*, writes their English so as to raise a smile, and sums up a whole people as ‘a fine sporting tribe’. That is praise, and it is still a generalisation about a group by a visitor. She was writing for British readers at a time when European powers were taking control of much of Africa.
+
+**Step 4: write it.** In the exam you have only the extract, so the paragraph rests on that.
+
+> Kingsley presents the fall as hers alone. The passive ‘I had been told’ turns her companions' knowledge into advice with no adviser, and she howls ‘to be hauled out’ without saying by whom, so a reader could forget that anyone else was in the forest [AO3]. Yet the order of events is fair to them: she has been told what she ‘must follow’, prefers ‘a short cut’ and ends ‘in a heap’, which makes the outsider's confidence the real target of the joke [AO3].
+:::
+
+:::warn Fair and exact
+Do not call an old text racist, or a product of its time, and stop there. Both can be true, and neither is analysis. Say who speaks, who is named, who is only a crowd and which words show it. Then say what a reader now may notice that the first readers may not have.
+:::
+
+:::text Two openings: invented sentences for the worked example below
 *The market was a riot of colour, and the smiling locals seemed to have all the time in the world.*
 
 *The woman at the third stall had been up since four, and she told me so while wrapping my fish.*
+:::
+
+:::eg Seeing people, or seeing scenery
+**Question.** Compare the two openings above.
 
 **Step 1.** The first puts a whole group in one plural noun, ‘smiling locals’, and guesses at their lives (‘all the time in the world’).
 
@@ -280,10 +320,6 @@ A: She is capable and comic at once. She is ‘off ahead’ of her party and the
 **Step 3.** Write it.
 
 > The first sentence others its subjects: they are ‘locals’, part of a ‘riot of colour’, and their smiles and leisure are the visitor's assumption [AO3]. The second lets a woman contradict that assumption herself, ‘up since four’, and keeps her working as she speaks, so that she is a person with a day of her own [AO3].
-:::
-
-:::text Two openings: invented sentences for the worked example
-*The market was a riot of colour, and the smiling locals seemed to have all the time in the world.* / *The woman at the third stall had been up since four, and she told me so while wrapping my fish.*
 :::
 
 ## Form 6: narrative writing
@@ -475,7 +511,7 @@ This paragraph follows one idea from the memory to the last line, reads small wo
 
 **Margin · AO1:** the reflective purpose of life writing. **AO3:** ending, shift of person and tense.
 
-**The mark.** AO1 5/5: the form, the two selves, the readers and the purposes are understood with insight. AO3 20/20: choices are analysed at the level of the word, the sentence and the whole shape, and every paragraph serves one argument about silence and trust. It is about 750 words long, which can be written in the time.
+**The mark.** AO1 5/5: the form, the two selves, the readers and the purposes are understood with insight. AO3 20/20: choices are analysed at the level of the word, the sentence and the whole shape, and every paragraph serves one argument about silence and trust. It does not find everything: it never mentions the second hat, which is ‘black, and it fits’, a small sign that the borrowed child's role is over. An answer can miss a good point and still be Level 5 all the way through. It is about 750 words long, which can be written in the time.
 :::
 
 :::exam Say what the order does

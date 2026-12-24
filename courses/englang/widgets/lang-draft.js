@@ -74,6 +74,8 @@
     "(?:i'm|i've|i'd|i'll|it's|he's|she's|they're|we're|you're|there's|that's)(?![a-z])|" +
     PRON + '\\s+(?:(?:just|never|still|also|really|always|all|both)\\s+)?' + VERB + '(?![a-z\'])|' +
     "(?:the|a|an|my|his|her|their|our|your)\\s+(?:[a-z'-]+\\s+){1,3}(?:is|are|was|were|has|have|had|will)(?![a-z']))", 'i');
+  // adverbs that look like joining words: "I knocked, then the door opened."
+  const ADVERB = new RegExp('^(?:however|therefore|then|suddenly|also|instead|finally|meanwhile)\\s+(?:' + PRON + '|the|a|an|my|his|her|their|our|your)(?![a-z])', 'i');
   const HELD = /^["'“(]*(?:when|whenever|where|wherever|if|although|though|because|as|while|whilst|after|before|since|until|unless|once|even|however|by|in|on|at|for|with|without|from|to|during|despite|like|unlike|not|far|having|being|[a-z]+ing)\b/i;
   const TIME = /^(?:the (?:next|following|other|last|first) |that (?:morning|evening|night|day|afternoon|summer|winter)|this (?:time|morning)|one (?:day|morning|evening|night)|every |each |all of a |a (?:few|moment|minute|week|month|year) )/i;
   const HASVERB = new RegExp("(?:^|[^a-z'])" + VERB + "(?![a-z'])|'(?:m|re|ve|ll)(?![a-z])", 'i');
@@ -87,14 +89,15 @@
       let m;
       while ((m = comma.exec(t))) {
         const after = t.slice(m.index + m[0].length);
-        if (!RIGHT.test(after)) continue;
+        const adv = ADVERB.test(after);
+        if (!adv && !RIGHT.test(after)) continue;
         let left = t.slice(0, m.index).split(/[;:]|\s[–—]\s/).pop().trim();
         while (HELD.test(left) && left.indexOf(',') >= 0) left = left.slice(left.indexOf(',') + 1).trim();
-        if (HELD.test(left) || TIME.test(left) || words(left).length < 3) continue;
+        if (HELD.test(left) || TIME.test(left) || words(left).length < (adv ? 2 : 3)) continue;
         if (!HASVERB.test(left) && !SUBJ.test(left)) continue;
-        const a = words(t.slice(0, m.index)).slice(-4).join(' ');
-        const b = words(after).slice(0, 4).join(' ');
-        out.push({ sentence: i + 1, snippet: '…' + a.replace(/,$/, '') + ', ' + b + '…' });
+        const before = words(t.slice(0, m.index)), rest = words(after);
+        const a = before.slice(-4).join(' '), b = rest.slice(0, 4).join(' ');
+        out.push({ sentence: i + 1, snippet: (before.length > 4 ? '…' : '') + a.replace(/,$/, '') + ', ' + b + (rest.length > 4 ? '…' : '') });
       }
     });
     return out;

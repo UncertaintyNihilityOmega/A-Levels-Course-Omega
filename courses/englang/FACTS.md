@@ -198,6 +198,12 @@ capital letters, no apostrophes and no punctuation (*its*, *dont*).
 - Iser, implied reader (German **1972**, English **1974**; Living Handbook of Narratology). Ethos, pathos, logos: Aristotle, *Rhetoric* (SEP).
 - Transcriptions in P1 agree with the RP entries of Wiktionary and, for a sample, Longman (LDOCE). Traditional RP *happy* ended in /ɪ/; modern speech is nearer /iː/ (WP Received Pronunciation).
 
+## Facts for personal and literary texts, and story structure (checked 24 Dec 2026)
+- Pepys, 4 September 1666, and Kingsley, *Travels in West Africa* (**1897**), ch. VIII: extracts compared word for word with Project Gutenberg eBooks 4200 and 5891. In the Kingsley chapter
+  (*From Ncovi to Esoon*) she travels with several Fang men (her *Fans*) and others, gives some of them nicknames, had been told the way, and is hauled out with a creeper that Wiki finds.
+- Pathetic fallacy: Ruskin, *Modern Painters* vol. III (**1856**), part IV, ch. XII (Gutenberg 38923); *fallacy* there means a falseness of impression (WP Pathetic fallacy).
+- Freytag, *Die Technik des Dramas* (**1863**): five parts, about plays; usually translated introduction, rise, climax, return or fall, catastrophe (WP Dramatic structure).
+
 ## Facts for language change
 Checked (source in brackets; WP = English Wikipedia article on the subject, read 24 Dec 2026):
 - Caxton set up his press at Westminster about **1476** (WP Early Modern English). Early Modern English: about 1500 to 1700. Modern u/v and i/j

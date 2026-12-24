@@ -57,5 +57,5 @@ assert "students £3, adults £5" in plain(quoted(school)) and "Five pounds, bec
 assert "adults £5, students £3, under-sevens free" in c.src
 
 # marks, sizes and time
-assert 80 + 400 + 100 + 100 == 680 <= 750 and 10 + 15 == 25
+assert 80 + 450 + 100 + 120 == 750 and 10 + 15 == 25
 print(f"ok (school review {n1}, blog {n2})")

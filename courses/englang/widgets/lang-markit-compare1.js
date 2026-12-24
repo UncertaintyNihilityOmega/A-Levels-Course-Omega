@@ -17,9 +17,9 @@
     paras: [
       {
         level: 4,
-        text: 'The two texts close differently. [[1|The article ends on Amina\'s words, ‘Somebody went to a lot of trouble’, which leave a reader thinking about the cost of a cheap bunch of flowers.]] My email ends with a request, ‘May I come and discuss this before winter ends?’, followed by a formal sign-off. [[2|The difference follows from purpose: a magazine can finish on a thought, whereas an email to a director has to finish on a next step, so its question also sets a time limit.]]',
+        text: 'The two texts close differently. [[1|The article ends on Amina\'s words, ‘Somebody went to a lot of trouble’, which leave a reader thinking about the work behind a bunch of flowers.]] My email ends with a request, ‘May I come and discuss this before winter ends?’, followed by a formal sign-off. [[2|The difference follows from purpose: a magazine can finish on a thought, whereas an email to a director has to finish on a next step, so its question also sets a time limit.]]',
         reasons: [
-          'The ending of the article is quoted exactly and given an effect on this reader: the thought about cost.',
+          'The ending of the article is quoted exactly and given an effect on this reader: the thought about the work.',
           'The difference is explained by purpose and the time limit is noticed: a developed reason, not a label.'
         ],
         near: {

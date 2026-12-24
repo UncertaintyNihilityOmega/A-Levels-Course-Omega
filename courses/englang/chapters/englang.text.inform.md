@@ -56,7 +56,7 @@ Students are often taught to sort every sentence into *fact* or *opinion*. Real 
 | The closure appears to have taken the council by surprise. | the writer's inference, with a hedge |
 | The closure is a disgrace. | an evaluation |
 
-The second sentence contains only facts, yet it points a finger. The third is a fact (they do say it) wrapped round a claim that may not be. So do not stop at *this is a fact*. Ask: **who says it, how sure are they, and why is it here?**
+The second sentence contains only facts and one small word, *just*, yet it points a finger. The third is a fact (they do say it) wrapped round a claim that may not be. So do not stop at *this is a fact*. Ask: **who says it, how sure are they, and why is it here?**
 
 :::warn "The writer uses facts, so it is reliable"
 A figure can be true and still mislead. *Crime up 50%* may describe a rise from two cases to three. A real analysis asks what the figure is compared with, who provided it and what job it does at that point of the text.
@@ -176,7 +176,7 @@ The opening sentence or two of a news story, which gives the most important fact
 | **Structure** | inverted pyramid: most important first | What has been put second, third, last? |
 | **Language** | past tense in the body, names and ages, figures, reporting verbs | Where does the writer's own judgement leak out? |
 
-The **inverted pyramid** (you saw its diagram in [Cohesion and discourse](#englang.f.discourse)) means that the story does not build to a climax. It gives the climax at once and then fills in.
+The **inverted pyramid** (you saw its diagram in [Discourse, cohesion and graphology](#englang.f.discourse)) means that the story does not build to a climax. It gives the climax at once and then fills in.
 
 ### Headline grammar
 
@@ -185,7 +185,7 @@ Headlines have their own grammar, because space is short.
 :::key How headlines are built
 - **Articles and *be* are dropped:** *Pool roof collapses*, *School bus delayed*.
 - **The simple present reports past events:** *Fire destroys barn* (it destroyed it last night).
-- ***To* shows the future:** *Mayor to resign*.
+- ***To* + verb points to what is coming:** *Mayor to resign*.
 - **Short, punchy words replace long ones:** *axe*, *row*, *bid*, *slam*, *probe*.
 - **Nouns are stacked** in front of one another.
 :::
@@ -563,7 +563,7 @@ This version has a single idea, follows it across the whole article and links it
 
 **Margin · AO1:** the conventions of investigation understood. **AO3:** sequence of evidence, hedging and syntax analysed together.
 
-> Those accused are given a right of reply, and their language is left to speak for itself. The spokesperson's ‘operational pressures have required collections to be consolidated’ is dense with Latinate nouns and passive in effect: pressures act, but no person decided anything, and ‘consolidated’ avoids the plain word *mixed*. ‘Material is recovered at a later stage’ is an agentless passive which the writer immediately tests with two practical questions, followed by the flat ‘the company did not reply’. The councillor fares little better. The reporting verb ‘admitted’ presents her words as a concession, ‘a handful’ plays down the number, and ‘We were assured’ moves responsibility to someone unnamed, whom she cannot identify.
+> Those accused are given a right of reply, and their language is left to speak for itself. The spokesperson's ‘operational pressures have required collections to be consolidated’ makes ‘pressures’ the subject and ends in a passive infinitive, ‘to be consolidated’, so that no person seems to have decided anything, and the Latinate verb avoids the plain word *mixed*. ‘Material is recovered at a later stage’ is an agentless passive which the writer immediately tests with two practical questions, followed by the flat ‘the company did not reply’. The councillor fares little better. The reporting verb ‘admitted’ presents her words as a concession, ‘a handful’ plays down the number, and ‘We were assured’ moves responsibility to someone unnamed, whom she cannot identify.
 
 **Margin · AO3:** attribution, register and agency analysed; the writer's response to each quotation noticed.
 
@@ -575,7 +575,7 @@ This version has a single idea, follows it across the whole article and links it
 
 **Margin · AO1:** purpose of the final appeal. **AO3:** frame and last line interpreted.
 
-**The mark.** AO1 5/5: the form, its two audiences and its purposes are understood throughout. AO3 20/20: selection is sharp, the order of evidence is explained as an argument, quoted voices are kept apart from the writer's and the grammar is used to show who is responsible. It is about 730 words long, which can be written in the time.
+**The mark.** AO1 5/5: the form, its two audiences and its purposes are understood throughout. AO3 20/20: selection is sharp, the order of evidence is explained as an argument, quoted voices are kept apart from the writer's and the grammar is used to show who is responsible. It is not complete: nothing is said, for example, about the ‘must’ in the contract's rule, which turns a careless habit into a broken duty. Full marks go to an answer that is Level 5 all the way through, not to one that finds everything. It is about 730 words long, which can be written in the time.
 :::
 
 :::exam Two voices, two analyses
@@ -666,7 +666,7 @@ A: **What a strong answer may include.** Any well-supported points can be reward
 
 **Structure.** A confession as a hook; setting and premise; puzzles; hosts; faults placed after the praise is established; a second admission of what is not slick, turned into praise; the result; a rule-of-three recommendation; verdict. The marrow returns at the end.
 
-**Language.** Lists with an odd last item; parallel negatives; personas of Pauline and Len through small details; hedges (‘I am fairly sure’, ‘I gather’); evaluative words (‘cunning’, ‘clever’, ‘kind’); imperatives in paragraph 8; the triplet in the verdict ending on ‘faintly damp’.
+**Language.** Lists with an odd last item; parallel negatives; personas of Pauline and Len through small details; hedges (‘I am fairly sure’, ‘I gather’); evaluative words (‘cunning’, ‘Clever, kind’); imperatives in paragraph 8; the triplet in the verdict ending on ‘faintly damp’.
 
 **A model paragraph at Level 5.**
 

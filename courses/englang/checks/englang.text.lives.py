@@ -5,13 +5,14 @@ from langcheck import Chapter, plain
 
 c = Chapter(__file__)
 a, b = c.text("Text A"), c.text("Text B")
-forms = {t: c.text(t) for t in ("Diary:", "Letter:", "Biography:", "Autobiography:", "Narrative:", "Description:")}
+forms = {t: c.text(t) for t in ("Diary:", "Letter:", "Biography:", "Autobiography:", "Travel:", "Narrative:", "Description:")}
 old = {t: c.text(t) for t in ("Pepys:", "Kingsley:")}          # genuine extracts, checked at Project Gutenberg
 two = c.text("Two openings:")
 na, nb = c.length(a, 600, 720), c.length(b, 600, 720)
 nf = {t: c.length(x, 100, 180) for t, x in forms.items()}
 no = {t: c.length(x, 100, 200) for t, x in old.items()}
-c.quotes([a, b, two, *forms.values(), *old.values()])
+# one phrase from the same chapter of Kingsley, outside the printed extract (eBook 5891)
+c.quotes([a, b, two, *forms.values(), *old.values()], allow={"a fine sporting tribe"})
 
 answer = c.block("Analyse Text A, focusing")
 quoted = "\n".join(l[1:] for l in answer.splitlines() if l.startswith(">"))

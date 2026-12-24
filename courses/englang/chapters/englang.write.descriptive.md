@@ -9,7 +9,7 @@
 Descriptive writing has no plot to carry it, so every weakness shows: the same image twice, *very loud*, a list with no order, or a diary of a day out. It is also the task where a careful writer can shine, because nothing has to happen. All your attention can go on seeing exactly and saying it well.
 :::
 
-**Before you start:** this chapter builds on the descriptive section of [Life writing, travel and narrative](#englang.text.lives), on [imagery](#englang.f.meaning), and on [The craft of writing](#englang.write.craft).
+**Before you start:** this chapter builds on the descriptive section of [Personal and literary texts](#englang.text.lives), on [imagery](#englang.f.meaning), and on [The craft of writing](#englang.write.craft).
 
 :::try Warm-up
 Q: What is pathetic fallacy? (#englang.text.lives)
@@ -316,7 +316,7 @@ The moment the lights go out, written four times.
 
 **Margin · AO2:** a controlled shift from sight to hearing; personification used once and lightly; an overheard scrap that stays part of the scene and does not start a story.
 
-> The straight lines have gone. People drift. They move sideways, trying the floor with one foot before trusting it with the other, and they collect round whatever shines. The brightest thing near the ticket barriers is an old bicycle. Its owner, an old man, has tipped it on to its back wheel and is turning a pedal by hand, so that the lamp on the front swells and sags with the strength of his arm. It makes a low, steady whirr, like someone winding wool. He does not look up. A circle forms about him, briefcases and buggies and a cello, all faintly orange, breathing when he breathes, dimming when he rests.
+> The straight lines have gone. People drift. They move sideways, trying the floor with one foot before trusting it with the other, and they collect round whatever shines. The brightest thing near the ticket barriers is an old bicycle. Its owner, an old man, has stood it upside down on its saddle and is turning a pedal by hand, so that the lamp on the front swells and sags with the strength of his arm. It makes a low, steady whirr, like someone winding wool. He does not look up. A circle forms about him, briefcases and buggies and a cello, all faintly orange, breathing when he breathes, dimming when he rests.
 
 **Margin · AO2:** movement described by its shape; one central image in the middle of the piece; a list with a surprise at the end; light, sound and movement fused in the man's arm.
 
