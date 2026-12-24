@@ -135,3 +135,27 @@ Assumed: tolerances, constraints and objectives, moments and tipping, normal dis
 ## eng.manufacturing
 Taught: process families, sand/die/investment casting, draft, sprue/runner/riser/core, Chvorinov modulus, forging, rolling, extrusion, pressing, bending, punching force, neutral line and bend allowance, injection/blow/compression/rotational moulding, vacuum forming, clamp force, turning, milling, drilling, grinding, cutting speed and time, laser/plasma/water-jet cutting, welding, brazing, soldering, adhesives, fasteners, HAZ, additive manufacturing, composite and wood processes, PCB and SMT reflow, CNC, CAM, G-code, robots, jigs, fixtures, formers, fixed/variable cost and break-even, Taylor tool life (stretch).
 Assumed: materials, tolerances, shear strength, projected area, tooling, volume fraction, recrystallisation, differentiation in a stretch question.
+
+## eng.what
+Taught: engineering, constraint, science/engineering/craft, the eight branches, technician and chartered engineer, job stages (need to end of life), specification, CAD, the engineer's loop, model, estimate, moment balance on a bracket, gear ratio from teeth, counterweight, efficiency, teamwork, five ethical principles.
+Assumed: GCSE maths and science (weight, moments, density, power, efficiency); [M1][A1][B1] codes, chainring/sprocket, stress analysis, fatigue.
+
+## eng.routes
+Taught: qualification levels 3 to 7, A Levels, H404, Eduqas Electronics, BTEC AAQ, T and V Levels, apprenticeships, BEng, MEng, foundation year, degree apprenticeship, HNC, HND, EngTech/IEng/CEng, accredited degree.
+Assumed: GCSE; UCAS, foundation degree, thermofluids.
+
+## eng.quality
+Taught: QC, QA, TQM, cost of quality, standards and ISO 9001, resolution, calibration, vernier, micrometer, go/no-go gauges, NDT, acceptance sampling, common and special causes, specification limits, rejects from the normal curve, C_p and C_pk, control charts and signals, one-off/batch/mass/cellular, lean and seven wastes, JIT and kanban, takt time, cycle time, bottleneck, capacity, utilisation, work in progress, unit cost, contribution and break-even.
+Assumed: normal distribution and Phi, sampling variance, independent probability (linked); binomial and geometric mean 1/p (not linked).
+
+## eng.safety
+Taught: hazard, risk, five-step risk assessment, ALARP, risk matrix, hierarchy of control, PPE, reliability, failure rate, bathtub curve, R = exp(-lambda t), MTBF, MTTR, availability, series and parallel systems, common-cause failure, FMEA and RPN, fault trees, AND/OR, cut sets, redundancy, fail-safe, interlock, defence in depth, case studies, sourcing, planned obsolescence, inclusivity, five ethical principles.
+Assumed: independent probability, exponentials and logs, safety factor, separating variables.
+
+## eng.project
+Taught: project choice and success criteria, ten-week plan and check points, logbook, independent/dependent/control variables, uncertainty of readings, repeats and combined percentage uncertainty, percentage difference, fault-finding, six project ideas, report, referencing, poster, interview account, EPQ.
+Assumed: weighted decision matrix, cantilever deflection, I = bd^3/12, log plots, time constant, PID terms; UCAS.
+
+## eng.university
+Taught: two-year plan, UCAS choices, offers, firm and insurance, Extra, Clearing, personal statement questions, ESAT modules and marking, interview method, six worked interview problems, degree apprenticeship selection, STAR, portfolio.
+Assumed: stress, impact energy, beam moments, Betz limit, quotient rule, hoop stress, section modulus, drain equation; overhang deflection formula, fixed-end moment wL^2/12, TARA/ENGAA/NSAA.
