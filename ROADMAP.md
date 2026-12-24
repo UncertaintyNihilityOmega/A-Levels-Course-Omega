@@ -5,15 +5,16 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written: the gold chapter `eng.beams` and P1–P9 (22 chapters); P1–P4 and `eng.beams` are reviewed, no open fixes.
-  Waiting for the reset at 23:20 UTC Dec 23 (02:20 Dec 24 on this PC; 5-hour window 93%, weekly 40% at 21:34 UTC).
-  Next: REVIEW P5, P6, P7, P8, P9 together with WRITE P10 and P11.
+  Written: the gold chapter `eng.beams` and P1–P14 (34 chapters); P1–P9 and `eng.beams` are reviewed, their fixes closed.
+  REVIEW P10–P14 started at 01:41 UTC Dec 24 (the last agent the usage gate allowed; 5-hour reset 04:30 UTC Dec 24).
+  If `status` still lists that review, re-run it whole. Next: FIX its items with WRITE P15, then P16–P20.
   **Hold back P16–P20 until P1–P15 are written** (they draw on them; `status` lists them as free).
-- For REVIEW P5–P9: in `eng-vibration` the damping slider reads 0.050 but the readout 0.049 (c is rounded): make them agree.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
-  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P9).
+  one does; after each package the Organizer tries its borrowed widgets on the full site (done for P1–P9; those of P10–P14 only
+  probed headless with their exact attributes, all clean).
+- The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
 - Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
   hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
