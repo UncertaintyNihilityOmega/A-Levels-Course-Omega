@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · FIX · 18 reader items closed in eng.what, eng.routes, eng.quality, eng.safety, eng.project, eng.university (glosses, gear and overhang and duct steps; pump Decision now about checking a standby pump, servicing does not lower a constant lambda)
+Last: 2026-12-24 · WRITE P20 · eng.exam.design, eng.exam.electronics, eng.overview written (7435/6704/3294 words), check and phone pass; no widgets; SVG figures from data/eng.exam.design.figs.py and data/eng.exam.electronics.figs.py. Reviewer: command-word meanings and H404 level descriptors are this guide's own (the guide says so); H404 section titles 1-9 from OCR's spec-at-a-glance page, Eduqas topic numbers from search summaries and chapter @paper lines; OCR/Eduqas spec and paper PDFs not read, exam facts from FACTS.md; dark mode not viewed.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,6 +24,6 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: reviewed 2026-12-24
 - P18: reviewed 2026-12-24
 - P19: written 2026-12-24
-- P20: open
+- P20: written 2026-12-24
 - READER: open
 - FINAL: open
