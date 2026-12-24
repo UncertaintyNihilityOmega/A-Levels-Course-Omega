@@ -87,3 +87,31 @@ Assumed: temperature and kelvin, specific heat capacity, power and kWh, resistor
 ## eng.energy
 Taught: power against energy, capacity, load factor, UK generation mix, wind power (Betz limit, power coefficient, cut-in/rated/cut-out), hydro, solar irradiance and kWp, comparing sources (dispatchable/variable, life-cycle carbon), levelised cost, transmission losses, grid balance, frequency, inertia and RoCoF, demand response, storage (round trip, C-rate, pumped hydro, batteries, hydrogen, heat), operational and embodied carbon, carbon payback, life-cycle assessment and functional unit, circular economy, waste hierarchy, design for disassembly, testing claims.
 Assumed: work, power and efficiency, kinetic and potential energy, Bernoulli and momentum, V = IR and P = VI, heat pump COP, CO2e (from selection), mass moment of inertia.
+
+## eng.electrical
+Taught: node, branch, loop, reference node, conventional current, KCL, KVL, series and parallel (R1 || R2), node voltage method, loop (mesh) currents, superposition, Thevenin and Norton, e.m.f. and internal/output resistance, loading error, maximum power transfer, E24, tolerance, power rating, capacitors in series and parallel, energy (1/2)CV^2, RC charge and discharge, inductor v = L di/dt, (1/2)LI^2, tau = L/R, flyback diode.
+Assumed: A Level d.c. circuits and capacitance, exponentials, integration and separating variables, quotient rule; "relay", "zener", "reverse biased", "microcontroller", logic "high".
+
+## eng.acpower
+Taught: peak, rms, angular frequency, phase, lead and lag, oscilloscope reading, phasor, reactance X_L and X_C, impedance, complex impedance with j, series RLC, resonance, Q, bandwidth, dynamic resistance, low-pass divider and cut-off frequency, real/reactive/apparent power, power factor and correction, complex power, conjugate match, three-phase, star and delta, line and phase values, neutral, earthing, fuse, circuit breaker, RCD.
+Assumed: rms from physics, complex numbers (linked), inductors and capacitors, trig identities; "ripple", "trimmer".
+
+## eng.motors
+Taught: transformer ratios, reflected impedance, e.m.f. equation, copper/eddy/hysteresis losses, efficiency, open- and short-circuit tests, d.c. motor (T = KI, E = K omega, V = E + IR), commutator, back e.m.f., torque-speed line, stall and no load, operating point, starting, mechanical and thermal time constants, motor and gearbox choice, synchronous speed, slip, induction motor, brushed/brushless/stepper/servo, PWM, duty cycle, H-bridge, generator, regenerative braking.
+Assumed: force on a current, Faraday and Lenz, torque and power, three-phase power, thermal resistance; "saturation", "ferrite", "stator", "rectify", "Hall sensor".
+
+## eng.electronics
+Taught: semiconductor, doping, p-n junction, forward and reverse bias, diode, LED, zener, photodiode, npn transistor switch (h_FE, saturation, five-times rule), LDR, thermistor divider, MOSFET switch (threshold, g_M, r_DS(on)), relay, flyback diode, half- and full-wave rectification, ripple V_r = I/(fC), zener and series regulators, line and load regulation, thyristor, triac, phase control, emitter and source followers, push-pull, crossover distortion.
+Assumed: potential dividers, capacitors, thermal resistance, reactance, complex j, integration of sin^2; "pnp", "lux", "class B".
+
+## eng.opamps
+Taught: op-amp, comparator, negative feedback and golden rules, virtual earth, inverting, non-inverting, follower/buffer, summing, difference and instrumentation amplifiers, common mode, strain gauge and bridges, saturation and clipping, bandwidth and gain-bandwidth product, offset, slew rate, Schmitt trigger and hysteresis, decibels, CMRR, RC and active filters, break frequency, Bode plot, tuned amplifier.
+Assumed: node analysis, reactance and j, logarithms, strain; "debounce", "passband".
+
+## eng.signals
+Taught: analogue and digital, regeneration, spectrum, harmonics, bandwidth, sampling theorem, Nyquist frequency, aliasing and anti-aliasing filter, sample-and-hold, quantisation, resolution, SNR 6.02n + 1.76, data rate, DAC, flash and digital-ramp ADC, communication chain, attenuation in dB, repeaters, AM, FM, FDM, TDM, PCM, PISO/SIPO, optical fibre, dispersion, RFID, NFC, Bluetooth, Wi-Fi.
+Assumed: waves, logarithms, binary numbers, total internal reflection, op-amp circuits.
+
+## eng.digital
+Taught: logic levels, noise margin, sourcing and sinking, pull-up and pull-down, active low, propagation delay, glitch, decoupling, combinational design to NAND, don't cares, contact bounce and debouncing, 555 monostable and astable, SR latch, D-type flip-flop, divide by two, ripple, synchronous, ring and Johnson counters, modulus, seven-segment and decoder, shift registers, state diagram and unused states, hexadecimal, BCD, Gray code.
+Assumed: gates, truth tables, Boolean algebra, Karnaugh maps, flip-flops (linked computer science), RC charging, transistor switch; "CMOS", "TTL", "crystal", the exclusive-OR symbol.
