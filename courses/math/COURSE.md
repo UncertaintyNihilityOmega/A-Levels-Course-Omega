@@ -11,10 +11,8 @@ every outcome listed for your chapter, and nothing marked "Not:" except in a cle
   (foundations), `math.p1.*`, `math.p3.*`, `math.m.*`, `math.s1.*`, `math.s2.*`, guides, mixed practice, mocks.
 - P2 and P3 share chapters (`math.p3.*`): the AS-level parts come first; anything that is Paper 3 only sits under a
   heading ending "(Paper 3 only)". Chapters at level `a2` are wholly P3/P6.
-- **Further Mathematics 9231** is an extension inside this course: chapters `math.fm.*`, sidebar groups
-  per 9231 paper (FURTHER.md), `@level fm`, packages P19 onwards. They build on the Maths chapters: link them
-  (`[Complex numbers](#math.p3.complex)`) instead of re-teaching. Its plan and rules are in FURTHER.md (the
-  extension's LEAD writes them); the rules in this file apply to it too unless FURTHER.md says otherwise.
+- **Further Mathematics 9231** is a course of its own (`fm`, chapters `math.fm.*`): link its chapters, never teach its
+  content here. `math.further` is this course's one-chapter tour of it.
 - Other boards go in one `:::board` box per chapter, 2–6 lines, never in the first person. Only state differences
   you are sure of; if unsure, say less.
   - **Edexcel IAL**: g = 9.8. Pure units: P1 lines, radians/arcs/sectors, sine and cosine rules, trig graphs, basic
@@ -164,4 +162,3 @@ every outcome listed for your chapter, and nothing marked "Not:" except in a cle
 ## Gold chapters
 - **math.p1.diff** (Maths): structure, depth, mark style, `:::plot`. The guide model is math.p1.quadratics
   (kit/EXAMPLE.md).
-- Further Mathematics: the gold chapter named in FURTHER.md.

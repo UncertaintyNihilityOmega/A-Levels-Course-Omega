@@ -1,0 +1,37 @@
+{
+  "id": "envm",
+  "title": "Environmental Management",
+  "short": "Env. Management",
+  "code": "8291",
+  "board": "Cambridge International AS Level Environmental Management (8291)",
+  "syllabus": "",
+  "desc": "The Earth’s systems, its resources and how to manage them (AS Level only)",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "envm.overview",
+      "title": "Environmental Management (8291): the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "envm.lithosphere",
+      "title": "Lithosphere, atmosphere and hydrosphere",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "envm.biosphere",
+      "title": "Biosphere, conservation and resources",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "envm.exam",
+      "title": "Environmental Management: paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}

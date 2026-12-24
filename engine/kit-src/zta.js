@@ -40,7 +40,7 @@ function external(c) {
 function site(c, opts) {
   const ext = external(c);
   const extAliases = {};
-  for (const [a, t] of Object.entries(LINKS.aliases)) if (!a.startsWith(c.id + '.')) extAliases[a] = t;
+  for (const [a, t] of Object.entries(LINKS.aliases)) if (!(a in (c.aliases || {}))) extAliases[a] = t;
   const extWidgets = {};
   for (const [n, o] of Object.entries(LINKS.widgets || {})) if (o !== c.id) extWidgets[n] = o;
   return buildSite([c], { external: ext, externalAliases: extAliases, externalWidgets: extWidgets, assets: ASSETS, ...opts });

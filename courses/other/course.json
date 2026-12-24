@@ -1,7 +1,7 @@
 {
   "id": "other",
-  "title": "Other Subjects",
-  "short": "Other",
+  "title": "Other A Levels at a glance",
+  "short": "Other A Levels",
   "code": "ALL",
   "board": "Short summaries of other popular A Levels (no single syllabus)",
   "syllabus": "",
@@ -103,11 +103,12 @@
     "other.cs": "cs.overview",
     "other.furthermaths": "math.fm.overview",
     "other.history": "hist.overview",
-    "other.it": "sci.it.overview",
-    "other.envm": "sci.env.overview",
-    "other.pe": "sci.pe.overview",
-    "other.english": "engl.overview",
-    "other.englang": "engl.overview",
+    "other.it": "it.overview",
+    "other.envm": "envm.overview",
+    "other.pe": "pe.overview",
+    "other.english": "englit.overview",
+    "other.englang": "englang.overview",
     "other.italian": "ita.overview"
-  }
+  },
+  "guide": true
 }

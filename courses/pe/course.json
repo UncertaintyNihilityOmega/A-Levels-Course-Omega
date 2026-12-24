@@ -1,0 +1,49 @@
+{
+  "id": "pe",
+  "title": "Physical Education",
+  "short": "PE",
+  "code": "9396",
+  "board": "Cambridge International AS & A Level Physical Education (9396)",
+  "syllabus": "",
+  "desc": "Anatomy, skill, sport psychology and sport in society",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "pe.overview",
+      "title": "Physical Education (9396): the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "pe.anatomy",
+      "title": "Anatomy and physiology of exercise",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "pe.skill",
+      "title": "Skill acquisition",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "pe.psychology",
+      "title": "Sport psychology",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "pe.society",
+      "title": "Sport in society",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "pe.exam",
+      "title": "Physical Education: coursework, paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}

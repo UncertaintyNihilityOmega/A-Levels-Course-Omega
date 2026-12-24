@@ -68,7 +68,8 @@
   shows literal `*asterisks*` (Markdown the widget never turned into italics).
 
 ## Ids and links
-- Course chapter ids start with `<course>.`; core ids are free (`home`, `start.*`, `about.*`, `road.*`, `tools.*`).
+- Course chapter ids start with `<course>.` (or with course.json `idPrefix`: Further Maths, `fm`, keeps `math.fm.*`, so its
+  addresses, saved progress and links survived the split from Maths); core ids are free (`home`, `start.*`, `about.*`, `road.*`, `tools.*`).
 - `aliases` in `course.json` / `core.json` map old ids to new; links are rewritten. Unknown ids are build errors;
   planned-but-unwritten ids render as plain text.
 - Widget names are global (from `W.register`); a name registered twice is a build error. `sync.js` gives every
@@ -96,7 +97,8 @@
 - Search: on focus the search file of the course being read is fetched first, then the others; results are re-drawn
   as each arrives (`zta:search`), with a "Searching the other courses…" line until all are in. At phone width the
   results use the full screen width.
-- Home: `app.js` `renderHome` lists courses from `DATA.subjects`. A course with no written chapter shows its core page
+- Home: `app.js` `renderHome` lists courses from `DATA.subjects` (not a course with `"guide": true` in course.json: `other`,
+  "Other A Levels at a glance", is a section of the guide). A course with no written chapter shows its core page
   `about.<id>` as its only sidebar entry ("About this course"; `ab`, `@foot none`); it drops out once a chapter exists.
 - Long inline maths is split into one `<math>` per relation joined by `<wbr>`, so chains wrap on phones.
 - `course.json` `years`: `status.js` warns in a syllabus's last exam year; home cards show it.

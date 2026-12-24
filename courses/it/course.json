@@ -1,0 +1,61 @@
+{
+  "id": "it",
+  "title": "Information Technology",
+  "short": "IT",
+  "code": "9626",
+  "board": "Cambridge International AS & A Level Information Technology (9626)",
+  "syllabus": "",
+  "desc": "Data, hardware and networks, control systems, spreadsheets, databases and media",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "it.overview",
+      "title": "Information Technology (9626): the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "it.data",
+      "title": "Data, information and knowledge",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.hardware",
+      "title": "Hardware, software and networks",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.monitoring",
+      "title": "Monitoring, control and algorithms",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.spreadsheets",
+      "title": "Spreadsheets and databases (practical)",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.media",
+      "title": "Graphics, animation, sound and video (practical)",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.ethics",
+      "title": "IT in society, security and ethics",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "it.exam",
+      "title": "Information Technology: paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}

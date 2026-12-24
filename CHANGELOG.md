@@ -5,9 +5,9 @@ at v1 and go up in whole numbers (v1, v2, …).
 
 Planned snapshots:
 - 0.7.0: Computer Science and Engineering complete.
-- 0.8.0: Business, Economics, Accounting and Other subjects complete.
-- 0.9.0 (optional): "Sciences and technology" and "English and languages" (now parts of Other subjects) as full
-  courses of their own.
+- 0.8.0: Business, Economics, Accounting and "Other A Levels at a glance" complete.
+- 0.9.0: the English courses, Information Technology, Marine Science, Physical Education and Environmental Management
+  complete.
 
 ## Unreleased
 - New logo: the end of a log, "AΩ" in dark green Caudex on a white face with tree rings (app icons, favicon, top bar).
@@ -29,6 +29,10 @@ Planned snapshots:
   beginner, grammar, unseen translation, scansion, comprehension and prose composition, the prose and verse set texts of
   all four groups, a guide per paper, mixed practice and four mock papers), 7 widgets (endings, verbs, clauses, scansion, timeline,
   translation marking, the 15-mark point), and a "Latin: learn more online" page in the Toolbox.
+- One course = one A Level: Further Mathematics is a course of its own (same addresses; saved progress stays), with its
+  own formula sheet and links page. The planned "Sciences and Technology" is now four courses (Information Technology,
+  Marine Science, Physical Education, and Environmental Management, an AS Level), and English is two (English Language,
+  Literature in English), each with an About page. "Other subjects" is now the guide section "Other A Levels at a glance".
 - Faster loading: each chapter is its own file and search has its own index, so opening a chapter no longer loads
   its whole course and searching no longer loads every chapter (a History chapter: 0.7 s, was 2.2 s; first search:
   1.8 s, was 16.8 s).

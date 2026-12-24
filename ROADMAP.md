@@ -4,12 +4,10 @@
 - Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters). P19 is written, not reviewed.
-  Readers have read eng.what, eng.routes and eng.maths to eng.university (READER.md); no open fixes. Running since 12:10 UTC Dec 24:
-  WRITE P20 and a Reader on eng.problems, eng.problems2 and eng.exam.esat (preview server on).
-  Next: REVIEW P19–P20, the last Reader batch (eng.exam.design, eng.exam.electronics, eng.overview), FIX,
-  REVIEW FINAL, assembly.
+- Now: queue item 11, Engineering (`eng`): 49 chapters written, reviewed, read and through REVIEW FINAL. Being added: four
+  mocks, P21 (H404 Papers 1 and 2), P22 and P23 (Eduqas Components 1 and 2). P21 and P22 are being written.
+  Next: P23, REVIEW P21–P23 (it also adds the mocks to eng.overview and the two guides), assembly, 0.7.0 notes in CHANGELOG.md.
+  Then item 19: LEAD for English Language (`englang`).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
@@ -46,32 +44,27 @@
   update passes for the new syllabuses then.
 - User tasks ("For the user") are written as numbered steps: where to go, what to click or type, what should appear.
 - Versions: 0.x snapshots are notes in CHANGELOG.md only (0.7.0 = Computer Science and Engineering; 0.8.0 = Business,
-  Economics, Accounting and Other subjects; 0.9.0 = Italian, Sciences and Technology, English Language and
-  Literature). GitHub Releases start at v1 and go up in whole numbers.
+  Economics, Accounting and Other A Levels at a glance; 0.9.0 = the English courses, Information Technology, Marine
+  Science, Physical Education and Environmental Management). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
 **Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
 students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
-Order of work (user, Dec 24): 11 with its four new mocks, 21, 19, then 12, 18, 13, 14, 15, 16.
+Order of work (user, Dec 24): 11 with its four new mocks, 19, then 12, 18, 13, 14, 15, 16.
 11. **Engineering** (`eng`): 49 chapters, from A Level Maths and Physics to first-year degree level; ESAT practice modules,
    guides to the OCR H404 and Eduqas Electronics papers. No single syllabus. Added Dec 24 (user): four original mocks, H404/01,
    H404/02 (with its resource booklet), Eduqas Components 1 and 2.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
-13. **Other subjects** (`other`), including the Psychology summary (`other.psychology`). Re-planned Dec 8 2026: IT,
-   Environmental Management, PE, English Literature and English Language moved to full courses (aliases kept);
-   15 summaries.
+13. **Other A Levels at a glance** (`other`; a guide section, not a course): 15 short summaries, including Psychology
+   (`other.psychology`).
 14. Final assembly: whole-site check, link check of every `:::links` URL, phone pass.
 15. **Dated facts for 2028 entry** (Organizer, core pages): when UCAS and the test providers publish the 2028-entry
    dates (spring 2027), renew the deadlines and test sittings that `node engine/status.js` lists as past, in
    FACTS.md and the core pages.
-18. **Information Technology** (9626), then **Marine Science** (9693), **Physical Education** (9396) and **AS Environmental
-   Management** (8291): four separate courses.
-19. **English Language** (9093), then **Literature in English** (9695): two separate courses.
-21. **Split the courses** (Organizer, engine and core): Further Mathematics out of Maths (chapter addresses, saved progress and
-   links must survive); Sciences and Technology into Information Technology, Marine Science, Physical Education and
-   Environmental Management (AS only); English into English Language and Literature in English; "Other subjects" stops being
-   called a course and becomes the guide section "Other A Levels at a glance".
+18. **Information Technology** (`it`, 9626), then **Marine Science** (`marine`, 9693), **Physical Education** (`pe`, 9396) and
+   **Environmental Management** (`envm`, 8291, AS only): four separate courses.
+19. **English Language** (`englang`, 9093), then **Literature in English** (`englit`, 9695): two separate courses.
 16. **Fact-check upgrades** (Organizer, engine; from the Nov 15 look at the system):
    - each course's paper facts (time, marks, number of questions) in `course.json` `papers`, and a check that every
      mock's `@time` and `@total` match them (now compared by hand at REVIEW FINAL);
@@ -108,6 +101,9 @@ Since 0.6.0 (Nov 13 2026). Earlier work: CHANGELOG.md; what readers see of the i
 - 20 Latin Language and Literature, OCR H443, exams 2027–2029 (Dec 23 2026): 78 chapters, 7 widgets, mocks of all four
   papers matching the June 2025 papers; 305 review and reader items closed; links page `tools.l.lat` and a Latin section
   on the resources page. Left as it is: mock answers are written on paper (the mock pages time, reveal and add up marks).
+- 21 One course = one A Level (Dec 24 2026, user rule): Further Mathematics (`fm`) split from Maths with its addresses
+  (`math.fm.*`) and saved progress kept; `sci` split into `it`, `marine`, `pe`, `envm`; `engl` into `englang`, `englit`;
+  `other` is a guide section. The FM packages, facts and rules moved with it (courses/fm; shared Maths rules in MATHS.md).
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.

@@ -122,26 +122,6 @@
       "port": 5111
     },
     {
-      "name": "sci-preview",
-      "runtimeExecutable": "node",
-      "runtimeArgs": [
-        "courses/sci/kit/zta.js",
-        "serve",
-        "5112"
-      ],
-      "port": 5112
-    },
-    {
-      "name": "engl-preview",
-      "runtimeExecutable": "node",
-      "runtimeArgs": [
-        "courses/engl/kit/zta.js",
-        "serve",
-        "5113"
-      ],
-      "port": 5113
-    },
-    {
       "name": "ita-preview",
       "runtimeExecutable": "node",
       "runtimeArgs": [
@@ -160,6 +140,76 @@
         "5115"
       ],
       "port": 5115
+    },
+    {
+      "name": "it-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/it/kit/zta.js",
+        "serve",
+        "5112"
+      ],
+      "port": 5112
+    },
+    {
+      "name": "englang-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/englang/kit/zta.js",
+        "serve",
+        "5113"
+      ],
+      "port": 5113
+    },
+    {
+      "name": "fm-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/fm/kit/zta.js",
+        "serve",
+        "5116"
+      ],
+      "port": 5116
+    },
+    {
+      "name": "marine-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/marine/kit/zta.js",
+        "serve",
+        "5117"
+      ],
+      "port": 5117
+    },
+    {
+      "name": "pe-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/pe/kit/zta.js",
+        "serve",
+        "5118"
+      ],
+      "port": 5118
+    },
+    {
+      "name": "envm-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/envm/kit/zta.js",
+        "serve",
+        "5119"
+      ],
+      "port": 5119
+    },
+    {
+      "name": "englit-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "courses/englit/kit/zta.js",
+        "serve",
+        "5120"
+      ],
+      "port": 5120
     }
   ]
 }

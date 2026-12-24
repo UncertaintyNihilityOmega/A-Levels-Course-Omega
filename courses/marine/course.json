@@ -1,0 +1,49 @@
+{
+  "id": "marine",
+  "title": "Marine Science",
+  "short": "Marine Science",
+  "code": "9693",
+  "board": "Cambridge International AS & A Level Marine Science (9693)",
+  "syllabus": "",
+  "desc": "Oceans, tides, marine ecosystems, fisheries and human impact",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "marine.overview",
+      "title": "Marine Science (9693): the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "marine.water",
+      "title": "Water, the oceans and tides",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "marine.ecosystems",
+      "title": "Marine ecosystems and biodiversity",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "marine.energetics",
+      "title": "Energetics, food webs and productivity",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "marine.human",
+      "title": "Fisheries, aquaculture and human impact",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "marine.exam",
+      "title": "Marine Science: paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}

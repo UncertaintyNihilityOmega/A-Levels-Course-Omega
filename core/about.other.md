@@ -1,9 +1,9 @@
 @chapter about.other
-@title About Other subjects
+@title About Other A Levels at a glance
 @level start
 @foot none
 @time 5 minutes
-@summary What the "Other subjects" section of this guide will be: short, honest guides to other popular A Levels (what each subject is, what it involves, who it suits and what it leads to), to help you choose. It is planned.
+@summary What the "Other A Levels at a glance" section of this guide will be: short, honest guides to other popular A Levels (what each subject is, what it involves, who it suits and what it leads to), to help you choose. It is planned.
 
 :::why
 There are dozens of A Level subjects, and the right combination matters more than any single choice. This section will give you a quick, reliable picture of the popular subjects this guide does not teach in full, so you can choose with your eyes open.
@@ -11,7 +11,7 @@ There are dozens of A Level subjects, and the right combination matters more tha
 
 ## What this section is
 
-The full courses in this guide teach a whole syllabus: the sciences, Computer Science, Engineering, Sciences and Technology (Information Technology, Marine Science, Physical Education and Environmental Management), the business subjects, History, English Language and Literature, Italian, and Latin. Many students take at least one subject this guide does not teach in full. For those, **Other subjects** will give a short guide to each, covering:
+Every full course in this guide teaches one qualification from start to finish. Many students take at least one subject this guide does not teach in full. For those, **Other A Levels at a glance** will give a short guide to each, covering:
 
 - what the subject is and what you actually do in it;
 - how it is assessed (exams, essays, coursework, practical work), in general terms;
@@ -32,6 +32,6 @@ The section is planned in these groups:
 
 Read the guides for every subject you are considering, then use [Choosing your subjects](#start.choose) to check that your combination keeps the doors open for the degrees and careers you are thinking about.
 
-## The Other subjects section in this guide
+## When it will be ready
 
-This section is planned and will be built last. When it is ready, its card on the home page will open it instead of this page.
+This section is planned and will be built after the full courses. When it is ready, it will take the place of this page in the sidebar.

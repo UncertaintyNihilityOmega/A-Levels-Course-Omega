@@ -17,21 +17,27 @@ interactive widgets, paper guides and full mock papers, plus a study roadmap and
 
 | Course | Syllabus | State |
 |---|---|---|
-| Mathematics | Cambridge International 9709 and Further Mathematics 9231 | complete |
+| Mathematics | Cambridge International 9709 | complete |
+| Further Mathematics | Cambridge International 9231 | complete |
 | Physics | Cambridge International 9702 | complete |
 | Chemistry | Cambridge International 9701 | complete |
 | Biology | Cambridge International 9700 | complete |
 | Computer Science | Cambridge International 9618 | complete |
 | Engineering | Maths and Physics routes (no single syllabus) | planned |
-| Sciences and Technology | Cambridge International 9626, 9693, 9396, 8291 | planned |
+| Information Technology | Cambridge International 9626 | planned |
+| Marine Science | Cambridge International 9693 | planned |
+| Environmental Management | Cambridge International 8291 (AS Level only) | planned |
+| Physical Education | Cambridge International 9396 | planned |
 | Business | Cambridge International 9609 | planned |
 | Economics | Cambridge International 9708 | planned |
 | Accounting | Cambridge International 9706 | planned |
 | History | Cambridge International 9489 | complete |
-| English Language and Literature | Cambridge International 9093, 9695 | planned |
+| English Language | Cambridge International 9093 | planned |
+| Literature in English | Cambridge International 9695 | planned |
 | Italian Language and Literature | Pearson Edexcel 9IN0 | complete |
 | Latin Language and Literature | OCR H443 | complete |
-| Other subjects | short guides to other A Levels | planned |
+
+Also planned: "Other A Levels at a glance", short guides to the subjects without a full course.
 
 Chapter counts per course: `node engine/status.js`. Build queue: [ROADMAP.md](ROADMAP.md).
 

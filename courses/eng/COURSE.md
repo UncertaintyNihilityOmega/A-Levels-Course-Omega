@@ -156,8 +156,8 @@ Name the reused widgets and the text beside them in your note for the reviewer: 
 
 ## Exam-readiness plan (why these chapters)
 - **ESAT**: a guide (`eng.exam.esat`) and three full practice modules (`eng.mock.admissions` = Mathematics 1, `eng.mock.maths2`, `eng.mock.physics`): 27 questions, 40 minutes, no calculator each. They are three chapters because the real modules are timed separately.
-- **H404**: `eng.exam.design`. The papers mix calculation with sketches, notes and extended answers judged by levels, which Maths and Physics students have never practised, so a guide with model answers is needed. No mock: Paper 2 depends on a 12-page resource booklet and OCR publishes real papers.
-- **Eduqas Electronics**: `eng.exam.electronics`. The papers test circuit design, timing diagrams and assembler with a Data Booklet, so the guide teaches using the booklet and design answers. No mock: Eduqas publishes real papers and mark schemes.
+- **H404**: `eng.exam.design`. The papers mix calculation with sketches, notes and extended answers judged by levels, which Maths and Physics students have never practised, so a guide with model answers is needed. Two full mocks (`eng.mock.h404a`, `eng.mock.h404b`; user decision, 24 Dec 2026): Paper 2 comes with its own original resource booklet on the page.
+- **Eduqas Electronics**: `eng.exam.electronics`. The papers test circuit design, timing diagrams and assembler with a Data Booklet, so the guide teaches using the booklet and design answers. Two full mocks (`eng.mock.eduqas1`, `eng.mock.eduqas2`; user decision, 24 Dec 2026).
 - `eng.problems`, `eng.problems2`: mixed problems across chapters, which is how first-year examples papers and interviews feel.
 
 ## Gold chapter
@@ -166,7 +166,7 @@ Name the reused widgets and the text beside them in your note for the reviewer: 
 ## Packages
 P1 Foundations · P2 Statics and trusses · P3 Stress, bending, torsion · P4 Materials · P5 Dynamics and rotation · P6 Mechanisms and vibrations · P7 Fluids · P8 Thermodynamics · P9 Heat and energy · P10 Circuits, AC power, machines ·
 P11 Analogue electronics · P12 Signals and digital · P13 Microcontrollers, sensors, control · P14 Design and manufacturing · P15 Quality, safety, project · P16 Careers and applications · P17 Mixed problems · P18 ESAT guide and Mathematics 1 mock ·
-P19 ESAT mocks: Mathematics 2, Physics · P20 Written-paper guides and course map. P16 to P20 come after P1 to P15 are written, because they link to and draw on them.
+P19 ESAT mocks: Mathematics 2, Physics · P20 Written-paper guides and course map · P21 H404 mocks · P22, P23 Eduqas mocks. P16 to P20 come after P1 to P15 are written, because they link to and draw on them.
 
 ## Verified links for `:::links`
 Use only these (all returned 200, or opened in a browser, on 23 December 2026). End each block with `Links checked 23 December 2026.`

@@ -65,7 +65,9 @@ function buildSite(sources, opts) {
   for (const s of sources) for (const c of s.chapters) {
     if (planned.has(c.id)) errors.push(`chapter id ${c.id} is listed twice (${planned.get(c.id).src.id} and ${s.id})`);
     else planned.set(c.id, { src: s, entry: c });
-    if (s.kind === 'course' && !c.id.startsWith(s.id + '.')) errors.push(`[${s.id}] chapter id ${c.id} must start with "${s.id}."`);
+    // course.json idPrefix: a course split out of another keeps its chapter addresses (Further Maths: math.fm.*)
+    const pre = (s.json && s.json.idPrefix) || s.id;
+    if (s.kind === 'course' && !c.id.startsWith(pre + '.')) errors.push(`[${s.id}] chapter id ${c.id} must start with "${pre}."`);
   }
   const aliases = {};
   for (const s of sources) for (const [from, to] of Object.entries(s.aliases || {})) {
@@ -198,7 +200,8 @@ function buildSite(sources, opts) {
   const realCount = (sub) => sub.groups.reduce((a, g) => a + g.chapters.filter(c => !isAbout(c.id)).length, 0);
   const aboutOf = (s) => s.kind === 'course' && !s.chapters.some(e => written.has(e.id)) ? written.get('about.' + s.id) : null;
   for (const s of sources) {
-    const sub = { id: s.id, kind: s.kind, title: s.title, short: s.short, code: s.code, years: s.years, desc: s.desc, groups: [], planned: s.chapters.filter(e => !isAbout(e.id)).length };
+    const sub = { id: s.id, kind: s.kind, guide: !!(s.json && s.json.guide),   // guide: a section of the guide, no course card on Home
+       title: s.title, short: s.short, code: s.code, years: s.years, desc: s.desc, groups: [], planned: s.chapters.filter(e => !isAbout(e.id)).length };
     subjects.push(sub);
     const about = aboutOf(s);
     if (about) {
@@ -312,7 +315,7 @@ function buildSite(sources, opts) {
       if (quizN[c.id]) o.q = quizN[c.id];   // quiz questions (spaced re-testing offers them again)
       return [c.id, o];
     })),
-    subjects: subjects.map(s => ({ id: s.id, c: s.kind === 'course' ? 1 : 0, t: s.title, short: s.short, code: s.code, y: s.years, desc: s.desc, n: realCount(s), p: s.planned, first: s.about ? null : s.groups[0] ? s.groups[0].chapters[0].id : null, ab: s.about || null })),
+    subjects: subjects.map(s => ({ id: s.id, c: s.kind === 'course' && !s.guide ? 1 : 0, t: s.title, short: s.short, code: s.code, y: s.years, desc: s.desc, n: realCount(s), p: s.planned, first: s.about ? null : s.groups[0] ? s.groups[0].chapters[0].id : null, ab: s.about || null })),
     chunks,
     papers: Object.fromEntries(Object.entries(papers).filter(([, l]) => l.length).map(([sid, l]) => [sid, l.map(p => ({ id: p.id, t: p.title, c: p.chapters.filter(id => written.has(id)) }))])),
     // "What to revise next" (practice.next): each mock's questions in page order as [marks, chapter it revises],

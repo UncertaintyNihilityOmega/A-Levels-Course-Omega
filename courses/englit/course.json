@@ -1,0 +1,67 @@
+{
+  "id": "englit",
+  "title": "Literature in English",
+  "short": "English Literature",
+  "code": "9695",
+  "board": "Cambridge International AS & A Level Literature in English (9695)",
+  "syllabus": "",
+  "desc": "The close reading of poetry, prose and drama, and the essays that follow",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "englit.overview",
+      "title": "Literature in English: the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "englit.poetry",
+      "title": "Reading poetry",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.prose",
+      "title": "Reading prose",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.drama",
+      "title": "Reading drama",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.unseen",
+      "title": "The unseen: critical commentary",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.shakespeare",
+      "title": "Shakespeare",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.pre1900",
+      "title": "Pre- and post-1900 poetry and prose",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.settexts",
+      "title": "The set texts: a guide to each",
+      "level": "guide",
+      "group": "Topics"
+    },
+    {
+      "id": "englit.exam",
+      "title": "Literature in English: paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}

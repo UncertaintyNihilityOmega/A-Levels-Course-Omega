@@ -1,23 +1,28 @@
 {
-  "note": "Organizer-owned sections (core/) and the order of everything in the sidebar. Course chapter lists live in courses/<c>/course.json. navBreaks: a line is drawn in the sidebar above each of these sections (it separates the guide, the sciences, the business subjects, the humanities and the tools).",
+  "note": "Organizer-owned sections (core/) and the order of everything in the sidebar. Course chapter lists live in courses/<c>/course.json. navBreaks: a line is drawn in the sidebar above each of these sections (it separates the guide, the sciences and technology, the business subjects, the humanities and the tools).",
   "order": [
     "start",
     "road",
+    "other",
     "math",
+    "fm",
     "phys",
     "chem",
     "bio",
     "cs",
     "eng",
-    "sci",
+    "it",
+    "marine",
+    "envm",
+    "pe",
     "bus",
     "econ",
     "acc",
     "hist",
-    "engl",
+    "englang",
+    "englit",
     "ita",
     "lat",
-    "other",
     "tools",
     "practice"
   ],
@@ -25,7 +30,6 @@
     "math",
     "bus",
     "hist",
-    "other",
     "tools"
   ],
   "sections": [
@@ -91,8 +95,26 @@
           "group": "About this course"
         },
         {
-          "id": "about.sci",
-          "title": "About Sciences and Technology",
+          "id": "about.it",
+          "title": "About Information Technology",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.marine",
+          "title": "About Marine Science",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.envm",
+          "title": "About Environmental Management",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.pe",
+          "title": "About Physical Education",
           "level": "start",
           "group": "About this course"
         },
@@ -121,8 +143,14 @@
           "group": "About this course"
         },
         {
-          "id": "about.engl",
-          "title": "About English Language and Literature",
+          "id": "about.englang",
+          "title": "About English Language",
+          "level": "start",
+          "group": "About this course"
+        },
+        {
+          "id": "about.englit",
+          "title": "About Literature in English",
           "level": "start",
           "group": "About this course"
         },
@@ -140,7 +168,7 @@
         },
         {
           "id": "about.other",
-          "title": "About Other subjects",
+          "title": "About Other A Levels at a glance",
           "level": "start",
           "group": "About this course"
         }
@@ -283,6 +311,12 @@
           "group": "Formula sheets"
         },
         {
+          "id": "tools.f.fm",
+          "title": "Further Maths formula sheet",
+          "level": "ref",
+          "group": "Formula sheets"
+        },
+        {
           "id": "tools.f.phys",
           "title": "Physics formula and data sheet",
           "level": "ref",
@@ -315,6 +349,12 @@
         {
           "id": "tools.l.math",
           "title": "Maths: learn more online",
+          "level": "ref",
+          "group": "Learn more online"
+        },
+        {
+          "id": "tools.l.fm",
+          "title": "Further Maths: learn more online",
           "level": "ref",
           "group": "Learn more online"
         },
@@ -394,6 +434,9 @@
     "tools.f.math": [
       "math"
     ],
+    "tools.f.fm": [
+      "fm"
+    ],
     "tools.f.phys": [
       "phys"
     ],
@@ -416,6 +459,9 @@
   "linkSheets": {
     "tools.l.math": [
       "math"
+    ],
+    "tools.l.fm": [
+      "fm"
     ],
     "tools.l.phys": [
       "phys"

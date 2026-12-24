@@ -1,596 +1,645 @@
 {
- "id": "eng",
- "title": "Engineering",
- "short": "Engineering",
- "code": "ENG",
- "board": "No Cambridge Engineering A Level: built on A Level Maths and Physics; OCR D&T Design Engineering H404, Eduqas Electronics, BTEC/T Levels as routes",
- "syllabus": "",
- "desc": "How Maths and Physics become bridges, engines and circuits",
- "lead": true,
- "chapters": [
-  {
-   "id": "eng.overview",
-   "title": "Engineering: the course map",
-   "level": "guide",
-   "group": "Start here"
-  },
-  {
-   "id": "eng.what",
-   "title": "What engineers do",
-   "level": "pre",
-   "group": "Start here"
-  },
-  {
-   "id": "eng.routes",
-   "title": "Routes into engineering",
-   "level": "guide",
-   "group": "Start here"
-  },
-  {
-   "id": "eng.maths",
-   "title": "The engineer's maths toolkit",
-   "level": "as",
-   "group": "Foundations"
-  },
-  {
-   "id": "eng.units",
-   "title": "Units, dimensions and estimation",
-   "level": "as",
-   "group": "Foundations"
-  },
-  {
-   "id": "eng.drawings",
-   "title": "Engineering drawings and tolerances",
-   "level": "as",
-   "group": "Foundations"
-  },
-  {
-   "id": "eng.statics",
-   "title": "Statics: forces, moments and free-body diagrams",
-   "level": "as",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.trusses",
-   "title": "Trusses and frames",
-   "level": "as",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.stress",
-   "title": "Stress, strain and safety factors",
-   "level": "as",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.beams",
-   "title": "Beams: shear force and bending moment",
-   "level": "a2",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.bending",
-   "title": "Bending stress and deflection",
-   "level": "a2",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.torsion",
-   "title": "Torsion and buckling",
-   "level": "a2",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.materials",
-   "title": "Materials: structure and properties",
-   "level": "as",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.selection",
-   "title": "Choosing a material",
-   "level": "a2",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.failure",
-   "title": "Why things break: fracture, fatigue and creep",
-   "level": "a2",
-   "group": "Structures and materials"
-  },
-  {
-   "id": "eng.dynamics",
-   "title": "Dynamics for engineers",
-   "level": "as",
-   "group": "Machines and motion"
-  },
-  {
-   "id": "eng.rotation",
-   "title": "Rotating machinery",
-   "level": "a2",
-   "group": "Machines and motion"
-  },
-  {
-   "id": "eng.mechanics",
-   "title": "Machines and mechanisms",
-   "level": "a2",
-   "group": "Machines and motion"
-  },
-  {
-   "id": "eng.vibrations",
-   "title": "Vibrations",
-   "level": "a2",
-   "group": "Machines and motion"
-  },
-  {
-   "id": "eng.fluids",
-   "title": "Fluid mechanics: pressure, continuity and Bernoulli",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.flow",
-   "title": "Real flow: pipes, pumps, drag and lift",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.thermo",
-   "title": "Engineering thermodynamics",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.cycles",
-   "title": "Engines, power stations and heat pumps",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.heat",
-   "title": "Heat transfer",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.energy",
-   "title": "Energy systems and sustainability",
-   "level": "a2",
-   "group": "Thermofluids"
-  },
-  {
-   "id": "eng.electrical",
-   "title": "Circuit analysis",
-   "level": "as",
-   "group": "Electrical and electronic"
-  },
-  {
-   "id": "eng.acpower",
-   "title": "AC circuits, power and three-phase",
-   "level": "a2",
-   "group": "Electrical and electronic"
-  },
-  {
-   "id": "eng.motors",
-   "title": "Transformers, motors and generators",
-   "level": "a2",
-   "group": "Electrical and electronic"
-  },
-  {
-   "id": "eng.electronics",
-   "title": "Diodes, transistors and power supplies",
-   "level": "as",
-   "group": "Electrical and electronic"
-  },
-  {
-   "id": "eng.opamps",
-   "title": "Op-amps and filters",
-   "level": "a2",
-   "group": "Electrical and electronic"
-  },
-  {
-   "id": "eng.signals",
-   "title": "Signals, conversion and communication",
-   "level": "a2",
-   "group": "Signals and control"
-  },
-  {
-   "id": "eng.digital",
-   "title": "Digital electronics",
-   "level": "a2",
-   "group": "Signals and control"
-  },
-  {
-   "id": "eng.micro",
-   "title": "Microcontrollers and programming",
-   "level": "a2",
-   "group": "Signals and control"
-  },
-  {
-   "id": "eng.sensors",
-   "title": "Sensors, actuators and instrumentation",
-   "level": "a2",
-   "group": "Signals and control"
-  },
-  {
-   "id": "eng.control",
-   "title": "Control systems and feedback",
-   "level": "a2",
-   "group": "Signals and control"
-  },
-  {
-   "id": "eng.design",
-   "title": "The design process",
-   "level": "as",
-   "group": "Design and making"
-  },
-  {
-   "id": "eng.manufacturing",
-   "title": "Manufacturing processes",
-   "level": "a2",
-   "group": "Design and making"
-  },
-  {
-   "id": "eng.quality",
-   "title": "Quality, cost and production",
-   "level": "a2",
-   "group": "Design and making"
-  },
-  {
-   "id": "eng.safety",
-   "title": "Safety, risk, reliability and ethics",
-   "level": "as",
-   "group": "Design and making"
-  },
-  {
-   "id": "eng.project",
-   "title": "Your own engineering project",
-   "level": "guide",
-   "group": "Design and making"
-  },
-  {
-   "id": "eng.university",
-   "title": "Applying for engineering: tests and interviews",
-   "level": "guide",
-   "group": "Next steps"
-  },
-  {
-   "id": "eng.problems",
-   "title": "Mixed problems: structures, machines and materials",
-   "level": "guide",
-   "group": "Next steps"
-  },
-  {
-   "id": "eng.problems2",
-   "title": "Mixed problems: thermofluids, electronics and systems",
-   "level": "guide",
-   "group": "Next steps"
-  },
-  {
-   "id": "eng.exam.esat",
-   "title": "ESAT guide: Mathematics 1, Mathematics 2 and Physics",
-   "level": "guide",
-   "group": "Exam readiness"
-  },
-  {
-   "id": "eng.exam.design",
-   "title": "Answering H404 Design Engineering papers",
-   "level": "guide",
-   "group": "Exam readiness"
-  },
-  {
-   "id": "eng.exam.electronics",
-   "title": "Answering Eduqas Electronics papers",
-   "level": "guide",
-   "group": "Exam readiness"
-  },
-  {
-   "id": "eng.mock.admissions",
-   "title": "Practice ESAT module: Mathematics 1",
-   "level": "mock",
-   "group": "Exam readiness"
-  },
-  {
-   "id": "eng.mock.maths2",
-   "title": "Practice ESAT module: Mathematics 2",
-   "level": "mock",
-   "group": "Exam readiness"
-  },
-  {
-   "id": "eng.mock.physics",
-   "title": "Practice ESAT module: Physics",
-   "level": "mock",
-   "group": "Exam readiness"
-  }
- ],
- "aliases": {},
- "packages": [
-  {
-   "id": "P1",
-   "title": "Foundations",
-   "chapters": [
-    "eng.maths",
-    "eng.units",
-    "eng.drawings"
-   ],
-   "widgets": []
-  },
-  {
-   "id": "P2",
-   "title": "Statics and trusses",
-   "chapters": [
-    "eng.statics",
-    "eng.trusses"
-   ],
-   "widgets": [
-    "eng-truss"
-   ]
-  },
-  {
-   "id": "P3",
-   "title": "Stress, bending, torsion",
-   "chapters": [
-    "eng.stress",
-    "eng.bending",
-    "eng.torsion"
-   ],
-   "widgets": [
-    "eng-section"
-   ]
-  },
-  {
-   "id": "P4",
-   "title": "Materials",
-   "chapters": [
-    "eng.materials",
-    "eng.selection",
-    "eng.failure"
-   ],
-   "widgets": [
-    "eng-stressstrain",
-    "eng-ashby",
-    "eng-fatigue"
-   ]
-  },
-  {
-   "id": "P5",
-   "title": "Dynamics and rotation",
-   "chapters": [
-    "eng.dynamics",
-    "eng.rotation"
-   ],
-   "widgets": [
-    "eng-flywheel"
-   ]
-  },
-  {
-   "id": "P6",
-   "title": "Mechanisms and vibrations",
-   "chapters": [
-    "eng.mechanics",
-    "eng.vibrations"
-   ],
-   "widgets": [
-    "eng-gears",
-    "eng-linkage",
-    "eng-vibration"
-   ]
-  },
-  {
-   "id": "P7",
-   "title": "Fluid mechanics",
-   "chapters": [
-    "eng.fluids",
-    "eng.flow"
-   ],
-   "widgets": [
-    "eng-venturi",
-    "eng-pipe"
-   ]
-  },
-  {
-   "id": "P8",
-   "title": "Thermodynamics",
-   "chapters": [
-    "eng.thermo",
-    "eng.cycles"
-   ],
-   "widgets": [
-    "eng-cycle"
-   ]
-  },
-  {
-   "id": "P9",
-   "title": "Heat and energy",
-   "chapters": [
-    "eng.heat",
-    "eng.energy"
-   ],
-   "widgets": [
-    "eng-wall",
-    "eng-grid"
-   ]
-  },
-  {
-   "id": "P10",
-   "title": "Circuits, AC power and machines",
-   "chapters": [
-    "eng.electrical",
-    "eng.acpower",
-    "eng.motors"
-   ],
-   "widgets": [
-    "eng-phasor",
-    "eng-motor"
-   ]
-  },
-  {
-   "id": "P11",
-   "title": "Analogue electronics",
-   "chapters": [
-    "eng.electronics",
-    "eng.opamps"
-   ],
-   "widgets": [
-    "eng-opamp"
-   ]
-  },
-  {
-   "id": "P12",
-   "title": "Signals and digital electronics",
-   "chapters": [
-    "eng.signals",
-    "eng.digital"
-   ],
-   "widgets": [
-    "eng-sampling",
-    "eng-counter"
-   ]
-  },
-  {
-   "id": "P13",
-   "title": "Microcontrollers, sensors and control",
-   "chapters": [
-    "eng.micro",
-    "eng.sensors",
-    "eng.control"
-   ],
-   "widgets": [
-    "eng-flowchart",
-    "eng-pid"
-   ]
-  },
-  {
-   "id": "P14",
-   "title": "Design and manufacturing",
-   "chapters": [
-    "eng.design",
-    "eng.manufacturing"
-   ],
-   "widgets": [
-    "eng-matrix"
-   ]
-  },
-  {
-   "id": "P15",
-   "title": "Quality, safety and your project",
-   "chapters": [
-    "eng.quality",
-    "eng.safety",
-    "eng.project"
-   ],
-   "widgets": [
-    "eng-spc"
-   ]
-  },
-  {
-   "id": "P16",
-   "title": "Careers and applications",
-   "chapters": [
-    "eng.what",
-    "eng.routes",
-    "eng.university"
-   ],
-   "widgets": []
-  },
-  {
-   "id": "P17",
-   "title": "Mixed problems",
-   "chapters": [
-    "eng.problems",
-    "eng.problems2"
-   ],
-   "widgets": []
-  },
-  {
-   "id": "P18",
-   "title": "ESAT: guide and Mathematics 1 mock",
-   "chapters": [
-    "eng.exam.esat",
-    "eng.mock.admissions"
-   ],
-   "widgets": []
-  },
-  {
-   "id": "P19",
-   "title": "ESAT mocks: Mathematics 2 and Physics",
-   "chapters": [
-    "eng.mock.maths2",
-    "eng.mock.physics"
-   ],
-   "widgets": []
-  },
-  {
-   "id": "P20",
-   "title": "Written-paper guides and the course map",
-   "chapters": [
-    "eng.exam.design",
-    "eng.exam.electronics",
-    "eng.overview"
-   ],
-   "widgets": []
-  }
- ],
- "papers": [
-  {
-   "id": "S1",
-   "title": "Structures and materials",
-   "chapters": [
-    "eng.statics",
-    "eng.trusses",
-    "eng.stress",
-    "eng.beams",
-    "eng.bending",
-    "eng.torsion",
-    "eng.materials",
-    "eng.selection",
-    "eng.failure"
-   ]
-  },
-  {
-   "id": "S2",
-   "title": "Machines and thermofluids",
-   "chapters": [
-    "eng.dynamics",
-    "eng.rotation",
-    "eng.mechanics",
-    "eng.vibrations",
-    "eng.fluids",
-    "eng.flow",
-    "eng.thermo",
-    "eng.cycles",
-    "eng.heat",
-    "eng.energy"
-   ]
-  },
-  {
-   "id": "S3",
-   "title": "Electronics, signals and control",
-   "chapters": [
-    "eng.electrical",
-    "eng.acpower",
-    "eng.motors",
-    "eng.electronics",
-    "eng.opamps",
-    "eng.signals",
-    "eng.digital",
-    "eng.micro",
-    "eng.sensors",
-    "eng.control"
-   ]
-  },
-  {
-   "id": "S4",
-   "title": "Foundations, design and making",
-   "chapters": [
-    "eng.maths",
-    "eng.units",
-    "eng.drawings",
-    "eng.design",
-    "eng.manufacturing",
-    "eng.quality",
-    "eng.safety"
-   ]
-  }
- ]
+  "id": "eng",
+  "title": "Engineering",
+  "short": "Engineering",
+  "code": "ENG",
+  "board": "No Cambridge Engineering A Level: built on A Level Maths and Physics; OCR D&T Design Engineering H404, Eduqas Electronics, BTEC/T Levels as routes",
+  "syllabus": "",
+  "desc": "How Maths and Physics become bridges, engines and circuits",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "eng.overview",
+      "title": "Engineering: the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "eng.what",
+      "title": "What engineers do",
+      "level": "pre",
+      "group": "Start here"
+    },
+    {
+      "id": "eng.routes",
+      "title": "Routes into engineering",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "eng.maths",
+      "title": "The engineer's maths toolkit",
+      "level": "as",
+      "group": "Foundations"
+    },
+    {
+      "id": "eng.units",
+      "title": "Units, dimensions and estimation",
+      "level": "as",
+      "group": "Foundations"
+    },
+    {
+      "id": "eng.drawings",
+      "title": "Engineering drawings and tolerances",
+      "level": "as",
+      "group": "Foundations"
+    },
+    {
+      "id": "eng.statics",
+      "title": "Statics: forces, moments and free-body diagrams",
+      "level": "as",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.trusses",
+      "title": "Trusses and frames",
+      "level": "as",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.stress",
+      "title": "Stress, strain and safety factors",
+      "level": "as",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.beams",
+      "title": "Beams: shear force and bending moment",
+      "level": "a2",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.bending",
+      "title": "Bending stress and deflection",
+      "level": "a2",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.torsion",
+      "title": "Torsion and buckling",
+      "level": "a2",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.materials",
+      "title": "Materials: structure and properties",
+      "level": "as",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.selection",
+      "title": "Choosing a material",
+      "level": "a2",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.failure",
+      "title": "Why things break: fracture, fatigue and creep",
+      "level": "a2",
+      "group": "Structures and materials"
+    },
+    {
+      "id": "eng.dynamics",
+      "title": "Dynamics for engineers",
+      "level": "as",
+      "group": "Machines and motion"
+    },
+    {
+      "id": "eng.rotation",
+      "title": "Rotating machinery",
+      "level": "a2",
+      "group": "Machines and motion"
+    },
+    {
+      "id": "eng.mechanics",
+      "title": "Machines and mechanisms",
+      "level": "a2",
+      "group": "Machines and motion"
+    },
+    {
+      "id": "eng.vibrations",
+      "title": "Vibrations",
+      "level": "a2",
+      "group": "Machines and motion"
+    },
+    {
+      "id": "eng.fluids",
+      "title": "Fluid mechanics: pressure, continuity and Bernoulli",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.flow",
+      "title": "Real flow: pipes, pumps, drag and lift",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.thermo",
+      "title": "Engineering thermodynamics",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.cycles",
+      "title": "Engines, power stations and heat pumps",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.heat",
+      "title": "Heat transfer",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.energy",
+      "title": "Energy systems and sustainability",
+      "level": "a2",
+      "group": "Thermofluids"
+    },
+    {
+      "id": "eng.electrical",
+      "title": "Circuit analysis",
+      "level": "as",
+      "group": "Electrical and electronic"
+    },
+    {
+      "id": "eng.acpower",
+      "title": "AC circuits, power and three-phase",
+      "level": "a2",
+      "group": "Electrical and electronic"
+    },
+    {
+      "id": "eng.motors",
+      "title": "Transformers, motors and generators",
+      "level": "a2",
+      "group": "Electrical and electronic"
+    },
+    {
+      "id": "eng.electronics",
+      "title": "Diodes, transistors and power supplies",
+      "level": "as",
+      "group": "Electrical and electronic"
+    },
+    {
+      "id": "eng.opamps",
+      "title": "Op-amps and filters",
+      "level": "a2",
+      "group": "Electrical and electronic"
+    },
+    {
+      "id": "eng.signals",
+      "title": "Signals, conversion and communication",
+      "level": "a2",
+      "group": "Signals and control"
+    },
+    {
+      "id": "eng.digital",
+      "title": "Digital electronics",
+      "level": "a2",
+      "group": "Signals and control"
+    },
+    {
+      "id": "eng.micro",
+      "title": "Microcontrollers and programming",
+      "level": "a2",
+      "group": "Signals and control"
+    },
+    {
+      "id": "eng.sensors",
+      "title": "Sensors, actuators and instrumentation",
+      "level": "a2",
+      "group": "Signals and control"
+    },
+    {
+      "id": "eng.control",
+      "title": "Control systems and feedback",
+      "level": "a2",
+      "group": "Signals and control"
+    },
+    {
+      "id": "eng.design",
+      "title": "The design process",
+      "level": "as",
+      "group": "Design and making"
+    },
+    {
+      "id": "eng.manufacturing",
+      "title": "Manufacturing processes",
+      "level": "a2",
+      "group": "Design and making"
+    },
+    {
+      "id": "eng.quality",
+      "title": "Quality, cost and production",
+      "level": "a2",
+      "group": "Design and making"
+    },
+    {
+      "id": "eng.safety",
+      "title": "Safety, risk, reliability and ethics",
+      "level": "as",
+      "group": "Design and making"
+    },
+    {
+      "id": "eng.project",
+      "title": "Your own engineering project",
+      "level": "guide",
+      "group": "Design and making"
+    },
+    {
+      "id": "eng.university",
+      "title": "Applying for engineering: tests and interviews",
+      "level": "guide",
+      "group": "Next steps"
+    },
+    {
+      "id": "eng.problems",
+      "title": "Mixed problems: structures, machines and materials",
+      "level": "guide",
+      "group": "Next steps"
+    },
+    {
+      "id": "eng.problems2",
+      "title": "Mixed problems: thermofluids, electronics and systems",
+      "level": "guide",
+      "group": "Next steps"
+    },
+    {
+      "id": "eng.exam.esat",
+      "title": "ESAT guide: Mathematics 1, Mathematics 2 and Physics",
+      "level": "guide",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.exam.design",
+      "title": "Answering H404 Design Engineering papers",
+      "level": "guide",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.exam.electronics",
+      "title": "Answering Eduqas Electronics papers",
+      "level": "guide",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.admissions",
+      "title": "Practice ESAT module: Mathematics 1",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.maths2",
+      "title": "Practice ESAT module: Mathematics 2",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.physics",
+      "title": "Practice ESAT module: Physics",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.h404a",
+      "title": "Mock H404 Paper 1: Principles of Design Engineering",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.h404b",
+      "title": "Mock H404 Paper 2: Problem Solving in Design Engineering",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.eduqas1",
+      "title": "Mock Eduqas Electronics Component 1: Principles of Electronics",
+      "level": "mock",
+      "group": "Exam readiness"
+    },
+    {
+      "id": "eng.mock.eduqas2",
+      "title": "Mock Eduqas Electronics Component 2: Application of Electronics",
+      "level": "mock",
+      "group": "Exam readiness"
+    }
+  ],
+  "aliases": {},
+  "packages": [
+    {
+      "id": "P1",
+      "title": "Foundations",
+      "chapters": [
+        "eng.maths",
+        "eng.units",
+        "eng.drawings"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P2",
+      "title": "Statics and trusses",
+      "chapters": [
+        "eng.statics",
+        "eng.trusses"
+      ],
+      "widgets": [
+        "eng-truss"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Stress, bending, torsion",
+      "chapters": [
+        "eng.stress",
+        "eng.bending",
+        "eng.torsion"
+      ],
+      "widgets": [
+        "eng-section"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Materials",
+      "chapters": [
+        "eng.materials",
+        "eng.selection",
+        "eng.failure"
+      ],
+      "widgets": [
+        "eng-stressstrain",
+        "eng-ashby",
+        "eng-fatigue"
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "Dynamics and rotation",
+      "chapters": [
+        "eng.dynamics",
+        "eng.rotation"
+      ],
+      "widgets": [
+        "eng-flywheel"
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "Mechanisms and vibrations",
+      "chapters": [
+        "eng.mechanics",
+        "eng.vibrations"
+      ],
+      "widgets": [
+        "eng-gears",
+        "eng-linkage",
+        "eng-vibration"
+      ]
+    },
+    {
+      "id": "P7",
+      "title": "Fluid mechanics",
+      "chapters": [
+        "eng.fluids",
+        "eng.flow"
+      ],
+      "widgets": [
+        "eng-venturi",
+        "eng-pipe"
+      ]
+    },
+    {
+      "id": "P8",
+      "title": "Thermodynamics",
+      "chapters": [
+        "eng.thermo",
+        "eng.cycles"
+      ],
+      "widgets": [
+        "eng-cycle"
+      ]
+    },
+    {
+      "id": "P9",
+      "title": "Heat and energy",
+      "chapters": [
+        "eng.heat",
+        "eng.energy"
+      ],
+      "widgets": [
+        "eng-wall",
+        "eng-grid"
+      ]
+    },
+    {
+      "id": "P10",
+      "title": "Circuits, AC power and machines",
+      "chapters": [
+        "eng.electrical",
+        "eng.acpower",
+        "eng.motors"
+      ],
+      "widgets": [
+        "eng-phasor",
+        "eng-motor"
+      ]
+    },
+    {
+      "id": "P11",
+      "title": "Analogue electronics",
+      "chapters": [
+        "eng.electronics",
+        "eng.opamps"
+      ],
+      "widgets": [
+        "eng-opamp"
+      ]
+    },
+    {
+      "id": "P12",
+      "title": "Signals and digital electronics",
+      "chapters": [
+        "eng.signals",
+        "eng.digital"
+      ],
+      "widgets": [
+        "eng-sampling",
+        "eng-counter"
+      ]
+    },
+    {
+      "id": "P13",
+      "title": "Microcontrollers, sensors and control",
+      "chapters": [
+        "eng.micro",
+        "eng.sensors",
+        "eng.control"
+      ],
+      "widgets": [
+        "eng-flowchart",
+        "eng-pid"
+      ]
+    },
+    {
+      "id": "P14",
+      "title": "Design and manufacturing",
+      "chapters": [
+        "eng.design",
+        "eng.manufacturing"
+      ],
+      "widgets": [
+        "eng-matrix"
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "Quality, safety and your project",
+      "chapters": [
+        "eng.quality",
+        "eng.safety",
+        "eng.project"
+      ],
+      "widgets": [
+        "eng-spc"
+      ]
+    },
+    {
+      "id": "P16",
+      "title": "Careers and applications",
+      "chapters": [
+        "eng.what",
+        "eng.routes",
+        "eng.university"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P17",
+      "title": "Mixed problems",
+      "chapters": [
+        "eng.problems",
+        "eng.problems2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P18",
+      "title": "ESAT: guide and Mathematics 1 mock",
+      "chapters": [
+        "eng.exam.esat",
+        "eng.mock.admissions"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P19",
+      "title": "ESAT mocks: Mathematics 2 and Physics",
+      "chapters": [
+        "eng.mock.maths2",
+        "eng.mock.physics"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P20",
+      "title": "Written-paper guides and the course map",
+      "chapters": [
+        "eng.exam.design",
+        "eng.exam.electronics",
+        "eng.overview"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P21",
+      "title": "H404 mocks: Papers 1 and 2",
+      "chapters": [
+        "eng.mock.h404a",
+        "eng.mock.h404b"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P22",
+      "title": "Eduqas Electronics mock: Component 1",
+      "chapters": [
+        "eng.mock.eduqas1"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P23",
+      "title": "Eduqas Electronics mock: Component 2",
+      "chapters": [
+        "eng.mock.eduqas2"
+      ],
+      "widgets": []
+    }
+  ],
+  "papers": [
+    {
+      "id": "S1",
+      "title": "Structures and materials",
+      "chapters": [
+        "eng.statics",
+        "eng.trusses",
+        "eng.stress",
+        "eng.beams",
+        "eng.bending",
+        "eng.torsion",
+        "eng.materials",
+        "eng.selection",
+        "eng.failure"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Machines and thermofluids",
+      "chapters": [
+        "eng.dynamics",
+        "eng.rotation",
+        "eng.mechanics",
+        "eng.vibrations",
+        "eng.fluids",
+        "eng.flow",
+        "eng.thermo",
+        "eng.cycles",
+        "eng.heat",
+        "eng.energy"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Electronics, signals and control",
+      "chapters": [
+        "eng.electrical",
+        "eng.acpower",
+        "eng.motors",
+        "eng.electronics",
+        "eng.opamps",
+        "eng.signals",
+        "eng.digital",
+        "eng.micro",
+        "eng.sensors",
+        "eng.control"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Foundations, design and making",
+      "chapters": [
+        "eng.maths",
+        "eng.units",
+        "eng.drawings",
+        "eng.design",
+        "eng.manufacturing",
+        "eng.quality",
+        "eng.safety"
+      ]
+    }
+  ]
 }

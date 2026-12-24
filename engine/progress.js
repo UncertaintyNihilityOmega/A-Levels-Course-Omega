@@ -84,7 +84,7 @@ function courseProgress(dir, course) {
 }
 
 /** chapters the Reader has not read yet: course.json order, mock papers left out, only chapters some package
- *  holds (a sketched extension such as Further Maths waits until its LEAD packages it); READER.md has one "## <id>" per chapter read */
+ *  holds (a sketched part waits until its LEAD packages it); READER.md has one "## <id>" per chapter read */
 function unread(dir, course) {
   const seen = new Set(readLines(path.join(dir, 'READER.md')).map(l => (l.match(/^## (\S+)/) || [])[1]).filter(Boolean));
   const packaged = new Set((course.packages || []).flatMap(p => p.chapters || []));

@@ -1,0 +1,73 @@
+{
+  "id": "englang",
+  "title": "English Language",
+  "short": "English Language",
+  "code": "9093",
+  "board": "Cambridge International AS & A Level English Language (9093)",
+  "syllabus": "",
+  "desc": "Analysing texts, writing for a purpose, language change and how children learn to speak",
+  "lead": true,
+  "chapters": [
+    {
+      "id": "englang.overview",
+      "title": "English Language: the course map",
+      "level": "guide",
+      "group": "Start here"
+    },
+    {
+      "id": "englang.skills",
+      "title": "Close reading and analytical writing",
+      "level": "as",
+      "group": "Start here"
+    },
+    {
+      "id": "englang.analysis",
+      "title": "Analysing texts: form, structure and language",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.directed",
+      "title": "Directed and comparative writing",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.imaginative",
+      "title": "Imaginative, descriptive and discursive writing",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.change",
+      "title": "Language change",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.acquisition",
+      "title": "Child language acquisition",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.world",
+      "title": "English in the world",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.self",
+      "title": "Language and the self",
+      "level": "as",
+      "group": "Topics"
+    },
+    {
+      "id": "englang.exam",
+      "title": "English Language: paper guides and mocks",
+      "level": "guide",
+      "group": "Exam preparation"
+    }
+  ],
+  "aliases": {}
+}
