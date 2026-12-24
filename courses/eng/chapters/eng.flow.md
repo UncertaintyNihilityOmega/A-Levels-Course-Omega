@@ -448,6 +448,25 @@ Think of a car climbing a hill. The engine can give only so much force at each s
 
 There are two ways to reduce the flow. A valve makes the system curve steeper. With \(k\) raised to 2.0 the operating point moves to \(2.83\,\mathrm{L\,s^{-1}}\) at 26.0 m: the pump works against a head that the valve then throws away. Running the pump more slowly is kinder. At a speed of \(n\) times full speed, flow scales with \(n\) and head with \(n^2\), so at 80% speed pump B becomes \(H = 19.2 - 0.5\dot V^2\) and delivers \(2.66\,\mathrm{L\,s^{-1}}\) against only 15.7 m. To give that flow by throttling instead, the pump would hold 26.5 m, and the water power would be 690 W instead of 408 W.
 
+Where do those speed laws come from? Every fluid speed inside the pump scales with the speed of the impeller tip, which is proportional to \(n\). Flow is a speed times an area, so it scales with \(n\). Head is a speed squared over \(2g\), so it scales with \(n^2\). Water power is \(\rho g\dot VH\), so at the same efficiency it scales with \(n \times n^2 = n^3\).
+
+:::formula Pump speed laws
+\[\dot V \propto n \qquad H \propto n^2 \qquad P \propto n^3\]
+\(n\) is the pump speed. They link points of the same efficiency. When the system has no static lift, \(H = k\dot V^2\), the operating point itself follows them.
+:::
+
+:::eg Pump B drives water round a closed heating loop, so there is no static lift: \(H = 0.80\dot V^2\). Only three quarters of the full-speed flow is needed. Take the efficiency as 0.60 either way. Compare closing a valve with slowing the pump, and find the energy saved in 4000 hours.
+**Full speed:** \(30 - 0.5\dot V^2 = 0.80\dot V^2\) gives \(\dot V = 4.80\,\mathrm{L\,s^{-1}}\) at 18.5 m, a water power of 870 W [M1] [A1]
+
+**Valve:** the pump stays at full speed, and at \(0.75 \times 4.804 = 3.60\,\mathrm{L\,s^{-1}}\) it gives \(H = 30 - 0.5 \times 3.603^2 = 23.5\,\mathrm{m}\). Water power 831 W [A1]
+
+**Slower pump:** run at 75% speed. Then \(P = 870 \times 0.75^3 = 367\,\mathrm{W}\) [M1] [A1]
+
+**Input power** is water power divided by 0.60: 1385 W with the valve, 612 W with the slower pump. The saving is 773 W, or \(0.773 \times 4000 = 3090\,\mathrm{kWh}\) [M1] [A1]
+
+**Decision.** Fit a variable-speed drive. For this duty the slower pump takes 56% less power than the throttled one. With a static lift the saving is smaller, because the pump must still raise the water.
+:::
+
 Sometimes \(f\) changes so much with flow that \(k\) is not constant. Then you solve by iteration: guess \(\dot V\), find \(Re\), \(f\) and the system head, compare with the pump head, and adjust, as in [Numerical solution of equations](#math.p3.numerical). Two pumps **in series** add their heads at the same flow; two pumps **in parallel** add their flows at the same head.
 
 ## Forces from moving fluid
@@ -736,6 +755,8 @@ Q: A road sign 2.0 m by 1.0 m faces a \(30\,\mathrm{m\,s^{-1}}\) wind. Take \(C_
 A: \(F_D = \tfrac12 \times 1.20 \times 30^2 \times 1.2 \times 2.0 = 1.30\,\mathrm{kN}\).
 Q: Oil (\(\nu = 1.15 \times 10^{-4}\,\mathrm{m^2\,s^{-1}}\)) flows at \(2.0\,\mathrm{m\,s^{-1}}\) in a 200 mm pipe. At what speed must water (\(\nu = 1.0 \times 10^{-6}\)) flow in a 20 mm model to give the same \(Re\)?
 A: \(v_w = 2.0 \times \dfrac{200}{20} \times \dfrac{1.0 \times 10^{-6}}{1.15 \times 10^{-4}} = 0.17\,\mathrm{m\,s^{-1}}\).
+Q: A glider of mass 350 kg has a wing area of \(11\,\mathrm{m^2}\) and a greatest lift coefficient of 1.4. Find the slowest speed at which it can fly level in air of density \(1.20\,\mathrm{kg\,m^{-3}}\).
+A: Lift equals weight: \(v = \sqrt{\dfrac{2 \times 350 \times 9.81}{1.20 \times 11 \times 1.4}} = 19.3\,\mathrm{m\,s^{-1}}\).
 :::
 
 :::try Exam practice ★ to ★★★
@@ -772,6 +793,17 @@ Drag is proportional to \(v^2\) [B1], so power \(Fv\) is proportional to \(v^3\)
 Q: [5 marks] ★★ A pump has the curve \(H = 24 - 0.25\dot V^2\), and the system \(H = 6 + 0.75\dot V^2\) (\(\dot V\) in L s⁻¹, \(H\) in m). The efficiency is 0.62. Find the operating point and the input power.
 A: \(24 - 0.25\dot V^2 = 6 + 0.75\dot V^2\) [M1], \(\dot V = 4.24\,\mathrm{L\,s^{-1}}\) [A1], \(H = 19.5\,\mathrm m\) [A1]
 \(P = \dfrac{1000 \times 9.81 \times 0.004243 \times 19.5}{0.62}\) [M1] \(= 1.31\,\mathrm{kW}\) [A1]
+Q: [6 marks] ★★ A light aircraft of mass 900 kg flies level at \(50\,\mathrm{m\,s^{-1}}\). Its wing area is \(15\,\mathrm{m^2}\), the air density is \(1.0\,\mathrm{kg\,m^{-3}}\) and the drag coefficient of the whole aircraft, based on the wing area, is 0.040. Calculate (a) the lift coefficient needed, (b) the drag, and (c) the engine power if the propeller is 80% efficient.
+H: In level flight the lift equals the weight and the thrust equals the drag.
+A: (a) \(\tfrac12\rho v^2 = 1250\,\mathrm{Pa}\), and \(C_L = \dfrac{900 \times 9.81}{1250 \times 15}\) [M1] \(= 0.471\) [A1]
+(b) \(F_D = 1250 \times 0.040 \times 15\) [M1] \(= 750\,\mathrm{N}\) [A1]
+(c) \(P = \dfrac{F_D v}{0.80} = \dfrac{750 \times 50}{0.80}\) [M1] \(= 46.9\,\mathrm{kW}\) [A1]
+Q: [7 marks] ★★★ A 1:10 model of a car is used to find the drag at \(30\,\mathrm{m\,s^{-1}}\) in air. Take \(\nu\) as \(1.5 \times 10^{-5}\) for air and \(1.0 \times 10^{-6}\,\mathrm{m^2\,s^{-1}}\) for water. (a) Show that a wind tunnel would need \(300\,\mathrm{m\,s^{-1}}\) to match \(Re\), and explain why this will not work. (b) Find the speed needed in a water tunnel. (c) At that speed the drag on the model is 1.6 kN. Calculate the drag on the car.
+H: \(Re = vL/\nu\) must be equal. The model length is one tenth.
+H: The force ratio is \((\rho_p/\rho_m)(v_p/v_m)^2(A_p/A_m)\).
+A: (a) In the same air, \(v_m = v_p L_p/L_m = 30 \times 10\) [M1] \(= 300\,\mathrm{m\,s^{-1}}\) [A1]. This is close to the speed of sound, about \(340\,\mathrm{m\,s^{-1}}\): the air would be strongly compressed, so the flow would not match the real car's, however well \(Re\) agrees [B1]
+(b) \(v_m = 30 \times 10 \times \dfrac{1.0 \times 10^{-6}}{1.5 \times 10^{-5}}\) [M1] \(= 20\,\mathrm{m\,s^{-1}}\) [A1]
+(c) \(F_p = 1600 \times \dfrac{1.20}{1000} \times \left(\dfrac{30}{20}\right)^2 \times 10^2\) [M1] \(= 432\,\mathrm{N}\) [A1]
 :::
 
 :::try Stretch for A*

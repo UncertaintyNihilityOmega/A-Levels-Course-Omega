@@ -107,4 +107,23 @@ eq("x7m", sf(R / 0.1), 216); eq("x7ang", sf(ang + 180), 226); eq("x7w", sf(rad(1
 al = 3 * g / (2 * 3.0); eq("s2a", sf(al), 4.91); eq("s2t", sf(al * 3), 14.7); om = sqrt(3 * g / 3.0); eq("s2w", sf(om), 3.13); eq("s2v", sf(om * 3), 9.40)
 # quiz
 eq("q1", sf(rad(300), 2), 31); eq("q1b", sf(300 * 2 * pi, 2), 1900); eq("q5", 0.9 / 9, 0.1)
+# hoop stress of a spinning rim
+eq("press sigma", sf(7850 * 7.5 ** 2 / 1e6, 2), 0.44)
+vs = sqrt(200e6 / 7850); vc = sqrt(300e6 / 1550)
+eq("rim vs", sf(vs), 160); eq("rim ws", sf(vs / 0.5), 319); eq("rim ns", sf(vs / 0.5 * 60 / (2 * pi)), 3050); eq("rim es", sf(vs ** 2 / 2 / 1000), 12.7)
+eq("rim vc", sf(vc), 440); eq("rim nc", sf(vc / 0.5 * 60 / (2 * pi)), 8400); eq("rim ec", sf(vc ** 2 / 2 / 1000), 96.8)
+eq("rim es4", sf(vs ** 2 / 2, 4), 12740); eq("rim ec4", sf(vc ** 2 / 2, 4), 96770); eq("rim ms", sf(3.6e6 / (vs ** 2 / 2)), 283); eq("rim mc", sf(3.6e6 / (vc ** 2 / 2), 2), 37)
+eq("rim ratio", sf((vc / vs) ** 2, 2), 7.6); eq("disc factor", sf((3 + 0.3) / 8, 2), 0.41)
+# feeder with a load torque
+eq("fd n20", 20 * 120, 2400); eq("fd n40", 40 * 120, 4800); L = 1.2 * 12 + 15; eq("fd load", L, 29.4)
+t20 = 5e-4 * 240 + L / 17; t40 = 5e-4 * 480 + L / 34
+eq("fd a20", 5e-4 * 240, 0.12); eq("fd b20", sf(L / 17), 1.73); eq("fd t20", sf(t20), 1.85); eq("fd a40", 5e-4 * 480, 0.24); eq("fd b40", sf(L / 34, 2), 0.86); eq("fd t40", sf(t40), 1.10); eq("fd steady", sf(15 / 17, 2), 0.88)
+# rolling down a slope by forces
+th = radians(20)
+for beta, mu, a, t in ((0.5, 0.121, 2.24, 1.16), (1.0, 0.182, 1.68, None)):
+    eq("roll mu", sf(beta * sin(th) / cos(th) / (1 + beta)), mu)
+    eq("roll a", sf(g * sin(th) / (1 + beta)), a)
+    if t: eq("roll t", sf(sqrt(3 / (g * sin(th) / (1 + beta)))), t)
+assert 0.121 < 0.15 < 0.182
+a_slip = g * (sin(th) - 0.15 * cos(th)); eq("slip a", sf(a_slip), 1.97); eq("slip t", sf(sqrt(3 / a_slip)), 1.23)
 print("ok")

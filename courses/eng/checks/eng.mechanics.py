@@ -91,4 +91,9 @@ th8 = log(5000 / 60) / 0.25; eq("s1 th", sf(th8), 17.7); eq("s1 turns", sf(th8 /
 eq("s2 a", (2000 * 108 - 1500 * 78) / 30, 3300); eq("s2 b", 2000 * 108 / 30, 7200); eq("s2 Tr", sf(100 * 78 / 108), 72.2)
 # power balance check for s2
 wc_, ws_, wr_ = 2000, 3300, 1500; eq("s2 power", 100 * wc_, 100 * 30 / 108 * ws_ + 100 * 78 / 108 * wr_, 1e-6)
+# cam questions
+T = 60 / 150; eq("cq turn", T, 0.40); eq("cq dwell", (60 + 30) / 360 * T, 0.10); eq("cq rise", 24 / (90 / 360 * T), 240); eq("cq fall", 24 / (180 / 360 * T), 120)
+eq("cq2 deg", 120 * 360 / 60, 720); eq("cq2 t", sf(60 / 720, 2), 0.083); eq("cq2 w", sf(W(120), 4), 12.57); eq("cq2 beta", sf(5 * pi / 6, 4), 2.618); eq("cq2 v", sf(pi * 30 * W(120) / (2 * 5 * pi / 6)), 226)
+# pump bearing
+eq("pb L", (30 / 3.0) ** 3, 1000, 1e-9); eq("pb h", sf(1000e6 / (1440 * 60)), 11600)
 print("ok")

@@ -238,6 +238,30 @@ Bare structures have very little damping: a welded steel frame may have \(\zeta\
 \(\omega_d\) is the **damped natural frequency**. \(X\) and \(\varphi\) depend on how the motion started. The factor \(e^{-\zeta\omega_n t}\) is the shrinking envelope.
 :::
 
+:::proof Checking the light-damping solution, and finding \(\omega_d\)
+Divide \(m\ddot x + c\dot x + kx = 0\) by \(m\). Since \(c/m = 2\zeta\omega_n\) and \(k/m = \omega_n^2\),
+\[\ddot x + 2\zeta\omega_n\dot x + \omega_n^2 x = 0\]
+
+Try \(x = Xe^{-\sigma t}\cos\psi\), with \(\psi = \omega_d t - \varphi\), leaving the rate \(\sigma\) and the frequency \(\omega_d\) to be found.
+
+By the product rule,
+\[\dot x = Xe^{-\sigma t}(-\sigma\cos\psi - \omega_d\sin\psi)\]
+
+Differentiate again:
+\[\ddot x = Xe^{-\sigma t}\left[(\sigma^2 - \omega_d^2)\cos\psi + 2\sigma\omega_d\sin\psi\right]\]
+
+Substitute both into the equation and cancel \(Xe^{-\sigma t}\), which is never zero. The sine terms are \((2\sigma\omega_d - 2\zeta\omega_n\omega_d)\sin\psi\). The cosine terms are \((\sigma^2 - \omega_d^2 - 2\zeta\omega_n\sigma + \omega_n^2)\cos\psi\).
+
+Their sum must be zero at every instant. At instants when \(\cos\psi = 0\) only the sine terms are left, and when \(\sin\psi = 0\) only the cosine terms, so each bracket is zero on its own.
+
+The sine bracket, with \(\omega_d\) not zero, gives \(\sigma = \zeta\omega_n\): the envelope decays at that rate.
+
+The cosine bracket then reads \(\omega_n^2 - \zeta^2\omega_n^2 - \omega_d^2 = 0\), so
+\[\omega_d = \omega_n\sqrt{1 - \zeta^2}\]
+
+This is real only when \(\zeta < 1\), which is what light damping means. The two constants \(X\) and \(\varphi\) are left free for the starting displacement and velocity.
+:::
+
 For light damping \(\omega_d\) is very close to \(\omega_n\): with \(\zeta = 0.1\) it is only 0.5% lower.
 
 The two graphs show a mass with \(f_n = 1\,\mathrm{Hz}\), pulled to \(x = 1\) and released from rest.
@@ -460,6 +484,24 @@ The amplitude of the force passed to the support divided by the amplitude of the
 The **isolation** is \(1 - TR\), usually quoted as a percentage.
 :::
 
+:::proof Why the transmissibility has that form
+The only paths from the machine to the floor are the spring and the damper, so the force on the floor is \(f = kx + c\dot x\).
+
+In the steady state \(x = X\sin(\omega t - \varphi)\), so \(\dot x = \omega X\cos(\omega t - \varphi)\).
+
+Then \(f = kX\sin(\omega t - \varphi) + c\omega X\cos(\omega t - \varphi)\): two parts a quarter of a cycle (90°) apart.
+
+Two such parts, of sizes \(P\) and \(Q\), add to one wave of amplitude \(\sqrt{P^2 + Q^2}\). So the amplitude of the force is
+\[F_T = X\sqrt{k^2 + (c\omega)^2}\]
+
+Divide by the amplitude \(F_0\) of the force on the machine, and use \(X = MF_0/k\):
+\[TR = \frac{F_T}{F_0} = M\sqrt{1 + \left(\frac{c\omega}{k}\right)^2}\]
+
+Now \(c = 2\zeta\sqrt{km}\), so \(c\omega/k = 2\zeta\omega\sqrt{m/k} = 2\zeta r\).
+
+Put in \(M = 1/\sqrt{(1 - r^2)^2 + (2\zeta r)^2}\), and the formula follows.
+:::
+
 The same formula gives the ratio of amplitudes when the **base** shakes and you want to protect what sits on it: a microscope on a trembling floor, or a car body on a bumpy road.
 
 :::plot Transmissibility. Every curve passes through TR = 1 at r = √2: only to the right of that point do mounts help.
@@ -489,11 +531,29 @@ The same formula gives the ratio of amplitudes when the **base** shakes and you 
 
 ### When the base shakes
 
-Now turn the problem round. The floor moves with amplitude \(Y\), and you want the thing standing on it to move as little as possible. The spring and damper respond to the **difference** between the two movements, and the amplitude of the mass turns out to be
+Now turn the problem round. The floor moves with amplitude \(Y\), and you want the thing standing on it to move as little as possible. The spring and damper respond to the **difference** between the two movements, and the amplitude of the mass is
 
 \[X = TR \times Y\]
 
-with the same \(TR\) formula, where \(\omega\) is now the frequency of the floor. The design rule is the same too: soft mounts, with \(\omega_n\) well below \(\omega/\sqrt2\). This is why sensitive instruments sit on heavy tables with very soft legs, and why buildings near railways are sometimes put on rubber bearings.
+with the same \(TR\) formula, where \(\omega\) is now the frequency of the floor.
+
+:::proof Why a shaking base gives the same ratio
+Let the floor move as \(y = Y\sin\omega t\) and the mass as \(x\). The spring is stretched by \(x - y\) and the damper is pulled at \(\dot x - \dot y\), so
+\[m\ddot x = -k(x - y) - c(\dot x - \dot y)\]
+
+Move the terms in \(x\) to the left:
+\[m\ddot x + c\dot x + kx = ky + c\dot y\]
+
+The left side is the same as for forced vibration. The right side acts as the force on the mass.
+
+It is \(kY\sin\omega t + c\omega Y\cos\omega t\): two parts 90° apart, so one harmonic force of amplitude \(F_0 = Y\sqrt{k^2 + (c\omega)^2}\).
+
+The steady amplitude is therefore \(X = M F_0/k = Y M\sqrt{1 + (c\omega/k)^2}\).
+
+With \(c\omega/k = 2\zeta r\), that is \(X = TR \times Y\), the same ratio as for the force.
+:::
+
+The design rule is the same too: soft mounts, with \(\omega_n\) well below \(\omega/\sqrt2\). This is why sensitive instruments sit on heavy tables with very soft legs, and why buildings near railways are sometimes put on rubber bearings.
 
 :::eg A 40 kg microscope stands on a floor that vibrates at 25 Hz with an amplitude of \(2.0\,\mathrm{\mu m}\). The microscope must move by no more than \(0.25\,\mathrm{\mu m}\). Choose the total stiffness of its mounts, ignoring damping.
 **Target:** \(TR = 0.25/2.0 = 0.125\) [B1]

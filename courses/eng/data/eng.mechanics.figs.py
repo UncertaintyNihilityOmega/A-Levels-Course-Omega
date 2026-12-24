@@ -204,6 +204,29 @@ def _():
     f.text(8, 172, "s / mm", "tl", "start"); f.text(X(180), 296, "cam angle θ / °", "ts")
     return f
 
+def cam2_s(d):
+    """the model answer of the displacement-diagram exam question: SHM rise 30 mm, dwell, SHM return, dwell"""
+    if d <= 150: return 15 * (1 - cos(pi * d / 150))
+    if d <= 210: return 30.0
+    if d <= 300: return 15 * (1 + cos(pi * (d - 210) / 90))
+    return 0.0
+
+@fig("camq", "The displacement diagram for the cam of this question.")
+def _():
+    f = Fig(340, 190, "Displacement diagram. The follower rises 30 millimetres with simple harmonic motion from 0 to 150 degrees, dwells to 210 degrees, returns with simple harmonic motion from 210 to 300 degrees and dwells to 360 degrees.")
+    X = lambda d: 44 + d * 0.78
+    Y = lambda v: 150 - v * 3.0
+    f.line(44, 150, X(360) + 8, 150, "ax", check=False); f.line(44, 150, 44, 36, "ax", check=False)
+    f.poly([(X(d), Y(cam2_s(d))) for d in range(0, 361, 5)], "c1 sw2")
+    for d, v in ((150, 30), (210, 30), (300, 0)):
+        if v: f.line(X(d), 150, X(d), Y(v) + 3, "ln-m thin dash")
+    f.line(44, Y(30), X(150) - 3, Y(30), "ln-m thin dash")
+    for d in (0, 150, 210, 300, 360): f.text(X(d), 166, str(d), "ts")
+    f.text(38, Y(30) + 4, "30", "ts", "end"); f.text(38, 154, "0", "ts", "end")
+    f.text(8, 24, "s / mm", "tl", "start"); f.text(X(180), 184, "cam angle θ / °", "ts")
+    f.text(X(75), 52, "rise", "ts"); f.text(X(180), 52, "dwell", "ts"); f.text(X(268), 52, "return", "ts"); f.text(X(332), 140, "dwell", "ts")
+    return f
+
 @fig("crank", "The slider-crank. The crank of radius r turns through θ; the connecting rod of length l pushes the slider, whose distance from the crank centre is x.")
 def _():
     f = Fig(340, 172, "Slider-crank mechanism. A crank of length r rotates about O at angle theta to the horizontal. A connecting rod of length l joins the crank pin to a piston sliding along the horizontal line through O. The distance from O to the piston pin is x.")

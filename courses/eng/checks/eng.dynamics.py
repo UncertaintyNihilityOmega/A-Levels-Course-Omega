@@ -115,4 +115,21 @@ eq("x7th", sf(degrees(asin(555 / (1200 * g)))), 2.70); eq("x7F", 150 + 0.45 * 90
 eq("s1F", 20 * 2, 40); eq("s1P", 40 * 2, 80); eq("s1K", 0.5 * 20 * 4, 40)
 vb = (2000 / 0.72) ** (1 / 3); eq("s2v3", round(2000 / 0.72), 2778); eq("s2v", sf(vb), 14.1)
 eq("s2E", sf(157 + 0.36 * vb ** 2 + 2000 / vb), 370)
+# friction and a pulley (worked example)
+W1 = 12 * g * sin(radians(30)); N1 = 12 * g * cos(radians(30)); F1 = 0.2 * N1
+eq("fp W", sf(W1), 58.9); eq("fp N", sf(N1, 4), 101.9); eq("fp F", sf(F1), 20.4); eq("fp hold", sf(10 * g - W1), 39.2); assert 10 * g - W1 > F1
+eq("fp W4", sf(W1, 4), 58.86); eq("fp F4", sf(F1, 4), 20.39); a1p = (10 * g - W1 - F1) / 22; T1p = 10 * g - 10 * a1p
+eq("fp WF", sf(W1 + F1, 4), 79.25); eq("fp WF3", sf(W1 + F1), 79.2); eq("fp a", sf(a1p), 0.857); eq("fp T", sf(T1p), 89.5); assert W1 + F1 < T1p < 10 * g
+eq("fp lo", sf((W1 - F1) / g), 3.92); eq("fp hi", sf((W1 + F1) / g), 8.08)
+# exam: crate and pulley
+W2 = 25 * g * sin(radians(35)); N2 = 25 * g * cos(radians(35)); F2 = 0.15 * N2
+eq("cp W", sf(W2, 4), 140.7); eq("cp N", sf(N2, 4), 200.9); eq("cp F", sf(F2), 30.1); eq("cp F4", sf(F2, 4), 30.13); eq("cp hang", sf(8 * g), 78.5); eq("cp hold", sf(8 * g + F2, 4), 108.6); assert W2 > 8 * g + F2
+a2p = (W2 - F2 - 8 * g) / 33; eq("cp net", sf(W2 - F2 - 8 * g, 4), 32.06); eq("cp a", sf(a2p), 0.971); eq("cp T", sf(8 * (g + a2p)), 86.3); eq("cp m", sf((W2 - F2) / g), 11.3)
+# grip or power
+Nd = 0.6 * 1600 * g; Fg = 0.9 * Nd; vs = 100000 / Fg; Rr = 0.01 * 1600 * g
+eq("gp N", sf(Nd, 4), 9418); eq("gp F", sf(Fg), 8480); eq("gp F4", sf(Fg, 4), 8476); eq("gp v", sf(vs), 11.8); eq("gp kmh", sf(vs * 3.6, 2), 42)
+eq("gp a0", sf((Fg - Rr) / 1600), 5.20); eq("gp drag", sf(0.36 * vs ** 2, 2), 50); eq("gp av", sf((Fg - Rr - 0.36 * vs ** 2) / 1600), 5.17)
+eq("gp F30", sf(100000 / 30, 4), 3333); eq("gp R30", sf(Rr + 324), 481); eq("gp a30", sf((100000 / 30 - Rr - 324) / 1600), 1.78)
+# exact fall with drag v^2
+vt = sqrt(20 * g / 1.0); eq("tanh arg", sf(g * 2.5 / vt, 4), 1.751); eq("tanh v", sf(vt * tanh(g * 2.5 / vt)), 13.2); eq("vt", sf(vt), 14.0)
 print("ok")

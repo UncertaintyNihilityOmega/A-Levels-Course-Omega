@@ -417,6 +417,12 @@ Every other cycle has sloping or curved tops and bottoms. It is useful to replac
 
 This one idea explains most improvements to real plants: **take heat in at a higher average temperature, and reject it at a lower one**. Superheating, reheating and regeneration all do the first.
 
+Here is the Otto cycle again, drawn on the temperature–entropy diagram. The area of the loop is the net work per kilogram. Move the heat added: the axes rescale, so read their numbers. The loop reaches higher and further right, and the net work rises with it. Then press Diesel and compare the top edges: heat added at constant pressure traces a flatter curve than heat added at constant volume, because \(c_p\) is bigger than \(c_v\) and the slope is \(T/c\).
+
+:::html
+<div class="widget" data-w="eng-cycle" data-cycle="otto" data-r="8" data-view="ts"></div>
+:::
+
 ## Steam power: the Rankine cycle
 
 Most of the world's large thermal power stations, whether they burn fuel or split atoms, boil water. The working fluid changes phase, so the ideal gas law no longer applies and you work with enthalpies from **steam tables**. Questions give you the values.

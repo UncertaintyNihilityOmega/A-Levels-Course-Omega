@@ -168,6 +168,23 @@ Newton's second law has a rotating twin.
 The resultant torque about the axis equals the moment of inertia about that axis times the angular acceleration. It is \(F = ma\) applied to every small mass and added up.
 :::
 
+:::proof examinable Why \(\sum T = I_m\alpha\)
+Take one small particle of mass \(m_i\) at radius \(r_i\) in a rigid body turning about a fixed axis.
+
+Its acceleration along its circle is \(r_i\alpha\), so by \(F = ma\) the total tangential force on it is \(m_i r_i\alpha\).
+
+The moment of that force about the axis is force times radius: \(m_i r_i^2\alpha\). Forces towards the axis, or parallel to it, have no moment about it.
+
+The force on the particle is partly external (\(T_i\) is its moment) and partly from its neighbours (moment \(t_i\)): \(T_i + t_i = m_i r_i^2\alpha\).
+
+Add over every particle, taking \(\alpha\) outside because all share it:
+\[\sum T_i + \sum t_i = \left(\sum m_i r_i^2\right)\alpha\]
+
+The internal forces come in pairs that are equal, opposite and along the line joining the two particles (Newton's third law). Such a pair has the same line of action, so its two moments cancel, and \(\sum t_i = 0\).
+
+The bracket is \(I_m\), and \(\sum T_i\) is the resultant external torque \(\sum T\). So \(\sum T = I_m\alpha\).
+:::
+
 :::formula Rotational work, power and energy
 \[W = T\theta \qquad P = T\omega \qquad E_k = \tfrac12 I_m\omega^2\]
 \(T\) torque (N m), \(\theta\) angle (rad), \(\omega\) angular speed (\(\mathrm{rad\,s^{-1}}\)), \(I_m\) mass moment of inertia (\(\mathrm{kg\,m^2}\)). Angles must be in radians.
@@ -247,6 +264,43 @@ This equals \(\tfrac12 m_e v^2\) when \(m_e = \dfrac{4I_m}{r^2} = \dfrac{4 \time
 :::
 
 A road or track vehicle's drivetrain is often handled this way: the \(ma\) term of [Dynamics for engineers](#eng.dynamics) is multiplied by a factor slightly above 1.
+
+### Rolling by forces: does it slip?
+
+Energy gives the speed, but not the friction. Draw the forces on a body rolling down a slope. Here \(\theta\) is the angle of the slope (not the angle turned), \(F_N\) is the normal force and \(F\) the friction, which acts up the slope.
+
+**Along the slope:** \(mg\sin\theta - F = ma\).
+
+**About the centre:** only the friction has a moment (the weight acts through the centre, and \(F_N\) points at it), so \(Fr = I_m\alpha\). With \(I_m = \beta mr^2\) and \(\alpha = a/r\), this gives \(F = \beta ma\).
+
+:::proof Acceleration and the friction needed
+Put \(F = \beta ma\) into the force equation: \(mg\sin\theta = ma(1 + \beta)\).
+
+So \(a = g\sin\theta/(1 + \beta)\).
+
+Then \(F = \beta ma = \dfrac{\beta mg\sin\theta}{1 + \beta}\).
+
+At right angles to the slope nothing accelerates, so \(F_N = mg\cos\theta\).
+
+No slipping needs \(F \le \mu F_N\), where \(\mu\) is the coefficient of friction. Divide by \(mg\cos\theta\): \(\mu \ge \dfrac{\beta\tan\theta}{1 + \beta}\).
+:::
+
+:::formula Rolling down a slope without slipping
+\[a = \frac{g\sin\theta}{1 + \beta} \qquad\qquad \mu_{\min} = \frac{\beta\tan\theta}{1 + \beta}\]
+Friction is needed to make the body spin, yet it does no work: the point of contact is momentarily at rest. That is why the energy method above may ignore it.
+:::
+
+:::eg A solid cylinder and a hoop are released on a 20° slope with \(\mu = 0.15\). Find which of them roll without slipping, and the time each takes to travel 1.5 m from rest.
+**Cylinder** (\(\beta = \tfrac12\)): \(\mu_{\min} = \dfrac{0.5 \tan 20^\circ}{1.5} = 0.121\). This is below 0.15, so it rolls [M1] [A1]
+
+\(a = \dfrac{9.81\sin 20^\circ}{1.5} = 2.24\,\mathrm{m\,s^{-2}}\), and \(t = \sqrt{2s/a} = 1.16\,\mathrm{s}\) [A1]
+
+**Hoop** (\(\beta = 1\)): \(\mu_{\min} = \tfrac12\tan 20^\circ = 0.182\). This is above 0.15, so it **slips** [A1]
+
+Slipping, friction is at its greatest, \(\mu F_N\), and the hoop's centre moves like a sliding block: \(a = g(\sin 20^\circ - 0.15\cos 20^\circ) = 1.97\,\mathrm{m\,s^{-2}}\), so \(t = 1.23\,\mathrm{s}\) [M1] [A1]
+
+**Check.** Without slipping the hoop would have had \(a = 9.81 \sin 20^\circ/2 = 1.68\,\mathrm{m\,s^{-2}}\). Slipping, it gets less friction than rolling needs, so it moves faster along and spins too slowly.
+:::
 
 ## Angular momentum and clutches
 
@@ -376,6 +430,44 @@ A flywheel is also a way of storing energy for later, like a battery that charge
 **Check.** Running to half speed uses three quarters of the energy stored, because \(E \propto \omega^2\). The range is short, so such a bus suits a route with a charger at each end.
 :::
 
+How fast may a rim go? Every piece of it moves in a circle, so the rest of the rim must pull it inwards. That pull is a tensile stress running round the rim, the **hoop stress**.
+
+:::formula Hoop stress of a thin spinning rim
+\[\sigma = \rho v^2\]
+\(\rho\) is the density and \(v = \omega r\) the rim speed. The radius and the thickness do not appear: only the material and the rim speed matter.
+:::
+
+:::proof Why \(\sigma = \rho v^2\)
+Cut a thin rim of radius \(r\) and cross-section area \(A\) along a diameter, and look at one half.
+
+A short piece covering an angle \(\mathrm d\phi\) has mass \(\rho A r\,\mathrm d\phi\) and acceleration \(\omega^2 r\) towards the axis.
+
+So it needs an inward force \(\rho A r^2\omega^2\,\mathrm d\phi\).
+
+Add over the half rim. By symmetry only the parts at right angles to the cut survive, so each force is multiplied by \(\sin\phi\):
+\[\int_0^{\pi}\rho A r^2\omega^2\sin\phi\,\mathrm d\phi = 2\rho A r^2\omega^2\]
+
+The only forces on the half rim that can supply this are the pulls on its two cut ends, each \(\sigma A\), both at right angles to the cut.
+
+So \(2\sigma A = 2\rho A r^2\omega^2\), which gives \(\sigma = \rho r^2\omega^2 = \rho v^2\).
+:::
+
+The punch press rim above moves at only 7.5 m s⁻¹, so its hoop stress is \(7850 \times 7.5^2 = 0.44\,\mathrm{MPa}\), a tiny load for steel. A fast store of energy is another matter. The kinetic energy of a thin rim is \(\tfrac12 mv^2\), so each kilogram holds \(\tfrac12 v^2 = \sigma/(2\rho)\). The best rim material has a **high allowable stress and a low density**.
+
+:::eg A thin flywheel rim of radius 0.50 m is to store energy for a machine. Compare structural steel (\(\rho = 7850\,\mathrm{kg\,m^{-3}}\), allowable stress 200 MPa) with a carbon-fibre composite wound round the rim (\(\rho = 1550\,\mathrm{kg\,m^{-3}}\), allowable stress 300 MPa). Find the greatest speed, the energy per kilogram, and the rim mass needed to store 3.6 MJ (1 kWh).
+**Steel:** \(v = \sqrt{\sigma/\rho} = \sqrt{200 \times 10^6/7850} = 160\,\mathrm{m\,s^{-1}}\) [M1] [A1]
+
+\(\omega = v/r = 319\,\mathrm{rad\,s^{-1}}\), which is 3050 rev/min. Energy per kilogram \(= \tfrac12 v^2 = 12.7\,\mathrm{kJ\,kg^{-1}}\) [A1]
+
+**Composite:** \(v = \sqrt{300 \times 10^6/1550} = 440\,\mathrm{m\,s^{-1}}\), which is 8400 rev/min, and \(96.8\,\mathrm{kJ\,kg^{-1}}\) [M1] [A1]
+
+**Mass for 3.6 MJ:** steel \(3.6 \times 10^6/12\,740 = 283\,\mathrm{kg}\); composite \(3.6 \times 10^6/96\,770 = 37\,\mathrm{kg}\) [B1]
+
+**Decision.** For a flywheel on a vehicle, choose the composite: it is about 7.6 times lighter for the same energy. It needs better bearings for the higher speed and a strong case in case it bursts. For a stationary press that stores little energy at low speed, mass hardly matters and cheap steel is the sensible choice. [B1]
+:::
+
+A solid disc, like the bus flywheel, is less highly stressed than a thin rim at the same rim speed, because material nearer the centre holds some of the load: its greatest stress is about \(0.41\rho v^2\), at the centre.
+
 :::story The buses that ran on a flywheel
 In the 1950s the Swiss firm Oerlikon built the **Gyrobus**, a bus powered by a large spinning flywheel. At charging points an electric motor spun it up to as much as 3000 rev/min, which took between 30 seconds and 3 minutes. On the road the same machine worked as a generator, supplying the motor that drove the wheels. Gyrobuses carried passengers in Yverdon-les-Bains, Switzerland, from 1953 to 1960.
 :::
@@ -414,6 +506,25 @@ The bracket is the single inertia on the motor shaft that stores the same energy
 Total \(0.225\,\mathrm{N\,m}\) [A1]
 
 **Check.** The load is 2500 times heavier to spin than the motor, yet after the gearbox they weigh the same. With a perfect gearbox, half the torque goes into spinning the motor's own rotor.
+:::
+
+Most loads also resist steadily: friction, a weight to hold, or a tool cutting. That load torque is not an inertia. It reaches the motor divided by \(n\), not by \(n^2\), and by the efficiency.
+
+:::formula Motor torque with a steady load
+\[T_m = I_{\text{motor}}\,n\alpha_L + \frac{I_L\alpha_L + T_L}{n\eta}\]
+\(I_L\) and \(\alpha_L\) are the load's inertia and angular acceleration, \(T_L\) its steady torque, \(n\) the gear ratio and \(\eta\) the gearbox efficiency. At a steady speed only \(T_L/(n\eta)\) is left.
+:::
+
+:::eg A rotary feeder has a load inertia of 1.2 kg m² and resists with a steady 15 N m. It must accelerate at 12 rad s⁻² and reach 120 rev/min. The motor has a rotor inertia of \(5.0 \times 10^{-4}\,\mathrm{kg\,m^2}\), a top speed of 3000 rev/min and can give 2.5 N m. Gearboxes of 20 : 1 and 40 : 1 are offered, both 85% efficient. Choose one.
+**Motor speed at the greatest load speed:** 20 : 1 needs \(20 \times 120 = 2400\,\mathrm{rev/min}\); 40 : 1 needs 4800 rev/min [M1] [A1]
+
+**Load side:** \(I_L\alpha_L + T_L = 1.2 \times 12 + 15 = 29.4\,\mathrm{N\,m}\) [B1]
+
+**20 : 1:** \(T_m = 5.0 \times 10^{-4} \times 20 \times 12 + \dfrac{29.4}{20 \times 0.85} = 0.12 + 1.73 = 1.85\,\mathrm{N\,m}\) [M1] [A1]
+
+**40 : 1:** \(T_m = 5.0 \times 10^{-4} \times 40 \times 12 + \dfrac{29.4}{40 \times 0.85} = 0.24 + 0.86 = 1.10\,\mathrm{N\,m}\) [A1]
+
+**Decision.** 40 : 1 asks for less torque, but the motor cannot turn at 4800 rev/min, so the load would never reach its speed. Choose **20 : 1**: 1.85 N m is within the 2.5 N m available, and 2400 rev/min is within 3000. At steady speed the motor gives only \(15/(20 \times 0.85) = 0.88\,\mathrm{N\,m}\). [B1]
 :::
 
 The choice of ratio matters. With a low ratio the load dominates; with a high ratio the motor wastes torque spinning itself very fast.
@@ -675,6 +786,9 @@ A loose coin resting on the end would be left behind at first, because it can fa
 - \(\omega = 2\pi N/60\). The rotational equations of motion copy the linear ones.
 - \(I_m = \sum mr^2\): mass far from the axis counts most. Add parts about the same axis; \(I_m = I_G + md^2\).
 - \(\sum T = I_m\alpha\), \(P = T\omega\), \(E = \tfrac12 I_m\omega^2\); rolling energy is moving plus spinning.
+- Rolling down a slope: \(a = g\sin\theta/(1 + \beta)\), with no slip only if \(\mu \ge \beta\tan\theta/(1 + \beta)\).
+- A thin spinning rim has hoop stress \(\rho v^2\), so it stores \(\sigma/(2\rho)\) joules per kilogram at stress \(\sigma\).
+- A steady load torque reaches the motor as \(T_L/(n\eta)\); check the motor's speed as well as its torque.
 - With no external torque, \(I_m\omega\) is conserved; a clutch loses energy as heat.
 - Flywheel: \(\Delta E = I_m\omega_{\text{mean}}^2 C_s\), with \(\Delta E\) from the turning-moment diagram.
 - Through a gear ratio \(n\), a load inertia appears as \(I_L/n^2\).

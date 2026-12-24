@@ -632,6 +632,21 @@ Separate the variables and integrate from level \(h_1\) down to \(h_2\):
 For a tank of constant plan area \(A_t\), from depth \(h_1\) to depth \(h_2\) above the hole.
 :::
 
+:::proof Solving the tank equation
+Write \(K = C_d A_o\sqrt{2g}/A_t\), a constant. Then \(\dfrac{\mathrm dh}{\mathrm dt} = -K h^{1/2}\).
+
+Separate the variables, with \(h\) on one side and \(t\) on the other:
+\[h^{-1/2}\,\mathrm dh = -K\,\mathrm dt\]
+
+Integrate from the start, \(h = h_1\) at \(t = 0\), to the level \(h = h_2\) at time \(t\):
+\[\int_{h_1}^{h_2} h^{-1/2}\,\mathrm dh = -K\int_0^t \mathrm dt\]
+
+Since \(h^{-1/2}\) integrates to \(2h^{1/2}\),
+\[2\left(\sqrt{h_2} - \sqrt{h_1}\right) = -Kt\]
+
+So \(t = \dfrac{2\left(\sqrt{h_1} - \sqrt{h_2}\right)}{K}\), and putting \(K\) back gives the formula.
+:::
+
 :::eg A water butt of plan area \(0.25\,\mathrm{m^2}\) holds water 0.90 m above a 12 mm hole in its side near the base (\(C_d = 0.62\)). Find the first flow rate, and the time to empty down to the hole.
 **First flow:** \(A_o = \pi \times 0.006^2 = 1.131 \times 10^{-4}\,\mathrm{m^2}\) and \(\dot V = 0.62 \times 1.131 \times 10^{-4} \times \sqrt{2 \times 9.81 \times 0.90} = 2.95 \times 10^{-4}\,\mathrm{m^3\,s^{-1}}\) (0.295 L s⁻¹) [M1] [A1]
 

@@ -125,6 +125,16 @@ for i in range(30):
     f = haaland(1e-4, 1000 * vel(f) * 0.05 / mw)
 v = vel(f); eq("st f", sf(f, 4), 0.01835); eq("st v", sf(v), 1.95); eq("st Q", sf(v * area(0.05) * 1000), 3.83)
 A = area(0.06); eq("pel A", sf(A, 4), 2.827e-3); eq("pel P", sf(0.5 * rw * A * 50 ** 3 / 1000), 177); eq("pel F", sf(2 * rw * A * 50 * 25 / 1000), 7.07)
+# pump speed laws: closed loop, valve or slower pump
+V1 = sqrt(30 / 1.3); H1 = 0.8 * V1 ** 2; P1 = rw * g * V1 / 1000 * H1; V2 = 0.75 * V1
+eq("aff V1", sf(V1), 4.80); eq("aff V1b", sf(V1, 4), 4.804); eq("aff H1", sf(H1), 18.5); eq("aff P1", sf(P1), 870); eq("aff V2", sf(V2), 3.60); eq("aff V2b", sf(V2, 4), 3.603)
+Ht = 30 - 0.5 * V2 ** 2; Pt = rw * g * V2 / 1000 * Ht; Ps = P1 * 0.75 ** 3
+eq("aff Ht", sf(Ht), 23.5); eq("aff Pt", sf(Pt), 831); eq("aff Ps", sf(Ps), 367); eq("aff chk", sf(rw * g * V2 / 1000 * 0.8 * V2 ** 2), 367)
+eq("aff in t", round(Pt / 0.6), 1385); eq("aff in s", round(Ps / 0.6), 612); eq("aff save", round((Pt - Ps) / 0.6), 773); eq("aff kWh", sf((Pt - Ps) / 0.6 * 4000 / 1000), 3090); eq("aff pct", round((1 - Ps / Pt) * 100), 56)
+# lift and similarity questions
+eq("glider", sf(sqrt(2 * 350 * g / (ra * 11 * 1.4))), 19.3)
+q = 0.5 * 1.0 * 50 ** 2; CL = 900 * g / (q * 15); eq("ac q", q, 1250); eq("ac CL", sf(CL), 0.471); eq("ac D", q * 0.04 * 15, 750); eq("ac P", sf(750 * 50 / 0.8 / 1000), 46.9)
+eq("sim air", 30 * 10, 300); eq("sim water", 30 * 10 * 1.0e-6 / 1.5e-5, 20, 1e-9); eq("sim F", 1600 * (1.20 / 1000) * (30 / 20) ** 2 * 100, 432, 1e-6)
 print("ok")
 
 # finding the flow rate by iteration

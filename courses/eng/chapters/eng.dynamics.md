@@ -108,6 +108,36 @@ The tow bar carries only about 30% of the tractive force, because it has to acce
 
 Now the same car brakes. Its brakes give 6000 N and the trailer has no brakes of its own. The system equation is \(-6000 - 400 - 250 = 2100a\), so \(a = -3.17\,\mathrm{m\,s^{-2}}\). For the trailer, \(T - 250 = 600 \times (-3.167)\), so \(T = -1650\,\mathrm{N}\). The minus sign says the bar is in **compression**: the trailer is pushing the car forwards. This is why heavier trailers must have their own brakes, and why a tow bar is designed for push as well as pull.
 
+### Friction and a pulley
+
+When a body may slide either way, friction can point either way. So before you write \(F = ma\), you must find out whether it moves, and which way.
+
+:::steps
+1. Find the two pulls along the string's line as if nothing were moving.
+2. If their difference is no more than the greatest friction, \(\mu N\), nothing moves, and friction is only as large as it needs to be.
+3. If the difference is more, the body moves towards the larger pull, and friction is \(\mu N\) against that motion.
+:::
+
+:::eg A 12 kg block lies on a slope of 30° with \(\mu = 0.20\). A light string runs from it up the slope, over a light smooth pulley at the top, to a 10 kg mass hanging freely. Does the system move? If so, find the acceleration and the tension.
+**Pull down the slope** (weight component): \(12 \times 9.81 \times \sin 30^\circ = 58.9\,\mathrm{N}\). **Pull up the slope** (string, if nothing moves): the weight of the hanging mass, \(10 \times 9.81 = 98.1\,\mathrm{N}\) [M1]
+
+**Greatest friction:** \(N = 12 \times 9.81 \times \cos 30^\circ = 101.9\,\mathrm{N}\), so \(\mu N = 20.4\,\mathrm{N}\) [M1]
+
+**Does it move?** To hold the block still, friction would have to act down the slope with \(98.1 - 58.9 = 39.2\,\mathrm{N}\), more than 20.4 N. So the block moves **up** the slope, and friction is 20.4 N **down** the slope. [A1]
+
+**Hanging mass** (down positive): \(98.1 - T = 10a\) [M1]
+
+**Block** (up the slope positive): \(T - 58.86 - 20.39 = 12a\) [M1]
+
+**Add** the two equations, which removes \(T\): \(98.1 - 79.25 = 22a\), so \(a = 0.857\,\mathrm{m\,s^{-2}}\) [A1]
+
+**Tension:** \(T = 98.1 - 10 \times 0.8568 = 89.5\,\mathrm{N}\) [A1]
+
+**Check.** The block accelerates up the slope, so \(T\) must be more than the 79.2 N with which gravity and friction pull back. The hanging mass accelerates downwards, so \(T\) must be less than its weight, 98.1 N. 89.5 N lies between the two limits.
+:::
+
+With a lighter hanging mass the same block stays put or slides down. It rests for any hanging mass from \((58.86 - 20.39)/9.81 = 3.92\,\mathrm{kg}\) to \((58.86 + 20.39)/9.81 = 8.08\,\mathrm{kg}\).
+
 ### Lifts and counterweights
 
 A lift shows the most common error in this topic: taking the tension in a rope to be the weight of what hangs on it. That is true only when the acceleration is zero.
@@ -291,6 +321,36 @@ A real car also runs a heater, lights and computers, which draw power all the ti
 The motor supplies **more** than the wheels receive, so divide by \(\eta\) on the way back to the motor. When energy flows the other way, from wheels to battery during braking, multiply by \(\eta\).
 :::
 
+### Grip or power: what limits the driving force
+
+The motor does not set the tractive force on its own. Two ceilings apply.
+
+- **Grip.** A tyre can push on the road no harder than friction allows: \(F_t \le \mu N\). Here \(\mu\) is the coefficient of friction between tyre and road, and \(N\) is the normal force on the **driven** wheels only. The other wheels roll freely and push nothing.
+- **Power.** The motor can deliver only so much power \(P\) to the wheels, so at speed \(v\) the force is at most \(F_t = P/v\).
+
+At low speed \(P/v\) is very large, so grip is the limit. As the speed rises, \(P/v\) falls.
+
+:::key The greatest driving force
+The smaller of \(\mu N\) (driven wheels) and \(P/v\). The limit changes from grip to power at the speed
+\[v^* = \frac{P}{\mu N}\]
+:::
+
+:::eg The 1600 kg electric car has \(\mu = 0.90\) on a dry road and 60% of its weight on the driven wheels, and its motor can put 100 kW into the wheels. On a level road the resistance is \(157 + 0.36v^2\) newtons. Find the greatest tractive force, the speed at which the limit changes, and the greatest acceleration below and above that speed.
+**Normal force on the driven wheels:** \(N = 0.60 \times 1600 \times 9.81 = 9418\,\mathrm{N}\) [B1]
+
+**Greatest force:** \(\mu N = 0.90 \times 9418 = 8480\,\mathrm{N}\) [M1] [A1]
+
+**Changeover speed:** \(v^* = \dfrac{100\,000}{8476} = 11.8\,\mathrm{m\,s^{-1}}\), about 42 km/h [M1] [A1]
+
+**Below \(v^*\)** grip is the limit. The acceleration is greatest at the start, where there is no drag: \(a = \dfrac{8476 - 157}{1600} = 5.20\,\mathrm{m\,s^{-2}}\) [A1]
+
+**Above \(v^*\)** power is the limit, and \(a = (P/v - \text{resistance})/m\). It is greatest just at \(v^*\), where drag has grown to 50 N and \(a = 5.17\,\mathrm{m\,s^{-2}}\). It then falls quickly. At \(30\,\mathrm{m\,s^{-1}}\): \(a = \dfrac{3333 - 481}{1600} = 1.78\,\mathrm{m\,s^{-2}}\) [M1] [A1]
+
+**Decision.** Below about 42 km/h a bigger motor would not help this car: it would only spin its wheels. Better tyres, or driving all four wheels, would. Above that speed only more power helps.
+:::
+
+A real car shifts some weight on to its rear wheels as it accelerates. That helps a rear-wheel drive and hurts a front-wheel drive. This model leaves it out.
+
 ## Stopping
 
 Stopping a vehicle takes two stages. First the driver sees the danger and reacts, while the vehicle keeps its speed. Then the brakes slow it.
@@ -425,14 +485,54 @@ With \(\Delta t = 0.5\,\mathrm{s}\), and \(a = 9.81 - D/20\):
 
 Speeds are in \(\mathrm{m\,s^{-1}}\) and accelerations in \(\mathrm{m\,s^{-2}}\). Read the pattern: each step the drag is bigger, so the acceleration is smaller, and the speed creeps towards 14.0 without passing it.
 
-The exact speed at 2.5 s is \(13.2\,\mathrm{m\,s^{-1}}\), but the table gives 13.8. It is too high because each step uses the acceleration at the **start**, which is larger than the acceleration during the rest of the step. Halving \(\Delta t\) gives 13.5, closer. A computer takes thousands of tiny steps, and this is how most engineering simulations work.
+For drag proportional to \(v^2\) there is also an exact answer for a start from rest: \(v = v_t\tanh(gt/v_t)\). The function tanh is the hyperbolic tangent, from Further Maths, \(\tanh x = \dfrac{e^x - e^{-x}}{e^x + e^{-x}}\). It starts at 0 and creeps up to 1, and your calculator has it on the hyp key.
+
+:::proof Why \(v = v_t\tanh(gt/v_t)\) for drag \(kv^2\)
+Write \(S = \tfrac12(e^x - e^{-x})\) and \(C = \tfrac12(e^x + e^{-x})\), so that \(\tanh x = S/C\).
+
+Differentiating \(S\) gives \(C\), and differentiating \(C\) gives \(S\).
+
+By the quotient rule, the derivative of \(\tanh x\) is \(\dfrac{C \times C - S \times S}{C^2} = 1 - \tanh^2 x\).
+
+Now let \(v = v_t\tanh(gt/v_t)\). By the chain rule,
+\[\frac{\mathrm dv}{\mathrm dt} = v_t \times \frac{g}{v_t} \times \left(1 - \tanh^2\frac{gt}{v_t}\right) = g\left(1 - \frac{v^2}{v_t^2}\right)\]
+
+Multiply by \(m\): \(m\dfrac{\mathrm dv}{\mathrm dt} = mg - \dfrac{mg}{v_t^2}v^2\).
+
+At terminal velocity \(kv_t^2 = mg\), so \(mg/v_t^2 = k\), and the right-hand side is \(mg - kv^2\). That is Newton's second law for this fall.
+
+Also \(\tanh 0 = 0\), so \(v = 0\) at \(t = 0\).
+:::
+
+So the exact speed at 2.5 s is \(14.0 \times \tanh(1.751) = 13.2\,\mathrm{m\,s^{-1}}\), but the table gives 13.8. It is too high because each step uses the acceleration at the **start**, which is larger than the acceleration during the rest of the step. Halving \(\Delta t\) gives 13.5, closer. A computer takes thousands of tiny steps, and this is how most engineering simulations work.
 
 ### With calculus (A Level)
 
 Write \(a = \dfrac{\mathrm dv}{\mathrm dt}\) and Newton's second law becomes a differential equation. If the resistance is proportional to speed, \(D = bv\) (a good model for slow motion through a thick fluid), then
 \[m\frac{\mathrm dv}{\mathrm dt} = mg - bv\]
-Separate the variables and integrate from rest:
+For a start from rest its solution is
 \[v = \frac{mg}{b}\left(1 - e^{-bt/m}\right)\]
+
+:::proof Solving \(m\,\mathrm dv/\mathrm dt = mg - bv\)
+Separate the variables, with every \(v\) on one side and \(t\) on the other:
+\[\frac{m}{mg - bv}\,\mathrm dv = \mathrm dt\]
+
+Integrate both sides. The derivative of \(\ln(mg - bv)\) is \(-b/(mg - bv)\), so
+\[-\frac mb\ln(mg - bv) = t + C\]
+
+The logarithm exists because \(mg - bv > 0\) while the body is still speeding up.
+
+At the start \(v = 0\) and \(t = 0\), so \(C = -\dfrac mb\ln(mg)\).
+
+Put \(C\) back and multiply each side by \(-b/m\):
+\[\ln(mg - bv) - \ln(mg) = -\frac{bt}{m}\]
+
+Combine the logarithms and take the exponential of each side:
+\[\frac{mg - bv}{mg} = e^{-bt/m}\]
+
+So \(1 - \dfrac{bv}{mg} = e^{-bt/m}\), and rearranging for \(v\) gives the result.
+:::
+
 As \(t\) grows, the exponential dies away and \(v\) tends to the terminal value \(mg/b\). The time \(m/b\) is the **time constant**: after that long the speed has reached about 63% of its final value. [Linear motion under a variable force](#math.fm.variable) solves more cases of this kind, including drag proportional to \(v^2\).
 
 :::eg A 0.050 kg ball sinks in oil. The drag is \(D = 0.20v\) (SI units) and upthrust is ignored. Find the terminal velocity, and the speed 0.50 s after release from rest.
@@ -508,6 +608,16 @@ A: Whole system, up the slope positive:
 \(a = 0.710\,\mathrm{m\,s^{-2}}\) [A1]
 Trailer: \(T - 1500 - 5000 \times 9.81 \times 0.050 = 5000a\) [M1] [A1]
 \(T = 7.50\,\mathrm{kN}\) [A1]
+Q: [7 marks] ★★★ (#eng.dynamics) A 25 kg crate is on a ramp at 35° to the level, with \(\mu = 0.15\). A light rope runs from it up the ramp, over a light smooth pulley at the top, to an 8.0 kg mass hanging freely. (a) Show that the crate slides down the ramp. (b) Find the acceleration and the tension in the rope. (c) Find the smallest hanging mass that would hold the crate at rest.
+H: Compare the crate's weight component with the hanging weight plus the greatest friction.
+H: Once the crate slides down, friction acts up the ramp.
+A: (a) Component down the ramp \(= 25 \times 9.81 \sin 35^\circ = 140.7\,\mathrm{N}\); \(N = 200.9\,\mathrm{N}\), so \(\mu N = 30.1\,\mathrm{N}\) [M1]
+The most that can hold it back is \(78.5 + 30.1 = 108.6\,\mathrm{N}\), less than 140.7 N, so it slides down [A1]
+(b) Crate: \(140.67 - 30.13 - T = 25a\). Hanging mass: \(T - 78.48 = 8.0a\) [M1]
+Adding, \(32.06 = 33a\), so \(a = 0.971\,\mathrm{m\,s^{-2}}\) [A1]
+\(T = 78.48 + 8.0 \times 0.9714 = 86.3\,\mathrm{N}\) [A1]
+(c) At rest with the smallest mass, friction is \(\mu N\) up the ramp: \(9.81m + 30.13 = 140.67\) [M1]
+\(m = 11.3\,\mathrm{kg}\) [A1]
 Q: [5 marks] ★★ An electric bus of mass 12 000 kg stops 40 times a day from \(14\,\mathrm{m\,s^{-1}}\). Regenerative braking returns 60% of the kinetic energy to the battery. Electricity costs 25p per kWh. Calculate the money saved each day.
 H: Find the energy recovered at one stop, then 40 stops, then change joules to kWh.
 A: KE \(= \tfrac12 \times 12\,000 \times 14^2 = 1.176\,\mathrm{MJ}\) [M1] [A1]
@@ -641,6 +751,7 @@ The second derivative is positive, so this is a minimum: driving slower than abo
 - Lift rope: \(T = m(g + a)\) accelerating up, \(m(g - a)\) accelerating down.
 - Energy for distances and heights; momentum for collisions; impulse for short forces.
 - \(F_t = ma + mg\sin\theta + C_{rr}mg\cos\theta + \tfrac12\rho C_dAv^2\), \(P = F_tv\); divide by efficiency to get motor power.
+- The driving force is at most \(\mu N\) on the driven wheels (the limit at low speed) and \(P/v\) (at high speed).
 - Braking distance \(u^2/(2a)\) grows as speed squared.
 - \(F_{\text{avg}}\Delta t = mv - mu\): a longer time or distance means a smaller force.
 - For varying forces, step: forces, then \(a\), then \(v + a\,\Delta t\). Terminal velocity when the resultant is zero.

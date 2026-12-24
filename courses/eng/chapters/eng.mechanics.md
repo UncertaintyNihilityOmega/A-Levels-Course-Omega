@@ -720,6 +720,8 @@ Q: A double-acting cylinder of bore 50 mm and rod 20 mm runs on 5.0 bar gauge. F
 A: Out: \(0.50 \times \pi \times 50^2/4 = 982\,\mathrm{N}\). Return: \(0.50 \times \pi (50^2 - 20^2)/4 = 825\,\mathrm{N}\).
 Q: A four-bar linkage has ground 80 mm, a side link 50 mm, coupler 90 mm and other side link 70 mm. Name its type.
 A: \(50 + 90 = 140 \le 80 + 70 = 150\), so it is Grashof. The shortest link is next to the ground: a crank-rocker.
+Q: A cam turns at 150 rev/min. Its displacement diagram is made of these parts: the follower rises 24 mm while the cam turns from 0° to 90°, stays still from 90° to 150°, falls back to zero from 150° to 330°, and stays still from 330° to 360°. State the lift, find the time the follower is at rest in each turn, and find its mean speed while rising and while falling.
+A: Lift \(= 24\,\mathrm{mm}\). One turn takes \(60/150 = 0.40\,\mathrm{s}\). The dwells cover \(60^\circ + 30^\circ = 90^\circ\), a quarter of a turn, so it rests for 0.10 s. Rising takes 90°, also 0.10 s, so the mean speed is \(24/0.10 = 240\,\mathrm{mm\,s^{-1}}\). Falling takes 180°, 0.20 s, so the mean speed is \(120\,\mathrm{mm\,s^{-1}}\).
 :::
 
 :::try Exam practice ★ to ★★★
@@ -763,6 +765,23 @@ A: (a) \(F = 0.50 \times \pi \times 32^2/4\) [M1] \(= 402\,\mathrm{N}\) [A1]
 Pad force \(= 0.90 \times 402 \times 150/60\) [M1] \(= 905\,\mathrm{N}\) [A1]
 (b) \(50 \times 60/150 = 20\,\mathrm{mm}\) [B1]
 (c) \(A = 804\,\mathrm{mm^2}\), \(v = \dfrac{2.0 \times 10^5}{804}\) [M1] \(= 249\,\mathrm{mm\,s^{-1}}\) [A1], so \(t = 50/249 = 0.20\,\mathrm{s}\) [A1]
+Q: [6 marks] ★★ A cam turns at 120 rev/min. Its follower must rise 30 mm with simple harmonic motion while the cam turns through 150°, stay at the top for 60°, return to the bottom with simple harmonic motion in the next 90°, and stay there for the rest of the turn. (a) Sketch and label the displacement diagram. (b) Find the time for which the follower is held at the top. (c) Find its greatest speed during the rise.
+H: Plot lift against cam angle for one turn. Mark every angle where the motion changes.
+H: \(v_{\max} = \pi h\omega/(2\beta)\), with the rise angle \(\beta\) in radians.
+A: (a) Axes of lift and cam angle, with 30 mm and the angles 150°, 210°, 300° and 360° marked [B1]
+A smooth S-shaped rise that is flat at both ends, then a flat dwell [B1]
+A steeper S-shaped return from 210° to 300°, then a flat dwell at zero [B1]
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 190" role="img" aria-label="Displacement diagram. The follower rises 30 millimetres with simple harmonic motion from 0 to 150 degrees, dwells to 210 degrees, returns with simple harmonic motion from 210 to 300 degrees and dwells to 360 degrees."><path class="ax" d="M44 150L332.8 150"/><path class="ax" d="M44 150L44 36"/><path class="c1 sw2" d="M44 150L47.9 149.8L51.8 149L55.7 147.8L59.6 146.1L63.5 144L67.4 141.4L71.3 138.4L75.2 135.1L79.1 131.5L83 127.5L86.9 123.3L90.8 118.9L94.7 114.4L98.6 109.7L102.5 105L106.4 100.3L110.3 95.6L114.2 91.1L118.1 86.7L122 82.5L125.9 78.5L129.8 74.9L133.7 71.6L137.6 68.6L141.5 66L145.4 63.9L149.3 62.2L153.2 61L157.1 60.2L161 60L164.9 60L168.8 60L172.7 60L176.6 60L180.5 60L184.4 60L188.3 60L192.2 60L196.1 60L200 60L203.9 60L207.8 60L211.7 60.7L215.6 62.7L219.5 66L223.4 70.5L227.3 76.1L231.2 82.5L235.1 89.6L239 97.2L242.9 105L246.8 112.8L250.7 120.4L254.6 127.5L258.5 133.9L262.4 139.5L266.3 144L270.2 147.3L274.1 149.3L278 150L281.9 150L285.8 150L289.7 150L293.6 150L297.5 150L301.4 150L305.3 150L309.2 150L313.1 150L317 150L320.9 150L324.8 150"/><path class="ln-m thin dash" d="M161 150L161 63"/><path class="ln-m thin dash" d="M207.8 150L207.8 63"/><path class="ln-m thin dash" d="M44 60L158 60"/><text class="ts" x="44" y="166" text-anchor="middle">0</text><text class="ts" x="161" y="166" text-anchor="middle">150</text><text class="ts" x="207.8" y="166" text-anchor="middle">210</text><text class="ts" x="278" y="166" text-anchor="middle">300</text><text class="ts" x="324.8" y="166" text-anchor="middle">360</text><text class="ts" x="38" y="64" text-anchor="end">30</text><text class="ts" x="38" y="154" text-anchor="end">0</text><text class="tl" x="8" y="24">s / mm</text><text class="ts" x="184.4" y="184" text-anchor="middle">cam angle θ / °</text><text class="ts" x="102.5" y="52" text-anchor="middle">rise</text><text class="ts" x="184.4" y="52" text-anchor="middle">dwell</text><text class="ts" x="253" y="52" text-anchor="middle">return</text><text class="ts" x="303" y="140" text-anchor="middle">dwell</text></svg><figcaption>The displacement diagram for the cam of this question.</figcaption></figure>
+:::
+(b) The cam turns \(120 \times 360/60 = 720^\circ\) each second, so 60° takes 0.083 s [B1]
+(c) \(\omega = 120 \times 2\pi/60 = 12.57\,\mathrm{rad\,s^{-1}}\) and \(\beta = 5\pi/6\), so \(v_{\max} = \dfrac{\pi \times 30 \times 12.57}{2 \times 2.618}\) [M1] \(= 226\,\mathrm{mm\,s^{-1}}\) [A1]
+Q: [6 marks] ★★ An electric motor drives a centrifugal pump at 1440 rev/min. Motor and pump are bolted separately to a floor frame, so their shafts may be out of line by up to 0.3 mm. The pump bearing next to the impeller carries a steady radial load of 3.0 kN and a small thrust along the shaft; together they are equivalent to 3.0 kN. (a) Choose a type of bearing and give a reason. (b) Choose a type of coupling and give a reason. (c) The chosen ball bearing has \(C = 30\,\mathrm{kN}\). Calculate its rating life \(L_{10}\) in hours.
+H: Which bearing takes a radial load and some axial load, at this speed, with little friction?
+H: \(L_{10} = (C/F)^3\) million revolutions for a ball bearing. Then divide by revolutions per hour.
+A: (a) A ball bearing [B1]: it takes a radial load together with some axial load and runs with low friction at this speed [B1] (a tapered roller would also carry both, but is meant for larger loads)
+(b) A flexible coupling, for example with a rubber or bellows element [B1]: it takes up the small misalignment, where a rigid one would bend the shafts once every turn [B1]
+(c) \(L_{10} = (30/3.0)^3 = 1000\) million revolutions [M1], so the life is \(\dfrac{1000 \times 10^6}{1440 \times 60} = 11\,600\) hours [A1]
 :::
 
 :::try Stretch for A*
