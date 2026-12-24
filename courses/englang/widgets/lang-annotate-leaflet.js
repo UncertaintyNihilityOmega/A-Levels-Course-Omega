@@ -9,13 +9,13 @@
     items: {
       bored: {
         features: [
-          ['Personification in a short declarative', true, 'Yes: bored is a human feeling, given to a tool in a four-word statement.'],
           ['A simile', false, 'There is no like or as: the saw is not compared, it is spoken of as if it felt things.'],
+          ['Personification in a short declarative', true, 'Yes: bored is a human feeling, given to a tool in a four-word statement.'],
           ['An imperative', false, 'It states something. It gives no instruction.']],
         comments: [
           ['It grabs the reader\'s attention.', false, 'Every headline tries to. How does this one do it?'],
-          ['Calling the tool bored, not the owner careless, raises the fact that the saw is idle without accusing anyone.', true, 'It explains the choice of word and the resistance it gets round.'],
-          ['It shows that saws are boring objects.', false, 'Bored and boring are different. The saw feels it; the reader is not being told it is dull.']]
+          ['It shows that saws are boring objects.', false, 'Bored and boring are different. The saw feels it; the reader is not being told it is dull.'],
+          ['Calling the tool bored, not the owner careless, raises the fact that the saw is idle without accusing anyone.', true, 'It explains the choice of word and the resistance it gets round.']]
       },
       judge: {
         features: [
@@ -23,39 +23,39 @@
           ['Exclusive we', false, 'We at the charity alone would be exclusive. All includes the reader.'],
           ['Hypophora', false, 'No question is asked and answered here.']],
         comments: [
+          ['After listing the reader\'s own unused things, it removes the sting by sharing the fault, so the reader can agree without feeling caught.', true, 'It links the line to the list before it and to the problem of feeling judged.'],
           ['The friendly tone makes the reader like the charity.', false, 'Name what caused the worry first. Why does the reader need reassurance here?'],
-          ['It shows that the charity\'s workers have too much clutter at home.', false, 'This takes the words literally. They are a way of standing beside the reader.'],
-          ['After listing the reader\'s own unused things, it removes the sting by sharing the fault, so the reader can agree without feeling caught.', true, 'It links the line to the list before it and to the problem of feeling judged.']]
+          ['It shows that the charity\'s workers have too much clutter at home.', false, 'This takes the words literally. They are a way of standing beside the reader.']]
       },
       older: {
         features: [
-          ['A noun phrase with a comparison of age', true, 'Yes: plane is the head, and older than his mother compares its age.'],
           ['An exaggeration that nobody could believe', false, 'Tools often outlast a generation. This is plausible.'],
-          ['A rhetorical question', false, 'There is no question.']],
+          ['A rhetorical question', false, 'There is no question.'],
+          ['A noun phrase with a comparison of age', true, 'Yes: plane is the head, and older than his mother compares its age.']],
         comments: [
-          ['It turns age, which could make a tool seem worthless, into a sign of value and history.', true, 'It answers the doubt that old things are no use and fits the gift-across-generations theme.'],
           ['It tells us how old the plane is.', false, 'It does not give a number. It compares, and the comparison chosen matters.'],
+          ['It turns age, which could make a tool seem worthless, into a sign of value and history.', true, 'It answers the doubt that old things are no use and fits the gift-across-generations theme.'],
           ['It suggests that Joseph\'s mother is very old.', false, 'She is the yardstick, not the subject.']]
       },
       course: {
         features: [
-          ['Concession: agreeing with an objection before answering it', true, 'Yes: of course grants the reader\'s point.'],
           ['A tag question', false, 'There is no question tagged on.'],
+          ['Concession: agreeing with an objection before answering it', true, 'Yes: of course grants the reader\'s point.'],
           ['An imperative', false, 'You might is a statement with a modal verb.']],
         comments: [
           ['It sounds polite and nice.', false, 'Polite, yes. What does being polite achieve at this point?'],
-          ['By granting the strongest reason for keeping a tool, the voice earns the right to limit it in the next sentences.', true, 'It explains the order: concede, then narrow with Keep the ones you use.'],
-          ['It gives up the argument and tells readers to keep everything.', false, 'Read on: the next sentences narrow what to keep.']]
+          ['It gives up the argument and tells readers to keep everything.', false, 'Read on: the next sentences narrow what to keep.'],
+          ['By granting the strongest reason for keeping a tool, the voice earns the right to limit it in the next sentences.', true, 'It explains the order: concede, then narrow with Keep the ones you use.']]
       },
       shift: {
         features: [
-          ['An imperative that puns on shift, a period of work', true, 'Yes: a shift is a turn of work, and the charity is called Second Shift.'],
           ['An oxymoron', false, 'No two opposite words are placed together.'],
-          ['A passive sentence', false, 'Give is an active imperative.']],
+          ['A passive sentence', false, 'Give is an active imperative.'],
+          ['An imperative that puns on shift, a period of work', true, 'Yes: a shift is a turn of work, and the charity is called Second Shift.']],
         comments: [
+          ['The pun gives the idle saw a new working life and echoes the charity\'s name, so the closing request feels generous and complete.', true, 'It links the pun, the personification from the headline and the name.'],
           ['It tells readers to hand in tools.', false, 'That is the content. What does the word shift add?'],
-          ['The command pushes the reader into buying something.', false, 'Nothing is bought, and the pun keeps the tone playful and not pushy.'],
-          ['The pun gives the idle saw a new working life and echoes the charity\'s name, so the closing request feels generous and complete.', true, 'It links the pun, the personification from the headline and the name.']]
+          ['The command pushes the reader into buying something.', false, 'Nothing is bought, and the pun keeps the tone playful and not pushy.']]
       }
     }
   };

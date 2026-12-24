@@ -9,7 +9,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: written 2026-12-24
 - P3: written 2026-12-24
 - P4: written 2026-12-24
-- P5: open
+- P5: writing 2026-12-24
 - P6: open
 - P7: open
 - P8: open

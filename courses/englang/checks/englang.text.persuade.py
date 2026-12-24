@@ -31,4 +31,8 @@ p = re.split(r"(?m)^\*\*\d+\*\* ", c.block("Text B"))[1:]
 assert len(p) == 9, len(p)
 assert "bakery" in p[0] and "Mrs Ibrahim" in p[2] and "tired one" in p[3] and "Blue-badge" in p[5] and "it will need people" in p[6]
 assert "waiting longer" in p[8]
+# the model answer quotes only Text A, word for word
+q = "\n".join(l[1:] for l in answer.splitlines() if l.startswith(">"))
+bad = [x for x in re.findall(r"‘([^’]*)’", q) if plain(x).lower().strip(" .,;:!?") not in a.lower()]
+assert not bad and len(re.findall(r"‘", q)) > 20, bad
 print(f"ok (Text A {na}, Text B {nb}, forms {nf}, model answer {n} words)")

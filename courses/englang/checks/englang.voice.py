@@ -38,4 +38,8 @@ pb = re.split(r"\*\*\d+\*\*", c.block("Text B"))[1:]
 assert len(pb) == 9 and "Toronto" in pb[4] and "stairs" in pb[5] and "Press one" in pb[6] and "forty-seven" in pb[3]
 # nine in the evening in Britain is four in the afternoon in Toronto (five hours behind)
 assert 21 - 5 == 16
+# the model answer quotes only Text A, word for word
+q = "\n".join(l[1:] for l in answer.splitlines() if l.startswith(">"))
+bad = [x for x in re.findall(r"‘([^’]*)’", q) if plain(x).lower().strip(" .,;:!?") not in a.lower()]
+assert not bad and len(re.findall(r"‘", q)) > 20, bad
 print(f"ok (Text A {na}, Text B {nb}, model answer {n} words)")
