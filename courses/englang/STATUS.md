@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · WRITE P4 · englang.voice and englang.text.persuade written (check and phone pass); lang-annotate sets depot and leaflet probed clean, every option pressed; both chapters run over COURSE length range; notes in packages/P4.md
+Last: 2026-12-24 · WRITE P6 · englang.directed + englang.compare (checks and phone pass); widget lang-markit (engine + set compare1; probe clean, every button pressed by script); reviewer: judge the four level answers and the four widget levels; notes at end of packages/P6.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -9,8 +9,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P2: written 2026-12-24
 - P3: written 2026-12-24
 - P4: written 2026-12-24
-- P5: writing 2026-12-24
-- P6: open
+- P5: written 2026-12-24
+- P6: written 2026-12-24
 - P7: open
 - P8: open
 - P9: open
