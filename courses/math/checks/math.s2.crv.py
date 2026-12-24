@@ -15,7 +15,7 @@ def integ(f, a, b, n=20000):
     return s * h / 3
 
 def solve(g, lo, hi):
-    for _ in range(200):
+    for _ in range(60):   # 60 halvings reach the precision of a float
         mid = (lo + hi) / 2
         if g(lo) * g(mid) <= 0: hi = mid
         else: lo = mid
