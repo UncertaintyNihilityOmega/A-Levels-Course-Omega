@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · REVIEW P1, P2, P3, P4 · 4 items; fixed facts, counts and labels in all 10 chapters, two figures, glosses for terms used early; theories sourced in FACTS.md; rules added to COURSE.md
+Last: 2026-12-24 · WRITE P8 · englang.write.discursive + englang.write.review (check and phone pass); lang-draft placed once in each; reviewer: judge the level ladders and the 25/25 full models; discursive runs long (two full practice models); notes in packages/P8.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -12,7 +12,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P5: written 2026-12-24
 - P6: written 2026-12-24
 - P7: writing 2026-12-24
-- P8: writing 2026-12-24
+- P8: written 2026-12-24
 - P9: open
 - P10: open
 - P11: open
