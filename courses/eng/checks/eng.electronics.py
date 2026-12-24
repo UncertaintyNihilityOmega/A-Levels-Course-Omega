@@ -97,3 +97,37 @@ print("ok")
 # reader fix: night light, LDR current left at saturation
 eq("nl left", sf(0.83 - 0.53, 2), 0.30); eq("nl R", sf(0.7 / 0.30, 2), 2.3)
 print("ok")
+
+# specification audit: pinch-off, commutation, diac phase control, feedback push-pull
+from math import pi, sqrt, sin, cos, atan, asin, acos, tan, log, degrees, radians
+# curves figure: gM = 0.5 S, level currents and pinch voltages
+for vgs, i, vp in ((4, 0.5, 1), (5, 1.0, 2), (6, 1.5, 3)): eq("iv level", 0.5 * (vgs - 3), i); eq("iv pinch", vgs - 3, vp)
+# worked example, 0.40 S, 0.25 ohm, 12 V
+lim = 0.40 * 3.0; eq("pi lim", lim, 1.2)
+ia = 12 / 20.25; assert ia < lim; eq("pi ia", sf(ia), 0.593); eq("pi va", sf(ia * 0.25, 2), 0.15); eq("pi pa", sf(ia ** 2 * 0.25, 2), 0.088)
+ib = 12 / 6.25; assert ib > lim; eq("pi ib", sf(ib), 1.92); eq("pi vb", 12 - lim * 6.0, 4.8); eq("pi pb", sf(4.8 * lim, 2), 5.8); assert 12 - lim * 6 >= 3
+eq("pi lim10", 0.40 * 7, 2.8); assert ib < 2.8; eq("pi vc", sf(ib * 0.25, 2), 0.48); eq("pi pc", sf(ib ** 2 * 0.25, 2), 0.92); assert 5.76 / (ib ** 2 * 0.25) > 6
+# practice MOSFET, 0.60 S, 5.5 V, 9 V, 3 ohm
+eq("p vp", 5.5 - 3, 2.5); eq("p lim", 0.60 * 2.5, 1.5); eq("p heater", 9 / 3, 3.0); eq("p vds", 9 - 1.5 * 3, 4.5); eq("p pw", 4.5 * 1.5, 6.75); eq("p vgs", 3 + 3.0 / 0.60, 8.0)
+# commutation
+eq("com c", sf(20e-6 / (log(2) * 24) * 1e6, 2), 1.2); eq("com t", sf(log(2) * 24 * 4.7e-6 * 1e6, 2), 78); assert 3.5 < 78 / 20 < 4.5
+eq("com rc", sf(5 * 1000 * 4.7e-6 * 1000, 2), 24)
+for t in (0.0, log(2)): pass
+eq("com zero", 1 - 2 * __import__("math").exp(-log(2)), 0.0)
+eq("com p c", sf(50e-6 / (log(2) * 15) * 1e6, 2), 4.8); eq("com p v", 24 - (-24), 48); eq("com p i", sf(48 / 15, 2), 3.2)
+# diac dimmer
+def dimmer(R, C, vrms=48, vbo=30, f=50):
+    xc = 1 / (2 * pi * f * C); ph = atan(R / xc); vc = vrms * sqrt(2) * cos(ph); return xc, ph, vc, ph + asin(vbo / vc)
+xc, ph, vc, al = dimmer(3300, 1.0e-6)
+eq("d ph", round(degrees(ph), 1), 46.0); eq("d v0", sf(48 * sqrt(2)), 67.9); eq("d cos", sf(cos(ph)), 0.694); eq("d vc", sf(vc), 47.1)
+eq("d extra", round(degrees(asin(30 / vc)), 1), 39.5); eq("d al", round(degrees(al), 1), 85.6); eq("d t", sf(degrees(al) / 360 * 20, 2), 4.8)
+P = 1 - al / pi + sin(2 * al) / (2 * pi); eq("d P", sf(P, 2), 0.55); assert round(degrees(2 * al)) == 171
+assert degrees(al - ph) > 0.8 * degrees(ph)
+for k in range(3): assert abs(abs(vc * sin(al + k * pi - ph)) - 30) < 1e-9   # figure's firing points
+xc, ph, vc, al = dimmer(8200, 0.47e-6)
+eq("dp xc", sf(xc), 6770); eq("dp ph", round(degrees(ph), 1), 50.4); eq("dp vc", sf(vc), 43.2); eq("dp al", round(degrees(al), 1), 94.4); eq("dp t", sf(degrees(al) / 360 * 20, 2), 5.2)
+pm = acos(30 / (48 * sqrt(2))); eq("dp pm", round(degrees(pm), 1), 63.8); eq("dp Rm", sf(xc * tan(pm) / 1000), 13.7)
+# feedback push-pull
+t = 1.4 / 0.50e6; eq("fb t", sf(t * 1e6, 2), 2.8); eq("fb 1k", sf(2 * pi * 1000 * 3 * t, 2), 0.053); eq("fb 20k", sf(2 * pi * 20000 * 3 * t, 2), 1.1)
+eq("fb p jump", 3 - (-3), 6); eq("fb p t", sf(6 / 13, 2), 0.46)
+print("ok")

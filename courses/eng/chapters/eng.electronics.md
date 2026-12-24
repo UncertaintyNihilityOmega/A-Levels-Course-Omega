@@ -2,7 +2,7 @@
 @title Diodes, transistors and power supplies
 @level as
 @paper Eduqas Electronics Component 1 (section 1) and Component 2 (sections 6 to 8) · H404 section 6.4 · First-year degree
-@time 8–10 hours
+@time 9–11 hours
 @summary A few millimetres of silicon can block, steer and amplify electric current. You will design LED circuits, transistor and MOSFET switches, a power supply that turns low-voltage a.c. into steady d.c., and the output stages that drive loudspeakers and motors.
 
 :::why
@@ -272,6 +272,51 @@ Power: \(P = 0.75^2 \times 0.10 = 0.056\,\mathrm{W}\), so no heat sink is needed
 **Choose the MOSFET.** [B1] It takes no steady gate current and wastes a quarter of the npn's \(0.3 \times 0.75 = 0.23\,\mathrm{W}\). Note the limit: from a 3.3 V output the same MOSFET passes only \(0.50 \times 0.3 = 0.15\,\mathrm{A}\) and would not switch the fan properly. A **logic-level** MOSFET with a lower threshold would be needed.
 :::
 
+### Inside the channel: bias and pinching
+
+The steady voltage applied to a device to set how it works is called its **bias**. Two bias voltages shape a MOSFET's channel: \(V_{GS}\), from gate to source, and \(V_{DS}\), from drain to source.
+
+**The gate bias sets how thick the channel is.** Below 3 V there is none. Above that, each extra volt on the gate pulls in more electrons, so the channel carries more.
+
+**The drain voltage makes it uneven.** When \(V_{DS}\) is small, the whole channel is at nearly the source's voltage. It is equally thick all along and behaves as a resistor: double \(V_{DS}\) and you double the current. Now raise \(V_{DS}\). The voltage inside the channel climbs from 0 at the source to \(V_{DS}\) at the drain. What holds the channel open at any point is the gate voltage **minus** the voltage in the channel there. At the drain end that is only \(V_{GS} - V_{DS}\), so the channel is thinner there. When it falls to the 3 V threshold, the channel closes to nothing at that end.
+
+:::def Pinch-off
+The narrowing of a MOSFET's channel to nothing at the drain end, reached when \(V_{DS}\) equals \(V_{GS}\) minus the threshold voltage. Beyond it the drain current stays almost constant.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 330 276" role="img" aria-label="Two cross-sections of an n-channel enhancement MOSFET. Each has a p-type block with two n-type regions, source and drain, and a gate on a thin oxide layer between them. Top, small drain-source voltage: the channel joining source to drain has the same thickness all along. Bottom, large drain-source voltage: the channel is thick at the source and tapers to nothing just short of the drain."><text class="tl" x="165" y="14" text-anchor="middle">small V<tspan class="ts" dy="3">DS</tspan><tspan dy="-3">: even channel</tspan></text><rect class="fm s-ink sw1" x="30" y="70" width="270" height="56"/><rect class="f2 s-ink sw1" x="45" y="70" width="55" height="24"/><rect class="f2 s-ink sw1" x="230" y="70" width="55" height="24"/><rect class="fp s-ink sw1" x="100" y="62" width="130" height="8"/><rect class="fm2 s-ink sw1" x="108" y="46" width="114" height="16"/><path class="fi" d="M100 70H230V77H100Z"/><path class="ln" d="M66 30L66 70"/><text class="tl" x="76" y="36">S</text><path class="ln" d="M165 30L165 46"/><text class="tl" x="175" y="36">G</text><path class="ln" d="M268 30L268 70"/><text class="tl" x="278" y="36">D</text><text class="ts" x="72" y="87" text-anchor="middle">n</text><text class="ts" x="258" y="87" text-anchor="middle">n</text><text class="ts" x="165" y="117" text-anchor="middle">p-type silicon</text><text class="tl" x="165" y="152" text-anchor="middle">large V<tspan class="ts" dy="3">DS</tspan><tspan dy="-3">: pinched at the drain</tspan></text><rect class="fm s-ink sw1" x="30" y="208" width="270" height="56"/><rect class="f2 s-ink sw1" x="45" y="208" width="55" height="24"/><rect class="f2 s-ink sw1" x="230" y="208" width="55" height="24"/><rect class="fp s-ink sw1" x="100" y="200" width="130" height="8"/><rect class="fm2 s-ink sw1" x="108" y="184" width="114" height="16"/><path class="fi" d="M100 208H216L100 220Z"/><path class="ln" d="M66 168L66 208"/><text class="tl" x="76" y="174">S</text><path class="ln" d="M165 168L165 184"/><text class="tl" x="175" y="174">G</text><path class="ln" d="M268 168L268 208"/><text class="tl" x="278" y="174">D</text><text class="ts" x="72" y="225" text-anchor="middle">n</text><text class="ts" x="258" y="225" text-anchor="middle">n</text><text class="ts" x="165" y="255" text-anchor="middle">p-type silicon</text><text class="ts" x="165" y="98" text-anchor="middle">channel</text><path class="ln thin" d="M216 210L224 232"/><text class="ts" x="240" y="244" text-anchor="middle">pinch-off</text></svg><figcaption>Inside an n-channel MOSFET. A small drain voltage leaves an even channel. A large one leaves too little gate voltage near the drain to hold the channel open there.</figcaption></figure>
+:::
+
+The current does not stop at pinch-off. Electrons reaching the narrow end are swept across the small gap to the drain. Any further rise in \(V_{DS}\) falls across that gap, so the rest of the channel, and the current, hardly change.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 232" role="img" aria-label="Three curves of drain current against drain-source voltage for gate-source voltages of 4, 5 and 6 volts. Each rises from zero, bends over and becomes level: at 0.5 amperes from 1 volt, 1.0 ampere from 2 volts and 1.5 amperes from 3 volts. A dashed line through the points where they level off separates the ohmic region on the left from the saturation region on the right."><path class="ax" d="M44 196L326.2 196"/><path class="ax" d="M44 196L44 25.8"/><path class="ax" d="M44 196L44 200"/><text class="ts" x="44" y="213" text-anchor="middle">0</text><path class="ax" d="M112 196L112 200"/><text class="ts" x="112" y="213" text-anchor="middle">2</text><path class="ax" d="M180 196L180 200"/><text class="ts" x="180" y="213" text-anchor="middle">4</text><path class="ax" d="M248 196L248 200"/><text class="ts" x="248" y="213" text-anchor="middle">6</text><path class="ax" d="M316 196L316 200"/><text class="ts" x="316" y="213" text-anchor="middle">8</text><path class="ax" d="M40 150L44 150"/><text class="ts" x="36" y="154" text-anchor="end">0.5</text><path class="ax" d="M40 104L44 104"/><text class="ts" x="36" y="108" text-anchor="end">1.0</text><path class="ax" d="M40 58L44 58"/><text class="ts" x="36" y="62" text-anchor="end">1.5</text><path class="c1 sw2" d="M44 196Q61 150 78 150H316"/><text class="tl" x="316" y="144" text-anchor="end">V<tspan class="ts" dy="3">GS</tspan><tspan dy="-3"> = 4 V</tspan></text><path class="c1 sw2" d="M44 196Q78 104 112 104H316"/><text class="tl" x="316" y="98" text-anchor="end">V<tspan class="ts" dy="3">GS</tspan><tspan dy="-3"> = 5 V</tspan></text><path class="c1 sw2" d="M44 196Q95 58 146 58H316"/><text class="tl" x="316" y="52" text-anchor="end">V<tspan class="ts" dy="3">GS</tspan><tspan dy="-3"> = 6 V</tspan></text><path class="ln-m thin dash" d="M44 196L163 35"/><text class="tl" x="79.7" y="37.8" text-anchor="middle">ohmic</text><text class="tl" x="171" y="39">saturation: level</text><text class="tl" x="8" y="14">I<tspan class="ts" dy="3">D</tspan><tspan dy="-3"> / A</tspan></text><text class="tl" x="330" y="228" text-anchor="end">V<tspan class="ts" dy="3">DS</tspan><tspan dy="-3"> / V</tspan></text></svg><figcaption>Drain current against drain–source voltage in the course's model, with gate voltages of 4, 5 and 6 V and \(g_M = 0.50\,\mathrm{S}\). Left of the dashed line the MOSFET is ohmic; to the right the current is level.</figcaption></figure>
+:::
+
+:::key The two regions of a MOSFET
+- **Ohmic region**, \(V_{DS} < V_{GS} - 3\): the channel acts as a resistor. A switch that is fully on works here, with a small \(V_{DS}\) and little heat.
+- **Saturation region**, \(V_{DS} \ge V_{GS} - 3\): the channel is pinched off and limits the current to about \(g_M(V_{GS} - 3)\), whatever \(V_{DS}\) is.
+:::
+
+:::warn Two meanings of saturation
+A **bipolar** transistor in saturation is fully on, with only about 0.2 V across it. A **MOSFET** in its saturation region is holding the current back, perhaps with volts across it. A switch must avoid it.
+:::
+
+:::eg A MOSFET with \(g_M = 0.40\,\mathrm{S}\) and \(r_{DS(\mathrm{on})} = 0.25\,\mathrm{\Omega}\) has 6.0 V on its gate and switches a load on a 12 V supply. Find the region, \(V_{DS}\) and the heat in the MOSFET for loads of (a) 20 Ω and (b) 6.0 Ω. (c) What changes for the 6.0 Ω load with 10 V on the gate? [6 marks]
+**Limit.** \(g_M(V_{GS} - 3) = 0.40 \times 3.0 = 1.2\,\mathrm{A}\), [M1] and pinch-off comes at \(V_{DS} = 3.0\,\mathrm{V}\). [A1]
+
+**(a)** Fully on, \(I = 12/20.25 = 0.593\,\mathrm{A}\), below 1.2 A: **ohmic**. \(V_{DS} = 0.593 \times 0.25 = 0.15\,\mathrm{V}\) and \(P = 0.593^2 \times 0.25 = 0.088\,\mathrm{W}\). [B1]
+
+**(b)** Fully on would need \(12/6.25 = 1.92\,\mathrm{A}\), more than the channel passes: **saturation**, so \(I = 1.2\,\mathrm{A}\). [M1]
+
+\(V_{DS} = 12 - 1.2 \times 6.0 = 4.8\,\mathrm{V}\), above 3.0 V as it should be, and \(P = 4.8 \times 1.2 = 5.8\,\mathrm{W}\). [A1]
+
+**(c)** The limit becomes \(0.40 \times 7.0 = 2.8\,\mathrm{A}\), so it is ohmic again: \(I = 1.92\,\mathrm{A}\), \(V_{DS} = 0.48\,\mathrm{V}\), \(P = 0.92\,\mathrm{W}\). [B1]
+
+**Decision.** With 6.0 V on the gate the 6.0 Ω load gets too little current and the MOSFET gets over six times the heat. Drive the gate harder, or choose a MOSFET with a larger \(g_M\).
+:::
+
 ### Heat
 
 Every switch wastes some power as heat in a tiny chip, and the data sheet gives a greatest **junction temperature**. The heat must pass through thermal resistances to reach the air, exactly as in [Heat transfer](#eng.heat). With no heat sink, \(\theta_j = \theta_a + P R_{ja}\). With a sink, \(\theta_j = \theta_a + P(R_{jc} + R_{cs} + R_{sa})\): junction to case, case to sink, sink to air.
@@ -492,6 +537,22 @@ A device that behaves like two thyristors back to back: a gate pulse switches it
 
 A thyristor is a **latch**. A small pulse sets it, and you cannot switch it off from the gate. To reset it you must interrupt the current or let it fall below the holding current. In a d.c. circuit that makes a memory: an alarm that keeps sounding after the trigger has gone.
 
+Three data-sheet figures decide whether it will latch.
+
+:::def Holding current
+The smallest anode current that keeps a thyristor conducting. If the current falls below it, the thyristor switches off.
+:::
+
+:::def Minimum gate voltage
+The smallest voltage between gate and cathode that will switch the thyristor on.
+:::
+
+:::def Minimum gate current
+The smallest current into the gate that will switch the thyristor on.
+:::
+
+The trigger circuit must supply **both** at once: at least the minimum voltage, while delivering at least the minimum current.
+
 :::html
 <figure class="fig small"><svg viewBox="0 0 320 190" role="img" aria-label="Thyristor alarm. From plus 9 volts, a normally closed reset switch and a buzzer in series lead to the anode of a thyristor whose cathode is at 0 volts. A push switch and a gate resistor R G connect plus 9 volts to the gate."><path class="ln thick" d="M56 24L244 24"/><text class="tl" x="252" y="28">+9 V</text><path class="ln" d="M220 24L220 36"/><circle class="fp s-ink sw1" cx="220" cy="39" r="3"/><circle class="fp s-ink sw1" cx="220" cy="57" r="3"/><path class="ln thick" d="M216.6 37L216.6 59"/><path class="ln" d="M220 60L220 68"/><text class="tl" x="232" y="52">reset</text><rect class="f1 s-ink sw1" x="206" y="68" width="28" height="26"/><text class="tl" x="244" y="85">buzzer</text><path class="ln" d="M220 94L220 118"/><path class="f2 s-ink sw1" d="M227 118L213 118 220 130Z"/><path class="ln" d="M227 130L213 130M220 130L220 171M211 171L229 171M214.5 175L225.5 175M218 179L222 179M216 130L190 150 150 150"/><rect class="f2 s-ink sw1" x="118" y="144" width="32" height="12"/><path class="ln" d="M118 150L80 150 80 100"/><circle class="fp s-ink sw1" cx="80" cy="97" r="3"/><circle class="fp s-ink sw1" cx="80" cy="75" r="3"/><path class="ln" d="M72 74L72 98M62 86L72 86M80 72L80 24"/><circle class="fi" cx="80" cy="24" r="2.8"/><text class="tl" x="56" y="72" text-anchor="end">press</text><text class="tl" x="134" y="138" text-anchor="middle">R<tspan class="ts" dy="3">G</tspan></text><text class="tl" x="184" y="168" text-anchor="middle">gate</text><text class="tl" x="232" y="128">thyristor</text></svg><figcaption>A thyristor latch. A short press sends a gate pulse; the buzzer then stays on until the reset switch breaks the current.</figcaption></figure>
 :::
@@ -502,6 +563,54 @@ On current: \(I = (9.0 - 1.0)/180 = 44\,\mathrm{mA}\). [B1] This exceeds 10 mA, 
 \(R_G \le (9.0 - 0.8)/0.0020 = 4100\,\mathrm{\Omega}\). [M1] Choose **3.9 kΩ**, giving 2.1 mA. [A1]
 
 **Check.** A buzzer of a few kilohms would take under 10 mA, and the thyristor would drop out as soon as the switch was released.
+:::
+
+### Switching it off with a capacitor
+
+A reset switch in series must carry the whole load current and then break it. There is another way, which also works with no mechanical switch in the load's path.
+
+:::def Capacitor commutation
+Switching off a thyristor on a d.c. supply by using a charged capacitor to drive its anode below its cathode for a short time.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 300 232" role="img" aria-label="A circuit between a positive rail and a 0 volt rail. Left branch: load resistor R L from the positive rail to point A, then a thyristor from A down to 0 volts, with a gate terminal. Right branch: resistor R from the positive rail to point B, then a push switch S from B to 0 volts. A capacitor C joins A to B."><circle class="fp s-ink sw1" cx="40" cy="20" r="3"/><text class="tl" x="22" y="24" text-anchor="middle">+V</text><path class="ln" d="M43 20L210 20"/><circle class="fp s-ink sw1" cx="40" cy="204" r="3"/><text class="tl" x="22" y="208" text-anchor="middle">0 V</text><path class="ln" d="M43 204L210 204"/><rect class="f2 s-ink sw1" x="84" y="44" width="12" height="32"/><path class="ln" d="M90 20L90 44"/><path class="ln" d="M90 76L90 134"/><text class="tl" x="72" y="64" text-anchor="end">R<tspan class="ts" dy="3">L</tspan></text><rect class="f2 s-ink sw1" x="204" y="44" width="12" height="32"/><path class="ln" d="M210 20L210 44"/><path class="ln" d="M210 76L210 134"/><text class="tl" x="226" y="64">R</text><path class="ln thick" d="M147 100L147 120"/><path class="ln thick" d="M153 100L153 120"/><path class="ln" d="M90 110L147 110"/><path class="ln" d="M153 110L210 110"/><text class="tl" x="150" y="92" text-anchor="middle">C</text><circle class="fi" cx="90" cy="110" r="2.8"/><circle class="fi" cx="210" cy="110" r="2.8"/><circle class="fi" cx="90" cy="20" r="2.8"/><circle class="fi" cx="90" cy="204" r="2.8"/><text class="tl" x="78" y="106" text-anchor="end">A</text><text class="tl" x="224" y="114">B</text><path class="f2 s-ink sw1" d="M97 134L83 134 90 146Z"/><path class="ln" d="M97 146L83 146"/><path class="ln" d="M90 146L90 204"/><path class="ln" d="M90 146L70 162"/><path class="ln" d="M70 162L50 162"/><circle class="fp s-ink sw1" cx="47" cy="162" r="3"/><text class="tl" x="47" y="180" text-anchor="middle">gate</text><text class="tl" x="108" y="144">T</text><circle class="fp s-ink sw1" cx="210" cy="137" r="3"/><circle class="fp s-ink sw1" cx="210" cy="171" r="3"/><path class="ln" d="M210 174L210 204"/><path class="ln thick" d="M218 136L218 172"/><path class="ln" d="M218 154L232 154"/><text class="tl" x="246" y="158">S</text></svg><figcaption>Capacitor commutation. While the thyristor conducts, C charges through R. Pressing S puts the charged end of C at 0 V, which drives the anode A below the cathode.</figcaption></figure>
+:::
+
+:::steps
+1. The thyristor T is conducting, so A is at about 0 V. C charges through R until B is at \(+V\). The capacitor now holds \(V\), positive at B.
+2. Press S. B drops to 0 V. A capacitor's voltage cannot change in an instant, because charge takes time to flow, so A is forced down from 0 to \(-V\).
+3. The anode is now below the cathode. The current through T stops, which is below its holding current, and T switches off.
+4. C now charges the other way through \(R_L\), and A climbs towards \(+V\). T stays off only if A is still negative when T has recovered. The time it needs is its **turn-off time**, on the data sheet.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 196" role="img" aria-label="Voltage of the thyristor anode against time. It is near 0 volts while the thyristor conducts. When S is pressed it jumps to minus V. It then rises exponentially towards plus V, passing through 0 after 0.69 times R L C. Until then the thyristor is reverse biased."><path class="ax" d="M48 86L330 86"/><text class="tl" x="34" y="42" text-anchor="end">+V</text><path class="ax" d="M42 38L48 38"/><text class="tl" x="34" y="90" text-anchor="end">0</text><path class="ax" d="M42 86L48 86"/><text class="tl" x="34" y="138" text-anchor="end">−V</text><path class="ax" d="M42 134L48 134"/><path class="ln-m thin dash" d="M48 38L330 38"/><path class="c1 sw2" d="M48 86L74 86 74 134"/><path class="c1 sw2" d="M74 134C88 113 102 98 115 87 129 76 143 69 157 63 170 58 184 54 198 51 212 48 226 46 239 45 253 43 267 42 281 41 294 41 308 40 322 40"/><circle class="fi" cx="117" cy="86" r="2.8"/><path class="ln-m thin dash" d="M117 86L117 160"/><path class="ln thin" d="M74 156L117 156"/><path class="ln thin" d="M74 152L74 160"/><text class="tl" x="74" y="173">0.69 R<tspan class="ts" dy="3">L</tspan><tspan dy="-3">C</tspan></text><text class="ts" x="74" y="189">reverse biased</text><text class="tl" x="78" y="16">S pressed</text><text class="ts" x="330" y="103" text-anchor="end">time</text></svg><figcaption>The anode voltage when S is pressed. The thyristor stays reverse biased until the capacitor has recharged to 0 V, after 0.69 time constants of the load and capacitor.</figcaption></figure>
+:::
+
+:::proof How long the anode stays negative
+A starts at \(-V\) and charges through \(R_L\) towards \(+V\), a total change of \(2V\).
+
+So \(v_A = V - 2V e^{-t/(R_LC)}\), as for any capacitor charging in [Circuit analysis](#eng.electrical).
+
+It passes zero when \(e^{-t/(R_LC)} = \tfrac12\), that is at \(t = R_LC \ln 2 = 0.69R_LC\).
+:::
+
+:::formula Commutation
+\[t = 0.69\,R_L C \ge t_{\mathrm{off}}\]
+\(t\) is the time the thyristor is held reverse biased and \(t_{\mathrm{off}}\) its turn-off time.
+:::
+
+In electronic control, S is replaced by a second thyristor in the same place, so that a gate pulse does the stopping. Use a capacitor with no polarity: the voltage across C reverses.
+
+:::eg A thyristor switches a 24 Ω load on 12 V. Its turn-off time is 20 μs. Find the smallest commutating capacitor. A 4.7 μF capacitor and \(R = 1.0\,\mathrm{k\Omega}\) are used: find the anode voltage just after S is pressed, the time it is negative, and how soon the circuit is ready to stop the load again. [5 marks]
+**Smallest C.** \(0.69 \times 24 \times C \ge 20 \times 10^{-6}\), so \(C \ge 1.2\,\mathrm{\mu F}\). [M1] [A1]
+
+**Just after S.** The anode is at \(-12\,\mathrm{V}\). [B1]
+
+**Time negative.** \(t = 0.693 \times 24 \times 4.7 \times 10^{-6} = 78\,\mathrm{\mu s}\), about four times what is needed. [B1]
+
+**Ready again.** After S is released and T is fired again, C recharges through R: \(5RC = 5 \times 1000 \times 4.7 \times 10^{-6} = 24\,\mathrm{ms}\). [B1]
 :::
 
 ### Phase control
@@ -544,6 +653,56 @@ Power fraction, with \(\alpha = 0.803\) rad: \(1 - 0.256 + \sin 92^\circ/(2\pi) 
 **Check.** The lamp is only 10% dimmer. A small delay at the start of a half cycle removes little power, because the voltage there is small.
 :::
 
+### Firing it with a diac
+
+The trigger device in the gate circuit is usually a diac.
+
+:::def Diac
+A two-terminal semiconductor device that blocks current in both directions until the voltage across it reaches its **breakover voltage**, about 30 V, and then suddenly conducts.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 300 224" role="img" aria-label="An a.c. supply of 48 volts rms feeds two branches. The first is a lamp in series with a triac. The second is a variable resistor R in series with a capacitor C. The junction X between R and C connects through a diac to the gate of the triac."><circle class="f2 s-ink sw1" cx="34" cy="108" r="14"/><path class="ln" d="M26 108q4 -9 8 0t8 0"/><path class="ln" d="M34 94L34 24 240 24"/><path class="ln" d="M34 122L34 204 240 204"/><text class="tl" x="52" y="112">48 V</text><circle class="fi" cx="110" cy="24" r="2.8"/><circle class="fi" cx="110" cy="204" r="2.8"/><path class="ln" d="M110 24L110 56"/><circle class="f2 s-ink sw1" cx="110" cy="68" r="12"/><path class="ln thin" d="M101.5 59.5l17 17M118.5 59.5l-17 17"/><path class="ln" d="M110 80L110 143"/><path class="f2 s-ink sw1" d="M98 143L110 143 104 157Z"/><path class="f2 s-ink sw1" d="M110 157L122 157 116 143Z"/><path class="ln thick" d="M97 143L123 143"/><path class="ln thick" d="M97 157L123 157"/><path class="ln" d="M110 157L110 204"/><text class="tl" x="90" y="72" text-anchor="end">lamp</text><text class="tl" x="90" y="154" text-anchor="end">triac</text><rect class="f2 s-ink sw1" x="234" y="50" width="12" height="32"/><path class="ln" d="M240 24L240 50"/><path class="ln" d="M240 82L240 147"/><path class="ln thin" d="M226 86L256 46" marker-end="url(#ahs)"/><text class="tl" x="264" y="70">R</text><path class="ln thick" d="M230 147L250 147"/><path class="ln thick" d="M230 153L250 153"/><path class="ln" d="M240 153L240 204"/><text class="tl" x="264" y="154">C</text><circle class="fi" cx="240" cy="110" r="2.8"/><text class="tl" x="252" y="114">X</text><path class="f2 s-ink sw1" d="M173 98L173 110 187 104Z"/><path class="f2 s-ink sw1" d="M187 110L187 122 173 116Z"/><path class="ln thick" d="M173 97L173 123"/><path class="ln thick" d="M187 97L187 123"/><path class="ln" d="M187 110L240 110"/><text class="tl" x="180" y="90" text-anchor="middle">diac</text><path class="ln" d="M173 110L146 110 146 168 132 168 121 157"/><text class="tl" x="154" y="186">gate</text></svg><figcaption>Phase control with an RC network, a diac and a triac. The capacitor voltage lags the supply; when it reaches the diac's breakover voltage, the diac passes a pulse into the gate.</figcaption></figure>
+:::
+
+In each half cycle the same four things happen.
+
+:::steps
+1. C charges through R. Its voltage lags the supply by \(\varphi\), and its amplitude is \(V_{C0} = V_0\cos\varphi\), where \(V_0\) is the supply's amplitude.
+2. While the capacitor voltage is below the breakover voltage \(V_{BO}\), the diac blocks and the gate gets nothing.
+3. At \(V_{BO}\) the diac conducts and C dumps charge through it into the gate. This short, sharp pulse latches the triac on for the rest of the half cycle.
+4. The current passes through zero and the triac switches off. The diac and triac both work either way round, so the negative half cycle follows in the same way.
+:::
+
+The diac gives the gate a strong pulse at the same point of every half cycle. A gate fed straight from the capacitor would see a slowly rising current, and the firing point would vary with the triac, its temperature and the direction of the current.
+
+:::formula Firing angle with a diac
+\[\varphi = \tan^{-1}\left(\frac{R}{X_C}\right), \qquad \alpha = \varphi + \sin^{-1}\left(\frac{V_{BO}}{V_0\cos\varphi}\right)\]
+The capacitor voltage \(V_0\cos\varphi \sin(\theta - \varphi)\) reaches \(V_{BO}\) at \(\theta = \alpha\). If \(V_0\cos\varphi < V_{BO}\), the diac never fires.
+:::
+
+This treats the capacitor voltage as an undisturbed sine wave. Each discharge through the diac shifts the next crossing a little, so take the results as design estimates.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 300" role="img" aria-label="Two graphs on one time axis covering one and a half cycles. Top: the supply, dashed, of amplitude 68 volts, and the capacitor voltage, solid, of amplitude 47 volts, lagging by 46 degrees. Horizontal lines mark plus and minus 30 volts. The capacitor voltage reaches them at 85.6, 265.6 and 445.6 degrees. Bottom: the lamp voltage is zero from the start of each half cycle until the diac fires, then follows the supply to the end of the half cycle."><path class="c2 sw2 dash" d="M36 14L60 14"/><text class="tl" x="66" y="18">supply</text><path class="c1 sw2" d="M140 14L164 14"/><text class="tl" x="170" y="18">capacitor</text><path class="ln-m thin dash" d="M256 14L280 14"/><text class="tl" x="286" y="18">±30 V</text><path class="ax" d="M36 88L334 88"/><path class="ax" d="M36 226L334 226"/><path class="ln-m thin dash" d="M36 65.8L334 65.8"/><path class="ln-m thin dash" d="M36 110.2L334 110.2"/><path class="c2 sw2 dash" d="M42 88C50 75 58 62 65 52 73 43 81 38 89 38 97 38 104 43 112 52 120 62 128 75 136 88 143 101 151 114 159 124 167 133 175 138 182 138 190 138 198 133 206 124 214 114 221 101 229 88 237 75 245 62 253 52 260 43 268 38 276 38 284 38 292 43 299 52 307 62 315 75 323 88"/><path class="c1 sw2" d="M42 113C50 107 58 98 65 89 73 80 81 70 89 64 97 57 104 53 112 53 120 53 128 57 136 63 143 69 151 78 159 87 167 96 175 106 182 112 190 119 198 123 206 123 214 123 221 119 229 113 237 107 245 98 253 89 260 80 268 70 276 64 284 57 292 53 299 53 307 53 315 57 323 63"/><path class="ln-m thin dash" d="M86.5 65.8L86.5 226"/><circle class="fi" cx="86.5" cy="65.8" r="2.8"/><path class="c1 sw2" d="M42 226L86.5 226 86.5 175.9"/><path class="c1 sw2" d="M86 176C92 175 97 177 103 181 108 185 114 192 119 200 125 208 130 217 136 226"/><path class="ln-m thin dash" d="M180.1 110.2L180.1 226"/><circle class="fi" cx="180.1" cy="110.2" r="2.8"/><path class="c1 sw2" d="M135.6 226L180.1 226 180.1 276.1"/><path class="c1 sw2" d="M180 276C186 277 191 275 196 271 202 267 207 260 213 252 218 244 224 235 229 226"/><path class="ln-m thin dash" d="M273.7 65.8L273.7 226"/><circle class="fi" cx="273.7" cy="65.8" r="2.8"/><path class="c1 sw2" d="M229.2 226L273.7 226 273.7 175.9"/><path class="c1 sw2" d="M274 176C279 175 285 177 290 181 296 185 301 192 306 200 312 208 317 217 323 226"/><text class="tl" x="186" y="168">lamp voltage</text><text class="ts" x="42" y="282" text-anchor="middle">0°</text><text class="ts" x="135.6" y="282" text-anchor="middle">180°</text><text class="ts" x="229.2" y="282" text-anchor="middle">360°</text><text class="ts" x="322.8" y="282" text-anchor="middle">540°</text><text class="tl" x="64.2" y="242" text-anchor="middle">α</text><path class="ln thin" d="M42 248L86.5 248"/><path class="ln thin" d="M42 244L42 252"/><path class="ln thin" d="M86.5 244L86.5 252"/></svg><figcaption>The dimmer with a lag of 46° and a breakover voltage of 30 V. The diac fires when the capacitor voltage reaches 30 V either way, at 85.6° in each half cycle.</figcaption></figure>
+:::
+
+:::eg The dimmer above (\(C = 1.0\,\mathrm{\mu F}\), \(R = 3.3\,\mathrm{k\Omega}\), 50 Hz) runs from 48 V rms and uses a diac with a breakover voltage of 30 V. Find the capacitor amplitude, the firing angle, the delay and the fraction of full power. [6 marks]
+**Phase shift.** As before, \(\varphi = 46.0^\circ\). [B1]
+
+**Amplitude.** \(V_{C0} = 48\sqrt2 \times \cos 46.0^\circ = 67.9 \times 0.694 = 47.1\,\mathrm{V}\), which is above 30 V, so it fires. [M1] [A1]
+
+**Firing angle.** \(\alpha = 46.0 + \sin^{-1}(30/47.1) = 46.0 + 39.5 = 85.6^\circ\). [A1]
+
+**Delay.** \(85.6/360 \times 20 = 4.8\,\mathrm{ms}\). [B1]
+
+**Power.** \(1 - 85.6/180 + \sin 171^\circ/(2\pi) = 0.55\). [B1]
+
+**Check.** Taking \(\alpha = \varphi\) gave 0.90. The wait for 30 V adds nearly as much delay again as the phase shift, so it cannot be left out of a design.
+:::
+
+Mains dimmers work on the same principle. Study them in a simulator or at low voltage: never build or open a mains circuit.
+
 ## Output stages: following and pushing
 
 An amplifier's last stage must deliver **current** to a loudspeaker or motor. Voltage gain was made earlier.
@@ -584,7 +743,27 @@ The flat step in the output of a push–pull stage around zero, where neither tr
 <figure class="fig small"><svg viewBox="0 0 340 196" role="img" aria-label="Two cycles of a 3 volt sine input, dashed, and the output of an unbiased push-pull stage, solid. The output is the input moved 0.7 volts towards zero, and it stays at zero while the input is between minus 0.7 and plus 0.7 volts."><path class="ax" d="M30 98L334 98" marker-end="url(#ahs)"/><path class="ax" d="M30 184L30 14" marker-end="url(#ahs)"/><path class="ax" d="M27 170L30 170M27 114.8L30 114.8M27 81.2L30 81.2M27 26L30 26"/><text class="ts" x="25" y="174" text-anchor="end">−3</text><text class="ts" x="25" y="30" text-anchor="end">3</text><text class="ts" x="25" y="83" text-anchor="end">0.7</text><text class="ts" x="25" y="122" text-anchor="end">−0.7</text><path class="ln-m thin dot" d="M30 81.2L326 81.2M30 114.8L326 114.8"/><path class="ln-m thin dash" d="M30 98L34.1 85.5 38.2 73.4 42.3 62 46.4 51.7 50.5 42.8 54.6 35.6 58.7 30.3 62.8 27.1 66.9 26 71 27.1 75.1 30.3 79.2 35.6 83.3 42.8 87.4 51.7 91.5 62 95.6 73.4 99.7 85.5 103.8 98 107.9 110.5 112 122.6 116.1 134 120.2 144.3 124.3 153.2 128.4 160.4 132.5 165.7 136.6 168.9 140.7 170 144.8 168.9 148.9 165.7 153 160.4 157.1 153.2 161.2 144.3 165.3 134 169.4 122.6 173.5 110.5 177.6 98 181.7 85.5 185.8 73.4 189.9 62 194 51.7 198.1 42.8 202.2 35.6 206.3 30.3 210.4 27.1 214.5 26 218.6 27.1 222.7 30.3 226.8 35.6 230.9 42.8 235 51.7 239.1 62 243.2 73.4 247.3 85.5 251.4 98 255.5 110.5 259.6 122.6 263.7 134 267.8 144.3 271.9 153.2 276 160.4 280.1 165.7 284.2 168.9 288.3 170 292.4 168.9 296.5 165.7 300.6 160.4 304.7 153.2 308.8 144.3 312.9 134 317 122.6 321.1 110.5 325.2 98"/><path class="c1 sw2" d="M30 98L34.1 98 38.2 90.2 42.3 78.8 46.4 68.5 50.5 59.6 54.6 52.4 58.7 47.1 62.8 43.9 66.9 42.8 71 43.9 75.1 47.1 79.2 52.4 83.3 59.6 87.4 68.5 91.5 78.8 95.6 90.2 99.7 98 103.8 98 107.9 98 112 105.8 116.1 117.2 120.2 127.5 124.3 136.4 128.4 143.6 132.5 148.9 136.6 152.1 140.7 153.2 144.8 152.1 148.9 148.9 153 143.6 157.1 136.4 161.2 127.5 165.3 117.2 169.4 105.8 173.5 98 177.6 98 181.7 98 185.8 90.2 189.9 78.8 194 68.5 198.1 59.6 202.2 52.4 206.3 47.1 210.4 43.9 214.5 42.8 218.6 43.9 222.7 47.1 226.8 52.4 230.9 59.6 235 68.5 239.1 78.8 243.2 90.2 247.3 98 251.4 98 255.5 98 259.6 105.8 263.7 117.2 267.8 127.5 271.9 136.4 276 143.6 280.1 148.9 284.2 152.1 288.3 153.2 292.4 152.1 296.5 148.9 300.6 143.6 304.7 136.4 308.8 127.5 312.9 117.2 317 105.8 321.1 98 325.2 98"/><text class="tl" x="36" y="14">V / V</text><text class="tl" x="122" y="22">input, dashed</text><text class="tl" x="230" y="180" text-anchor="middle">output, solid</text></svg><figcaption>Crossover distortion. Neither transistor conducts while the input is within 0.7 V of zero, so the output (solid) is flat there.</figcaption></figure>
 :::
 
-Two cures are used. **Bias** the bases slightly apart, for example with two diodes, so each transistor is already just conducting at zero input. Or place the stage inside the feedback loop of an op-amp, which drives the bases however hard it must to make the output follow the input; you will see why in [Op-amps and filters](#eng.opamps).
+Two cures are used. The first is to **bias** the bases slightly apart, for example with two diodes, so each transistor is already just conducting at zero input. The second is **negative feedback**: compare the output with the input, and let the difference correct the output.
+
+An **op-amp** does the comparing. It is an amplifier with two inputs, marked + and −, that multiplies the difference between them by a very large number ([Op-amps and filters](#eng.opamps), the next chapter, has the details). Connect the signal to +, drive the two bases from the op-amp's output, and take the − input from the **load**. Any gap between \(V_{in}\) and \(V_{out}\) is now hugely amplified, so the op-amp drives the bases to whatever voltage removes the gap: 0.7 V above the output when it is positive, 0.7 V below when negative. As the signal crosses zero, the op-amp's output races across the 1.4 V where neither transistor would respond.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 330" role="img" aria-label="Top: an op-amp drives the two joined bases of an npn and pnp push-pull stage. The input goes to the plus input of the op-amp. The joined emitters drive the load R L and are also wired back to the minus input. Bottom: graphs against time. The output voltage, equal to the input, is a smooth sine wave. The op-amp's output, dashed, is the sine moved 0.7 volts further from zero, with a sudden step of 1.4 volts each time the sine crosses zero."><path class="f1 s-ink sw1" d="M70 46L120 70 70 94Z"/><text class="tl" x="79" y="62" text-anchor="middle">+</text><text class="tl" x="79" y="86" text-anchor="middle">−</text><circle class="fp s-ink sw1" cx="30" cy="58" r="3"/><path class="ln" d="M33 58L70 58"/><text class="tl" x="30" y="46" text-anchor="middle">V<tspan class="ts" dy="3">in</tspan></text><path class="ln" d="M120 70L142 70"/><path class="ln" d="M142 45L142 95"/><circle class="fi" cx="142" cy="70" r="2.8"/><path class="ln" d="M142 45L162 45"/><path class="ln" d="M142 95L162 95"/><path class="ln" d="M162 45L178 45"/><path class="ln thick" d="M178 34L178 56"/><path class="ln" d="M178 41L190 33 190 25"/><path class="ln" d="M178 49L190 57 190 65"/><path class="ln" d="M179 49.7L188 55.7" marker-end="url(#ahs)"/><path class="ln" d="M162 95L178 95"/><path class="ln thick" d="M178 84L178 106"/><path class="ln" d="M178 91L190 83 190 75"/><path class="ln" d="M178 99L190 107 190 115"/><path class="ln" d="M190 83L181 89" marker-end="url(#ahs)"/><path class="ln" d="M190 25L190 16"/><circle class="fp s-ink sw1" cx="190" cy="13" r="3"/><text class="tl" x="202" y="17">+V</text><path class="ln" d="M190 115L190 124"/><circle class="fp s-ink sw1" cx="190" cy="127" r="3"/><text class="tl" x="202" y="131">−V</text><path class="ln" d="M190 65L190 75"/><circle class="fi" cx="190" cy="70" r="2.8"/><path class="ln" d="M190 70L290 70"/><text class="tl" x="268" y="60" text-anchor="middle">V<tspan class="ts" dy="3">out</tspan></text><circle class="fi" cx="290" cy="70" r="2.8"/><path class="ln" d="M290 70L290 84"/><rect class="f2 s-ink sw1" x="284" y="84" width="12" height="32"/><path class="ln" d="M290 116L290 123"/><path class="ln" d="M281 123L299 123"/><path class="ln" d="M284.5 127L295.5 127"/><path class="ln" d="M288 131L292 131"/><text class="tl" x="306" y="104">R<tspan class="ts" dy="3">L</tspan></text><circle class="fi" cx="236" cy="70" r="2.8"/><path class="ln" d="M236 70L236 148 46 148 46 82 70 82"/><path class="ax" d="M30 246L334 246"/><path class="c1 sw2" d="M34 246C46 234 58 222 70 213 82 205 94 200 106 200 118 200 130 205 142 213 154 222 166 234 179 246 191 258 203 270 215 279 227 287 239 292 251 292 263 292 275 287 287 279 299 270 311 258 323 246"/><path class="c2 sw2 dash" d="M34 235C46 223 58 211 70 202 82 194 94 189 106 189 118 189 130 194 142 202 154 211 166 223 179 235"/><path class="c2 sw2 dash" d="M179 257C191 269 203 281 215 290 227 298 239 303 251 303 263 303 275 298 287 290 299 281 311 269 323 257"/><path class="c2 sw2" d="M34 246L34 235.2"/><path class="c2 sw2" d="M178.5 235.2L178.5 256.9"/><path class="c2 sw2" d="M323 256.9L323 246"/><path class="c1 sw2" d="M36 316L60 316"/><text class="tl" x="66" y="320">V<tspan class="ts" dy="3">out</tspan></text><path class="c2 sw2 dash" d="M140 316L164 316"/><text class="tl" x="170" y="320">op-amp output</text></svg><figcaption>A push–pull stage inside an op-amp's feedback loop. The output copies the input, because the op-amp's own output jumps by 1.4 V at each crossing to get over the dead band.</figcaption></figure>
+:::
+
+The jump is not instant. The fastest rate at which an op-amp's output can change is its **slew rate**, and while the output is crossing the gap, the load hears nothing new.
+
+:::eg The op-amp in a feedback push–pull stage has a slew rate of 0.50 V per μs. The input is a sine wave of amplitude 3.0 V. Find the time to cross the gap, and how far the input moves in that time at 1.0 kHz and at 20 kHz. [4 marks]
+**Time.** \(t = 1.4/0.50 = 2.8\,\mathrm{\mu s}\). [M1] [A1]
+
+A sine wave of amplitude \(V_0\) passes through zero at \(2\pi f V_0\) volts per second.
+
+**At 1.0 kHz:** \(2\pi \times 1000 \times 3.0 \times 2.8 \times 10^{-6} = 0.053\,\mathrm{V}\), a tiny flaw. [B1]
+
+**At 20 kHz:** twenty times as much, \(1.1\,\mathrm{V}\): the distortion is back. [B1]
+
+**Decision.** Feedback works well at low frequencies. For good sound at high frequencies, use a faster op-amp and keep a little bias as well.
+:::
 
 How much power can a push–pull stage give? Let \(V_S\) be the **whole** voltage between the two supply rails, so supplies of ±9 V mean \(V_S = 18\) V. The output can swing at most half of this above or below zero. A sine wave of amplitude \(V_S/2\) has rms value \(V_S/(2\sqrt2)\), so:
 
@@ -707,6 +886,43 @@ A: (a) \(30^2/(8 \times 8.0) = 14.1\,\mathrm{W}\) [B1].
 (c) Neither transistor conducts while the input is within 0.7 V of zero, so the output has a flat step there [B1]. Bias the two bases with diodes, or put the stage inside an op-amp feedback loop [B1].
 
 (d) \(I_p = 14.3/8.0 = 1.79\,\mathrm{A}\) [M1]; supply power \(= 2 \times 15 \times 1.79/\pi = 17.1\,\mathrm{W}\) [M1]; efficiency \(= 12.8/17.1 = 75\%\) [A1].
+Q: [6 marks] ★★ A MOSFET with \(g_M = 0.60\,\mathrm{S}\) has 5.5 V on its gate. It is in series with a 3.0 Ω heater across 9.0 V. (a) Find the drain–source voltage at which the channel pinches off. (b) Show that the MOSFET is in its saturation region, and find \(V_{DS}\) and the power it wastes. (c) Find the smallest gate voltage that lets it pass the full heater current, ignoring \(r_{DS(\mathrm{on})}\).
+H: Compare the current the channel can pass with the current the heater would take from the whole supply.
+A: (a) \(V_{DS} = 5.5 - 3 = 2.5\,\mathrm{V}\). [B1]
+
+(b) The channel passes \(0.60 \times 2.5 = 1.5\,\mathrm{A}\), [M1] but the heater alone would take \(9.0/3.0 = 3.0\,\mathrm{A}\), so the channel is pinched and limits the current. [A1]
+
+\(V_{DS} = 9.0 - 1.5 \times 3.0 = 4.5\,\mathrm{V}\) (above 2.5 V) [B1] and \(P = 4.5 \times 1.5 = 6.75\,\mathrm{W}\). [B1]
+
+(c) \(0.60(V_{GS} - 3) \ge 3.0\), so \(V_{GS} \ge 8.0\,\mathrm{V}\). [B1]
+Q: [6 marks] ★★ A thyristor switches a 15 Ω heater on a 24 V d.c. supply and is turned off by capacitor commutation. Its turn-off time is 50 μs. (a) State what is meant by the minimum gate current. (b) Give the anode voltage just after the capacitor is connected. (c) Find the smallest capacitance. (d) The heater current rises for a moment as the thyristor switches off. Explain, with its value. (e) Explain why an electrolytic capacitor is unsuitable.
+H: Just after commutation the heater has the supply at one end and \(-24\,\mathrm{V}\) at the other.
+A: (a) The smallest current into the gate that will switch the thyristor on. [B1]
+
+(b) \(-24\,\mathrm{V}\). [B1]
+
+(c) \(0.69 \times 15 \times C \ge 50 \times 10^{-6}\) [M1], so \(C \ge 4.8\,\mathrm{\mu F}\). [A1]
+
+(d) The heater now has \(24 - (-24) = 48\,\mathrm{V}\) across it, so it takes \(48/15 = 3.2\,\mathrm{A}\), twice normal, falling as C charges. [B1]
+
+(e) The voltage across the capacitor reverses during commutation. [B1]
+Q: [7 marks] ★★★ A diac dimmer runs from 48 V rms, 50 Hz. It has \(C = 0.47\,\mathrm{\mu F}\), \(R = 8.2\,\mathrm{k\Omega}\) and a diac with a breakover voltage of 30 V. (a) Find the phase shift of the capacitor voltage and its amplitude. (b) Find the firing angle and the delay in milliseconds. (c) Find the largest resistance at which the diac still fires.
+H: The capacitor's amplitude is \(V_0\cos\varphi\).
+H: The diac never fires if the capacitor's amplitude is below 30 V.
+A: (a) \(X_C = 1/(2\pi \times 50 \times 0.47 \times 10^{-6}) = 6770\,\mathrm{\Omega}\) and \(\varphi = \tan^{-1}(8200/6770) = 50.4^\circ\). [M1] [A1]
+
+\(V_{C0} = 48\sqrt2 \cos 50.4^\circ = 43.2\,\mathrm{V}\). [B1]
+
+(b) \(\alpha = 50.4 + \sin^{-1}(30/43.2) = 94.4^\circ\) [M1], a delay of \(94.4/360 \times 20 = 5.2\,\mathrm{ms}\). [A1]
+
+(c) The limit is \(V_{C0} = 30\,\mathrm{V}\): \(\cos\varphi = 30/67.9\), \(\varphi = 63.8^\circ\) [M1], so \(R = X_C\tan\varphi = 13.7\,\mathrm{k\Omega}\). [A1]
+Q: [4 marks] ★★ A push–pull stage made of two MOSFET source followers, each needing 3.0 V between gate and source before it conducts, is driven by an op-amp with a slew rate of 13 V per μs. (a) State how far the op-amp's output must jump at each crossing. (b) Find the time this takes. (c) State where the feedback connection must be taken from, and why.
+H: One transistor stops needing \(+3\,\mathrm{V}\) and the other needs \(-3\,\mathrm{V}\).
+A: (a) From \(+3\,\mathrm{V}\) to \(-3\,\mathrm{V}\) relative to the output, or back: 6.0 V. [B1]
+
+(b) \(t = 6.0/13 = 0.46\,\mathrm{\mu s}\). [M1] [A1]
+
+(c) From the load, the output of the stage, so that the transistors are inside the loop and their dead band is corrected. [B1]
 :::
 
 :::try Stretch for A*
@@ -718,13 +934,13 @@ A: (a) Peak \(= \sqrt2 \times 9.0 - 1.4 = 11.33\,\mathrm{V}\) [B1]; allowed ripp
 (b) Peak \(= 0.94 \times 9.0 \times \sqrt2 - 1.4 = 10.56\,\mathrm{V}\) [B1]; ripple \(1.56\,\mathrm{V}\); \(C \ge 959\,\mathrm{\mu F}\) [A1].
 
 (c) 1000 μF, since 470 is too small at either voltage [B1]; rating at least 16 V, above the peak with no load [B1]. The margin is small, so 2200 μF is the safer choice if the capacitor's value may be 20% low.
-Q: [6 marks] ★★★ A triac dimmer controls a resistive heater. (a) Show that at \(\alpha = 90^\circ\) the power is half of full. (b) Find, by trial, the delay angle that gives a quarter of full power, to the nearest degree. (c) The delay comes from a single RC network with \(\varphi = \tan^{-1}(R/X_C)\). Explain why this cannot give a quarter of full power.
+Q: [6 marks] ★★★ A triac dimmer controls a resistive heater. (a) Show that at \(\alpha = 90^\circ\) the power is half of full. (b) Find, by trial, the delay angle that gives a quarter of full power, to the nearest degree. (c) Suppose the delay came only from the phase shift of one RC network, \(\alpha = \varphi = \tan^{-1}(R/X_C)\). Explain why that could not give a quarter of full power, and what a diac changes.
 H: For (b) try angles around 110° and 115°.
 A: (a) \(1 - \tfrac12 + \sin 180^\circ/(2\pi) = 0.5\) [B1].
 
 (b) At 110°: \(1 - 0.611 + \sin 220^\circ/(2\pi) = 0.287\) [M1]. At 115°: \(1 - 0.639 + \sin 230^\circ/(2\pi) = 0.239\) [M1]. At 114°: 0.248. So \(\alpha \approx 114^\circ\) [A1].
 
-(c) \(\tan^{-1}\) of a positive number is always less than 90° [B1], so the delay cannot exceed a quarter cycle, and the lowest power is about one half [B1]. Practical dimmers use two RC sections, or a timer, to delay further.
+(c) \(\tan^{-1}\) of a positive number is always less than 90° [B1], so with \(\alpha = \varphi\) the delay cannot exceed a quarter cycle and the power cannot fall below one half. A diac adds more delay, \(\alpha = \varphi + \sin^{-1}(V_{BO}/V_{C0})\), which can pass 90° [B1].
 :::
 
 ## Quick quiz
@@ -784,11 +1000,13 @@ A: (a) \(1 - \tfrac12 + \sin 180^\circ/(2\pi) = 0.5\) [B1].
 - [ ] I can explain conduction in n-type and p-type silicon and describe what happens at a p–n junction.
 - [ ] I can use diode, LED, zener and photodiode characteristics and calculate series resistors.
 - [ ] I can design an npn transistor switch using \(h_{FE}\), saturation and the five-times rule.
-- [ ] I can design a MOSFET switch with \(g_M\) and \(r_{DS(\mathrm{on})}\), check its heating and compare it with an npn.
+- [ ] I can design a MOSFET switch with \(g_M\) and \(r_{DS(\mathrm{on})}\), explain pinch-off and its two regions, check its heating and compare it with an npn.
 - [ ] I can drive a relay, motor or solenoid safely with a flyback diode.
 - [ ] I can explain half-wave and full-wave rectifiers and smoothing, and calculate peak voltage and ripple.
 - [ ] I can design a zener regulator, explain line and load regulation, and describe a series regulator.
-- [ ] I can describe thyristors and triacs, emitter followers and push–pull stages with crossover distortion.
+- [ ] I can use holding current, minimum gate voltage and minimum gate current, and explain capacitor commutation.
+- [ ] I can draw and analyse a phase-control circuit with an RC network, a diac and a triac.
+- [ ] I can describe emitter followers and push–pull stages, and remove crossover distortion by bias or negative feedback.
 :::
 
 ## Limits of the model
@@ -803,10 +1021,13 @@ A: (a) \(1 - \tfrac12 + \sin 180^\circ/(2\pi) = 0.5\) [B1].
 - LED: \(R = (V_S - V_F)/I\), round up. Zener: used in reverse, holds \(V_Z\).
 - npn switch: \(I_B = 5I_C/h_{FE(\min)}\), \(R_B = (V_{in} - 0.7)/I_B\), round down.
 - MOSFET: gate voltage controls; \(I_D = g_M(V_{GS} - 3)\), \(P = I^2r_{DS(\mathrm{on})}\); add a gate resistor.
+- Pinch-off at \(V_{DS} = V_{GS} - 3\): below it the MOSFET is ohmic, above it (saturation) the current is level.
 - Coils need a flyback diode.
 - Peak \(= \sqrt2 V_{\mathrm{rms}}\) minus 0.7 (half-wave) or 1.4 (bridge). \(V_r = I/(f_rC)\), \(f_r = 50\) or 100 Hz.
 - Zener regulator: size \(R\) for low input and full load; size the zener for high input and no load.
-- Thyristor latches on; triac does so both ways. Emitter follower: \(V_{out} \approx V_{in} - 0.7\). Push–pull: \(P_{\max} = V_S^2/(8R_L)\), with crossover distortion unless biased.
+- Thyristor latches on; triac does so both ways. Triggering needs the minimum gate voltage and current. Commutation: a charged capacitor reverses the anode for \(0.69R_LC\), longer than the turn-off time.
+- Diac dimmer: \(\varphi = \tan^{-1}(R/X_C)\), and the diac fires when the capacitor reaches about 30 V.
+- Emitter follower: \(V_{out} \approx V_{in} - 0.7\). Push–pull: \(P_{\max} = V_S^2/(8R_L)\), with crossover distortion unless biased or put inside a feedback loop.
 :::
 
 :::links

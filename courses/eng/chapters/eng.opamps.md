@@ -2,8 +2,8 @@
 @title Op-amps and filters
 @level a2
 @paper Eduqas Electronics Component 1 (sections 3, 5, 8) and Component 2 (section 8) · First-year degree
-@time 9–11 hours
-@summary The operational amplifier is the building block of analogue electronics. With a few resistors and capacitors it compares, amplifies, adds, subtracts and filters signals. You will derive each circuit, and learn where real op-amps stop behaving like ideal ones.
+@time 10–12 hours
+@summary The operational amplifier is the building block of analogue electronics. With a few resistors and capacitors it compares, amplifies, adds, subtracts and filters signals, and shapes the sound of an audio system. You will derive each circuit, and learn where real op-amps stop behaving like ideal ones.
 
 :::why
 A sensor gives millivolts and a loudspeaker or an analogue-to-digital converter needs volts. Between them something must amplify, subtract noise and remove unwanted frequencies. An op-amp does all of this with a handful of parts, and the same two rules solve almost every circuit. Strain gauges in aircraft, heart monitors, audio mixers and motor controllers all rely on it.
@@ -676,6 +676,69 @@ At 100 Hz: high-pass \(0.352/\sqrt{1 + 0.352^2} = 0.332\), low-pass 10.0. Produc
 **Check.** The two inversions cancel, so the output is the right way up. At 100 Hz the signal is about 9 dB below mid-band, because 100 Hz is about a third of the high-pass break, and there a first-order stage passes about a third of the voltage.
 :::
 
+## Tone controls and the audio system
+
+A simple audio system is a chain of blocks, and you have already met most of the circuits in it.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 320 300" role="img" aria-label="A chain from top to bottom: two sources, a microphone and a music player, each with its own preamplifier; both feed a mixer, then tone controls, then a power amplifier, then a loudspeaker."><text class="tl" x="56" y="16" text-anchor="middle">microphone</text><text class="tl" x="176" y="16" text-anchor="middle">music player</text><path class="ln" d="M56 22L56 38" marker-end="url(#ahs)"/><rect class="f2 s-ink sw1" x="4" y="38" width="104" height="30"/><text class="tl" x="56" y="57.5" text-anchor="middle">preamplifier</text><path class="ln" d="M56 68L56 80"/><path class="ln" d="M176 22L176 38" marker-end="url(#ahs)"/><rect class="f2 s-ink sw1" x="124" y="38" width="104" height="30"/><text class="tl" x="176" y="57.5" text-anchor="middle">preamplifier</text><path class="ln" d="M176 68L176 80"/><path class="ln" d="M56 80L176 80"/><path class="ln" d="M116 80L116 96" marker-end="url(#ahs)"/><circle class="fi" cx="116" cy="80" r="2.8"/><rect class="f2 s-ink sw1" x="56" y="96" width="120" height="30"/><text class="tl" x="116" y="115.5" text-anchor="middle">mixer</text><text class="ts" x="186" y="115">adds the channels</text><path class="ln" d="M116 126L116 148" marker-end="url(#ahs)"/><rect class="f2 s-ink sw1" x="56" y="148" width="120" height="30"/><text class="tl" x="116" y="167.5" text-anchor="middle">tone controls</text><text class="ts" x="186" y="167">boost or cut</text><path class="ln" d="M116 178L116 200" marker-end="url(#ahs)"/><rect class="f2 s-ink sw1" x="56" y="200" width="120" height="30"/><text class="tl" x="116" y="219.5" text-anchor="middle">power amplifier</text><text class="ts" x="186" y="219">supplies current</text><path class="ln" d="M116 230L116 252" marker-end="url(#ahs)"/><rect class="f2 s-ink sw1" x="56" y="252" width="120" height="30"/><text class="tl" x="116" y="271.5" text-anchor="middle">loudspeaker</text><text class="ts" x="186" y="271">makes the sound</text></svg><figcaption>The blocks of a simple audio system. Each source has its own preamplifier; the mixer adds them before the sound is shaped and given power.</figcaption></figure>
+:::
+
+A **preamplifier** raises each source's small voltage, often in more than one stage to keep the bandwidth wide. The **mixer** is the summing amplifier. The **power amplifier** supplies the loudspeaker's current, as in the output stages of [Diodes, transistors and power supplies](#eng.electronics).
+
+:::def Tone control
+A filter that raises (boosts) or lowers (cuts) the low frequencies, the bass, or the high frequencies, the treble, and leaves the others at a steady gain.
+:::
+
+Each of the four is an inverting amplifier with one capacitor. Away from the capacitor's action it has a **flat** gain of \(R_F/R_{in}\). You already have two of them: the low-pass filter above is a **treble cut**, and the high-pass filter is a **bass cut**. Putting the capacitor in the other two places gives the boosts.
+
+| Control | Where C goes | Below \(f_b\) | Above \(f_b\) |
+|---|---|---|---|
+| bass cut | in series with \(R_{in}\) | falls | flat |
+| treble cut | across \(R_F\) | flat | falls |
+| bass boost | in series with \(R_F\) | rises | flat |
+| treble boost | across \(R_{in}\) | flat | rises |
+
+In all four, \(f_b = 1/(2\pi RC)\), with \(R\) the resistor that shares the capacitor's place.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 310 280" role="img" aria-label="Two inverting op-amp circuits. Bass boost: resistor R in to the minus input, and feedback made of resistor R F in series with a capacitor C. Treble boost: capacitor C in parallel with the input resistor R in, and feedback resistor R F."><text class="tl tb" x="155" y="14" text-anchor="middle">bass boost</text><path class="f1 s-ink sw1" d="M154 66L204 90 154 114Z"/><text class="tl" x="163" y="82" text-anchor="middle">−</text><text class="tl" x="163" y="106" text-anchor="middle">+</text><circle class="fp s-ink sw1" cx="20" cy="78" r="3"/><text class="tl" x="20" y="69" text-anchor="middle">V<tspan class="ts" dy="3">in</tspan></text><path class="ln" d="M23 78L62 78"/><rect class="f2 s-ink sw1" x="62" y="72" width="32" height="12"/><path class="ln" d="M94 78L154 78"/><text class="tl" x="78" y="65" text-anchor="middle">R<tspan class="ts" dy="3">in</tspan></text><circle class="fi" cx="122" cy="78" r="2.8"/><path class="ln" d="M122 78L122 40 137 40"/><rect class="f2 s-ink sw1" x="137" y="34" width="32" height="12"/><path class="ln" d="M169 40L199 40"/><path class="ln thick" d="M199 30L199 50"/><path class="ln thick" d="M205 30L205 50"/><path class="ln" d="M205 40L232 40 232 90"/><text class="tl" x="153" y="28" text-anchor="middle">R<tspan class="ts" dy="3">F</tspan></text><text class="tl" x="202" y="22" text-anchor="middle">C</text><path class="ln" d="M204 90L283 90"/><circle class="fi" cx="232" cy="90" r="2.8"/><circle class="fp s-ink sw1" cx="286" cy="90" r="3"/><text class="tl" x="286" y="81" text-anchor="middle">V<tspan class="ts" dy="3">out</tspan></text><path class="ln" d="M154 102L142 102 142 114"/><path class="ln" d="M142 114L142 121"/><path class="ln" d="M133 121L151 121"/><path class="ln" d="M136.5 125L147.5 125"/><path class="ln" d="M140 129L144 129"/><text class="tl tb" x="155" y="150" text-anchor="middle">treble boost</text><path class="f1 s-ink sw1" d="M154 208L204 232 154 256Z"/><text class="tl" x="163" y="224" text-anchor="middle">−</text><text class="tl" x="163" y="248" text-anchor="middle">+</text><circle class="fp s-ink sw1" cx="20" cy="220" r="3"/><text class="tl" x="20" y="211" text-anchor="middle">V<tspan class="ts" dy="3">in</tspan></text><path class="ln" d="M23 220L62 220"/><rect class="f2 s-ink sw1" x="62" y="214" width="32" height="12"/><path class="ln" d="M94 220L154 220"/><text class="tl" x="78" y="240" text-anchor="middle">R<tspan class="ts" dy="3">in</tspan></text><circle class="fi" cx="45" cy="220" r="2.8"/><circle class="fi" cx="112" cy="220" r="2.8"/><path class="ln" d="M45 220L45 190 75 190"/><path class="ln thick" d="M75 180L75 200"/><path class="ln thick" d="M81 180L81 200"/><path class="ln" d="M81 190L112 190 112 220"/><text class="tl" x="78" y="172" text-anchor="middle">C</text><circle class="fi" cx="134" cy="220" r="2.8"/><path class="ln" d="M134 220L134 180 160 180"/><rect class="f2 s-ink sw1" x="160" y="174" width="32" height="12"/><path class="ln" d="M192 180L232 180 232 232"/><text class="tl" x="176" y="168" text-anchor="middle">R<tspan class="ts" dy="3">F</tspan></text><path class="ln" d="M204 232L283 232"/><circle class="fi" cx="232" cy="232" r="2.8"/><circle class="fp s-ink sw1" cx="286" cy="232" r="3"/><text class="tl" x="286" y="223" text-anchor="middle">V<tspan class="ts" dy="3">out</tspan></text><path class="ln" d="M154 244L142 244 142 256"/><path class="ln" d="M142 256L142 263"/><path class="ln" d="M133 263L151 263"/><path class="ln" d="M136.5 267L147.5 267"/><path class="ln" d="M140 271L144 271"/></svg><figcaption>Two tone controls. A capacitor in series with \(R_F\) boosts the bass; a capacitor across \(R_{in}\) boosts the treble.</figcaption></figure>
+:::
+
+:::proof The two boost responses
+**Bass boost.** The feedback impedance is \(Z_F = R_F + 1/(j\omega C)\). So \(G = -\dfrac{Z_F}{R_{in}} = -\dfrac{R_F}{R_{in}}\left(1 + \dfrac{1}{j\omega R_FC}\right)\).
+
+With \(f_b = 1/(2\pi R_FC)\) the bracket is \(1 - j f_b/f\), of size \(\sqrt{1 + (f_b/f)^2}\).
+
+**Treble boost.** \(R_{in}\) and C are in parallel, so \(1/Z_{in} = 1/R_{in} + j\omega C\). So \(G = -\dfrac{R_F}{Z_{in}} = -\dfrac{R_F}{R_{in}}(1 + j\omega R_{in}C)\).
+
+With \(f_b = 1/(2\pi R_{in}C)\) the bracket is \(1 + j f/f_b\), of size \(\sqrt{1 + (f/f_b)^2}\).
+:::
+
+:::formula Tone control boosts
+\[\text{bass boost: } |G| = \frac{R_F}{R_{in}}\sqrt{1 + (f_b/f)^2}, \qquad f_b = \frac{1}{2\pi R_F C}\]
+\[\text{treble boost: } |G| = \frac{R_F}{R_{in}}\sqrt{1 + (f/f_b)^2}, \qquad f_b = \frac{1}{2\pi R_{in} C}\]
+The two cuts are the active low-pass and high-pass filters.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 244" role="img" aria-label="Gain in decibels, measured from the flat value, against frequency on a logarithmic scale. Bass boost rises as frequency falls below the break frequency and treble boost rises above it. Bass cut falls below the break frequency and treble cut falls above it. At the break frequency each is 3 decibels from flat."><path class="ax" d="M36 224L330 224"/><path class="ax" d="M36 8L36 224"/><path class="ln-m thin dash" d="M36 118L330 118"/><path class="ln-m thin dash" d="M176 14L176 224"/><path class="ax" d="M32 34L36 34"/><text class="ts" x="30" y="38" text-anchor="end">+20</text><path class="ax" d="M32 118L36 118"/><text class="ts" x="30" y="122" text-anchor="end">0</text><path class="ax" d="M32 202L36 202"/><text class="ts" x="30" y="206" text-anchor="end">−20</text><path class="c1 sw2" d="M68 17C77 26 86 34 95 42 104 50 113 59 122 67 131 74 140 82 149 89 158 95 167 101 176 105 185 110 194 112 203 114 212 116 221 116 230 117 239 117 248 118 257 118 266 118 275 118 284 118 293 118 302 118 311 118"/><path class="c1 sw2" d="M41 118C50 118 59 118 68 118 77 118 86 118 95 118 104 118 113 117 122 117 131 116 140 116 149 114 158 112 167 110 176 105 185 101 194 95 203 89 212 82 221 74 230 67 239 59 248 50 257 42 266 34 275 26 284 17"/><path class="c2 sw2 dash" d="M68 219C77 210 86 202 95 194 104 186 113 177 122 169 131 162 140 154 149 147 158 141 167 135 176 131 185 126 194 124 203 122 212 120 221 120 230 119 239 119 248 118 257 118 266 118 275 118 284 118 293 118 302 118 311 118"/><path class="c2 sw2 dash" d="M41 118C50 118 59 118 68 118 77 118 86 118 95 118 104 118 113 119 122 119 131 120 140 120 149 122 158 124 167 126 176 131 185 135 194 141 203 147 212 154 221 162 230 169 239 177 248 186 257 194 266 202 275 210 284 219"/><text class="tl" x="92" y="24">bass boost</text><text class="tl" x="260" y="24" text-anchor="end">treble boost</text><text class="tl" x="96" y="214">bass cut</text><text class="tl" x="256" y="214" text-anchor="end">treble cut</text><path class="ax" d="M86 224L86 228"/><text class="ts" x="86" y="238" text-anchor="middle">0.1</text><path class="ax" d="M176 224L176 228"/><text class="ts" x="176" y="238" text-anchor="middle">1</text><path class="ax" d="M266 224L266 228"/><text class="ts" x="266" y="238" text-anchor="middle">10</text><text class="ts" x="332" y="238" text-anchor="end">f / f<tspan class="ts" dy="3">b</tspan></text><text class="ts" x="40" y="14">dB</text></svg><figcaption>The four tone controls, each compared with its flat gain. Every one is 3 dB away from flat at its break frequency.</figcaption></figure>
+:::
+
+An ideal boost would rise without limit. A real one must be stopped. In the bass boost the capacitor also blocks all d.c. feedback, so the output would drift to a supply rail: a large resistor across C gives d.c. a path and sets the greatest bass gain. In the treble boost a small resistor in series with C sets the greatest treble gain.
+
+:::eg Design a bass boost with a flat gain of −2 and \(R_{in} = 10\,\mathrm{k\Omega}\), with the boost starting at about 200 Hz. Find the gain at 50 Hz, and the greatest gain with 200 kΩ across the capacitor. [5 marks]
+**Resistor.** \(R_F = 2 \times 10 = 20\,\mathrm{k\Omega}\), an E24 value. [B1]
+
+**Capacitor.** \(C = 1/(2\pi \times 20\,000 \times 200) = 40\,\mathrm{nF}\). [M1] Choose **39 nF**, giving \(f_b = 204\,\mathrm{Hz}\). [A1]
+
+**At 50 Hz.** \(|G| = 2\sqrt{1 + (204/50)^2} = 8.4\), which is 18.5 dB against 6 dB in the flat part. [A1]
+
+**Limit.** At very low frequency C passes nothing and the feedback is \(20 + 200 = 220\,\mathrm{k\Omega}\), a gain of 22. [B1]
+
+**Check.** The 200 kΩ is large compared with the capacitor's reactance at 50 Hz, \(82\,\mathrm{k\Omega}\), so it hardly changes the figure there. It matters below about 20 Hz.
+:::
+
 ## Band-pass filters with inductors
 
 To pick one frequency from many, as a radio does, use a resonant circuit.
@@ -811,6 +874,15 @@ A: (a) \(1/(2\pi\sqrt{2.2 \times 10^{-3} \times 47 \times 10^{-9}})\) [M1] \(= 1
 (c) \(15\,652/27.04 = 579\,\mathrm{Hz}\) [A1].
 
 (d) \(R_D = L/(r_LC) = 5.85\,\mathrm{k\Omega}\) [A1], gain \(= 5851/470 = 12.4\) [M1], \(20 \log_{10} 12.4 = 21.9\,\mathrm{dB}\) [A1].
+Q: [7 marks] ★★ (a) List, in order, the blocks of an audio system that takes a microphone signal to a loudspeaker. (b) A treble boost has \(R_{in} = R_F = 22\,\mathrm{k\Omega}\) and should start at 3.0 kHz. Choose C from the E24 values. (c) Find its gain in dB at 12 kHz. (d) State how to change the circuit into a treble cut with the same break frequency.
+H: The capacitor works with the resistor beside it.
+A: (a) Preamplifier, mixer, tone controls, power amplifier, loudspeaker. [B1] [B1]
+
+(b) \(C = 1/(2\pi \times 22\,000 \times 3000) = 2.41\,\mathrm{nF}\) [M1], so choose 2.4 nF, giving \(f_b = 3.01\,\mathrm{kHz}\). [A1]
+
+(c) \(|G| = \sqrt{1 + (12/3.01)^2} = 4.10\) [M1], which is \(12.3\,\mathrm{dB}\). [A1]
+
+(d) Move C from across \(R_{in}\) to across \(R_F\). [B1]
 :::
 
 :::try Stretch for A*
@@ -892,6 +964,7 @@ A: (a) The follower stops the second section loading the first, so the sizes mul
 - [ ] I can explain hysteresis with a Schmitt trigger and design its two thresholds.
 - [ ] I can find the break frequency of RC filters and sketch their response on log axes.
 - [ ] I can design first-order active filters and LC band-pass filters with a given \(Q\).
+- [ ] I can name the blocks of an audio system, and draw and design bass and treble boost and cut controls.
 - [ ] I can use decibels for voltage and power gain.
 :::
 
@@ -911,6 +984,8 @@ A: (a) The follower stops the second section loading the first, so the sizes mul
 - Schmitt: thresholds \(\pm V_S R_1/(R_1 + R_F)\).
 - dB: \(10\log_{10}\) for power, \(20\log_{10}\) for voltage; −3 dB is 0.707 of voltage.
 - RC filters: \(f_b = 1/(2\pi RC)\), 20 dB per decade. LC: \(f_0 = 1/(2\pi\sqrt{LC})\), \(Q = f_0/\text{bandwidth}\).
+- Tone controls, one capacitor each: series with \(R_{in}\) cuts bass, across \(R_F\) cuts treble, series with \(R_F\) boosts bass, across \(R_{in}\) boosts treble. \(f_b = 1/(2\pi RC)\).
+- Audio chain: preamplifier, mixer, tone controls, power amplifier, loudspeaker.
 :::
 
 :::links

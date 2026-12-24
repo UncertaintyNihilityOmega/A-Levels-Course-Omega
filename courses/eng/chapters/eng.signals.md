@@ -2,7 +2,7 @@
 @title Signals, conversion and communication
 @level a2
 @paper Eduqas Electronics Component 1 (sections 4, 6, 7) and Component 2 (sections 4, 5) · H404 section 6.4 · First-year degree
-@time 8–10 hours
+@time 9–11 hours
 @summary A microphone, a sensor or a radio aerial gives a signal. You will describe it by its frequencies, turn it into numbers without losing what matters, turn the numbers back, and send them along a wire, a fibre or through the air, using decibels to keep count.
 
 :::why
@@ -617,6 +617,40 @@ There are 8 channels and 7 gaps between them. [M1]
 **Check.** \(1/0.521\,\mathrm{\mu s} = 1.92\,\mathrm{Mbit/s}\). Real European trunk lines, called E1, use 32 slots, two of them for synchronisation and signalling, giving 2.048 Mbit/s.
 :::
 
+## Pulse modulation: PAM, PWM and PPM
+
+A carrier does not have to be a sine wave. It can be a steady train of pulses. Each pulse carries one sample of the message, so the pulse rate obeys the sampling theorem. A pulse has three things you can change: how tall it is, how wide it is and when it arrives.
+
+:::def Pulse amplitude modulation (PAM)
+Pulses at a fixed rate and width whose **height** follows the message.
+:::
+
+:::def Pulse width modulation (PWM)
+Pulses at a fixed rate and height whose **width** follows the message.
+:::
+
+:::def Pulse position modulation (PPM)
+Identical pulses, each delayed from the start of its time slot by an amount that follows the message.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 320" role="img" aria-label="Four traces over eight equal time slots. Top: a sine wave message, sampled at the start of each slot. PAM: a narrow pulse at the start of each slot whose height equals the sample. PWM: pulses of equal height starting at each slot, wide for a large sample and narrow for a small one. PPM: identical narrow pulses, each delayed from the start of its slot by an amount that grows with the sample."><path class="ln-m thin dash" d="M40 20L40 312"/><path class="ln-m thin dash" d="M76 20L76 312"/><path class="ln-m thin dash" d="M112 20L112 312"/><path class="ln-m thin dash" d="M148 20L148 312"/><path class="ln-m thin dash" d="M184 20L184 312"/><path class="ln-m thin dash" d="M220 20L220 312"/><path class="ln-m thin dash" d="M256 20L256 312"/><path class="ln-m thin dash" d="M292 20L292 312"/><path class="ln-m thin dash" d="M328 20L328 312"/><path class="ax" d="M32 74L334 74"/><text class="tl halo" x="32" y="18">message</text><path class="ax" d="M32 152L334 152"/><text class="tl halo" x="32" y="96">PAM</text><path class="ax" d="M32 230L334 230"/><text class="tl halo" x="32" y="174">PWM</text><path class="ax" d="M32 308L334 308"/><text class="tl halo" x="32" y="252">PPM</text><path class="c1 sw2" d="M40 50C48 47 56 43 64 40 72 37 80 35 88 33 96 32 104 31 112 31 120 31 128 32 136 33 144 35 152 37 160 40 168 43 176 47 184 50 192 53 200 57 208 60 216 63 224 65 232 67 240 68 248 69 256 69 264 69 272 68 280 67 288 65 296 63 304 60 312 57 320 53 328 50"/><circle class="fi" cx="40" cy="50" r="2.8"/><circle class="fi" cx="76" cy="36.4" r="2.8"/><circle class="fi" cx="112" cy="30.8" r="2.8"/><circle class="fi" cx="148" cy="36.4" r="2.8"/><circle class="fi" cx="184" cy="50" r="2.8"/><circle class="fi" cx="220" cy="63.6" r="2.8"/><circle class="fi" cx="256" cy="69.2" r="2.8"/><circle class="fi" cx="292" cy="63.6" r="2.8"/><path class="c1 sw2" d="M32 152H40V128h7V152H76V114.4h7V152H112V108.8h7V152H148V114.4h7V152H184V128h7V152H220V141.6h7V152H256V147.2h7V152H292V141.6h7V152H334"/><path class="c1 sw2" d="M32 230H40V190h17V230H76V190h24.4V230H112V190h27.4V230H148V190h24.4V230H184V190h17V230H220V190h9.6V230H256V190h6.6V230H292V190h9.6V230H334"/><path class="c1 sw2" d="M32 308H55V268h5V308H98.4V268h5V308H137.4V268h5V308H170.4V268h5V308H199V268h5V308H227.6V268h5V308H260.6V268h5V308H299.6V268h5V308H334"/></svg><figcaption>One message sent three ways. PAM changes the height of each pulse, PWM its width and PPM its delay from the start of the slot.</figcaption></figure>
+:::
+
+To name a waveform, ask what changes. Heights differ: PAM. Widths differ: PWM. Every pulse is identical but the gaps between them differ: PPM. You meet PWM again as the way to control a motor's speed, in [Transformers, motors and generators](#eng.motors). PAM is also what the sampling stage of a PCM transmitter produces, before the samples are turned into numbers.
+
+**Noise.** Noise adds a small random voltage to the signal. In PAM the height **is** the message, so the noise goes straight into it and cannot be taken out. In PWM and PPM the message is in the **timing** of the edges. The receiver can restore clean pulses with a Schmitt trigger, which throws away the noise on the tops and bottoms. Noise matters only where it moves the moment an edge crosses the threshold, and for a steep edge that is very little. The price is that steep edges need a wide bandwidth.
+
+:::eg A sensor voltage of 0 to 4.0 V is sent 8000 times a second by pulses of 5.0 V with a rise time of 1.0 μs. In PWM the width is 10 μs plus 20 μs per volt. Noise of 0.20 V is picked up. Find the width for 2.5 V, and compare the worst errors for PAM (pulse height equal to the sample) and PWM. [5 marks]
+**Width.** \(10 + 20 \times 2.5 = 60\,\mathrm{\mu s}\), inside the \(125\,\mathrm{\mu s}\) slot. [B1]
+
+**PAM.** The 0.20 V adds directly to the sample: \(0.20/4.0 = 5\%\) of the range. [B1]
+
+**PWM.** The edge climbs 5.0 V in 1.0 μs, so 0.20 V moves the crossing by \(1.0 \times 0.20/5.0 = 0.040\,\mathrm{\mu s}\). [M1] That is \(0.040/20 = 0.0020\,\mathrm{V}\), only 0.05% of the range. [A1]
+
+**Decision.** PWM is a hundred times less affected here. PPM gains in the same way, and its short pulses use less power. [B1]
+:::
+
 ## Pulse-code modulation
 
 :::def Pulse-code modulation (PCM)
@@ -725,6 +759,40 @@ A quarter of this is 31 mm. [B1]
 
 **Decision.** It fits inside a phone, so no external aerial is needed.
 :::
+
+### The regions of the radio spectrum
+
+The **radio spectrum** is the whole range of frequencies used for wireless links. It is divided into regions, each ten times higher in frequency than the one before.
+
+| Region | Frequencies | Width | Typical uses |
+|---|---|---|---|
+| LF | 30–300 kHz | 270 kHz | long-wave radio, time signals |
+| MF | 0.3–3 MHz | 2.7 MHz | medium-wave radio |
+| HF | 3–30 MHz | 27 MHz | short-wave radio over long distances |
+| VHF | 30–300 MHz | 270 MHz | FM and DAB radio, aircraft |
+| UHF | 0.3–3 GHz | 2.7 GHz | television, mobile phones, GPS, Wi-Fi, Bluetooth |
+| SHF | 3–30 GHz | 27 GHz | satellite links, radar, faster Wi-Fi |
+
+The letters stand for low, medium, high, very high, ultra high and super high frequency. **Microwaves** usually means frequencies from about 1 GHz upwards, so the name covers the top of UHF and all of SHF.
+
+Look at the width column. Every station needs its own **channel**, a band of frequencies at least as wide as its signal: about 9 kHz for medium-wave AM, 200 kHz for an FM station, 8 MHz for a television multiplex and 20 MHz or more for Wi-Fi.
+
+:::key Why wide-band services use high carriers
+\[\text{number of channels} = \frac{\text{width of the band}}{\text{width of one channel}}\]
+Each region is ten times wider than the one below, so it holds ten times as many channels of a given size. A wide-band service fits only where the carrier frequency is high.
+:::
+
+:::eg Medium-wave stations in Europe have carriers every 9 kHz from 531 to 1602 kHz. (a) Find the number of carrier frequencies. (b) Find how many 200 kHz FM channels would fit in the whole MF region, and in the broadcast band from 87.5 to 108 MHz. [5 marks]
+**(a)** \((1602 - 531)/9 = 119\) gaps, so **120** carriers. [M1] [A1]
+
+**(b)** MF: \(2700/200 = 13.5\), so 13 channels. [B1]
+
+VHF band: \((108 - 87.5)/0.200 = 102.5\), so 102 channels. [M1] [A1]
+
+**Decision.** A slice of VHF holds eight times as many FM stations as the whole of MF. FM belongs at VHF.
+:::
+
+### Short-range links
 
 Four short-range systems turn up everywhere.
 
@@ -842,6 +910,21 @@ A: (a) At least 800 Hz; choose 1000 Hz, leaving room for the filter [B1]. \(3.3/
 (b) \(1000 \times 10 = 10\,\mathrm{kbit/s}\) [B1]
 (c) \(R = \dfrac{1}{2\pi \times 450 \times 100 \times 10^{-9}} = 3.54\,\mathrm{k\Omega}\) [M1], so choose 3.6 kΩ, giving 442 Hz [A1]
 (d) \(1.0 \times 10^6 \times 8 = 8.0 \times 10^6\) bits [M1], lasting \(800\,\mathrm{s}\) [A1]
+Q: [6 marks] ★★ A 0 to 10 V signal is sent as identical pulses, each delayed from the start of its time slot by 2.0 μs plus 4.0 μs per volt. There are 20 000 slots a second. The pulses are 5.0 V high with a rise time of 0.50 μs, and 0.10 V of noise is picked up. (a) Name this type of modulation. (b) Find the delay for 6.5 V and check that the largest delay fits in a slot. (c) Find the voltage error caused by the noise. (d) Explain why PAM would be affected more.
+H: One slot lasts \(1/20\,000\) s.
+H: Find the time by which the noise moves an edge, then turn it into volts.
+A: (a) Pulse position modulation. [B1]
+
+(b) \(2.0 + 4.0 \times 6.5 = 28\,\mathrm{\mu s}\). The largest is 42 μs, inside the 50 μs slot. [B1]
+
+(c) The edge moves by \(0.50 \times 0.10/5.0 = 0.010\,\mathrm{\mu s}\) [M1], which is \(0.010/4.0 = 2.5\,\mathrm{mV}\). [A1]
+
+(d) In PAM the height carries the message, so noise on the height adds straight to it [B1]; in PPM the receiver restores the height and reads only the timing. [B1]
+Q: [4 marks] ★★ Television in the UK uses multiplexes 8 MHz wide in the band from 470 to 694 MHz. (a) Find how many fit. (b) Find how many would fit in the whole HF region, and explain why television is sent at UHF.
+H: HF runs from 3 to 30 MHz.
+A: (a) \((694 - 470)/8\) [M1] \(= 28\). [A1]
+
+(b) \(27/8 = 3.4\), so only 3 [B1]. UHF is far wider, so only there is room for many wide channels. [B1]
 :::
 
 :::try Stretch for A*
@@ -934,6 +1017,8 @@ Because the true frequency is below \(f_s\), the spokes appear to move **backwar
 - [ ] I can explain AM and FM and calculate depth of modulation, \(\beta\) and bandwidth.
 - [ ] I can explain FDM, TDM and pulse-code modulation, with calculations.
 - [ ] I can describe optical fibre links and RFID, NFC, Bluetooth and Wi-Fi.
+- [ ] I can recognise PAM, PWM and PPM and explain why two of them resist noise better.
+- [ ] I can name the regions of the radio spectrum and their uses, and work out how many channels a band holds.
 :::
 
 ## Limits of the model
@@ -952,6 +1037,8 @@ Because the true frequency is below \(f_s\), the spokes appear to move **backwar
 - AM: \(m = (V_{\max} - V_{\min})/(V_{\max} + V_{\min})\), bandwidth \(2f_i\). FM: \(\beta = \Delta f_c/f_i\), bandwidth \(2(\Delta f_c + f_i)\).
 - FDM shares frequencies, TDM shares time; PCM is filter, sample, code, send, regenerate, decode, filter.
 - Fibre: total internal reflection; loss in dB/km; dispersion limits the bit rate; single-mode for distance.
+- Pulse modulation: PAM changes height, PWM width, PPM delay. PWM and PPM resist noise because only the timing counts.
+- LF, MF, HF, VHF, UHF, SHF: each ten times higher and wider. Wide channels need high carriers.
 :::
 
 :::links

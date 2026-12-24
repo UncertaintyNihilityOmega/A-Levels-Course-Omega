@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · REVIEW P21, P22, P23 · 14 items, all fixed: levels marks shown cleanly (check still totals them); H404a Q4(b) now gives the normal-curve fractions, Q4(a) scheme fits cams and racks; H404b visit rota made consistent, double question numbers removed, sun cover and spare packs made workable; Eduqas 1 other NAND circuits accepted, 2(d) value; Eduqas 2 counter gate alternatives; both guides link their mocks; Eduqas guide names what the course does not teach (receiver stages and demodulator, diac). Not verified: the board's own wording for those topics
+Last: 2026-12-24 · FIX · Eduqas specification audit: 10 items closed. digital: multiplexer and transition gate; electronics: MOSFET pinch-off, holding current/minimum gate terms and capacitor commutation, diac phase control, crossover removal by feedback; opamps: tone controls and audio system; signals: PAM/PPM and radio spectrum; exam.electronics: revision map corrected; electrical: Thevenin already taught. Figures in data/eng.audit.figs.py; study times +1 h for digital, electronics, opamps, signals.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

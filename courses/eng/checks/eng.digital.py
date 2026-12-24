@@ -172,3 +172,25 @@ def _day():
     return seen
 assert _day() == [(h // 10, h % 10) for h in range(24)] * 2, "24-hour counter wiring"
 print("ok")
+
+# specification audit: multiplexer and transition gate
+def mux(sel_bits, data): return data[int("".join(map(str, sel_bits)), 2)]
+def table(fn): return [i for i in range(8) if fn((i >> 2) & 1, (i >> 1) & 1, i & 1)]
+vote = table(lambda a, b, c: (a & b) | (b & c) | (a & c)); assert vote == [3, 5, 6, 7]
+D = [1 if i in vote else 0 for i in range(8)]
+assert [mux(((i >> 2) & 1, (i >> 1) & 1, i & 1), D) for i in range(8)] == D and mux((1, 0, 1), D) == 1
+odd = table(lambda p, q, r: p ^ q ^ r); assert odd == [1, 2, 4, 7]
+assert all(bin(a ^ b).count("1") > 1 for a in odd for b in odd if a != b), "odd rows are never adjacent"
+assert [mux((a, b), [0, 1, 1, 0]) for a in (0, 1) for b in (0, 1)] == [a ^ b for a in (0, 1) for b in (0, 1)]
+assert int("10", 2) == 2 and 2 ** 2 == 4 and 2 ** 3 == 8
+# transition gate: figure (10 ns gates, 3 inverters), example (12 ns, >= 50 ns), practice (NOR, 5 inverters, 8 ns)
+eq("tg width", 3 * 10, 30); eq("tg pulse", 40 + 10, 50); eq("tg end", 50 + 30, 80)
+eq("tg n min", sf(50 / 12), 4.17); inv = next(k for k in range(1, 20, 2) if 12 * k >= 50); assert inv == 5
+eq("tg w", inv * 12, 60); eq("tg stop", 12 + inv * 12, 72); eq("tg nor", 5 * 8, 40)
+def gate_out(kind, clk_fn, t, tp, k):
+    a = clk_fn(t - tp); b = 1 - clk_fn(t - tp - k * tp)
+    return (a & b) if kind == "and" else 1 - (a | b)
+clk = lambda t: 1 if 40 <= t < 140 else 0
+assert [t for t in range(200) if gate_out("and", clk, t, 10, 3)] == list(range(50, 80))
+assert [t for t in range(60, 300) if gate_out("nor", clk, t, 8, 5)] == list(range(148, 188))
+print("ok")

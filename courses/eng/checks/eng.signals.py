@@ -71,3 +71,15 @@ eq("p11", 400 * 3, 1200); eq("p11b", 400 * 5, 2000); eq("p12", sf(6.02 * 10 + 1.
 print("ok")
 # closing checks
 eq("am chk", 4 + 1 + 1, 6); eq("fdm gap", 39 - 32, 7); eq("pcm bytes", 8000 * 300, 2.4e6, 1e-6)
+
+# specification audit: PAM / PWM / PPM and the radio spectrum
+def near(label, got, want): assert abs(got - want) < 1e-9, (label, got, want)
+near("slot", 1e6 / 8000, 125); near("width", 10 + 20 * 2.5, 60); assert 10 + 20 * 4.0 < 125
+near("pam", 0.20 / 4.0, 0.05); dt = 1.0 * 0.20 / 5.0; near("edge", dt, 0.040); near("pwm v", dt / 20, 0.0020); near("pwm %", dt / 20 / 4.0, 0.0005); near("x100", 0.05 / 0.0005, 100)
+near("ppm delay", 2.0 + 4.0 * 6.5, 28); near("ppm max", 2 + 4 * 10, 42); near("ppm slot", 1e6 / 20000, 50)
+dt = 0.50 * 0.10 / 5.0; near("ppm edge", dt, 0.010); near("ppm mV", dt / 4.0 * 1000, 2.5)
+for lo, hi, w in ((30e3, 300e3, 270e3), (0.3e6, 3e6, 2.7e6), (3e6, 30e6, 27e6), (30e6, 300e6, 270e6), (0.3e9, 3e9, 2.7e9), (3e9, 30e9, 27e9)): near("width", (hi - lo) / w, 1)
+assert (1602 - 531) % 9 == 0 and (1602 - 531) // 9 == 119 and (1602 - 531) // 9 + 1 == 120
+near("mf fm", 2700 / 200, 13.5); near("vhf fm", (108 - 87.5) / 0.2, 102.5); assert 7.5 < 102 / 13 < 8.5
+assert (694 - 470) // 8 == 28 and (694 - 470) % 8 == 0 and 27 // 8 == 3 and round(27 / 8, 1) == 3.4
+print("ok")

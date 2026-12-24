@@ -84,3 +84,18 @@ print("ok")
 # reader fix: two equal first-order stages
 _x = sqrt(sqrt(2) - 1); eq("2stage x", sf(_x, 2), 0.64); eq("2stage limit", 1 / (1 + _x ** 2), 1 / sqrt(2))
 eq("2stage kHz", sf(_x * 1000 / 31, 2), 21); eq("40dB", 10 ** (40 / 20), 100)
+
+# specification audit: tone controls
+from math import pi, sqrt, log10
+C = 1 / (2 * pi * 20000 * 200); eq("bb c", sf(C * 1e9, 2), 40); assert 39 in [33, 36, 39, 43]
+fb = 1 / (2 * pi * 20000 * 39e-9); eq("bb fb", sf(fb), 204)
+g50 = 2 * sqrt(1 + (fb / 50) ** 2); eq("bb g50", sf(g50, 2), 8.4); eq("bb db", sf(20 * log10(g50)), 18.5); eq("bb flat db", round(20 * log10(2)), 6)
+eq("bb max", (20 + 200) / 10, 22)
+xc = 1 / (2 * pi * 50 * 39e-9); eq("bb xc", sf(xc / 1000, 2), 82)
+zc = -1j * xc; g_rb = abs(20000 + 200000 * zc / (200000 + zc)) / 10000; assert abs(g_rb / g50 - 1) < 0.02, g_rb
+assert abs(20000 + 200000 * (-1j / (2 * pi * 20 * 39e-9)) / (200000 - 1j / (2 * pi * 20 * 39e-9))) / 10000 / (2 * sqrt(1 + (fb / 20) ** 2)) < 0.96   # it matters at 20 Hz
+C = 1 / (2 * pi * 22000 * 3000); eq("tb c", sf(C * 1e9), 2.41); ft = 1 / (2 * pi * 22000 * 2.4e-9); eq("tb fb", sf(ft / 1000), 3.01)
+g = sqrt(1 + (12000 / ft) ** 2); eq("tb g", sf(g), 4.10); eq("tb db", sf(20 * log10(g)), 12.3)
+# each control is 3 dB from flat at fb (figure and caption)
+eq("3db", sf(10 * log10(2), 2), 3.0)
+print("ok")

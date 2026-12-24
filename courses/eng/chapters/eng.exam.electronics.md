@@ -635,11 +635,11 @@ On the day, read each question to the end before you calculate. The last part of
 | Specification topic | Chapters |
 |---|---|
 | core: system synthesis | [Digital electronics](#eng.digital), [Microcontrollers](#eng.micro) |
-| core: d.c. electrical circuits | [Circuit analysis](#eng.electrical) |
+| core: d.c. electrical circuits | [Circuit analysis](#eng.electrical), including Thévenin's theorem |
 | core: input and output sub-systems | [Sensors, actuators and instrumentation](#eng.sensors), [Electronics](#eng.electronics) |
 | core: energy and power | [Circuit analysis](#eng.electrical), [Electronics](#eng.electronics) |
 | C1.1 semiconductor components | [Diodes, transistors and power supplies](#eng.electronics) |
-| C1.2 logic systems | [Digital electronics](#eng.digital) |
+| C1.2 logic systems | [Digital electronics](#eng.digital), including multiplexers |
 | C1.3 operational amplifiers | [Op-amps and filters](#eng.opamps) |
 | C1.4 signal conversion | [Signals, conversion and communication](#eng.signals) |
 | C1.5 a.c. circuits and passive filters | [AC circuits](#eng.acpower), [Op-amps and filters](#eng.opamps), [Maths toolkit](#eng.maths) |
@@ -649,13 +649,13 @@ On the day, read each question to the end before you calculate. The last part of
 | C2.1 timing circuits | [Digital electronics](#eng.digital), [Circuit analysis](#eng.electrical) |
 | C2.2 sequential logic systems | [Digital electronics](#eng.digital) |
 | C2.3 microcontrollers | [Microcontrollers and programming](#eng.micro) |
-| C2.4 digital communications | [Signals](#eng.signals), [Op-amps and filters](#eng.opamps) for the Schmitt trigger |
+| C2.4 digital communications | [Signals](#eng.signals) (including PAM and PPM), [Op-amps and filters](#eng.opamps) for the Schmitt trigger |
 | C2.5 optical communication | [Signals](#eng.signals) |
 | C2.6 mains power supply systems | [Electronics](#eng.electronics) |
-| C2.7 high power switching systems | [Electronics](#eng.electronics), [Motors](#eng.motors) |
-| C2.8 audio systems | [Electronics](#eng.electronics), [Op-amps and filters](#eng.opamps) |
+| C2.7 high power switching systems | [Electronics](#eng.electronics) (including phase control), [Motors](#eng.motors) |
+| C2.8 audio systems | [Electronics](#eng.electronics), [Op-amps and filters](#eng.opamps) (including tone controls) |
 
-This course does not teach the stages of a radio receiver or how a demodulator recovers the message (they belong with C1.7), or the diac used to fire some triac circuits (it belongs with C2.7), so check these points in the board's specification and study them from its own resources.
+The chapters cover every topic of the specification (version 3, December 2024); use its own list to tick off each point.
 
 Mixed questions across these chapters are in [Mixed problems: thermofluids, electronics and systems](#eng.problems2). For real papers, use the board's published past papers and mark schemes.
 

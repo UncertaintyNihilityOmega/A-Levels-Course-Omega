@@ -2,8 +2,8 @@
 @title Digital electronics
 @level a2
 @paper Eduqas Electronics Component 1 (section 2) and Component 2 (sections 1, 2) · First-year degree
-@time 8–10 hours
-@summary Turn a sentence such as "sound the buzzer if anyone is unbelted" into working logic, connect real chips safely, clean up a bouncing switch, build timers with the 555, and design counters and sequences that remember where they are.
+@time 9–11 hours
+@summary Turn a sentence such as "sound the buzzer if anyone is unbelted" into working logic with gates or a multiplexer, connect real chips safely, clean up a bouncing switch, build timers with the 555, and design counters and sequences that remember where they are.
 
 :::why
 A washing machine, a lift, a traffic light and a microwave oven all have to remember what step they are on and decide what to do next. Logic gates decide; flip-flops remember. Even where a microcontroller does the job today, it is built from exactly these pieces.
@@ -202,6 +202,44 @@ You should have found five cells set to 1, covered by two groups, and an output 
 :::
 
 Sometimes an input combination can never happen, for example codes above 9 on a decimal digit. Mark such a cell on the map as a **don't care** (X) and count it as 1 only when that makes a group bigger. The seven-segment example later uses this.
+
+### The multiplexer: one chip for any truth table
+
+There is a second way to build a logic system from a truth table, with no simplifying at all. It starts with a chip that works like a switch with many positions.
+
+:::def Multiplexer (data selector)
+A logic circuit with several data inputs, one output and some select inputs. The binary number on the select inputs chooses which data input is copied to the output.
+:::
+
+A **4-to-1** multiplexer has data inputs \(D_0\) to \(D_3\) and two select inputs \(S_1S_0\). An **8-to-1** multiplexer has \(D_0\) to \(D_7\) and three select inputs \(S_2S_1S_0\). In general, \(n\) select inputs choose between \(2^n\) data inputs.
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 320 200" role="img" aria-label="A box with four data inputs D0, D1, D2 and D3 on the left, one output Y on the right and two select inputs S1 and S0 underneath. Inside the box a switch arm joins the output to the contact of D2. S1 is 1 and S0 is 0."><rect class="f1 s-ink sw1" x="90" y="16" width="140" height="140"/><circle class="fp s-ink sw1" cx="40" cy="36" r="3"/><text class="tl" x="28" y="40" text-anchor="end">D<tspan class="ts" dy="3">0</tspan></text><path class="ln" d="M43 36L124 36"/><circle class="fp s-ink sw1" cx="127" cy="36" r="3"/><circle class="fp s-ink sw1" cx="40" cy="68" r="3"/><text class="tl" x="28" y="72" text-anchor="end">D<tspan class="ts" dy="3">1</tspan></text><path class="ln" d="M43 68L124 68"/><circle class="fp s-ink sw1" cx="127" cy="68" r="3"/><circle class="fp s-ink sw1" cx="40" cy="100" r="3"/><text class="tl" x="28" y="104" text-anchor="end">D<tspan class="ts" dy="3">2</tspan></text><path class="ln" d="M43 100L124 100"/><circle class="fp s-ink sw1" cx="127" cy="100" r="3"/><circle class="fp s-ink sw1" cx="40" cy="132" r="3"/><text class="tl" x="28" y="136" text-anchor="end">D<tspan class="ts" dy="3">3</tspan></text><path class="ln" d="M43 132L124 132"/><circle class="fp s-ink sw1" cx="127" cy="132" r="3"/><path class="c1 sw3" d="M130 100L192 86"/><circle class="fp s-ink sw1" cx="195" cy="85" r="3"/><path class="ln" d="M198 85L277 85"/><circle class="fp s-ink sw1" cx="280" cy="85" r="3"/><text class="tl" x="296" y="89" text-anchor="middle">Y</text><circle class="fp s-ink sw1" cx="130" cy="176" r="3"/><path class="ln" d="M130 156L130 173"/><text class="tl" x="140" y="180">S<tspan class="ts" dy="3">1</tspan><tspan dy="-3"> = 1</tspan></text><circle class="fp s-ink sw1" cx="190" cy="176" r="3"/><path class="ln" d="M190 156L190 173"/><text class="tl" x="200" y="180">S<tspan class="ts" dy="3">0</tspan><tspan dy="-3"> = 0</tspan></text></svg><figcaption>A 4-to-1 multiplexer behaves like a four-way switch. Here the select inputs are 1 and 0, which is the number 2, so the output copies D2.</figcaption></figure>
+:::
+
+Written as Boolean algebra, a 4-to-1 multiplexer is four AND gates and one OR gate:
+
+\[\begin{aligned} Y = {} & \overline{S_1}\,\overline{S_0}\,D_0 + \overline{S_1}\,S_0\,D_1 \\ & {}+ S_1\,\overline{S_0}\,D_2 + S_1\,S_0\,D_3 \end{aligned}\]
+
+Only one of the four terms can be anything but 0 at a time. Sharing a cable by taking turns, as in [time-division multiplexing](#eng.signals), uses exactly this circuit, with a counter driving the select inputs.
+
+Now look at what an 8-to-1 multiplexer can do. A truth table with three inputs has eight rows, numbered 0 to 7. Connect the three inputs to the select pins, so that the multiplexer reads the row number. Then tie each data input permanently to 1 (the supply) or 0 (0 V), copying the output column of the table. Any function of three inputs is made this way.
+
+:::eg Make the furnace alarm above (at least two of the detectors \(A\), \(B\), \(C\) read too hot) with an 8-to-1 multiplexer, and compare it with the NAND design. [4 marks]
+**Selects.** \(A\) to \(S_2\), \(B\) to \(S_1\), \(C\) to \(S_0\), so the row number is \(ABC\) read as a binary number. [B1]
+
+**Data.** The table has \(V = 1\) in rows 011, 101, 110 and 111, which are rows 3, 5, 6 and 7. [M1]
+
+Tie \(D_3, D_5, D_6, D_7\) to the supply and \(D_0, D_1, D_2, D_4\) to 0 V. The output \(Y\) is \(V\). [A1]
+
+**Compare.** The Karnaugh map route gave \(V = AB + BC + AC\): four NAND gates on two chips (a 74HC00 and a 74HC10). The multiplexer is one chip (a 74HC151) with no algebra, and a new rule means moving wires, not redesigning. Its **enable** pin, which is active low, must also be tied to 0 V. [B1]
+
+**Check.** \(A = 1\), \(B = 0\), \(C = 1\) selects row 101, which is \(D_5 = 1\): alarm, with two detectors hot.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 320 300" role="img" aria-label="An 8-to-1 multiplexer. Data inputs D3, D5, D6 and D7 are connected to the positive supply rail and D0, D1, D2 and D4 to the 0 volt rail. Detectors A, B and C drive the select inputs S2, S1 and S0. The output Y is the alarm signal V."><rect class="f1 s-ink sw1" x="140" y="20" width="100" height="232"/><path class="ln" d="M36 26L36 236"/><path class="ln" d="M72 26L72 236"/><text class="tl" x="36" y="18" text-anchor="middle">+V</text><text class="tl" x="72" y="250" text-anchor="middle">0 V</text><path class="ln" d="M72 38L140 38"/><circle class="fi" cx="72" cy="38" r="2.8"/><text class="tl" x="146" y="42">D<tspan class="ts" dy="3">0</tspan></text><path class="ln" d="M72 63L140 63"/><circle class="fi" cx="72" cy="63" r="2.8"/><text class="tl" x="146" y="67">D<tspan class="ts" dy="3">1</tspan></text><path class="ln" d="M72 88L140 88"/><circle class="fi" cx="72" cy="88" r="2.8"/><text class="tl" x="146" y="92">D<tspan class="ts" dy="3">2</tspan></text><path class="ln" d="M36 113L140 113"/><circle class="fi" cx="36" cy="113" r="2.8"/><text class="tl" x="146" y="117">D<tspan class="ts" dy="3">3</tspan></text><path class="ln" d="M72 138L140 138"/><circle class="fi" cx="72" cy="138" r="2.8"/><text class="tl" x="146" y="142">D<tspan class="ts" dy="3">4</tspan></text><path class="ln" d="M36 163L140 163"/><circle class="fi" cx="36" cy="163" r="2.8"/><text class="tl" x="146" y="167">D<tspan class="ts" dy="3">5</tspan></text><path class="ln" d="M36 188L140 188"/><circle class="fi" cx="36" cy="188" r="2.8"/><text class="tl" x="146" y="192">D<tspan class="ts" dy="3">6</tspan></text><path class="ln" d="M36 213L140 213"/><circle class="fi" cx="36" cy="213" r="2.8"/><text class="tl" x="146" y="217">D<tspan class="ts" dy="3">7</tspan></text><text class="tl" x="210" y="110" text-anchor="middle">8-to-1</text><path class="ln" d="M240 130L290 130"/><circle class="fp s-ink sw1" cx="293" cy="130" r="3"/><text class="tl" x="293" y="118" text-anchor="middle">V</text><text class="tl" x="228" y="134" text-anchor="middle">Y</text><path class="ln" d="M160 252L160 272"/><circle class="fp s-ink sw1" cx="160" cy="275" r="3"/><text class="tl" x="160" y="244" text-anchor="middle">S<tspan class="ts" dy="3">2</tspan></text><text class="tl" x="160" y="294" text-anchor="middle">A</text><path class="ln" d="M190 252L190 272"/><circle class="fp s-ink sw1" cx="190" cy="275" r="3"/><text class="tl" x="190" y="244" text-anchor="middle">S<tspan class="ts" dy="3">1</tspan></text><text class="tl" x="190" y="294" text-anchor="middle">B</text><path class="ln" d="M220 252L220 272"/><circle class="fp s-ink sw1" cx="220" cy="275" r="3"/><text class="tl" x="220" y="244" text-anchor="middle">S<tspan class="ts" dy="3">0</tspan></text><text class="tl" x="220" y="294" text-anchor="middle">C</text></svg><figcaption>An 8-to-1 multiplexer as the furnace alarm. Each data input is tied to the supply or to 0 V, copying one row of the truth table. The detectors choose the row.</figcaption></figure>
+:::
 
 ## Switch bounce and how to clean it up
 
@@ -417,6 +455,38 @@ Connect \(\overline Q\) back to D. At each rising edge \(Q\) takes the opposite 
 \(32\,768 = 2^{15}\), so **15 stages** give 1 Hz. [M1] [A1]
 
 **Check.** After 10 stages the frequency is \(32\,768/1024 = 32\,\mathrm{Hz}\); five more halvings give 1 Hz. Watch crystals are made at this frequency for exactly this reason.
+:::
+
+### The transition gate: acting on an edge
+
+A gate reacts to levels, 0 or 1. So how can a flip-flop react to the single moment when the clock rises?
+
+First see what goes wrong without that. Add two NAND gates and an inverter in front of the SR latch, with an **enable** input \(E\): \(\overline S = \overline{D\cdot E}\) and \(\overline R = \overline{\overline D\cdot E}\). While \(E = 1\), \(Q\) follows every change of \(D\). While \(E = 0\), the latch holds. This is a **D latch**, and it is **level triggered**: it listens for as long as \(E\) stays high. Connect \(\overline Q\) back to \(D\) to halve a frequency and it fails. While \(E\) is high, \(Q\) changes, so \(D\) changes, so \(Q\) changes again, over and over, and where it stops is a matter of chance.
+
+The cure is to hold \(E\) high for only a moment.
+
+:::def Transition gate
+A circuit that gives a short pulse at one edge of a signal, by feeding a gate with the signal and also with the same signal delayed and inverted.
+:::
+
+:::html
+<figure class="fig small"><svg viewBox="0 0 340 270" role="img" aria-label="Top: the clock goes straight to one input of an AND gate and through three inverters in a row to the other input, B. The AND output is X. Bottom: timing diagram. The clock rises at 40 ns and falls at 140 ns. B is the inverted clock delayed by 30 ns, falling at 70 ns and rising at 170 ns. X is a single pulse from 50 to 80 ns. Nothing happens at the falling edge."><circle class="fp s-ink sw1" cx="20" cy="32" r="3"/><text class="tl" x="20" y="22" text-anchor="middle">CLK</text><path class="ln" d="M23 32L240 32 240 40 252 40"/><circle class="fi" cx="50" cy="32" r="2.8"/><path class="ln" d="M50 32L50 68 66 68"/><path class="f2 s-ink sw1" d="M66 59L66 77 84 68Z"/><circle class="fp s-ink sw1" cx="87.5" cy="68" r="3.5"/><path class="ln" d="M91 68L116 68"/><path class="f2 s-ink sw1" d="M116 59L116 77 134 68Z"/><circle class="fp s-ink sw1" cx="137.5" cy="68" r="3.5"/><path class="ln" d="M141 68L166 68"/><path class="f2 s-ink sw1" d="M166 59L166 77 184 68Z"/><circle class="fp s-ink sw1" cx="187.5" cy="68" r="3.5"/><path class="ln" d="M191 68L236 68 236 58 252 58"/><text class="tl" x="214" y="84" text-anchor="middle">B</text><path class="f2 s-ink sw1" d="M252 33h16a16 16 0 0 1 0 32h-16Z"/><path class="ln" d="M284 49L314 49"/><circle class="fp s-ink sw1" cx="317" cy="49" r="3"/><text class="tl" x="312" y="39" text-anchor="middle">X</text><text class="tl" x="38" y="141" text-anchor="end">CLK</text><path class="c2 sw2" d="M50 148L105.2 148 105.2 122 243.2 122 243.2 148 326 148 326 148"/><text class="tl" x="38" y="187" text-anchor="end">B</text><path class="c2 sw2" d="M50 168L146.6 168 146.6 194 284.6 194 284.6 168 326 168 326 168"/><text class="tl" x="38" y="233" text-anchor="end">X</text><path class="c1 sw2" d="M50 240L119 240 119 214 160.4 214 160.4 240 326 240 326 240"/><path class="ln-m thin dash" d="M105.2 112L105.2 248"/><path class="ln thin" d="M119 249L160.4 249"/><path class="ln thin" d="M119 245L119 253"/><path class="ln thin" d="M160.4 245L160.4 253"/><text class="ts" x="139.7" y="265" text-anchor="middle">30 ns</text><text class="ts" x="326" y="265" text-anchor="end">time</text></svg><figcaption>A transition gate. The inverted copy of the clock arrives late, so for 30 ns after a rising edge both inputs of the AND gate are 1. The output X is one short pulse.</figcaption></figure>
+:::
+
+This is the glitch from earlier in the chapter, made on purpose. In the figure each gate takes 10 ns. Before the edge, the clock is 0, so \(X = 0\). Just after it rises, the clock is 1 and \(B\) has not yet heard the news, so it is still 1 and \(X = 1\). Three delays later \(B\) falls and \(X\) returns to 0. An **odd** number of inverters is needed, so that \(B\) is the inverse of the clock. At the falling edge the clock is 0 at once, so nothing happens.
+
+Connect \(X\) to the latch's \(E\) and the latch copies \(D\) only at a rising edge: it has become **edge triggered**. That is one way to build an edge-triggered D-type. The pulse must be long enough for the latch to respond, but over before the new value of \(Q\) can travel round to \(D\) and change it again. Then \(\overline Q\) to \(D\) toggles exactly once per edge.
+
+:::eg A transition gate uses an AND gate and a chain of inverters, each gate with a delay of 12 ns. The latch needs an enable pulse at least 50 ns long. Find the number of inverters, the start and end of the pulse after a rising edge, and what happens at a falling edge. [5 marks]
+**Length.** The pulse lasts as long as the total delay of the inverters, so \(12n \ge 50\) and \(n \ge 4.17\). [M1]
+
+\(n\) must be odd, so use **5 inverters**, giving \(5 \times 12 = 60\,\mathrm{ns}\). [A1]
+
+**Start.** The AND gate takes 12 ns to respond, so the pulse starts 12 ns after the edge. [B1]
+
+**End.** It ends 60 ns later, at 72 ns. [B1]
+
+**Falling edge.** The direct input of the AND gate goes to 0 at once, so the output stays 0: no pulse. [B1]
 :::
 
 ## Counters
@@ -847,6 +917,24 @@ Two decade (BCD) counters in cascade, the units overflow clocking the tens [B1] 
 Two decoder-drivers and seven-segment displays, with a resistor per segment [B1]
 A logic gate detecting tens = 5 (0101: bits 0 and 2) with units = 0, or simply tens = 5 [B1] [B1]
 A transistor to drive the buzzer, since a gate output cannot supply much current [B1]
+Q: [6 marks] ★★ (a) A lamp must light when an odd number of the three switches \(P\), \(Q\), \(R\) are on. Show how to build this with one 8-to-1 multiplexer, and explain why a Karnaugh map would not help with gates. (b) A 4-to-1 multiplexer has \(D_0 = 0\), \(D_1 = 1\), \(D_2 = 1\), \(D_3 = 0\), with \(S_1 = A\) and \(S_0 = B\). Which logic gate has it become?
+H: Number the rows of the truth table from 000 to 111, then mark the rows with one or three 1s.
+A: (a) \(P\), \(Q\), \(R\) to \(S_2\), \(S_1\), \(S_0\). [B1]
+
+The output is 1 in rows 001, 010, 100 and 111, so tie \(D_1, D_2, D_4, D_7\) to the supply and \(D_0, D_3, D_5, D_6\) to 0 V. [M1] [A1]
+
+No two of these rows differ in only one bit, so no 1s on the map are next to each other and nothing can be grouped. [B1]
+
+(b) \(Y\) is 1 for \(AB\) = 01 or 10 only [M1], so it is an **XOR** gate. [A1]
+Q: [4 marks] ★★ A transition gate feeds a two-input NOR gate with a clock signal, and with the same signal passed through five inverters. Each gate has a delay of 8 ns. State which clock edge produces a pulse, how long the pulse lasts, and the output at all other times.
+H: A NOR gate gives 1 only when both of its inputs are 0.
+A: Both inputs are 0 only when the clock is 0 while the late, inverted copy still shows its old value, 0. [M1]
+
+So the pulse comes just after a **falling** edge. [A1]
+
+It lasts \(5 \times 8 = 40\,\mathrm{ns}\). [B1]
+
+At all other times, including after a rising edge, the output is 0. [B1]
 :::
 
 :::try Stretch for A*
@@ -934,6 +1022,8 @@ A: \(R_1 + 2R_2 = 1.44/(2000 \times 10^{-8}) = 72\,\mathrm{k\Omega}\) [M1] [A1]
 - [ ] I can debounce a switch with an RC network and a Schmitt inverter.
 - [ ] I can design monostable and astable circuits with a 555 timer.
 - [ ] I can explain the NAND SR latch and the D-type flip-flop, with timing diagrams.
+- [ ] I can use a 4-to-1 or 8-to-1 multiplexer, and make any truth table of three inputs with one.
+- [ ] I can explain how a transition gate uses propagation delay to act on one clock edge.
 - [ ] I can design ripple, synchronous and decade counters and shift registers.
 - [ ] I can design a sequence generator with a state diagram and deal with unused states.
 - [ ] I can use hexadecimal, BCD and Gray code.
@@ -952,6 +1042,8 @@ A: \(R_1 + 2R_2 = 1.44/(2000 \times 10^{-8}) = 72\,\mathrm{k\Omega}\) [M1] [A1]
 - Debounce: RC plus Schmitt inverter.
 - 555: \(T = 1.1RC\); \(t_H = 0.7(R_1 + R_2)C\), \(t_L = 0.7R_2C\), \(f = 1.44/((R_1 + 2R_2)C)\).
 - NAND latch is active low; a D-type samples at the clock edge; \(\overline Q\) to D halves the frequency.
+- A multiplexer copies the data input chosen by the select number. Three-input table on an 8-to-1: inputs to selects, output column to \(D_0\)–\(D_7\).
+- A transition gate (signal plus its delayed inverse) gives a short pulse at one edge: this makes a latch edge triggered.
 - Ripple counters ripple; synchronous counters change together. Clear at the first unwanted count.
 - Sequence design: state diagram, next-state table, D equations, unused states back in.
 - Gray code changes one bit at a time; BCD codes each digit separately.
