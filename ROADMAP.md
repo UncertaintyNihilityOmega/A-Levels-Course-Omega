@@ -5,10 +5,12 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P4 written Dec 24 (11 chapters with the gold one); their review and Writers on P5
-  and P6 are running. Then the review's fixes with P7, and P8 onwards. Prompt of every Writer: the shared brief
-  `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of AGENT-RUN.md). Writers check theory facts at a good source first (FACTS.md "Not verified", and any date
-  there without a source). After it: Literature in English (`englit`).
+  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P8 written Dec 24 (all of Paper 1 and Paper 2 except P9;
+  20 chapters with the gold one). P1–P4 reviewed; the review of P5–P8 is running. **Next: one Writer for FIX (open items in
+  courses/englang/REVIEW.md) + WRITE P9, one for P10** (the A Level theory starts there), then P11 and P12.
+- English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
+  use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
+  (FACTS.md "Not verified", and any date there without a source). After this course: Literature in English (`englit`).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
