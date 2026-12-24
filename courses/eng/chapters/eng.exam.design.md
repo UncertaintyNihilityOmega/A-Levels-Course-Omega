@@ -570,6 +570,8 @@ Three habits made those answers strong. They used the booklet's numbers, they na
 
 The mark sizes in the last three rows are examples. Use the mark printed beside each question as its number of minutes.
 
+When you have worked through this guide, sit the two full mocks against the clock: [Paper 1](#eng.mock.h404a), and [Paper 2](#eng.mock.h404b) with its own Resource Booklet.
+
 :::exam When you are running out of time
 - Answer every part. The first marks of a question are usually the easiest.
 - For a long answer, write your plan points as short, developed sentences: points on the page score, plans in your head do not.

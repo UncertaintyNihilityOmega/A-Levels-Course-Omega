@@ -22,7 +22,7 @@ These are original questions in the style of the paper. The method is in [Answer
 
 ### 1 The Health Centre and its villages
 
-The Health Centre serves five villages. It has a solar-powered vaccine refrigerator but the villages have no mains electricity, and most have no building with a refrigerator. Four days a week, one health worker takes vaccines to one village, holds a vaccination session and returns. Each village is visited about once every two weeks. A session usually serves 25 to 40 children and adults.
+The Health Centre serves five villages. It has a solar-powered vaccine refrigerator but the villages have no mains electricity, and most have no building with a refrigerator. On five days in every two weeks, one health worker takes vaccines to one village, holds a vaccination session and returns. Each village is visited about once every two weeks. A session usually serves 25 to 40 children and adults.
 
 The district has 11 health centres in all, and several of them have the same problem. Records show that about one child in five in the five villages has missed at least one dose in the past year. Parents often walk a long way to a session, so a session that is cancelled, or one where a vaccine has to be thrown away, means that some children are not vaccinated until the next visit, and some not at all. The Centre is small: two consulting rooms, a store room and a covered yard where the motorcycles are kept. Its solar panels also run the lights and charge the staff phones.
 
@@ -118,8 +118,8 @@ One of the 20 trips is typical of the hot season, and its record is shown in Fig
 ## Questions
 
 :::try
-Q: [14 marks] (#eng.heat) **Question 1\*.** Evaluate the passive ice-pack equipment (Products A and B) compared with the powered refrigerator (Product C) for the outreach trips of the Health Centre. Use evidence from the Resource Booklet, and recommend what the Centre should use. [14]
-A: **Marked in levels.** Choose the level that fits the whole answer, then the mark inside it (up to 14). [B14]
+Q: [14 marks] (#eng.heat) **(\*)** Evaluate the passive ice-pack equipment (Products A and B) compared with the powered refrigerator (Product C) for the outreach trips of the Health Centre. Use evidence from the Resource Booklet, and recommend what the Centre should use. [14]
+A: Marked in levels: up to 14 marks. Choose the level that fits the whole answer, then the mark inside it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|
@@ -135,13 +135,13 @@ Indicative content:
 - **Supply of ice:** D freezes 12 packs a day: enough for three A carriers, not enough for one B box (16 packs).
 - **Cost, repair and training:** A, £25, has nothing to break but its lid; B, £180; C, £480, with a battery that wears out and a compressor that can only be repaired 120 km away. A is simple to learn; C needs charging routines.
 
-**Model answer.** For most trips the question is which equipment keeps vaccines between 2 and 8 °C and can be carried by one person. Product B can be ruled out first. Its cold life of four days is far more than a 10 hour trip needs, but at 21 kg it is over the rack's 20 kg limit and nearly twice the 12 kg walking limit, and the solar refrigerator can freeze only 12 of its 16 packs a day. Product A, at 4.8 kg, is easy to carry, even on the footpath to village D, costs £25 and has nothing electrical to fail. Its weakness is that the ice sets the temperature: last year vaccines went below 0 °C on 7 of 20 trips, which can destroy hepatitis B and tetanus vaccine without any visible sign. Conditioning would help, but it is often skipped, and it uses up part of the ice. Product C holds about 5 °C with a thermostat, so freezing and overheating are far less likely, and it has much more space. However, its 17.5 kg is too heavy to carry on foot, its battery gives only about 7 hours unless it is charged while riding, it costs £480 and its compressor cannot be repaired locally. I recommend keeping Product A, with a second set of conditioned packs for long days, a foam pad over the vials and a temperature alarm, because it suits every village and the budget. C is worth considering for long trips to villages B and C on the motorcycle, if charging while riding is shown to work. The choice depends on health workers conditioning the packs every time.
+**Model answer.** For most trips the question is which equipment keeps vaccines between 2 and 8 °C and can be carried by one person. Product B can be ruled out first. Its cold life of four days is far more than a 10 hour trip needs, but at 21 kg it is over the rack's 20 kg limit and nearly twice the 12 kg walking limit, and the solar refrigerator can freeze only 12 of its 16 packs a day. Product A, at 4.8 kg, is easy to carry, even on the footpath to village D, costs £25 and has nothing electrical to fail. Its weakness is that the ice sets the temperature: last year vaccines went below 0 °C on 7 of 20 trips, which can destroy hepatitis B and tetanus vaccine without any visible sign. Conditioning would help, but it is often skipped, and it uses up part of the ice. Product C holds about 5 °C with a thermostat, so freezing and overheating are far less likely, and it has much more space. However, its 17.5 kg is too heavy to carry on foot, its battery gives only about 7 hours unless it is charged while riding, it costs £480 and its compressor cannot be repaired locally. I recommend keeping Product A, with spare conditioned packs carried in a second small carrier on long days, a foam pad over the vials and a temperature alarm, because it suits every village and the budget. C is worth considering for long trips to villages B and C on the motorcycle, if charging while riding is shown to work. The choice depends on health workers conditioning the packs every time.
 
 Any recommendation that is supported by the evidence can reach full marks.
 :::
 
 :::try
-Q: [12 marks] (#eng.heat) **Question 2.** A health worker takes Product A on a day when the air is at 38 °C. The inside of the carrier is at 5 °C.
+Q: [12 marks] (#eng.heat) A health worker takes Product A on a day when the air is at 38 °C. The inside of the carrier is at 5 °C.
 
 (a) Show that heat leaks into the carrier at about 11 W when the lid is shut. Use \(\dot Q = \dfrac{kA\,\Delta\theta}{d}\), where \(k\) is the thermal conductivity, \(A\) the area, \(\Delta\theta\) the temperature difference and \(d\) the wall thickness. Take the values you need from the Resource Booklet. [3]
 
@@ -180,7 +180,7 @@ Time \(= \dfrac{132}{19.2} = 6.9\,\mathrm{h}\), which is less than 10 h, so **no
 :::
 
 :::try
-Q: [16 marks] (#eng.design) **Question 3.** Design a way of carrying Product A on the motorcycle's rear rack. The loaded carrier is a box about 300 mm long, 240 mm wide and 280 mm tall with a mass of 4.8 kg.
+Q: [16 marks] (#eng.design) Design a way of carrying Product A on the motorcycle's rear rack. The loaded carrier is a box about 300 mm long, 240 mm wide and 280 mm tall with a mass of 4.8 kg.
 
 Use sketches and notes. Your design must:
 
@@ -203,7 +203,7 @@ Notes for the model:
 - **Four rubber mounts** (bonded rubber with a threaded stud at each end) between base plate and tray. Soft mounts give a low natural frequency, so fast bumps from the track are mostly not passed on.
 - **Tray** of folded aluminium or HDPE sheet with a 40 mm lip all round, which stops sliding in every direction, and a rubber mat.
 - **Strap** of webbing over the lid, sewn by the technician, pulled tight by an **over-centre latch**: pushing the lever past the dead centre holds it shut, and a spring safety clip stops a bump opening it. Lifting the clip and lever with one hand frees the strap.
-- **Sun cover** of reflective fabric on a light frame, with a 20 mm gap so that air moves and heat is not passed straight to the box.
+- **Sun cover** of reflective fabric on a light frame fixed to the strap, so it swings away with the strap when the latch is opened, with a 20 mm gap so that air moves and heat is not passed straight to the box.
 - **Total mass** about 1.5 kg for the mount, so 6.3 kg with the carrier: well within the 20 kg limit.
 
 Mark it like this.
@@ -224,7 +224,7 @@ Mark it like this.
 :::
 
 :::try
-Q: [16 marks] (#eng.micro) **Question 4.** Design a system for Product A that warns the health worker when the temperature in the vaccine space goes outside +2 °C to +8 °C, and keeps a record of the temperatures.
+Q: [16 marks] (#eng.micro) Design a system for Product A that warns the health worker when the temperature in the vaccine space goes outside +2 °C to +8 °C, and keeps a record of the temperatures.
 
 Use sketches and notes. Your design must:
 
@@ -268,8 +268,8 @@ Mark it like this.
 :::
 
 :::try
-Q: [12 marks] (#eng.safety) **Question 5\*.** The district is considering buying Product E, the delivery drone. Discuss the implications of using drones to deliver vaccines to the villages, for the health workers, the villagers and the district. [12]
-A: **Marked in levels.** Choose the level that fits the whole answer, then the mark inside it (up to 12). [B12]
+Q: [12 marks] (#eng.safety) **(\*)** The district is considering buying Product E, the delivery drone. Discuss the implications of using drones to deliver vaccines to the villages, for the health workers, the villagers and the district. [12]
+A: Marked in levels: up to 12 marks. Choose the level that fits the whole answer, then the mark inside it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|

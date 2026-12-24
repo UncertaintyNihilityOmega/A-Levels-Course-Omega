@@ -149,7 +149,7 @@ A case with screw bosses, ribs, clips and openings for the speaker can be moulde
 
 Also accepted as a developed reason: colour goes into the plastic, so there is no painting; the sprues and rejects of a thermoplastic can be reground and used again.
 
-**(e)\*** Marked in levels. Read the whole answer, choose the level, then the mark inside it (up to 6). [B6]
+**(e)\*** Marked in levels, up to 6 marks. [B6] Read the whole answer, choose the level, then the mark inside it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|
@@ -252,7 +252,7 @@ Q: [20 marks] (#eng.quality) **A bicycle repair stand.** A small firm designs a 
 
 (i) Calculate \(C_{pk}\) for this process. Use: \(C_{pk}\) is the smaller of \(\dfrac{USL - \mu}{3\sigma}\) and \(\dfrac{\mu - LSL}{3\sigma}\), where \(USL\) and \(LSL\) are the upper and lower limits. [2]
 
-(ii) Each stand has one pin. Estimate how many of 1500 pins will be outside the limits. [3]
+(ii) Each stand has one pin. Estimate how many of 1500 pins will be outside the limits. In a normal distribution, the fraction of values more than \(z\) standard deviations above the mean is 0.0668 for \(z = 1.5\), 0.0228 for \(z = 2.0\), 0.0062 for \(z = 2.5\) and 0.0013 for \(z = 3.0\); the fractions below the mean are the same. [3]
 
 (iii) Suggest one change to the process that would reduce this number. [1]
 
@@ -275,7 +275,7 @@ A screw (or other drive) joined to a knob, with a labelled part that turns rotat
 
 A nut or threaded hole that is fixed in the clamp body, so the screw advances as it turns (for a cam or rack: the fixed pivot or guide) [B1]
 
-A moving jaw joined so that the screw can turn while the jaw does not (a swivel, collar or thrust washer) [B1]
+A moving jaw joined so that the screw can turn while the jaw does not (a swivel, collar or thrust washer; for a cam or rack: how the drive pushes the jaw and is locked so that it stays tight) [B1]
 
 A guide, such as rods or a slot, that keeps the moving jaw in a straight line and stops it turning [B1]
 
@@ -297,7 +297,7 @@ One tail only (34 pins) earns the first mark and the third if multiplied correct
 
 **(iii)** Any one [B1]: re-centre the process so that the mean is 10.00 mm (rejects then fall to about 19); reduce the spread, for example with a better or better-maintained machine, sharper tools or steadier material; monitor with a control chart and correct drift early. "Inspect every pin" finds rejects but does not reduce how many are made, so it earns nothing.
 
-**(c)\*** Marked in levels. Choose the level, then the mark inside it (up to 8). [B8]
+**(c)\*** Marked in levels, up to 8 marks. [B8] Choose the level, then the mark inside it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|

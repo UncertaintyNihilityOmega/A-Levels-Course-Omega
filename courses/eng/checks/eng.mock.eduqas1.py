@@ -118,7 +118,8 @@ for k, block in enumerate(body, 1):
     assert tokens == n_q, (k, "scheme", tokens, n_q)
     total += n_q
 eq("total marks", total, 140)
-assert "[B6]" in body[8]
+assert "Marked in levels, up to 6 marks. [B6]" in body[8]
+eq("2d", round(11 - 0.045 * 110), 6)
 
 # every figure in the chapter is exactly what the generator prints (so its label check applies)
 sys.path.insert(0, os.path.join(HERE, "..", "data"))

@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P23 · eng.mock.eduqas2 (11 questions, 140 marks, QER 8(c), 10 figures from data/eng.mock.eduqas2.figs.py, two PIC programs run by a simulator in the checks). Reviewer: last chapter in course.json, so Next: points back to eng.overview; board's newest paper not opened, no claim about its question count; PWM appears only in 11(e); shift register and SIPO in 3(d); sensors, latch, debounce circuits only lightly covered (Q5(c)).
+Last: 2026-12-24 · REVIEW P21, P22, P23 · 14 items, all fixed: levels marks shown cleanly (check still totals them); H404a Q4(b) now gives the normal-curve fractions, Q4(a) scheme fits cams and racks; H404b visit rota made consistent, double question numbers removed, sun cover and spare packs made workable; Eduqas 1 other NAND circuits accepted, 2(d) value; Eduqas 2 counter gate alternatives; both guides link their mocks; Eduqas guide names what the course does not teach (receiver stages and demodulator, diac). Not verified: the board's own wording for those topics
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -25,8 +25,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P18: reviewed 2026-12-24
 - P19: reviewed 2026-12-24
 - P20: reviewed 2026-12-24
-- P21: written 2026-12-24
-- P22: written 2026-12-24
-- P23: written 2026-12-24
+- P21: reviewed 2026-12-24
+- P22: reviewed 2026-12-24
+- P23: reviewed 2026-12-24
 - READER: done 2026-12-24
 - FINAL: done 2026-12-24

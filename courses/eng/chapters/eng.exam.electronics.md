@@ -626,6 +626,8 @@ Each paper has 140 marks in 165 minutes: about **70 seconds a mark**. That leave
 5. Plan one long explanation a day in five minutes: just the stages, their order and the key words.
 :::
 
+In these two weeks, also sit the two full mocks against the clock, with the Data Booklet beside you: [Component 1](#eng.mock.eduqas1) and [Component 2](#eng.mock.eduqas2).
+
 On the day, read each question to the end before you calculate. The last part often tells you what the earlier parts are for.
 
 ## Revision map
@@ -652,6 +654,8 @@ On the day, read each question to the end before you calculate. The last part of
 | C2.6 mains power supply systems | [Electronics](#eng.electronics) |
 | C2.7 high power switching systems | [Electronics](#eng.electronics), [Motors](#eng.motors) |
 | C2.8 audio systems | [Electronics](#eng.electronics), [Op-amps and filters](#eng.opamps) |
+
+This course does not teach the stages of a radio receiver or how a demodulator recovers the message (they belong with C1.7), or the diac used to fire some triac circuits (it belongs with C2.7), so check these points in the board's specification and study them from its own resources.
 
 Mixed questions across these chapters are in [Mixed problems: thermofluids, electronics and systems](#eng.problems2). For real papers, use the board's published past papers and mark schemes.
 

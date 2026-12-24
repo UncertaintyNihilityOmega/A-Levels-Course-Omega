@@ -78,7 +78,7 @@ Zener: worst when the load is removed and it takes all 77.3 mA: \(P = 7.5 \times
 
 Follow through your value of R. With 100 Ω the powers are 0.72 W and 0.64 W, and the ratings are the same.
 
-**(d)** The resistor can pass only \(3.5/110 = 32\,\mathrm{mA}\), so the zener stops conducting and the output falls below 7.5 V. [B1]
+**(d)** The resistor can pass only \(3.5/110 = 32\,\mathrm{mA}\), so the zener stops conducting and the output falls below 7.5 V (to about \(11 - 0.045 \times 110 = 6\,\mathrm{V}\)). [B1]
 :::
 
 :::try
@@ -171,7 +171,7 @@ The pair needs no \(\bar O\): the cell with \(O = 1\) is shared with the loops o
 <figure class="fig small"><svg viewBox="0 0 340 236" role="img" aria-label="NAND gate circuit with inputs O, T, H and D. O and T feed a two-input NAND. O and H feed a second two-input NAND. D passes through a NAND wired as an inverter and, with T and H, feeds a three-input NAND. The three NAND outputs feed a final three-input NAND whose output is F."><circle class="fp s-ink sw1" cx="22" cy="26" r="3"/><text class="tl" x="22" y="16" text-anchor="middle">O</text><circle class="fp s-ink sw1" cx="44" cy="26" r="3"/><text class="tl" x="44" y="16" text-anchor="middle">T</text><circle class="fp s-ink sw1" cx="66" cy="26" r="3"/><text class="tl" x="66" y="16" text-anchor="middle">H</text><circle class="fp s-ink sw1" cx="88" cy="26" r="3"/><text class="tl" x="88" y="16" text-anchor="middle">D</text><path class="ln" d="M22 29L22 118 170 118"/><path class="ln" d="M22 63L170 63"/><circle class="fi" cx="22" cy="63" r="2.8"/><path class="ln" d="M44 29L44 181 170 181"/><path class="ln" d="M44 77L170 77"/><circle class="fi" cx="44" cy="77" r="2.8"/><path class="ln" d="M66 29L66 195 170 195"/><path class="ln" d="M66 132L170 132"/><circle class="fi" cx="66" cy="132" r="2.8"/><path class="ln" d="M88 29L88 209 98 209"/><path class="ln" d="M105 203L98 203 98 215 105 215"/><circle class="fi" cx="98" cy="209" r="2.8"/><path class="f2 s-ink sw1" d="M105 197h12a12 12 0 0 1 0 24h-12Z"/><circle class="fp s-ink sw1" cx="132.5" cy="209" r="3.5"/><path class="ln" d="M136 209L170 209"/><path class="f2 s-ink sw1" d="M170 56h14a14 14 0 0 1 0 28h-14Z"/><circle class="fp s-ink sw1" cx="201.5" cy="70" r="3.5"/><path class="f2 s-ink sw1" d="M170 111h14a14 14 0 0 1 0 28h-14Z"/><circle class="fp s-ink sw1" cx="201.5" cy="125" r="3.5"/><path class="f2 s-ink sw1" d="M170 174h21a21 21 0 0 1 0 42h-21Z"/><circle class="fp s-ink sw1" cx="215.5" cy="195" r="3.5"/><path class="f2 s-ink sw1" d="M262 111h21a21 21 0 0 1 0 42h-21Z"/><circle class="fp s-ink sw1" cx="307.5" cy="132" r="3.5"/><path class="ln" d="M205 70L246 70 246 118 262 118"/><path class="ln" d="M205 125L234 125 234 132 262 132"/><path class="ln" d="M219 195L246 195 246 146 262 146"/><path class="ln" d="M311 132L320 132"/><circle class="fp s-ink sw1" cx="323" cy="132" r="3"/><text class="tl" x="323" y="120" text-anchor="middle">F</text></svg><figcaption>Model answer to part (c). The small gate with its inputs joined inverts D.</figcaption></figure>
 :::
 
-Correct NAND-NAND form [M1]; \(\bar D\) made with a NAND whose inputs are joined [A1]; the three first-level NAND gates with correct inputs [A1]; a three-input NAND combining them [A1].
+Correct NAND-NAND form [M1]; \(\bar D\) made with a NAND whose inputs are joined [A1]; the three first-level NAND gates with correct inputs [A1]; a three-input NAND combining them [A1]. Any other circuit made only of NAND gates earns all four marks if it gives the seven rows of part (a).
 
 **(d)** A **pull-up resistor** from the input to the positive supply. [B1]
 
@@ -368,7 +368,7 @@ A: **(a)** Loss \(= 9.0 \times 3.0 = 27\,\mathrm{dB}\). \(P = 20 \times 10^{-27/
 
 **(ii)** \(6 \times 8000 \times 8 = 384\,\mathrm{kbit\,s^{-1}}\) [B1]; bandwidth \(= \dfrac{\text{data rate}}{2} = 192\,\mathrm{kHz}\) [B1]
 
-**(e)** Judge the whole answer and choose a level, then a mark in it.
+**(e)** Marked in levels, up to 6 marks. [B6] Judge the whole answer and choose a level, then a mark in it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|
@@ -385,9 +385,8 @@ For a digital link, a low-pass filter first removes frequencies above 3.4 kHz. T
 
 A regenerator only has to decide whether each pulse is a 0 or a 1, and then sends a clean pulse, so noise is removed rather than passed on. At the village, the bits drive a digital-to-analogue converter, and a low-pass filter smooths its steps back into speech.
 
-The digital link needs a wider bandwidth and more electronics, and quantising adds a small error, but over a long cable its quality is far better, so it is the better choice.
+The digital link needs a wider bandwidth and more electronics, and quantising adds a small error, but over a long cable its quality is far better, so it is the better choice.:::
 
-[B6] (the level mark for part (e))
 :::
 
 :::try

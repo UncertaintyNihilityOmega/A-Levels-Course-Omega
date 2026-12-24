@@ -7,7 +7,11 @@ def chapter(cid):
     return (ROOT / "chapters" / f"{cid}.md").read_text(encoding="utf-8")
 
 def tokens(s):
-    return sum(int(m) for m in re.findall(r"\[(?:D?M|D?A|B)(\d+)(?: FT)?\]", s))
+    """Marks of a scheme: [M1] [A1] [B1] tokens, plus a whole question marked in levels.
+    The kit adds up tokens too, so a levels part beside point-marked parts needs a token ("up to 6 marks. [B6]");
+    a question that is one levels answer needs none ("Marked in levels: up to 14 marks", with a colon)."""
+    points = sum(int(m) for m in re.findall(r"\[(?:D?M|D?A|B)(\d+)(?: FT)?\]", s))
+    return points + sum(int(m) for m in re.findall(r"Marked in levels: up to (\d+) marks", s))
 
 def questions(text):
     """(question, answer) pairs of the bare :::try blocks."""

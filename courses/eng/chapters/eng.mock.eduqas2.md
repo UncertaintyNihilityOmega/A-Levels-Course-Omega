@@ -67,7 +67,7 @@ Choose **390 kΩ**. [A1]
 
 **(b)** \(0.80 \times 94.4 = 75.5\,\mathrm{s}\) [B1]
 
-This is less than 90 s, so a capacitor at the bottom of its range would fail the requirement: use a larger resistor (470 kΩ gives at least 91 s), a preset to adjust the time, or a counter driven by an oscillator. [B1]
+This is less than 90 s, so a capacitor at the bottom of its range would fail the requirement: use a larger resistor (470 kΩ gives 91 s even then), a preset to adjust the time, or a counter driven by an oscillator. [B1]
 
 **(c)** \(R_1 + 2R_2 = \dfrac{1.44}{fC} = \dfrac{1.44}{800 \times 100 \times 10^{-9}} = 18.0\,\mathrm{k\Omega}\) [M1]
 
@@ -147,7 +147,7 @@ A: **(a)** The count to detect is 12, binary 1100. [B1]
 
 \(Q_3\) and \(Q_2\) are both 1 for the first time at 12. [M1]
 
-Feed \(Q_3\) and \(Q_2\) into a NAND gate and join its output to all four clear inputs. [A1]
+Feed \(Q_3\) and \(Q_2\) into a NAND gate and join its output to all four clear inputs. [A1] An AND gate followed by a NOT gate is also accepted; an AND gate alone is not, because the clear inputs are active low.
 
 **(b)** In a ripple counter each stage changes only after the one before, so for a short time the outputs show wrong counts. [B1]
 
@@ -412,7 +412,7 @@ Choose **12 kΩ**, which gives 60.6° (11 kΩ gives 58.4°). [B1]
 
 **(iv)** \(1 - \dfrac{60.6}{180} + \dfrac{\sin 121^\circ}{2\pi} = 0.80\) [B1]
 
-**(c)** Judge the whole answer and choose a level, then a mark in it.
+**(c)** Marked in levels, up to 6 marks. [B6] Judge the whole answer and choose a level, then a mark in it.
 
 | Level | Marks | What the answer is like |
 |---|---|---|
@@ -433,9 +433,8 @@ The triac stays on without any more gate current until the current falls towards
 
 Increasing \(R\) increases the phase lag, so the triac fires later in every half cycle. The lamp receives a smaller part of each half cycle, its average power falls and it is dimmer.
 
-The drawback is that the triac switches on suddenly part way through a cycle. This produces electrical interference that can disturb radios and other equipment, so a filter is needed, which a simple switch does not need.
+The drawback is that the triac switches on suddenly part way through a cycle. This produces electrical interference that can disturb radios and other equipment, so a filter is needed, which a simple switch does not need.:::
 
-[B6] (the level mark for part (c))
 :::
 
 :::try
