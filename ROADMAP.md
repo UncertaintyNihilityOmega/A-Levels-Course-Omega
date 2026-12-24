@@ -8,7 +8,7 @@
   Next: its packages (Writers), reviews every 4 packages; then Literature in English (`englit`).
 - Engineering is complete but has 10 open fixes (courses/eng/REVIEW.md, "Specification audit"): points of the Eduqas Electronics
   specification that no chapter teaches. One FIX Writer, guard on `eng`, as soon as the English LEAD has reported; then a
-  short REVIEW of the changed sections. The H404 specification has not been audited in the same way: do that too.
+  short REVIEW of the changed sections. The H404 specification has not been audited in the same way: do that too (text of both: courses/eng/scratch/spec/*.txt).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
