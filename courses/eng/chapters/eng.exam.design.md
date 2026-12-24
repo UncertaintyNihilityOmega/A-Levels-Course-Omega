@@ -591,12 +591,13 @@ Find the specification section on the left and revise the chapters on the right.
 | 5 Material and component considerations | [Materials: structure and properties](#eng.materials), [Choosing a material](#eng.selection), [Manufacturing processes](#eng.manufacturing) |
 | 6 Technical understanding: structures and strength | [Statics](#eng.statics), [Trusses and frames](#eng.trusses), [Stress and safety factors](#eng.stress), [Beams](#eng.beams), [Bending](#eng.bending), [Torsion and buckling](#eng.torsion), [Why things break](#eng.failure) |
 | 6 Technical understanding: mechanisms | [Machines and mechanisms](#eng.mechanics) |
-| 6 Technical understanding: electronics and control | [Electronics](#eng.electronics), [Motors](#eng.motors), [Signals](#eng.signals), [Sensors and actuators](#eng.sensors), [Control systems](#eng.control) |
+| 6 Technical understanding: electronics and control | [Circuit analysis](#eng.electrical) (Ohm's law, power), [Electronics](#eng.electronics), [Op-amps](#eng.opamps) (amplifiers), [Motors](#eng.motors), [Signals](#eng.signals), [Sensors and actuators](#eng.sensors), [Control systems](#eng.control) |
 | 6 Technical understanding: programmable systems and smart materials | [Microcontrollers](#eng.micro), [Materials](#eng.materials) |
 | 7 Manufacturing processes and techniques | [Manufacturing processes](#eng.manufacturing), [Quality, cost and production](#eng.quality), [Drawings and tolerances](#eng.drawings), [The design process](#eng.design) for models |
 | 8 Viability of design solutions | [The design process](#eng.design), [Quality, cost and production](#eng.quality), [Why things break](#eng.failure) |
 | 9 Health and safety | [Safety, risk, reliability and ethics](#eng.safety), [AC circuits and power](#eng.acpower) |
 | maths used throughout | [The engineer's maths toolkit](#eng.maths), [Units, dimensions and estimation](#eng.units) |
+| science formulae the specification lists (force, work, kinetic energy, momentum, power) | [Dynamics](#eng.dynamics) |
 
 For mixed practice without topic labels, use [Mixed problems: structures, machines and materials](#eng.problems). For real questions, work through OCR's published past papers and mark them with its mark schemes.
 

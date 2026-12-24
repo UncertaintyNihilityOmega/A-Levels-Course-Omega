@@ -53,6 +53,10 @@ The largest noise voltage that can be added to a signal between one chip's outpu
 
 Logic chips use one of two main kinds of transistor circuit. **CMOS** chips, such as the 74HC family, are built from MOSFETs; older **TTL** chips are built from bipolar transistors. Mixing families needs care. TTL chips, and the 74HCT family (CMOS made to accept TTL voltages), read anything above 2.0 V as 1 and below 0.8 V as 0.
 
+Two gates turn up again and again when bits are compared, so learn them as a pair. An **XOR** gate (exclusive OR) gives 1 when its two inputs are **different**: \(A\overline B + \overline A B\). An **XNOR** gate is its inverse and gives 1 when they are the **same**: \(AB + \overline A\,\overline B\). So one XNOR per bit, followed by an AND, tests whether two binary numbers are equal.
+
+Gates also come with three inputs, and the rules stretch in the obvious way. A 3-input AND gives 1 only when all three inputs are 1, and a 3-input NOR only when all three are 0. NAND and OR are the inverses of these.
+
 ### Sourcing and sinking current
 
 :::def Sourcing

@@ -102,8 +102,9 @@ def _():
     for i, t in ((0.5, "0.5"), (1.0, "1.0"), (1.5, "1.5")): f.line(X(0) - 4, Y(i), X(0), Y(i), "ax", check=False); f.text(X(0) - 8, Y(i) + 4, t, "ts", "end")
     for vgs in (4, 5, 6):
         vp = vgs - 3; isat = 0.5 * vp
-        f.raw(f'<path class="c1 sw2" d="M{n(X(0))} {n(Y(0))}Q{n(X(vp / 2))} {n(Y(isat))} {n(X(vp))} {n(Y(isat))}H{n(X(8))}"/>')
-        pts = [(X(vp * t), Y(isat * (2 * t - t * t))) for t in [j / 12 for j in range(13)]] + [(X(8), Y(isat))]
+        c = isat / (0.75 + 0.25 * vp)   # a thicker channel (larger V_GS) has a lower resistance, so a steeper start
+        f.raw(f'<path class="c1 sw2" d="M{n(X(0))} {n(Y(0))}Q{n(X(c))} {n(Y(isat))} {n(X(vp))} {n(Y(isat))}H{n(X(8))}"/>')
+        pts = [(X(2 * t * (1 - t) * c + t * t * vp), Y(isat * (2 * t - t * t))) for t in [j / 12 for j in range(13)]] + [(X(8), Y(isat))]
         f.segs += [(*pts[j], *pts[j + 1]) for j in range(len(pts) - 1)]
         f.text(X(8), Y(isat) - 6, f'V<tspan class="ts" dy="3">GS</tspan><tspan dy="-3"> = {vgs} V</tspan>', "tl", "end")
     f.line(X(0), Y(0), X(3.5), Y(1.75), "ln-m thin dash")

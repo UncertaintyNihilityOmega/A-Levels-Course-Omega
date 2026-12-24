@@ -232,7 +232,7 @@ Work through the chapters alongside your school course, and finish with the guid
 | for coursework | [Your own project](#eng.project) |
 | before the exams | [Answering H404 papers](#eng.exam.design), then the mocks of [Paper 1](#eng.mock.h404a) and [Paper 2](#eng.mock.h404b), timed |
 
-Some chapters that others here need are left out because you need little of them: from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
+Some chapters that others here need are left out because you need little of them: from [Dynamics](#eng.dynamics), only Newton's laws, kinetic energy, work, power and momentum, at GCSE level; from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
 
 ### I take Eduqas Electronics
 
@@ -290,7 +290,7 @@ A tick means the chapter teaches content the qualification uses. The words and n
 | [Materials](#eng.materials) | ✓ 5, 6 | — | — |
 | [Selection](#eng.selection) | ✓ 3, 5 | — | — |
 | [Why things break](#eng.failure) | ✓ 6, 8 | — | — |
-| [Dynamics](#eng.dynamics) | — | — | ✓ |
+| [Dynamics](#eng.dynamics) | ✓ science | — | ✓ |
 | [Rotating machinery](#eng.rotation) | — | — | ✓ |
 | [Mechanisms](#eng.mechanics) | ✓ 6 | — | ✓ |
 | [Vibrations](#eng.vibrations) | — | — | — |
@@ -300,18 +300,18 @@ A tick means the chapter teaches content the qualification uses. The words and n
 | [Cycles](#eng.cycles) | — | — | — |
 | [Heat transfer](#eng.heat) | — | — | — |
 | [Energy](#eng.energy) | ✓ 3 | — | — |
-| [Circuits](#eng.electrical) | — | ✓ core | ✓ |
+| [Circuits](#eng.electrical) | ✓ 6 | ✓ core | ✓ |
 | [AC circuits](#eng.acpower) | ✓ 9 | ✓ C1 | ✓ |
 | [Motors](#eng.motors) | ✓ 6 | ✓ C2 | ✓ |
 | [Electronics](#eng.electronics) | ✓ 6 | ✓ C1, C2 | — |
-| [Op-amps](#eng.opamps) | — | ✓ C1, C2 | — |
+| [Op-amps](#eng.opamps) | ✓ 6 | ✓ C1, C2 | — |
 | [Signals](#eng.signals) | ✓ 6 | ✓ C1, C2 | — |
 | [Digital](#eng.digital) | — | ✓ C1, C2 | — |
 | [Microcontrollers](#eng.micro) | ✓ 6 | ✓ C2 | — |
 | [Sensors](#eng.sensors) | ✓ 6 | ✓ core, C1 | — |
 | [Control](#eng.control) | ✓ 6 | — | — |
 | [Design](#eng.design) | ✓ 1 to 4, 7, 8 | — | — |
-| [Manufacturing](#eng.manufacturing) | ✓ 7 | — | — |
+| [Manufacturing](#eng.manufacturing) | ✓ 5, 7 | — | — |
 | [Quality](#eng.quality) | ✓ 7, 8 | — | — |
 | [Safety](#eng.safety) | ✓ 3, 9 | — | — |
 | [Project](#eng.project) | ✓ coursework | ✓ coursework | — |

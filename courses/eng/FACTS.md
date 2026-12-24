@@ -54,6 +54,11 @@ Read 23 Dec 2026: specification v2.1 (ocr.org.uk, 2026) and the June 2025 questi
   of two independent faults; arc and chord; histogram mean; flowchart for a microcontroller; surface-mount assembly; responsible sourcing; velocity ratio of a gearbox; pneumatic cylinder and
   lever; batch manufacture of a folded aluminium chassis.
 
+- **Audit against section 2e and appendices 5c and 5d, 24 Dec 2026** (spec v2.1): structures, mechanisms, electronics, sensors, programmable devices, networking, materials, processes, energy, quality,
+  risk, IP and project management are taught; 15 REVIEW.md items cover what is thin or missing (health and safety law, designers and movements, feasibility, ethical trade, user interfaces, projectiles, named
+  materials). Left out on purpose: section 2i (coursework marking) and the Fashion and Product Design content (not in this title), hands-on workshop skills (they need a workshop), and GCSE maths and science,
+  including Q = mcΔT, which the Physics and Maths courses teach. To know by heart (5c): E = stress/strain, stress, strain, pressure = F/A, f = 1/T, torque = Fd, F_x = F cos θ, F_y = F sin θ.
+
 ### Eduqas A Level Electronics (A490)
 Specification read again point by point 24 Dec 2026 (version 3, December 2024, eduqas.co.uk, by the Organizer with pdftotext): topic numbers C1.1 to C1.8 and
 C2.1 to C2.8 and the core topics are as the chapters give them. It asks for the diac circuit, bass and treble filters, PAM and PPM, Thévenin and
