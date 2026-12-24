@@ -161,26 +161,6 @@ Some tests break the part and some do not. **Destructive testing** (a tensile te
 
 For circuit boards, **automated optical inspection** (a camera) checks placement and solder, and **in-circuit testing** probes points on the board to check component values and connections.
 
-### Testing products in use
-
-Inspection asks whether a part was made right. A maker must also find out whether the whole product works in real life, for a long time. Take a laptop.
-
-- **Consumer trials:** real users are given prototypes and use them as they normally would. They show how people really handle the product, and faults that no test plan foresaw. They cannot cover a long life quickly, a few users may not be typical, and their opinions can differ from what they do.
-- **Virtual testing:** a computer model **simulates** (imitates) loads, heat, airflow or a drop, before anything is built. It is quick and cheap to change and shows where stress or temperature is high. It is only as good as its model and data, so it must be checked against real tests.
-- **Durability testing:** a rig repeats one action over and over, such as opening and closing the laptop's hinge thousands of times. It squeezes years of use into days and shows what wears out. It tests only the actions chosen, and speeding it up can change how parts heat or wear.
-
-These sit beside destructive and non-destructive testing: together they show what broke, what will wear and what users will do.
-
-### Engineering a lifespan
-
-A product's life does not end at the shop. An engineer who plans its **lifespan** also plans for:
-
-- **Product support:** instructions, software updates, repair help and a way for users to report faults.
-- **Spare parts:** parts that wear out, such as a battery, must be available and able to be fitted. UK rules made in 2021 require this for some appliances, as in [Safety, risk, reliability and ethics](#eng.safety).
-- **End of life:** how the product will be taken back, taken apart, reused or recycled. Screws instead of glue make this possible.
-
-Deciding these at the design stage costs far less than adding them later.
-
 ### Sampling instead of checking everything
 
 Testing every part is called 100% inspection. It is slow, costly, impossible for destructive tests, and tired people still miss faults. **Acceptance sampling** tests a sample and accepts or rejects the whole batch.
@@ -198,6 +178,26 @@ The number of faults \(X\) in the sample is binomial, \(X \sim \mathrm{B}(20, p)
 
 **Check.** A perfect plan would accept 2% batches always and 10% batches never. No sample can do that.
 :::
+
+### Testing products in use
+
+Inspection asks whether a part was made right. A maker must also find out whether the whole product works in real life, for a long time. Take a laptop.
+
+- **Consumer trials:** real users are given prototypes and use them as they normally would. They show how people really handle the product, and faults that no test plan foresaw. They cannot cover a long life quickly, a few users may not be typical, and their opinions can differ from what they do.
+- **Virtual testing:** a computer model **simulates** (imitates) loads, heat, airflow or a drop, before anything is built. It is quick and cheap to change and shows where stress or temperature is high. It is only as good as its model and data, so it must be checked against real tests.
+- **Durability testing:** a rig repeats one action over and over, such as opening and closing the laptop's hinge thousands of times. It squeezes years of use into days and shows what wears out. It tests only the actions chosen, and speeding it up can change how parts heat or wear.
+
+These sit beside destructive and non-destructive testing: together they show how strong a part is, what will wear out and what users will do.
+
+### Engineering a lifespan
+
+A product's life does not end at the shop. An engineer who plans its **lifespan** also plans for:
+
+- **Product support:** instructions, software updates, repair help and a way for users to report faults.
+- **Spare parts:** parts that wear out, such as a battery, must be available and able to be fitted. UK rules made in 2021 require this for some appliances, as in [Safety, risk, reliability and ethics](#eng.safety).
+- **End of life:** how the product will be taken back, taken apart, reused or recycled. Screws instead of glue make this possible.
+
+Deciding these at the design stage costs far less than adding them later.
 
 ## Variation: two kinds of cause
 

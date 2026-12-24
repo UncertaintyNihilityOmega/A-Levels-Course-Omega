@@ -393,9 +393,9 @@ A polymer with long coiled chains and a few cross-links, which can stretch to ma
 | ABS | thermosoftening | tough, good finish | device cases, toy bricks |
 | Nylon | thermosoftening | strong, low friction, wears well | gears, bearings, ropes |
 | Polycarbonate | thermosoftening | clear and very tough | safety visors, lamp lenses |
+| HIPS (high-impact polystyrene) | thermosoftening | tough for polystyrene, easy to vacuum form | fridge liners, signs, casings |
 | Epoxy resin | thermosetting | strong adhesive, holds fibres | glues, composite matrix (the material that holds the fibres), circuit boards |
 | Urea-formaldehyde | thermosetting | hard, insulating, stays solid when hot | plugs, sockets |
-| HIPS (high-impact polystyrene) | thermosoftening | tough for polystyrene, easy to vacuum form | fridge liners, signs, casings |
 | Polyester resin | thermosetting | cheap, cures at room temperature | glass-fibre boat hulls and panels |
 | Polyimide | does not melt | stays stable at soldering temperatures | flexible circuits, as in a camera |
 | Natural and silicone rubber | elastomer | large elastic stretch | tyres, seals, gaskets |

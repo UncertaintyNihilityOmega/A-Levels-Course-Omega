@@ -45,7 +45,7 @@ def _():
     f.text((X0 + X2) / 2, Y2 + 56, "x")
     ox, oy, L = 215, 75, 80; ex, ey = ox + L * cos(th), oy - L * sin(th)
     f.line(ox, oy, ex, ey, "c2 sw2", "ahs"); f.line(ox, oy, ex, oy, "ln thin", "ahs"); f.line(ex, oy, ex, ey, "ln thin", "ahs")
-    f.text(248, 52, "v"); f.text(255, 91, "v cos θ"); f.text(ex + 5, 66, "v sin θ", "tl", "start"); f.text(274, 69, "θ")
+    f.text(248, 52, "v"); f.text(255, 91, "v cos θ"); f.text(ex + 5, 66, "v sin θ", "tl", "start"); f.raw('<path class="ln thin" d="M249 75A34 34 0 0 0 246.9 63.4"/>'); f.text(258, 72.5, "θ")
     return f
 
 @fig("nesting", "The same 450 mm by 350 mm panels on a 2440 mm by 1220 mm sheet. Turning them decides how many fit; blank areas are waste.")

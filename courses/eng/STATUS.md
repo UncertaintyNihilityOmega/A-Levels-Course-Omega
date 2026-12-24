@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · FIX · OCR H404 audit: 15 items closed in eng.design, safety, quality, dynamics, materials, manufacturing, energy, micro (designers, feasibility, UI, system design, funding, consumer rights, safety law, fair trade, projectiles, materials, DFM and nesting, automation, product testing, eco rules, IDE); figures in data/eng.h404.figs.py; study times raised.
+Last: 2026-12-24 · REVIEW FINAL · H404 audit sections reviewed: all 15 items taught; fixes: nesting example and question (one way round; mixed layout gives 16 panels, 15.3% waste), projectile angle label, Fairphone claim, product-testing sections moved after sampling, 3 quiz questions, H404 revision map, overview hours (17 to 27 a week); facts verified and recorded in FACTS.md; 53/53 check and phone clean; one Next chain.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

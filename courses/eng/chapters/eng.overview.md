@@ -160,10 +160,10 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 
 | Chapter | What you learn | Needs first |
 |---|---|---|
-| [The design process](#eng.design) | brief, research, specification, ergonomics, decisions | [Drawings](#eng.drawings), [Selection](#eng.selection), [Statics](#eng.statics) |
+| [The design process](#eng.design) | brief, research, specification, ergonomics, decisions, great designers | [Drawings](#eng.drawings), [Selection](#eng.selection), [Statics](#eng.statics) |
 | [Manufacturing processes](#eng.manufacturing) | casting, forming, machining, joining, printing | [Materials](#eng.materials), [Drawings](#eng.drawings), [Selection](#eng.selection) |
 | [Quality, cost and production](#eng.quality) | capability, control charts, lean, costing | [normal distribution](#math.s1.normal), [sampling](#math.s2.sampling), [Manufacturing](#eng.manufacturing) |
-| [Safety, risk, reliability and ethics](#eng.safety) | hazards, reliability, failure analysis, ethics | [probability](#math.s1.prob), [Stress](#eng.stress), [Why things break](#eng.failure) |
+| [Safety, risk, reliability and ethics](#eng.safety) | hazards, safety law, reliability, failure analysis, ethics | [probability](#math.s1.prob), [Stress](#eng.stress), [Why things break](#eng.failure) |
 | [Your own engineering project](#eng.project) | plan, test, log and report a build | nothing |
 
 ### Next steps
@@ -197,7 +197,7 @@ If none of these fits, because you are simply curious or in your first term of A
 
 ### I start an engineering degree this year
 
-Twelve weeks before term, at about 17 to 24 hours a week. If you have less time, read the main sections and worked examples, and leave the stretch problems.
+Twelve weeks before term, at about 17 to 27 hours a week (weeks 4 and 5 are the longest). If you have less time, read the main sections and worked examples, and leave the stretch problems.
 
 | Week | Chapters |
 |---|---|
@@ -232,7 +232,7 @@ Work through the chapters alongside your school course, and finish with the guid
 | for coursework | [Your own project](#eng.project) |
 | before the exams | [Answering H404 papers](#eng.exam.design), then the mocks of [Paper 1](#eng.mock.h404a) and [Paper 2](#eng.mock.h404b), timed |
 
-Some chapters that others here need are left out because you need little of them: from [Dynamics](#eng.dynamics), only Newton's laws, kinetic energy, work, power and momentum, at GCSE level; from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
+Some chapters that others here need are left out because you need little of them: from [Dynamics](#eng.dynamics), only Newton's laws, kinetic energy, work, power and momentum, at GCSE level, and the section on projectiles; from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
 
 ### I take Eduqas Electronics
 

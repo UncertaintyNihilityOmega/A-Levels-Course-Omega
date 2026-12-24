@@ -289,7 +289,7 @@ An **electronic prototyping platform** is a ready-made microcontroller board wit
 4. **Debug** it: find and fix faults by watching what the program does. Printing values to the **serial monitor** (a window on the computer that shows what the board sends back) is the simplest way; some boards also let you pause the program and step through it line by line.
 :::
 
-Before you build anything, a **simulator** such as Tinkercad Circuits lets you draw the circuit, run the code and watch the LEDs and readings on screen. A wrong connection costs nothing there. A simulator is not the real board, though: noise, weak batteries, switch bounce and loose wires may not show up, so test on hardware too.
+Before you build anything, a **simulator** such as Tinkercad Circuits lets you draw the circuit, run the code and watch the LEDs and readings on screen. A wrong connection costs nothing there. A simulator is not the real board, though: electrical noise, weak batteries, loose wires and switch bounce (see "Debouncing" below) may not show up, so test on hardware too.
 
 ## Analogue inputs, functions and loops
 

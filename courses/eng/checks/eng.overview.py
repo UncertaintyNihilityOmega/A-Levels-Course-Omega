@@ -71,6 +71,6 @@ def hours(c):
     return (int(lo) + int(hi)) / 2
 weeks = [sum(hours(c) for c in re.findall(link, l)) for l in part("### I start").splitlines() if re.match(r"\| \d+ \|", l)]
 print("hours per week", weeks)
-assert len(weeks) == 12 and 17 <= min(weeks) and max(weeks) <= 24, weeks
-assert "about 17 to 24 hours a week" in paths
+assert len(weeks) == 12 and 17 <= min(weeks) and max(weeks) <= 27, weeks
+assert "about 17 to 27 hours a week" in paths
 print("ok")

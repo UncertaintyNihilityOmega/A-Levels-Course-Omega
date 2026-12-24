@@ -563,7 +563,7 @@ A launch speed \(v\) at angle \(\theta\) above the horizontal has a horizontal c
 :::
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 350 300" role="img" aria-label="A conveyor tilted upwards releases a part, which follows a curved path down into a bin. The drop h is measured from the release point to the top of the bin, and x is the horizontal distance travelled. A small triangle shows the launch velocity v at angle theta split into v cos theta horizontally and v sin theta vertically."><path class="ln thick" d="M6.8 75.7L50 60"/><path class="c1 sw2 dash" d="M50 60Q170.2 16.3 290.4 240"/><circle class="fi" cx="50" cy="60" r="4"/><path class="ln thick" d="M245 240L245 268 335 268 335 240"/><text class="tl" x="290" y="259" text-anchor="middle">bin</text><path class="ln-m thin dash" d="M50 68L50 240"/><text class="tl" x="58" y="160">h</text><path class="ln-m thin dash" d="M50 240L240 240"/><path class="ln thin" d="M50 280L290.4 280"/><path class="ln thin" d="M50 275L50 285"/><path class="ln thin" d="M290.4 275L290.4 285"/><text class="tl" x="170.2" y="296" text-anchor="middle">x</text><path class="c2 sw2" d="M215 75L290.2 47.6" marker-end="url(#ahs)"/><path class="ln thin" d="M215 75L290.2 75" marker-end="url(#ahs)"/><path class="ln thin" d="M290.2 75L290.2 47.6" marker-end="url(#ahs)"/><text class="tl" x="248" y="52" text-anchor="middle">v</text><text class="tl" x="255" y="91" text-anchor="middle">v cos θ</text><text class="tl" x="295.2" y="66">v sin θ</text><text class="tl" x="274" y="69" text-anchor="middle">θ</text></svg><figcaption>Parts leaving a tilted conveyor. Horizontal motion is steady and vertical motion has acceleration g; the time of flight links the two.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 350 300" role="img" aria-label="A conveyor tilted upwards releases a part, which follows a curved path down into a bin. The drop h is measured from the release point to the top of the bin, and x is the horizontal distance travelled. A small triangle shows the launch velocity v at angle theta split into v cos theta horizontally and v sin theta vertically."><path class="ln thick" d="M6.8 75.7L50 60"/><path class="c1 sw2 dash" d="M50 60Q170.2 16.3 290.4 240"/><circle class="fi" cx="50" cy="60" r="4"/><path class="ln thick" d="M245 240L245 268 335 268 335 240"/><text class="tl" x="290" y="259" text-anchor="middle">bin</text><path class="ln-m thin dash" d="M50 68L50 240"/><text class="tl" x="58" y="160">h</text><path class="ln-m thin dash" d="M50 240L240 240"/><path class="ln thin" d="M50 280L290.4 280"/><path class="ln thin" d="M50 275L50 285"/><path class="ln thin" d="M290.4 275L290.4 285"/><text class="tl" x="170.2" y="296" text-anchor="middle">x</text><path class="c2 sw2" d="M215 75L290.2 47.6" marker-end="url(#ahs)"/><path class="ln thin" d="M215 75L290.2 75" marker-end="url(#ahs)"/><path class="ln thin" d="M290.2 75L290.2 47.6" marker-end="url(#ahs)"/><text class="tl" x="248" y="52" text-anchor="middle">v</text><text class="tl" x="255" y="91" text-anchor="middle">v cos θ</text><text class="tl" x="295.2" y="66">v sin θ</text><path class="ln thin" d="M249 75A34 34 0 0 0 246.9 63.4"/><text class="tl" x="258" y="72.5" text-anchor="middle">θ</text></svg><figcaption>Parts leaving a tilted conveyor. Horizontal motion is steady and vertical motion has acceleration g; the time of flight links the two.</figcaption></figure>
 :::
 
 :::eg Parts leave a horizontal conveyor at \(1.5\,\mathrm{m\,s^{-1}}\), 0.80 m above the top of a bin. Find the time of flight and how far out they land.
@@ -587,7 +587,7 @@ Rearranged, \(4.905t^2 - 0.684t - 0.60 = 0\), so \(t = \dfrac{0.684 + \sqrt{0.68
 
 **Decision.** Put the middle of the opening about 0.80 m from the end of the belt, with a wide enough mouth: parts slide and bounce, so real landing spots spread.
 
-**Check.** The tilted belt throws the parts further than the flat one (0.801 m against 0.606 m), partly because it is faster and partly because they rise first.
+**Check.** The tilted belt throws the parts further than the flat one (0.801 m against 0.606 m) although the drop is smaller, partly because it is faster and partly because they rise first.
 :::
 
 :::formula Launch and landing at the same height
@@ -726,6 +726,13 @@ The second derivative is positive, so this is a minimum: driving slower than abo
 :::
 
 :::quiz
+? Two parts leave the end of a level belt at the same moment, one at 1 m/s and one at 3 m/s. Ignoring air resistance, which reaches the floor first?
+- the faster one, because it covers more ground
+- the slower one, because its path is shorter
++ neither: they land at the same time
+- it depends on their masses
+> Both start with no vertical velocity and fall with acceleration g, so the time is the same. The faster one lands three times as far out.
+
 ? A crate is pushed across a floor and then released while still moving. Which forces act on it afterwards?
 + Weight, normal force and friction
 - Weight, normal force, friction and a forward force

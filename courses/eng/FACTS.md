@@ -197,6 +197,19 @@ No verified price table: a question that needs a price gives it in the question 
 - **Vacuum flask**: James Dewar first showed it at the Royal Institution on Christmas Day 1892; silvering came later (Royal Institution).
 - Offshore wind produced a record 52 TWh, 17.7% of UK generation, in 2025 (DUKES 2026).
 
+### H404 audit sections (checked 24 December 2026)
+Opened by the Writer only, not re-read in the review: 1974 Act s.2 and s.7, 1999 Regulations reg. 3, the COSHH page, the Consumer Rights Act, Vitsoe's ten principles (site down). Bauhaus, Rams, Dyson, Fairphone, D3O and the "before" time at Ford were checked from search extracts of the pages named.
+- **Safety law**: Health and Safety at Work etc. Act 1974, employer s.2, employee s.7 (legislation.gov.uk/ukpga/1974/37/section/2 and /7); risk assessment and employees reporting dangers, Management Regulations 1999 reg. 3 and 14 (legislation.gov.uk/uksi/1999/3242/regulation/3 and /14); PPE loss or defect reported, 1992 Regulations reg. 11 (legislation.gov.uk/uksi/1992/2966/regulation/11); machines maintained and any log kept up to date, PUWER 1998 reg. 5 (legislation.gov.uk/uksi/1998/2306/regulation/5); COSHH steps (hse.gov.uk/coshh/basics/whatdo.htm).
+- **UKCA and CE**: Great Britain still recognises CE "alongside or in place of" UKCA for many products; both marks show that the manufacturer *believes* the product meets the rules (gov.uk/guidance/using-the-ukca-marking, updated 21 August 2026).
+- **Consumer Rights Act 2015**: satisfactory quality, fit for purpose, as described (legislation.gov.uk/ukpga/2015/15/part/1/chapter/2). **ETI Base Code**: nine points (ethicaltrade.org/eti-base-code).
+- **Plastic Packaging Tax**: under 30% recycled plastic; £223.69 a tonne from 1 April 2025, **£228.82 from 1 April 2026**, £236.56 from 1 April 2027 (gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax).
+- **Boiler Upgrade Scheme** (England and Wales): £7,500 for an air or ground source heat pump; £1,500 more (£9,000) until March 2027 where oil or LPG heats the home and there is no mains gas; £2,500 air-to-air; £5,000 biomass (gov.uk/apply-boiler-upgrade-scheme/what-you-can-get). Always give the year.
+- **Arts and Crafts**: Exhibition Society founded in London, 1887 (vam.ac.uk/articles/arts-and-crafts-an-introduction). **Bauhaus**: Weimar 1919 (Gropius), Dessau 1925, Berlin 1932, closed 1933 under Nazi pressure (metmuseum.org/essays/the-bauhaus-1919-1933); Breuer's tubular steel chair 1925 or 1926 by source: say "mid-1920s".
+- **Ford**: moving line at Highland Park, 1913; Model T $825 in 1908, $260 in 1925; built in ninety minutes; $5 day to keep workers (corporate.ford.com/articles/history/moving-assembly-line.html). Before: about 12½ hours; 93 minutes by early 1914 (thehenryford.org/explore/blog/ford-methods-and-the-ford-shops).
+- **Dieter Rams**: joined Braun 1955, head of design from 1961 (designmuseum.org/designers/dieter-rams); SK 4 with Hans Gugelot, 1956, and 606 shelving, 1960 (vitsoe.com/us/about/dieter-rams; the Design Museum gives 1959 for the 606); ten principles (vitsoe.com/gb/about/good-design).
+- **Dyson**: 5,127 prototypes is the company's own figure (dyson.com); DC01 on sale 1993. **Fairphone**: first Fairtrade gold supply chain in consumer electronics, Fairphone 2, January 2016, by its own account; mass balance, so the gold in a given phone is not guaranteed to be Fairtrade (fairphone.com/stories/how-we-got-fairtrade-certified-gold-in-the-fairphone-2-supply-chain).
+- **Motion control gel**: D3O is rate-sensitive: soft when moved slowly, stiff in a fast impact (explainthatstuff.com/energy-absorbing-materials.html).
+
 ## Syllabus learning outcomes
 Generated from packages/*.md by data/outcomes.py (run it after changing a package's outcomes).
 <!-- outcomes -->

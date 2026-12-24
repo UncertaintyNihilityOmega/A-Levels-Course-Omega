@@ -585,7 +585,7 @@ Find the specification section on the left and revise the chapters on the right.
 | H404 section | Chapters to revise |
 |---|---|
 | 1 Identifying requirements | [The design process](#eng.design) |
-| 2 Learning from existing products and practice | [The design process](#eng.design) |
+| 2 Learning from existing products and practice | [The design process](#eng.design) (designers and movements, life cycle, marketing) |
 | 3 Implications of wider issues | [Energy systems and sustainability](#eng.energy), [Safety, risk, reliability and ethics](#eng.safety), [Choosing a material](#eng.selection), [The design process](#eng.design) |
 | 4 Design thinking and communication | [Engineering drawings and tolerances](#eng.drawings), [The design process](#eng.design) |
 | 5 Material and component considerations | [Materials: structure and properties](#eng.materials), [Choosing a material](#eng.selection), [Manufacturing processes](#eng.manufacturing) |
@@ -594,10 +594,10 @@ Find the specification section on the left and revise the chapters on the right.
 | 6 Technical understanding: electronics and control | [Circuit analysis](#eng.electrical) (Ohm's law, power), [Electronics](#eng.electronics), [Op-amps](#eng.opamps) (amplifiers), [Motors](#eng.motors), [Signals](#eng.signals), [Sensors and actuators](#eng.sensors), [Control systems](#eng.control) |
 | 6 Technical understanding: programmable systems and smart materials | [Microcontrollers](#eng.micro), [Materials](#eng.materials) |
 | 7 Manufacturing processes and techniques | [Manufacturing processes](#eng.manufacturing), [Quality, cost and production](#eng.quality), [Drawings and tolerances](#eng.drawings), [The design process](#eng.design) for models |
-| 8 Viability of design solutions | [The design process](#eng.design), [Quality, cost and production](#eng.quality), [Why things break](#eng.failure) |
+| 8 Viability of design solutions | [The design process](#eng.design) (specification, feasibility study), [Quality, cost and production](#eng.quality) (testing products in use), [Why things break](#eng.failure) |
 | 9 Health and safety | [Safety, risk, reliability and ethics](#eng.safety), [AC circuits and power](#eng.acpower) |
 | maths used throughout | [The engineer's maths toolkit](#eng.maths), [Units, dimensions and estimation](#eng.units) |
-| science formulae the specification lists (force, work, kinetic energy, momentum, power) | [Dynamics](#eng.dynamics) |
+| science formulae the specification lists (force, work, kinetic energy, momentum, power) and projectiles | [Dynamics](#eng.dynamics) |
 
 For mixed practice without topic labels, use [Mixed problems: structures, machines and materials](#eng.problems). For real questions, work through OCR's published past papers and mark them with its mark schemes.
 

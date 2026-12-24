@@ -603,7 +603,7 @@ A smartphone is a good example. Making it where large specialist factories and l
 Trading arranged so that producers and workers, mainly in poorer countries, get a fairer price and decent conditions.
 :::
 
-The **Fairtrade** mark certifies some products. Its producers get at least a minimum price, which protects them when the market price falls, and an extra sum (the **premium**) that they decide together how to spend, for example on a school or better equipment. The phone maker Fairphone set up the first supply of Fairtrade gold for consumer electronics, for the gold in its phones.
+The **Fairtrade** mark certifies some products. Its producers get at least a minimum price, which protects them when the market price falls, and an extra sum (the **premium**) that they decide together how to spend, for example on a school or better equipment. In 2016 the phone maker Fairphone set up what it calls the first supply chain of Fairtrade gold for consumer electronics.
 
 :::def Ethical Trading Initiative (ETI)
 An alliance of companies, trade unions and non-governmental organisations (such as charities) whose Base Code sets out how workers in a supply chain should be treated. (H404 calls it the Ethical Trade Initiative.)
@@ -831,6 +831,13 @@ A: (a) \(R = 1 - (1 - e^{-\lambda t})^2 = 2e^{-\lambda t} - e^{-2\lambda t}\) [M
 + 0.02
 - 0.15
 > Both must happen: 0.1 × 0.2. 0.28 is the OR result.
+
+? Which is a legal duty of an employee, rather than of the employer?
+- providing machines that are safe to use
+- paying for the protective equipment needed
++ telling the employer about a serious danger
+- carrying out the workplace risk assessment
+> Employees take care, use what is provided as trained and report dangers. Safe machines, free PPE and risk assessments are the employer's duties.
 
 ? A valve on a fuel line closes when its power is lost. This is an example of
 - defence in depth

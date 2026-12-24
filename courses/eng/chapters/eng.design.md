@@ -1008,6 +1008,13 @@ A: (a) \(T_A = 5w_c + w_e + 28 + 20\) and \(T_B = 3w_c + 4w_e + 28 + 16\) [M1], 
 - always creates a tie
 > Both totals change by the same amount, so their difference stays the same.
 
+? A lamp sells for £20. Materials and packaging cost £12 a lamp, and tooling costs £400. How many must be sold to break even?
+- 20
+- 33
++ 50
+- 80
+> Each lamp leaves £8 towards the tooling: 400 ÷ 8 = 50. Dividing by £20 forgets that each lamp costs money to make.
+
 ? Users ask for a suitcase that stands more steadily and the firm designs one. This is
 - technology push
 - planned obsolescence
@@ -1054,7 +1061,7 @@ A: (a) \(T_A = 5w_c + w_e + 28 + 20\) and \(T_B = 3w_c + 4w_e + 28 + 16\) [M1], 
 - Feasibility study: can it be made and sold? Check performance, difficulty, stock, cost and profit, time, demand, rivals, promotion and packaging.
 - Aesthetics: form, colour, texture, proportion, finish. Controls: group, order of use, size and spacing, feedback, consistent symbols, not colour alone.
 - System design: user interface, data, process. Shared cloud CAD gives version control, simultaneous work and comments.
-- Cases: Arts and Crafts (honest handwork), Bauhaus (art with industry), Ford (moving line), Rams (less but better), Dyson (cyclone, prototypes).
+- Cases: Arts and Crafts (honest handwork), Bauhaus (art with industry), Ford (moving line), Rams (as little design as possible, made to last), Dyson (cyclone, prototypes).
 - Consumer Rights Act 2015: satisfactory quality, fit for purpose, as described.
 :::
 

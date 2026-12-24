@@ -115,4 +115,5 @@ eq("dmaic", 50000 * 6200 / 1e6, 310)
 # feasibility lamp, bike light practice
 eq("margin", 24 - 9.50 - 1.50, 13); eq("be lamp", 1040 / 13, 80); eq("profit 150", 150 * 13 - 1040, 910); eq("loss 60", 1040 - 60 * 13, 260)
 eq("bike 500", 500 * (12 - 7) - 3000, -500); eq("bike be", 3000 / (12 - 7), 600)
+eq("quiz be", 400 / (20 - 12), 50)
 print("ok")
