@@ -56,7 +56,7 @@ The other phrases work the same way. In an **adjective phrase** the words around
 Writers put much of their information into noun phrases, because a noun can carry words on both sides.
 
 - **Pre-modification** comes before the head: determiner, adjectives and noun modifiers. ***that rusty iron** gate*.
-- **Post-modification** comes after the head: a prepositional phrase, a relative clause or a participle. *gate **at the end of the lane**; gate **that nobody locks**; gate **hanging on one hinge***.
+- **Post-modification** comes after the head: a prepositional phrase, a relative clause (one that describes a noun) or an *-ing* or *-ed* clause. You will meet both kinds of clause below. *gate **at the end of the lane**; gate **that nobody locks**; gate **hanging on one hinge***.
 
 :::eg Building a noun phrase
 Start with the head and add one layer at a time.
@@ -69,7 +69,7 @@ Start with the head and add one layer at a time.
 6. *the rusty iron gate at the end of the lane that nobody locks* (relative clause)
 
 **Step 1: find the head.** Everything here points back to *gate*.
-**Step 2: check with replacement.** The whole group of words can be *it*: *I pushed it open.* So it is one phrase, although it is fifteen words long.
+**Step 2: check with replacement.** The whole group of words can be *it*: *I pushed it open.* So it is one phrase, although it is thirteen words long.
 **Step 3: ask what the length does.** A long noun phrase slows the reader and piles detail around one object, so the gate feels important before anything happens to it.
 :::
 
@@ -286,8 +286,9 @@ Two principles run the whole system.
 
 | Device | What happens | Example |
 |---|---|---|
-| Fronting | part moved to the start | *In the corner stood an umbrella.* |
-| Inversion | verb before subject | *Never have I been so wrong.* |
+| Fronting | part moved to the start | *That song I have never liked.* |
+| Inversion | verb or auxiliary before subject | *Never have I been so wrong.* |
+| Both together | part moved, then verb before subject | *In the corner stood an umbrella.* |
 | *It*-cleft | *It was X who/that …* | *It was the dog that found her.* |
 | *Wh*-cleft | *What … was …* | *What she wanted was sleep.* |
 | Parallelism | the same shape repeated | *We came, we saw, we paid.* |
@@ -340,7 +341,7 @@ Look what happens when the rank is swapped. *Although the roof leaked, the rent 
 We tried and we asked and we waited and we tried again. We were told no.
 :::
 
-**So what?** Four main clauses, coordinated with *and*, treat each effort as equal and make the repetition feel tiring. Then a short simple sentence, ‘We were told no’, stands alone, and its passive hides who said no.
+**So what?** Four main clauses, coordinated with *and*, treat each effort as equal and make the repetition feel tiring. Then a short simple sentence, ‘We were told no’, stands alone. It does not say *The head told us no*: the people who were told have become the subject, and whoever told them has disappeared. This form is called the **passive**, and [Verbs](#englang.f.verbs), the next chapter, teaches it.
 
 ## Sentences in action
 
@@ -373,7 +374,7 @@ Text C is a single sentence. Its main clause, ‘Mara knew who it was’, comes 
 :::eg Why did the writer choose simple sentences?
 **Weak.** *The writer uses short sentences to build tension.* This would fit any thriller.
 
-**Better.** In Text B each simple sentence delivers one new fact: the torch is stuck, then the noise is ‘enormous’. Because no subordinate clause explains how one leads to the next, the reader, like Mara, has to make the connections herself, and cannot see beyond the next step.
+**Better.** In Text B each simple sentence delivers one new fact: the drawer sticks, then the noise is ‘enormous’. Because no subordinate clause explains how one leads to the next, readers, like Mara, have to make the connections themselves, and cannot see beyond the next step.
 :::
 
 :::text Text D: a politician's apology after a bus route was cut, for this course

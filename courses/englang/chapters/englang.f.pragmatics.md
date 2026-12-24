@@ -223,7 +223,7 @@ An action performed by saying something, such as promising, warning, requesting,
 Austin separated three things that happen when you speak. The figure shows them for one sentence.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 300" role="img" aria-label="Three layers of one sentence, It is cold in here, shown as three boxes joined downwards by arrows. First layer, what is said: a report about the temperature. Second layer, what is meant: please shut the window. Third layer, what is done: a request is made, and the window may be shut."><text class="tb" x="170" y="22" text-anchor="middle">"It's cold in here."</text><g><rect class="fp ln" x="20" y="36" width="300" height="56" rx="6"/><rect class="fm s-acc sw2" x="20" y="132" width="300" height="56" rx="6"/><rect class="fp ln" x="20" y="228" width="300" height="56" rx="6"/></g><path class="ln" d="M170 96 L170 122" marker-end="url(#ah)"/><path class="ln" d="M170 192 L170 218" marker-end="url(#ah)"/><g text-anchor="middle"><text class="tb" x="170" y="58">What is said</text><text class="tl" x="170" y="78">a report about the temperature</text><text class="tb" x="170" y="154">What is meant</text><text class="tl" x="170" y="174">please shut the window</text><text class="tb" x="170" y="250">What is done</text><text class="tl" x="170" y="270">a request, which may get the window shut</text></g></svg><figcaption>One sentence, three layers. A listener who stops at the first layer agrees that it is chilly and does nothing.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 300" role="img" aria-label="Three layers of one sentence, It is cold in here, shown as three boxes joined downwards by arrows. First layer, what is said: a report about the temperature. Second layer, what is meant and done: a request, please shut the window. Third layer, what it brings about: your friend shuts the window."><text class="tb" x="170" y="22" text-anchor="middle">"It's cold in here."</text><g><rect class="fp ln" x="20" y="36" width="300" height="56" rx="6"/><rect class="fm s-acc sw2" x="20" y="132" width="300" height="56" rx="6"/><rect class="fp ln" x="20" y="228" width="300" height="56" rx="6"/></g><path class="ln" d="M170 96 L170 122" marker-end="url(#ah)"/><path class="ln" d="M170 192 L170 218" marker-end="url(#ah)"/><g text-anchor="middle"><text class="tb" x="170" y="58">What is said</text><text class="tl" x="170" y="78">a report about the temperature</text><text class="tb" x="170" y="154">What is meant and done</text><text class="tl" x="170" y="174">a request: please shut the window</text><text class="tb" x="170" y="250">What it brings about</text><text class="tl" x="170" y="270">your friend shuts the window</text></g></svg><figcaption>One sentence, three layers. A listener who stops at the first layer agrees that it is chilly and does nothing.</figcaption></figure>
 :::
 
 | Austin's term | Plain meaning | In the figure |
@@ -301,9 +301,7 @@ An act that endangers either wish is a **face-threatening act**. A criticism thr
 
 According to the theory, the choice depends on three things: the **social distance** between the people, their relative **power**, and the **size of the imposition**. You can ask a close friend for a pen with *Pen?* You would not ask a stranger for a lift in one word.
 
-:::def Hedge
-A word or phrase that softens what is said, such as *perhaps*, *sort of*, *I was just wondering* or *if that's all right*.
-:::
+You met [hedging](#englang.f.verbs) as a way of sounding less sure. Here a **hedge** (*sort of*, *I was just wondering*, *if that's all right*) does a second job: it makes the act itself smaller, so that the listener feels less pushed.
 
 :::warn Politeness is not good manners
 In this theory, politeness means any language that manages face. A teasing insult between friends can be positive politeness, because it shows that the two are close enough to survive it. A very formal *please* said slowly to a brother can be hostile, because it pushes him to a distance.
@@ -389,7 +387,7 @@ A **transcript** is speech written down as it was said. It has no capital letter
 | `[italics]` | a paralinguistic feature: a sound or gesture that goes with the talk, such as laughing |
 | `<italics>` | contextual information: what is happening |
 
-:::text Text A: a transcript written for this course, of Tayo, aged 15, talking to their aunt Bisi in the kitchen on a Friday evening
+:::text Text A: a transcript written for this course, of Tayo, aged 15, talking to their aunt Bisi in the kitchen on a Thursday evening
 | Line | Speaker | Words |
 |---|---|---|
 | 1 | Tayo | auntie (.) you look really (.) <u>rest</u>ed today ↗ |
@@ -539,7 +537,7 @@ On Paper 3 you analyse a transcript of a child and others talking, and turn-taki
 
 ## Practice
 
-The extracts were written for this course.
+The extracts were written for this course. As before, AO1 beside an answer marks understanding of the text, and AO3 marks analysis of how its language works.
 
 :::text Extract 1: a sign in a café window
 We've missed you. Your usual table is waiting. Why not make today the day?

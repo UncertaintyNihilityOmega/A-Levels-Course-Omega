@@ -452,7 +452,7 @@ Look at *ten boys*: /n/ is alveolar, but the lips are already closing for the bi
 **photography**: pho-TO-gra-phy. The stress moves to the second syllable: **/fətɒgrəfɪ/**. Now the first syllable is weak (schwa instead of /əʊ/), the second is strong (/ɒ/) and the third is weak (schwa instead of /ɑː/). One word family, three vowel changes, all because the stress moved.
 :::
 
-One honest detail. The last vowel of *happy*, *city* or *photography* sits between /iː/ and /ɪ/. Dictionaries often write it with a plain i, which the printed table does not have. In this course we write /ɪ/, and /iː/ is also a fair choice. In an exam, use the printed symbols and be consistent.
+One honest detail. The last vowel of *happy*, *city* or *photography* was /ɪ/ in traditional RP. Most speakers today use a sound closer to /iː/, but short. Modern dictionaries write it with a plain i, without the length mark, and the printed table has no such symbol. So this course always writes the traditional /ɪ/: /hæpɪ/, /sɪtɪ/. If /iː/ is closer to what you hear, it is a fair choice too. Use the printed symbols and be consistent.
 
 :::warn Five traps that catch almost everyone
 - There is no **/c/**, **/x/** or **/q/** in the table. *Cat* begins with /k/, *fox* ends with /ks/, *queen* begins with /kw/.
@@ -528,7 +528,7 @@ Name the sound, quote a few words, then connect the **feel of the sound** to **w
 
 | Feature in Text A | Evidence | What the sound does with the meaning |
 |---|---|---|
-| Sibilance | ‘hissing softly as it slid’ | The repeated /s/ lets us hear steam and the smooth slide of the train leaving |
+| Sibilance | ‘hissing softly as it slid’ | The repeated /s/ lets us hear escaping air and the smooth slide of the train leaving |
 | Onomatopoeia | ‘buzzed’, ‘clinked’ | The carriage is so quiet that small noises stand out |
 | Repetition and rhythm | ‘A bottle rolled, clinked, rolled again’ | The rhythm repeats like the bottle's movement, back and forth |
 | Alliteration | ‘the bakery, the bus shed, the big dark bridge’ | The repeated /b/ at the start of the words ties the sights into one list, ticked off as the train passes |
@@ -553,7 +553,7 @@ The label is right, but it says nothing about this text.
 Now there is a meaning, but the link from sound to sadness is only claimed.
 
 **Strong**
-> After the bangs and clatters of the town, the sentence slows: the long glide /əʊ/ repeats in ‘slow, low moan’, so the reader has to linger on each word. That drawn-out sound, joined to ‘moan’, a word we use for pain or complaint, makes the moorland feel empty and suggests that the journey has turned from excitement to loneliness.
+> After the bridge that ‘banged and clattered’, the sentence slows: the long glide /əʊ/ repeats in ‘slow, low moan’, so the reader has to linger on each word. That drawn-out sound, joined to ‘moan’, a word we use for pain or complaint, makes the moorland feel empty and suggests that Tariq, with the last of the town gone, is now alone.
 
 It names the sound, shows how it affects the reading, ties it to word meaning, and places it in the structure of the paragraph.
 :::
@@ -690,7 +690,7 @@ Q: *thin* and *tin*
 A: /θɪn/ and /tɪn/. /θ/ and /t/: both voiceless; **manner** changes (fricative to plosive) and **place** changes (dental to alveolar).
 :::
 
-Now three short texts, each written for this course.
+Now three short texts, each written for this course. In the answers you will see a label such as AO3. Cambridge marks by **assessment objectives**: AO1 is showing that you understand a text, and AO3 is analysing how its language makes meaning. The label shows where an answer does that. You need no more than this until [Analysing texts](#englang.analysis).
 
 :::text Extract 1: from an advert for a breakfast cereal
 Crunch into Cracklewheat: crisp, toasted clusters that crackle in the bowl and snap between your teeth.

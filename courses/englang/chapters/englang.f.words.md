@@ -59,7 +59,7 @@ A word class with a fairly fixed, small set of members that carry grammar more t
 | Auxiliary | closed | helps a main verb | *is, has, will, might* |
 | Interjection | closed | a cry outside the grammar of the sentence | *oh, ouch, wow* |
 
-*Phrase* and *clause* are bigger groups of words, taught in [Phrases, clauses and sentences](#englang.f.sentences).
+Two terms from later appear in this chapter. A **noun phrase** is a noun together with the words that belong to it: *the old red bus*. A **clause** is a group of words built around a verb: *because it rained*. Both are taught fully in [Phrases, clauses and sentences](#englang.f.sentences).
 
 :::text Extract 1: a message posted in a street group
 Your son is a thief. He took my daughter's bike and left it in the river.
@@ -105,7 +105,7 @@ The tests work best together. One test alone can mislead you.
 
 The same thing happens with *round* and *water*.
 
-| Sentence | Class of the underlined-in-bold word | Test |
+| Sentence | Class of the word in bold | Test |
 |---|---|---|
 | *Another **round** of applause* | noun | follows *another*; could be plural |
 | *A **round** table* | adjective | before a noun; *a very round table* |
@@ -265,6 +265,18 @@ English pronouns change shape for **person**, **number** and **case**.
 | 1st plural | *we* | *us* | *ours* | *our* |
 | 3rd plural | *they* | *them* | *theirs* | *their* |
 
+These are the **personal** and **possessive** pronouns. There are five other kinds, and later chapters use their names.
+
+| Kind | Examples | In a sentence |
+|---|---|---|
+| **Reflexive** | *myself, herself, themselves* | *She taught **herself**.* |
+| **Demonstrative** | *this, that, these, those* | ***That** is mine.* |
+| **Indefinite** | *someone, nobody, everything* | ***Nobody** answered.* |
+| **Interrogative** | *who, what, which* | ***Who** called?* |
+| **Relative** | *who, which, that, whose* | *the baker **who** called* |
+
+A **relative pronoun** does two jobs at once: it stands for the noun before it (*the baker*) and joins a clause that describes that noun.
+
 ### Three pronoun choices worth noticing
 
 **Inclusive and exclusive *we*.** *We* can include the listener (*We can fix this together*) or leave the listener out (*We have decided your fees will rise*). The word is the same. A politician who moves from the first *we* to the second without warning carries the listener's agreement across a line.
@@ -312,7 +324,7 @@ The van was still there on Friday. He had been told not to look, so you can gues
 A word that stands before a noun or pronoun and links it to the rest of the sentence, showing place, time or another relation: *in the drawer, after lunch, a cup of tea*.
 :::
 
-Prepositions seem small, but they carry relationships: *a letter **to** the council* is not *a letter **from** the council*. Many also act as parts of **phrasal verbs**, where the small word changes the verb's meaning: *give **up***, *look **after***. In *give up smoking*, *up* does not link to a place; it belongs to the verb.
+Prepositions seem small, but they carry relationships: *a letter **to** the council* is not *a letter **from** the council*. Many also act as parts of **phrasal verbs**, where the small word changes the verb's meaning: *give **up***, *look **after***. In *give up smoking*, *up* does not link to a place; it belongs to the verb. Many grammars call such a word a **particle**.
 
 :::def Conjunction
 A word that joins words, phrases or clauses.
@@ -456,7 +468,7 @@ The verbs of Text C are ‘Pack’, ‘Strap’, ‘Go’, ‘Climb’, ‘squee
 
 Now ask what each sells.
 
-- **Text C sells a life.** It is full of commands and of actions that happen to someone. The bag is shown in use, being squeezed, dropped and washed. The buyer pictures themselves moving, and the bag comes along. The testing verbs (‘stitched’, ‘tested’, ‘dropped’) are evidence that it is tough.
+- **Text C sells a life.** It is full of commands, which make the reader the one who acts. The bag is shown in use, being zipped, dropped and washed. The buyer pictures themselves moving, and the bag comes along. The testing verbs (‘stitched’, ‘tested’, ‘dropped’) are evidence that it is tough.
 - **Text D sells an object, and a taste.** It lines up qualities for you to admire, as in a shop window. It never says what you would do with it except carry a laptop. The adjectives ask you to feel that you are a person of taste: ‘Elegant yet practical’.
 
 Neither is better in general. Ask who is reading. Text C speaks to someone who wants a tool and is impatient. Text D speaks to someone choosing a thing to be seen with.
@@ -481,9 +493,11 @@ Good morning. Here is the forecast for the coast. A band of heavy rain will cros
 
 Before you read on, find two adverbs of time, two auxiliaries and one sentence adverb.
 
-- Adverbs of time: ‘early’, ‘today’, ‘Tonight’, ‘Tomorrow’.
-- Auxiliaries: ‘will’, ‘may’, ‘should’, ‘have’, ‘could’.
+- Adverbs of time: ‘early’, ‘today’, ‘Tonight’.
+- Auxiliaries: ‘will’, ‘may’, ‘should’, ‘have’, ‘could’, ‘are’ (in ‘are travelling’).
 - Sentence adverb: ‘frankly’, the forecaster's friendly aside.
+
+Did you list ‘Tomorrow’? In ‘Tomorrow looks calmer’ it is the subject: it says **what** looks calmer, and *the day* could take its place. Here it is a **noun**. In *We leave tomorrow* it would be an adverb, because it says when. The sentence decides, as always.
 
 The auxiliaries matter. ‘will cross’ sounds sure, ‘may bring’ and ‘could reach’ sound less sure, and ‘should have moved’ is an expectation. A forecast that admits how sure it is can be trusted more than one that sounds certain about everything. [Verbs](#englang.f.verbs) teaches this.
 

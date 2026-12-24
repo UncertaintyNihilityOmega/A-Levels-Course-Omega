@@ -1,18 +1,18 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · WRITE P6 · englang.directed + englang.compare (checks and phone pass); widget lang-markit (engine + set compare1; probe clean, every button pressed by script); reviewer: judge the four level answers and the four widget levels; notes at end of packages/P6.md
+Last: 2026-12-24 · REVIEW P1, P2, P3, P4 · 4 items; fixed facts, counts and labels in all 10 chapters, two figures, glosses for terms used early; theories sourced in FACTS.md; rules added to COURSE.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
 - LEAD: done 2026-12-24
-- P1: written 2026-12-24
-- P2: written 2026-12-24
-- P3: written 2026-12-24
-- P4: written 2026-12-24
+- P1: reviewed 2026-12-24
+- P2: reviewed 2026-12-24
+- P3: reviewed 2026-12-24
+- P4: reviewed 2026-12-24
 - P5: written 2026-12-24
 - P6: written 2026-12-24
-- P7: open
-- P8: open
+- P7: writing 2026-12-24
+- P8: writing 2026-12-24
 - P9: open
 - P10: open
 - P11: open

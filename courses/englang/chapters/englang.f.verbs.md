@@ -198,7 +198,7 @@ We have been asking for new floodlights for three years. Last winter one of them
 
 ## Voice
 
-:::def Voice
+:::def Voice (active and passive)
 The choice between the active, where the subject does the action, and the passive, where the subject receives it.
 :::
 
@@ -363,7 +363,7 @@ Scientists hedge because evidence has limits (*These results suggest...*). Polit
 **Library rules** You must sign in at the desk. You must not eat near the computers. You should return books to the trolley, not the shelf. You ought to keep your voice low. You may use your phone for research. You can borrow up to six books. You might like to join the reading club on Fridays. Late returns will be fined. Staff shall have the final word on lost property.
 :::
 
-**So what?** Read the modals from top to bottom and you watch the sheet relax. ‘must’ and ‘must not’ are rules; ‘should’ and ‘ought to’ are advice; ‘may’ and ‘can’ are permissions; ‘might like to’ is an invitation. Then it tightens again: ‘will be fined’ states a consequence as certain, and ‘shall’ sounds formal and legal. One sheet, seven strengths: a reader learns which rules they can bend.
+**So what?** Read the modals from top to bottom and you watch the sheet relax. ‘must’ and ‘must not’ are rules; ‘should’ and ‘ought to’ are advice; ‘may’ and ‘can’ are permissions; ‘might like to’ is an invitation. Then it tightens again: ‘will be fined’ states a consequence as certain, and ‘shall’ sounds formal and legal. One sheet, eight modal verbs: a reader learns which rules they can bend.
 
 ## Conditionals
 
@@ -540,7 +540,7 @@ A: *Was written off* (past simple passive) places the judgement in August. *Had 
 > It is *has* + past participle, linking the event to now.
 
 ? Which is passive?
-- *The team was thrilled.*
+- *The team was ready.*
 - *The team was singing.*
 + *The team was beaten.*
 - *The team was here.*

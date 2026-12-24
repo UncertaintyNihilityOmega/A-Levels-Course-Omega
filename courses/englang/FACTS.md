@@ -187,6 +187,17 @@ capital letters, no apostrophes and no punctuation (*its*, *dont*).
 - Pure vowels: iː *beat* · ɪ *bit* · e *bet* · æ *bat* · ʌ *cup* · ɑː *car* · ɒ *pot* · ɔː *port* · ə *about* · ɜː *bird* · ʊ *book* · uː *food*
 - Diphthongs: eɪ *day* · aɪ *time* · ɔɪ *boy* · aʊ *cow* · əʊ *boat* · ɪə *ear* · eə *air* · ʊə *cure*
 
+## Facts for pragmatics, discourse and voice (checked 24 Dec 2026)
+- Grice, "Logic and Conversation" (**1975**): cooperative principle; maxims of quantity, quality, relation, manner; flouting gives implicature; implicatures can be cancelled (SEP Implicature).
+- Austin, *How to Do Things with Words* (**1962**, after his death; lectures at Harvard 1955): what is said, what is done in saying it, what it brings about (SEP Speech Acts).
+  Searle, *Speech Acts* (**1969**); five classes (**1975**): assertives (also representatives), directives, commissives, expressives, declarations (SEP).
+- Goffman, "On Face-Work", *Psychiatry* 18(3) (**1955**). Brown and Levinson, *Politeness* (**1987**, CUP; first version 1978 in Goody's collection): positive and negative face, five
+  strategies, weight = distance, power, imposition. Critics: Matsumoto (1988) and Ide (1989), too centred on the individual for Japanese (WP Politeness theory).
+- Sacks, Schegloff and Jefferson, turn-taking, *Language* 50(4) (**1974**) (Project MUSE). Malinowski: phatic communion (**1923**, supplement to Ogden and Richards).
+- Halliday and Hasan, *Cohesion in English* (**1976**): reference, substitution, ellipsis, conjunction, lexical cohesion; exophoric reference is not itself cohesive.
+- Iser, implied reader (German **1972**, English **1974**; Living Handbook of Narratology). Ethos, pathos, logos: Aristotle, *Rhetoric* (SEP).
+- Transcriptions in P1 agree with the RP entries of Wiktionary and, for a sample, Longman (LDOCE). Traditional RP *happy* ended in /ɪ/; modern speech is nearer /iː/ (WP Received Pronunciation).
+
 ## Facts for language change
 Checked (source in brackets; WP = English Wikipedia article on the subject, read 24 Dec 2026):
 - Caxton set up his press at Westminster about **1476** (WP Early Modern English). Early Modern English: about 1500 to 1700. Modern u/v and i/j
@@ -273,5 +284,5 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
 Lowth's grammar (1762 is usual; one source says 1761) · the "fis" phenomenon (Berko and Brown 1960) · Saks 62% (the other two figures and the sample
 were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
-Tajfel and Turner (1979) · Butler (1990) · Goffman's face; Brown and Levinson (1987) · Achebe on English (1965) · Krauss (1992) ·
+Tajfel and Turner (1979) · Butler (1990) · preferred and dispreferred replies to blame (Levinson 1983 is usual) · Achebe on English (1965) · Krauss (1992) ·
 Skutnabb-Kangas (2000) · Fishman's scale (1991) · Pennycook, Seidlhofer dates beyond those above · any exact words by a named person.

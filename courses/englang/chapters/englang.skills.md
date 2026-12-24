@@ -274,7 +274,7 @@ A few quoted words built into your own sentence so that the whole sentence is gr
 1. **Embed** the words in your own grammar.
 2. **Change nothing** inside the quotation marks. If you must change a word to fit, put the change in **square brackets**.
 3. **Show omissions** with …
-4. Prefer **a word or a phrase** to a whole sentence. Never quote a whole line.
+4. Prefer **a word or a phrase** to a whole sentence. Quote a whole sentence only when it is very short or when its shape is your point.
 5. **Comment** on the words. A quotation that is not discussed earns very little.
 :::
 
@@ -475,7 +475,7 @@ The effect is explained and tied to the writer's attitude. It stops at one layer
 
 **Level 4, detailed**
 
-> The comparison shrinks the aunt's prediction, ‘one day I will miss this’, to weather advice: a routine reminder that nobody wants to argue with and nobody acts on. It lets the writer report the warning without accepting it. The plain future ‘you will need’ sounds certain, as forecasts do, and prepares the sharp reply that she will miss ‘nothing at all’.
+> The comparison shrinks the aunt's prediction, ‘one day I will miss this’, to weather advice: a routine reminder that nobody wants to argue with and nobody acts on. It lets the writer report the warning without accepting it. The modal *will* in ‘you will need’ sounds certain, as forecasts do, and prepares the sharp reply that she will miss ‘nothing at all’.
 
 A word is examined, and the point links to what follows.
 
@@ -520,11 +520,11 @@ In the exam you must do this quickly. Practise on short extracts until the steps
 
 Here is the drill done once in front of you.
 
-:::text Extract 5: a message pinned in a school library, written for this course
+:::text Extract 3: a message pinned in a school library, written for this course
 Lost: one copy of a book about octopuses, last seen travelling towards the science block inside a PE bag. If found, please do not dry it on the radiator. Octopuses have three hearts, and the librarian has only one, which this book is breaking.
 :::
 
-:::eg The drill on Extract 5
+:::eg The drill on Extract 3
 **Read (2 minutes).** Sense: a lost book; please return it unharmed. Reaction: smile at *travelling*, laugh at the hearts.
 
 **Annotate (3 minutes).** Circle ‘travelling’ (margin: *alive*). Underline ‘do not dry it on the radiator’ (margin: *expects damage*). Circle ‘three hearts’ and ‘only one’, join them with an arrow (margin: *pun, turn*). Margin: *form = notice*, *audience = pupils*.
@@ -540,19 +540,19 @@ Lost: one copy of a book about octopuses, last seen travelling towards the scien
 
 Now do two yourself.
 
-:::text Extract 3: from a bakery's website, written for this course
+:::text Extract 4: from a bakery's website, written for this course
 We start at three in the morning, which is either very early or very late, depending on how you slept. By seven the first loaves are out, cracking quietly as they cool. We will not pretend they are the cheapest bread in town. They are the only bread in town that has had a whole night to think about it. Come before nine if you want the seeded one. Mrs Nowak does, and she is not patient. If you miss it, ask nicely and we will set one aside tomorrow. No phone orders: we have flour on our hands.
 :::
 
-:::text Extract 4: from a school trip diary, written for this course
+:::text Extract 5: from a school trip diary, written for this course
 We were promised dolphins. For three hours we looked at water that was, to be fair to it, extremely wet. Mr Sithole said the dolphins were probably shy. Halima said they were probably somewhere else. On the way back, when most of us had given up and were eating crisps, one came up beside the boat, looked straight at Halima, and went down again. She hasn't said a word about it since, which for Halima is like hearing a bell stop ringing. I drew it from memory. It looks like a confused sausage.
 :::
 
 :::try Drill
-Q: Write the overview and one paragraph on Extract 3 in 12 minutes, then compare.
+Q: Write the overview and one paragraph on Extract 4 in 12 minutes, then compare.
 A: **Overview:** the page sells bread by being frank about its drawbacks, so that honesty becomes a selling point. **Model:** The writer turns weaknesses into proof of quality. The admission ‘We will not pretend they are the cheapest’ concedes a likely objection before the reader can raise it, and the next sentence uses the same grammar (‘the only bread in town’) to swap price for care. The personification of bread that has had a night ‘to think about it’ makes slow fermentation sound like wisdom. Even the closing refusal, ‘No phone orders: we have flour on our hands.’, justifies itself with evidence of work, so that a limit reads as authenticity. [AO1] [AO3]
 
-Q: Do the same for Extract 4.
+Q: Do the same for Extract 5.
 A: **Overview:** a disappointing trip is retold comically until one brief encounter changes a talkative friend. **Model:** The diary undercuts its own anticlimax. The first sentence, ‘We were promised dolphins.’, sets up a promise that the long wait on water ‘extremely wet’ mockingly fails to keep. The writer reports the teacher and Halima in matching sentences with ‘probably’, so that their guesses sound equally useless. When the dolphin appears, the three verbs *came up*, *looked* and *went down* make the moment brief and exact, and the simile of a stopped bell shows its effect through Halima's silence. The final ‘confused sausage’ keeps the writer's comedy and refuses sentiment. [AO1] [AO3]
 :::
 
@@ -609,7 +609,7 @@ Q: [5 marks] ★★★ Text A contains no sentence saying that the writer loves 
 H: Look at the mug, the teeth and the window.
 A: The mug is ‘taken personally’, which admits that Noor's opinion matters [AO3]. The detailed, exact knowledge of the museum shows long attention [AO3]. The aunt's prediction is raised in order to be tested [AO3]. ‘goodnight to a jar of teeth’ and the window ‘to two’ are actions that carry the feeling, which suits a comic column whose narrator would never announce it [AO1] [AO3].
 
-Q: [4 marks] ★★ Write a strong overview for Extract 4 in one sentence, and say why it is better than *The diary is about a trip*.
+Q: [4 marks] ★★ Write a strong overview for Extract 5 in one sentence, and say why it is better than *The diary is about a trip*.
 A: For example: *The diary makes a disappointing boat trip comic until one silent moment reveals how much it mattered* [AO3]. It states what the whole text does and how [AO1], includes the change [AO3] and could be disputed, so the rest of an answer can prove it [AO3].
 :::
 

@@ -43,13 +43,7 @@ The identity a writer or speaker puts on in a text. It may be close to the real 
 
 So write *the narrator*, *the speaker* or *the persona* when you describe the character in the text, and *the writer* when you describe the choices that made that character. *The narrator seems unaware that she is rude; the writer makes sure that we notice.* That one sentence shows that you can tell the two apart.
 
-Two more words are easy to confuse.
-
-:::def Tone
-The attitude a voice takes towards its subject and its audience, such as affectionate, scornful or urgent.
-:::
-
-[Register](#englang.f.meaning), as you have seen, is the variety of language that fits a situation: its field, tenor and mode. Register is about the **situation**; tone is about the **attitude**. A head teacher's letter home has a formal register whatever its tone. The tone may be delighted (a prize), anxious (an outbreak of flu) or exasperated (the parking, again).
+Two more words are easy to confuse. **Tone**, which you met in [Close reading and analytical writing](#englang.skills), is the attitude a voice takes towards its subject and its audience, such as affectionate, scornful or urgent. [Register](#englang.f.meaning), as you have seen, is the variety of language that fits a situation: its field, tenor and mode. Register is about the **situation**; tone is about the **attitude**. A head teacher's letter home has a formal register whatever its tone. The tone may be delighted (a prize), anxious (an outbreak of flu) or exasperated (the parking, again).
 
 :::warn "The tone is formal"
 *Formal* and *informal* describe register, not attitude. "The tone is formal" tells an examiner almost nothing. Say what the voice **feels** and **towards what**: *coldly correct towards a customer who has complained*; *solemn about the closing of a school*.

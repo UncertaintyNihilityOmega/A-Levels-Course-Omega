@@ -61,9 +61,7 @@ Indirect persuasion that works through mood, story, humour or identity, asking f
 
 ### Presupposition: what you are made to accept
 
-:::def Presupposition
-Something a sentence takes for granted, which the reader accepts in order to make sense of it. It survives even if the sentence is turned into a question or a negative.
-:::
+You met **presupposition** in [Pragmatics](#englang.f.pragmatics): an idea that a sentence takes for granted, and that survives when the sentence becomes a question or a negative. Persuaders like it because readers rarely argue with what has not been stated.
 
 *When will you stop paying too much for electricity?* takes it for granted that you are paying too much. You can argue about *when*, but to do that you have already swallowed the rest. Test it: *Will you stop paying too much? You won't stop paying too much.* The assumption stays.
 
@@ -75,8 +73,6 @@ Something a sentence takes for granted, which the reader accepts in order to mak
 | *when* clauses | When you visit us … | You will visit. |
 | *why* questions | Why do our members stay so long? | They do stay long. |
 | comparatives | a cleaner kitchen | Your kitchen could be cleaner. |
-
-[Pragmatics](#englang.f.pragmatics) studies this more fully.
 
 ### Imperatives that do not command
 
@@ -635,7 +631,7 @@ A: **What a strong answer may include.** Any well-supported points can be reward
 
 **A model paragraph at Level 5.**
 
-> The editorial's boldest move is to change what counts as the risk. A trial is usually heard as an experiment that might go wrong, and the paper answers with two plain sentences: ‘A trial is, by its nature, a thing that can be undone’ and ‘Posts can be lifted out as easily as they are put in’. The physical picture of lifting a post makes reversal sound like a morning's work. It then turns the same verb on the status quo: ‘What cannot be undone is another five years of shutters.’ The metonym *shutters*, standing for closed shops, is something readers can see on their own walk into town. The permanent danger has moved from the plan to the delay, and a cautious reader is invited to vote for change out of caution.
+> The editorial's boldest move is to change what counts as the risk. A trial is usually heard as an experiment that might go wrong, and the paper answers with two plain statements: ‘a trial is, by its nature, a thing that can be undone’ and ‘Posts can be lifted out as easily as they are put in’. The physical picture of lifting a post makes reversal sound like a morning's work. It then turns the same verb on the status quo: ‘What cannot be undone is another five years of shutters.’ The metonym *shutters*, standing for closed shops, is something readers can see on their own walk into town. The permanent danger has moved from the plan to the delay, and a cautious reader is invited to vote for change out of caution.
 
 **Mark yourself.** AO1 out of 5: did you show the paper's position, its readers and why it concedes? AO3 out of 20: did you explain structure as a line of argument, and analyse words and not just name devices?
 :::

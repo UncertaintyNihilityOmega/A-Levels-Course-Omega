@@ -21,6 +21,11 @@ tone, blocks and marking pattern. Your package file has everything else.
 - Terms: use the syllabus's word first and give the common alternatives once ("child-directed speech, also called caretaker speech").
 - Descriptive, not judging: no variety of English, accent or child is "wrong", "broken" or "behind". Say *non-standard*. The exam itself needs standard
   written English, and we say so honestly.
+- **One `:::def` per term in the whole course**, in the chapter that first teaches it (`grep -h "^:::def" chapters/*.md`). Later chapters recall it in one sentence with a link. A
+  term with two senses gets a qualifier: "Voice (active and passive)" in Verbs, "Voice" in `englang.voice`.
+- A later term used early gets a one-line gloss and a link where it first appears.
+- There is no "future tense" in this course: *will* is a modal verb.
+- Over the word range? Cut repetition, never teaching. A chapter may go a little over when nothing repeats.
 - Write *the writer*, *the speaker*, *they*. Characters, names and places come from all over the world. Topics suit 15-year-olds.
 
 ## Texts (the most important rule)
@@ -30,6 +35,8 @@ tone, blocks and marking pattern. Your package file has everything else.
   extracts 30–120 words. The check script proves every length.
 - Put each in `:::text Text A: <one line saying what it is and where it appeared>`. Number the paragraphs in bold (`**1** …`). The page has no line numbers:
   refer to paragraphs or, in a transcript, to its Line column. Explain once per exam chapter that the real paper prints line numbers.
+- An invented text must agree with itself and with its title: days, dates, times, ages, sums, who is where. Letter or number the texts in the order they appear.
+- A comment may claim only what the text shows. Recount every "n words", "n modals", "n times", and test each grammar label on its own sentence (is *tomorrow* the subject here, or an adverb?).
 - Say that it was written for this course (once per chapter is enough). Never give an invented text a real publication, person or organisation as its source.
 - Historical texts: either a **genuine extract** out of copyright, with author, title, date and place, its spelling kept, checked against a scan or scholarly edition you
   opened; or a **text written in the style of a period**, labelled exactly so ("written for this course in the style of about 1720"). An invented period text
@@ -40,6 +47,8 @@ tone, blocks and marking pattern. Your package file has everything else.
 ## Conventions
 - Quotations from a text: curly single quotes ‘ ’. Apostrophes: straight `'`. Speech inside a text: curly double quotes “ ”. Words as words, and
   examples: *italics*. Phonemes in slashes with the symbols of the printed table (FACTS.md): /kæt/. Meanings after a word: (*nice*, 'foolish').
+- A quotation keeps the text's capitals and words exactly (‘a trial is’, not ‘A trial is’). The script ignores case, so check this by eye.
+- The last vowel of *happy*, *city*, *baby* is always **/ɪ/** (/hæpɪ/): the printed table has no /i/. The Sounds chapter explains it; accept /iː/ in answers.
 - `langcheck.py` relies on this: every ‘…’ outside a text must be found in a text of the chapter, or be in the script's `allow` set.
 - Transcripts: a table `| Line | Speaker | Words |`, no capitals, apostrophes or punctuation, the printed key's symbols only: `(.)` `(1)` `//` `<u>stress</u>`
   `[*laughs*]` `*&lt;shakes the dice&gt;*` `LOUD` `°quiet°` ↗ ↘ /wɪv/. Put `//` at the start and end of the overlapping words of both speakers.

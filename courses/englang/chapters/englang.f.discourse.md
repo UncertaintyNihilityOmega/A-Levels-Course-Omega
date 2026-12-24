@@ -80,7 +80,7 @@ A word that points outside the text, to something in the situation or in shared 
 The thing referred back to is the **antecedent**. A chain of words that all point to one thing (*a greyhound … he … the poor animal … him*) is a **reference chain**.
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 345 225" role="img" aria-label="Three kinds of reference. Anaphoric: in Zara came in. She sat down, an arrow runs from She back to Zara. Cataphoric: in When it arrived, the parcel was wet, an arrow runs from it forward to the parcel. Exophoric: in Look at that, an arrow runs from that out of the sentence to a box labelled something in the room."><text class="tb" x="20" y="16">anaphoric: looks back</text><text class="tl" x="20" y="60">Zara</text><text class="tl" x="52" y="60">came in.</text><text class="tl" x="150" y="60">She</text><text class="tl" x="177" y="60">sat down.</text><path class="c1" fill="none" d="M161 44 C 140 22, 60 22, 37 44" marker-end="url(#ah)"/><text class="tb" x="20" y="94">cataphoric: looks forward</text><text class="tl" x="20" y="136">When</text><text class="tl" x="66" y="136">it</text><text class="tl" x="88" y="136">arrived,</text><text class="tl" x="166" y="136">the parcel</text><text class="tl" x="248" y="136">was wet.</text><path class="c1" fill="none" d="M72 122 C 96 98, 170 98, 198 122" marker-end="url(#ah)"/><text class="tb" x="20" y="174">exophoric: looks outside the text</text><text class="tl" x="20" y="205">Look at</text><text class="tl" x="84" y="205">that</text><text class="tl" x="112" y="205">!</text><path class="c1" fill="none" d="M126 200 L 166 200" marker-end="url(#ah)"/><rect class="fp ln dash" x="176" y="184" width="160" height="32" rx="6"/><text class="tl" x="256" y="205" text-anchor="middle">something in the room</text></svg><figcaption>Anaphoric and cataphoric words find their meaning elsewhere in the text. Exophoric words find it in the world around the speakers.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 345 225" role="img" aria-label="Three kinds of reference. Anaphoric: in Zara came in. She sat down, an arrow runs from She back to Zara. Cataphoric: in When it arrived, the parcel was wet, an arrow runs from it forward to the parcel. Exophoric: in Look at that, an arrow runs from that out of the sentence to a box labelled something in the room."><text class="tb" x="20" y="16">anaphoric: looks back</text><text class="tl" x="20" y="60">Zara</text><text class="tl" x="52" y="60">came in.</text><text class="tl" x="108" y="60">She</text><text class="tl" x="135" y="60">sat down.</text><path class="c1" fill="none" d="M119 44 C 102 22, 56 22, 37 44" marker-end="url(#ah)"/><text class="tb" x="20" y="94">cataphoric: looks forward</text><text class="tl" x="20" y="136">When</text><text class="tl" x="58" y="136">it</text><text class="tl" x="71" y="136">arrived,</text><text class="tl" x="123" y="136">the parcel</text><text class="tl" x="188" y="136">was wet.</text><path class="c1" fill="none" d="M62 122 C 82 98, 132 98, 154 122" marker-end="url(#ah)"/><text class="tb" x="20" y="174">exophoric: looks outside the text</text><text class="tl" x="20" y="205">Look at</text><text class="tl" x="69" y="205">that!</text><path class="c1" fill="none" d="M106 200 L 166 200" marker-end="url(#ah)"/><rect class="fp ln dash" x="176" y="184" width="160" height="32" rx="6"/><text class="tl" x="256" y="205" text-anchor="middle">something in the room</text></svg><figcaption>Anaphoric and cataphoric words find their meaning elsewhere in the text. Exophoric words find it in the world around the speakers.</figcaption></figure>
 :::
 
 Anaphora does the everyday work. Cataphora creates a small delay: the reader meets a pointer before the thing, and reads on to find it. A news story may begin *He has never owned a car, but Rashid Omar has mended more than a thousand*. Exophora assumes that the reader can see what the writer sees. Adverts and speeches use it to make you feel present.
@@ -147,9 +147,9 @@ A semantic field does double work. It ties the text together, and it colours it:
 
 **Step 2: conjunction.** *and* adds; *But* turns against the wish; *or* offers a correction.
 
-**Step 3: ellipsis and substitution.** *the council has **none*** uses *none* as a substitute for *no money*.
+**Step 3: ellipsis.** In *the council has **none***, the noun is left out: *none* means *no money*, and the reader recovers *money* from the clause before.
 
-**Step 4: lexical cohesion.** *roof, leaked, repairs* and *library, shelves, librarians* are two fields. *money* is picked up by *cost* and *none*.
+**Step 4: lexical cohesion.** *roof, leaked, repairs* and *library, shelves, librarians* are two fields. *cost* and *money* belong to a third.
 
 **Step 5: so what?** *or says it has none* repeats the clause and adds doubt. The repetition lets the writer question the council without calling anyone a liar.
 :::
@@ -225,7 +225,7 @@ English sentences tend to start with what you already know and end with what is 
 **Given** information is what the reader already knows or can guess; **new** information is what the sentence adds. In a typical English sentence given comes first and new comes last.
 :::
 
-The end of a sentence or clause is its strongest position, sometimes called **end focus**. Writers put their punch there. Compare *The dog was asleep when we found the money* with *When we found the dog, it was sitting on the money*. The second saves the surprise for the last word.
+The end of a sentence or clause is its strongest position, sometimes called **end focus**. Writers put their punch there. Compare *The dog was sitting on the money when we found it* with *When we found the dog, it was sitting on the money*. The second saves the surprise for the last word.
 
 You have already met the tools for moving words around: fronting, inversion and the cleft sentence, in [Phrases, clauses and sentences](#englang.f.sentences). A cleft such as *It was the cheese that saved the shop* forces the new information into focus.
 
@@ -425,7 +425,7 @@ Texts can **blend** modes. A group chat is typed but behaves like talk. A script
 
 ### One recipe, two modes
 
-Here is the same dish twice. Both were written for this course.
+Here is the same dish twice. Both were written for this course. Text B is a transcript: `(.)` is a short pause, underlining is stress, `↗` is a rising voice and square brackets hold sounds such as laughing, as in the [key you have met](#englang.f.pragmatics).
 
 :::text Text A: a recipe from a school cookery booklet
 **Red lentil and spinach dal** · Serves 4 · 40 minutes
@@ -561,7 +561,7 @@ A: Closer to speech: it assumes shared context (where the writer is going), uses
 
 :::try Exam practice ★ to ★★★
 Q: [3 marks] ★ Identify three cohesive ties in Extract 2.
-A: ‘it’ refers back to ‘The new garden’ [AO1]. ‘Some’ stands for *some pupils*, with the noun left out (ellipsis), and ‘others’ works as a substitute for another group of them [AO1]. ‘and’ adds the third group, and ‘Some … others … a few’ is a list that divides the pupils [AO1].
+A: ‘it’ refers back to ‘The new garden’ [AO1]. ‘Some’ and ‘others’ stand for *some pupils* and *other pupils*, with the noun left out: ellipsis [AO1]. ‘and’ adds the third group, and ‘Some … others … a few’ is a list that divides the pupils [AO1].
 
 Q: [4 marks] ★★ How is the narrator of Extract 3 presented as unreliable?
 H: What does the narrator insist on before we know what happened?

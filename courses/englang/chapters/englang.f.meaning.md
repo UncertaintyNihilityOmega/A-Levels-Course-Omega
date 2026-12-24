@@ -180,12 +180,14 @@ English took words from several layers. The oldest core came with the Germanic s
 </svg><figcaption>Three words for one idea. The origin is a clue to register: the Germanic word at the bottom is plain, the Latin word at the top is formal.</figcaption></figure>
 :::
 
-| Old English (plain) | Through French (more formal) | Latin (most formal or learned) |
+| From Old English (plain) | Changed by French (more formal) | Close to Latin (most formal or learned) |
 |---|---|---|
 | *rise* | *mount* | *ascend* |
 | *kingly* | *royal* | *regal* |
 | *help* | *aid* | *assist* |
 | *holy* | *sacred* | *consecrated* |
+
+The second and third columns are close relatives. *Royal* and *regal* both go back to the Latin *regalis*: French wore the first down, and the second kept its Latin shape. Some words in the third column, such as *assist*, also passed through French on the way to English. What you hear as formal is the Latin shape.
 
 This is a **tendency, not a rule**. Some plain words come from other sources (*sky* is from Old Norse), and some French words are now completely everyday (*table*, *chair*). And many words do not fit any neat column. Use etymology as one clue: a run of long Latinate words often gives a text a distant, official voice, and a run of short Germanic words often gives a direct, physical one. To see more Latin roots, read [Latin roots in English](#lat.f.words).
 
@@ -306,7 +308,7 @@ The property of a single word having several related meanings, such as the *head
 :::
 
 :::def Homonym
-A word that has the same spelling and sound as another word with an unrelated meaning, such as *bank* (of a river) and *bank* (for money).
+A word that has the same spelling and sound as another word with an unrelated meaning, such as *bat* (the animal) and *bat* (for hitting a ball).
 :::
 
 :::def Homophone
@@ -416,7 +418,7 @@ Writers use **imagery** to make a reader sense something. Name the sense: **visu
 Language that appeals to the senses, so that a reader can imagine seeing, hearing, smelling, tasting, touching or moving through what is described.
 :::
 
-:::text Text E: the opening of a travel blog about a night market, written for this course
+:::text Text D: the opening of a travel blog about a night market, written for this course
 The market wakes at dusk. Charcoal smoke stings your eyes before you see a single stall. Then comes the hiss of dough hitting hot oil, the yellow glare of bare bulbs, a woman calling prices over her shoulder. Someone presses a paper cone of roasted corn into your hand: it burns your fingers and tastes of salt and lime. You shuffle forward, carried by strangers, and forget to look for your bus.
 :::
 
@@ -455,16 +457,18 @@ A label is not a comment. To say *this is a metaphor* shows you know a word. To 
 
 Now read a short speech.
 
-:::text Text D: a speech at a public meeting about a town library, written for this course
+:::text Text E: a speech at a public meeting about a town library, written for this course
 Friends, this library is a well. For sixty years, people in our town have come here thirsty and gone away refreshed. A child draws her first story from it. A man out of work draws the courage to apply again. A grandmother draws the words to write home. A well does not ask who you are before it gives you water, and it never charges by the cup. But wells can run dry. Cut its hours, and you shorten the rope until the bucket no longer reaches. Sell the building, and you seal the well with concrete, and nobody will remember where the water was. So stand with me tonight. Bring your own bucket, and keep this water rising for the next sixty years.
 :::
 
-:::eg Answering the four questions for Text D
+:::eg Answering the four questions for Text E
 1. **Compared:** a public library to a well.
 2. **Carried across:** a well gives what people need to live (water as stories, courage, words); it is open to anyone; it is free (‘never charges by the cup’); it is old and belongs to the town.
 3. **Left out:** a well's water can be muddy, and a well is a fairly humble, old-fashioned thing; a modern library also has computers and events. The image makes the library simple and pure.
 4. **Why here:** the audience is at a meeting about cuts. *Cut its hours* becomes *shorten the rope*, so that a budget decision feels like leaving people thirsty. Because wells are remembered only when dry, the image tells the listeners to act now.
 :::
+
+Cambridge examiners place an answer in one of five **levels**: 1 basic, 2 limited, 3 clear, 4 detailed, 5 sophisticated. Watch the same point climb from Level 2 to Level 5.
 
 :::eg One paragraph on the metaphor, through the levels
 **Level 2, limited**
@@ -492,7 +496,7 @@ It connects meaning, structure and audience, and it shows where the metaphor lea
 Quote **one to four words**, not whole sentences. Say what kind of word it is, what it suggests here, and how that helps the text's purpose. Where you can, set it against the plainer word the writer could have used: not *small* but *compact*.
 :::
 
-:::eg Spot the error: comments on Text A and Text D
+:::eg Spot the error: comments on Text A and Text E
 A student writes:
 
 > The listing has a semantic field of property with words like ‘apartment’ and ‘kitchen’. It uses the adjective ‘bright’, which has positive connotations. The speech has a simile in ‘this library is a well’ and the word ‘rope’ is powerful.

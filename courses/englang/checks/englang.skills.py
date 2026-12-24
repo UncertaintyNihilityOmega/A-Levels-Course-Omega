@@ -7,7 +7,7 @@ c = Chapter(__file__)
 a = c.text("Text A")
 ex = [c.text(f"Extract {n}") for n in (1, 2, 3, 4, 5)]
 na = c.length(a, 280, 340)                       # package: a 300-word column
-assert 80 <= c.length(ex[2], 80, 120) and 80 <= c.length(ex[3], 80, 120)   # drill extracts of about 100 words
+assert 80 <= c.length(ex[3], 80, 120) and 80 <= c.length(ex[4], 80, 120)   # drill extracts of about 100 words
 
 # the thirty notes: exactly thirty, eight starred
 table = [r for r in c.src.split("### From thirty notes to eight")[1].split("Why were the others")[0].splitlines() if re.match(r"\| \d+ \|", r)]
@@ -23,4 +23,4 @@ allow = {"keeps renewing it", "is a museum", "on the first night of the summer s
          "[she] was asleep", "I did not agree to this, but I was not consulted; I was asleep.", "The rules",
          "straight across the carpet … to the window", "her side is a museum", "I did not agree to this", "is museum"}
 c.quotes([a, *ex], allow=allow)
-print(f"ok (Text A {na} words, drill extracts {c.length(ex[2], 80, 120)} and {c.length(ex[3], 80, 120)} words)")
+print(f"ok (Text A {na} words, drill extracts {c.length(ex[3], 80, 120)} and {c.length(ex[4], 80, 120)} words)")
