@@ -115,3 +115,23 @@ Assumed: waves, logarithms, binary numbers, total internal reflection, op-amp ci
 ## eng.digital
 Taught: logic levels, noise margin, sourcing and sinking, pull-up and pull-down, active low, propagation delay, glitch, decoupling, combinational design to NAND, don't cares, contact bounce and debouncing, 555 monostable and astable, SR latch, D-type flip-flop, divide by two, ripple, synchronous, ring and Johnson counters, modulus, seven-segment and decoder, shift registers, state diagram and unused states, hexadecimal, BCD, Gray code.
 Assumed: gates, truth tables, Boolean algebra, Karnaugh maps, flip-flops (linked computer science), RC charging, transistor switch; "CMOS", "TTL", "crystal", the exclusive-OR symbol.
+
+## eng.micro
+Taught: microcontroller, CPU, clock, flash/SRAM/EEPROM, volatile, ports, timers, serial links (UART, I2C, SPI, baud), reset, watchdog, pull-up/down, floating input, flowchart symbols, trace table, Arduino C (setup/loop, pinMode, digital/analog read and write, functions, for, millis), 10-bit ADC reading, PWM, debouncing, polling, interrupts and ISR, PIC assembler (TRIS, banks, ten instructions, delay loops, prescaler), state machines and transition tables, embedded networks and security, fail-safe rules.
+Assumed: variables, if and loops, binary and hex, LED and transistor circuits, PWM idea.
+
+## eng.sensors
+Taught: measurement chain, sensor, transducer, signal conditioning, range, sensitivity, resolution, accuracy, precision, linearity, hysteresis, response time, calibration, least-squares line, sensor types (thermistor, Pt100, thermocouple, LDR, photodiode, potentiometer, Hall, load cell, piezoelectric, ultrasonic), best divider resistor, self-heating, strain-gauge quarter/half/full bridges, dummy gauge, offset-and-gain matching, error budget (root sum of squares), averaging, RC filtering, slotted discs, quadrature, Gray code discs, actuators, pneumatic cylinders and 5/2 valve.
+Assumed: potential divider, least squares and variance (linked), op-amp amplifiers, strain and Young modulus, rms-style integration, gas law at constant temperature.
+
+## eng.control
+Taught: open and closed loop, setpoint, error, controller, plant, sensor, disturbance, block reduction CG/(1+CGH), loop gain, sensitivity of a loop, on-off with hysteresis, thermal plant model, first-order plant and step test, P, I, D and PID control, steady-state error, rise/overshoot/settling time, second-order formulas, dead time, instability, ultimate gain and period, Ziegler-Nichols, stability condition bc > ad, digital PID and anti-windup.
+Assumed: differential equations, integration, damping ratio and natural frequency, phase lag, motors, microcontroller programs.
+
+## eng.design
+Taught: design brief, iterative design (explore, create, evaluate), stakeholder, research methods, SWOT, measurable specification, anthropometrics, ergonomics, percentiles, inclusive design, morphological chart, annotated sketches, looks-like and works-like models, CAD/CAE/FEA, weighted decision matrix and sensitivity, user-centred design, systems thinking, critical path and float, scrum, six sigma, intellectual property, product life cycle, enterprise and innovation.
+Assumed: tolerances, constraints and objectives, moments and tipping, normal distribution, lead and efficiency of screws.
+
+## eng.manufacturing
+Taught: process families, sand/die/investment casting, draft, sprue/runner/riser/core, Chvorinov modulus, forging, rolling, extrusion, pressing, bending, punching force, neutral line and bend allowance, injection/blow/compression/rotational moulding, vacuum forming, clamp force, turning, milling, drilling, grinding, cutting speed and time, laser/plasma/water-jet cutting, welding, brazing, soldering, adhesives, fasteners, HAZ, additive manufacturing, composite and wood processes, PCB and SMT reflow, CNC, CAM, G-code, robots, jigs, fixtures, formers, fixed/variable cost and break-even, Taylor tool life (stretch).
+Assumed: materials, tolerances, shear strength, projected area, tooling, volume fraction, recrystallisation, differentiation in a stretch question.

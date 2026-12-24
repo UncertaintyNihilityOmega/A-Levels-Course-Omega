@@ -5,9 +5,9 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters); no open fixes, no agent running.
-  Readers have read eng.maths to eng.digital, and those items are closed.
-  Running: WRITE P19 and the Reader batch eng.micro to eng.manufacturing.
+  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters).
+  Readers have read eng.maths to eng.manufacturing; the last 21 items (micro to manufacturing) are open in REVIEW.md.
+  Running: WRITE P19. Then FIX the 21 items.
   Next: WRITE P20 (the course map, last), the Reader batch
   eng.quality to eng.university with eng.what and eng.routes, REVIEW P19–P20, the last Reader batch, FIX, REVIEW FINAL, assembly.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
