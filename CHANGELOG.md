@@ -9,6 +9,9 @@ Planned snapshots:
   complete.
 
 ## Unreleased
+- Engineering: new sections so that every point of the Eduqas Electronics and OCR Design Engineering (H404) specifications is
+  taught: safety law, feasibility studies, system design, designers and movements, projectiles, design for manufacture,
+  eco-materials, testing products, multiplexers, tone controls, phase control and more.
 
 ## 0.7.0 (2026-12-24)
 - Engineering complete: 53 chapters, from A Level Maths and Physics to first-year degree level (structures and

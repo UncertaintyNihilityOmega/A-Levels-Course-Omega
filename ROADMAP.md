@@ -4,15 +4,10 @@
 - Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028): LEAD done Dec 24 (56 chapters, 24
-  packages, gold chapter `englang.analysis`; the 2029 syllabus has its own chapter). Next: Writers from P1, two at a time.
-  Writers must check theory facts at a good source first (FACTS.md "Not verified", and any date there without a source).
-  Then Literature in English (`englit`).
-- Engineering is complete and published. Audited against the Eduqas Electronics specification (every point covered) and OCR
-  H404: 15 open items in courses/eng/REVIEW.md, points of H404 that no chapter teaches yet. **Next step: one FIX Writer for
-  them** (guard on `eng`; it writes new sections, so count it like a WRITE: the Eduqas round cost 10 points), a short look at
-  the changes, `done "REVIEW FINAL"`, and courses/eng/REVIEW.md cut to its header again. Then the English Writers.
-- Waiting for the reset at 17:00 UTC Dec 24 (20:00 on this PC): 5-hour limit at 89%, no agent running.
+- Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
+  `englang.analysis`; the 2029 syllabus has its own chapter): Writers on P1 and P2 since Dec 24, 18:10 UTC. Then P3 and P4,
+  and the first review (P1–P4). Writers check theory facts at a good source first (FACTS.md "Not verified", and any date
+  there without a source). After it: Literature in English (`englit`).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
@@ -77,7 +72,8 @@ Order of work (user, Dec 24): 19, then 12, 18, 13, 14, 15, 16.
 
 ## Done
 Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions behind it.
-- Nothing yet.
+- Engineering, second round (Dec 24): checked against the Eduqas Electronics and OCR H404 specifications; every missing point
+  is taught (25 items), reviewed and published.
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
