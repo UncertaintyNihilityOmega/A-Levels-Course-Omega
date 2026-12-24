@@ -55,6 +55,9 @@ Read 23 Dec 2026: specification v2.1 (ocr.org.uk, 2026) and the June 2025 questi
   lever; batch manufacture of a folded aluminium chassis.
 
 ### Eduqas A Level Electronics (A490)
+Specification read again point by point 24 Dec 2026 (version 3, December 2024, eduqas.co.uk, by the Organizer with pdftotext): topic numbers C1.1 to C1.8 and
+C2.1 to C2.8 and the core topics are as the chapters give them. It asks for the diac circuit, bass and treble filters, PAM and PPM, Thévenin and
+multiplexers; it does not ask for receiver stages or demodulators. It does not define V_S in P_MAX = V_S²/(8R_L), and does not name INTCON bits.
 Read 23 Dec 2026: specification (eduqas.co.uk), Summer 2025 papers A490U10-1 and A490U20-1 and their Data Booklet.
 - **Component 1 Principles of Electronics**: 2 h 45 min, 140 marks, 40%. **Component 2 Application of Electronics**: 2 h 45 min, 140 marks, 40%. **Component 3** coursework: 70 marks, 20%
   (Task 1, 20 marks: a microcontroller system; Task 2, 50 marks: a substantial system).
