@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · REVIEW P5, P6, P7, P8, P9 · 15 depth items open (dynamics 3, rotation 4, mechanics 2, vibrations 2, fluids 1, flow 2, cycles 1); fixed 30 C water scald claim, 2019 power-cut time, Dinorwig 1.73 GW, a marking mismatch, label clashes in eng-flywheel, eng-cycle and eng-wall, eng-vibration slider, eng-pipe layout; new test data/eng-p5-p9.smoke.test.js; COURSE.md rules 22-25
+Last: 2026-12-24 · WRITE P13 · eng.micro 7810 words, eng.sensors 6876, eng.control 7022; check (no checklist notes) and phone pass. Widgets eng-flowchart, eng-pid probe clean (light, dark, phone, bad attributes); node tests data/eng-flowchart.test.js, eng-pid.test.js, eng-p13.smoke.test.js pass. Reviewer: widgets not clicked or keyboard-tested in a real browser and dark not looked at (preview not opened); eng-pid plants, ranges and presets are Writer's choices; PIC mnemonics and cycle timings not checked against the Eduqas booklet (PDF unreadable here); ATmega EEPROM endurance, Uno interrupt pins 2/3, analogRead about 100 us, thermocouple and Pt100 figures and the sensor range table are from memory.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,8 +16,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: reviewed 2026-12-24
 - P10: written 2026-12-24
 - P11: written 2026-12-24
-- P12: open
-- P13: writing 2026-12-24
+- P12: writing 2026-12-24
+- P13: written 2026-12-24
 - P14: open
 - P15: open
 - P16: open
