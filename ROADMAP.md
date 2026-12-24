@@ -50,9 +50,12 @@
   Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
-Order of work: 11, 18, 12, 19, 13, 14, 15, 16 (user, Dec 24: Sciences and Technology straight after Engineering).
+**Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
+students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
+Order of work (user, Dec 24): 11 with its four new mocks, 21, 19, then 12, 18, 13, 14, 15, 16.
 11. **Engineering** (`eng`): 49 chapters, from A Level Maths and Physics to first-year degree level; ESAT practice modules,
-   guides to the OCR H404 and Eduqas Electronics papers. No single syllabus.
+   guides to the OCR H404 and Eduqas Electronics papers. No single syllabus. Added Dec 24 (user): four original mocks, H404/01,
+   H404/02 (with its resource booklet), Eduqas Components 1 and 2.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other subjects** (`other`), including the Psychology summary (`other.psychology`). Re-planned Dec 8 2026: IT,
@@ -62,10 +65,13 @@ Order of work: 11, 18, 12, 19, 13, 14, 15, 16 (user, Dec 24: Sciences and Techno
 15. **Dated facts for 2028 entry** (Organizer, core pages): when UCAS and the test providers publish the 2028-entry
    dates (spring 2027), renew the deadlines and test sittings that `node engine/status.js` lists as past, in
    FACTS.md and the core pages.
-18. **Sciences and Technology** (`sci`, under Engineering): Cambridge IT 9626, Marine Science 9693, PE 9396 and AS
-   Environmental Management 8291, each a full course inside it (like Further Maths in Maths).
-19. **English Language and Literature** (`engl`, under History): Cambridge English Language 9093 and Literature in
-   English 9695.
+18. **Information Technology** (9626), then **Marine Science** (9693), **Physical Education** (9396) and **AS Environmental
+   Management** (8291): four separate courses.
+19. **English Language** (9093), then **Literature in English** (9695): two separate courses.
+21. **Split the courses** (Organizer, engine and core): Further Mathematics out of Maths (chapter addresses, saved progress and
+   links must survive); Sciences and Technology into Information Technology, Marine Science, Physical Education and
+   Environmental Management (AS only); English into English Language and Literature in English; "Other subjects" stops being
+   called a course and becomes the guide section "Other A Levels at a glance".
 16. **Fact-check upgrades** (Organizer, engine; from the Nov 15 look at the system):
    - each course's paper facts (time, marks, number of questions) in `course.json` `papers`, and a check that every
      mock's `@time` and `@total` match them (now compared by hand at REVIEW FINAL);
