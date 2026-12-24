@@ -50,11 +50,7 @@ awake (Windows: Sleep "Never" when plugged in).
     22–25 points of the 5-hour window, a review about 20, a grammar Writer 16–25, a Reader batch about 13, a FIX round of
     35–55 items about 10, FIX of 20 items + WRITE about 33, a REVIEW FINAL about 14, the Latin LEAD 37 (start a LEAD only
     at 60% or less).
-  - **Holiday offer, only until Jan 4 2027, 00:00 UTC (03:00 on this PC; Jan 3, 4 PM PT): 18 and 10.** Anthropic gives
-    up to 2x usage until then, so agents cost about half: Writers and reviews 8–10 points, a Reader batch 4,
-    a FIX of 2–4 items 3–5 (count a Reader batch or a small FIX as 10).
-  - From Jan 4 2027, 00:00 UTC use the normal numbers and delete the holiday lines; do it earlier if the log shows a
-    Writer or a review costing more than about 14 points by itself.
+  - The holiday numbers (18 and 10) ended on Dec 24 2026: REVIEW P10–P14, alone, took the window from 81% to 100%.
 - Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the
