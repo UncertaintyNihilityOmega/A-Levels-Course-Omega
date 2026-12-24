@@ -4,7 +4,8 @@
   "short": "English Language",
   "code": "9093",
   "board": "Cambridge International AS & A Level English Language (9093)",
-  "syllabus": "",
+  "syllabus": "https://www.cambridgeinternational.org/Images/721359-2027-2028-syllabus.pdf",
+  "years": "2027–2028",
   "desc": "Analysing texts, writing for a purpose, language change and how children learn to speak",
   "lead": true,
   "chapters": [
@@ -15,59 +16,663 @@
       "group": "Start here"
     },
     {
+      "id": "englang.f.words",
+      "title": "Words: word classes and how words are built",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.sentences",
+      "title": "Phrases, clauses and sentences",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.verbs",
+      "title": "Verbs: tense, aspect, voice, mood and modality",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.sounds",
+      "title": "The sounds of English: phonetics and the IPA",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.meaning",
+      "title": "Lexis and semantics: choosing words, making meaning",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.pragmatics",
+      "title": "Pragmatics: what speakers mean and do",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
+      "id": "englang.f.discourse",
+      "title": "Discourse, cohesion and graphology",
+      "level": "pre",
+      "group": "Foundations: how English works"
+    },
+    {
       "id": "englang.skills",
       "title": "Close reading and analytical writing",
       "level": "as",
-      "group": "Start here"
+      "group": "Foundations: how English works"
     },
     {
       "id": "englang.analysis",
       "title": "Analysing texts: form, structure and language",
       "level": "as",
-      "group": "Topics"
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.voice",
+      "title": "Audience, voice and rhetoric",
+      "level": "as",
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.text.persuade",
+      "title": "Texts that persuade: adverts, leaflets, speeches and editorials",
+      "level": "as",
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.text.inform",
+      "title": "Texts that inform and judge: news, articles, reviews, blogs and podcasts",
+      "level": "as",
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.text.lives",
+      "title": "Personal and literary texts: diaries, letters, life writing, travel and narrative",
+      "level": "as",
+      "group": "Paper 1: reading and analysis"
     },
     {
       "id": "englang.directed",
-      "title": "Directed and comparative writing",
+      "title": "Directed response: writing from a text",
       "level": "as",
-      "group": "Topics"
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.compare",
+      "title": "Comparing texts: your writing and the original",
+      "level": "as",
+      "group": "Paper 1: reading and analysis"
+    },
+    {
+      "id": "englang.write.craft",
+      "title": "The craft of writing: control, accuracy and planning",
+      "level": "as",
+      "group": "Paper 2: writing"
     },
     {
       "id": "englang.imaginative",
-      "title": "Imaginative, descriptive and discursive writing",
+      "title": "Imaginative writing: telling a story",
       "level": "as",
-      "group": "Topics"
+      "group": "Paper 2: writing"
+    },
+    {
+      "id": "englang.write.descriptive",
+      "title": "Descriptive writing",
+      "level": "as",
+      "group": "Paper 2: writing"
+    },
+    {
+      "id": "englang.write.discursive",
+      "title": "Discursive and argumentative writing",
+      "level": "as",
+      "group": "Paper 2: writing"
+    },
+    {
+      "id": "englang.write.review",
+      "title": "Review and critical writing",
+      "level": "as",
+      "group": "Paper 2: writing"
+    },
+    {
+      "id": "englang.write.short",
+      "title": "Shorter writing: any form in 400 words",
+      "level": "as",
+      "group": "Paper 2: writing"
+    },
+    {
+      "id": "englang.write.commentary",
+      "title": "The reflective commentary",
+      "level": "as",
+      "group": "Paper 2: writing"
     },
     {
       "id": "englang.change",
-      "title": "Language change",
-      "level": "as",
-      "group": "Topics"
+      "title": "Language change (1): the story of English since 1500",
+      "level": "a2",
+      "group": "Paper 3: language change"
+    },
+    {
+      "id": "englang.change.words",
+      "title": "Language change (2): new words and changing meanings",
+      "level": "a2",
+      "group": "Paper 3: language change"
+    },
+    {
+      "id": "englang.change.grammar",
+      "title": "Language change (3): spelling, print, grammar and sound",
+      "level": "a2",
+      "group": "Paper 3: language change"
+    },
+    {
+      "id": "englang.change.theory",
+      "title": "Language change (4): theories, models and attitudes",
+      "level": "a2",
+      "group": "Paper 3: language change"
+    },
+    {
+      "id": "englang.change.data",
+      "title": "Language change (5): n-gram graphs and corpus tables",
+      "level": "a2",
+      "group": "Paper 3: language change"
+    },
+    {
+      "id": "englang.change.essay",
+      "title": "Language change (6): the three-text essay",
+      "level": "a2",
+      "group": "Paper 3: language change"
     },
     {
       "id": "englang.acquisition",
-      "title": "Child language acquisition",
-      "level": "as",
-      "group": "Topics"
+      "title": "Child language acquisition (1): the stages from 0 to 8",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
+    },
+    {
+      "id": "englang.cla.sounds",
+      "title": "Child language acquisition (2): transcripts and children's sounds",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
+    },
+    {
+      "id": "englang.cla.grammar",
+      "title": "Child language acquisition (3): words, meanings and grammar",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
+    },
+    {
+      "id": "englang.cla.interaction",
+      "title": "Child language acquisition (4): functions, conversation and caregivers",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
+    },
+    {
+      "id": "englang.cla.theory",
+      "title": "Child language acquisition (5): theories and the evidence",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
+    },
+    {
+      "id": "englang.cla.essay",
+      "title": "Child language acquisition (6): the transcript essay",
+      "level": "a2",
+      "group": "Paper 3: child language acquisition"
     },
     {
       "id": "englang.world",
-      "title": "English in the world",
-      "level": "as",
-      "group": "Topics"
+      "title": "English in the world (1): how English became a global language",
+      "level": "a2",
+      "group": "Paper 4: English in the world"
+    },
+    {
+      "id": "englang.world.varieties",
+      "title": "English in the world (2): varieties, standards and creoles",
+      "level": "a2",
+      "group": "Paper 4: English in the world"
+    },
+    {
+      "id": "englang.world.ethics",
+      "title": "English in the world (3): power, opportunity and language death",
+      "level": "a2",
+      "group": "Paper 4: English in the world"
+    },
+    {
+      "id": "englang.world.future",
+      "title": "English in the world (4): attitudes, policies and the future",
+      "level": "a2",
+      "group": "Paper 4: English in the world"
+    },
+    {
+      "id": "englang.world.essay",
+      "title": "English in the world (5): the discursive essay",
+      "level": "a2",
+      "group": "Paper 4: English in the world"
     },
     {
       "id": "englang.self",
-      "title": "Language and the self",
-      "level": "as",
-      "group": "Topics"
+      "title": "Language and the self (1): innate or learned?",
+      "level": "a2",
+      "group": "Paper 4: language and the self"
     },
     {
-      "id": "englang.exam",
-      "title": "English Language: paper guides and mocks",
+      "id": "englang.self.thought",
+      "title": "Language and the self (2): language and thought",
+      "level": "a2",
+      "group": "Paper 4: language and the self"
+    },
+    {
+      "id": "englang.self.identity",
+      "title": "Language and the self (3): accent, dialect and prestige",
+      "level": "a2",
+      "group": "Paper 4: language and the self"
+    },
+    {
+      "id": "englang.self.groups",
+      "title": "Language and the self (4): gender, groups and belonging",
+      "level": "a2",
+      "group": "Paper 4: language and the self"
+    },
+    {
+      "id": "englang.self.essay",
+      "title": "Language and the self (5): the discursive essay",
+      "level": "a2",
+      "group": "Paper 4: language and the self"
+    },
+    {
+      "id": "englang.exam.p1",
+      "title": "Paper 1 guide: Reading",
       "level": "guide",
       "group": "Exam preparation"
+    },
+    {
+      "id": "englang.exam.p2",
+      "title": "Paper 2 guide: Writing",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.mixed.as",
+      "title": "Mixed practice: AS Level",
+      "level": "as",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.exam.p3",
+      "title": "Paper 3 guide: Language Analysis",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.exam.p4",
+      "title": "Paper 4 guide: Language Topics",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.mixed.a2",
+      "title": "Mixed practice: A Level",
+      "level": "a2",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.exam.2029",
+      "title": "Exams from 2029: what changes, with practice",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englang.mock.p1",
+      "title": "Mock Paper 1: Reading",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englang.mock.p2",
+      "title": "Mock Paper 2: Writing",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englang.mock.p3",
+      "title": "Mock Paper 3: Language Analysis",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englang.mock.p4",
+      "title": "Mock Paper 4: Language Topics",
+      "level": "mock",
+      "group": "Mock papers"
     }
   ],
-  "aliases": {}
+  "aliases": {
+    "englang.exam": "englang.exam.p1"
+  },
+  "packages": [
+    {
+      "id": "P1",
+      "title": "Words, sentences and verbs",
+      "chapters": [
+        "englang.f.words",
+        "englang.f.sentences",
+        "englang.f.verbs"
+      ],
+      "widgets": [
+        "lang-wordclass",
+        "lang-clause"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Sounds and meanings",
+      "chapters": [
+        "englang.f.sounds",
+        "englang.f.meaning"
+      ],
+      "widgets": [
+        "lang-ipa"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Pragmatics, discourse and close reading",
+      "chapters": [
+        "englang.f.pragmatics",
+        "englang.f.discourse",
+        "englang.skills"
+      ],
+      "widgets": [
+        "lang-cohesion"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Analysing texts; voice; persuasion (gold chapter done)",
+      "chapters": [
+        "englang.analysis",
+        "englang.voice",
+        "englang.text.persuade"
+      ],
+      "widgets": [
+        "lang-annotate"
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "Informative, personal and literary texts",
+      "chapters": [
+        "englang.text.inform",
+        "englang.text.lives"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P6",
+      "title": "Paper 1 Question 1: respond and compare",
+      "chapters": [
+        "englang.directed",
+        "englang.compare"
+      ],
+      "widgets": [
+        "lang-markit"
+      ]
+    },
+    {
+      "id": "P7",
+      "title": "Craft, story and description",
+      "chapters": [
+        "englang.write.craft",
+        "englang.imaginative",
+        "englang.write.descriptive"
+      ],
+      "widgets": [
+        "lang-draft"
+      ]
+    },
+    {
+      "id": "P8",
+      "title": "Argument and review",
+      "chapters": [
+        "englang.write.discursive",
+        "englang.write.review"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P9",
+      "title": "Short writing and commentary",
+      "chapters": [
+        "englang.write.short",
+        "englang.write.commentary"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P10",
+      "title": "Language change: history and words",
+      "chapters": [
+        "englang.change",
+        "englang.change.words"
+      ],
+      "widgets": [
+        "lang-timeline"
+      ]
+    },
+    {
+      "id": "P11",
+      "title": "Language change: grammar and theory",
+      "chapters": [
+        "englang.change.grammar",
+        "englang.change.theory"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P12",
+      "title": "Language change: data and essay",
+      "chapters": [
+        "englang.change.data",
+        "englang.change.essay"
+      ],
+      "widgets": [
+        "lang-ngram",
+        "lang-concord"
+      ]
+    },
+    {
+      "id": "P13",
+      "title": "Child language: stages and sounds",
+      "chapters": [
+        "englang.acquisition",
+        "englang.cla.sounds"
+      ],
+      "widgets": [
+        "lang-transcript"
+      ]
+    },
+    {
+      "id": "P14",
+      "title": "Child language: grammar and interaction",
+      "chapters": [
+        "englang.cla.grammar",
+        "englang.cla.interaction"
+      ],
+      "widgets": [
+        "lang-mlu"
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "Child language: theory and essay",
+      "chapters": [
+        "englang.cla.theory",
+        "englang.cla.essay"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P16",
+      "title": "English in the world: history and varieties",
+      "chapters": [
+        "englang.world",
+        "englang.world.varieties"
+      ],
+      "widgets": [
+        "lang-circles"
+      ]
+    },
+    {
+      "id": "P17",
+      "title": "English in the world: ethics, future, essay",
+      "chapters": [
+        "englang.world.ethics",
+        "englang.world.future",
+        "englang.world.essay"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P18",
+      "title": "The self: innateness and thought",
+      "chapters": [
+        "englang.self",
+        "englang.self.thought"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P19",
+      "title": "The self: identity, groups, essay",
+      "chapters": [
+        "englang.self.identity",
+        "englang.self.groups",
+        "englang.self.essay"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P20",
+      "title": "AS exam readiness",
+      "chapters": [
+        "englang.exam.p1",
+        "englang.exam.p2",
+        "englang.mixed.as"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P21",
+      "title": "A Level exam readiness",
+      "chapters": [
+        "englang.exam.p3",
+        "englang.exam.p4",
+        "englang.mixed.a2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P22",
+      "title": "Mocks: Papers 1 and 2",
+      "chapters": [
+        "englang.mock.p1",
+        "englang.mock.p2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P23",
+      "title": "Mocks: Papers 3 and 4",
+      "chapters": [
+        "englang.mock.p3",
+        "englang.mock.p4"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P24",
+      "title": "Exams from 2029 and the course map",
+      "chapters": [
+        "englang.overview",
+        "englang.exam.2029"
+      ],
+      "widgets": []
+    }
+  ],
+  "papers": [
+    {
+      "id": "P1",
+      "title": "Paper 1: Reading",
+      "chapters": [
+        "englang.f.words",
+        "englang.f.sentences",
+        "englang.f.verbs",
+        "englang.f.sounds",
+        "englang.f.meaning",
+        "englang.f.pragmatics",
+        "englang.f.discourse",
+        "englang.skills",
+        "englang.analysis",
+        "englang.voice",
+        "englang.text.persuade",
+        "englang.text.inform",
+        "englang.text.lives",
+        "englang.directed",
+        "englang.compare",
+        "englang.exam.p1",
+        "englang.mixed.as"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Paper 2: Writing",
+      "chapters": [
+        "englang.write.craft",
+        "englang.imaginative",
+        "englang.write.descriptive",
+        "englang.write.discursive",
+        "englang.write.review",
+        "englang.write.short",
+        "englang.write.commentary",
+        "englang.exam.p2"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Paper 3: Language Analysis",
+      "chapters": [
+        "englang.change",
+        "englang.change.words",
+        "englang.change.grammar",
+        "englang.change.theory",
+        "englang.change.data",
+        "englang.change.essay",
+        "englang.acquisition",
+        "englang.cla.sounds",
+        "englang.cla.grammar",
+        "englang.cla.interaction",
+        "englang.cla.theory",
+        "englang.cla.essay",
+        "englang.exam.p3",
+        "englang.mixed.a2"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Paper 4: Language Topics",
+      "chapters": [
+        "englang.world",
+        "englang.world.varieties",
+        "englang.world.ethics",
+        "englang.world.future",
+        "englang.world.essay",
+        "englang.self",
+        "englang.self.thought",
+        "englang.self.identity",
+        "englang.self.groups",
+        "englang.self.essay",
+        "englang.exam.p4"
+      ]
+    }
+  ]
 }
