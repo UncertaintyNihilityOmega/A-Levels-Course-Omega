@@ -22,6 +22,8 @@ There is no CLAUDE.md at the root: course sessions would load it. Start every Or
 - The design ("marked script") is frozen: change it only when the user asks.
 - After any change to `engine/`, kit sources, templates or a `course.json`: `node engine/sync.js`.
 - Commit each finished step with a clear message, then `git push`. Pushing to `main` publishes the site.
+  Before a push that changes a `course.json` or shared files, run `node engine/check.js --py <c>` for each changed course
+  (a check may count the chapter list: Dec 24, new mocks broke the published build).
   After the last push of a run (and after any engine change) check the GitHub build: `curl -s
   "https://api.github.com/repos/uncertaintynihilityomega/A-Levels-Course-Omega/actions/runs?per_page=1"` must show
   `"conclusion": "success"`. A failure there means nothing is published. Reproduce it in a fresh clone (scratchpad):
@@ -35,6 +37,8 @@ There is no CLAUDE.md at the root: course sessions would load it. Start every Or
 - Exam facts are verified against the syllabus and a real recent question paper (what each paper prints and allows).
 - Token use: a fresh Organizer chat per course run; agents bundle tool calls; the gold chapter and chapter depth are
   never cut to save tokens.
+- Every course is one A Level of its own; a subject with no A Level gets a course for the real exams closest to it (user,
+  Dec 24 2026).
 - User decisions: chapters stay long and comprehensive; Writers run at high effort and read the whole gold chapter;
   every course plan includes paper guides, mixed practice and one mock per written paper; no in-site flashcards
   (`:::links` send students to verified external sites); the user studies the guide themself and sends feedback
