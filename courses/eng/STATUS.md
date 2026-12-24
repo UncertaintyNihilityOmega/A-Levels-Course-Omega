@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · REVIEW P15, P16, P17, P18 · 0 open items; fixed 6 wrong statements or numbers in eng.problems and eng.problems2 (B8d, C1e, C5e; C2, C4, C5), Young modulus rounding, walkway free-body moments, 6 more figures, eng-spc runs after Adjust, ESAT booking dates; COURSE.md rules 27-30
+Last: 2026-12-24 · WRITE P19 · eng.mock.maths2, eng.mock.physics (27 original questions each, checks solve all 54 and pass; no widgets). Reviewer: 4 hand figures (physics ones from data/p19.figs.py; maths2 Q24 cubic drawn by exact Bezier, verified in its check); physics mock is last in course order so has no Next line; letters A-E five each, F two in both.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -23,7 +23,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P16: reviewed 2026-12-24
 - P17: reviewed 2026-12-24
 - P18: reviewed 2026-12-24
-- P19: open
+- P19: written 2026-12-24
 - P20: open
 - READER: open
 - FINAL: open
