@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · WRITE P8 · englang.write.discursive + englang.write.review (check and phone pass); lang-draft placed once in each; reviewer: judge the level ladders and the 25/25 full models; discursive runs long (two full practice models); notes in packages/P8.md
+Last: 2026-12-24 · WRITE P7 · englang.write.craft, englang.imaginative, englang.write.descriptive (check and phone pass); widget lang-draft (probe clean, tests in data/lang-draft-test.js); reviewer: judge level paragraphs and model story/description, Tab through lang-draft; notes in packages/P7.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -11,7 +11,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P4: reviewed 2026-12-24
 - P5: written 2026-12-24
 - P6: written 2026-12-24
-- P7: writing 2026-12-24
+- P7: written 2026-12-24
 - P8: written 2026-12-24
 - P9: open
 - P10: open
