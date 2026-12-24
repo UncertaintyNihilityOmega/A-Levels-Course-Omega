@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · REVIEW FINAL · 49 chapters pass check and phone; 24 widgets probe clean; about 35 reader fixes re-read and recomputed; Next chain, links, papers, mocks and conventions agree. Fixed: eng.overview (progress wording), eng.energy (Motors no longer named as background), eng.what (one phrase); review notes added to 15 package files.
+Last: 2026-12-24 · WRITE P23 · eng.mock.eduqas2 (11 questions, 140 marks, QER 8(c), 10 figures from data/eng.mock.eduqas2.figs.py, two PIC programs run by a simulator in the checks). Reviewer: last chapter in course.json, so Next: points back to eng.overview; board's newest paper not opened, no claim about its question count; PWM appears only in 11(e); shift register and SIPO in 3(d); sensors, latch, debounce circuits only lightly covered (Q5(c)).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -25,5 +25,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P18: reviewed 2026-12-24
 - P19: reviewed 2026-12-24
 - P20: reviewed 2026-12-24
+- P21: written 2026-12-24
+- P22: written 2026-12-24
+- P23: written 2026-12-24
 - READER: done 2026-12-24
 - FINAL: done 2026-12-24
