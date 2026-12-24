@@ -5,8 +5,9 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): Writers on P1 and P2 since Dec 24, 18:10 UTC. Then P3 and P4,
-  and the first review (P1–P4). Writers check theory facts at a good source first (FACTS.md "Not verified", and any date
+  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P4 written Dec 24 (11 chapters with the gold one); their review and Writers on P5
+  and P6 are running. Then the review's fixes with P7, and P8 onwards. Prompt of every Writer: the shared brief
+  `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of AGENT-RUN.md). Writers check theory facts at a good source first (FACTS.md "Not verified", and any date
   there without a source). After it: Literature in English (`englit`).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
