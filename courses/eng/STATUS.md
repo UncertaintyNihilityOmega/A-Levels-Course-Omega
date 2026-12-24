@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · REVIEW P19, P20 · 0 open items; fixed: electronics guide Q9 (code was only in the answer) and Q12 (push-pull 9.0 W, not 2.25 W), QER minimum voltage, revision-map rows, own-wording notes in both guides, overview booking dates, starting advice and matrix ticks. All 54 mock questions solved independently, no change needed.
+Last: 2026-12-24 · READER · 20 reader items
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -25,5 +25,5 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P18: reviewed 2026-12-24
 - P19: reviewed 2026-12-24
 - P20: reviewed 2026-12-24
-- READER: open
+- READER: done 2026-12-24
 - FINAL: open

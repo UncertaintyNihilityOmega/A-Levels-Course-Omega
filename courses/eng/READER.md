@@ -171,3 +171,15 @@ Assumed: fluids to control as taught in earlier chapters; an ADC rounding down.
 ## eng.exam.esat
 Taught: ESAT format, modules, timing and marking, three passes, no-calculator skills (cancelling, powers of ten, surds, difference of two squares, estimating, exact trig values, squares, percentages, prefixes), seven multiple-choice methods, content lists for Mathematics 1, Mathematics 2 and Physics, eight-week plan, error list.
 Assumed: GCSE maths and physics, AS pure maths (linked); "access arrangements", "bursary".
+
+## eng.overview
+Taught: what the course is for and its exams (H404, Eduqas Electronics, BTEC, T Levels, ESAT), how a chapter works, [M1][A1][B1], needs-first map, study paths, the engineer's loop, study habits, course conventions (listed for later).
+Assumed: PIC, ESAT, BTEC AAQ named without expansion; beam, first-law and op-amp conventions quoted before their chapters.
+
+## eng.exam.design
+Taught: H404 paper format, command words, identify-and-justify, explain chains, calculation layout, arcs and chords, histogram mean, percentiles, annotated sketches, flowchart patterns and tracing, levels-marked answers, Resource Booklet method, pacing, revision map.
+Assumed: design, manufacturing, mechanisms, micro and quality chapters; ratchet, pawl and freewheel (not taught).
+
+## eng.exam.electronics
+Taught: Eduqas components, QER, Data Booklet contents and what to learn by heart, design-choose-check with E24, timing diagrams, Karnaugh and NAND habits, transfer characteristics, assembler question types, pacing, revision map.
+Assumed: electronics, op-amp, digital, signals, AC and micro chapters; the instructions clrf and xorwf (not taught).
