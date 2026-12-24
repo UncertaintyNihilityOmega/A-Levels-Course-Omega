@@ -22,8 +22,9 @@ There is no CLAUDE.md at the root: course sessions would load it. Start every Or
 - The design ("marked script") is frozen: change it only when the user asks.
 - After any change to `engine/`, kit sources, templates or a `course.json`: `node engine/sync.js`.
 - Commit each finished step with a clear message, then `git push`. Pushing to `main` publishes the site.
-  Before a push that changes a `course.json` or shared files, run `node engine/check.js --py <c>` for each changed course
-  (a check may count the chapter list: Dec 24, new mocks broke the published build).
+  Before a push that changes a `course.json`, shared files or a chapter's `@time`, run `node engine/check.js --py <c>` for
+  each changed course, not only the changed chapters (an overview's check may count the chapter list or add up the study
+  hours: both broke a published build on Dec 24).
   After the last push of a run (and after any engine change) check the GitHub build: `curl -s
   "https://api.github.com/repos/uncertaintynihilityomega/A-Levels-Course-Omega/actions/runs?per_page=1"` must show
   `"conclusion": "success"`. A failure there means nothing is published. Reproduce it in a fresh clone (scratchpad):
