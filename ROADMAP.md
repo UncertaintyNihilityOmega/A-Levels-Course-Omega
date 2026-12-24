@@ -4,10 +4,12 @@
 - Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 19, English Language (`englang`, Cambridge 9093): LEAD running since 14:15 UTC Dec 24 (preview server on).
-  Next: its packages (Writers), reviews every 4 packages; then Literature in English (`englit`).
+- Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028): LEAD done Dec 24 (56 chapters, 24
+  packages, gold chapter `englang.analysis`; the 2029 syllabus has its own chapter). Next: Writers from P1, two at a time.
+  Writers must check theory facts at a good source first (FACTS.md "Not verified", and any date there without a source).
+  Then Literature in English (`englit`).
 - Engineering is complete but has 10 open fixes (courses/eng/REVIEW.md, "Specification audit"): points of the Eduqas Electronics
-  specification that no chapter teaches. One FIX Writer, guard on `eng`, as soon as the English LEAD has reported; then a
+  specification that no chapter teaches. The FIX Writer is running (guard on `eng`, 14:35 UTC Dec 24); then a
   short REVIEW of the changed sections. The H404 specification has not been audited in the same way: do that too (text of both: courses/eng/scratch/spec/*.txt).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
