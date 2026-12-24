@@ -344,7 +344,7 @@ A **looks-like** model shows size, shape and appearance (card, foam, a printed s
 
 A sketch becomes a design when numbers test it. The screw works like the lifting screws in [Machines and mechanisms](#eng.mechanics): one turn raises the nut by the **lead**.
 
-:::eg The top (25 kg) with a 100 kg load is raised by concept B. The crank turns both screws through 1:1 bevel gears, the crank radius is 120 mm and the efficiency of the whole drive is 0.30. The specification says 260 mm of travel in under 45 s with a hand force of 40 N or less, at one crank turn per second. Choose a lead from 4 mm, 6 mm or 8 mm.
+:::eg The top (25 kg) with a 100 kg load is raised by concept B. The crank turns both screws through 1:1 bevel gears (toothed wheels that pass the turning through a right angle), the crank radius is 120 mm and the efficiency of the whole drive is 0.30. The specification says 260 mm of travel in under 45 s with a hand force of 40 N or less, at one crank turn per second. Choose a lead from 4 mm, 6 mm or 8 mm.
 **Model.** In one crank turn the load rises by the lead \(l\). The hand does work \(F \times 2\pi R\), and only 30% of it lifts the load.
 \[0.30 \times F \times 2\pi R = mgl \quad\Rightarrow\quad F = \frac{mgl}{0.30 \times 2\pi R}\] [M1]
 
@@ -526,7 +526,7 @@ A **Product Owner** keeps a ranked list of what is wanted (the **product backlog
 
 ### Six sigma
 
-**Six sigma** is a method for making a process produce very few faults, using data. Its usual cycle is DMAIC: define, measure, analyse, improve, control. A process at "six sigma" level is quoted as giving **3.4 defects per million opportunities**, allowing for the process mean drifting over time by 1.5 standard deviations. At a "four sigma" level the same convention gives about 6200 per million. You will study process variation in [Quality, cost and production](#eng.quality).
+**Six sigma** is a method for making a process produce very few faults, using data. Its usual cycle is DMAIC: define, measure, analyse, improve, control. A process at "six sigma" level is quoted as giving **3.4 defects per million opportunities**, allowing for the process mean drifting over time by 1.5 standard deviations. At a "four sigma" level the same convention gives about 6200 per million. The level is the number of standard deviations of the process that fit between its target mean and the nearest tolerance limit (the edge of what is accepted). So more sigmas means fewer parts outside the limit. You will study process variation in [Quality, cost and production](#eng.quality).
 
 :::eg A factory drills 2 million holes a year. How many faulty holes would you expect at four sigma and at six sigma level?
 Four sigma: \(2 \times 6210 = 12\,400\) faulty holes. [M1] [A1]
@@ -557,7 +557,7 @@ These are the main kinds in the UK.
 Design right is counted to the **end of the year** concerned. There is also a short unregistered right for the look of a design, which lasts 3 years from when it is made public.
 
 :::warn Tell nobody before you apply for a patent
-A patent needs an invention to be new: not already made public anywhere. If you show it at a fair, post a video or publish it before filing, you can lose the chance. Talk under a non-disclosure agreement if you must.
+A patent needs an invention to be new: not already made public anywhere. If you show it at a fair, post a video or publish it before filing, you can lose the chance. If you must talk about it, use a non-disclosure agreement: a signed promise to keep what you are shown secret.
 :::
 
 :::eg A student designs a new self-locking leg clutch for the desk, gives the desk a distinctive curved foot, names it "LiftLab" and writes an assembly manual. Which protection fits each?

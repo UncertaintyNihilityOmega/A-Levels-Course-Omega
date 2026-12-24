@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P19 · eng.mock.maths2, eng.mock.physics (27 original questions each, checks solve all 54 and pass; no widgets). Reviewer: 4 hand figures (physics ones from data/p19.figs.py; maths2 Q24 cubic drawn by exact Bezier, verified in its check); physics mock is last in course order so has no Next line; letters A-E five each, F two in both.
+Last: 2026-12-24 · FIX · 21 READER items closed (eng.micro, sensors, control, design, manufacturing): glosses, missing steps (GFRP sum, material removal rate, millis wrap), quarter-cycle direction rule, delay/phase-lag bridge from the RC low-pass filter in eng.control; checks extended; no printed number changed
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

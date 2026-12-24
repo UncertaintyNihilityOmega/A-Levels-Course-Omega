@@ -91,6 +91,15 @@ x = 0.001; eq("quarter", br(1, 1, 1, 1 + x) / (x / 4), 1, 0.00051); eq("half", b
 eq("ks v", 5.0 * 2.1 * 400e-6 * 1000, 4.2, 1e-9); eq("ks q", 4.2 / 4, 1.05, 1e-9); n = 4.2 / (5 / 1024); eq("ks n", sf(n), 860); eq("ks N", sf(50 / n, 2), 0.058); eq("ks g", sf(50 / n / 9.81 * 1000, 2), 5.9); eq("ks g12", sf(50 / n / 4 / 9.81 * 1000, 2), 1.5)
 eq("12bit", sf(20 / 4, 2), 5.0); eq("pr t", sf(80 - 60 * exp(-1.5)), 66.6); eq("pr hb", 8 * 2 * 250e-6 / 2 * 1000, 2.0, 1e-9); eq("pr N", 8 ** 2 * 0.1, 6.4, 1e-9)
 eq("pr rss", sf(sqrt(.36 + .09 + .04), 2), 0.70); eq("pr rss2", sf(sqrt(.09 + .09 + .04), 2), 0.47); eq("pr rss3", sf(sqrt(.36 + .09), 2), 0.67)
+# quadrature: B lags A by a quarter cycle; B at each rising edge of A, turning forwards and backwards
+def sq(t): return 1 if t % 1 < 0.5 else 0
+def b_at_rise(step):
+    seen = set()
+    for i in range(1, 4000):
+        t0, t1 = step * (i - 1) / 1000 + 0.0001, step * i / 1000 + 0.0001
+        if sq(t0) == 0 and sq(t1) == 1: seen.add(sq(t1 - 0.25))
+    return seen
+assert b_at_rise(1) == {0} and b_at_rise(-1) == {1}
 # quiz
 eq("echo", sf(343 * 0.0029 / 2, 2), 0.50)
 print("ok")

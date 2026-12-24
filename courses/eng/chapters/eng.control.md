@@ -52,7 +52,7 @@ The words are the same in every control book:
 | disturbance | \(d\) | hill, headwind |
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 190" role="img" aria-label="Block diagram of a feedback loop. The reference r enters a summing junction with a plus sign. The error e goes to the controller C, whose output u is added to a disturbance d and goes to the plant G, giving output y. The output passes back through the sensor H to the summing junction with a minus sign."><path class="ln" d="M6 62L33 62" marker-end="url(#ahs)"/><text class="tl" x="12" y="53" text-anchor="middle">r</text><circle class="fp s-ink sw1" cx="44" cy="62" r="11"/><path class="ln thin" d="M36.2 54.2L51.8 69.8M51.8 54.2L36.2 69.8"/><path class="ln" d="M55 62L76 62" marker-end="url(#ahs)"/><text class="tl" x="65" y="53" text-anchor="middle">e</text><rect class="f1 s-ink sw1" x="76" y="44" width="52" height="36"/><text class="tl" x="102" y="66" text-anchor="middle">C</text><path class="ln" d="M128 62L157 62" marker-end="url(#ahs)"/><text class="tl" x="141" y="53" text-anchor="middle">u</text><circle class="fp s-ink sw1" cx="168" cy="62" r="11"/><path class="ln thin" d="M160.2 54.2L175.8 69.8M175.8 54.2L160.2 69.8"/><path class="ln" d="M168 16L168 51" marker-end="url(#ahs)"/><text class="tl" x="178" y="18">d, disturbance</text><path class="ln" d="M179 62L208 62" marker-end="url(#ahs)"/><rect class="f1 s-ink sw1" x="208" y="44" width="52" height="36"/><text class="tl" x="234" y="66" text-anchor="middle">G</text><path class="ln" d="M260 62L328 62" marker-end="url(#ahs)"/><text class="tl" x="310" y="53" text-anchor="middle">y</text><circle class="fi" cx="290" cy="62" r="2.8"/><path class="ln" d="M290 62L290 140"/><path class="ln" d="M290 140L196 140" marker-end="url(#ahs)"/><rect class="f1 s-ink sw1" x="144" y="122" width="52" height="36"/><text class="tl" x="170" y="144" text-anchor="middle">H</text><path class="ln" d="M144 140L44 140"/><path class="ln" d="M44 140L44 73" marker-end="url(#ahs)"/><text class="tl" x="32" y="92" text-anchor="end">−</text><text class="tl" x="28" y="79" text-anchor="end">+</text><text class="tl" x="102" y="36" text-anchor="middle">controller</text><text class="tl" x="234" y="36" text-anchor="middle">plant</text><text class="tl" x="170" y="176" text-anchor="middle">sensor</text></svg><figcaption>The standard feedback loop. The sensor's signal is subtracted from the reference; the difference, the error, drives the controller.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 190" role="img" aria-label="Block diagram of a feedback loop. The reference r enters a summing junction with a plus sign. The error e goes to the controller C, whose output u is added to a disturbance d and goes to the plant G, giving output y. The output passes back through the sensor H to the summing junction with a minus sign."><path class="ln" d="M6 62L33 62" marker-end="url(#ahs)"/><text class="tl" x="12" y="53" text-anchor="middle">r</text><circle class="fp s-ink sw1" cx="44" cy="62" r="11"/><path class="ln thin" d="M36.2 54.2L51.8 69.8M51.8 54.2L36.2 69.8"/><path class="ln" d="M55 62L76 62" marker-end="url(#ahs)"/><text class="tl" x="65" y="53" text-anchor="middle">e</text><rect class="f1 s-ink sw1" x="76" y="44" width="52" height="36"/><text class="tl" x="102" y="66" text-anchor="middle">C</text><path class="ln" d="M128 62L157 62" marker-end="url(#ahs)"/><text class="tl" x="141" y="53" text-anchor="middle">u</text><circle class="fp s-ink sw1" cx="168" cy="62" r="11"/><path class="ln thin" d="M160.2 54.2L175.8 69.8M175.8 54.2L160.2 69.8"/><path class="ln" d="M168 16L168 51" marker-end="url(#ahs)"/><text class="tl" x="178" y="18">d, disturbance</text><path class="ln" d="M179 62L208 62" marker-end="url(#ahs)"/><rect class="f1 s-ink sw1" x="208" y="44" width="52" height="36"/><text class="tl" x="234" y="66" text-anchor="middle">G</text><path class="ln" d="M260 62L328 62" marker-end="url(#ahs)"/><text class="tl" x="310" y="53" text-anchor="middle">y</text><circle class="fi" cx="290" cy="62" r="2.8"/><path class="ln" d="M290 62L290 140"/><path class="ln" d="M290 140L196 140" marker-end="url(#ahs)"/><rect class="f1 s-ink sw1" x="144" y="122" width="52" height="36"/><text class="tl" x="170" y="144" text-anchor="middle">H</text><path class="ln" d="M144 140L44 140"/><path class="ln" d="M44 140L44 73" marker-end="url(#ahs)"/><text class="tl" x="32" y="92" text-anchor="end">−</text><text class="tl" x="28" y="79" text-anchor="end">+</text><text class="tl" x="102" y="36" text-anchor="middle">controller</text><text class="tl" x="234" y="36" text-anchor="middle">plant</text><text class="tl" x="170" y="176" text-anchor="middle">sensor</text></svg><figcaption>The standard feedback loop. The sensor's signal is subtracted from the reference; the difference, the error, drives the controller. The circle where r enters is the summing junction: it adds its inputs, each with the sign shown beside it. The second circle adds the disturbance to u.</figcaption></figure>
 :::
 
 Because the fed-back signal is **subtracted**, this is **negative feedback**: a too-large output makes a negative error, which pushes the output back down.
@@ -190,7 +190,7 @@ On–off control is cheap and good enough for rooms, fridges and kettles. It can
 
 Real rooms also have **delay**: after the thermostat switches, the radiator goes on warming the room for a while. The temperature then sails past the threshold.
 
-:::eg In the room above, the heat keeps arriving for 1.0 min after each switch, and keeps staying away for 1.0 min after switch-on. Find the true highest and lowest temperatures.
+:::eg In the room above, after the heater is switched off the room goes on warming for 1.0 min, and after it is switched on the room goes on cooling for 1.0 min. Find the true highest and lowest temperatures.
 **Highest.** Switch-off happens at 20.5 °C, but heating continues towards 30 °C for 1 min: \(\theta = 30 - (30 - 20.5)e^{-1/30}\) [M1] \(= 20.81\,\mathrm{°C}\). [A1]
 
 **Lowest.** Switch-on happens at 19.5 °C, but cooling continues towards 10 °C for 1 min: \(\theta = 10 + (19.5 - 10)e^{-1/30}\) [M1] \(= 19.19\,\mathrm{°C}\). [A1]
@@ -337,6 +337,8 @@ This is the equation of a damped mass on a spring, from [Vibrations](#eng.vibrat
 
 Too much \(K_i\) makes \(\zeta\) small: the output **overshoots** and swings.
 
+The example below uses two words. The **settling time** is how long the output takes to get within 2% of its final value and stay there, about \(4/(\zeta\omega_n)\). The **overshoot** is how far the output goes past its final value, as a percentage of the change. Both are explained, with the formula, in "Reading a step response" below.
+
 :::eg For the motor above, keep \(K_p = 0.2\) and choose \(K_i\) for \(\zeta = 0.7\). Estimate the settling time.
 \[\zeta = \frac{1 + KK_p}{2\sqrt{\tau KK_i}} = \frac{5}{2\sqrt{0.5 \times 20 K_i}} = 0.7\] [M1]
 so \(\sqrt{10K_i} = 5/1.4 = 3.571\) and \(K_i = 1.28\) V per radian. [A1]
@@ -345,7 +347,7 @@ so \(\sqrt{10K_i} = 5/1.4 = 3.571\) and \(K_i = 1.28\) V per radian. [A1]
 
 Settling time \(\approx 4/(\zeta\omega_n) = 4/(0.7 \times 7.14) = 0.80\,\mathrm{s}\). [M1] [A1]
 
-**Check.** A standard second-order system with \(\zeta = 0.7\) overshoots about 5%, but a computer run of this loop gives about **14%**. The formula misses the \(K_p\) kick: at \(t = 0\) the controller jumps, so the speed starts climbing at once instead of from rest. Always test a design by simulation.
+**Check.** A standard second-order system with \(\zeta = 0.7\) overshoots about 5%, but a computer run of this loop gives about **14%**. The formula misses the \(K_p\) kick: at \(t = 0\) the controller jumps, so the speed starts rising with a slope that is not zero, while the standard response starts with zero slope. Always test a design by simulation.
 :::
 
 ## Derivative action
@@ -387,7 +389,7 @@ It is also written \(u = K_p\left(e + \dfrac{1}{T_i}\displaystyle\int_0^t e\,\ma
 | Term | Looks at | Effect | Danger |
 |---|---|---|---|
 | P | the present error | faster, smaller error | error remains; too much oscillates |
-| I | the past (the total) | removes the error | overshoot, windup |
+| I | the past (the total) | removes the error | overshoot, windup (see The controller as a program) |
 | D | the trend (the rate) | damps | amplifies noise |
 
 The units follow from the equation. If \(u\) is a voltage and \(e\) an angle in radians, \(K_p\) is V rad⁻¹, \(K_i\) is V rad⁻¹ s⁻¹ and \(K_d\) is V s rad⁻¹.
@@ -536,7 +538,23 @@ The fix is to reduce the gains, shorten the delay (a faster sensor or a faster s
 
 So with delay, gain must be small, and a small gain means a large steady error. Integral action removes the error, but it must be slow. Every loop with delay, many lags or a slow computer has a largest gain it can stand.
 
-For a first-order plant with a delay, the edge of stability is where the signal that comes back round the loop is exactly upside down and no smaller. That happens at the frequency \(\omega\) where the lag of the delay, \(\omega L\), plus the lag of the plant, \(\tan^{-1}\omega\tau\), add to \(\pi\). The gain there must be \(K K_p/\sqrt{1 + \omega^2\tau^2} < 1\). The gain at the edge is the **ultimate gain** \(K_u\), and the period of the steady oscillation is the **ultimate period** \(T_u = 2\pi/\omega\).
+To find that gain for a real plant, picture a small sine wave of angular frequency \(\omega\) going round the loop (\(\omega = 2\pi f\), in radians per second). Its **lag** is how far behind it has fallen, as an angle: one whole cycle is \(2\pi\). Follow the wave through each part.
+
+**The delay.** The wave comes out \(L\) seconds late. In that time a wave moves on by \(\omega L\) radians, so the delay puts it \(\omega L\) radians behind. Its size does not change.
+
+**The plant.** A first-order plant obeys \(\tau\dot y + y = Ku\). The RC low-pass filter of [Op-amps and filters](#eng.opamps) obeys \(RC\,\dot V_{out} + V_{out} = V_{in}\). The form is the same, with \(\tau\) in place of \(RC\), and an extra gain \(K\). The filter had gain \(1/\sqrt{1 + (f/f_b)^2}\) and lag \(\tan^{-1}(f/f_b)\), where \(f_b = 1/(2\pi RC)\). So \(f/f_b = 2\pi f RC = \omega RC\), which here is \(\omega\tau\). The plant therefore multiplies the size of the wave by \(K/\sqrt{1 + \omega^2\tau^2}\) and puts it \(\tan^{-1}\omega\tau\) radians behind.
+
+**The controller.** Proportional control multiplies the size by \(K_p\) and adds no lag.
+
+**The summing junction.** A lag of \(\pi\), half a cycle, turns a sine wave upside down. The subtraction at the junction turns it upside down again, so it comes back the right way up, in step with the wave that set off. It now reinforces itself.
+
+The **loop gain** is how many times bigger the wave is after one trip: \(KK_p/\sqrt{1 + \omega^2\tau^2}\). If that is below 1, the wave still shrinks on every trip and dies away. If it is above 1, it grows.
+
+So the edge of stability is at the frequency where the two lags add to \(\pi\) and the loop gain is exactly 1:
+
+\[\omega L + \tan^{-1}\omega\tau = \pi \qquad \frac{KK_p}{\sqrt{1 + \omega^2\tau^2}} = 1\]
+
+Work in radians. Solve the first equation for \(\omega\) by trying values, then the second for \(K_p\). This value of \(K_p\) is the **ultimate gain** \(K_u\), and the period of the steady oscillation is the **ultimate period** \(T_u = 2\pi/\omega\).
 
 ## Tuning a loop
 
@@ -611,7 +629,7 @@ You should have seen that the P-only loop oscillates more as \(K_p\) rises and g
 | 5 | 33% | 85 s | 17% |
 | 9 | 92% | about 500 s | 10% |
 
-**Kp = 9** gives the smallest error but rings for about 8 minutes, so it is too close to \(K_u = 10\). [B1]
+**Kp = 9** gives the smallest error but it rings (oscillates before settling) for about 8 minutes, so it is too close to \(K_u = 10\). [B1]
 
 **Kp = 2** is calm but stops at two thirds of the target. [B1]
 
@@ -664,7 +682,7 @@ void loop() {
 }
 ```
 
-`readTempC()` is the function from [Microcontrollers and programming](#eng.micro), and `analogWrite` gives 0 to 255, so the gains here are in PWM counts per °C. If \(u\) would leave 0 to 255, the total is not added. Note the first lines of `setup`: starting `lastY` at the first reading avoids a false derivative spike.
+`readTempC()` is the function from [Microcontrollers and programming](#eng.micro), and `analogWrite` gives 0 to 255, so the gains here are in PWM counts per °C. `(int) u` turns `u` into a whole number by dropping the fraction. If \(u\) would leave 0 to 255, the total is not added. Note the first lines of `setup`: starting `lastY` at the first reading avoids a false derivative spike.
 
 Trace the loop by hand with a simple case, to check that the code does what you meant.
 
@@ -761,7 +779,7 @@ Q: [7 marks] ★★★ A carriage of mass 2.0 kg with viscous damping 3.0 N s m�
 H: Write the equation of motion and compare with the standard form.
 H: At rest, what force must the controller supply?
 A: (a) \(2\ddot y + (3 + K_d)\dot y + 50y = 50r\), so \(\zeta = (3 + K_d)/(2\sqrt{100})\) [M1]. \(\zeta = 0.7\) gives \(3 + K_d = 14\) [A1], \(K_d = 11\,\mathrm{N\,s\,m^{-1}}\) [A1]
-(b) At rest the spring-free carriage needs no force to stay put, so the controller settles with \(u = 0\), which means \(e = 0\). [B1] The integration is already inside the plant. [B1]
+(b) At rest the spring-free carriage needs no force to stay put, so the controller settles with \(u = 0\), which means \(e = 0\). [B1] The integration is already inside the plant: with no spring, a steady force keeps the carriage moving, so its position keeps adding up as long as \(u\) is not zero. It can only stay still when \(u = 0\). [B1]
 (c) The controller must supply 5.0 N, so \(e = 5.0/50\) [M1] \(= 0.10\,\mathrm{m}\) [A1]
 Q: [7 marks] ★★★ A water heater behaves as a first-order plant with \(K = 2.0\) and \(\tau = 20\,\mathrm{s}\), followed by a pipe that delays the water by \(L = 5.0\,\mathrm{s}\). (a) Show that at \(\omega = 0.343\,\mathrm{rad\,s^{-1}}\) the lags of the delay and the plant add to \(\pi\). (b) Find the ultimate gain and the ultimate period. (c) Find the Ziegler–Nichols settings \(K_p\) and \(T_i\) for a PI controller.
 H: Work in radians. The lags are \(\omega L\) and \(\tan^{-1}\omega\tau\).
@@ -783,7 +801,7 @@ A: (a) On–off is cheap and needs no tuning [B1] but oscillates about the setpo
 
 :::try Stretch for A*
 Q: [5 marks] ★★★ A first-order plant (\(K = 4\), \(\tau = 2.0\,\mathrm{s}\)) has PI control with \(K_p = 0.50\). (a) Show that the loop cannot be unstable for any positive \(K_i\). (b) Find the \(K_i\) for critical damping.
-H: Look at the signs of the coefficients of the characteristic equation.
+H: Look at the signs of the coefficients of the auxiliary equation.
 A: (a) The auxiliary equation is \(2\lambda^2 + 3\lambda + 4K_i = 0\) [M1]. Both coefficients are positive, so the roots have negative real parts (their sum is \(-1.5\) and product \(2K_i > 0\)) and every response dies away. [B1] [B1]
 (b) Critical damping: \(3^2 = 4 \times 2 \times 4K_i\) [M1] so \(K_i = 9/32 = 0.28\,\mathrm{s^{-1}}\) [A1]
 Q: [6 marks] ★★★ A plant is a delay of two sample steps: \(y_k = u_{k-2}\). The controller integrates: \(u_k = u_{k-1} + a(r - y_k)\). (a) Show that \(y_{k+2} = y_{k+1} + a(r - y_k)\). (b) Find the steady value of \(y\). (c) By solving \(\lambda^2 - \lambda + a = 0\), find the range of \(a\) for which the loop settles, and for which it does so without oscillating.

@@ -147,6 +147,10 @@ o = mass(8, 4, 3.7, 20); assert over(o, 1) < 20 and abs(o[-1][1] - 1) < 1e-3
 w = 0.343; eq("wh d", w * 5, 1.715, 1e-9); eq("wh p", sf(atan(w * 20), 4), 1.426); eq("wh s", w * 5 + atan(w * 20), 3.141, 5e-4); ku = sqrt(1 + (w * 20) ** 2) / 2; tu = 2 * pi / w
 eq("wh ku", sf(ku), 3.47); eq("wh tu", sf(tu), 18.3); eq("wh kp", sf(0.45 * ku), 1.56); eq("wh ti", sf(tu / 1.2), 15.3)
 a, b, c1 = 1.0, 4.2, 9.0; d = b * c1 / a; lam = 1j * sqrt(c1 / a); assert abs(a * lam ** 3 + b * lam ** 2 + c1 * lam + d) < 1e-9
+# first-order plant as an RC filter: size and lag of 1/(1 + j w tau) at the exam frequency
+h = 1 / (1 + 1j * 0.343 * 20); eq("plant size", abs(h), 1 / sqrt(1 + (0.343 * 20) ** 2)); eq("plant lag", atan(h.imag / h.real), -atan(0.343 * 20))
+# motor PI: the speed starts with slope K*Kp*r/tau, not zero
+eq("start slope", 20 * 0.2 * 100 / 0.5, 800)
 # quiz
 eq("q ov", (130 - 100) / 100 * 100, 30)
 print("ok")

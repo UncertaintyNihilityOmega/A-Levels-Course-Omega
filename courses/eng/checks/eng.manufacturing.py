@@ -43,6 +43,7 @@ L = vol * 1000 / area; eq("len", r(L / 1000, 2), 5.49); eq("len mm", r(L, -1), 5
 # composite
 gm, rm = 1.8, 3.6; Vg, Vr = gm / 2550, rm / 1200
 eq("Vg", r(Vg * 1e4, 2), 7.06); eq("Vr", r(Vr * 1e3, 2), 3.00); eq("thk", r((Vg + Vr) * 1000, 2), 3.71); eq("vf", r(Vg / (Vg + Vr), 2), 0.19)
+eq("vtot", r((Vg + Vr) * 1e3, 2), 3.71); eq("vf rounded", r(7.06e-4 / 3.71e-3, 2), 0.19)
 eq("layers", 18 / 1.5, 12)
 # SMT
 tpl = 240 / 20000 * 3600; eq("pp", r(tpl, 1), 43.2); eq("bph", int(r(3600 / 43.2)), 83); eq("two", tpl / 2, 21.6); eq("bph2", 3600 / 25, 144); assert 25 > 21.6 > 20

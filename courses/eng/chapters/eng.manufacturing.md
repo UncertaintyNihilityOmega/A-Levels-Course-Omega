@@ -155,12 +155,12 @@ Changing the shape of a solid material by plastic deformation, without removing 
 Metal can be formed **hot** (above its recrystallisation temperature, where it flows easily and stays soft) or **cold** (more accurate, better surface, but it work-hardens, as in [Materials](#eng.materials)).
 
 :::note Forging
-1. Heat a billet (or use it cold for small parts).
+1. Heat a billet, a short solid block or bar of metal ready to be formed (or use it cold for small parts).
 2. Squeeze it between dies with a hammer or press.
 3. Trim off the thin **flash** that squeezes out.
 
 - **Materials:** steels, aluminium and titanium alloys.
-- **Products:** spanners, crankshafts, connecting rods, gear blanks.
+- **Products:** spanners, crankshafts, connecting rods, gear blanks (a **blank** is a piece roughly to shape, to be finished later).
 - **For:** strong, tough parts, because the grain flows along the shape. **Against:** expensive dies; simpler shapes than casting.
 - **Quantity:** batches to mass production.
 :::
@@ -349,7 +349,7 @@ Shaping a soft or liquid material, usually a polymer, with a mould that gives it
 :::
 
 :::warn Vacuum forming is not for thick or closed parts
-Atmospheric pressure is at most about 101 kPa, and a heated sheet thins as it stretches. Vacuum forming cannot give you a solid gear, a screw boss or a closed box.
+Atmospheric pressure is at most about 101 kPa, and a heated sheet thins as it stretches. Vacuum forming cannot give you a solid gear, a screw boss (a raised pillar that takes a screw) or a closed box.
 :::
 
 ### Clamping force and cooling
@@ -397,11 +397,11 @@ Machining is accurate and flexible, needs little tooling and works on most mater
 - **Materials:** most metals and plastics, and wood on a wood lathe.
 - **Products:** shafts, pins, bushes, pulleys, threaded parts.
 - **For:** accurate round parts and good finish. **Against:** only shapes of rotation; long thin work bends away from the tool.
-- **Quantity:** one-off by hand; thousands on CNC lathes.
+- **Quantity:** one-off by hand; thousands on CNC (computer-controlled, see below) lathes.
 :::
 
 :::note Milling
-1. Clamp the work in a vice or fixture on the table.
+1. Clamp the work on the table in a vice or fixture (a device that holds it in place, see below).
 2. Spin a cutter with several teeth at the calculated speed.
 3. Move table or cutter along a path, taking the material away a layer at a time.
 
@@ -412,9 +412,9 @@ Machining is accurate and flexible, needs little tooling and works on most mater
 :::
 
 :::note Drilling
-1. Mark the centre or use a jig, and clamp the work.
+1. Mark the centre or use a jig (a guide that positions the work and the tool, see below), and clamp the work.
 2. Spin the drill and feed it in, easing off to clear chips (swarf).
-3. Deburr; **ream** for an accurate diameter or **tap** for a thread.
+3. Deburr (remove the sharp rough edges); **ream** for an accurate diameter or **tap** for a thread.
 
 - **Materials:** most solids.
 - **Products:** bolt and rivet holes in frames, plates and boards.
@@ -474,6 +474,8 @@ Choose **225 rev/min**, the nearest speed that does not exceed it. [A1]
 Cutting also uses power, because every cubic millimetre removed takes energy.
 
 :::eg In the turning job above, estimate the cutting power if removing \(1\,\mathrm{mm^3}\) of this steel takes about 3 J.
+Here \(d\) is the depth of cut. Each minute a strip with cross-section \(f \times d\) and length \(v\) (in mm) is peeled off, so its volume is \(vfd\).
+
 **Material removal rate:** \(v \times f \times d = 28\,300 \times 0.20 \times 1 = 5660\,\mathrm{mm^3\,min^{-1}}\), with \(v\) in mm/min. [M1]
 
 **Power:** \(\dfrac{3 \times 5660}{60} = 283\,\mathrm{W}\) [M1] [A1]
@@ -629,7 +631,7 @@ A composite is made *in the shape of the part*: the fibres and resin are placed 
 | Hand lay-up | brush resin into layers of glass mat in an open mould; roll out air; cure | boat hulls, kayaks, repairs |
 | Vacuum bagging | cover the lay-up with a film and pump out the air, squeezing out spare resin and bubbles | stronger, lighter panels |
 | Prepreg and autoclave | fibres pre-soaked with resin are laid up and cured under heat and pressure | racing cars, aircraft parts |
-| Filament winding | resin-wet fibres wound onto a rotating former | pressure vessels, pipes |
+| Filament winding | resin-wet fibres wound onto a rotating former (a shape to wind on; see below) | pressure vessels, pipes |
 | Pultrusion | fibres pulled through resin and a heated die | constant sections: ladders, rails |
 
 :::eg A GFRP panel is laid up with 4 layers of glass mat at \(450\,\mathrm{g\,m^{-2}}\), with 2 g of resin for every 1 g of glass. Take densities of glass \(2550\,\mathrm{kg\,m^{-3}}\) and polyester resin \(1200\,\mathrm{kg\,m^{-3}}\). Estimate the thickness and the fibre volume fraction.
@@ -637,21 +639,25 @@ A composite is made *in the shape of the part*: the fibres and resin are placed 
 
 **Volumes:** glass \(1.8/2550 = 7.06 \times 10^{-4}\,\mathrm{m^3}\); resin \(3.6/1200 = 3.00 \times 10^{-3}\,\mathrm{m^3}\). [M1]
 
-**Thickness** \(=\) volume per \(\mathrm{m^2}\) \(= 3.71\,\mathrm{mm}\) [A1]
+**Thickness.** The total volume is
+\[7.06 \times 10^{-4} + 3.00 \times 10^{-3} = 3.71 \times 10^{-3}\,\mathrm{m^3}\]
+spread over \(1\,\mathrm{m^2}\), so the thickness is \(3.71 \times 10^{-3}\,\mathrm{m} = 3.71\,\mathrm{mm}\). [A1]
 
-**Fibre volume fraction** \(= 7.06/37.1 = 0.19\) [A1]
+**Fibre volume fraction** is glass volume \(\div\) total volume:
+\[\frac{7.06 \times 10^{-4}}{3.71 \times 10^{-3}} = 0.19\]
+[A1]
 
 **Check.** Hand lay-up gives a low fibre fraction. Vacuum bagging removes resin, raising the fraction and making a thinner, lighter, stiffer panel.
 :::
 
-Wood cannot be melted, so it is cut (sawing, routing, turning), joined (screws, glued joints) or **laminated**: thin strips are glued together while held against a curved **former**, and keep the curve when the glue sets. Steam bending softens solid wood for the same purpose. Manufactured boards (plywood, MDF) give large flat, stable sheets.
+Wood cannot be melted, so it is cut (sawing, routing, turning), joined (screws, glued joints) or **laminated**: thin strips are glued together while held against a curved **former** (a solid shape they are bent round, see below), and keep the curve when the glue sets. Steam bending softens solid wood for the same purpose. Manufactured boards (plywood, MDF) give large flat, stable sheets.
 
 | Wood process | How it works | Products | Watch for |
 |---|---|---|---|
 | Sawing and planing | a toothed blade cuts to size; a rotating cutter smooths the faces | boards, frames | wood splits and tears if cut the wrong way across the grain |
 | Routing | a fast spinning cutter follows a guide, template or CNC path | grooves, shaped edges, joints | too slow a feed burns the wood |
 | Turning | the wood spins on a lathe and a hand-held or guided tool shapes it | table legs, bowls, handles | round shapes only |
-| Laminating | glued veneers are pressed on a former until the glue sets | chair backs, curved beams | slow: the former is busy until the glue sets |
+| Laminating | glued veneers (thin sheets of wood) are pressed on a former until the glue sets | chair backs, curved beams | slow: the former is busy until the glue sets |
 | Steam bending | steam softens the wood (a common rule of thumb is up to an hour for each 25 mm of thickness); it is clamped to a former and dried | chair hoops, boat ribs | springs back a little; some wood cracks |
 
 Wood has no single strength. It is several times stronger along the grain than across it, so a part is cut with the grain along its longest or most heavily loaded direction. Wood also swells across the grain in damp air and shrinks in dry air. A wide solid panel therefore needs room to move, while plywood and MDF stay nearly the same size.
@@ -678,7 +684,7 @@ Assembling a circuit by soldering components directly onto pads on the surface o
 |---|---|---|
 | Fixing | leads through drilled holes | pads on the surface |
 | Size | larger | much smaller; both sides |
-| Assembly | by hand or wave soldering | automated |
+| Assembly | by hand or wave soldering (the board's underside passes over a wave of molten solder) | automated |
 | Use | large connectors, power parts, school kits | almost all modern electronics |
 
 :::steps
@@ -693,7 +699,7 @@ Melting solder paste already on the board, in an oven with a controlled temperat
 :::
 
 :::html
-<figure class="fig small"><svg viewBox="0 0 340 362" role="img" aria-label="Four stages in order: 1 print solder paste through a stencil, 2 pick and place the components, 3 reflow in an oven, 4 inspect. Below, a graph of board temperature against time: a preheat ramp to about 150 degrees, a slow soak to about 180 degrees, a rise to a peak of about 245 degrees above the 217 degree melting line, then cooling."><rect class="f1 s-acc sw2" x="14" y="10" width="138" height="52"/><text class="tl tb" x="83" y="31" text-anchor="middle">1 print paste</text><text class="ts" x="83" y="50" text-anchor="middle">(stencil)</text><rect class="f1 s-acc sw2" x="188" y="10" width="138" height="52"/><text class="tl tb" x="257" y="31" text-anchor="middle">2 place parts</text><text class="ts" x="257" y="50" text-anchor="middle">(pick-and-place)</text><rect class="f1 s-acc sw2" x="188" y="92" width="138" height="52"/><text class="tl tb" x="257" y="113" text-anchor="middle">3 reflow</text><text class="ts" x="257" y="132" text-anchor="middle">(oven)</text><rect class="f1 s-acc sw2" x="14" y="92" width="138" height="52"/><text class="tl tb" x="83" y="113" text-anchor="middle">4 inspect</text><text class="ts" x="83" y="132" text-anchor="middle">(camera)</text><path class="ln sw2" d="M154 36L184 36" marker-end="url(#ahs)"/><path class="ln sw2" d="M257 64L257 88" marker-end="url(#ahs)"/><path class="ln sw2" d="M186 118L156 118" marker-end="url(#ahs)"/><path class="ax" d="M50 334L330 334" marker-end="url(#ahs)"/><path class="ax" d="M50 334L50 160" marker-end="url(#ahs)"/><path class="c1 sw2" d="M50 319L110 244L190 226L230 187L250 187L315 298"/><path class="ln-m thin dash" d="M50 203.8L318 203.8"/><text class="ts" x="64" y="196.8">217 °C: melts</text><text class="ts" x="118" y="298" text-anchor="middle">preheat</text><text class="ts" x="150" y="268" text-anchor="middle">soak</text><text class="ts" x="240" y="179" text-anchor="middle">peak 245 °C</text><text class="ts" x="306" y="230" text-anchor="middle">cooling</text><text class="tl" x="58" y="170">T / °C</text><text class="tl" x="318" y="352" text-anchor="middle">time</text><path class="ln thin" d="M46 274L50 274"/><text class="ts" x="44" y="278" text-anchor="end">100</text><path class="ln thin" d="M46 214L50 214"/><text class="ts" x="44" y="218" text-anchor="end">200</text></svg><figcaption>A surface-mount line and the oven temperature a board sees. The solder paste melts above about 217 °C for lead-free SAC solder, then freezes into joints.</figcaption></figure>
+<figure class="fig small"><svg viewBox="0 0 340 362" role="img" aria-label="Four stages in order: 1 print solder paste through a stencil, 2 pick and place the components, 3 reflow in an oven, 4 inspect. Below, a graph of board temperature against time: a preheat ramp to about 150 degrees, a slow soak to about 180 degrees, a rise to a peak of about 245 degrees above the 217 degree melting line, then cooling."><rect class="f1 s-acc sw2" x="14" y="10" width="138" height="52"/><text class="tl tb" x="83" y="31" text-anchor="middle">1 print paste</text><text class="ts" x="83" y="50" text-anchor="middle">(stencil)</text><rect class="f1 s-acc sw2" x="188" y="10" width="138" height="52"/><text class="tl tb" x="257" y="31" text-anchor="middle">2 place parts</text><text class="ts" x="257" y="50" text-anchor="middle">(pick-and-place)</text><rect class="f1 s-acc sw2" x="188" y="92" width="138" height="52"/><text class="tl tb" x="257" y="113" text-anchor="middle">3 reflow</text><text class="ts" x="257" y="132" text-anchor="middle">(oven)</text><rect class="f1 s-acc sw2" x="14" y="92" width="138" height="52"/><text class="tl tb" x="83" y="113" text-anchor="middle">4 inspect</text><text class="ts" x="83" y="132" text-anchor="middle">(camera)</text><path class="ln sw2" d="M154 36L184 36" marker-end="url(#ahs)"/><path class="ln sw2" d="M257 64L257 88" marker-end="url(#ahs)"/><path class="ln sw2" d="M186 118L156 118" marker-end="url(#ahs)"/><path class="ax" d="M50 334L330 334" marker-end="url(#ahs)"/><path class="ax" d="M50 334L50 160" marker-end="url(#ahs)"/><path class="c1 sw2" d="M50 319L110 244L190 226L230 187L250 187L315 298"/><path class="ln-m thin dash" d="M50 203.8L318 203.8"/><text class="ts" x="64" y="196.8">217 °C: melts</text><text class="ts" x="118" y="298" text-anchor="middle">preheat</text><text class="ts" x="150" y="268" text-anchor="middle">soak</text><text class="ts" x="240" y="179" text-anchor="middle">peak 245 °C</text><text class="ts" x="306" y="230" text-anchor="middle">cooling</text><text class="tl" x="58" y="170">T / °C</text><text class="tl" x="318" y="352" text-anchor="middle">time</text><path class="ln thin" d="M46 274L50 274"/><text class="ts" x="44" y="278" text-anchor="end">100</text><path class="ln thin" d="M46 214L50 214"/><text class="ts" x="44" y="218" text-anchor="end">200</text></svg><figcaption>A surface-mount line and the oven temperature a board sees. The solder paste melts above about 217 °C for lead-free SAC solder (tin, silver and copper), then freezes into joints.</figcaption></figure>
 :::
 
 The profile has a reason at each stage. **Preheat** warms the board without thermal shock. The **soak** lets large and small parts reach the same temperature and lets the flux clean the metal. The **reflow** peak melts the solder for a short time only, so components are not damaged. **Cooling** freezes the joints.
@@ -829,7 +835,7 @@ Some questions ask for a batch method with sketches and notes. Give the steps in
 :::eg Describe a method for making a batch of 50 folded aluminium enclosures with four fixing holes. Use notes, as if beside sketches. [8 marks]
 **1. Cut the blanks** on a laser cutter or punch from 1.5 mm sheet, using one digital file, with the four holes cut at the same time. [B1] This makes all 50 identical and needs no marking out. [B1]
 
-**2. Deburr** the edges with a file or deburring tool [B1], so that nobody is cut and the bends are not spoiled. [B1]
+**2. Deburr** (remove the sharp rough edges from) the edges with a file or deburring tool [B1], so that nobody is cut and the bends are not spoiled. [B1]
 
 **3. Fold** on a press brake or folding machine, with an **end stop** or jig to set every bend line [B1]; the stop repeats the flange length on each part. [B1]
 

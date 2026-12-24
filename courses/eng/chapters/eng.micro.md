@@ -82,7 +82,7 @@ A PIC16F88 carries out most instructions in one **instruction cycle**, which is 
 
 **Fraction of time.** \(31\,\mathrm{ms}\) in every second is 3.1% of the time. [B1]
 
-**Decision.** The average load is small, but if the program waits for the message to finish, the loop stalls for about 31 ms, three times the 10 ms limit. Send the message in the background (the Arduino serial library has a buffer that does this for short messages), or shorten it, or raise the baud rate to 115 200, where it takes \(300/115\,200 = 2.6\,\mathrm{ms}\). [B1]
+**Decision.** The average load is small, but if the program waits for the message to finish, the loop stalls for about 31 ms, three times the 10 ms limit. Send the message in the background (the Arduino serial library has a **buffer** that does this for short messages: a store where the bytes wait while they are sent, not the buffer amplifier of [Op-amps and filters](#eng.opamps)), or shorten it, or raise the baud rate to 115 200, where it takes \(300/115\,200 = 2.6\,\mathrm{ms}\). [B1]
 :::
 
 :::eg A weather logger on an ATmega328P saves a 2-byte reading to EEPROM every 10 s. The data sheet rates each EEPROM location at 100 000 writes. Compare writing to the same two bytes each time with spreading the readings over all 1024 bytes.
@@ -188,6 +188,9 @@ The words to know:
 - `pinMode(pin, mode)` sets a pin as `INPUT`, `INPUT_PULLUP` (input with the built-in pull-up on) or `OUTPUT`.
 - `digitalRead(pin)` returns `HIGH` or `LOW`. `digitalWrite(pin, value)` sets an output.
 - `if (…) { … } else { … }` chooses one of two blocks. `//` starts a comment.
+- `int` is a whole-number variable: a named store for a whole number.
+- `void` before a function name means that the function returns no value.
+- Each statement (one instruction) ends with a semicolon. Braces `{ }` group the lines that belong together.
 
 The trace matches the flowchart, with the pin values shown:
 
@@ -230,7 +233,7 @@ These ten instructions are enough for this chapter.
 | `call label` | jump to a subroutine, remembering where you came from |
 | `return` | go back to just after the `call` |
 
-The names spell out their meaning: **b**it **t**est **f**ile, **s**kip if **c**lear; **dec**rement **f**ile, **s**kip if **z**ero. A "file" is the PIC word for a register.
+The names spell out their meaning: **b**it **t**est **f**ile, **s**kip if **c**lear; **dec**rement **f**ile, **s**kip if **z**ero. A "file" is the PIC word for a register. In `decfsz f, d`, the `d` says where the result goes: `f` (back into the register, as in `decfsz count, f`) or `w` (into W).
 
 Put the button on pin RB0 (bit 0 of port B) with a 10 kΩ pull-up, and the LED on RB1.
 
@@ -246,6 +249,8 @@ loop    btfsc  PORTB, 0     ; skip if 0
 off     bcf    PORTB, 1     ; LED off
         goto   loop
 ```
+
+The word at the start of a line (`setup`, `loop`, `off`) is a **label**: a name for that line, which `goto` jumps to. A `;` starts a comment.
 
 The first four lines need a word. The PIC's registers sit in **banks**. `TRISB` is in bank 1, so you set bit `RP0` of the `STATUS` register to reach it, then clear it to return to `PORTB` in bank 0. `b'00000001'` is a number written in binary; `d'250'` is decimal and `0x0A` hexadecimal.
 
@@ -332,6 +337,12 @@ void blink(int n) {
   }
 }
 ```
+
+The brackets after `for` hold three parts, separated by semicolons:
+
+- the start value, `int i = 0`, run once;
+- the condition, `i < n`, tested before each pass;
+- the step, `i++`, done after each pass. `i++` adds 1 to `i`.
 
 Its trace for `blink(3)`:
 
@@ -450,7 +461,7 @@ void loop() {
 }
 ```
 
-`&&` means "and", `!=` means "is not equal to", and `presses++` adds 1. Here is a press at 10 ms that bounces once:
+`&&` means "and", `||` means "or", `!=` means "is not equal to", and `presses++` adds 1. Here is a press at 10 ms that bounces once:
 
 | Time/ms | `raw` | `changed` | `stable` | `presses` |
 |---|---|---|---|---|
@@ -551,7 +562,7 @@ setup   bsf    STATUS, RP0  ; bank 1
 main    goto   main         ; wait
 ```
 
-`org` tells the assembler where in memory to put the next line. Clearing `INTEDG` chooses the falling edge. `retfie` returns and switches interrupts back on (they are off while the routine runs).
+`org` tells the assembler where in memory to put the next line. `OPTION_REG` is another settings register, in bank 1. Clearing its `INTEDG` bit chooses the falling edge. `retfie` returns and switches interrupts back on (they are off while the routine runs).
 
 | Step | RB0 | `INTF` | RB1 | What runs |
 |---|---|---|---|---|
@@ -830,7 +841,7 @@ H: Which inputs can the program read during the 30 s?
 H: Store the time when the heater was switched on, and test three conditions on every pass.
 A: (a) During `delay` no input is read, [B1] so a stop press or over-temperature is ignored for up to 30 s while the heater stays on. [B1]
 (b) On start: `t0 = millis(); heaterOn(); heating = true;` [M1]
-In `loop`: `if (heating && (millis() - t0 >= 30000 || stopPressed() || tooHot()))` [M1] [A1]
+In `loop`: `if (heating && (millis() - t0 >= 30000 || stopPressed() || tooHot()))` [M1] [A1] (`||` means "or")
 `{ heaterOff(); heating = false; }` [A1]
 (c) A thermal fuse or thermostat in the supply to the element, which opens at a fixed temperature whatever the program does. [B1] [B1]
 Q: [9 marks] ★★★ A ticket machine takes £1 coins and £2 coins. A ticket costs £2. It gives the ticket, and £1 change if needed. (a) Choose states. (b) Write the transition table. (c) Give two test cases that check awkward situations.
@@ -855,7 +866,7 @@ Q: [5 marks] ★★★ `millis()` returns an `unsigned long` that returns to 0 a
 H: Unsigned subtraction wraps round: add \(2^{32}\) to a negative result.
 A: (a) \(2^{32}/(1000 \times 86\,400)\) [M1] \(= 49.7\) days [A1]
 (b) \(400 - (2^{32} - 100) = 500 - 2^{32}\), which is negative, so the unsigned result is \(500 - 2^{32} + 2^{32} = 500\) [M1] [A1]
-That is exactly the true elapsed time (100 ms before the wrap and 400 ms after), so the test passes correctly. [B1] Writing `if (now >= last + 500)` would fail here.
+That is exactly the true elapsed time (100 ms before the wrap and 400 ms after), so the test passes correctly. [B1] Writing `if (now >= last + 500)` would fail. The sum `last + 500` also wraps, to 400. At \(\mathrm{now} = 2^{32} - 50\), only 50 ms after `last`, the test \(\mathrm{now} \ge 400\) is already true.
 :::
 
 :::quiz Quick quiz
@@ -914,7 +925,7 @@ That is exactly the true elapsed time (100 ms before the wrap and 400 ms after),
 
 ## Limits of the model
 
-- Real chips have many more registers, clock settings and fuses than shown; a data sheet of several hundred pages is normal.
+- Real chips have many more registers, clock settings and fuses (settings bits programmed into the chip, not electrical fuses) than shown; a data sheet of several hundred pages is normal.
 - Cycle counting assumes no interrupt arrives during the delay. An interrupt lengthens it.
 - Larger systems run a **real-time operating system** that shares the processor between tasks with deadlines.
 - First-year courses go on to direct register programming in C, to serial protocols in detail and to testing software systematically.

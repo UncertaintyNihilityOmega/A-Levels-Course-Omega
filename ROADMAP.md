@@ -5,11 +5,11 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters).
-  Readers have read eng.maths to eng.manufacturing; the last 21 items (micro to manufacturing) are open in REVIEW.md.
-  Running: WRITE P19. Then FIX the 21 items.
-  Next: WRITE P20 (the course map, last), the Reader batch
-  eng.quality to eng.university with eng.what and eng.routes, REVIEW P19–P20, the last Reader batch, FIX, REVIEW FINAL, assembly.
+  Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters). P19 is written, not reviewed.
+  Readers have read eng.maths to eng.manufacturing, and those items are closed.
+  Running: the Reader batch eng.what, eng.routes, eng.quality to eng.university (not in READER.md yet = not finished).
+  Next: WRITE P20 (the course map, last; with FIX of that batch's items), REVIEW P19–P20, the last Reader batch (eng.problems,
+  eng.problems2, eng.exam.*, eng.overview), FIX, REVIEW FINAL, assembly.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
