@@ -151,7 +151,9 @@ def _():
     dia(cx, 130, 68, 26, "water high?")
     box(285, 130, 80, 30, ["wait 1 s"])
     box(cx, 194, 130, 28, ["count = 0"])
-    box(cx, 245, 130, 38, ["buzzer on 0.5 s,", "off 0.5 s"])
+    # an output, so a parallelogram; its sloping sides cross y = 245 where the old box's sides were
+    f.poly([(cx-58, 226), (cx+72, 226), (cx+58, 264), (cx-72, 264)], "f2 s-ink sw1", True)
+    f.text(cx, 241.5, "buzzer on 0.5 s,", inside=True); f.text(cx, 256.5, "off 0.5 s", inside=True)
     box(cx, 296, 130, 28, ["add 1 to count"])
     dia(cx, 350, 65, 24, "count = 3?")
     f.line(cx, 36, cx, 56, "ln", "ahs"); f.line(cx, 88, cx, 102, "ln", "ahs"); f.line(cx, 156, cx, 178, "ln", "ahs")

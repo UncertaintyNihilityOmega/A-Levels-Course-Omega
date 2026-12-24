@@ -123,9 +123,9 @@ cycles += 2
 eq("delay cycles", cycles, 605)
 eq("loop part", 199 * 3, 597)
 # Q10
-eq("C", 0.15 / (100 * 0.50) * 1e6, 3000, 1e-6)
-assert is_e24(3300)
-eq("ripple 3300", sf(0.15 / (100 * 3300e-6), 2), 0.45)
+eq("C", 0.16 / (100 * 0.50) * 1e6, 3200, 1e-6)
+assert not is_e24(3200) and is_e24(3300)          # no preferred value meets 0.50 V exactly
+eq("ripple 3300", sf(0.16 / (100 * 3300e-6), 2), 0.48)
 # Q11
 eq("ID", 1.5 * (5.0 - 3), 3.0)
 eq("PD", 3.0 ** 2 * 0.10, 0.90, 1e-12)

@@ -277,7 +277,7 @@ Draw the loops on the map in the exam: they are evidence for the method mark eve
 
 **Circuit.** Use a NAND as a NOT gate (inputs joined) to make \(\bar D\). NAND B with \(\bar D\). NAND the result with E, then invert with one more NAND joined as a NOT gate: four gates, one quad two-input NAND chip. [A1]
 
-**Check.** Try E = 1, B = 1, D = 0: \(B \cdot \bar D = 1\), so the first NAND gives 0 and L = 0. Belt on and doors shut: no light, as required.
+**Check.** Try E = 1, B = 1, D = 0: \(B \cdot \bar D = 1\), so the NAND of B with \(\bar D\) gives 0 and L = 0. Belt on and doors shut: no light, as required.
 :::
 
 A chip holds four two-input NAND gates, so a design that needs five gates needs a second chip. Saying this shows you are thinking as a designer.
@@ -335,9 +335,10 @@ Component 2 asks about PIC16F88 programs. The booklet prints the instruction lis
 - A bit of **TRIS** set to 1 makes that pin an input; 0 makes it an output.
 - TRISB is in bank 1: set `RP0` in STATUS, write TRISB, then clear `RP0`.
 - On the 16F88 some pins start as analogue inputs. Using port B pins RB0 to RB5 for digital signals avoids the problem.
+- Two instructions used below add to the ten in [Microcontrollers and programming](#eng.micro). `clrf f` sets every bit of register f to 0. `xorwf f, d` exclusive-ORs W with f: bits where W has a 1 flip and the others stay, and `, f` stores the result back in f.
 :::
 
-:::eg A machine has a guard switch on RB1 (1 when the guard is closed) and a start button on RB0 (1 when pressed). A motor driver on RB4 (1 runs the motor) may run only while the guard is closed and the button is held. Complete the four blanks. (5 marks)
+:::eg A machine has a guard switch on RB1 (1 when the guard is closed) and a start button on RB0 (1 when pressed). A motor driver on RB4 (1 runs the motor) may run only while the guard is closed and the button is held; all other port B pins are outputs. Complete the four blanks. (5 marks)
 
 ```
 setup   bsf    STATUS, RP0
@@ -475,7 +476,7 @@ A **bridge rectifier** of four diodes turns it into a full-wave rectified voltag
 
 A large **smoothing capacitor** across the output charges to near the peak and supplies the load between peaks. The voltage falls slightly each half-cycle; this ripple is about \(V_r = I/(f_r C)\). With a load of 0.20 A and \(C = 2200\,\mathrm{\mu F}\), \(V_r = 0.91\,\mathrm{V}\), so the voltage stays above 14.6 V.
 
-A **regulator** then holds the output steady. A zener diode, fed through a resistor, gives a fixed reference of 4.7 V. An op-amp compares it with a fraction of the output, taken by a potential divider, and drives a transistor that passes the load current. If the output falls, the difference grows and the transistor conducts more, restoring it. With \(R_F = 10\,\mathrm{k\Omega}\) and \(R_1 = 11\,\mathrm{k\Omega}\), \(V_L \approx V_Z(1 + R_F/R_1) = 4.7 \times (1 + 10/11) = 8.97\,\mathrm{V}\).
+A **regulator** then holds the output steady. A zener diode, fed through a resistor, gives a fixed reference of 4.7 V. An op-amp compares it with a fraction of the output, taken by a potential divider, and drives a transistor that passes the load current. If the output falls, the difference grows and the transistor conducts more, restoring it. With the divider resistors, \(R_F = 10\,\mathrm{k\Omega}\) from the output to the op-amp input and \(R_1 = 11\,\mathrm{k\Omega}\) from that input to 0 V, \(V_L \approx V_Z(1 + R_F/R_1) = 4.7 \times (1 + 10/11) = 8.97\,\mathrm{V}\).
 
 The smoothed voltage must stay comfortably above 9 V at full load, because the regulator can only lower a voltage, not raise it. The difference is turned into heat in the transistor, so it may need a heat sink.
 :::
@@ -570,9 +571,9 @@ H: An instruction cycle at 4 MHz is 1 μs; a `goto`, a `call`, a `return` and a 
 A: (a) It subtracts 1 from `count` and skips the next instruction if the result is zero. [B1]
 (b) `call` 2, `movlw` 1, `movwf` 1 [M1]. The loop: 199 passes of 3 cycles, then a last `decfsz` of 2 [M1]. `return` 2.
 Total \(= 4 + 597 + 2 + 2 = 605\) cycles [A1] \(= 605\,\mathrm{\mu s}\) [A1]
-Q: [4 marks] (#eng.electronics) Question 10. A full-wave rectified supply (ripple frequency 100 Hz) delivers 150 mA. The ripple must not exceed 0.50 V. Choose the smoothing capacitor from E24 multiples and find the ripple with your choice.
-A: \(C = \dfrac{I}{f_r V_r} = \dfrac{0.15}{100 \times 0.50} = 3000\,\mathrm{\mu F}\) [M1] [A1]
-Choose the next value up, \(3300\,\mathrm{\mu F}\) [B1]; \(V_r = \dfrac{0.15}{100 \times 3300 \times 10^{-6}} = 0.45\,\mathrm{V}\) [B1]
+Q: [4 marks] (#eng.electronics) Question 10. A full-wave rectified supply (ripple frequency 100 Hz) delivers 160 mA. The ripple must not exceed 0.50 V. Choose the smoothing capacitor from E24 multiples and find the ripple with your choice.
+A: \(C = \dfrac{I}{f_r V_r} = \dfrac{0.16}{100 \times 0.50} = 3200\,\mathrm{\mu F}\) [M1] [A1]
+Choose the next value up, \(3300\,\mathrm{\mu F}\) [B1]; \(V_r = \dfrac{0.16}{100 \times 3300 \times 10^{-6}} = 0.48\,\mathrm{V}\) [B1]
 Q: [4 marks] (#eng.electronics) Question 11. A MOSFET switch has \(g_M = 1.5\,\mathrm{S}\) and \(r_{DSon} = 0.10\,\Omega\). (a) Find the largest drain current the gate allows at \(V_{GS} = 5.0\,\mathrm{V}\). (b) The MOSFET is fully on, carrying 3.0 A: find the power it dissipates. (c) Explain why a flyback diode is needed if the load is a motor.
 A: (a) \(I_D = g_M(V_{GS} - 3) = 1.5 \times 2.0 = 3.0\,\mathrm{A}\) [B1]
 (b) \(P = I_D^2\, r_{DSon} = 9.0 \times 0.10 = 0.90\,\mathrm{W}\) [M1] [A1]

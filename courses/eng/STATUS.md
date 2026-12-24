@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · READER · 20 reader items
+Last: 2026-12-24 · FIX · 20 reader items closed (eng.overview, exam.design, exam.electronics). Overview: study paths reordered and completed, deliberate omissions stated, order proved by checks/eng.overview.py; Energy no longer needs Motors in the map. exam.design: flood-alarm buzzer box is now a parallelogram. exam.electronics: Q10 current 160 mA; clrf and xorwf explained.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

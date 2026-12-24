@@ -11,7 +11,7 @@
 
 ## Who this course is for
 
-It is for a student who has, or is now taking, A Level Maths and Physics and wants to know what engineering is like before they meet it at university or at work. It starts from GCSE knowledge of engineering, which means none, and builds to first-year level.
+It is for a student who has, or is now taking, A Level Maths and Physics and wants to know what engineering is like before they meet it at university or at work. It assumes no knowledge of engineering, only GCSE maths and science, and builds to first-year level.
 
 Engineers use science and maths to make things that work, within limits of cost, time, safety and materials. A physics question asks what happens. An engineering question asks what you should build, how big, from what, and whether it is safe. [What engineers do](#eng.what) explains this with examples, and [Routes into engineering](#eng.routes) compares the ways in.
 
@@ -42,7 +42,7 @@ Mark lines such as [M1] and [A1] show where a mark would be earned: M for method
 
 ## What to know first
 
-You can start [What engineers do](#eng.what), [Units](#eng.units) and [Drawings](#eng.drawings) with GCSE maths and science. The other chapters use A Level ideas. Learn these alongside, not all before you begin.
+You can start [What engineers do](#eng.what) with GCSE maths and science. [Units](#eng.units) needs little more: it uses the SI units and uncertainty ideas of AS [Physical quantities](#phys.units) and the index laws, which you can read alongside it, and its one use of the [normal distribution](#math.s1.normal) can wait. [Drawings](#eng.drawings) needs only Units. The other chapters use A Level ideas. Learn these alongside, not all before you begin.
 
 | From | You need | For |
 |---|---|---|
@@ -59,9 +59,9 @@ You can start [What engineers do](#eng.what), [Units](#eng.units) and [Drawings]
 
 ## The exams this course can help with
 
-The course is not tied to any one of these. Check which you are taking.
+The course is not tied to any one of these. Check which you are taking. In the table, BTEC AAQ is the BTEC Alternative Academic Qualification, and the ESAT is the Engineering and Science Admissions Test, used by some universities.
 
-| Exam | Time | Marks | Share | Content |
+| Exam | Time | Marks | Share of the A Level | Content |
 |---|---|---|---|---|
 | H404/01 Principles of Design Engineering | 1 h 30 min | 80 | 26.7% | design, materials, technical understanding |
 | H404/02 Problem Solving in Design Engineering | 1 h 45 min | 70 | 23.3% | one theme with a Resource Booklet |
@@ -75,7 +75,7 @@ H404 also has coursework worth 50%, and Eduqas Electronics coursework worth 20%.
 ### How the routes differ
 
 - **H404** is design-led. It asks you to analyse products, sketch ideas, write arguments and calculate, and half of it is a design project you make yourself.
-- **Eduqas Electronics** goes deep into circuits, logic and PIC programming, with a Data Booklet of formulae in the exam.
+- **Eduqas Electronics** goes deep into circuits, logic and PIC programming (a PIC is a type of microcontroller, a small computer on one chip), with a Data Booklet of formulae in the exam.
 - **BTEC AAQ Engineering** is applied: a written exam on engineering principles with a formulae booklet, an applications exam, and design and project coursework.
 - **T Levels** are two-year technical courses, broadly the size of three A Levels, with an industry placement of at least 315 hours.
 - **A degree** asks for more mathematics and for modelling: you choose the assumptions, not only the formula.
@@ -99,7 +99,7 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 | Chapter | What you learn | Needs first |
 |---|---|---|
 | [The engineer's maths toolkit](#eng.maths) | components, rates, time constants, log graphs, approximations | [trigonometry](#math.p1.trig), [logarithms](#math.p3.logs), [differentiation](#math.p1.diff) |
-| [Units, dimensions and estimation](#eng.units) | conversions, dimensional checks, Fermi estimates, scaling | [units](#phys.units), [powers](#math.f.powers), [normal distribution](#math.s1.normal) |
+| [Units, dimensions and estimation](#eng.units) | conversions, dimensional checks, Fermi estimates, scaling | [units](#phys.units), [powers](#math.f.powers); the [normal distribution](#math.s1.normal) can wait |
 | [Engineering drawings and tolerances](#eng.drawings) | projections, dimensions, fits, stack-ups | [Units](#eng.units) |
 
 ### Structures and materials
@@ -134,7 +134,7 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 | [Engineering thermodynamics](#eng.thermo) | first and second laws, open systems | [thermodynamics](#phys.thermo), [gases](#phys.gases), [integration](#math.p1.integ) |
 | [Engines, power stations and heat pumps](#eng.cycles) | Otto, Diesel, gas turbine, steam, heat pumps | [Thermodynamics](#eng.thermo), [Rotating machinery](#eng.rotation) |
 | [Heat transfer](#eng.heat) | conduction, convection, radiation, heat sinks | [temperature](#phys.temperature), [energy](#phys.energy), [Maths toolkit](#eng.maths) |
-| [Energy systems and sustainability](#eng.energy) | generation, storage, carbon, life cycle | [energy](#phys.energy), [Cycles](#eng.cycles), [Motors](#eng.motors), [Fluids](#eng.fluids) |
+| [Energy systems and sustainability](#eng.energy) | generation, storage, carbon, life cycle | [energy](#phys.energy), [Cycles](#eng.cycles), [Fluids](#eng.fluids) |
 
 ### Electrical and electronic
 
@@ -189,26 +189,28 @@ Chapters are grouped below in study order. "Needs first" names the chapters or t
 
 Pick the path that matches your goal. Each is a route through the same chapters, not a different course. Times assume you read the chapter, work the examples and do the practice questions.
 
-If none of these fits, because you are simply curious or in your first term of A Levels, start with [What engineers do](#eng.what), then [Units](#eng.units), [Statics](#eng.statics), [Circuit analysis](#eng.electrical) and [The design process](#eng.design). Those five give you a taste of the structural, electrical and design sides, and you can follow whichever you enjoyed. You will meet some maths before your school course reaches it: use the link in the chapter, or come back later.
+If none of these fits, because you are simply curious or in your first term of A Levels, start with [What engineers do](#eng.what), then the [Maths toolkit](#eng.maths), [Units](#eng.units), [Drawings](#eng.drawings), [Statics](#eng.statics), [Circuit analysis](#eng.electrical) and [The design process](#eng.design). Those seven give you a taste of the structural, electrical and design sides, and you can follow whichever you enjoyed. The design process also uses [Choosing a material](#eng.selection), but for this first taste you need only know that a constraint is something a design must meet and an objective is something to make as large or as small as you can. You will meet some maths before your school course reaches it: use the link in the chapter, or come back later.
 
 ### I start an engineering degree this year
 
-Twelve weeks before term, at about 16 to 20 hours a week. If you have less time, read the main sections and worked examples, and leave the stretch problems.
+Twelve weeks before term, at about 17 to 24 hours a week. If you have less time, read the main sections and worked examples, and leave the stretch problems.
 
 | Week | Chapters |
 |---|---|
-| 1 | [What engineers do](#eng.what), [Maths toolkit](#eng.maths), [Units](#eng.units) |
-| 2 | [Statics](#eng.statics), [Trusses](#eng.trusses) |
-| 3 | [Stress](#eng.stress), [Beams](#eng.beams) |
-| 4 | [Bending](#eng.bending), [Torsion and buckling](#eng.torsion) |
-| 5 | [Materials](#eng.materials), [Selection](#eng.selection), [Why things break](#eng.failure) |
-| 6 | [Dynamics](#eng.dynamics), [Rotating machinery](#eng.rotation) |
+| 1 | [What engineers do](#eng.what), [Maths toolkit](#eng.maths), [Units](#eng.units), [Drawings](#eng.drawings) |
+| 2 | [Statics](#eng.statics), [Trusses](#eng.trusses), [Stress](#eng.stress) |
+| 3 | [Beams](#eng.beams), [Bending](#eng.bending) |
+| 4 | [Torsion and buckling](#eng.torsion), [Materials](#eng.materials), [Selection](#eng.selection) |
+| 5 | [Why things break](#eng.failure), [Design](#eng.design), [Dynamics](#eng.dynamics) |
+| 6 | [Rotating machinery](#eng.rotation), [Vibrations](#eng.vibrations) |
 | 7 | [Fluids](#eng.fluids), [Thermodynamics](#eng.thermo) |
 | 8 | [Circuit analysis](#eng.electrical), [AC circuits](#eng.acpower) |
-| 9 | [Electronics](#eng.electronics), [Op-amps](#eng.opamps) |
-| 10 | [Microcontrollers](#eng.micro), [Sensors](#eng.sensors) |
-| 11 | [Control](#eng.control), [Drawings](#eng.drawings), [Design](#eng.design) |
+| 9 | [Motors](#eng.motors), [Electronics](#eng.electronics) |
+| 10 | [Op-amps](#eng.opamps), [Microcontrollers](#eng.micro) |
+| 11 | [Sensors](#eng.sensors), [Control](#eng.control) |
 | 12 | [Mixed problems 1](#eng.problems), [Mixed problems 2](#eng.problems2) |
+
+The mixed problems also use chapters that are not in this path, such as [Mechanisms](#eng.mechanics) and [Heat transfer](#eng.heat). The table at the end of each shows which chapters a question uses, so skip those you have not read.
 
 Choose the chapters nearest your branch if you know it. A civil course leans on statics and structures; a mechanical one on dynamics and thermofluids; an electrical one on circuits, electronics and control. The first year is often common to several branches.
 
@@ -218,13 +220,15 @@ Work through the chapters alongside your school course, and finish with the guid
 
 | Stage | Chapters |
 |---|---|
-| start of Year 12 | [Design](#eng.design), [Drawings](#eng.drawings), [Units](#eng.units) |
-| Year 12 | [Materials](#eng.materials), [Selection](#eng.selection), [Manufacturing](#eng.manufacturing) |
-| Year 12 | [Statics](#eng.statics), [Trusses](#eng.trusses), [Stress](#eng.stress), [Beams](#eng.beams), [Bending](#eng.bending), [Torsion](#eng.torsion) |
-| Year 12 to 13 | [Mechanisms](#eng.mechanics), [Electronics](#eng.electronics), [Sensors](#eng.sensors), [Microcontrollers](#eng.micro), [Motors](#eng.motors), [Signals](#eng.signals), [Control](#eng.control) |
+| start of Year 12 | [Maths toolkit](#eng.maths), [Units](#eng.units), [Drawings](#eng.drawings), [Statics](#eng.statics) |
+| Year 12 | [Stress](#eng.stress), [Beams](#eng.beams), [Bending](#eng.bending), [Materials](#eng.materials), [Selection](#eng.selection) |
+| Year 12 | [Design](#eng.design), [Manufacturing](#eng.manufacturing), [Trusses](#eng.trusses), [Torsion](#eng.torsion) |
+| Year 12 to 13 | [Mechanisms](#eng.mechanics), [Circuit analysis](#eng.electrical), [AC circuits](#eng.acpower), [Motors](#eng.motors), [Electronics](#eng.electronics), [Op-amps](#eng.opamps), [Microcontrollers](#eng.micro), [Sensors](#eng.sensors), [Signals](#eng.signals), [Control](#eng.control) |
 | Year 13 | [Why things break](#eng.failure), [Energy](#eng.energy), [Quality](#eng.quality), [Safety](#eng.safety) |
 | for coursework | [Your own project](#eng.project) |
 | before the exams | [Answering H404 papers](#eng.exam.design) |
+
+Some chapters that others here need are left out because you need little of them: from [Rotating machinery](#eng.rotation), only torque, angular speed and power = torque × angular speed (for Mechanisms and Motors); from [Vibrations](#eng.vibrations), only the damping ratio, in its damping section (for Control); and from [Engines, power stations and heat pumps](#eng.cycles) and [Fluids](#eng.fluids), only the ideas that a heat pump moves heat and that wind or water can drive a turbine (for Energy).
 
 ### I take Eduqas Electronics
 
@@ -232,11 +236,14 @@ The order matters here: digital and microcontroller work builds on circuits, tra
 
 | Stage | Chapters |
 |---|---|
-| foundations | [Maths toolkit](#eng.maths), [Circuit analysis](#eng.electrical) |
-| Component 1 | [Electronics](#eng.electronics), [Op-amps](#eng.opamps), [Digital](#eng.digital), [AC circuits](#eng.acpower), [Signals](#eng.signals), [Sensors](#eng.sensors) |
-| Component 2 | [Digital](#eng.digital), [Microcontrollers](#eng.micro), [Signals](#eng.signals), [Electronics](#eng.electronics), [Motors](#eng.motors) |
-| Component 3 | [Your own project](#eng.project) |
+| foundations | [Maths toolkit](#eng.maths), [Circuit analysis](#eng.electrical), [AC circuits](#eng.acpower) |
+| Component 1 | [Electronics](#eng.electronics), [Op-amps](#eng.opamps), [Digital](#eng.digital), [Signals](#eng.signals) |
+| Component 2 | [Microcontrollers](#eng.micro), [Motors](#eng.motors), then [Digital](#eng.digital), [Signals](#eng.signals) and [Electronics](#eng.electronics) again |
+| Component 1, after Microcontrollers | [Sensors](#eng.sensors) |
+| Component 3 (coursework) | [Your own project](#eng.project) |
 | before the exams | [Answering Eduqas papers](#eng.exam.electronics), [Mixed problems 2](#eng.problems2) |
+
+Two chapters that others here need are left out: Motors uses only torque, angular speed and power = torque × angular speed from [Rotating machinery](#eng.rotation), and Sensors uses only strain (change in length divided by length) from [Stress](#eng.stress). In Mixed problems 2, skip the questions on fluids and heat.
 
 ### I apply with the ESAT
 
@@ -257,11 +264,13 @@ Unit 1 covers mathematics, mechanics of static and moving systems, fluids and el
 
 | Path | Chapters |
 |---|---|
-| BTEC AAQ Unit 1 | [Maths](#eng.maths), [Units](#eng.units), [Statics](#eng.statics), [Stress](#eng.stress), [Beams](#eng.beams), [Torsion](#eng.torsion), [Dynamics](#eng.dynamics), [Rotation](#eng.rotation), [Mechanisms](#eng.mechanics), [Fluids](#eng.fluids), [Circuits](#eng.electrical), [AC circuits](#eng.acpower), [Motors](#eng.motors) |
+| BTEC AAQ Unit 1 | [Maths](#eng.maths), [Units](#eng.units), [Statics](#eng.statics), [Stress](#eng.stress), [Beams](#eng.beams), [Bending](#eng.bending), [Torsion](#eng.torsion), [Dynamics](#eng.dynamics), [Rotation](#eng.rotation), [Mechanisms](#eng.mechanics), [Fluids](#eng.fluids), [Circuits](#eng.electrical), [AC circuits](#eng.acpower), [Motors](#eng.motors) |
+
+[Bending](#eng.bending) goes beyond Unit 1, but it is in the path because [Torsion and buckling](#eng.torsion) needs it.
 
 ## Which qualification covers which chapter
 
-A tick means the chapter teaches content the qualification uses. The words and numbers say which part: H404 specification sections, Eduqas components (C1, C2 or core), and BTEC Unit 1. A dash means it goes beyond that course, and is still worth reading for a degree. Every chapter helps with a degree.
+A tick means the chapter teaches content the qualification uses. The words and numbers say which part: H404 specification sections (named in the revision map of [Answering H404 papers](#eng.exam.design)), Eduqas components (C1, C2, or "core", meaning ideas common to both; Component 3 is the Eduqas coursework), and BTEC Unit 1. A dash means it goes beyond that course, and is still worth reading for a degree. Every chapter helps with a degree.
 
 | Chapter | H404 | Eduqas | BTEC 1 |
 |---|---|---|---|
@@ -380,7 +389,7 @@ Each chapter has a "What you can now do" list. Tick its lines as you go; the bar
 
 ## Conventions, if you use other books
 
-Books and lecturers differ. These are the choices in this course.
+You do not need these yet: each is taught in its chapter. Come back when you compare with another book. Books and lecturers differ, and these are the choices in this course.
 
 :::key The conventions used here
 - **Beams:** \(x\) runs from the left. Shear force \(V\) is upward forces minus downward forces on the part to the left of the cut. Bending moment \(M\) is clockwise positive for the left part, so **sagging is positive**. Then \(\mathrm dV/\mathrm dx = -w\) and \(\mathrm dM/\mathrm dx = V\).
@@ -394,7 +403,7 @@ Books and lecturers differ. These are the choices in this course.
 - There is no Cambridge Engineering A Level: the course prepares for degrees and apprenticeships, and supports H404, Eduqas Electronics, BTEC and T Levels.
 - Learn A Level Maths and Physics alongside; chapters link to them and do not repeat them.
 - Follow the path for your goal, and keep the engineer's loop: sketch, model, calculate, check, decide.
-- This course uses sagging positive, tension positive and \(\Delta U = Q - W\).
+- When you reach those topics: this course uses sagging positive, tension positive and \(\Delta U = Q - W\).
 :::
 
 :::links
