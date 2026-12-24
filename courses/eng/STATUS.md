@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · WRITE P17 · eng.problems (7,650 words, 21 set problems + 3 open, 10 figs) and eng.problems2 (7,400 words, 21 + 3, 8 figs); no widgets; check and phone pass. Reviewer: word counts a little under the 8,000 estimate; figures from data/eng.problems.figs.py and data/eng.problems2.figs.py; all device and price data is invented inside the questions; C4 uses 15 V/12 V to avoid repeating the eng.electronics 12 V supply
+Last: 2026-12-24 · WRITE P18 · eng.exam.esat (4268 w by the kit, about 9000 with the 49 quiz items; 16 eg), eng.mock.admissions (27 q, keys A5 B5 C5 D5 E5 F2, 7 figures); checks solve every question and rebuild every distractor (helper data/esat_tex.py, figures data/eng.mock.admissions.figs.py and eng.exam.esat.figs.py); no widgets. Reviewer: worked questions are quiz items so students try first; Mathematics 2 and Physics mock links show as plain text until P19; January 2027 ESAT bookings are now closed (esat-tmua.ac.uk, read 24 Dec 2026), not stated in the chapter
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -22,7 +22,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P15: written 2026-12-24
 - P16: written 2026-12-24
 - P17: written 2026-12-24
-- P18: writing 2026-12-24
+- P18: written 2026-12-24
 - P19: open
 - P20: open
 - READER: open

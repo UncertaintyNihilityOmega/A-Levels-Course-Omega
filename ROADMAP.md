@@ -5,8 +5,8 @@
   day). App scheduled task `zta-agent-run` (every 2 hours, Auto mode; prompt in
   `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
-  Written: the gold chapter `eng.beams` and P1–P17 (42 chapters); `eng.beams` and P1–P14 are reviewed. A Writer has P18.
-  Readers have read eng.maths to eng.digital, and those items are closed. Next: REVIEW P15–P18; the Reader batch eng.micro to
+  Written: the gold chapter `eng.beams` and P1–P18 (44 chapters); `eng.beams` and P1–P14 are reviewed; REVIEW P15–P18 is running.
+  Readers have read eng.maths to eng.digital, and those items are closed. Next: the Reader batch eng.micro to
   eng.manufacturing; WRITE P19 (needs P18's ESAT guide for its style), then P20 (the course map, last).
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
