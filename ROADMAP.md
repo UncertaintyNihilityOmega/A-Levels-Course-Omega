@@ -7,8 +7,8 @@
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters); no open fixes, no agent running.
   Readers have read eng.maths to eng.digital, and those items are closed.
-  Waiting for the reset at 09:30 UTC Dec 24 (12:30 on this PC): 5-hour limit at 76%, so the usage gate blocks every start.
-  Next: WRITE P19 and the Reader batch eng.micro to eng.manufacturing; then WRITE P20 (the course map, last), the Reader batch
+  Running: WRITE P19 and the Reader batch eng.micro to eng.manufacturing.
+  Next: WRITE P20 (the course map, last), the Reader batch
   eng.quality to eng.university with eng.what and eng.routes, REVIEW P19–P20, the last Reader batch, FIX, REVIEW FINAL, assembly.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
@@ -17,8 +17,8 @@
 - A review with the preview server found dead or wrong controls that every headless probe had passed (P10–P14: a Play button
   that did nothing). When the user allows the server, use it for reviews; else have every button pressed by script.
 - The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
-- Usage gate: AGENT-RUN.md "Usage gate"; user rule Dec 9: every run keeps launching agents as long as it does not
-  hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
+- Usage gate: AGENT-RUN.md "Usage gate" (points per kind of agent); user rule, confirmed Dec 24 for all runs: keep launching
+  agents as long as the run does not hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
 - Name: "Zero to A* Ω" (titles, installed app, shared links). Top bar and Home heading: the hand-drawn wordmark "Log end"
   (`engine/wordmark.py --shell` writes it into shell.html; colours in style.css `.wm-*`).
 - Site check, Nov 15 (every page opened in the app at phone width, every built file and every external link

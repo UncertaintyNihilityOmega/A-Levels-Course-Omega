@@ -42,25 +42,28 @@ awake (Windows: Sleep "Never" when plugged in).
 
 ## Usage gate (before every launch)
 - Read the meter with `get_usage` (`mcp__ccd_session_mgmt__get_usage`) just before each agent launch.
-- User rule (Dec 9 2026), the same for every agent and every run: keep launching as long as the run does not hit the
-  100% wall. No fixed 70%/75% thresholds.
-- 5-hour window: add points for the new agent and for each agent still running (the new-agent number if it has only
-  just started) to the meter's %; launch only if the sum is 99 or less. Two sets of numbers:
-  - **Normal usage: 25 for the new agent, 14 for each running one.** Usage log, Dec 9–17: a theme Writer costs about
-    22–25 points of the 5-hour window, a review about 20, a grammar Writer 16–25, a Reader batch about 13, a FIX round of
-    35–55 items about 10, FIX of 20 items + WRITE about 33, a REVIEW FINAL about 14, the Latin LEAD 37 (start a LEAD only
-    at 60% or less).
-  - The holiday numbers (18 and 10) ended on Dec 24 2026: REVIEW P10–P14, alone, took the window from 81% to 100%.
-  - Measured on Dec 24 2026 (one window, 1% to 76% in 95 minutes): 11 agents (4 Reader batches, 1 FIX round, 2 packages, 2 FIX + package,
-    2 reviews) and the Organizer took 75 points, about 7 per agent; the review of 4 packages took 12. The numbers above stay until the user
-    decides otherwise.
+- User rule (Dec 9 2026, confirmed Dec 24 2026 for all runs): keep launching as long as the run does not hit the 100% wall.
+- 5-hour window: to the meter's %, add the points of the new agent and of each agent still running (half its points once it has
+  run for 15 minutes); launch only if the sum is 99 or less.
+
+  | Agent | Points | Measured (usage log, Dec 2026) |
+  |---|---|---|
+  | Reader batch | 8 | 4–7, once 13 |
+  | FIX round | 8 | 3–10 |
+  | WRITE a package | 14 | 7–12 |
+  | FIX + WRITE | 18 | about 10–14 |
+  | REVIEW FINAL | 14 | 8–14 |
+  | REVIEW | 20 | 12, 19 |
+  | LEAD | 37 | 17, 37 |
+
+  Early December was dearer (Writers 16–25 points). If two agents in a row cost more than their points, raise the table.
 - Weekly limit: launch only if the weekly % plus 5 is 99 or less.
 - Otherwise start nothing: let running agents finish, check and commit them. If the 5-hour reset is under 30 minutes
   away, wait for it (background `sleep`) and go on; else write "waiting for the reset at <time>" in "Now", delete the
   lock and stop. A later scheduled run starts again once the gate allows it.
 - Log every agent in `.run/usage.log`, one line: date, step, model, 5-hour and weekly % at launch and at report, and
-  the other agents running meanwhile. If the log shows agents costing more than 18 points, raise the per-agent
-  estimate above (a launch must leave room for that step's typical share of the window).
+  the other agents running meanwhile. Correct the table above when the log
+  shows other costs (a launch must leave room for that step's typical share of the window).
 
 ## Start (manual run, or the first steps of an automatic run)
 1. `git status` clean; `node courses/<c>/kit/zta.js status`.
