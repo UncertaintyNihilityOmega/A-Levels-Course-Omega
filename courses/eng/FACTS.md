@@ -81,6 +81,7 @@ Read 23 Dec 2026: specification (eduqas.co.uk), Summer 2025 papers A490U10-1 and
 - **Professional registration** (Engineering Council, UK-SPEC fourth edition): EngTech applies proven techniques and procedures to practical engineering problems; IEng maintains and
   manages applications of current and developing technology; CEng develops solutions using new or existing technologies, through innovation, creativity and change. An accredited MEng
   meets the academic requirement for CEng in full; an accredited bachelor's meets it in part, or meets IEng. There is also ICTTech.
+- **Level 7 funding** (gov.uk, DfE Update 28 May 2025; read 24 Dec 2026): for apprenticeships starting from 1 January 2026, England funds Level 7 only for people aged 16–21 at the start, and for care leavers or people with an EHC plan aged 22–24. Level 6 is not affected.
 - **Cambridge Engineering** (course page, 2027 entry): offer A*A*A with A Levels in Mathematics and Physics; Further Mathematics recommended; ESAT. First-year papers: Design and Data-Centric Engineering; Electrical and
   Information Engineering; Materials and Civil Engineering; Mechanical and Thermofluids Engineering; Engineering Mathematics. T Levels are not accepted there.
 - **Oxford Engineering Science** (eng.ox.ac.uk): ESAT Mathematics 1, Mathematics 2 and Physics; shortlisted applicants have problem-based interviews in December.
