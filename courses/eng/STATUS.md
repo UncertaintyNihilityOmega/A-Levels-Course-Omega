@@ -1,6 +1,6 @@
 # STATUS: Engineering
 
-Last: 2026-12-24 · FIX · 21 READER items closed (eng.micro, sensors, control, design, manufacturing): glosses, missing steps (GFRP sum, material removal rate, millis wrap), quarter-cycle direction rule, delay/phase-lag bridge from the RC low-pass filter in eng.control; checks extended; no printed number changed
+Last: 2026-12-24 · FIX · 18 reader items closed in eng.what, eng.routes, eng.quality, eng.safety, eng.project, eng.university (glosses, gear and overhang and duct steps; pump Decision now about checking a standby pump, servicing does not lower a constant lambda)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

@@ -137,7 +137,7 @@ Job titles tell you little. Here are three **typical days**. Each is a composite
 ### A mechanical design engineer at a parts maker
 
 - **Morning.** A customer says a brake lever feels spongy in the cold. You look at the drawing and the test results, and make a list of possible causes.
-- **Late morning.** Adjust the computer model (CAD, computer-aided design) of the lever and run a stress analysis. Order two prototype parts.
+- **Late morning.** Adjust the computer model (CAD, computer-aided design) of the lever and run a stress analysis (a computer calculation of how hard the material is loaded at each point). Order two prototype parts.
 - **Afternoon.** With a manufacturing engineer on the factory floor. Your new shape would need an extra machining step. You change a corner radius so that the existing tool can cut it.
 - **Before leaving.** Update the drawing, with a revision letter and a note of why.
 
@@ -210,6 +210,8 @@ You want a shelf in your room for 40 kg of books. It will be a wooden board on t
 
 **Calculate.** The idea is the moment rule you know from GCSE: for something that is not turning, clockwise moments equal anticlockwise moments about any point.
 
+In the worked example, the codes in square brackets show where marks would be earned in an exam: **M1** for a correct method, **A1** for a correct answer, **B1** for a correct statement or value on its own. M0 or A0 means that the mark is not earned.
+
 :::eg The books have a mass of 40 kg and the board 2.0 kg. Each bracket takes half the weight, acting 110 mm from the wall. The top screw is 140 mm above the pivot. The data sheet for the screw and wall plug gives a safe pull-out force of 250 N. Is the screw safe?
 **Weight on one bracket:** \(W = \dfrac{(40 + 2.0) \times 9.81}{2} = 206\,\mathrm N\) [M1]
 
@@ -223,7 +225,7 @@ You want a shelf in your room for 40 kg of books. It will be a wooden board on t
 
 **Check.** Units: N × mm on both sides, so \(F\) is in newtons. An extreme case: if the books sat against the wall (distance 0), the pull would be zero, which is right. Size: 42 kg weighs about 400 N, shared between two brackets, and the pull is a bit less than each share because the screw has a longer “lever” (140 mm) than the load (110 mm).
 
-The screws also have to stop the bracket sliding down the wall. That sideways (shear) load is the 206 N weight on each bracket, and the same data sheet would give a shear rating, often much higher than the pull-out rating.
+The screws also have to stop the bracket sliding down the wall. That load across the screw (a shear load; here it acts downwards) is the 206 N weight on each bracket, and the same data sheet would give a shear rating, often much higher than the pull-out rating.
 
 **Decide... and then think about misuse.** Someone will one day lean on the front edge to reach the window. Suppose they press down with 150 N at 200 mm from the wall, mostly on one bracket. The extra pull is \(150 \times 200/140 = 214\,\mathrm N\), making 376 N altogether. That is far above the safe 250 N, so the screw may pull out. Go round the loop again: fit a bracket whose top screw is 220 mm above the pivot.
 
@@ -260,8 +262,8 @@ Useful values to remember: \(g \approx 10\,\mathrm{N\,kg^{-1}}\); 1 litre of wat
 
 Here are two more estimates that end in decisions, as most engineering ones do.
 
-:::eg A bicycle has a 44-tooth front chainring and rear sprockets from 11 to 32 teeth. The wheel is 0.67 m across and the rider turns the pedals at 80 revolutions per minute. The rider and bike have a mass of 85 kg, and the rider can keep up 200 W. Is the lowest gear low enough for a 10% hill (a rise of 1 m for every 10 m along the road)?
-**Gear ratio:** the wheel turns \(44/32 = 1.375\) times for each turn of the pedals. [B1]
+:::eg A bicycle has a 44-tooth front chainring (the toothed wheel at the pedals) and rear sprockets (toothed wheels at the back) from 11 to 32 teeth. The wheel is 0.67 m across and the rider turns the pedals at 80 revolutions per minute. The rider and bike have a mass of 85 kg, and the rider can keep up 200 W. Is the lowest gear low enough for a 10% hill (a rise of 1 m for every 10 m along the road)?
+**Gear ratio:** the lowest gear uses the largest sprocket (32 teeth), so that the wheel turns fewest times for each turn of the pedals. One pedal turn pulls 44 links of chain past, and each 32 links turn the back wheel once. So the wheel turns \(44/32 = 1.375\) times for each turn of the pedals. [B1]
 
 **Speed in that gear:** \(80 \times 1.375 = 110\) wheel turns a minute, so \(v = 110 \times \pi \times 0.67/60 = 3.86\,\mathrm{m\,s^{-1}}\). [M1] [A1]
 
@@ -343,7 +345,7 @@ A: Volume \(= 8 \times 6 \times 3 = 144\,\mathrm{m^3}\), so mass \(= 144 \times 
 Q: You are choosing a rope for a garden swing. A calculation says the rope needs a diameter of 0.5 mm. Which step of the engineer's loop should catch this, and what would it ask?
 A: **Check.** Is the size believable? A 0.5 mm thread would not hold a child, so a unit or a model is wrong (for example, mass used for weight, or wear and jerks left out).
 Q: Estimate how many times a heart beats in 80 years.
-A: About 70 beats a minute: \(70 \times 60 \times 24 \times 365 \times 80 = 2.9 \times 10^9\), or about 3 billion. A part that must last as long as a heart faces billions of load cycles, which is why fatigue matters.
+A: About 70 beats a minute: \(70 \times 60 \times 24 \times 365 \times 80 = 2.9 \times 10^9\), or about 3 billion. A part that must last as long as a heart faces billions of load cycles, which is why fatigue (cracking after very many repeated loads) matters.
 :::
 
 :::try Exam practice ★ to ★★★

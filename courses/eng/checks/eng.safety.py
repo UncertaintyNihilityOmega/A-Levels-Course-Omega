@@ -82,4 +82,7 @@ eq("conv", sf(450 / 456), 0.987); eq("conv2", sf(450 / 452), 0.996); eq("gain", 
 eq("avail prac", sf(300 / 305), 0.984)
 
 eq("chain", 4 * 8, 32)
+# pump decision: standby pump found failed at a check; constant rate has no memory
+eq("failed by 5000", sf(1 - exp(-2e-5 * 5000), 2), 0.095)
+eq("no memory", exp(-2e-5 * 15000) / exp(-2e-5 * 10000), exp(-2e-5 * 5000))
 print("ok")

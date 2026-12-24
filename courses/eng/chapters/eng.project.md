@@ -43,7 +43,7 @@ Talk to someone who has the problem. Watch how they cope with it now. Their answ
 
 ### Choosing between two ideas
 
-If you cannot decide, score each idea against what matters to you, as in a weighted decision matrix. Give each factor a weight from 1 to 3 and each idea a score from 1 to 5, then multiply and add.
+If you cannot decide, score each idea against what matters to you, as in a weighted decision matrix. Give each factor a weight from 1 to 3 and each idea a score from 1 to 5, then multiply and add. The table compares a beam rig with a PID robot (ideas 2 and 4 under Six project ideas).
 
 | Factor | Weight | Beam rig | PID robot |
 |---|---|---|---|
@@ -143,7 +143,7 @@ No measurement is exact. State how far it might be out.
 - The **percentage uncertainty** is (uncertainty ÷ value) × 100%.
 - When you multiply or divide quantities, **add** their percentage uncertainties. When a quantity is raised to a power, multiply its percentage uncertainty by that power.
 
-:::eg In the logbook rig, the masses are plotted against deflection, and the best line through the origin has a gradient of 22.2 mm per kg. The strip is 25.0 ± 0.1 mm wide, 3.00 ± 0.01 mm thick and 300 ± 1 mm long, and the gradient is uncertain by 3%. Find the Young modulus and its uncertainty. A cantilever with an end load deflects by \(\delta = PL^3/(3EI)\) with \(I = bd^3/12\).
+:::eg In the logbook rig, the deflection is plotted against the mass, and the best line through the origin has a gradient of 22.2 mm per kg. The strip is 25.0 ± 0.1 mm wide, 3.00 ± 0.01 mm thick and 300 ± 1 mm long, and the gradient is uncertain by 3%. Find the Young modulus and its uncertainty. A cantilever with an end load deflects by \(\delta = PL^3/(3EI)\) with \(I = bd^3/12\).
 \(I = \dfrac{25.0 \times 3.00^3}{12} = 56.25\,\mathrm{mm^4} = 5.625 \times 10^{-11}\,\mathrm{m^4}\)
 
 The load is \(P = mg\), so \(\dfrac{\delta}{m} = \dfrac{gL^3}{3EI}\), and the gradient \(k = 22.2 \times 10^{-3}\,\mathrm{m\,kg^{-1}}\).
@@ -228,7 +228,7 @@ The strip is clamped flat, so the fixed end can be treated as built in. If the c
 
 ### 3. Wind-turbine blade angle
 
-**Aim.** Find the blade pitch angle that gives the most electrical power from a desk fan.
+**Aim.** Find the blade pitch angle (the angle between the flat of the blade and the plane in which the blades spin) that gives the most electrical power from a desk fan.
 
 **What to measure.** Voltage across a resistor at each angle; power \(P = V^2/R\). For example, 1.2 V across 10 Ω is 0.144 W. Keep the fan speed, distance and resistor the same.
 

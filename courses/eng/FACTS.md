@@ -23,7 +23,7 @@ January 2027" (PDF linked from esat-tmua.ac.uk/prepare/) · "Course List 2027 En
 - Modules for engineering, 2027 entry: **Mathematics 1 + Mathematics 2 + Physics** for Cambridge Engineering (H100), Oxford Engineering Science
   and Imperial Aeronautics, Mechanical, and Electrical and Electronic Engineering. Cambridge Chemical Engineering and Biotechnology
   (H810): Mathematics 1 + any two. UCL Electronic and Electrical Engineering: ESAT, Mathematics 1 + any two. UCL Mechanical Engineering
-  uses the **TARA**, not the ESAT. Applicants check the current course list: it changes every year.
+  uses the **TARA** (Test of Academic Reasoning for Admissions: critical thinking, problem solving, writing task; esat-tmua.ac.uk/about-the-tests/tara/, read 24 Dec 2026), not the ESAT. Applicants check the current course list: it changes every year.
 - History: the ESAT replaced the ENGAA and NSAA; for 2027 entry Oxford Engineering uses the ESAT (not the PAT). The UAT-UK page
   "esat-preparation-materials" has free ESAT Guides (one per module) and ENGAA and NSAA papers 2016–2023 with answer keys; specimen and practice
   tests run in the Pearson test player. ENGAA questions have up to eight options (A–H).

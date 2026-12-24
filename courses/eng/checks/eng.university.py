@@ -79,4 +79,11 @@ r0 = 0.03 * 1200; eq("rejects", r0, 36); eq("after", r0 * 2 / 3, 24); eq("output
 eq("good", 1320 - 24, 1296); eq("rate", 24 / 1320 * 100, 1.8, 2)
 # think-aloud example
 eq("foot", 70 * g, 690, 2); eq("weak", 70 * g, 700, 1)
+# overhang tip deflection Pa^2(a + l)/(3EI): unit-load integration, then stiffness and frequency
+def tip(a, l, n=2000):
+    back = sum((a * (i + 0.5) / n) ** 2 for i in range(n)) * l / n
+    over = sum((a * (i + 0.5) / n) ** 2 for i in range(n)) * a / n
+    return back + over
+eq("overhang formula", tip(3.2, 1.6), 16.38, 4); eq("formula value", 3.2 ** 2 * 4.8 / 3, 16.38, 4)
+eq("freq from stiffness", sqrt(tip(3.2, 1.6) / tip(2.8, 2.0)), 1.14, 3)
 print("ok")

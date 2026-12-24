@@ -129,7 +129,7 @@ Lengths are for full-time study in England. Scottish degrees are often a year lo
 
 | Route | Leads to |
 |---|---|
-| BEng | graduate jobs; IEng, or further learning towards CEng |
+| BEng | graduate jobs; IEng, or further learning towards CEng (professional titles, explained below) |
 | MEng | graduate jobs with the CEng academic base complete |
 | Foundation year | year 1 of the matching degree |
 | Degree apprenticeship | a career, usually with the same employer |
@@ -138,7 +138,7 @@ Lengths are for full-time study in England. Scottish degrees are often a year lo
 
 ### BEng and MEng degrees
 
-A **BEng** (Bachelor of Engineering) is the three-year first degree. An **MEng** (Master of Engineering) is an integrated four-year course that continues to master's level with more depth, a larger group design project and more advanced options. Both begin in a similar way: mathematics, mechanics, thermofluids, electrical principles, materials, design and computing. Many universities let you move between BEng and MEng in the first two years if your marks allow.
+A **BEng** (Bachelor of Engineering) is the three-year first degree. An **MEng** (Master of Engineering) is an integrated four-year course that continues to master's level with more depth, a larger group design project and more advanced options. Both begin in a similar way: mathematics, mechanics, thermofluids (heat and fluid flow), electrical principles, materials, design and computing. Many universities let you move between BEng and MEng in the first two years if your marks allow.
 
 Choose a degree if you enjoy theory, want to delay specialising, or want a career such as research or advanced design that asks for deep analysis. Degrees are assessed by exams, coursework, laboratory reports and projects. You pay tuition fees and living costs, usually with government student loans in the UK; check the current terms for where you live.
 
@@ -165,6 +165,8 @@ You apply to an **employer**, not to a university, so competition can be strong 
 ### HNC and HND
 
 A Higher National Certificate (**HNC**, Level 4) is usually one year full time, or longer part time; a Higher National Diploma (**HND**, Level 5) is usually two years full time. They are practical and focused on work skills, and many people take them part time while employed. A good HND can often be **topped up** to a degree by joining a later year.
+
+A **foundation degree** is a Level 5 qualification of its own, usually two years full time. It is not the same as the foundation year of a degree, which is an extra first year that prepares you for the degree.
 
 ### Higher apprenticeship
 
@@ -248,7 +250,7 @@ These two students are invented to show the path at work.
 
 **The first** takes A Level Maths, Further Maths and Physics, loves working out why things happen and has not chosen a branch. Question 1: yes. Question 2: not yet; she wants to study first. Question 3: yes. She looks at MEng and BEng courses with a common first year, checks which require the ESAT, and keeps one choice with a slightly lower offer as a safety net.
 
-**The second** takes A Level Maths alongside the BTEC AAQ and Physics, repairs motorbikes at weekends and wants to earn. Question 1: yes. Question 2: yes. He looks for degree apprenticeships with vehicle and energy firms, applies early, and also sends a UCAS application for a BEng as a second plan, so that a rejection from an employer does not leave him with nothing.
+**The second** takes A Level Maths alongside the BTEC AAQ and Physics, repairs motorbikes at weekends and wants to earn. Question 1: yes. Question 2: yes. He looks for degree apprenticeships with vehicle and energy firms, applies early, and also sends a UCAS application (UCAS is the service through which you apply to UK universities) for a BEng as a second plan, so that a rejection from an employer does not leave him with nothing.
 
 Notice that neither answer is “the best route”. Each fits a person, and each keeps a way back: the first can still take an apprenticeship after her degree, and the second can still move to full-time study later.
 

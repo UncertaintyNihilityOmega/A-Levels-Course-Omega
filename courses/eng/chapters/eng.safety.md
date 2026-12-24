@@ -167,7 +167,7 @@ The reliability is the fraction still working: \(R = N/N_0 = e^{-\lambda t}\).
 
 (c) \(0.90 = e^{-\lambda t}\), so \(t = -\dfrac{\ln 0.90}{2.0 \times 10^{-5}} = 5270\) h [M1] [A1]
 
-**Decision.** If a 10% chance of failure between services is acceptable, service at least every 5000 h.
+**Decision.** Servicing does not lower a constant \(\lambda\): a working pump has the same chance of failing in the next 5000 h whether or not it has just been serviced. What a check can do is find a standby pump (a spare that waits until it is needed) that has already failed. Suppose it fails at this rate while it waits, and a 10% chance of finding it failed is acceptable. Then check it at least every 5000 h, because by then the chance is \(1 - e^{-0.10} = 0.095\).
 
 **Check.** 5270 h is about a tenth of the MTBF, and \(R \approx 1 - \lambda t = 0.89\) there, close to 0.90.
 :::
@@ -445,7 +445,7 @@ The Quebec Bridge was to be the longest cantilever span in the world. On 29 Augu
 
 **Evidence.** During August, workers and an inspector reported that some of the lower chords, the main compression members, were bending out of line. The consulting engineer, in New York, sent word to the bridge company that no more load should be added. The message did not reach the site in time, and work continued on the day of the collapse.
 
-**Cause.** A lower chord of the anchor arm **buckled** (see [Torsion and buckling](#eng.torsion)). The Royal Commission blamed the defective design of these chords, including weak latticing that did not make their parts act together, and poor oversight. The weight of the steel had also been underestimated when the span was lengthened.
+**Cause.** A lower chord of the anchor arm (the part of the cantilever between the shore anchorage and the main pier, here on the south side) **buckled** (see [Torsion and buckling](#eng.torsion)). The Royal Commission blamed the defective design of these chords, including weak latticing that did not make their parts act together, and poor oversight. The weight of the steel had also been underestimated when the span was lengthened.
 
 **Lesson.** Recalculate the loads when a design changes. Give someone on site the authority to stop work, and treat unexpected deflection as an alarm, not a curiosity.
 
@@ -535,12 +535,12 @@ In the UK the **Engineering Council** and the **Royal Academy of Engineering** p
 
 Earlier versions had four principles, and you may still see them in books: the second was then "respect for life, law, the environment and public good", and the fifth did not exist.
 
-:::eg A trainee engineer finds that a supplier's test certificate for lifting eyes has had its date changed. The manager says the order is late and to ship them anyway. What should the trainee do? Use the principles.
+:::eg A trainee engineer finds that a supplier's test certificate for lifting eyes (threaded rings used to lift loads) has had its date changed. The manager says the order is late and to ship them anyway. What should the trainee do? Use the principles.
 **Honesty and integrity:** accepting an altered certificate would mislead the customer. Do not sign or pass it as genuine. [B1]
 
 **Responsibility to society:** a lifting eye that fails can kill, so safety comes before the deadline. Hold the lifting eyes back until they are proven. [B1]
 
-**Accuracy and rigour:** get evidence: ask the supplier for a genuine certificate or have samples proof-tested; judging the parts may be beyond a trainee's competence, so involve a senior engineer. [B1]
+**Accuracy and rigour:** get evidence: ask the supplier for a genuine certificate or have samples proof-tested (loaded above the working load to show that they hold); judging the parts may be beyond a trainee's competence, so involve a senior engineer. [B1]
 
 **Leadership and communication:** tell the manager clearly, in writing, what was found and why it matters. If ignored, raise it with a more senior person or the quality manager, and use the company's confidential reporting line. [B1]
 
@@ -639,7 +639,7 @@ Any change must be checked as a new design [B1], with a fresh free-body diagram 
 Q: [7 marks] ★★★ A lifting frame at a school uses a single hydraulic jack. A company proposes adding protection. (a) Give one redundant measure, one fail-safe feature and one interlock, each described for this frame. (b) Explain why a second jack fed from the same pump is not fully redundant.
 H: Think of something mechanical that holds the load if the oil is lost.
 A: (a) Redundancy: a second independent support or safety chain. [B1]
-Fail-safe: a check valve that holds the load if a hose bursts, or a mechanical ratchet lock that engages without power. [B1] [B1] (one for the feature, one for why it is safe: the load is held when something fails)
+Fail-safe: a check valve (a one-way valve, the non-return valve of [Fluid mechanics](#eng.fluids)) that holds the load if a hose bursts, or a mechanical ratchet lock that engages without power. [B1] [B1] (one for the feature, one for why it is safe: the load is held when something fails)
 Interlock: the pump cannot run unless the frame's guard or stabiliser legs are in place. [B1] [B1] (one for the device, one for what it prevents)
 (b) A failure of the shared pump or oil supply affects both jacks [B1]: a common-cause failure. [B1]
 Q: [8 marks] ★★★ A city plans to use an AI system on street cameras to adjust traffic lights. Discuss the ethical responsibilities of the engineers who design it.

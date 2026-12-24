@@ -49,7 +49,7 @@ awake (Windows: Sleep "Never" when plugged in).
   | Agent | Points | Measured (usage log, Dec 2026) |
   |---|---|---|
   | Reader batch | 8 | 4–7, once 13 |
-  | FIX round | 8 | 3–10 |
+  | FIX round | 8 | 1–10 (about 20 items: 1–2) |
   | WRITE a package | 14 | 7–12 |
   | FIX + WRITE | 18 | about 10–14 |
   | REVIEW FINAL | 14 | 8–14 |

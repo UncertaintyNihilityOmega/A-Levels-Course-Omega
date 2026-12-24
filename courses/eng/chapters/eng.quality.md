@@ -106,6 +106,8 @@ The smallest change in a quantity that an instrument can show.
 | Plug, ring or gap gauge | pass or fail | fast checks on the shop floor |
 | Coordinate measuring machine (CMM) | a few micrometres | shapes and positions of features in 3D |
 
+In this table, **run-out** is the wobble of a surface as the part turns, and a **master** is a reference piece of known size.
+
 A common rule of thumb is that the instrument's resolution should be about **one tenth of the tolerance band** or finer. Resolution is not accuracy: an instrument can show many digits and still be wrong. So instruments are **calibrated**: compared at intervals with a more accurate standard, whose own calibration can be traced back to national standards.
 
 ### Reading a vernier caliper and a micrometer
@@ -162,6 +164,8 @@ For circuit boards, **automated optical inspection** (a camera) checks placement
 ### Sampling instead of checking everything
 
 Testing every part is called 100% inspection. It is slow, costly, impossible for destructive tests, and tired people still miss faults. **Acceptance sampling** tests a sample and accepts or rejects the whole batch.
+
+To find the chance that a batch passes, use the binomial distribution from [Discrete random variables](#math.s1.drv). \(\mathrm{B}(n, p)\) counts the faulty parts in \(n\) independent picks, each faulty with probability \(p\). "No more than 1 faulty" then means \(P(X \le 1) = P(\text{none}) + P(\text{exactly one})\).
 
 :::eg A buyer takes 20 parts at random from a large batch and accepts the batch if no more than 1 is faulty. Find the probability of accepting a batch in which (a) 2% are faulty, (b) 10% are faulty.
 The number of faults \(X\) in the sample is binomial, \(X \sim \mathrm{B}(20, p)\). [B1]
@@ -406,7 +410,7 @@ Never draw specification limits on a chart of means: a mean can sit comfortably 
 
 \(P = 1 - \Phi(1.43) = 0.0766\) [A1]
 
-(b) With probability \(p\) each time, the average wait is \(\dfrac{1}{p} = \dfrac{1}{0.0766} \approx 13\) samples. [A1]
+(b) With probability \(p\) each time, the number of samples up to the first signal follows the geometric distribution of [Discrete random variables](#math.s1.drv), which has mean \(1/p\). So the average wait is \(\dfrac{1}{p} = \dfrac{1}{0.0766} \approx 13\) samples. [A1]
 
 **Decision.** At one sample every half hour that is about six and a half hours. The run rule will usually signal much sooner, and a larger \(n\) narrows the limits and speeds detection too.
 
@@ -448,7 +452,7 @@ The factory is divided into cells, each a small group of different machines and 
 | Mass or continuous | very large | very low | dedicated | low | screws, drinks cans |
 | Cellular | medium | families of parts | grouped machines | medium to low | a range of gearbox shafts |
 
-In a traditional **process layout**, all lathes stand together and all drills together, and parts travel between departments in batches. Much of their time is spent waiting. In a **product layout** (a line), machines stand in the order of the operations. A **cell** is a compromise: a small line for a family of parts, often laid out in a U shape so that one person can reach several machines. Cells cut travel, waiting and work in progress, and the team in a cell can see its own faults quickly.
+In a traditional **process layout**, all lathes stand together and all drills together, and parts travel between departments in batches. Much of their time is spent waiting. In a **product layout** (a line), machines stand in the order of the operations. A **cell** is a compromise: a small line for a family of parts, often laid out in a U shape so that one person can reach several machines. Cells cut travel, waiting and work in progress (half-finished parts waiting between operations), and the team in a cell can see its own faults quickly.
 
 ### Lean and just-in-time
 
@@ -627,7 +631,7 @@ Q: A hole is specified as 16.000 to 16.018 mm. State the sizes of the GO and NO-
 A: GO 16.000 mm, must enter the hole. NO-GO 16.018 mm, must not enter.
 Q: A drill bit gradually becomes blunt and the holes slowly get smaller. Separately, holes vary slightly because of small vibrations. Which is a special cause and which a common cause?
 A: The blunting tool is a special cause: it is identifiable and moves the mean. The vibration is a common cause, part of the stable spread.
-Q: A moulding has a short-shot fault with probability 0.02 and, independently, a colour fault with probability 0.01. How many of 3000 mouldings would you expect to have at least one fault?
+Q: A moulding has a short-shot fault (the mould does not fill completely) with probability 0.02 and, independently, a colour fault with probability 0.01. How many of 3000 mouldings would you expect to have at least one fault?
 A: \(1 - 0.98 \times 0.99 = 0.0298\), and \(3000 \times 0.0298 = 89.4\), about 89.
 Q: A supplier says it is "ISO 9001 certified". What does this tell you, and what does it not?
 A: An outside body has checked that its quality management system meets the standard. It does not prove that every part is within tolerance, so goods-in checks or capability data are still useful.
@@ -679,7 +683,7 @@ A: Benefit: less money tied up in stock and less storage space, which matters fo
 Benefit: faults in parts show up quickly, before weeks of faulty stock are built up. [B1]
 Risk: a late delivery, such as cells from a single overseas supplier, stops assembly. [B1]
 Risk: demand for scooters may change with season, so suppliers must be able to respond quickly. [B1]
-Judgement: move for parts with reliable local suppliers first [B1], and keep a buffer stock or a second source for long-lead items such as batteries. [B1]
+Judgement: move for parts with reliable local suppliers first [B1], and keep a buffer stock or a second source for long-lead items (ones that must be ordered long before they arrive) such as batteries. [B1]
 :::
 
 :::try Stretch for A*
