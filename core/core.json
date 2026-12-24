@@ -359,6 +359,12 @@
           "title": "Latin: learn more online",
           "level": "ref",
           "group": "Learn more online"
+        },
+        {
+          "id": "tools.l.eng",
+          "title": "Engineering: learn more online",
+          "level": "ref",
+          "group": "Learn more online"
         }
       ]
     },
@@ -431,6 +437,9 @@
     ],
     "tools.l.lat": [
       "lat"
+    ],
+    "tools.l.eng": [
+      "eng"
     ]
   }
 }

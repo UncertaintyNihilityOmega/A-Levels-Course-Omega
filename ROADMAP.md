@@ -6,10 +6,10 @@
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 11, Engineering (`eng`): 49 chapters, 20 packages; plan in `courses/eng/COURSE.md`.
   Written and reviewed: the gold chapter `eng.beams` and P1–P18 (44 chapters). P19 is written, not reviewed.
-  Readers have read eng.what, eng.routes and eng.maths to eng.university (READER.md); no open fixes, no agent running.
-  Waiting for the reset at 09:30 UTC Dec 24 (12:30 on this PC): 5-hour limit at 92%.
-  Next: WRITE P20 (the course map, last), REVIEW P19–P20, the last Reader batch (eng.problems,
-  eng.problems2, eng.exam.*, eng.overview), FIX, REVIEW FINAL, assembly.
+  Readers have read eng.what, eng.routes and eng.maths to eng.university (READER.md); no open fixes. Running since 12:10 UTC Dec 24:
+  WRITE P20 and a Reader on eng.problems, eng.problems2 and eng.exam.esat (preview server on).
+  Next: REVIEW P19–P20, the last Reader batch (eng.exam.design, eng.exam.electronics, eng.overview), FIX,
+  REVIEW FINAL, assembly.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Engineering Writers see widgets borrowed from other courses only as placeholders. COURSE.md "Widgets" lists what each
@@ -50,7 +50,7 @@
   Literature). GitHub Releases start at v1 and go up in whole numbers.
 
 ## Queue
-Order of work: 11, 12, 18, 19, 13, 14, 15, 16.
+Order of work: 11, 18, 12, 19, 13, 14, 15, 16 (user, Dec 24: Sciences and Technology straight after Engineering).
 11. **Engineering** (`eng`): 49 chapters, from A Level Maths and Physics to first-year degree level; ESAT practice modules,
    guides to the OCR H404 and Eduqas Electronics papers. No single syllabus.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md

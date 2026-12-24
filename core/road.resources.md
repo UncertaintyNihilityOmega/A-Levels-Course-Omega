@@ -1,7 +1,7 @@
 @chapter road.resources
 @title The best resources by subject
 @level ref
-@paper All boards · Mathematics, sciences, History, Italian, Latin, Business and Economics
+@paper All boards · Mathematics, sciences, Engineering, History, Italian, Latin, Business and Economics
 @time 20 minutes to read; come back when you need material
 @summary Where to find trustworthy study material: the official documents every candidate needs, then well-known free and paid websites, videos and books for each subject, and how to judge whether a resource is any good.
 
@@ -98,6 +98,20 @@ In History the mark schemes reward judgement backed by precise knowledge, so rea
 | **The Python documentation** | The official reference for built-in functions, strings, lists and files | Free |
 
 In Computer Science, marks come from writing and tracing code by hand, so practise on paper as well as on screen: Paper 2 and Paper 4 reward pseudocode and programs that follow the guide's conventions exactly. Every Computer Science topic chapter in this guide ends with a short "Learn more online" list picked for that topic. [Computer Science: learn more online](#tools.l.cs) gathers all of them on one page, grouped by topic and by kind.
+
+## Engineering
+
+| Resource | Best for | Cost |
+|---|---|---|
+| **Isaac Science** | Physics and maths problems with hints, marked at once, from GCSE level to university entrance | Free |
+| **I Want to Study Engineering** | Problem sets that prepare you for engineering interviews and the first year of a degree | Free |
+| **The Efficient Engineer** | Clear animated videos on stress, beams, fluids, heat transfer and dynamics | Free |
+| **Falstad circuit simulator** | Building a circuit in the browser and watching the currents and voltages move | Free |
+| **MechaniCalc** | Reference pages and calculators for beams, columns, bolts and materials, to check work done by hand | Free to read |
+| **ESAT preparation materials (UAT-UK)** | The official content list and practice tests for the admissions test used by several engineering departments | Free |
+| **OCR H404 and Eduqas Electronics pages** | Specifications, past papers and mark schemes for the two A Levels closest to engineering | Free |
+
+In Engineering, the habit that matters is to estimate first, calculate second and check third: use a simulator to test your answer, not to replace the working. Every Engineering topic chapter in this guide ends with a short "Learn more online" list picked for that topic. [Engineering: learn more online](#tools.l.eng) gathers all of them on one page, grouped by topic and by kind.
 
 ## Italian
 
