@@ -159,3 +159,15 @@ Assumed: weighted decision matrix, cantilever deflection, I = bd^3/12, log plots
 ## eng.university
 Taught: two-year plan, UCAS choices, offers, firm and insurance, Extra, Clearing, personal statement questions, ESAT modules and marking, interview method, six worked interview problems, degree apprenticeship selection, STAR, portfolio.
 Assumed: stress, impact energy, beam moments, Betz limit, quotient rule, hoop stress, section modulus, drain equation; overhang deflection formula, fixed-end moment wL^2/12, TARA/ENGAA/NSAA.
+
+## eng.problems
+Taught: mixed-problem routine (draw, list, name the principle, count unknowns, estimate), checks by units, size, dependence and second route, working backwards, choosing from stock sizes, chain pull of a swing T = mg(3 - 2 cos theta0), beam natural frequency f = (pi/2) sqrt(EI/(m L^4)) (quoted), zero-force members as braces, design decision with its worst assumption.
+Assumed: statics to manufacturing as taught in earlier chapters; tensile strength of grey cast iron (250 MPa) in C4; "keyway".
+
+## eng.problems2
+Taught: system problems as a chain (units at the joins, backwards then forwards), energy balance, limit and sensitivity checks, worst cases that pull opposite ways, resolution against accuracy, heat pump break-even price ratio, Legionella and 60 C hot-water storage.
+Assumed: fluids to control as taught in earlier chapters; an ADC rounding down.
+
+## eng.exam.esat
+Taught: ESAT format, modules, timing and marking, three passes, no-calculator skills (cancelling, powers of ten, surds, difference of two squares, estimating, exact trig values, squares, percentages, prefixes), seven multiple-choice methods, content lists for Mathematics 1, Mathematics 2 and Physics, eight-week plan, error list.
+Assumed: GCSE maths and physics, AS pure maths (linked); "access arrangements", "bursary".
