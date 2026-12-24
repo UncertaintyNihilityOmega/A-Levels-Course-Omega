@@ -8,9 +8,11 @@
   packages, gold chapter `englang.analysis`; the 2029 syllabus has its own chapter). Next: Writers from P1, two at a time.
   Writers must check theory facts at a good source first (FACTS.md "Not verified", and any date there without a source).
   Then Literature in English (`englit`).
-- Engineering is complete but has 10 open fixes (courses/eng/REVIEW.md, "Specification audit"): points of the Eduqas Electronics
-  specification that no chapter teaches. The FIX Writer is running (guard on `eng`, 14:35 UTC Dec 24); then a
-  short REVIEW of the changed sections. The H404 specification has not been audited in the same way: do that too (text of both: courses/eng/scratch/spec/*.txt).
+- Engineering is complete and published. Audited against the Eduqas Electronics specification (every point covered) and OCR
+  H404: 15 open items in courses/eng/REVIEW.md, points of H404 that no chapter teaches yet. **Next step: one FIX Writer for
+  them** (guard on `eng`; it writes new sections, so count it like a WRITE: the Eduqas round cost 10 points), a short look at
+  the changes, `done "REVIEW FINAL"`, and courses/eng/REVIEW.md cut to its header again. Then the English Writers.
+- Waiting for the reset at 17:00 UTC Dec 24 (20:00 on this PC): 5-hour limit at 89%, no agent running.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
