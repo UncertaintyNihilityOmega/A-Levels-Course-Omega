@@ -48,7 +48,7 @@ Most Cambridge and Oxford applicants must sit in October. The next window after 
 :::warn Check the course list every year
 The list of courses that use the ESAT, and the modules each one asks for, changes every year. Read the current course list on the [UAT-UK ESAT page](https://esat-tmua.ac.uk/about-the-tests/esat-test/) and your university's own page before you book.
 
-For 2027 entry, booking closed two weeks before each sitting, and requests for access arrangements or a bursary closed earlier still. The next sitting is in October 2027. Its dates will be on the [UAT-UK deadlines page](https://esat-tmua.ac.uk/deadlines) in late spring 2027.
+For 2027 entry, booking closed two weeks before each sitting, and requests for access arrangements or a bursary closed earlier still. Access arrangements are changes such as extra time for a disabled candidate; a bursary is help with paying the test fee. The next sitting you can still book is in October 2027. Its dates will be on the [UAT-UK deadlines page](https://esat-tmua.ac.uk/deadlines) in late spring 2027.
 :::
 
 The ESAT replaced two older tests, the ENGAA (engineering) and the NSAA (natural sciences). Their past papers are still useful for practice, as the last part of this guide explains. More about the whole application is in [Applying for engineering](#eng.university).

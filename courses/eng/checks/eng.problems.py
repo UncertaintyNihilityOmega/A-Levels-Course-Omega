@@ -136,4 +136,6 @@ eq("x2c", sf(1.596525823505096*0.75), 1.20); eq("x2s", sf(1.4899226117334137*0.7
 n100 = 1420/100; eq("x3n", sf(n100), 14.2); eq("x3v", sf(n100/60*pi*0.2), 0.149); eq("x3P", sf(Td*n100*2*pi/60/0.65, 2), 610); eq("x3slow", round(100*(1 - 60/100)), 40)
 eq("x4D", sf(604.3812601264204*2**0.25), 719)
 k = sqrt(2.0**2 + 0.75**2)/(2*0.75); eq("x5", sf(k*1.3*400*g/1000), 7.26)
+# C4 (e): grey cast iron tensile strength (table in eng.selection) against the rim stress
+assert 0.93 < 250/100, "C4 rim stress tiny beside 250 MPa"
 print("ok")

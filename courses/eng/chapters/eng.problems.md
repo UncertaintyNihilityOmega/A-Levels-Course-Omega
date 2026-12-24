@@ -483,7 +483,7 @@ A: **(a)** \(F = \pi D t \tau = \pi \times 80 \times 5.0 \times 320\) [M1] \(= 4
 
 **(e)** Aluminium does not fit the guard. **Choose cast iron**: cheapest, fits, and can be cast with its hub in one piece [B1].
 
-Rim speed \(= \omega R = 11.4\,\mathrm{m\,s^{-1}}\), so the hoop stress is about \(\rho v^2 = 0.93\,\mathrm{MPa}\), tiny beside 250 MPa. Cast iron's brittleness is acceptable at this speed [B1].
+Rim speed \(= \omega R = 11.4\,\mathrm{m\,s^{-1}}\), so the hoop stress is about \(\rho v^2 = 0.93\,\mathrm{MPa}\), tiny beside the tensile strength of grey cast iron, about 250 MPa (the value in [Choosing a material](#eng.selection)). Cast iron's brittleness is acceptable at this speed [B1].
 
 **Check.** The speed runs between 333 and 387 rev/min. The wheel holds \(\tfrac12 I_m\omega^2 = 4.02\,\mathrm{kJ}\) and lends 1.21 kJ of it on each stroke.
 Q: [14 marks] ★★★ (#eng.trusses) **C5. A jib crane.** The wall crane below lifts 400 kg. The design load is 1.3 times the weight, to allow for jerks. Ignore the weight of the crane. A light side brace, not drawn, holds C against moving sideways. (a) Find two members that carry no force. (b) Find the forces in the top and lower chords. (c) Find the forces from the wall on pins A and B. (d) The top chord is a solid S275 rod with an allowable stress of 150 MPa. Choose 10, 12 or 16 mm. (e) The lower chord is one continuous steel tube with a 3.2 mm wall. Choose an outside diameter of 42.4, 48.3 or 60.3 mm for a factor of at least 3 against buckling. Then explain what would happen if someone took out both of the members you found in (a).

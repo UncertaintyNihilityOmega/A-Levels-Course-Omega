@@ -34,10 +34,12 @@ eq("b3l1", sf(I1**2*0.25), 119); eq("b3l2", sf(I2**2*0.25, 2), 68); eq("b3s", sf
 R = 10000*exp(3950*(1/333.15 - 1/298.15)); V = 5*R/(4700 + R); I = 5/(4700 + R); Pt = I*I*R
 eq("b4R", sf(R/1000), 2.49); eq("b4V", sf(V), 1.73); eq("b4n", int(V*1023/5), 353); eq("b4I", sf(I*1000), 0.696); eq("b4P", sf(Pt*1000), 1.20); eq("b4dT", sf(Pt*1000/2.0, 1), 0.6)
 R61 = 10000*exp(3950*(1/334.15 - 1/298.15)); perK = V - 5*R61/(4700 + R61); eq("b4cnt", sf(5/1023/perK, 2), 0.12); eq("b4c5", round((Pt*1000/2.0)/(5/1023/perK)), 5)
+# B4 comment: sensitivity, one count; (c) before rounding down
+eq("b4raw", sf(V*1023/5, 4), 353.9); eq("b4dR", round(R - R61), 87); eq("b4dV", sf(perK*1000, 2), 40); eq("b4step", sf(5/1023*1000, 2), 4.9); eq("b4K", sf(4.9/40, 2), 0.12)
 # B5 filter
 eq("b5R", sf(1/(2*pi*2000*1e-8)/1000), 7.96); fb = 1/(2*pi*8200*1e-8); eq("b5fb", sf(fb/1000), 1.94)
 G = lambda f: 1/sqrt(1 + (f/fb)**2); eq("b5g1", sf(G(1200)), 0.851); eq("b5d1", sf(20*log10(G(1200)), 2), -1.4); eq("b5g7", sf(G(7000)), 0.267); eq("b5d7", sf(20*log10(G(7000))), -11.5); eq("b5al", 8 - 7, 1)
-eq("b5step", sf(5/1024*1000, 2), 4.9); eq("b5n", round(G(7000)/(5/1024)), 55)
+eq("b5step", sf(5/1024*1000, 2), 4.9); eq("b5n", round(G(7000)/(5/1024)), 55); eq("b5left", sf(1.0*G(7000), 2), 0.27)
 # B6 counter
 eq("b6n", 540/36*60, 900); eq("b6c", 540*0.25, 135); res = 1/(36*0.25)*60; eq("b6r", sf(res), 6.67); eq("b6m", sf(255*res), 1700)
 # B7 cabin
@@ -79,6 +81,7 @@ Gn = 1 + 50000/120; Vo = Vb*Gn; eq("c3Gn", sf(Gn), 418); eq("c3Vo", sf(Vo), 4.43
 per = Vo/10000; eq("c3per", sf(per*1000), 0.443)
 for n, step, gr in ((12, 1.22, 2.8), (14, 0.305, 0.69)):
     eq(f"c3st{n}", sf(5/2**n*1000), step); eq(f"c3g{n}", sf(5/2**n/per, 2), gr)
+eq("c3I", round(20*5**3/12), 208)
 eq("c3mvv", sf(Vb*1000/5, 1), 2); eq("c3tip", sf(10*g*120**3/(3*70000*20*125/12), 2), 3.9); eq("x3", sf(Vb*1000/2, 2), 5.3); eq("x3g", round(2*4.5/Vb, -1), 850)
 # C4 supply
 lo = 0.9*15*sqrt(2) - 1.4; dv = lo - 14; C = 0.60/(100*dv); hi = 1.1*15*sqrt(2) - 1.4; rip = 0.60/(100*2200e-6); avg = hi - rip/2; P = (avg - 12)*0.60
