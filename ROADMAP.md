@@ -5,11 +5,12 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P13 written (foundations, Papers 1 and 2, language change,
-  child language stages and sounds; 30 chapters). P1–P12 reviewed, no open items. **P14 and P15 being written (claimed Dec 25);
-  next: P16, then the review of P13–P16** (P13: three studies rest on secondary sources, see packages/P13.md).
-- Run of Dec 25 (started 07:36 on this PC). The user is here: the preview server may be used, and the
-  usage gate does not hold agents back in this run (the user resets the limits when they are near 100%).
+  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P22 written, P1–P19 reviewed, no open items.
+  P23 (mocks 3 and 4) being written and P20–P22 in review (Dec 25; reviewer's list: `courses/englang/scratch/review-p20-p23.md`).
+  **Next: review of P23, P24 (2029 exams, course map; written last), Reader batches over the whole course, FIX, REVIEW FINAL,
+  assembly** (register `tools.l.englang`, see its REQUESTS.md). FACTS.md marks each fact as seen on a page or only in a search.
+- Run of Dec 25 (started 07:36 on this PC): the user is here, so the preview server may be used. The user used the free reset at
+  08:57 (weekly limit back to 0%), so the usage gate applies again. 5-hour reset at 13:50, weekly reset Dec 30, 02:00.
 - English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
   use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
   (FACTS.md "Not verified", and any date there without a source). After this course: Literature in English (`englit`).
