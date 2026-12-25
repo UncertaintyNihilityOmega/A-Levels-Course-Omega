@@ -28,6 +28,6 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P21: reviewed 2026-12-25
 - P22: reviewed 2026-12-25
 - P23: written 2026-12-25
-- P24: open
+- P24: writing 2026-12-25
 - READER: open
 - FINAL: open
