@@ -8,7 +8,8 @@
   `englang.analysis`; the 2029 syllabus has its own chapter): P1–P9 written Dec 24 (foundations, Paper 1, Paper 2; 22 chapters).
   P1–P8 reviewed and fixed, no open items. **Next: Writers on P10 and P11** (A Level theory starts), then P12, then the review
   of P9–P12 (P9: judge the models, level paragraphs, marks and widget set `commentary1`; Tab through its two writing desks).
-- Waiting for the reset at 22:20 UTC Dec 24 (01:20 on this PC): 5-hour limit at 93%, weekly at 90%, no agent running.
+- Run of Dec 25 (started 07:36 on this PC): P10 and P11 being written. The user is here: the preview server may be used, and the
+  usage gate does not hold agents back in this run (the user resets the limits when they are near 100%).
 - English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
   use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
   (FACTS.md "Not verified", and any date there without a source). After this course: Literature in English (`englit`).
