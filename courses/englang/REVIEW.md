@@ -26,3 +26,12 @@ No open items: the reviewer fixed everything found. For later Writers:
   a misplaced stress in a quotation; "advanced" said of a child; "correction" said of a recast; claims softened for Bloom, Carey and Bartlett, Klima and Bellugi; MLU rules say where researchers differ.
 - Fixed in the widgets: `lang-transcript` set shop printed the line number twice in its answers; the Level 5 descriptor of `lang-markit` set cla1 asked for both speakers, which its own Level 5 paragraph lacks.
 - The Writers' notes in P13, P14 and P15 are confirmed; sources are in FACTS.md. When one child form fits two processes, give both and say what would decide.
+
+## Review of P16, P17 (25 December 2026)
+No open items: the reviewer fixed everything found. For later Writers:
+- Facts corrected: "three to one" is Crystal's estimate, not Graddol's; Amano 2023 (reading about 91 per cent more time, writing about 30 to 50, never "twice as long to read and write"); the 50 to 90 per cent range of language loss
+  is Krauss against Crystal, Nettle and Romaine; Goh's phrases on Singlish date from August 1999; Rwanda before and after 2008; Singapore homes about 58% in 2025; convict numbers; Hale on Damin and Ulwa; Ngũgĩ's plate was carried.
+- Texts corrected: in the *next tomorrow* blog the manager expected the report a day earlier, not later; the fish seller's grandchild, not she, was born after independence; "on this boat" (the text has a team at sea, no boat).
+- Labels corrected: two "American" sentences are eWAVE's own illustrations; the Guyanese table is cited from Bell's book, not a study by him.
+- Widget `lang-circles`: the chosen country is now marked with ● and takes *the* where it needs it.
+- The Writers' notes in P16 and P17 are confirmed. Not checked at the source: the OED pages behind the word lists and sound features.

@@ -41,8 +41,8 @@ has(root, '0 of 16 placed');
 let good = 0;
 countries.forEach((c, i) => {
   CIRC.forEach(circ => {
-    btn(root, new RegExp('^' + esc(c.name) + '(:|$)')).click();
-    has(root, 'Where would you place ' + c.name + '?');
+    btn(root, new RegExp('^(● )?' + esc(c.name) + '(:|$)')).click();
+    has(root, 'Where would you place ' + (/^(United|Neth|Phil)/.test(c.name) ? 'the ' : '') + c.name + '?');
     circleB(root, circ).click();
     const ok = USUAL[c.name].includes(circ[0]);
     has(root, c.fact);
@@ -50,18 +50,18 @@ countries.forEach((c, i) => {
     if (USUAL[c.name].length > 1) has(root, ok ? 'A choice you can defend' : 'Hard to defend');
     else has(root, ok ? 'Yes: the usual place is the ' + circ + ' circle' : 'You chose ' + circ);
     assert.equal(circleB(root, circ).attrs['aria-pressed'], 'true');
-    btn(root, new RegExp('^' + esc(c.name) + ': ' + circ + (ok ? ' ✓' : ' ✕') + '$'));
+    btn(root, new RegExp('^(● )?' + esc(c.name) + ': ' + circ + (ok ? ' ✓' : ' ✕') + '$'));
   });
 });
 // the last choice for each was Expanding: only the five Expanding countries are right
 has(root, 'All 16 placed, 5 in a usual or defensible circle');
 // change every answer to the usual one
-countries.forEach(c => { btn(root, new RegExp('^' + esc(c.name) + ':')).click(); circleB(root, { I: 'Inner', O: 'Outer', E: 'Expanding' }[USUAL[c.name][0]]).click(); });
+countries.forEach(c => { btn(root, new RegExp('^(● )?' + esc(c.name) + ':')).click(); circleB(root, { I: 'Inner', O: 'Outer', E: 'Expanding' }[USUAL[c.name][0]]).click(); });
 has(root, 'All 16 placed, 16 in a usual or defensible circle');
 // Next country goes on, round the end, and Start again clears
-btn(root, /^Jamaica:/).click();
+btn(root, /^(● )?Jamaica:/).click();
 btn(root, /^Next country$/).click();
-has(root, 'Where would you place United Kingdom?');
+has(root, 'Where would you place the United Kingdom?');
 btn(root, /^Start again$/).click();
 has(root, '0 of 16 placed');
 circleB(root, 'Inner').click();

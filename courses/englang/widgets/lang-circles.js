@@ -7,7 +7,7 @@
    UK: Trudgill, "Standard English: what it isn't" (1999). USA: Webster 1828 (chapter englang.change).
    Australia: AIATSIS 2005 report and Third National Indigenous Languages Survey (2019). Canada: Official Languages Act 1969;
    2021 census mother tongue, Quebec. India: Official Languages Act 1963. Nigeria: eWAVE (Nigerian English), OED January 2020.
-   Singapore: Department of Statistics, Census 2020. Kenya: Constitution 2010, Article 7. Philippines: 1987 Constitution;
+   Singapore: Department of Statistics, Census 2020 and General Household Survey 2025. Kenya: Constitution 2010, Article 7. Philippines: 1987 Constitution;
    American rule 1898–1946. China, Brazil, Netherlands: D. Crystal, English as a Global Language, 2nd ed. 2003 (sample
    chapter, Cambridge). Japan: MEXT curriculum from 2020. South Korea: compulsory from grade 3 since 1997; OED September
    2021. South Africa: Census 2022 (press reports of Statistics South Africa). Jamaica: APiCS, "Jamaican" (Farquharson). */
@@ -33,13 +33,13 @@
       fact: 'Noah Webster’s dictionary of 1828 helped to fix American spellings, and American power carried English further after 1945.',
       strain: 'Many residents have another first language. The circle describes the country, not each person.' },
     { name: 'South Africa', usual: ['Inner', 'Outer'],
-      fact: 'About 8.7% of people gave English as their first home language in the 2022 census, although it is used far more widely than that.',
+      fact: 'About 8.7% of people gave English as their main home language in the 2022 census, although it is used far more widely than that.',
       strain: 'First-language speakers and many second-language users live side by side: Inner and Outer at once.' },
     { name: 'Netherlands', usual: ['Expanding'],
       fact: 'Crystal (2003) points to very high levels of fluency in English among speakers from the Netherlands and Scandinavia.',
       strain: 'A foreign-language circle hides that many people use English fluently and often.' },
     { name: 'Singapore', usual: ['Outer'],
-      fact: 'In the 2020 census, 48.3% of residents spoke English most often at home.',
+      fact: 'In the 2020 census, 48.3% of residents spoke English most often at home. A government survey in 2025 put it at about 58%.',
       strain: 'For many it is a first language, so the country looks partly like the Inner circle.' },
     { name: 'Australia', usual: ['Inner'],
       fact: 'English arrived with British settlement in 1788. More than 250 Indigenous languages were spoken then; a 2019 survey found only 12 still learned by children as a first language.',
@@ -168,10 +168,10 @@
       const c = COUNTRIES[cur];
       countryBs.forEach(function (b, i) {
         const done = i in placed;
-        b.textContent = COUNTRIES[i].name + (done ? ': ' + placed[i] + (good(i) ? ' ✓' : ' ✕') : '');
+        b.textContent = (i === cur ? '● ' : '') + COUNTRIES[i].name + (done ? ': ' + placed[i] + (good(i) ? ' ✓' : ' ✕') : '');
         b.setAttribute('aria-pressed', String(i === cur));
       });
-      ask.textContent = 'Where would you place ' + c.name + '?';
+      ask.textContent = 'Where would you place ' + (/^(United|Neth|Phil)/.test(c.name) ? 'the ' : '') + c.name + '?';
       press(rowOne, placed[cur]);
       const n = Object.keys(placed).length;
       if (cur in placed) {

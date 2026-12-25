@@ -89,7 +89,7 @@ A colony governed mainly to control trade, resources or strategy, where few colo
 | Stream | Examples and dates | Who spoke English | What happened to other languages |
 |---|---|---|---|
 | Settlement | North America (Jamestown, 1607), Australia (from 1788), New Zealand (nineteenth century) | Most of the new population, as a first language | Many Indigenous languages were pushed aside or destroyed |
-| Plantation and slavery | Barbados (from the 1620s), Jamaica (taken from Spain, 1655) | A minority of Europeans; a new creole grew among the enslaved majority | African languages were broken up; new languages were born |
+| Plantation and slavery | Barbados (from the 1620s), Jamaica (taken from Spain, 1655) | A minority of Europeans; a new creole grew among the enslaved majority | Speakers of the same African language were often separated, and few of these languages were passed on whole; new languages were born |
 | Rule and trade | South Asia, West and East Africa, South-East Asia | Officials, merchants, missionaries and a schooled local minority | Local languages stayed in daily use, ranked below English |
 
 ### Settlement: a first language for a new majority
@@ -98,7 +98,7 @@ The settlers came from many parts of the British Isles, with different dialects,
 
 The Australian figures show the scale. More than 250 Indigenous languages were spoken when British settlement began. A national survey of Indigenous languages in 2019 found that only **12** were still being learned by children as a first language. Say this plainly in an essay when it is relevant. The spread of a first language is often the loss of others.
 
-Not all the settlers chose to come. Between 1788 and 1852 about 150,000 convicts were transported to eastern Australia.
+Not all the settlers chose to come. Between 1788 and 1868 about 162,000 convicts were transported from Britain and Ireland to Australia.
 
 ### The slave trade and the plantations
 
@@ -206,7 +206,7 @@ Two terms help you say what is happening. **Cultural influence** is the effect o
 
 ## How many people speak English?
 
-Current estimates put English speakers at about **1.5 billion**, of whom under **400 million** speak it as a first language (Ethnologue's 2025 figures, as widely reported). David Graddol's report for the British Council, *English Next* (2006), put non-native speakers ahead of native speakers by about three to one.
+Current estimates put English speakers at about **1.5 billion**, of whom under **400 million** speak it as a first language (Ethnologue's figures for 2025, as widely reported). David Crystal estimated in 2001 that non-native speakers outnumbered native speakers by about three to one, and that the gap was growing.
 
 Treat every such figure with care, because "speaker" is not one thing.
 
@@ -216,7 +216,7 @@ Treat every such figure with care, because "speaker" is not one thing.
 | Anyone who uses it daily as a second language, for school or work | Much larger |
 | Anyone who has studied it and can manage a simple conversation | Larger again, and very hard to measure |
 
-Three more problems: censuses usually record what people **say** about themselves; a census may ask only for the main home language; and surveys use different years and definitions. A single census can also show change quickly. In Singapore, the share of residents who spoke English most often at home was 48.3% in the 2020 census. In South Africa, English was the first home language of only about 8.7% of people in the 2022 census, although it is used far more widely than that in business and public life.
+Three more problems: censuses usually record what people **say** about themselves; a census may ask only for the main home language; and surveys use different years and definitions. Figures also date quickly. In Singapore, the share of residents who spoke English most often at home was 48.3% in the 2020 census and about 58% in a government survey of 2025. In South Africa, English was the main home language of only about 8.7% of people in the 2022 census, although it is used far more widely than that in business and public life.
 
 :::exam Using numbers
 You do not need figures to get top marks. If you use one, write *about*, give the source or year, and say what it counts: *about 1.5 billion people, most of them second-language users (Ethnologue, 2025)*. Never invent a percentage. A vague honest phrase, *most users of English today did not learn it first*, is better than a precise wrong number.
@@ -252,7 +252,7 @@ Kachru also described how each circle relates to **norms**, the standards that a
 
 - **Nations, not people.** A country is placed as a whole, but people are not. A professor in Seoul may use English all day; a farmer in rural India may never use it.
 - **Proficiency is missing.** The Netherlands and the Scandinavian countries are Expanding circle, yet very many people there speak English fluently. The linguist Jennifer Jenkins is among those who criticise the model for saying nothing about how well people speak.
-- **Homes change.** In Singapore, about half of residents now speak English most often at home. Is it still Outer circle, or becoming Inner?
+- **Homes change.** In Singapore, more than half of residents now speak English most often at home. Is it still Outer circle, or becoming Inner?
 - **Variation inside a circle.** Paul Bruthiaux (2003) argued that the model cannot explain variation between dialects within a country. Britain alone has many; "a Nigerian speaker" covers people who speak very differently.
 - **Countries that do not fit.** South Africa has a long-settled community of first-language speakers and many more second-language users. Jamaica's majority speaks an English-based creole at home. Where do they go?
 - **A centre and edges.** Calling one group the Inner circle and saying it provides the norms can suggest that it owns English. The word **inner** is easy to read as **better**, although Kachru's aim was to challenge that idea.
@@ -304,7 +304,7 @@ Both were written for this course, with invented people, places and publications
 
 **1** My grandmother sold fish in Port Amaro for forty-one years, and for all of them she could not read the licence pinned above her stall. It was written in English. So was the notice about the new fish tax, and so, years later, was the letter that told her the market would close.
 
-**2** She spoke three languages. None of them was any use to her at the District Office, where a clerk in a very clean shirt explained her own affairs to her and charged a fee for it. London had stopped ruling us before she was born. The flag had changed, the stamps had changed, but the forms had not.
+**2** She spoke three languages. None of them was any use to her at the District Office, where a clerk in a very clean shirt explained her own affairs to her and charged a fee for it. London had stopped ruling us before I was born. The flag had changed, the stamps had changed, but the forms had not.
 
 **3** When I won a place at the grammar school, she did not ask what I would study. She asked, “Will they teach you the English of the forms?” They did. They also fined us a coin for every word of our home language spoken in the yard, which taught us which of our languages was worth money.
 
@@ -344,7 +344,7 @@ Q: Name the aspect of English in the world that paragraph 2 of Text B illustrate
 A: It illustrates English as a lingua franca. [AO4] The native speakers use idioms (‘a bit of a pig’, ‘circle back’) that depend on shared culture, while the others use plain sentences learned from books and television, so they ‘understand each other perfectly’. [AO1]
 
 Q: Where would Kachru's model place most of this team, and what does the model fail to show here?
-H: Think about who learned English from ‘textbooks and television’, and who sets the norm on this boat.
+H: Think about who learned English from ‘textbooks and television’, and who sets the norm in this team.
 A: Speakers who learned English from textbooks would usually come from Expanding-circle (or Outer-circle) countries, but the text does not say which. [AO1] The model would call Inner-circle speakers norm-providing, yet on this team the newcomer from London is ‘politely ignored’ and the group's own usage wins. [AO4] The norms of a workplace can be made by the people in it, which a model of nations cannot show.
 
 Q: Paragraph 4 raises an issue that the model does not deal with at all. Name it and explain it.
@@ -376,7 +376,7 @@ Evidence is quoted and explained, and the model is tested against it.
 
 **Level 5, sophisticated**
 
-> The most striking issue is who sets the standard when nobody shares a first language. Kachru's model would make the newcomer from London a member of the norm-providing circle, yet his correction is ‘politely ignored’: on this boat the norm is made by use, and a word such as ‘actual’ means what the majority need it to mean. That does not make the model wrong, since it describes nations and their histories, but it shows that the authority of a native speaker is local and negotiable. The writer's comfort with ‘borrowed words’ at work, set against unease about a daughter's science lessons, suggests that the same English can be a shared tool in one place and a threat to another language in another.
+> The most striking issue is who sets the standard when nobody shares a first language. Kachru's model would make the newcomer from London a member of the norm-providing circle, yet his correction is ‘politely ignored’: in this team the norm is made by use, and a word such as ‘actual’ means what its users have agreed it means. That does not make the model wrong, since it describes nations and their histories, but it shows that the authority of a native speaker is local and negotiable. The writer's comfort with ‘borrowed words’ at work, set against unease about a daughter's science lessons, suggests that the same English can be a shared tool in one place and a threat to another language in another.
 
 This version has an argument: it judges the model, keeps both sides of the writer's view and links the point to the next issue.
 :::
@@ -402,7 +402,7 @@ This is Level 1 or 2: little relevant content, with errors of fact.
 
 **Repaired**
 
-> Text A argues that English, kept after independence as the language of official forms, still divides a family into those who can read the state's letters and those who cannot. The writer's grandmother ‘spoke three languages’, none of which helped at the District Office, so multilingualism alone does not give access to power. Schooling under colonial rule was often designed to create a small English-educated class, and the writer's own route through the grammar school shows that the door was real but narrow.
+> Text A argues that English, kept after independence as the language of official forms, still divides a family into those who can read the state's letters and those who cannot. The writer's grandmother ‘spoke three languages’, none of which helped at the District Office, so multilingualism alone does not give access to power. Schooling under colonial rule was sometimes designed to create a small English-educated class, as Macaulay's plan for India was, and the writer's own route through the grammar school shows that the door was real but narrow.
 :::
 
 ## Practice
@@ -436,7 +436,7 @@ A: The school punishes the home language and so ranks it below English. [AO1] Th
 Q: [6 marks] ★★★ Using Kachru's model, explain why placing Singapore in one circle is difficult.
 H: What did Singapore's history give English, and what do homes use now?
 H: Use one figure, with its year.
-A: Historically, Singapore is an Outer-circle country: English arrived with British rule from 1819 and became a language of government and education. [AO4] Today it is a main home language for many: in the 2020 census, 48.3% of residents spoke English most often at home, which looks more like an Inner-circle pattern. [AO4] It also has standard Singapore English and the colloquial variety Singlish, so one label cannot describe everyone's use. [AO4] A good conclusion says that the model records history well and current use less well.
+A: Historically, Singapore is an Outer-circle country: English arrived with British rule from 1819 and became a language of government and education. [AO4] Today it is a main home language for many: in the 2020 census, 48.3% of residents spoke English most often at home (about 58% in a survey of 2025), which looks more like an Inner-circle pattern. [AO4] It also has standard Singapore English and the colloquial variety Singlish, so one label cannot describe everyone's use. [AO4] A good conclusion says that the model records history well and current use less well.
 
 Q: [6 marks] ★★★ Text B's writer says English ‘arrived with the manuals, the software and the radio’. Discuss what this shows about how English spreads today.
 H: Which "engine" is at work, and did anyone decide?

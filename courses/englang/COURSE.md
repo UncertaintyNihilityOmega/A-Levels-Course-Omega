@@ -80,6 +80,7 @@ Never use mark tokens (`[M1]`, `[E1]`, `[AO1]`): marks here come from levels. Ev
 - Use only facts in FACTS.md, or check and name a good source (university, publisher, encyclopedia of philosophy). Give name, idea, date. No quotation marks around
   anyone's words unless you have the page open.
 - Teach a theory in four moves: what it claims, the evidence for it, the problem with it, how to use it on **this** data. A theory in an exam answer always hangs on evidence.
+- A figure or claim seen only in a search summary is not checked: open the page, or write it softly and list it. Say whose estimate it is (the person who made it, not the one who reports it), and re-read every percentage for **what it is a percentage of**.
 - Items under "Not verified" in FACTS.md: name and idea only, or check first and say so in your Writer's notes.
 
 ## Check scripts

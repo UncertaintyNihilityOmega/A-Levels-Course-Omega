@@ -23,7 +23,7 @@ c.quotes([a, b, minute], allow=set(macaulay))
 # speaker figures: under 400 million first-language out of about 1.5 billion (about a quarter)
 assert 390 < 400 and abs(400 / 1500 - 0.27) < 0.01
 # South Africa and Singapore census shares, and Graddol's three to one
-assert "8.7%" in c.src and "48.3%" in c.src and "three to one" in c.src
+assert "8.7%" in c.src and "48.3%" in c.src and "about 58%" in c.src and "three to one" in c.src
 # slave trade figures: 3.4 million in British ships, 450,000 died (about 13 in 100)
 assert abs(450000 / 3400000 - 0.132) < 0.01 and "12.5 million" in c.src
 # Paper 4 Question 1 marks add to 25, half of the 50-mark paper

@@ -11,7 +11,7 @@ na, nb = c.length(a, 180, 240), c.length(b, 180, 240)
 c.quotes([a, b])
 
 # facts used by the answers
-assert "the car needs washed" in a and "He had expected it a day later than I did" in a
+assert "the car needs washed" in a and "He had expected it a day earlier than I did" in a
 assert "In this kind of writing" in b and "marked far away" in b and "second tool" in b
 
 # Bell's five forms: the same five appear in the figure, the worked example and the order runs acrolect to basilect

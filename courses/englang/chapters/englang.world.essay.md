@@ -232,7 +232,7 @@ Nothing here is about the text.
 - Ask no **rhetorical questions** that you leave unanswered. State the question and then answer it.
 - Do not end two paragraphs in the same way, for example *This shows that English is powerful*.
 - Use terms accurately; if you are not sure of a name, give the idea without it.
-- Keep names right: examiners noted that attributions were often wrong.
+- Keep names and quotations right: the June 2024 report mentions many misquoted lines from Crystal, attached to no point in the text.
 :::
 
 ## Evidence you can use
@@ -241,7 +241,7 @@ These twenty facts are checked. You do not need them all. Learn a few from each 
 
 **History and numbers**
 
-1. About **1.5 billion** people use English, under 400 million of them as a first language (Ethnologue, 2025, as reported); Graddol (2006) put non-native speakers at about three to one over native ones. *Serves: who owns English.*
+1. About **1.5 billion** people use English, under 400 million of them as a first language (Ethnologue, 2025, as reported); in 2001 David Crystal put non-native speakers at about three to one over native ones. *Serves: who owns English.*
 2. Braj Kachru's **three circles** (first published 1985) sort countries by how English arrived and is used. *Serves: norms and their limits.*
 3. Macaulay's Minute of **1835** backed English for higher education in India to form a class of go-betweens. *Serves: power and class.*
 
@@ -250,7 +250,7 @@ These twenty facts are checked. You do not need them all. Learn a few from each 
 4. Since **March 2008**, pilots and controllers have had to show at least ICAO **Level 4** in the language used on the radio, normally English on international flights, with some delays allowed. *Serves: the case for a shared language.*
 5. Since **8 January 2026**, new applicants for a UK Skilled Worker visa have needed English at **B2**. *Serves: gatekeeping.*
 6. In a **2016** study, **35.6 per cent** of **75,513** conservation documents from 2014 were not in English (Amano and colleagues). *Serves: whose knowledge is read.*
-7. A **2023** study of **908** environmental scientists found that non-native speakers needed up to twice as long to read and write in English (Amano and colleagues). *Serves: fairness in cooperation.*
+7. A **2023** study of **908** environmental scientists found that early-career researchers from countries with low English proficiency needed about 91 per cent more time than native speakers to read a paper in English (Amano and colleagues). *Serves: fairness in cooperation.*
 
 **Power and choice**
 
@@ -261,7 +261,7 @@ These twenty facts are checked. You do not need them all. Learn a few from each 
 
 **Loss and revival**
 
-12. Forecasts of loss differ widely: Krauss (1992) feared that only about 600 of some 6,000 languages were safe; Austin and Sallabank (2011) report estimates of 50 to 90 per cent gone or severely endangered by 2100. *Serves: scale and uncertainty.*
+12. Forecasts of loss differ widely: Krauss (1992) feared that only about 600 of some 6,000 languages were safe, a loss or near loss of 90 per cent; Crystal (2000) put the loss by 2100 at about half. *Serves: scale and uncertainty.*
 13. Fishman (**1991**): transmission at home is the turning point. *Serves: what a policy must reach.*
 14. Te reo Māori: official since 1987; over **200,000** could hold a conversation in 2023, while the share of Māori who speak it was **18.4 per cent** in 2013 and **18.6 per cent** in 2023. *Serves: did revival work.*
 15. Welsh: about 562,000 speakers (19 per cent) in 2011 and 538,300 (17.8 per cent) in 2021. *Serves: policy limits.*
@@ -270,7 +270,7 @@ These twenty facts are checked. You do not need them all. Learn a few from each 
 
 16. Singapore launched the **Speak Good English Movement** in **2000**; a Save Our Singlish campaign followed in 2002. *Serves: attitudes to varieties.*
 17. France's **Toubon Law** (**1994**) requires French in contracts, advertising and other settings. *Serves: protecting a language.*
-18. Rwanda made English the main school language in **2008**, restored Kinyarwanda in lower primary in **2011** and endorsed English there again in **2019**. *Serves: school language and readiness.*
+18. Rwanda made English the school language in **2008**, restored Kinyarwanda in lower primary in **2011** and announced a return to English there in **2019**. *Serves: school language and readiness.*
 19. The Oxford English Dictionary added **29** Nigerian English words and senses in **January 2020**. *Serves: recognition of varieties.*
 20. Jenkins (**2000**) proposed a **Lingua Franca Core** of pronunciation features that matter most for understanding. *Serves: intelligibility against nativeness.*
 
@@ -436,7 +436,7 @@ If you cannot use the tool, write one paragraph on paragraph 3 of the article us
 
 **What is wrong, line by line**
 
-1. The first four sentences give history and statistics that no point in the text needs. This takes a quarter of an hour of writing and earns nothing.
+1. The first four sentences give history and statistics that no point in the text needs. They use up three or four minutes and earn nothing, and in a real answer this kind of opening often runs on for a page.
 2. The figure is vague and the varieties listed have nothing to do with Veradi.
 3. The only text point is turned into *English is a global language*, which is already obvious.
 4. The rhetorical question is left unanswered and *many people would say* gives no reason.
@@ -549,7 +549,7 @@ A: *Yet the same ambition that makes parents welcome the change raises the quest
 
 ## Set 3: a text to plan
 
-This one is a little shorter than a real paper's text and is for planning practice. Plan it in ten minutes and then compare.
+This text is for **planning only**. It has about 310 words, while the text on the real paper has 400 to 500, so expect more to read and more to leave out in the exam. Plan it in ten minutes and then compare.
 
 :::text Text C: from a newspaper opinion column about shop signs, written for this course
 **1** The city council has voted: from next year, every shop sign must carry the national language in letters at least as large as any other. English may stay, smaller and below. I have read my colleagues' columns, which call it either a rescue or a disgrace, and I find neither word persuasive.

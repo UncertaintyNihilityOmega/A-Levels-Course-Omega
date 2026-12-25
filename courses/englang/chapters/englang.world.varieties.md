@@ -115,7 +115,7 @@ English came with settlers from many parts of Britain and Ireland from the early
 | Words | *sidewalk* | British *pavement* |
 | Sound | **rhotic**: the /r/ is heard in *car* and *card*; /t/ between vowels is often a tap, so *latter* and *ladder* sound alike | /ˈlædər/ for both |
 
-The last of these explains why the words can confuse visitors: a sound that is a clear /t/ in RP is heard as something like a /d/. (Sources: grammar, eWAVE's Colloquial American English; sound, the *Oxford English Dictionary*'s United States model.)
+The last of these explains why the words can confuse visitors: a sound that is a clear /t/ in RP is heard as something like a /d/. (Sources: grammar, eWAVE, which marks all three features as very common in Colloquial American English; it prints no recorded American sentence for them, so *Were you ever in London?* and *And she was like…* are its general illustrations of the pattern. Sound, the *Oxford English Dictionary*'s United States model.)
 
 ### Australian English
 
@@ -129,7 +129,7 @@ English arrived in **1788**, with people from all over England, Scotland, Wales 
 | Words | widened or borrowed meanings | *paddock*, 'any fenced piece of land'; *kangaroo* |
 | Sound | **non-rhotic** (no /r/ after the vowel in *car*); some speakers tap the /t/ | as in *bitter* |
 
-Be honest here. Australian grammar differs little from British, and the two grammar features are also heard in Britain. The clearest differences are in words and sounds. (Sources: eWAVE; the *Oxford English Dictionary*; the Australian National Dictionary Centre on vocabulary.)
+Be honest here. Australian grammar differs little from British, and the two grammar features are also heard in Britain. The clearest differences are in words and sounds. (Sources: eWAVE, where *If I was you* is the atlas's general illustration of a feature it marks as very common in Australia; the *Oxford English Dictionary*; the Australian National Dictionary Centre on vocabulary.)
 
 ### Indian English
 
@@ -175,14 +175,14 @@ The first two features can look like "missing words". Compare *I also scared* wi
 
 ### Caribbean English: Jamaica
 
-Jamaica became a British colony in 1655, and its population came to be mostly enslaved Africans and their descendants. Two related things are spoken today: **Jamaican English**, the official language and a standard of its own, and **Jamaican Creole** (often just called *Patwa* or *Jamaican*), which most people learn at home. This section describes Jamaican English. The creole is treated below as a language in its own right.
+England took Jamaica from Spain in 1655, and its population came to be mostly enslaved Africans and their descendants. Two related things are spoken today: **Jamaican English**, the official language and a standard of its own, and **Jamaican Creole** (often just called *Patwa* or *Jamaican*), which most people learn at home. This section describes Jamaican English. The creole is treated below as a language in its own right.
 
 | Layer | Feature | Example |
 |---|---|---|
 | Grammar | no auxiliary or inversion in a question | *So where they got this information?* |
 | Grammar | *there's* with a plural | *There's about twenty parents.* |
 | Words | *lime*, 'to hang out and chat' (used across the Caribbean, from 1941) | *liming* is the noun for the activity |
-| Words | *carry-go-bring-come*, 'gossip' (from 1825), with a chain of verbs like those in West African languages | also used for a person who spreads gossip |
+| Words | *carry-go-bring-come*, 'gossip', built from four plain verbs | also used for a person who spreads gossip |
 | Sound | /t/ and /d/ often used for *th* in less formal speech; the /r/ is very variable across the region, and some words are stressed differently | /t/ in *thing* |
 
 The grammar features here are found in Jamaican English but are not very frequent in it. A good answer says *sometimes*, not *always*. (Sources: eWAVE's Jamaican English; the *Oxford English Dictionary*, including its Caribbean pronunciation model.)
@@ -243,7 +243,7 @@ The linguist Edgar Schneider proposed a **Dynamic Model** (published in 2003 and
 
 ### Singapore through the phases
 
-Schneider places Singapore as follows. Phase 1 began in **1819**, when Sir Stamford Raffles set up a trading post for the East India Company. A large population of Chinese and Indian traders and workers arrived under British rule. The Japanese occupation of 1942–45 broke the colonial tradition and made many people rethink their identity. After independence in **1965**, a school system that made English the first language of education, together with fast economic growth, gave a shared local English to a diverse population. Schneider judged that Singapore had largely reached phase 4, with Singlish an important marker of identity, and predicted that it might go all the way round. Others have argued that it is already moving into phase 5.
+Schneider places Singapore as follows. Phase 1 began in **1819**, when Sir Stamford Raffles set up a trading post for the East India Company. A large population of Chinese and Indian traders and workers arrived under British rule. The Japanese occupation of 1942–45 broke the colonial tradition and made many people rethink their identity. After independence in **1965**, a school system that made English the first language of education, together with fast economic growth, gave a shared local English to a diverse population. Schneider judged that Singapore had largely reached phase 4, with Singlish an important marker of identity, and thought it likely to go through the whole cycle. Others have argued that it is already moving into phase 5.
 
 ### What the model explains, and what it misses
 
@@ -346,7 +346,7 @@ Tok Pisin ('talk pidgin') is one of the official languages of Papua New Guinea, 
 | *Bai ol i kukim bikpla kaikai* | 'they will cook a lot of food' | the ending *-im* marks a verb that has an object |
 | *Mipela go long aus pinis na mama bilong mipela kam* | 'when we had gone home, our mother came' | *pinis* (from *finish*) marks a completed action |
 
-Look at *mipela* and *yumi*. English cannot show in one word whether *we* includes the listener, and Tok Pisin can. A language with that distinction is not a simplified English. It has borrowed English sounds into a structure of its own, partly shaped by local languages: the same two-way *we* is found in Kuanua, a language spoken near Rabaul, which linguists point to as a substratum influence. The words also change meaning: *pisin* (from *pigeon*) means 'bird', and *gras* (from *grass*) can also mean 'hair', 'fur' or 'feathers'.
+Look at *mipela* and *yumi*. English cannot show in one word whether *we* includes the listener, and Tok Pisin can. A language with that distinction is not a simplified English. It has taken English words into a structure of its own, partly shaped by local languages: the same two-way *we* is found in Kuanua, a language spoken near Rabaul, which linguists point to as a substratum influence. The words also change meaning: *pisin* (from *pigeon*) means 'bird', and *gras* (from *grass*) can also mean 'hair', 'fur' or 'feathers'.
 
 Sound follows its own system too. Tok Pisin has a basic set of five vowels and 18 consonants, far fewer than English, and speakers vary some of them, such as /p/ and /f/, according to their first language.
 
@@ -391,7 +391,7 @@ In many places where a creole lives next to its lexifier, there is no clean line
 A range of varieties between a creole and the standard language from which much of its vocabulary comes, with no sharp break between them. The end closest to the standard is the **acrolect**, the end furthest from it is the **basilect**, and the middle is the **mesolect**.
 :::
 
-The linguist William Stewart used *acrolect* and *basilect* in 1965, and Derek Bickerton added *mesolect* in the early 1970s. The syllabus calls this a **sociolect continuum**, because where a speaker is on the scale depends partly on social facts, such as schooling, job and situation. Guyana gives a famous example, studied by Roger Bell in 1976: the sentence *I gave him one* has many forms between two ends.
+The linguist William Stewart used *acrolect* and *basilect* in 1965, and Derek Bickerton added *mesolect* in the early 1970s. The syllabus calls this a **sociolect continuum**, because where a speaker is on the scale depends partly on social facts, such as schooling, job and situation. Guyana gives a famous example, printed by Roger Bell in his book *Sociolinguistics* (1976): the sentence *I gave him one* has many forms between two ends.
 
 :::html
 <figure class="fig small"><svg viewBox="0 0 340 290" role="img" aria-label="Bell's Guyanese creole continuum for the sentence I gave him one, shown as five forms from top to bottom. At the top, the acrolect, identical with Standard English. Then a form with a short a for I and the vowel of give. In the middle, the mesolect, with di and gi. Then a form with mi and bin. At the bottom the basilect, mi giː æm wan."><line class="ln" x1="30" y1="30" x2="30" y2="262"/><g><circle class="fm s-acc sw2" cx="30" cy="30" r="6"/><circle class="fp ln" cx="30" cy="88" r="6"/><circle class="fp ln" cx="30" cy="146" r="6"/><circle class="fp ln" cx="30" cy="204" r="6"/><circle class="fm s-acc sw2" cx="30" cy="262" r="6"/></g><g><text class="tl" x="50" y="34">/aɪ ɡeɪv hɪm wʌn/</text><text class="tl" x="50" y="92">/a ɡɪv hɪm wan/</text><text class="tl" x="50" y="150">/a dɪ ɡɪ iː wan/</text><text class="tl" x="50" y="208">/mɪ bɪn ɡɪ iː wan/</text><text class="tl" x="50" y="266">/mɪ ɡiː æm wan/</text><text class="tb" x="230" y="34">acrolect</text><text class="tb" x="230" y="150">mesolect</text><text class="tb" x="230" y="266">basilect</text></g></svg><figcaption>Five of the eighteen forms in Bell's table, from the standard end to the creole end. Many speakers can use a range of them.</figcaption></figure>
@@ -444,7 +444,7 @@ Both were written for this course, with invented people and places. The paragrap
 :::text Text A: a post from a personal blog about an office misunderstanding
 **The day after the day after**
 
-**1** Last week I told my new manager that the report would be ready next tomorrow. He nodded, and on Friday morning he came to my desk looking worried. He had expected it a day later than I did. We stood there counting on our fingers like two children.
+**1** Last week I told my new manager that the report would be ready next tomorrow. He nodded, and on Friday morning he came to my desk looking worried. He had expected it a day earlier than I did. We stood there counting on our fingers like two children.
 
 **2** At home nobody would blink. My mother says next tomorrow, my old teachers said it, and the man who sells bread at the corner says it. It is a perfectly good way to count days, and shorter than the one in his book.
 
@@ -467,7 +467,7 @@ Both were written for this course, with invented people and places. The paragrap
 
 :::try
 Q: In Text A, what is *next tomorrow*, and why did the manager misread it?
-A: It is a Nigerian English expression meaning 'the day after tomorrow'. [AO4] The manager did not share the variety, so he counted differently: ‘He had expected it a day later than I did.’ [AO1]
+A: It is a Nigerian English expression meaning 'the day after tomorrow'. [AO4] The manager did not share the variety, so he counted differently: he seems to have heard only *tomorrow*, and ‘had expected it a day earlier’ than the writer meant. [AO1]
 
 Q: What argument does paragraph 3 of Text A make about "real English"?
 H: What does the writer point out about the manager's own town?

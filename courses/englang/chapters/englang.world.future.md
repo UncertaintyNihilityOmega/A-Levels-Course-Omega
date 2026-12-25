@@ -105,7 +105,7 @@ A policy can promote one language by restricting another, so ask both questions.
 
 Singapore has four official languages: English, Mandarin, Malay and Tamil. English is widely used across communities, and Singaporean English has a range from formal standard English to the colloquial variety called **Singlish**, which draws on Chinese languages, Malay and others (see [varieties](#englang.world.varieties)).
 
-On **29 April 2000** the Prime Minister, Goh Chok Tong, launched the **Speak Good English Movement**. Its aim was to encourage standard English that would be understood abroad. The reasoning was economic: Singapore is a small trading city that depends on visitors and business, and Goh argued that a corrupted form of English that others could not follow would cost the country ‘a key competitive advantage’. The year before he had described Singlish as ‘English corrupted by Singaporeans’.
+On **29 April 2000** the Prime Minister, Goh Chok Tong, launched the **Speak Good English Movement**. Its aim was to encourage standard English that would be understood abroad. The reasoning was economic: Singapore is a small trading city that depends on visitors and business. In a national speech in August 1999 Goh had described Singlish as ‘English corrupted by Singaporeans’, and warned that if others could not understand it the country would lose ‘a key competitive advantage’.
 
 The replies came quickly. A humorous website, TalkingCock, started **Save Our Singlish** in **2002**. It did not oppose standard English; it argued that Singlish was part of Singaporean identity. A **Speak Good Singlish Movement** followed in **2010**. Some linguists also answered that many Singaporeans switch between Singlish and standard English as the situation requires, so the one need not block the other.
 
@@ -139,7 +139,7 @@ The best case for the law: a worker or customer has a right to understand a cont
 
 ## Case 3: Rwanda changes the language of school
 
-Rwanda shows a policy that moves more than once. The main home language of the country is **Kinyarwanda**, and French had been the language of higher schooling. In **2008** the government made **English** the main language of instruction. In **2011** Kinyarwanda returned as the language of the lower primary years. In **December 2019** the Ministry of Education endorsed English again as the medium in lower primary.
+Rwanda shows a policy that moves more than once. The main home language of the country is **Kinyarwanda**. Under a policy of 1996, children learned in Kinyarwanda for three years and then in French or English; French had long been the usual one. In **2008** the government made **English** the language of instruction in state schools. In **2011** Kinyarwanda returned as the language of the lower primary years. In **December 2019** the Ministry of Education announced a gradual return to English in lower primary.
 
 Supporters could argue that English connects the country with its region and the world, and that children should learn early the language of examinations and work. Critics could answer that a child learns best in a language the child understands, and that a teacher who has been trained in French, or who speaks little English, cannot explain well in it. Research in the years after the change reported uneven English ability among teachers and learners. A recent working paper estimated that the 2008 switch reduced the years of schooling of the children affected, but it is not yet a settled finding.
 
@@ -309,7 +309,7 @@ Think carefully before you use machines or numbers as proof. Machine translation
 
 A prediction is evidence about the moment it was made.
 
-- In **2006** David Graddol's *English Next*, for the British Council, expected the number of people learning English to peak at around **2 billion** within about a decade and then fall. Years later, reviewing Graddol's forecasts, a British Council assessment specialist said he did not believe the forecast decline had come true.
+- In **2006** David Graddol's *English Next*, for the British Council, expected the number of people learning English to peak at around **2 billion** in the next 10 to 15 years and then fall. Years later, reviewing Graddol's forecasts, a British Council assessment specialist said he did not believe the forecast decline had come true.
 - Crystal wrote of a family of Englishes, a picture that still fits much of what we see.
 - A **2023** British Council report, *The Future of English*, drawing on discussions with 92 experts and policymakers from 49 countries, expected English to remain the most widely spoken language for the next decade, in a world with more languages in use around it.
 

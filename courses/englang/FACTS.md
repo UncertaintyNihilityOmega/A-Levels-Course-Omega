@@ -287,7 +287,8 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 - Schneider's dynamic model (2003 article, 2007 book), five phases: foundation, exonormative stabilisation, nativisation, endonormative
   stabilisation, differentiation.
 - Speakers: about **1.5 billion** in all, under 400 million of them first-language (press reports of Ethnologue 2025: sources give 360–390 million). Always write
-  "about". Graddol, *English Next* (2006): non-native speakers outnumber native ones by about three to one. Census figures count self-report.
+  "about". **Three to one** (non-native to native) is **David Crystal's** estimate (2001 paper, "around 1:3", davidcrystal.com), not Graddol's: it was not found in *English Next*.
+  Graddol, *English Next* (2006, "Key trends", read): learners peak at about 2 billion in 10–15 years, then decline. Census figures count self-report.
 - Phillipson, *Linguistic Imperialism* (**1992**). Critics: Bisong (1995: Nigerians choose English for their own reasons), Widdowson (1998), Davies (1996).
   Canagarajah, *Resisting Linguistic Imperialism in English Teaching* (1999). Ngũgĩ wa Thiong'o, *Decolonising the Mind* (**1986**).
 - Macaulay's Minute on Indian Education, 2 February **1835**: English as the medium of higher education, to form a class of go-betweens.
@@ -296,8 +297,25 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 - Creole continuum: acrolect and basilect (Stewart 1965), mesolect (Bickerton, early 1970s). Guyanese: *I gave him one* … *mi gii am wan* (Bell 1976).
 - Lingua franca core (Jenkins 2000): keeps most consonants, vowel length and nuclear stress; leaves out /θ ð/, dark l, weak forms,
   word-stress placement. VOICE corpus of lingua franca English (Seidlhofer).
-- Loss: about 7,000 languages; estimates that 50–90% may be gone or severely endangered by 2100 (Austin and Sallabank 2011, "some linguists");
-  UNESCO atlas (2010) lists about 2,500 at risk.
+- Loss: about 7,000 languages; Krauss (1992): of 6,000, 3,000 dead and 2,400 near extinction in a century, 600 safe (100,000+ speakers), so 90%; Nettle and Romaine (2000)
+  and Crystal (2000): about 50% (both as reported in Austin and Sallabank 2011, introduction, read). UNESCO atlas (2010) lists about 2,500 at risk. "A language every two weeks" is called an exaggeration by Bradley and Bradley (search).
+- **Checked for the REVIEW of P16 and P17 (25 Dec 2026; source opened unless marked "search"):**
+  - Singapore, English as main home language: 48.3% (census 2020), 58.1% (General Household Survey 2025, SingStat release). South Africa 8.7% (census 2022, main home language, Wikipedia).
+  - Slave trade: about 12.5 million embarked (Anderson et al. 2013, via Wikipedia); British ships 1640–1807 about 3.4 million, 450,000 died at sea (Royal Museums Greenwich). Convicts to Australia to 1868: about 162,000 (Wikipedia).
+  - Statutes of Iona 1609 (Lowland schools, English; Wikipedia). Australia: 12 traditional languages learned by children as a first language (NILS3, AIATSIS, search).
+  - Macaulay's Minute: the three quotations in `englang.world` match Wikisource. Achebe, *Transition* 18 (1965): all five quotations match the JSTOR scan.
+  - Goh Chok Tong's two phrases on Singlish belong to the National Day Rally of **August 1999**, not to the launch of 29 April 2000 (Wikipedia; National University of Singapore article, search; the speech itself could not be opened).
+  - Toubon Law 94-665, 4 August 1994; Constitutional Council decision 94-345 DC, 29 July 1994 (read: private persons cannot be made to use official terminology).
+  - Rwanda: 1996 Kinyarwanda for three years, then French or English; October 2008 English; February 2011 Kinyarwanda back in lower primary; 5 December 2019 gradual return to English there (Wikipedia, "Language policy in Rwanda").
+  - Philippines RA 12027, 10 October 2024 (lawphil.net). UK Skilled Worker visa B2, new applicants from 8 January 2026 (gov.uk).
+  - Amano et al. 2023 (PLOS Biology, 908 scientists, 8 countries), early career: reading +46.6% (moderate-proficiency countries) or +90.8% (low); writing +50.6% or +29.8%; rejection for English about 2.5 times as often. **Never "twice as long to write".** Amano et al. 2016: 35.6% of 75,513 documents of 2014 not in English, 16 languages searched.
+  - English in the Web of Science 2000–2017: 96% (Robinson-Garcia and Rafols, arXiv 1909.10274).
+  - Welsh 562,000 (19.0%) in 2011, 538,300 (17.8%) in 2021 (gov.wales). Share of Māori who speak te reo: 18.4% (2013), 18.6% (2023) (RNZ; the counting method changed). Kōhanga reo 1982, official 1987.
+  - Hale, "Resisting language loss" (MIT): Damin (under 200 words, "in one day", last fluent user dead), Lardil school, Ulwa 2 of 58 first-years in 1989.
+  - Lingua Franca Core lists (Wikipedia); VOICE released 2009, 1,023,043 words. British Council 2023: 92 experts, 49 countries (press release). *Tölva*: Nordal, 1965 (Wiktionary). Google Translate: 110 languages, 2024. IMO phrases: November 2001.
+  - Lev-Ari and Keysar 2010: not found again by Souza and Markman 2013, Stocker 2017 and a 2024 replication; found again in 2021 (search). ICAO Level 4 from 5 March 2008, delays to March 2011 (search). Fishman 1991, home transmission the turning point (search).
+  - Schneider 2003 on Singapore: phase 1 1819, phase 3 after 1945, phase 4 from the 1960s and 1970s, "likely to go all the way through the cycle". Bell (1976) is cited for the Guyanese table; do not call it his study.
+  - eWAVE prints **no** example sentence for Colloquial American English: *Were you ever in London?* and *And she was like…* are the atlas's illustrations of the features.
 
 ## Facts for language and the self
 - SEP: linguistic relativity: strong version (language **determines** thought) against weak (language **influences** thought). Whorf, "Science and Linguistics"
@@ -325,5 +343,5 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 *Danfo* in the OED update of January 2020 · origins and dates of *quiz*, *holiday*, *sparrowgrass*, *algebra*, *jungle*, *government*, *court*, *judge* (one source only) · Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
 Saks 62% (the other two figures and the sample
 were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
-Tajfel and Turner (1979) · Butler (1990) · Achebe on English (1965) · Krauss (1992) ·
-Skutnabb-Kangas (2000) · Fishman's scale (1991) · Pennycook, Seidlhofer dates beyond those above · any exact words by a named person.
+Tajfel and Turner (1979) · Butler (1990) · Skutnabb-Kangas (2000: title and
+idea only) · Pennycook, Seidlhofer dates beyond those above · OED pages for the word lists and sound features of `englang.world.varieties` (the site returns an empty page; only some were confirmed elsewhere: *next tomorrow* 1953, *lime* 1941, Indian retroflex, *v* and *w* and rhythm) · any exact words by a named person.

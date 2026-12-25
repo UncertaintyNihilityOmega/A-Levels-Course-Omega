@@ -16,7 +16,7 @@ Q: In Kachru's model, which circle holds countries such as India and Nigeria, an
 A: The outer circle. English arrived mainly through colonial rule and is now used in institutions such as government, law and schools, beside other languages.
 
 Q: What is a creole? (#englang.world.varieties)
-A: A language that grew out of a pidgin and became the first language of a community.
+A: A language born from contact, often growing out of a pidgin, that has become the first language of a community.
 
 Q: A newspaper writer says that young people are destroying English. Which tradition from the language change chapters is this? (#englang.change.theory)
 A: The complaint tradition: a long habit of judging change as decline.
@@ -91,7 +91,7 @@ No single cause works everywhere. Usually several push in the same direction.
 | Cause | How it works | An example you can use |
 |---|---|---|
 | Economy | Work, and the wages, are in the other language | In a 1992 essay the linguist Ken Hale argued that economic pressure was perhaps the greatest cause of decline at the time |
-| School | Children learn in one language and may be punished for another | Ngũgĩ wa Thiong'o describes pupils at his colonial school caned, or made to wear a shaming plate, for speaking Gĩkũyũ |
+| School | Children learn in one language and may be punished for another | Ngũgĩ wa Thiong'o describes pupils at his colonial school caned, or made to carry a metal plate with an insult on it, for speaking Gĩkũyũ |
 | Shame | Speakers come to hear their own language as backward | Parents stop using it so that children will not be mocked |
 | Violence | A state or mission separates children from families or bans the language | Hale records Lardil children in Australia separated from their parents, with English the only language of school and dormitory |
 | Media | Television, music and the internet carry the big language into the home | A child hears hours of a dominant language before breakfast |
@@ -115,7 +115,7 @@ The better version names an institution, a mechanism and a choice. Each can be c
 
 The phrase *killer language* is popular, and examiners in June 2024 saw it often. It is too quick on its own.
 
-Very often the language that replaces a small one is not English but a **regional giant**: Spanish in much of Latin America, Mandarin in much of China, Swahili in parts of East Africa. Sometimes the giant is itself a small language to the rest of the world. Hale describes Karawala, a town of about 800 people on the Atlantic coast of Nicaragua. Its Ulwa language is giving way not to English or even mainly to Spanish, but to **Miskitu**, an indigenous language used across the region. In a school census of **1989**, only **2 of 58** pupils in the first year said they spoke Ulwa. Hale warned that the older classes showed more speakers and that nobody yet knew why. He also found adults in their twenties who spoke Ulwa very well, and a community that had asked for a programme to support it.
+Very often the language that replaces a small one is not English but a **regional giant**: Spanish in much of Latin America, Mandarin in much of China, Swahili in parts of East Africa. Sometimes the giant is itself a small language to the rest of the world. Hale describes Karawala, a town of about 800 people on the Atlantic coast of Nicaragua. Its Ulwa language is giving way not to English or even mainly to Spanish, but to **Miskitu**, an indigenous language used across the region. In a school census of **1989**, only **2 of 58** pupils in the first year said they spoke Ulwa. Hale warned that such figures were hard to read: the older classes showed a larger share of speakers, and nobody yet knew why. He also found adults in their twenties who spoke Ulwa very well, and speakers who had wanted a programme to support it and were running one from 1988.
 
 So the fair claim is narrower and stronger. English is one of a few powerful languages, the one with the widest reach, and in some places it is the direct pressure: in Hale's account of the Lardil, for example, or in much of North America and Australia. Elsewhere it sits further off, as the language of the exam, the university or the job abroad, while something nearer takes the home.
 
@@ -131,9 +131,9 @@ There are **about 7,000** languages in use. Ethnologue, a large catalogue of the
 |---|---|
 | Michael Krauss, 1992 | Of about 6,000 languages, about 3,000 would die in the coming century and another 2,400 would be near extinction, leaving about 600 safe |
 | UNESCO atlas, 2010 | About 2,500 languages at risk |
-| Austin and Sallabank, 2011 | Some linguists estimate that 50 to 90 per cent may be gone or severely endangered by 2100 |
+| David Crystal, 2000; Daniel Nettle and Suzanne Romaine, 2000 | About half of the world's languages may be lost by 2100 (as reported by Austin and Sallabank, 2011) |
 
-These are not the same thing. Krauss was looking ahead a century and called a language safe only if it had 100,000 speakers or more. UNESCO counted languages at risk in one year. The range of 50 to 90 per cent shows how wide the uncertainty is. Why is it so wide?
+These are not the same thing. Krauss was looking ahead a century, counted languages near extinction as well as dead ones, and used 100,000 speakers as his line for safety. UNESCO counted languages at risk in one year. The gap between his 90 per cent and the 50 per cent of others shows how wide the uncertainty is. Why is it so wide?
 
 - **What counts as a language?** The line between a language and a dialect is partly political, so totals move.
 - **What counts as endangered?** A language with 1,000 speakers and many children may be safer than one with 100,000 speakers and none.
@@ -143,16 +143,16 @@ These are not the same thing. Krauss was looking ahead a century and called a la
 :::eg Using a figure in one sentence
 **Question.** How should you write about the scale of language loss in an essay?
 
-> Estimates vary widely: in 1992 Michael Krauss warned that only about 600 of some 6,000 languages could be counted safe, while later accounts speak of 50 to 90 per cent being lost or severely endangered by 2100. [AO4] The spread matters less than the agreement that the losses could be very large and that they are not evenly shared. [AO4] [AO1]
+> Estimates vary widely: in 1992 Michael Krauss warned that only about 600 of some 6,000 languages could be counted safe, while others, such as David Crystal in 2000, put the likely loss nearer to half. [AO4] The spread matters less than the agreement that the losses could be very large and that they are not evenly shared. [AO4] [AO1]
 
-**Why it works.** A named source, a date, a range with its meaning, and the idea you draw from it. **What it avoids:** *a language dies every two weeks*, a slogan that sounds exact and has been criticised as dramatic.
+**Why it works.** Named sources, dates, two estimates with their meaning, and the idea you draw from them. **What it avoids:** *a language dies every two weeks*, a slogan that sounds exact and has been criticised by linguists as an exaggeration.
 :::
 
 ## What is lost
 
 When nobody speaks a language, what goes with it? Give a real example. *Culture is lost* alone earns little.
 
-**Knowledge.** A language carries a community's names for plants, weather, kinship and the land. Ken Hale described one striking case. The Lardil people of Mornington Island in Australia had a special way of speaking called **Damin**, learnt by young men during initiation. It used ordinary Lardil grammar with a different, small vocabulary of fewer than 200 words, built from very broad ideas. It could be learnt in about a day and could express almost anything. Missionaries banned the ceremony, and when Hale wrote, its last fluent user had died. Damin was, Hale argued, an intellectual achievement, as real a loss as a destroyed building.
+**Knowledge.** A language carries a community's names for plants, weather, kinship and the land. Ken Hale described one striking case. The Lardil people of Mornington Island in Australia had a special way of speaking called **Damin**, learnt by young men during initiation. It used ordinary Lardil grammar with a different, small vocabulary of fewer than 200 words, built from very broad ideas. Hale judged that it could in principle be learnt in a day, and yet could express almost any idea. Missionaries banned the ceremony, and when Hale wrote, its last fluent user had died. He called Damin an intellectual treasure, and pointed out that the people who destroyed it did not know that it existed.
 
 **Art.** Some songs and poems depend on the sounds and grammar of one language. Translate them and the thing that made them art may not survive.
 
@@ -248,7 +248,7 @@ Gates can be reasonable. A pilot and an air traffic controller must understand e
 
 Today's gates are mostly quieter. In the United Kingdom, new applicants for a Skilled Worker visa have had to show English at level **B2** since **8 January 2026**. B2 is roughly an upper intermediate level on the common European scale. A rule like this raises fair questions. Is the level needed for the job? Who can afford the classes and the test? Does a test in a room measure the English the job uses?
 
-**Accent** can be a gate without any rule. In a **2010** study, Shiri Lev-Ari and Boaz Keysar found that people judged the same trivia statements slightly less true when they were read in a foreign accent. They suggested that listeners mistake the extra effort of following an accent for doubt about what is said. Treat this with care. A later study did not find the effect, and another did, so it is not settled. Still, the idea helps explain why accent training and accent discrimination appear so often in debates about work.
+**Accent** can be a gate without any rule. In a **2010** study, Shiri Lev-Ari and Boaz Keysar found that people judged the same trivia statements slightly less true when they were read in a foreign accent. They suggested that listeners mistake the extra effort of following an accent for doubt about what is said. Treat this with care. Several later studies did not find the effect and one did, so it is far from settled. Still, the idea helps explain why accent training and accent discrimination appear so often in debates about work.
 
 **English as a class line.** In many countries, schools that teach in English cost money, and English-medium schooling helps to separate those who can reach well-paid work from those who cannot. English then does two jobs at once: it offers a way up, and it marks who is already there.
 
@@ -275,7 +275,7 @@ The strongest case for a shared language is cooperation. When an aircraft from o
 - **The sea.** The International Maritime Organization adopted a set of **Standard Marine Communication Phrases** in **2001**, written in a simplified form of English.
 - **Science and aid.** A shared language lets a team from five countries write one paper or plan one response. Yet aid reaches people through their own languages: a warning or a health leaflet that only the coordinating team can read helps nobody in the village, so good cooperation uses English between agencies and local languages with communities.
 
-Then ask who pays for the shared language. In science the cost falls unevenly. In a **2023** study of **908** environmental scientists from eight countries, researchers led by Tatsuya Amano found that those whose first language was not English needed up to twice as long to read and write in English, and reported more revision requests and rejections linked to their writing. The scientists who were born into the language pay nothing extra.
+Then ask who pays for the shared language. In science the cost falls unevenly. In a **2023** study of **908** environmental scientists from eight countries, researchers led by Tatsuya Amano found that early in their careers, those from countries with low English proficiency needed about 91 per cent more time than native speakers to read a paper in English. Writing one took the non-native speakers roughly 30 to 50 per cent longer, and they reported rejection because of their English about two and a half times as often. The scientists who were born into the language pay none of this.
 
 **Whose knowledge gets read?** In a **2016** study, Amano and colleagues searched in 16 languages and found that **35.6 per cent** of **75,513** documents on conservation published in 2014 were **not** in English. A reader who searches only in English misses a great deal of knowledge, some of it about the very places most in need of protection.
 
@@ -295,7 +295,7 @@ Shift is not always one way. When a community and a government act together, the
 
 For much of the twentieth century te reo Māori lost ground, as English dominated schools and public life. Some older speakers recall being punished at school for speaking it. A tribunal report in 1986 noted that as few as about **5 per cent** of Māori schoolchildren were fluent in **1975**. Then the direction began to change. From **1982** Māori communities set up **kōhanga reo**, "language nests" where small children heard only Māori. Māori-language schools followed, and in **1987** te reo became an official language.
 
-The **2023** census found that more than **200,000** people could hold a conversation in Māori, a larger number than before. But the share of Māori who speak it barely moved between **2013** (18.4 per cent) and **2023** (18.6 per cent). Young people are a large part of the growth.
+The **2023** census found that more than **200,000** people could hold a conversation in Māori, a larger number than before. But the share of Māori who speak it barely moved between **2013** (18.4 per cent) and **2023** (18.6 per cent). Even that comparison needs care, because the census changed its way of counting in between.
 
 ### Welsh in Wales
 
@@ -494,7 +494,7 @@ A: One can defend both, because they answer different dangers [AO4]. Achebe want
 
 Q: [6 marks] A study finds that a language has few child speakers but many adults who understand it. What might this mean, and what would you want to know before calling it dying?
 H: Recall the Ulwa case.
-A: It suggests shift in the home, with transmission weakening [AO4]. But understanding can be hidden: Hale found young people who said they did not speak Ulwa yet understood it well [AO1] [AO4]. I would want to know whether children use it with any adult, whether there is a reason for them to start using it again, and what the community wants [AO4] [AO4].
+A: It suggests shift in the home, with transmission weakening [AO4]. But knowledge can be hidden: Hale met people not counted as Ulwa speakers, among them a young girl, who understood it well [AO1] [AO4]. I would want to know whether children use it with any adult, whether there is a reason for them to start using it again, and what the community wants [AO4] [AO4].
 :::
 
 :::quiz Check yourself
