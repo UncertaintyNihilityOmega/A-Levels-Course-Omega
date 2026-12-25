@@ -5,10 +5,10 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P22 written, P1–P19 reviewed, no open items.
-  P23 (mocks 3 and 4) being written and P20–P22 in review (Dec 25; reviewer's list: `courses/englang/scratch/review-p20-p23.md`).
-  **Next: review of P23, P24 (2029 exams, course map; written last), Reader batches over the whole course, FIX, REVIEW FINAL,
-  assembly** (register `tools.l.englang`, see its REQUESTS.md). FACTS.md marks each fact as seen on a page or only in a search.
+  `englang.analysis`; the 2029 syllabus has its own chapter): **all 24 packages written**, P1–P22 reviewed.
+  Reader batch 1 (foundations) read; its 27 items being fixed. **Next: REVIEW P23 and P24** (mocks 3 and 4; 2029 exams and course map;
+  notes in packages/P24.md list where the 2029 documents go beyond FACTS.md), **Reader batches from `englang.analysis` on, FIX,
+  REVIEW FINAL, assembly** (register `tools.l.englang`, see its REQUESTS.md). FACTS.md marks facts as seen on a page or only in a search.
 - Run of Dec 25 (started 07:36 on this PC): the user is here, so the preview server may be used. The user used the free reset at
   08:57 (weekly limit back to 0%), so the usage gate applies again. 5-hour reset at 13:50, weekly reset Dec 30, 02:00.
 - English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
