@@ -209,9 +209,11 @@ The view that differences in talk come from men's greater power in society, seen
 :::
 
 - **Claim.** Don Zimmerman and Candace West (1975) recorded conversations on a university campus and counted interruptions. In the mixed-sex pairs, **96 per cent** of the interruptions were by men. Pamela Fishman studied tapes of three couples at home and found that the women did much more of the work of keeping talk going, for example by asking questions (published 1978).
-- **Problem.** The samples were very small and narrow: a few conversations among young, white, middle-class speakers, and three couples. Geoffrey Beattie (1981) studied a larger set of talk and found little difference.
+- **Problem.** The samples were very small and narrow: a few conversations among young, white, middle-class speakers, and three couples. Geoffrey Beattie (1981) studied university tutorials and found no difference between the sexes in how often they interrupted; a speaker's **status** made more difference.
 - **Also.** Not every overlap is an attack. Friends often talk over each other to show interest.
 - **Use it on a text** when the text shows one person **controlling** the talk or being talked over. Then ask whether gender, rank or personality explains it.
+
+A related idea is **muted group theory**, which began with the anthropologist Edwin Ardener in 1975 and was taken into the study of communication by Cheris Kramarae. It says that the words a society offers are shaped by its most powerful group, so that other groups may find it harder to put their experience into words that everyone accepts. It fits a text about people who have **no good word** for their own situation. Like the other ideas here, it describes a pressure, not a rule: people also invent the words they need.
 
 ### 3. The difference approach
 
@@ -251,7 +253,7 @@ This is one of the most useful ideas in the chapter for an essay, because it sep
 Deborah Cameron, in *The Myth of Mars and Venus* (2007), challenged the popular idea that women and men are so different that they might come from different planets. She argued that people often exaggerate the differences, and that the variation **within** each group is large. Two pieces of research support caution.
 
 - Janet Hyde's **gender similarities hypothesis** (2005) reviewed 46 earlier reviews (called meta-analyses) of psychological gender differences and found that most were small or close to zero (about 78 per cent in her count). This covered many abilities and behaviours, not only language.
-- Matthias Mehl and colleagues (2007) recorded samples of daily talk from 396 university students and found that women and men used about **16,000 words a day** each. The old claim that women talk far more was not supported in that sample.
+- Matthias Mehl and colleagues (2007) recorded samples of daily talk from 396 university students and found that women and men used about **16,000 words a day** each. The old claim that women talk far more was not supported in that sample. A much larger repeat with 2,197 people (Colin Tidwell and colleagues, 2025) found a small average difference, about 1,000 words a day more for women, with a great deal of uncertainty. The gap was clear only among people from about 25 to 64. That is far from the popular story, and it shows why the age of a sample matters: the first study had looked only at students.
 
 Small average differences can still matter in particular settings. The point is that *women do* and *men do* are very weak sentences.
 
@@ -293,11 +295,11 @@ It helps to watch all four approaches work on the same piece of talk. This meeti
 :::eg What each approach would notice
 **Deficit.** Lena's ‘could we maybe’ and ‘sort of’ are hedges of the kind Lakoff listed. A deficit reading would call them weak. The problem: her idea is clear, and in line 7 it is taken up. The hedges may be **politeness**, a way of suggesting without ordering.
 
-**Dominance.** Ravi overlaps Lena in line 5 and closes her point with ‘trust me’. A dominance reading sees control. The problem: one overlap proves nothing, and Ravi may control this meeting because he is the director.
+**Dominance.** Ravi overlaps Lena in line 5 and closes her point with ‘trust me’. A dominance reading sees control. The problem: one overlap proves nothing, and Ravi may control this meeting because of his job in the theatre, which the extract does not tell us.
 
 **Difference.** Ravi's short, firm lines could be heard as a focus on the job (report), and Lena's soft phrasing as concern for agreement (rapport). The problem: this puts two people in two boxes on the evidence of seven lines.
 
-**Dynamic, and powerless language.** Ravi gives the orders, Lena suggests and Kofi backs her. O'Barr and Atkins would ask about **power in this setting** before gender: is Lena a newer member, a volunteer, or the person in charge of the money? Community of practice would ask how this group usually decides.
+**Dynamic, and powerless language.** Ravi gives the orders, Lena suggests and Kofi backs her. O'Barr and Atkins would ask about **power in this setting** before gender: is Lena a newer member, a volunteer, or the person in charge of the money? The idea of a **community of practice**, explained in the next section, would ask how this group usually decides things together.
 
 **Answer.** The extract shows that **hedging**, **overlapping** and **support from a third person** all affect the outcome. It does not show that gender causes any of them. A strong paragraph says so and names what you would need to know.
 :::
@@ -516,7 +518,7 @@ This is Level 1 to 2: theories are stacked and none touches the text.
 
 **Repaired, with the same text**
 
-> Mrs Penrose's question, ‘What shall we call you?’, sounds like an offer of choice, but it arrives after she has decided that the name is difficult. The *we* seems shared, yet only one person in the room holds the power to insist. [AO4] Nora's ‘yes’ can be read as cooperation, not agreement: a nine-year-old has ‘only one answer’. The issue is who has the right to name, and it matters that the kindness lasted seven years.
+> Mrs Penrose's question, ‘What shall we call you?’, sounds like an offer of choice, but it takes for granted that the name on the register will not be the one used. The *we* seems shared, yet only one person in the room holds the power to insist. [AO4] Nora's ‘yes’ can be read as cooperation, not agreement: a nine-year-old has ‘only one answer’. The issue is who has the right to name, and it matters that the kindness lasted seven years.
 :::
 
 ## Practice
@@ -545,7 +547,7 @@ A: The issue is whether a workplace can require a way of addressing people [AO1]
 
 Q: [4 marks] ★★ A student writes: *Men interrupt because they are dominant.* Improve the sentence.
 H: Add a finding, its limit and a condition.
-A: Zimmerman and West (1975) found that men made most of the interruptions in mixed-sex talk [AO4], but their sample was small and narrow [AO4], and Beattie's larger study found little difference [AO4]. So it is safer to say that interruption can show power in some situations, not that it shows what men are [AO1].
+A: Zimmerman and West (1975) found that men made most of the interruptions in mixed-sex talk [AO4], but their sample was small and narrow [AO4], and Beattie's study of tutorials (1981) found no difference between the sexes [AO4]. So it is safer to say that interruption can show power in some situations, not that it shows what men are [AO1].
 
 Q: [5 marks] ★★ Discuss how Text A shows that a shared code can exclude without cruelty.
 H: Use one detail for the warmth and one for the loneliness.

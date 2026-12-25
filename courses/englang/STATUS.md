@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P20 · exam.p1, exam.p2 guides and mixed.as (26 questions) written; check and phone pass; no new widget; reviewer: judge model marks and examiner-paragraph levels (notes in packages/P20.md)
+Last: 2026-12-25 · REVIEW P18, P19 · 0 open items; fixed about 20 facts and text slips (Labov percentages, Loftus and Palmer, Slobin, Beattie, Mehl 2025 repeat, Accent Bias), network figure description; self1 pressed by keyboard; sources in FACTS.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -22,11 +22,11 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P15: reviewed 2026-12-25
 - P16: reviewed 2026-12-25
 - P17: reviewed 2026-12-25
-- P18: written 2026-12-25
-- P19: written 2026-12-25
+- P18: reviewed 2026-12-25
+- P19: reviewed 2026-12-25
 - P20: written 2026-12-25
 - P21: writing 2026-12-25
-- P22: open
+- P22: writing 2026-12-25
 - P23: open
 - P24: open
 - READER: open

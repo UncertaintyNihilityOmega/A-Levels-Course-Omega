@@ -258,7 +258,7 @@ These twenty facts are checked. Learn a few from each group. A fact is useful on
 **Voice and prestige**
 
 10. Labov (**1963**): islanders who valued life on Martha's Vineyard used more central vowels. *Serves: speech and belonging.*
-11. Labov in New York (**1962**): staff in three stores used some or all /r/ at **62%**, **51%** and **20%**, from the most to the least expensive. *Serves: prestige and place.*
+11. Labov in New York (**1962**): the share of staff who used some or all of the /r/ was **62%**, **51%** and **20%**, from the most to the least expensive store. *Serves: prestige and place.*
 12. Trudgill in Norwich (published **1972** and **1974**): many men claimed to use more local forms than they did. *Serves: self-image and covert prestige.*
 13. Milroy in Belfast (book **1980**): closer-knit networks went with more local forms. *Serves: ties and loyalty.*
 14. Bourhis and Giles (**1977**): Welsh learners strengthened their Welsh accents when Welsh was dismissed. *Serves: divergence and pride.*
@@ -267,7 +267,7 @@ These twenty facts are checked. Learn a few from each group. A fact is useful on
 **Groups, gender and pronouns**
 
 16. O'Barr and Atkins (**1980**) linked features once called women's language with low power. *Serves: rank rather than sex.*
-17. Mehl and colleagues (**2007**) found women and men used about the same number of words a day in a student sample. *Serves: testing a popular claim.*
+17. Mehl and colleagues (**2007**) found women and men used about the same number of words a day in a student sample; a larger repeat (**2025**) found a small, uncertain difference. *Serves: testing a popular claim.*
 18. *Suffragette* began as a newspaper's mocking term (**1906**) and was taken up by the campaigners. *Serves: reclaiming.*
 19. Bertrand and Mullainathan (**2004**): applications with white-sounding names got about half as many again invitations to interview. *Serves: names and judgement.*
 20. Kacewicz, Pennebaker and colleagues (**2014**): in their five studies, higher-ranking people used fewer *I*-words and more *we*. *Serves: pronouns and status.*
@@ -378,7 +378,7 @@ The model is about 850 words, longer than many students will write in the time. 
 
 **Margin · AO1:** the text's central problem and its turn are understood. **AO2:** a clear line of argument is set out.
 
-> The first issue is that words may preserve a self more sharply than sound does. The writer can explain the odd sound of a recording, since we hear ourselves partly through bone, but not the language. Expressions such as ‘bell you’ and the confident ‘We're out’ are the marks of a group: an in-group code that belonged to a flat and an estate. Milroy's work in Belfast suggests that a tightly linked local network encourages shared vernacular forms, and a young man living among friends in one flat would be in just such a network. The *we* that the writer now finds odd, ‘one person with several mouths’, shows a sense of self that was partly collective. When the network loosens, the words that held it together fall away, and with them something of how he saw himself.
+> The first issue is that words may preserve a self more sharply than sound does. The writer can explain the odd sound of a recording, since we hear ourselves partly through bone, but not the language. Expressions such as ‘bell you’ and the confident ‘We're out’ are the marks of a group: an in-group code that belonged to a flat and an estate. Milroy's work in Belfast suggests that a tightly linked local network encourages shared vernacular forms, and a young man whose friends met on the landing of his own estate may well have been in just such a network. The *we* that the writer now finds odd, ‘one person with several mouths’, shows a sense of self that was partly collective. When the network loosens, the words that held it together fall away, and with them something of how he saw himself.
 
 **Margin · AO1:** precise details chosen and interpreted. **AO4:** network idea applied to the flat; a limit is implied by *suggests*.
 
@@ -388,13 +388,13 @@ The model is about 850 words, longer than many students will write in the time. 
 
 > His claim that he was ‘adding a voice, not losing one’ therefore needs testing. Style-shifting is ordinary, and most people have a work voice and a home voice, so addition is plausible. Yet the writer ‘could not remember’ saying some of the old phrases, and his daughter hears her uncle, not her father, in them. Age-grading might explain part of this, since slang often belongs to one stage of life, but Tobi, who stayed on the estate, still talks that way, so age is not the whole explanation. The old voice has been used less, and some of it has gone. Trudgill's Norwich work is a further caution: people's claims about how they talk may not match what they do, so *I still tell myself that* should be read as a claim about who he wants to be.
 
-**Margin · AO4:** age-grading offered and tested against evidence in the text. **AO1:** the brother's role understood.
+**Margin · AO4:** age-grading offered and tested against evidence in the text. **AO1:** Tobi's role in the article understood.
 
 > The fourth issue is control. The mother reports that by the second cup of tea ‘Dee comes back’, and the writer agrees that he does not decide it. Some changes people make deliberately, as when he first learned the formal phrases, and others happen without awareness. Labov's distinction between change from above and change from below is about awareness in this way, though he used it for changes across a community, not one man's afternoon at his mother's table. What matters is that the self is not a single switch. The home voice can return because certain people and rooms still call for it, so belonging is partly something that others draw out of him. It is worth noticing that the writer reports this on his mother's word as well as his own, and that neither of them has measured anything.
 
 **Margin · AO4:** a distinction borrowed with its limit stated. **AO1:** *decide* and *comes back* read closely.
 
-> Finally, the article asks which self is the real one, and wisely refuses. *Real* is a contested word: if it means first-learned, Dee wins; if it means what the writer can now do and chooses to do, the man with a desk wins. Butler argued that identity is partly produced by repeated ways of acting, and although she wrote about gender, the idea helps here: years of saying *I'm afraid that isn't possible* have helped to make a self that could not easily have been planned. It does not follow that the self is a costume. The writer's envy of the voice that ‘sounds completely certain’ suggests that what he misses is not the slang but the confidence of belonging. Language has shown that belonging, and the change of language has made him aware of losing it.
+> Finally, the article asks which self is the real one, and wisely refuses. *Real* is a contested word: if it means first-learned, Dee wins; if it means what the writer can now do and chooses to do, the man with a desk wins. Butler argued that gender is partly produced by repeated ways of acting, and although this voice is not a matter of gender, the idea helps here: years of saying *I'm afraid that isn't possible* have helped to make a self that could not easily have been planned. It does not follow that the self is a costume. The writer's envy of the voice that ‘sounds completely certain’ suggests that what he misses is not the slang but the confidence of belonging. Language has shown that belonging, and the change of language has made him aware of losing it.
 
 **Margin · AO4:** a theory used beyond its original subject, with that limit admitted. **AO1:** the ending interpreted. **AO2:** a judgement that follows from the argument.
 
@@ -484,7 +484,7 @@ A: **What a strong answer may include.** Any well-supported points can be reward
 
 **A model paragraph at Level 5.**
 
-> The column's sharpest point is that the ban targets the words of one group while protecting those of another. Upstairs phrases such as ‘circle back’ are treated as a disguise, but the warehouse's ‘ghost’ is spared as one of the ‘real words’, although both are shorthand that a newcomer has to learn. What separates them seems to be usefulness, since a ghost names something that must be found, but also respect: the director assumes that the floor's words come from work and the office's from vanity. A community of practice would explain why the floor's words are learned within a week, through doing the job beside others, whereas the office phrases are copied in meetings by people who may not share their meaning. The ban therefore risks calling one group's membership genuine and another's pretended. The writer's alternative, to ask whether the quietest person will question a word, is fairer because it tests the effect on people and not the words themselves.
+> The column's sharpest point is that the ban targets the words of one group while protecting those of another. Upstairs phrases such as ‘circle back’ are treated as a disguise, but the warehouse's ‘ghost’ is spared as one of the ‘real words’, although both are shorthand that a newcomer has to learn. What separates them seems to be usefulness, since a ghost names something that must be found, but also respect: the director seems to assume that the floor's words come from work and the office's from vanity. A community of practice would explain why the floor's words are learned within a week, through doing the job beside others, whereas the office phrases are copied in meetings by people who may not share their meaning. The ban therefore risks calling one group's membership genuine and another's pretended. The writer's alternative, to ask whether the quietest person will question a word, is fairer because it tests the effect on people and not the words themselves.
 
 **Mark yourself.** AO1 out of 10: did you use the supervisor, the floor words, the new shorthand and the last line, and keep each person's role? AO2 out of 5: a clear line, paragraphs, no unanswered questions? AO4 out of 10: did every idea support, complicate or challenge a point in the column? If you only praised or attacked jargon, you cannot reach the top level.
 :::
@@ -512,7 +512,7 @@ Q: The task asks for the most important issues relating to **how language shapes
 H: Look for a belief about birth, a parent's worry, an expert's caution and a child who switches.
 A: 1. **A language for two** (‘happy inside it’): an in-group code of the smallest kind; identity as a pair.
 2. **Born or learned?** The grandmother's belief that they were *born speaking it*, against the therapist's account of worn adult words. Nativism says children bring equipment, not words; say which claim the therapist actually makes (‘might be’).
-3. **Parents on the outside** (‘won't need the rest of us’): who is in and out; the worry is about belonging, and about development, kept cautious (research on private twin speech finds that much of it is immature adult speech, although not every researcher agrees, and a few children who did not develop ordinary speech alongside it did less well later).
+3. **Parents on the outside** (‘won't need the rest of us’): who is in and out; the worry is about belonging, and about development, kept cautious (many researchers describe private twin speech as young children's versions of adult words, as Ms Halabi does; do not claim more than the article says about what happens later).
 4. **Switching at three** (‘which word belongs to whom’): style-shifting for audiences; a small child already shows that one self has more than one voice.
 
 A strong essay avoids calling this proof of a *secret language* or of a new one, and it uses the therapist's ‘might’ as it is.

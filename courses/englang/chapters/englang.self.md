@@ -216,6 +216,8 @@ The two words are often used as if they meant the same, and many books swap them
 
 A seed is a useful comparison for one and not the other. A seed does not contain a small finished tree. It contains a way of growing into one, given soil and water. That is nearer to nativism. Innatism is nearer to a message already written in invisible ink, which experience warms until you can read it.
 
+The line is not perfectly clean. Chomsky himself often spoke of innate *knowledge* of grammar, and he called the puzzle of how we come to know so much from so little evidence **Plato's problem**, after the *Meno*. So use the difference to make your own claim exact, and do not mark another writer wrong for using the two words as one.
+
 :::eg Which is it?
 **Three sentences from student essays. Name the position each one really states.**
 
@@ -249,7 +251,7 @@ A larger and later study asks about second languages. **Joshua Hartshorne, Joshu
 
 **What people say it proves:** that there is an inborn window for language, as nativists expect.
 
-**What it cannot settle:** a window might close because a special language system shuts down, or because general learning changes, or because at about that age life changes: school ends, work starts and people spend less time immersed in the new language. Other researchers have reanalysed the quiz data and disputed the sharp turn at 17.
+**What it cannot settle:** a window might close because a special language system shuts down, or because general learning changes, or because at about that age life changes: school ends, work starts and people spend less time immersed in the new language. Other researchers have reanalysed the quiz data and disputed one sharp turn at 17 for all learners; Hartshorne has defended it. The argument is still open.
 
 ### A language that children made
 
@@ -597,7 +599,7 @@ A: **One side.** If all the distinctions were learned, the words in which you th
 + A baby is born with a system that works out the grammar of the speech around it.
 - A baby's mind is like white paper.
 - A baby talks because talking is rewarded.
-> Nativism about language names inborn equipment. The first option names inborn knowledge.
+> Nativism about language names inborn equipment. Being born *knowing* that the whole is greater than the part would be inborn knowledge, which is innatism.
 
 ? What did Locke deny?
 - that the mind has any powers

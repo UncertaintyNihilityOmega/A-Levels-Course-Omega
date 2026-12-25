@@ -20,15 +20,15 @@ def bar_chart():
         out.append(f'<text class="tl" x="{cx}" y="{base - h + 18:.0f}" text-anchor="middle">{pct}%</text>')
         out.append(f'<text class="tl" x="{cx}" y="216" text-anchor="middle">{name}</text>')
         out.append(f'<text class="tl" x="{cx}" y="236" text-anchor="middle">{n} staff</text>')
-    out.append('</svg><figcaption>Labov&#39;s New York department store study (fieldwork 1962), figures rounded to whole per cent: '
-               'the more expensive the store, the more often its staff pronounced the /r/.</figcaption></figure>')
+    out.append('</svg><figcaption>Labov&#39;s New York department store study (fieldwork 1962, published 1966). Each bar is the share '
+               'of that store&#39;s staff who pronounced at least some of the /r/ sounds, in whole per cent.</figcaption></figure>')
     return "".join(out)
 
 
 def networks():
-    out = ['<figure class="fig small"><svg viewBox="0 0 330 170" role="img" aria-label="Two social networks of five people each. '
-           'In the dense network, labelled dense, every person is joined to every other. In the loose network, labelled loose, '
-           'one person in the middle is joined to four others who are not joined to each other.">']
+    out = ['<figure class="fig small"><svg viewBox="0 0 330 170" role="img" aria-label="Two social networks. '
+           'In the dense network, five people are all joined to one another. In the loose network, '
+           'one person in the middle is joined to five others who are not joined to each other.">']
     dense = [(78, 34), (128, 72), (108, 128), (48, 128), (28, 72)]
     for i in range(5):
         for j in range(i + 1, 5):

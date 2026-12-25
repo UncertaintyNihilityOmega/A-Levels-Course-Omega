@@ -35,3 +35,13 @@ No open items: the reviewer fixed everything found. For later Writers:
 - Labels corrected: two "American" sentences are eWAVE's own illustrations; the Guyanese table is cited from Bell's book, not a study by him.
 - Widget `lang-circles`: the chosen country is now marked with ● and takes *the* where it needs it.
 - The Writers' notes in P16 and P17 are confirmed. Not checked at the source: the OED pages behind the word lists and sound features.
+
+## Review of P18, P19 (25 December 2026)
+No open items: the reviewer fixed everything found. For later Writers:
+- Facts corrected: 62, 51 and 20 per cent are shares of each store's **staff**, not of /r/ sounds; Loftus and Palmer's broken glass is a second experiment; Spanish frog stories use direction verbs and more scene-setting; Beattie found
+  no sex difference in tutorials, but a status effect; the Accent Bias team thinks age-grading, not change, explains its age gap, and good answers in Estuary and MLE were marked lowest; the RP accent in the Welsh study was not confirmed and is gone.
+- Added: the 2025 repeat of Mehl's word count, muted group theory, Chomsky's *Plato's problem*, the later snow counts.
+- Texts and models: the voicemail model said that the writer lived with friends and that Tobi is his brother (the article says neither); Ravi was called the director; Jess is now named in the accent essay, so that *she* is right.
+- Figure: the loose network has six people; its description said five.
+- In `englang.exam.p4`, use the same wording for Beattie and for Labov's percentages. For Butler, avoid *she*.
+- The Writers' notes in P18 and P19 are confirmed. Still seen only in summaries: most books and articles (list in FACTS.md).

@@ -93,6 +93,7 @@ mark totals and any figures. Foundation chapters with example sentences only sti
 - The words of a link to a chapter are its title, or the first part of it, so that a reader can find it in the menu.
 - Warm-ups (three questions) come from earlier chapters and name them with `(#id)`. `Next:` follows course.json order.
 - No "how often this comes up" claims, no predicted topics.
+- A quiz explanation names an option by its words, never by its place ("the first option"): the page may show the options in another order.
 - Figures: hand SVG or `:::plot`; label everything. Do not draw decorative figures.
 - Widgets: only the ones in the packages. `lang-annotate` reads sets from `window.LangAnnotate`; `lang-markit`, `lang-clause`, `lang-transcript` work the same way
   (`window.LangMarkit` …). To reuse one in your chapter, add a data file `widgets/<widget>-<set>.js` that only adds a set, and probe it with `data-set`.

@@ -136,7 +136,7 @@ You may have heard that “the Eskimos” have fifty, or a hundred, words for sn
 | 1986 | The anthropologist **Laura Martin** traces how the claim spread and inflated. |
 | 1989 and 1991 | The linguist **Geoffrey Pullum** publicises her work under the title *The Great Eskimo Vocabulary Hoax*. |
 
-What is the true number? It depends on what you count. The Inuit and Yupik languages, the more exact names for what the story calls “Eskimo”, can build very long words by adding endings, so that one word may say what English needs a sentence for. Counting every word that can be **built** is then close to meaningless. Counting the basic items that a dictionary has to list gives a modest number: one estimate for a Yupik language is one or two dozen for snow. English has *sleet*, *slush*, *powder*, *flurry* and *blizzard*. People who work with snow or sea ice have detailed vocabularies for it, in any language, just as cooks do for heat and sailors for wind.
+What is the true number? It depends on what you count. The Inuit and Yupik languages, the more exact names for what the story calls “Eskimo”, can build very long words by adding endings, so that one word may say what English needs a sentence for. Counting every word that can be **built** is then close to meaningless. Counting the basic items that a dictionary has to list gives a modest number: one estimate for a Yupik language, by the linguist Anthony Woodbury, is about a dozen for snow, or two dozen if you count generously. Later fieldwork on about ten Inuit and Yupik dialects reports larger numbers for some of them, so the honest lesson is not *they have no more words than we do* either. English has *sleet*, *slush*, *powder*, *flurry* and *blizzard*. People who work with snow or sea ice have detailed vocabularies for it, in any language, just as cooks do for heat and sailors for wind.
 
 :::key What the snow story really teaches
 1. A rich vocabulary shows that a difference **matters** to its users. It does not show that others **cannot see** the difference.
@@ -197,7 +197,8 @@ Many languages place every noun in a class called masculine or feminine (some ad
 
 It is a memorable result, and it is repeated in talks and books everywhere. But:
 
-- in **2014**, Anne Mickan, Maren Schiefke and Anatol Stefanowitsch tried to repeat one of the experiments from that work and **did not find** the effect;
+- the experiment with adjectives was described only briefly, in a book chapter, and was never published in full;
+- in **2014**, Anne Mickan, Maren Schiefke and Anatol Stefanowitsch tried twice to repeat it and **did not find** the effect;
 - a review of many gender studies by **Steven Samuel, Geoff Cole and Madeline Eacott** (**2019**) concluded that the support depends heavily on the kind of task, and that it remains unclear whether gender is a good test of relativity at all;
 - some tasks do show effects, especially where people can use the grammatical gender as a handy clue, for instance when asked to give an object a male or female voice.
 
@@ -213,7 +214,7 @@ You may mention the gender work, and you will impress more if you add its troubl
 Slobin's term for the special kind of thinking done while putting experience into words, when a language leads its speaker to pick out the features it is used to expressing.
 :::
 
-With Ruth Berman and others, Slobin studied how people tell the same story from a picture book without words, about a boy searching for a lost frog. Speakers of different languages chose to mention different things. Narrators in English often packed the **manner** of a movement into the verb, with verbs of the kind in *the owl swooped* or *the frog crept out*. Narrators in Spanish more often said **where** the movement went and described the scene, mentioning manner less.
+With Ruth Berman and others, Slobin studied how people tell the same story from a picture book without words, about a boy searching for a lost frog. Speakers of different languages chose to mention different things. Narrators in English often packed the **manner** of a movement into the verb, with verbs of the kind in *the owl swooped* or *the frog crept out*. Narrators in Spanish tended to use a verb that gives only the **direction**, of the kind in *the frog went out*. They mentioned manner less and described the scene more, so that a listener could work out the rest of the path.
 
 Both sets of narrators saw the same pictures. They were not seeing different owls. But to speak each language well, they had formed habits of **selecting**. This fits Jakobson's *must convey*, extended to what a language makes **easy** to convey.
 
@@ -326,7 +327,7 @@ The novelist **George Orwell** imagined the strong version in *Nineteen Eighty-F
 There is support for each side.
 
 - **For reflection.** A new polite word can gather the old attitude and become an insult in turn: the [euphemism treadmill](#englang.change.words). That happens when the attitude has not moved.
-- **For influence.** **Elizabeth Loftus and John Palmer** (**1974**) showed students films of car crashes and asked how fast the cars were going. Those asked about cars that *smashed* into each other gave higher estimates (about 41 miles an hour on average) than those asked about cars that *contacted* (about 32). A week later, more of the *smashed* group remembered broken glass, although the film showed none. One word in a question changed a judgement and, it seems, a memory.
+- **For influence.** **Elizabeth Loftus and John Palmer** (**1974**) showed students films of car crashes and asked how fast the cars were going. Those asked about cars that *smashed* into each other gave higher estimates (about 41 miles an hour on average) than those asked about cars that *contacted* (about 32). In a second experiment, people who had been asked about cars that *smashed* were more likely, a week later, to say that they had seen broken glass than people who had been asked about cars that *hit* each other. The film showed none. One word in a question changed a judgement and, it seems, a memory.
 
 :::def Framing
 Presenting the same facts through particular words or comparisons, so that some aspects stand out and a certain judgement becomes more likely.
@@ -565,7 +566,7 @@ A: Compare children in families that use sibling words for cousins with children
 + People cannot think of a thing their language has no way to express.
 - All languages divide colour in similar ways.
 - Thought uses its own system of symbols.
-> Determinism is about what speakers **can** think. The first option is relativity.
+> Determinism is about what speakers **can** think. Remembering colours slightly differently would be relativity.
 
 ? What did Malotki argue about Hopi?
 - that it has no words relating to time

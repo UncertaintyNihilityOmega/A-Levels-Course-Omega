@@ -329,9 +329,27 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 - Lesley Milroy, *Language and Social Networks* (**1980**), Belfast: close-knit networks keep vernacular forms. Giles (1970s): accommodation:
   convergence and divergence. Multicultural London English: Kerswill, Cheshire, Fox, Torgersen (2000s–2010s); *man* as a pronoun, *this is me* quotative.
 - Gender: Lakoff, *Language and Woman's Place* (**1975**, deficit); Zimmerman and West (1975, dominance: 96% of interruptions by men, but few
-  conversations, young white middle-class speakers; Beattie, 1981, found little difference in a larger sample); Fishman (1977); O'Barr and Atkins (**1980**,
+  conversations, young white middle-class speakers; Beattie, 1981, university tutorials: no sex difference, status mattered); Fishman (1978, three couples); O'Barr and Atkins (**1980**,
   powerless language); Tannen, *You Just Don't Understand* (**1990**, difference: report and rapport); Cameron, *The Myth of Mars and Venus* (**2007**).
 - Behaviourism (Skinner) and empiricism (Locke's blank slate, *Essay*, 1690) against innatism (Plato's *Meno*) and nativism (Chomsky). Usage-based view: Tomasello.
+- Checked in REVIEW P18, P19 (25 December 2026). "Page" = the page was opened; "search" = search summary of abstracts or secondary sources; the books themselves were not opened.
+  - Labov, stores: 62/51/20 are the **share of each store's staff** who used all or some /r/ (not the share of /r/ sounds); 68 + 125 + 71 = 264; November 1962 (search: university handout, copies of the chapter).
+    Vineyard index 63/62, 32/42, 9/8 for 40, 19 and 6 speakers (search: slides of Labov's 2009 lecture). Lower-middle-class crossover in careful styles (search).
+  - Trudgill: 1968 survey, random sample of 60 (search). Direction only: women over-reported, men under-reported standard forms; no percentages seen.
+  - Bourhis and Giles 1977: learners of Welsh, language laboratory, an "English speaker"; broader accents, some Welsh words (search). The speaker's RP accent is not confirmed: leave it out.
+  - Accent Bias in Britain (pages): 38 labels; about 1,100 listeners, 10 male speakers, 5 accents; over-45s marked southern vernacular accents down; the team thinks age-grading the likeliest reason, since surveys back to 1970
+    show the same gap; 61 lawyers and recruiters, no significant preference for RP, but Estuary and MLE lowest for good answers; QMUL and York.
+  - Hyde 2005: 46 meta-analyses, 78% small or near zero (search, PubMed). Mehl 2007: 396 students, about 16,000 words each. Tidwell and others **2025**, 2,197 people: women about 1,073 words a day more,
+    uncertain; clear (3,275) only in early and middle adulthood (search: abstract).
+  - O'Barr and Atkins: 30 months of court observation (the "150 hours" belong to a related Durham project). Muted group theory: Edwin Ardener 1975, taken up by Kramarae (search); the June 2024 report on Paper 43 calls it fruitful.
+  - Butler uses *they* or *she* and prefers *they* (search): avoid a pronoun. Bertrand and Mullainathan 2004: nearly 5,000 CVs, about 50% more callbacks. Kenny 2016: 3,470 people. Eckert 1989: confirmed (search). Tajfel and Turner: in-groups and out-groups are named in the June 2024 report on Paper 43; the date 1979 was not re-checked.
+  - Locke, *Essay* II.i.2 (page, Gutenberg): "white paper, void of all characters, without any ideas". Chomsky called the poverty-of-evidence puzzle *Plato's problem* and spoke of innate *knowledge* (search, SEP).
+  - Senghas and Coppola 2001: changes came from children aged 10 and younger (search: abstract). Hartshorne 2018: about 670,000 people, 17.4; disputed by van der Slik and others, defended by Hartshorne 2024 (search).
+  - Whorf's Hopi wording and Malotki's opening sentence (page, Wikipedia); Hoijer 1954 label (page, SEP). Snow: Woodbury's "about a dozen", two dozen if generous (search); Krupnik: more in some dialects.
+  - Boroditsky 2003, adjectives for *key* and *bridge*: never published in full; Mickan and others 2014 made two attempts, no effect (search). Slobin: Spanish frog stories use direction verbs, few manner verbs, more scene-setting (search).
+  - Loftus and Palmer 1974: 40.8 and 31.8 mph; the broken glass is a **second** experiment (smashed against hit and a control) (search).
+  - Pukui and Elbert (pages): *hoahānau* 'cousin; brother or sister, as a church member'; *kaikuaʻana* 'older sibling or cousin of the same sex'; *kaikunāne* 'brother or male cousin of a female'.
+  - Bell 1984: the same newsreaders on stations with different audiences (search). Rampton 1995: Panjabi, Creole and stylised Asian English (search).
 
 ## Data rules
 - Real figures only from this file or a source the Writer opens and names in the chapter. Everything else is marked **"invented data"** on the page:
@@ -341,7 +359,5 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 
 ## Not verified (check against a good source before using more than the name and the idea; if you cannot, leave it out)
 *Danfo* in the OED update of January 2020 · origins and dates of *quiz*, *holiday*, *sparrowgrass*, *algebra*, *jungle*, *government*, *court*, *judge* (one source only) · Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
-Saks 62% (the other two figures and the sample
-were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
-Tajfel and Turner (1979) · Butler (1990) · Skutnabb-Kangas (2000: title and
+Milroy's Clonard finding · Tajfel and Turner's date (1979) · Trudgill's self-evaluation percentages · Cheshire, Reading (1982: only the link with youth culture; not boys against girls) · twin speech (Bakker 1987, Thorpe 2001: outcomes not confirmed) · Skutnabb-Kangas (2000: title and
 idea only) · Pennycook, Seidlhofer dates beyond those above · OED pages for the word lists and sound features of `englang.world.varieties` (the site returns an empty page; only some were confirmed elsewhere: *next tomorrow* 1953, *lime* 1941, Indian retroflex, *v* and *w* and rhythm) · any exact words by a named person.
