@@ -36,6 +36,7 @@ tone, blocks and marking pattern. Your package file has everything else.
 - Put each in `:::text Text A: <one line saying what it is and where it appeared>`. Number the paragraphs in bold (`**1** …`). The page has no line numbers:
   refer to paragraphs or, in a transcript, to its Line column. Explain once per exam chapter that the real paper prints line numbers.
 - An invented text must agree with itself and with its title: days, dates, times, ages, sums, who is where. Letter or number the texts in the order they appear.
+  An invented person's full name belongs to one text in the whole course: grep it first.
 - A comment may claim only what the text shows. Recount every "n words", "n modals", "n times", and test each grammar label on its own sentence (is *tomorrow* the subject here, or an adverb?).
 - Say that it was written for this course (once per chapter is enough). Never give an invented text a real publication, person or organisation as its source.
 - An answer about a text keeps people in the roles the text gives them (who owns, who employs, who only reported it), keeps the text's degree of certainty, and does not ask

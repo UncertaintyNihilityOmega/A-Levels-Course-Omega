@@ -196,7 +196,7 @@ A: **A Level 5 answer.**
 > Hands up if you have spent this whole week looking at a screen. Keep your hand up if you can name one thing you made on it.
 > I want us to spend one weekend in May making something we could point at for the rest of our lives: a stretch of stone wall on a hill farm. We will not touch cement or a machine, and nobody expects us to know anything. Two people who know walls very well will show us how, and apparently we will all get it wrong at first. Good. We can be wrong together.
 > Yes, it is hard work. Your shoulders will complain, loudly. But there is soup, there is apple cake, there are bunks in a barn, and there is hardly any phone signal, which I promise you will survive.
-> For anyone who is not yet nineteen it costs £70, with meals and a bed, and our leaders will come too, because anyone under eighteen needs an adult with them. We need eight names.
+> For anyone who is not yet nineteen it costs £70, with meals and a bed, and our leaders will come too, because anyone under eighteen needs an adult with them. A group is eight.
 > So don't tell me you are not a walling person. Nobody is, on Saturday morning. The sheet is by the door. Put your name on it tonight.
 
 **Why it earns the marks.** AO1: the facts that matter to these listeners are selected (cost, age rule, group size, comfort) and nothing is lifted whole. AO2: a speaker's opening that asks for an action, a shift from *you* to *we*, a fear faced honestly, and a clear request at the end. It is 195 words, just inside the limit, so count before you add anything. **Mark:** 9 out of 10 (AO1 5, AO2 4). To reach 10, give one concrete picture of the wall itself in place of a general phrase.
@@ -245,7 +245,7 @@ A: **A Level 5 answer.** The notes show what an examiner would credit.
 
 **Margin · AO1:** recognises the form's features. **AO3:** standfirst and figures analysed for attitude.
 
-> Even the headline does a biographer's work. ‘She counted the rain’ is five plain words in the past tense, which announces a life already complete, and its object is odd enough to stop a browsing visitor: rain is not usually something that can be counted. The article then has to make that strange verb true, and it does so with objects, a funnel, a bottle, a jug, that anyone could find in a kitchen.
+> Even the headline does a biographer's work. ‘She counted the rain’ is four plain words in the past tense, which announces a life already complete, and its object is odd enough to stop a browsing visitor: rain is not usually something that can be counted. The article then has to make that strange verb true, and it does so with objects, a funnel, a bottle, a jug, that anyone could find in a kitchen.
 
 **Margin · AO1:** audience and the job of a headline. **AO3:** verb and object examined word by word.
 
@@ -261,7 +261,7 @@ A: **A Level 5 answer.** The notes show what an examiner would credit.
 
 **Margin · AO3:** lexical pattern, voice and grammar, with a judgement that goes beyond praise.
 
-> The most moving paragraph turns to the margins. The quoted entries, ‘Ruth's first tooth’, ‘Joseph gone to hospital’ and ‘Could not find the gauge. Found it.’, move from joy to fear to comedy in a few words, showing a family life beside the figures. Then, on the day her husband died, the figure is there ‘as usual’ and beside it is ‘nothing at all’. After so many notes, the blank speaks: the reader infers a grief that she could not, or would not, write, and the biographer wisely adds no comment. The imperative-like ‘Open one at random’ has already put a notebook in the visitor's hands, so the discovery feels like the reader's own.
+> The most moving paragraph turns to the margins. The quoted entries, ‘Ruth's first tooth’, ‘Joseph gone to hospital’ and ‘Could not find the gauge. Found it.’, move from joy to fear to comedy in a few words, showing a family life beside the figures. Then, on the day her husband died, the figure is there ‘as usual’ and beside it is ‘nothing at all’. After so many notes, the blank speaks: the reader infers a grief that she could not, or would not, write, and the biographer wisely adds no comment. The imperative ‘Open one at random’ has already put a notebook in the visitor's hands, so the discovery feels like the reader's own.
 
 **Margin · AO3:** structure, omission and address working together.
 
@@ -379,7 +379,7 @@ A: **Plans for all three, then a full model for (a).**
 > The afternoon is ordinary, and very full: beards and fades, a wedding party of five who all want to look like the groom, a grandfather who falls asleep under a hot towel and wakes insisting that he did not. The air grows thick and warm, the window runs with steam, and outside the street turns the colour of weak tea.
 > At seven Karim sweeps for the last time. The drift in the dustpan is black, brown, ginger and grey, half the neighbourhood mixed together, and he tips it into the sack without ceremony. Yusuf counts the takings, screws the cap tight on the sandalwood and reaches for the shutter. It comes down slowly, with the same iron yawn, and the smell of onions is left outside, alone.
 
-**The mark: 24/25.** All three named senses run through the piece, the frame is completed, and the child gives it a turn without becoming a story of its own. Sentence range and accuracy are high. The afternoon paragraph is a little list-like, which is why it is not 25. It is about 660 words, inside the range; in the exam there would be time for one more scene.
+**The mark: 24/25.** Sound, smell and movement all run through the piece, the frame is completed, and the child gives it a turn without becoming a story of its own. Sentence range and accuracy are high. The afternoon paragraph is a little list-like, which is why it is not 25. It is about 660 words, inside the range; in the exam there would be time for one more scene.
 :::
 
 ## Group 4: be the examiner
@@ -465,7 +465,7 @@ Record your marks. A result under half of the marks sends you back to the chapte
 
 :::recap
 - Read the command word, the text or texts and the frame before you choose a method.
-- Paper 1: 10 + 15 + 25 marks; 22, 30 and 68 minutes.
+- Paper 1: 10 + 15 + 25 marks. Question 1 takes 67 minutes (12 to read and plan, 22 for part (a), 30 for part (b), 3 to check) and Question 2 takes 68.
 - Paper 2: 15 + 10 + 25 marks; an hour for each section.
 - A comment that would fit any text earns little.
 - Judge by best fit, and set one target after each answer.

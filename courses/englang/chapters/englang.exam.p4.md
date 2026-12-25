@@ -239,7 +239,7 @@ These are checked facts. Learn about ten from each half, with their limits.
 | Milroy, Belfast (1980): close-knit networks went with keeping local forms | ties and loyalty | one city at one time |
 | Giles (1970s): speakers converge towards or diverge from one another | accommodation | a tendency, not a law |
 | Lakoff (1975) described a women's language; O'Barr and Atkins (1980) linked such features to low power | gender or rank | do not treat either as true of all women |
-| Zimmerman and West (1975) found men made 96 per cent of interruptions; Beattie (1981), in university tutorials, found no sex difference, and status mattered | testing a claim | the first study had few conversations, with young white middle-class speakers |
+| Zimmerman and West (1975) found men made 96 per cent of interruptions in talk between a man and a woman; Beattie (1981), in university tutorials, found no sex difference, and status mattered | testing a claim | the first study had few conversations, with young white middle-class speakers |
 | Tannen (1990) contrasted report and rapport talk; Cameron (2007) rejects the myth of Mars and Venus | difference and its critics | give both |
 | Researchers from the 2000s described Multicultural London English (Cheshire, Kerswill and others) | new group identities | a variety, not slang or a mistake |
 

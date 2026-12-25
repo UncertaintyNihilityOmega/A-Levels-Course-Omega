@@ -351,6 +351,17 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
   - Pukui and Elbert (pages): *hoahānau* 'cousin; brother or sister, as a church member'; *kaikuaʻana* 'older sibling or cousin of the same sex'; *kaikunāne* 'brother or male cousin of a female'.
   - Bell 1984: the same newsreaders on stations with different audiences (search). Rampton 1995: Panjabi, Creole and stylised Asian English (search).
 
+## Facts for the exam chapters (checked in REVIEW P20–P22, 25 Dec 2026)
+- **June 2024 details** (papers in scratch/): Paper 2's first option was a description, so a story is not always offered. Paper 3 Text C plotted *Oxford Street* against *Oxford-ſtreet* (hyphen **and** long s).
+  Paper 41 Question 1 keeps only its headline, the line under it and the last sentence. The report says that Paper 2 Question 1(b) "was answered poorly by many candidates".
+- **Forms of about 1810**, dated quotations in Wiktionary (pages): *stopt* 1811 and *surprize* 1811 (*Sense and Sensibility*), *chuse* 1813 (*Pride and Prejudice*), *stept* and *every body* 1814 (*Mansfield Park*);
+  *shew* in Austen's cancelled *Persuasion* chapter, 1816 (Wikisource, page). Participle *eat* or *eaten*: Webster 1828 (page); Johnson 1755 has the same (search only). *Was returned*: *Mansfield Park* ch. 6 (Gutenberg, page).
+- **Balloons:** James Sadler's ascents at Oxford (July 1810) and Hackney (August 1811) drew crowds that blocked the roads (search); hydrogen was made from iron filings and sulphuric acid, a repeated, slow process (search). Hours needed: not confirmed.
+- **Coin on a pendulum:** each old penny makes the Great Clock at Westminster gain 0.4 seconds a day (parliament.uk, "Great Clock adjustments", search).
+- **Lever cloths:** signalmen used a duster so that sweat would not mark or rust the steel handles (railway forums only, several agree; search).
+- **Fishman:** transmission at home and in the neighbourhood is the key stage (Stage 6) of his scale (several secondary sources, search; book not opened). Name and idea only.
+- **Bickerton and Siegel** (Wikipedia, "Language bioprogram theory", page): *Roots of Language* 1981, bioprogram article 1984; Siegel 2007: an expanded pidgin, features from Cantonese and Portuguese, two generations.
+
 ## Data rules
 - Real figures only from this file or a source the Writer opens and names in the chapter. Everything else is marked **"invented data"** on the page:
   every n-gram graph, collocate table and transcript we write. Never put an invented figure beside the name of a real corpus.

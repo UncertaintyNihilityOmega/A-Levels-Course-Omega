@@ -249,7 +249,7 @@ Here is an entry about an imagined leaflet, to show the size:
 | 1 | advertisement, brochure, leaflet, editorial, news story, article, review | two Question 2 answers, 68 minutes each | [Analysing texts](#englang.analysis) |
 | 2 | blog, investigative journalism, letter, podcast, biography or autobiography, travel writing, diary | two full Question 1s, 67 minutes each | [Directed response](#englang.directed), [Comparing texts](#englang.compare) |
 | 3 | essay, scripted speech, narrative, descriptive writing, then your three weakest forms | one full paper; mark it the next day | the three text-type chapters |
-| 4 | your own choice, mostly the forms you find hardest | [Mixed practice](#englang.mixed.as); one full paper early in the week; then only short drills | your list of repeated errors |
+| 4 | your own choice, mostly the forms you find hardest | [Mixed practice](#englang.mixed.as); one full paper early in the week: [Mock Paper 1](#englang.mock.p1); then only short drills | your list of repeated errors |
 
 For a timed part (a), take any article from your diary and use this desk. The clock is set to the 22 minutes of the plan above.
 

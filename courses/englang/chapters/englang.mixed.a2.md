@@ -239,11 +239,11 @@ A: **The link.** ‘vast’ and ‘sensible’ both occur in Text A, and so does
 | verb grammar | ‘the gas was preparing’, ‘had eat’, ‘He is since returned’ | none | passival; variation; be-perfect |
 | politeness and address | ‘My dear Harriet’, ‘Pray write soon’, ‘Your affectionate brother’ | none | pragmatics; social convention |
 
-**Points to include.** *Sensible* in Text A means aware; in Text B it keeps company with ‘approach’ and ‘precautions’, the sense of reasonable. *Vast* with ‘concourse’ (a crowd gathering) is followed today mostly by words of number and quantity, ‘majority’, ‘amounts’, ‘sums’. ‘intelligence’ means news; ‘car’ means the basket of a balloon. ‘every body’ is the usual printed form at 1810 and *everybody* overtakes it about 1845.
+**Points to include.** *Sensible* in Text A means aware; in Text B it keeps company with ‘approach’ and ‘precautions’, the sense of reasonable. *Vast* with ‘concourse’ (a crowd gathering) is followed today mostly by words of number and quantity, ‘majority’, ‘amounts’, ‘sums’. ‘intelligence’ means news; ‘car’ means the basket of a balloon. In Text C ‘every body’ is the usual printed form at 1810 and *everybody* overtakes it about 1845. ‘had eat’ was an accepted form then: Webster's American dictionary of 1828 still gives both *eat* and *eaten* as the participle.
 
 **Model paragraph 1: data.**
 
-> The letter's ‘every body’ and ‘every thing’ are not carelessness. Text C shows that the two-word spelling of *every body* was still the usual printed one about 1810, at roughly 0.00067 per cent against roughly 0.00012 for *everybody*, and that the joined form overtook it only about 1845. The same letter keeps a hyphen in ‘birth-day’ and ‘To-day’, so that within one page we see three stages of the same path: apart, hyphenated, joined. This looks like compounding that printing settled word by word and not all at once, although the graph tracks one of these words only and cannot show whether writers of letters kept the gap longer than printers.
+> The letter's ‘every body’ and ‘every thing’ are not carelessness. Text C shows that the two-word spelling of *every body* was still the usual printed one about 1810, at roughly 0.00067 per cent against roughly 0.00013 for *everybody*, and that the joined form overtook it only about 1845. The same letter keeps a hyphen in ‘birth-day’ and ‘To-day’, so that within one page we see three stages of the same path: apart, hyphenated, joined. This looks like compounding that printing settled word by word and not all at once, although the graph tracks one of these words only and cannot show whether writers of letters kept the gap longer than printers.
 
 **Model paragraph 2: meaning.**
 
@@ -334,7 +334,7 @@ A: **Plan.**
 
 **Model paragraph: recasts.**
 
-> Three times Gran hears a form that adults do not use and answers it as part of the talk. Wren's ‘she sleeped all day’ comes back as ‘she slept all day ↗’, ‘i holded the door’ as ‘you held the door’, and ‘why have it got a rope’ as ‘why has it got a rope’. Each is a recast: the adult form is offered at the moment the meaning is clear, and no turn is spent on error. Gran also adds praise or an answer (‘that was kind’), so the exchange stays about the button and the door. The child's forms are unlikely to be copies, since she is applying the regular past to strong verbs, which a nativist would read as rule-building and a usage-based account as a pattern learned from many regular verbs. Nothing here shows Wren taking the recast up, and one conversation cannot say whether it helps.
+> Three times Gran hears a form that adults do not use and answers it as part of the talk. Wren's ‘she sleeped all day’ comes back as ‘she slept all day ↗’, ‘i holded the door’ as ‘you held the door’, and ‘why have it got a rope’ as ‘why has it got a rope’. Each is a recast: the adult form is offered at the moment the meaning is clear, and no turn is spent on error. Gran also adds praise or an answer (‘that was kind’), so the exchange stays about the button and the door. The child's forms are unlikely to be copies, since she is applying the regular past to irregular verbs, which a nativist would read as rule-building and a usage-based account as a pattern learned from many regular verbs. Nothing here shows Wren taking the recast up, and one conversation cannot say whether it helps.
 
 **Model paragraph: the gold.**
 
@@ -354,7 +354,7 @@ Plan both in full. Then write one of the two essays in 67 minutes before reading
 :::text Text E: from a magazine feature about a volunteer-run game server, written for this course
 **1** The server is called Harbour, and on a good evening about four hundred people are building things on it: lighthouses, railway stations, one very ambitious cathedral. Its players live in Brazil, Vietnam, Poland, Nigeria and a dozen other places. Since March they have been allowed to speak, and type, only in English.
 
-**2** Ines Carvalho, one of nine volunteer moderators, did not want the rule. “Then in February a fourteen-year-old told me that two adults had been saying things about her for a week,” she says. “They said them in a language none of us read. She only knew because a friend translated.” The moderators, she argues, cannot protect what they cannot understand.
+**2** Mirela Ionescu, one of nine volunteer moderators, did not want the rule. “Then in February a fourteen-year-old told me that two adults had been saying things about her for a week,” she says. “They said them in a language none of us read. She only knew because a friend translated.” The moderators, she argues, cannot protect what they cannot understand.
 
 **3** There were other reasons. Building teams need quick shared calls, and newcomers complained that whole corners of the map had become private clubs. “You walk into the Brazilian quarter and nobody answers you,” says Tuan, a player from Hanoi. He supports the rule, although he types slowly and rarely uses his microphone.
 
@@ -364,7 +364,7 @@ Plan both in full. Then write one of the two essays in 67 minutes before reading
 
 **6** The moderators have now agreed to try something else for three months. English remains the language of the shared channels, so that anyone can follow and any complaint can be checked. Players may open side channels in other languages, provided that at least one moderator or trusted volunteer can read them. Mocking someone's accent has been added to the list of offences.
 
-**7** Carvalho is not sure that it will work. There are volunteers for Portuguese and Polish, but none yet for Vietnamese. “So Tuan's friends get the old rule and Bia's get the new one,” she says. “Is that fair? I don't think so. But I'd rather argue about it than pretend that a language nobody speaks here would be neutral.”
+**7** Ionescu is not sure that it will work. There are volunteers for Portuguese and Polish, but none yet for Vietnamese. “So Tuan's friends get the old rule and Bia's get the new one,” she says. “Is that fair? I don't think so. But I'd rather argue about it than pretend that a language nobody speaks here would be neutral.”
 :::
 
 :::text Text F: a column by a resident in a local newspaper, written for this course, headed “They moved our name”
@@ -402,7 +402,7 @@ A: **Plan.**
 
 **Margin · AO1:** the problem of the whole text in two sentences. **AO4:** the text placed as a case of language policy.
 
-> The strongest argument for English here is not efficiency but safety. When Carvalho says that two adults had been writing about a child ‘in a language none of us read’, the point is that moderators cannot act on words they cannot follow. A lingua franca, a language shared by people with different first languages, is in this case a tool of oversight as much as of conversation. This is a reason that goes beyond the usual economic ones, and it is difficult to dismiss. It is not, however, an argument for English in particular: any language that all the moderators read would serve, and English is chosen because it is the one they already share.
+> The strongest argument for English here is not efficiency but safety. When Ionescu says that two adults had been writing about a child ‘in a language none of us read’, the point is that moderators cannot act on words they cannot follow. A lingua franca, a language shared by people with different first languages, is in this case a tool of oversight as much as of conversation. This is a reason that goes beyond the usual economic ones, and it is difficult to dismiss. It is not, however, an argument for English in particular: any language that all the moderators read would serve, and English is chosen because it is the one they already share.
 
 **Margin · AO1:** grasps why the case matters. **AO4:** lingua franca used to separate two claims. **AO2:** a judgement with its condition.
 
@@ -422,11 +422,11 @@ A: **Plan.**
 
 **Margin · AO4:** real policies compared with the text, with the limit of the comparison stated. **AO2:** the argument moves on and does not repeat.
 
-> There is also a choice hidden in the word *English*. Tuan supports the rule because strangers answered nobody in the ‘Brazilian quarter’, and his wish is a fair one: a shared place should be open to newcomers. Yet openness could be met by asking players to greet and help in English while leaving friends to talk as they like. A rule about when a shared language is needed is narrower than a rule about what people may speak, and the article's compromise is only halfway there.
+> There is also a choice hidden in the word *English*. Tuan supports the rule because newcomers got no answer in the ‘Brazilian quarter’, and his wish is a fair one: a shared place should be open to newcomers. Yet openness could be met by asking players to greet and help in English while leaving friends to talk as they like. A rule about when a shared language is needed is narrower than a rule about what people may speak, and the article's compromise is only halfway there.
 
 **Margin · AO1:** a second view in the text used fairly. **AO4:** domain of use separated from a general ban.
 
-> Harbour shows that a shared language can protect and teach while also silencing, and that which it does depends on rules about people more than on the choice of English itself. Carvalho's closing doubt is well placed: a rule should be judged by who can still speak under it.
+> Harbour shows that a shared language can protect and teach while also silencing, and that which it does depends on rules about people more than on the choice of English itself. Ionescu's closing doubt is well placed: a rule should be judged by who can still speak under it.
 
 **Margin · AO2:** an ending that adds a judgement and does not repeat.
 

@@ -6,7 +6,7 @@
 @summary The Writing paper from start to finish: an hour for each section, choosing a task in three minutes, word limits, planning, accuracy, the reflective commentary, habits and opening and closing lines for every form, a four-week plan and the real paper.
 
 :::why
-Paper 2 gives you a blank page and a clock. Most marks are lost before the writing is judged: a first section that runs long, a story that never reaches its suspense, a commentary of three lines. A plan for the two hours costs nothing and can be practised until it is automatic.
+Paper 2 gives you a blank page and a clock. Many marks are lost through planning and timing, not style: a first section that runs long, a story that never reaches its suspense, a commentary of three lines. A plan for the two hours costs nothing and can be practised until it is automatic.
 :::
 
 This guide describes the papers of 2027 and 2028. The skills are taught in the Paper 2 chapters; here you put them together.
@@ -24,7 +24,7 @@ This guide describes the papers of 2027 and 2028. The skills are taught in the P
 | Not allowed | a dictionary |
 | Word limits | 1(a): no more than 400. Section B: 600 to 900 |
 
-The three Section B options are one each of these kinds, in any order: **imaginative or descriptive**, **discursive or argumentative**, and **review or critical**. So a student who can write only stories is safe on the first kind and exposed if the story idea does not come. Practise at least two kinds well.
+The three Section B options are one each of these kinds, in any order: **imaginative or descriptive**, **discursive or argumentative**, and **review or critical**. The first may be a story **or** a description, and only one of the two is set: in June 2024 it was a description. So a student who can write only stories may find no story to write. Practise at least two of the three kinds well.
 
 ## Where the 50 marks are
 
@@ -35,7 +35,7 @@ The three Section B options are one each of these kinds, in any order: **imagina
 | Section B | 25 | none | 25 |
 | Paper | 40 | 10 | 50 |
 
-Four marks in five are for how well you write. The other ten are for explaining your own choices, and they are the easiest marks on the paper to prepare.
+Four marks in five are for how well you write. The other ten are for explaining your own choices. The June 2024 report says that many candidates answered this part poorly, yet its method can be practised in advance more than any other part of the paper.
 
 **AO2 has two halves of equal weight.** One is expression: the range of your vocabulary and sentences, and your accuracy. The other is content: relevance to the task, organisation, development of ideas and how well you reach your reader. A beautiful paragraph that ignores the task, or a relevant one full of errors, sits in the middle at best.
 
@@ -252,7 +252,7 @@ The board's page has the question paper, mark scheme and examiner report (link b
 - **Question 1:** the opening of a story about a handwritten message found on a doorstep, to create drama and suspense, and then the commentary.
 - **Section B:** a description of a rubbish tip with a focus on colour, sound and movement; a blog review of an introduction day at a new school; an email to a newspaper editor about shopping online or in shops.
 
-Sit it as a whole two-hour paper after week 2. Then read the report's part headed 9093/21: it describes what stronger and weaker answers did for each question, including openings that stronger candidates used.
+Sit it as a whole two-hour paper after week 2, and keep [Mock Paper 2](#englang.mock.p2) for the end of week 4. Then read the report's part headed 9093/21: it describes what stronger and weaker answers did for each question, including openings that stronger candidates used.
 
 ## How to mark your own work
 

@@ -172,7 +172,7 @@ Then read Text A again, slowly, for every change that the data does **not** show
 | C plots an older word against a newer one | lexis | what made the newer word necessary or fashionable? |
 | B gives neighbours of a word at two dates | semantic change | what has been gained and what lost? |
 
-In June 2024, Text A was the record of a London court case of 1793. Text B listed the five words most often found before *figure* and *pattern* in a corpus of British English from the 1980s to 1993, and both words occur in the court record. Text C plotted two ways of writing the name of a street that the witness mentions, one of them with a long s. So one source pointed to meaning and the other to how names are written.
+In June 2024, Text A was the record of a London court case of 1793. Text B listed the five words most often found before *figure* and *pattern* in a corpus of British English from the 1980s to 1993, and both words occur in the court record. Text C plotted two ways of writing the name of a street that the witness mentions: as two words, and with a hyphen and a long s. So one source pointed to meaning and the other to how names are written.
 
 :::warn The data shows now, or it shows print
 A table of modern words tells you how a word behaves **now**, not how it behaved when Text A was written. A graph counts **printed books**, not speech, and early years are spiky because there were fewer books. Say which you are using and what it cannot tell you. [N-gram graphs and corpus tables](#englang.change.data) shows how.

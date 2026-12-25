@@ -127,11 +127,11 @@ This is **Level 3** (about 3 + 3). The request is clear, the register is polite 
 >
 > Language makes the sharpest contrast. The profile plays. The ladder has ‘ambitions’, a nail ‘seems to have been waiting’ for the coat, and the hands ‘gave up’. This personification prepares the reader to believe that a clock can be listened to. The letter keeps its verbs practical, ‘pay’, ‘train’, ‘learns’, ‘lose’, and builds its argument on a matched pair, ‘I am not asking’ followed by ‘I am asking’. The first half removes the councillor's easiest reason for refusing.
 >
-> They also handle expert knowledge differently. The profile lets Mrs Carvalho's voice carry it, in clipped speech: ‘It'll wind it’, then ‘It won't hear it’. The repeated shape, with one verb changed, leaves the reader to draw the judgement. The letter must state it, ‘A motor can do neither’, because a committee member needs a reason that can be repeated at a meeting.
+> They also handle expert knowledge differently. The profile lets Mrs Carvalho's voice carry it, in clipped speech: ‘It'll wind it’, then ‘It won't hear it’. The repeated shape, with a negative and a new verb, leaves the reader to draw the judgement. The letter must state it, ‘A motor can do neither’, because a committee member needs a reason that can be repeated at a meeting.
 >
 > The endings confirm the difference in purpose. The profile closes in the street with short sentences, the last of them ‘She is counting.’ This turns the first paragraph inside out: the woman who would not count the stairs counts the strokes, and she never stops working. Nothing is asked of anyone. The letter closes on a request and a light offer, ‘strong knees and nothing against pigeons’, which borrows the humour of the old card to show close reading.
 
-**Why it is Level 5 (15/15).** Every paragraph compares, quotes both texts where it can and links the difference to audience or purpose. Form, structure and language are all there. One weakness: the fourth paragraph says more about the profile than the letter. An examiner would still give full marks, since the point rests on a clear contrast.
+**Why it is Level 5 (15/15).** Every paragraph compares, quotes both texts where it can and links the difference to audience or purpose. Form, structure and language are all there. One weakness: the sixth paragraph, on expert knowledge, says more about the profile than the letter. An examiner would still give full marks, since the point rests on a clear contrast.
 
 **A Level 3 paragraph, and why**
 
@@ -144,6 +144,7 @@ This is **Level 3** (about 3 + 3). The request is clear, the register is polite 
 2. **(b):** put P beside each quotation from the profile and L beside each from your letter. A paragraph with only one letter is not yet a comparison.
 3. Mark F, S or L in the margin for form, structure and language. A missing letter means the answer cannot sit at the top.
 4. Compare **your own letter**, not our model. Choose a level for each objective, then a mark inside it.
+5. If part (b) was the weaker half, revise [Comparing texts](#englang.compare) before anything else.
 :::
 
 ## Section B: Text analysis
@@ -210,7 +211,7 @@ A: **How the 25 marks divide:** AO1 5 (understanding of the text) and AO3 20 (an
 **Possible points**
 - **Form:** a brochure that sells a stay while listing its faults; subheadings for the parts of a visit; price and terms at the end; a quotation from a guest; second person and a friendly *we*.
 - **Structure:** arrival, upstairs, downstairs, the night, the lacks, the gains, the morning, the way there, a voice of a guest, the terms. The worst problem, the train, has its own section and returns as the last words.
-- **Language:** a headline that borrows a signal's authority; honest short sentences (‘We will not pretend.’); humour and litotes (‘further from the nearest excuse’); personification of moor and box; lists, triplets and fragments; imperatives that grant permission (‘Please pull them anyway’); the sensory and technical lexis of the railway.
+- **Language:** a headline that borrows a signal's authority; honest short sentences (‘We will not pretend.’); humour by mismatch (‘further from the nearest excuse’) and understatement (‘It is also a very small tank.’); personification of moor and box; lists, triplets and fragments; imperatives that grant permission (‘Please pull them anyway’); the sensory and technical lexis of the railway.
 
 **A Level 5 answer** (about 800 words)
 

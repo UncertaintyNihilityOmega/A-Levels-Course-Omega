@@ -69,7 +69,7 @@ A: **How the 25 marks divide**
 >
 > It was not gas I had gone to buy. I would like to tell you what it was.
 
-**Why it is Level 5 (15/15).** It has a spoken voice with timing and humour, a single sound heard moving through a place, and nostalgia that grows from a child's details and is tested against a present that is better in every practical way. The final two sentences leave the real subject open, as an opening should. Accurate, varied, under the limit.
+**Why it is Level 5 (15/15).** It has a spoken voice with timing and humour, a single sound heard moving through a place, and nostalgia that grows from a child's details and is tested against a present that is better in every practical way. The final two sentences leave the real subject open, as an opening should. Accurate, varied, under the limit. It is not perfect (the paragraph on the stairwell light could be cut without loss), but full marks do not ask for perfection.
 
 **A Level 3 paragraph, and why**
 
@@ -100,11 +100,11 @@ A: **How the 25 marks divide**
 >
 > The structure follows the sound. In the remembered part, the noise starts ‘at the bottom of the hill’, reaches ‘the fig tree’ and sends the child down the stairs, so listeners follow Brahim's approach step by step before the child runs to meet him. The fragment ‘Then nearer.’ slows the pace so that waiting can be felt, and the onomatopoeia ‘clang, clang-clang’ gives the speaker a sound to perform.
 >
-> For nostalgia I relied on small, exact things: ‘four floors in my socks’ and a light that ‘switched itself off’. The past habit in ‘would say’ shows that this happened many times and will not happen again. The similes ‘like enormous fruit’ and ‘faint as a spoon in someone else's kitchen’ are drawn from a child's home world.
+> For nostalgia I relied on small, exact things: ‘four floors in my socks’ and a light that ‘switched itself off’. The past habit in ‘would say’ shows that this happened many times, and that it belongs to the past. The similes ‘like enormous fruit’ and ‘faint as a spoon in someone else's kitchen’ are drawn from a child's home world.
 >
-> Finally I moved to ‘I am forty-six now’ and set a silent electric cooker against the remembered noise. The concession ‘I have nothing against it’ keeps the talk from becoming a complaint. The scaffolding pole returns the sound by accident, and the body answers before the mind. The last two sentences hold the real subject back: the loss was not fuel, and a listener has to wait to learn what it was.
+> Finally I moved to ‘I am forty-six now’ and set a quiet electric cooker against the remembered noise. The concession ‘I have nothing against it’ keeps the talk from becoming a complaint. The scaffolding pole returns the sound by accident, and the body answers before the mind. The last two sentences hold the real subject back: the loss was not fuel, and a listener has to wait to learn what it was.
 
-**Why it is Level 5 (10/10).** Each point quotes exactly, names what the choice does, and ties it to a listener and to nostalgia. Form, structure and language are all covered. It does not retell the text.
+**Why it is Level 5 (10/10).** Each point quotes exactly, names what the choice does, and ties it to a listener and to nostalgia. Form, structure and language are all covered. It does not retell the text. The two similes are explained together and quickly, but the rest is strong enough to carry them.
 
 **A Level 3 paragraph, and why**
 
@@ -163,7 +163,7 @@ A: **How the 25 marks divide:** all 25 are for AO2 (writing).
 >
 > The first stone strikes a pane above the door with the crack of a knuckle on a table. Another. Three together. You can pick them out, each one, and you find that you are counting, and that your shoulders have come up round your ears. Seven, eight. At about twelve the counting fails.
 >
-> What follows is a single noise with no inside to it. It is gravel poured on a tin tray, it is a room full of typewriters, it is none of these: it is too large to be like anything and it is an arm's length above your head. You say something. You cannot hear yourself say it. Across the bay the old man's mouth opens and shuts, patient as a fish, and he points upwards, as though you might have missed it.
+> What follows is a single noise with no inside to it. It is gravel poured on a tin tray. It is a room full of typewriters. It is neither of these: it is too large to be like anything and it is an arm's length above your head. You say something. You cannot hear yourself say it. Across the bay the old man's mouth opens and shuts, patient as a fish, and he points upwards, as though you might have missed it.
 >
 > Look up. The roof is alive. Stones the size of chickpeas hit the slope, leap, hit again and skate down in crowds towards the gutters, where they pile up white and begin at once to turn grey. Where they strike, the film of water on the inside of the glass jumps loose, so that a fine rain is falling indoors onto the banana leaves, which nod and nod, agreeing with everything. The iron ribs hold. You can see them holding: painted white a hundred times, blistered, rusted at the joints, not moving at all.
 >
@@ -316,3 +316,5 @@ A: **How the 25 marks divide:** all 25 are for AO2 (writing).
 3. Check the facts a review reader needs: price, time, access, who it suits.
 4. Pick a level, then a mark inside it.
 :::
+
+Next: [Mock Paper 3: Language Analysis](#englang.mock.p3)

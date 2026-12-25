@@ -45,3 +45,13 @@ No open items: the reviewer fixed everything found. For later Writers:
 - Figure: the loose network has six people; its description said five.
 - In `englang.exam.p4`, use the same wording for Beattie and for Labov's percentages. For Butler, avoid *she*.
 - The Writers' notes in P18 and P19 are confirmed. Still seen only in summaries: most books and articles (list in FACTS.md).
+
+## Review of P20, P21, P22 (25 December 2026)
+No open items: the reviewer fixed everything found. For later Writers:
+- Exam facts, level bands, times and the "twelve ways to lose marks" of all four guides agree with the June 2024 papers, mark schemes and report. Corrected: Paper 2 may offer a description and no story;
+  Text C of June 2024 differed by a hyphen as well as a long s; the 96 per cent of Zimmerman and West is for talk between a man and a woman.
+- The marks and levels given to the models and paragraphs are confirmed. Corrected in them: "five plain words" (four), a false statement of which paragraph is weakest, *litotes*, two comma splices in a model description,
+  *strong verbs* for irregular verbs, a garbled clause in the model essay of `englang.mixed.a2`.
+- One invented name stood in two texts: the moderator in `englang.mixed.a2` is now Mirela Ionescu (new rule in COURSE.md).
+- Both mocks work in the browser: clock, hidden answers, marks out of 50, best two of four in Paper 2, revision list. `englang.mock.p2` now ends with a Next line; `englang.mock.p3` needs one too.
+- The c.1810 forms are confirmed (FACTS.md). Not confirmed at a strong source: the cloth on the signal levers (railway forums only) and the hours needed to fill a hydrogen balloon.

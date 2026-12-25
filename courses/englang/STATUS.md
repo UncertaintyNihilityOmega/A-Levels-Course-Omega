@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P21 · exam.p3, exam.p4, mixed.a2 written; no widget; check and phone pass; reviewer: check the c.1810 forms in mixed.a2 Text A and the notes in packages/P21.md
+Last: 2026-12-25 · REVIEW P20, P21, P22 · 0 open items; exam facts of the four guides and both mocks confirmed against the June 2024 papers and report; about 20 corrections; c.1810 forms sourced; both mocks tried in the browser
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,9 +24,9 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: reviewed 2026-12-25
 - P18: reviewed 2026-12-25
 - P19: reviewed 2026-12-25
-- P20: written 2026-12-25
-- P21: written 2026-12-25
-- P22: written 2026-12-25
+- P20: reviewed 2026-12-25
+- P21: reviewed 2026-12-25
+- P22: reviewed 2026-12-25
 - P23: writing 2026-12-25
 - P24: open
 - READER: open
