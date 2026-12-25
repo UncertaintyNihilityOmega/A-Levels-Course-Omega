@@ -82,12 +82,6 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
-- **Free usage-limit reset (holiday gift): use it before Dec 25, 10:59 AM your time.** It clears the 5-hour **and** the
-  weekly limit, once (Anthropic's help page), so it gives the most when the weekly limit is nearly full.
-  1. The time is right: on Dec 24, 23:05 your time, the weekly limit was at 90% and the 5-hour limit at 93%.
-  2. Use the reset now, or at the latest on Dec 25 before 10:59 AM: an unused reset is lost. In the Claude app: Settings → Usage.
-  3. Both limits should then show about 0%. The usual reset times stay the same.
-  4. Then press "Run now" on the task `zta-agent-run` (or tell the Organizer) so that the next packages start.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.
