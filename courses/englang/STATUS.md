@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P19 · identity 8246 w, groups 8373 w, essay 8572 w; check+phone pass; set lang-markit self1 probe clean, all buttons pressed; reviewer: spot-check search-only facts listed in packages/P19.md (esp. Labov Saks 62%, Martha's Vineyard table); Clonard left out
+Last: 2026-12-25 · WRITE P20 · exam.p1, exam.p2 guides and mixed.as (26 questions) written; check and phone pass; no new widget; reviewer: judge model marks and examiner-paragraph levels (notes in packages/P20.md)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -24,8 +24,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P17: reviewed 2026-12-25
 - P18: written 2026-12-25
 - P19: written 2026-12-25
-- P20: writing 2026-12-25
-- P21: open
+- P20: written 2026-12-25
+- P21: writing 2026-12-25
 - P22: open
 - P23: open
 - P24: open
