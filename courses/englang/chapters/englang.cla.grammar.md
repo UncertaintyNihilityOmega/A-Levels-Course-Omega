@@ -47,7 +47,7 @@ Hearing a new word is the easy part. The child also has to decide what it means.
 - **The grammar around the word.** *A blick* sounds like a thing. *Blicking* sounds like an action.
 - **How adults use it next.** *Yes, the heron is flying.*
 
-Sometimes one meeting is enough for a first rough guess. In a study published in 1978, **Susan Carey and Elsa Bartlett** asked young children to bring them *the chromium tray, not the blue one*. *Chromium* was a word the children had never heard for a colour. The children fetched the other tray, and a week later most of them still linked the new word with a shade of green. This quick first guess is often called **fast mapping**. The guess is rough, and it takes many more meetings to get the meaning right.
+Sometimes one meeting is enough for a first rough guess. In a study published in 1978, **Susan Carey and Elsa Bartlett** asked young children to bring them *the chromium tray, not the blue one*. *Chromium* was a word the children had never heard for a colour. The children fetched the other tray, and about a week later many of them still linked the new word with its colour, an olive green. This quick first guess is often called **fast mapping**. The guess is rough, and it takes many more meetings to get the meaning right.
 
 ## Meanings that do not quite fit
 
@@ -105,11 +105,11 @@ Why do children do it? One explanation is that the word means something broader 
 :::eg What Noor does with words
 **Overextension by shape.** In line 2 ‘ball’ names the moon: both are round. Mum does not reject it. In line 7 she agrees that it ‘does look like a ball’, then keeps *moon* in play, and in line 6 Noor has already put the two words together.
 
-**Overextension by kind.** In line 10 ‘duck’ names a pigeon. Both are birds, so Noor may be using *duck* for *bird*, or she may simply not know *pigeon* yet. Mum gives the new label and a link between the two (‘a bird like a duck’), but in line 14 Noor still says ‘bye duck’. One correction rarely changes a word at once.
+**Overextension by kind.** In line 10 ‘duck’ names a pigeon. Both are birds, so Noor may be using *duck* for *bird*, or she may simply not know *pigeon* yet. Mum gives the new label and a link between the two (‘a bird like a duck’), but in line 14 Noor still says ‘bye duck’. Hearing a new label once rarely changes a word straight away.
 
 **A case you cannot settle.** In line 18, ‘no shoe (.) daddy’, Noor could be refusing to call a man's shoe *shoe* (an underextension, *shoe* meaning only her own) or saying *not my shoe, it is Daddy's*. Her mum takes the second reading, and line 16 (‘my shoe’) shows that *my* is in place. A good answer gives both readings and prefers one for a reason.
 
-**The grown-up's work.** Each of Noor's words is picked up, repeated in an adult sentence and given something extra: ‘thats the <u>moon</u>’, ‘its a pigeon’. You will study that kind of talk in [functions, conversation and caregivers](#englang.cla.interaction).
+**The grown-up's work.** Each of Noor's words is picked up, repeated in an adult sentence and given something extra: ‘oh the <u>moon</u>’, ‘its a bird like a duck’. You will study that kind of talk in [functions, conversation and caregivers](#englang.cla.interaction).
 :::
 
 :::warn One example does not prove a stage
@@ -317,7 +317,7 @@ The average number of morphemes in a child's utterances: the total number of mor
 A **mean** is an ordinary average. If three utterances have 1, 2 and 3 morphemes, the MLU is (1 + 2 + 3) ÷ 3 = 2.00. Researchers count morphemes rather than words because endings show grammar: *dog* and *dogs* are one word each, but the second carries more.
 
 :::key The counting rules used in this course
-These follow Roger Brown's method in a simplified form. Researchers differ on some points, so say which rules you used.
+These follow Roger Brown's method (1973) in a simplified form. Researchers differ on some points, above all on contractions: many count *don't* and *can't* as one for a very young child, who may have learned them whole. So say which rules you used.
 1. Count **one** for each word.
 2. Add one for each **ending** the child uses: plural *-s*, possessive *'s*, *-ing*, past *-ed*, third person *-s*.
 3. A **contraction** counts as two: *it's* = *it* + *'s*, *don't* = *do* + *n't*, *I'm* = *I* + *'m*.
@@ -375,7 +375,7 @@ Children do not learn a finished adult sentence pattern in one go. Questions and
 | 3 | yes or no questions with the auxiliary first | *can I go ↗* |
 | 4 | question words with inversion as well | *why is it raining ↗*, *where did he go ↗* |
 
-[Inversion](#englang.f.sentences) means putting the auxiliary before the subject. Children often manage it in yes or no questions before they manage it after *why* or *where*. Researchers such as **Edward Klima and Ursula Bellugi** (1966), working with Brown's three children, described this order. Negative questions (*why isn't it working ↗*) often invert last.
+[Inversion](#englang.f.sentences) means putting the auxiliary before the subject. Children often manage it in yes or no questions before they manage it after *why* or *where*. Researchers such as **Edward Klima and Ursula Bellugi** (1966), working with Brown's three children, described this order. Later samples of more children did not always show step 3 as a separate stage, so treat it as a tendency. Negative questions (*why isn't it working ↗*) often invert last.
 
 ### Negatives
 
@@ -599,10 +599,10 @@ A: Labelling links sounds to a thing: in line 5 Mum gives *moon* as the label fo
 Q: [6 marks] ★★ In Text B, lines 10 and 12, Tomas asks two questions. What do they show about how questions develop?
 H: Where is the auxiliary in each?
 H: Compare line 14.
-A: In ‘why lambs dont have bottles at home’ and ‘where his mum is’ the question word is at the front but the auxiliary or verb has not moved before the subject (adult English: *why don't lambs*, *where is his mum*). In line 14, ‘is she going to get better’, the auxiliary does come first. This is the usual order: inversion appears in yes or no questions before it is secure after question words. A strong answer says *is consistent with* and notes that the pitch rises in all three.
+A: In ‘why lambs dont have bottles at home’ and ‘where his mum is’ the question word is at the front but the auxiliary or verb has not moved before the subject (adult English: *why don't lambs*, *where is his mum*). In line 14, ‘is she going to get better’, the auxiliary does come first. This fits the order that Klima and Bellugi described: inversion appears in yes or no questions before it is secure after question words. A strong answer says *is consistent with* and notes that the pitch rises in all three.
 
 Q: [6 marks] ★★ Ife says ‘grandmas not ancient (.) shes just old’. Write one paragraph on what this shows.
-A: A paragraph should quote, name a feature and interpret it. It might say that Ife contrasts two words that share a meaning (*old* is part of *ancient*) and rejects the stronger one for a person she knows, which suggests she is building a network of related words and hearing their connotations. It might also note the contraction and the negative on the auxiliary, and that she laughs, treating her uncle's comparison as a joke.
+A: A paragraph should quote, name a feature and interpret it. It might say that Ife contrasts two words that share a meaning (*old* is part of *ancient*) and rejects the stronger one for a person she knows, which suggests she is building a network of related words and hearing their connotations. It might also note the shortened *is* followed by *not* (*grandma's not*), and that she laughs, treating her uncle's comparison as a joke.
 
 Q: [8 marks] ★★★ Explain what *virtuous error* means and how far Text B supports the idea.
 H: Find the evidence for a rule, and then anything that complicates it.

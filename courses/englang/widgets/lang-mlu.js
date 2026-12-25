@@ -49,7 +49,7 @@
 
   const RULES = [
     'Count one for each word.',
-    'Add one for each ending: -ing, -ed, plural -s, possessive -s, third person -s, and a shortened is, am, are or n’t.',
+    'Add one for each ending: -ing, -ed, plural -s, possessive -s, third person -s, and a shortened is, am, are or n’t. (Some researchers count don’t as one for a very young child.)',
     'Irregular past forms (saw, went), pet forms (doggie) and names count as one.',
     'Leave out fillers (um, er) and words said again because of a restart. Count a repetition that is meant.'
   ];

@@ -117,7 +117,7 @@ Some things plainly come from those around a child.
 The most famous attack was a long review of Skinner's book by the linguist **Noam Chomsky** (1959). He argued that words such as *stimulus* and *reinforcement*, which have a clear meaning in a laboratory, lose it when stretched to cover ordinary speech, and that the account could not explain how speakers produce and understand sentences that are new to them.
 
 :::eg What would this theory say about Text A?
-**Lines 3 to 5.** Hana asks ‘what do we say ↗’, Yusuf supplies ‘/fæŋk/ you’, and she praises him with ‘good boy’. This is a prompted routine followed by a reward. It is the kind of exchange the theory explains best, and it also shows that imitation need not be exact: Hana repeats ‘<u>thank</u> you’ with stress on the first sound, a model for him to move towards.
+**Lines 3 to 5.** Hana asks ‘what do we say ↗’, Yusuf supplies ‘/fæŋk/ you’, and she praises him with ‘good boy’. This is a prompted routine followed by a reward. It is the kind of exchange the theory explains best, and it also shows that imitation need not be exact: Hana repeats ‘<u>thank</u> you’ with stress on the first word, a model for him to move towards.
 
 **Lines 6 to 8.** Hana offers the adult form ‘<u>dug</u>’. Yusuf answers ‘yeah (.) i digged a big hole’. He copies her phrase ‘a big hole’ but not her verb. A theory of pure copying has difficulty here: he imitates part of the model and keeps his own past tense.
 
@@ -268,7 +268,7 @@ Bruner answered Chomsky's device with a phrase that sounds like it on purpose.
 Bruner's name for the help that adults give a young learner of language, especially through familiar routines in which the child knows what is coming and can take a growing part.
 :::
 
-Bruner did not have to deny that a child brings something to the task. His point, set out in *Child's Talk* (1983), was that it cannot work alone: an adult has to draw the child into shared, predictable activities. He called these **formats**. In a game of peekaboo the same words come at the same moments. The child can first only laugh, then supply one sound, then run the whole game. Nancy Ratner and Bruner (1978) followed mothers and infants playing such appearing and disappearing games. Anat Ninio and Bruner (1978) traced the routine of looking at a picture book, with its pointing, its questions and its naming of things.
+Bruner did not have to deny that a child brings something to the task. His point, set out in *Child's Talk* (1983), was that it cannot work alone: an adult has to draw the child into shared, predictable activities. He called these **formats**. In a game of peekaboo the same words come at the same moments. The child can first only laugh, then supply one sound, then run the whole game. Nancy Ratner and Bruner (1978) followed mothers and infants playing such appearing and disappearing games. Anat Ninio and Bruner (1978) filmed one mother and her child from eight months to a year and a half, and traced their routine of looking at picture books, with its pointing, its questions and its naming of things.
 
 The support that fades as the child grows more able has the name you met in [conversation and caregivers](#englang.cla.interaction): **scaffolding**. The word comes from a study by **David Wood, Bruner and Gail Ross** (1976) of a tutor helping children aged three to five to build a pyramid from wooden blocks. It is **not** Vygotsky's word. The study listed six things the tutor did, and they make a checklist for reading an adult's turns.
 
@@ -543,7 +543,7 @@ Precise evidence from two lines, a theory used to explain it and a fair rival.
 
 **Level 5, sophisticated: tested**
 
-> Lines 6 to 8 are a small natural experiment. Hana offers ‘<u>dug</u>’ with stress, a clear and well-timed model, and Yusuf takes her noun phrase while keeping ‘digged’. Imitation and reinforcement theory would expect the modelled and praised form to spread; here he borrows from the model selectively, which suggests that his past tense is produced by a system and not retrieved word by word. That is evidence for rule use, but not yet for Chomsky's inborn device: Tomasello's usage-based account predicts the same error from pattern finding over many regular verbs. What neither predicts is that one correction will change it, and Hana, sensibly, does not press: her recast keeps the planting going, which is the kind of support Bruner had in mind.
+> Lines 6 to 8 are a small natural experiment. Hana offers ‘<u>dug</u>’ with stress, a clear and well-timed model, and Yusuf takes her noun phrase while keeping ‘digged’. Imitation and reinforcement theory would expect the modelled form to be copied; here he borrows from the model selectively, which suggests that his past tense is produced by a system and not retrieved word by word. That is evidence for rule use, but not yet for Chomsky's inborn device: Tomasello's usage-based account predicts the same error from pattern finding over many regular verbs. What neither predicts is that hearing the adult form once will change it, and Hana, sensibly, does not press: her recast keeps the planting going, which is the kind of support Bruner had in mind.
 
 The paragraph asks what each account predicts, shows what this data can and cannot decide, and brings the adult back in.
 :::
@@ -636,7 +636,7 @@ A: It explains the repetition of ‘round and round’ and may explain why prais
 Q: [5 marks] ★★★ Write a paragraph on the dad's support, attaching at least one theory to quoted evidence.
 H: Start with what he does, not with a name.
 H: Use his questions and his gap for Niko to fill.
-A: *The dad turns a chore into a series of steps that Niko can manage. He divides the car (‘ill do the top’), asks a question with a narrow answer (‘what colour is it ↗’) and finally leaves a sentence unfinished (‘now the wheel is ↗’) so that Niko can complete it with ‘clean’. These moves fit Bruner's idea of a support system, in which a child takes a growing part in a predictable exchange, and the finished sentence is help that is about to be withdrawn.* [AO1] [AO4] [AO5]
+A: *The dad turns a chore into a series of steps that Niko can manage. He divides the car (‘ill do the top’), asks a question with a narrow answer (‘what colour is it ↗’) and finally leaves a sentence unfinished (‘now the wheel is ↗’) so that Niko can complete it with ‘clean’. These moves fit Bruner's idea of a support system, in which a child takes a growing part in a predictable exchange, and the unfinished sentence hands part of the talking over to him.* [AO1] [AO4] [AO5]
 
 Q: [5 marks] ★★★ (#englang.cla.theory) Choose one line and explain why two theories would read it differently.
 H: Lines 4, 8, 9 and 16 all work.

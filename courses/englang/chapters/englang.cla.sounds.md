@@ -503,7 +503,7 @@ Simplified forms usually do no harm, because the listener shares the situation. 
 :::eg How Text C gets to *key*
 **One form, three words.** ‘/tiː/’ could be *tea* (the adult form), *sea* (by stopping) or *key* (by fronting). Mum tries the first two, and both guesses are reasonable.
 
-**The child repairs.** Amara does not give up. She repeats the word (line 3), raises her voice and stamps (line 5), and then adds new information: ‘open /bɒt/’. ‘/bɒt/’ has lost one consonant of the final cluster /ks/ (cluster reduction) and the remaining /k/ has moved forward (fronting), but with *open* it is enough.
+**The child repairs.** Amara does not give up. She repeats the word (line 3), raises her voice and stamps (line 5), and then adds new information: ‘open /bɒt/’. ‘/bɒt/’ has lost one consonant of the final cluster /ks/ (cluster reduction) and the remaining /k/ has moved forward (fronting), or else the /k/ has gone and the /s/ has been stopped: the form fits both. With *open* it is enough.
 
 **The adult checks and confirms.** Mum's pause in line 6 and her stressed ‘<u>key</u>’ mark the moment of understanding, and ‘for the box’ shows she has put the two clues together. In line 8 she says ‘your key’ once more: the adult form, given without any request to copy it.
 
@@ -700,7 +700,7 @@ A: He echoes Elsa's stress on ‘<u>my</u>’ to claim the boat; when she offers
 
 Q: [4 marks] ★★ A child says /gɒgɪ/ for *doggy* and /dʌt/ for *duck*. Explain why both a velar and an alveolar substitution can occur in the same child.
 H: One of these is harmony; the other is a swap.
-A: In /gɒgɪ/ the alveolar /d/ moves back to match the velar /g/: consonant harmony, caused by the other consonant in the word. In /dʌt/ the velar /k/ moves forward with no velar to copy: fronting. The first is driven by the particular word, the second by a general preference for front sounds.
+A: In /gɒgɪ/ the alveolar /d/ moves back to match the velar /g/: consonant harmony, caused by the other consonant in the word. In /dʌt/ the velar /k/ moves forward: fronting. The first is driven by the particular word, the second by a general preference for front sounds. (The /d/ of *duck* is itself alveolar, so /dʌt/ alone could also be harmony. A form such as /tiː/ for *key*, with no alveolar to copy, would settle it.)
 
 Q: [5 marks] ★★★ Explain what the fis phenomenon suggests and how far a single observation can support it.
 A: A child rejected an adult's /fɪs/ but accepted *fish*, while still saying /fɪs/ himself. This suggests that perception and knowledge of the word were ahead of production. One child and one exchange cannot show how common this is, or when; larger studies of perception and production would be needed. A strong answer says *suggests*, and notes that a child's own form is not the same as what the child hears.

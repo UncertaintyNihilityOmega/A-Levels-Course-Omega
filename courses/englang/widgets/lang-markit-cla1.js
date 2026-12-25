@@ -8,7 +8,7 @@
     task: 'Analyse how Yusuf (3;2) and his aunt Hana are using language as they plant beans (Text A), using your wider study.',
     ao: 'Paper 3 Question 2 gives 15 of its 25 marks for wider study, so judge above all how each paragraph uses its theory.',
     levels: {
-      5: 'A theory tested on the line: compared with another reading, limits stated, both speakers in view.',
+      5: 'A theory tested on the line: compared with another reading, with the limits of the data stated.',
       4: 'A theory used in detail to explain precise evidence.',
       3: 'A correct theory clearly linked to a quotation; little development.',
       2: 'A quotation and some relevant idea, loosely or wrongly joined.',

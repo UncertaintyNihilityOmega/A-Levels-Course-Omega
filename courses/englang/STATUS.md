@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P15 · englang.cla.theory, englang.cla.essay (both check + phone ok); lang-markit set cla1 (probe clean, every control pressed by script); Reviewer: see Writer's notes in packages/P15.md (Crain-Nakayama, Ninio-Bruner secondary; MKO as textbook label)
+Last: 2026-12-25 · REVIEW P13, P14, P15 · 0 open items; facts checked and sourced in FACTS.md, about 20 text corrections, MLU rules confirmed with differences stated, every control of lang-transcript (bath, shop), lang-mlu and lang-markit cla1 pressed in the browser
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -17,11 +17,11 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P10: reviewed 2026-12-25
 - P11: reviewed 2026-12-25
 - P12: reviewed 2026-12-25
-- P13: written 2026-12-25
-- P14: written 2026-12-25
-- P15: written 2026-12-25
+- P13: reviewed 2026-12-25
+- P14: reviewed 2026-12-25
+- P15: reviewed 2026-12-25
 - P16: writing 2026-12-25
-- P17: open
+- P17: writing 2026-12-25
 - P18: open
 - P19: open
 - P20: open

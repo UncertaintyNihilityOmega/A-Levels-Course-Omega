@@ -247,7 +247,7 @@ An **extension** adds new information beyond the child's meaning (*yes, he is ba
 |---|---|---|
 | *cat sleeping* | *yes, the cat is sleeping* | expansion: the same meaning, fuller form |
 | *cat sleeping* | *is he sleeping on your bed?* | recast and extension: a question that also adds *your bed* |
-| *i goed there* | *did you go there yesterday?* | recast: the past is now carried by *did*, with *go* in its plain form |
+| *i goed there* | *did you go there yesterday?* | recast and extension: the past is now carried by *did*, with *go* in its plain form, and *yesterday* is new |
 | *i goed there* | *no, say i went there* | correction: the form itself is the subject |
 | *i goed there* | *what did you see?* | neither: the adult answers the meaning and moves on |
 
@@ -417,7 +417,7 @@ The same point about Grandpa, written four times.
 
 > Grandpa uses motherese with Rosa. He talks in a simple way and repeats things. This helps her to learn.
 
-A wrong name for a man, no quotation and a claim about learning that the lines cannot show. [L2]
+A label that sits oddly on a grandfather, no quotation and a claim about learning that the lines cannot show. [L2]
 
 **Level 3, clear**
 
@@ -594,7 +594,7 @@ A: A good paragraph could say that Amal asks for a meaning (‘whats change’),
 Q: [25 marks] ★★★ Read Text H, which is much shorter than an exam transcript. Plan an answer to: *Analyse ways in which Ben and Ana are using language in this conversation.* Write one paragraph in full.
 H: Who opens the topic? What does Ana do with it?
 H: There is a form to recast and a request with a limit.
-A: **Possible points.** The situation: a walk just ended, an adult managing the routine (boots), a child with something to share. Ben's functions: interactional and representational (‘i want to show you something’), instrumental (‘can i keep it’). Grammar: ‘finded’, over-regularised; a full negative ‘not yet’ and a clause with *want to*. Ana's moves: open question, praise, recast (line 7), a gentle limit that accepts the request (‘you can keep it (.) but’). Ben's negotiation: ‘then until tea’ accepts the limit and offers a new one, a clever repair of the request.
+A: **Possible points.** The situation: a walk just ended, an adult managing the routine (boots), a child with something to share. Ben's functions: interactional and representational (‘i want to show you something’), instrumental (‘can i keep it’). Grammar: ‘finded’, over-regularised; an elliptical refusal, ‘not yet’, and a clause with *want to*. Ana's moves: open question, praise, recast (line 7), a gentle limit that accepts the request (‘you can keep it (.) but’). Ben's negotiation: ‘then until tea’ accepts the limit and offers a new one, a clever reshaping of the request.
 
 **One model paragraph.**
 

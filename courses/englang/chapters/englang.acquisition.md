@@ -227,7 +227,7 @@ The same few relationships turn up again and again, in many languages.
 
 Notice two things. First, the order is usually the adult order: *baby cry*, not *cry baby*, when the child means that the baby is crying. Secondly, the words that hold a sentence together (*is*, *the*, *'s*) are missing, so context still has to do a lot of work.
 
-A well-known example shows how much. **Lois Bloom** (1970) recorded a child saying *mommy sock* in two different situations: once while picking up her mother's sock, and once while her mother was putting the child's own sock on her. The first looks like possessor and possession (*mummy's sock*); the second like agent and object (*mummy is doing my sock*). The same two words, two grammars.
+A well-known example shows how much. **Lois Bloom** (1970) showed that a child's *mommy sock* can mean two different things: that a sock belongs to her mother, or that her mother is putting the child's own sock on her. The first looks like possessor and possession (*mummy's sock*); the second like agent and object (*mummy is doing my sock*). The same two words, two grammars.
 
 :::text Text C: a transcript written for this course: sana (1;10) and her gran by the front window
 | Line | Speaker | Words |
@@ -574,7 +574,7 @@ Q: Utterance 1: which stage does /guː/ belong to, and why?
 A: The pre-verbal stage, cooing: a vowel-like sound with a back consonant, without a fixed meaning, from a baby attending to a face.
 
 Q: Utterance 2: which stage, and what kind of this behaviour is it?
-A: Babbling, and reduplicated: one syllable repeated. Although /mæmæmæ/ sounds like *mama*, nothing shows that the child uses it with that meaning.
+A: Babbling, and reduplicated: one syllable repeated. Although /mæmæmæmæ/ sounds like *mama*, nothing shows that the child uses it with that meaning.
 
 Q: Utterances 3 and 9: which stage, and what do they share?
 A: Both are consistent with the holophrastic stage: single words carrying a whole message (*more biscuits*; *look at that animal*). /bɪkɪ/ is a familiar child form of *biscuit*. In 9 the child also uses *doggy* for a cat: the word is stretched to other animals. This is called **overextension** (see [words and grammar](#englang.cla.grammar)).
@@ -590,7 +590,7 @@ A: Post-telegraphic: determiners, a comparative ending, and a subordinate clause
 
 Q: Utterances 8 and 10: which stage, and what is the most advanced feature in each?
 H: Look for what has been added to the verb phrase, and for a clause inside a noun phrase.
-A: Later post-telegraphic speech. 8 has *could have been*, a modal with two auxiliaries, in a conditional with *if*, and talks about something that did not happen. 10 has a relative clause (*who was crying*) and a passive (*got given*). Ages cannot be read off with certainty, but both suggest a school-age or nearly school-age child.
+A: Later post-telegraphic speech. 8 has *could have been*, a modal and the auxiliary *have* before the main verb *been*, in a conditional with *if*, and talks about something that did not happen. 10 has a relative clause (*who was crying*) and a passive (*got given*). Ages cannot be read off with certainty, but both suggest a school-age or nearly school-age child.
 :::
 
 :::text Text I: a transcript written for this course: kai (2;2) and his mum with building blocks
@@ -646,7 +646,7 @@ A: She takes up his words and builds them into full adult sentences (‘you want
 
 Q: [4 marks] ★★ In Text J, is Maya's ‘knowed’ a sign that she is behind? Explain.
 H: What does the form tell you about what she has learned?
-A: No. ‘knowed’ applies the regular past ending to an irregular verb, which shows she has a rule for the past tense; she would not have heard it often from adults. Her other utterances (a modal in ‘i have to listen’, a relative clause in line 12, a conditional in line 14) are advanced for conversation. One form on one occasion gives no reason for a verdict.
+A: No. ‘knowed’ applies the regular past ending to an irregular verb, which shows she has a rule for the past tense; she would not have heard it often from adults. Her other utterances (*have to* for necessity in ‘i have to listen’, a relative clause in line 12, a conditional in line 14) show a wide range of grammar. One form on one occasion gives no reason for a verdict.
 
 Q: [5 marks] ★★★ Which stage is Maya's talk consistent with? Use three pieces of evidence and allow for context.
 H: Look for clauses joined or embedded, and for modal verbs.
@@ -666,7 +666,7 @@ A: The claim goes far beyond the data. The two children are different ages; the 
 Q: [8 marks] A child of 2;9 says, in the same ten minutes, *I don't know*, *want dat one* and *daddy gone to work in his car*. Explain how all three can come from one child, and what you would want to see before naming a stage.
 H: Some strings are learned whole.
 H: Think about who prompted each.
-A: *I don't know* is very common in the speech around children and may be learned as one lump, so it need not show that the child can build *do not know* from parts. *Want dat one* is telegraphic (no subject, *that* simplified by stopping). *Daddy gone to work in his car* has a perfect-like form, a preposition and a determiner; it may repeat a sentence an adult said that morning. One child can produce all three because stages overlap and because some forms are fixed phrases. To decide, you would want several unprompted sentences, to see whether the child makes new ones (with new verbs and nouns) and whether endings and little words appear reliably.
+A: *I don't know* is very common in the speech around children and may be learned as one lump, so it need not show that the child can build *do not know* from parts. *Want dat one* is telegraphic (no subject, *that* simplified by stopping). *Daddy gone to work in his car* has a perfect-like form, two prepositions and a determiner; it may repeat a sentence an adult said that morning. One child can produce all three because stages overlap and because some forms are fixed phrases. To decide, you would want several unprompted sentences, to see whether the child makes new ones (with new verbs and nouns) and whether endings and little words appear reliably.
 
 Q: [6 marks] Why might a transcript of a child being asked a long list of questions give a poor picture of the child's language?
 H: What does a question invite?

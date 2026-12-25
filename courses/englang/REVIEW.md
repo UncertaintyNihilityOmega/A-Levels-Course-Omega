@@ -19,3 +19,10 @@ No open items: the reviewer fixed everything found. For later Writers:
 - Fixed in the chapters: the Great Bible, *thou* in the King James Bible, 1870 and 1880, loan dates, the long s before *k* and *b*, black letter, the Vineyard follow-ups; the unmarked cut in Johnson's letter; "Table B" for Text B; sentences that treated invented figures as real.
 - Fixed in the widgets: `lang-timeline` left dead buttons on its score page; `lang-markit` always listed the best improvement first (the engine now rotates the list, so a set may keep the best one first).
 - Left as they are: the two invented graphs of *wireless* (peak about 1920 in englang.change.words, about 1930 in englang.change.data); both are labelled invented.
+
+## Review of P13, P14, P15 (25 December 2026)
+No open items: the reviewer fixed everything found. For later Writers:
+- Fixed in the chapters: *could have been* (one auxiliary and a main verb); /dʌt/ for *duck* and /bɒt/ for *box*, which each allow two analyses; "negative on the auxiliary" for *grandma's not*;
+  a misplaced stress in a quotation; "advanced" said of a child; "correction" said of a recast; claims softened for Bloom, Carey and Bartlett, Klima and Bellugi; MLU rules say where researchers differ.
+- Fixed in the widgets: `lang-transcript` set shop printed the line number twice in its answers; the Level 5 descriptor of `lang-markit` set cla1 asked for both speakers, which its own Level 5 paragraph lacks.
+- The Writers' notes in P13, P14 and P15 are confirmed; sources are in FACTS.md. When one child form fits two processes, give both and say what would decide.

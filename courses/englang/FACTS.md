@@ -265,6 +265,22 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 - Phonological processes (WP Phonological development): weak-syllable deletion (*banana* → /nænæ/), final-consonant deletion, reduplication
   (*bottle* → /bɒbɒ/), consonant harmony (*duck* → /gʌk/), cluster reduction (*cracker* → /kæk/), fronting (*key* → /tiː/), stopping (*sea* → /tiː/), gliding (*rabbit* → /wæbɪt/).
 
+- Checked in REVIEW P13–P15 (25 December 2026; abstracts and secondary sources, no book opened):
+  - MLU (Brown 1973, pp. 54–55, as restated by Owens): irregular pasts, compounds, pet forms, *gonna/wanna/hafta* count one; endings and auxiliaries count
+    separately; fillers and restarts are left out. Sources differ on contractions: *don't* is two for some, one for others. Say which rules you use.
+  - "Fis": Berko and Brown, "Psycholinguistic research methods", in Mussen's *Handbook* (1960): a child called his inflatable plastic fish a /fɪs/, rejected the adult's
+    /fɪs/ and accepted *fish* (Wikipedia and pages citing the Handbook). One anecdote: write *suggests*.
+  - Werker and Tees 1984 (*Infant Behavior and Development* 7): Hindi and Nthlakampx contrasts; most infants of 6–8 months told them apart, few at 10–12 months.
+  - Bloom 1970: *mommy sock* has two readings (mother's sock; mother putting the child's sock on). Details of the two scenes not confirmed; do not give them.
+  - Carey and Bartlett 1978: *chromium* for olive green, three- and four-year-olds, tested again about a week later. Write *many*, not a figure (some controls chose olive too).
+  - Aitchison 1987 has sections on the labelling task, the packaging task and network-building. They are tasks, not stages.
+  - Klima and Bellugi 1966 (in Lyons and Wales; Adam, Eve and Sarah): inversion in yes/no questions before *wh-* questions; a later cross-sectional sample did not find that stage.
+  - Fernald 1985: 48 four-month-olds preferred motherese. Shatz and Gelman 1973: four-year-olds adjust their speech to two-year-olds.
+    Cazden 1965: 12 children of 28–38 months; new related comments (modelling) gained more than expansions.
+  - Crain and Nakayama 1987 (Cambridge abstract): 30 children of 3 to 5; no structure-independent errors. Ambridge, Rowland and Pine 2008: such errors do occur sometimes.
+  - Ninio and Bruner 1978 (abstract): one mother and child, 0;8 to 1;6, picture-book routine; dialogue, not imitation, as the way into labelling.
+  - *More knowledgeable other* is the textbook label; the 1978 translation of Vygotsky says "adult guidance" and "more capable peers".
+
 ## Facts for English in the world
 - Kachru's three circles: inner (norm-providing: UK, USA, Australia…), outer (norm-developing: India, Nigeria, Singapore…), expanding (norm-dependent:
   China, Japan, South Korea…). First published 1985, revised 1992. McArthur's wheel 1987; Modiano 1999; Strevens's map 1980.
@@ -307,7 +323,7 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 
 ## Not verified (check against a good source before using more than the name and the idea; if you cannot, leave it out)
 *Danfo* in the OED update of January 2020 · origins and dates of *quiz*, *holiday*, *sparrowgrass*, *algebra*, *jungle*, *government*, *court*, *judge* (one source only) · Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
-the "fis" phenomenon (Berko and Brown 1960) · Saks 62% (the other two figures and the sample
+Saks 62% (the other two figures and the sample
 were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
 Tajfel and Turner (1979) · Butler (1990) · Achebe on English (1965) · Krauss (1992) ·
 Skutnabb-Kangas (2000) · Fishman's scale (1991) · Pennycook, Seidlhofer dates beyond those above · any exact words by a named person.
