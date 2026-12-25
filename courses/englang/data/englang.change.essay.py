@@ -25,7 +25,7 @@ GRAPHS = {
 def figure_html(name):
     g = dict(GRAPHS[name])
     g.setdefault("ysteps", 4)
-    out = figure(step=STEP, **g)
+    out = figure(step=STEP, small=True, **g)
     return out.replace('viewBox="0 0 560 270"', 'viewBox="0 0 572 270"')
 
 

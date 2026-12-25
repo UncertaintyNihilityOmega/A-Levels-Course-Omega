@@ -8,4 +8,4 @@ WIRELESS = [(1900, 3), (1910, 17), (1920, 30), (1930, 22), (1940, 13), (1950, 7)
 
 if __name__ == "__main__":
     print(figure(series=[("radio", RADIO), ("wireless", WIRELESS)], x=(1900, 2000), xstep=20, ymax=80, unit=0.0001,
-                 caption="N-gram graph for <i>radio</i> and <i>wireless</i>, 1900 to 2000 (invented data).", wobble=1.5, seed=11))
+                 caption="N-gram graph for <i>radio</i> and <i>wireless</i>, 1900 to 2000 (invented data).", wobble=1.5, seed=11, small=True))

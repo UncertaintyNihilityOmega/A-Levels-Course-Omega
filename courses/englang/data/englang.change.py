@@ -66,7 +66,7 @@ def graph():
     return figure(series=[("hath", [(1600, 62), (1650, 58), (1700, 40), (1750, 27), (1800, 18), (1850, 12), (1900, 6), (2000, 2)]),
                           ("has",  [(1600, 8), (1650, 14), (1700, 30), (1750, 46), (1800, 54), (1850, 60), (1900, 66), (2000, 72)])],
                   x=(1600, 2000), xstep=100, ymax=80, unit=0.004,
-                  caption="N-gram graph for <i>hath</i> and <i>has</i>, 1600 to 2000 (invented data).", wobble=2, seed=7)
+                  caption="N-gram graph for <i>hath</i> and <i>has</i>, 1600 to 2000 (invented data).", wobble=2, seed=7, small=True)
 
 if __name__ == "__main__":
     print(timeline() if sys.argv[1:] == ["timeline"] else graph())
