@@ -668,7 +668,7 @@ A: For example, one sentence: *After the guests had gone and the plates had been
 + The bell rang, we left.
 - The bell rang, and we left.
 - We left, although the bell had not rang.
-> Two main clauses with only a comma between them. (The last option has a different error: *had not rung*.)
+> Two main clauses with only a comma between them. (The sentence with *although* has a different error: it needs *had not rung*.)
 
 ? Which use of the apostrophe is correct?
 - The cat hurt it's leg.
