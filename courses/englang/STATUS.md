@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · REVIEW P13, P14, P15 · 0 open items; facts checked and sourced in FACTS.md, about 20 text corrections, MLU rules confirmed with differences stated, every control of lang-transcript (bath, shop), lang-mlu and lang-markit cla1 pressed in the browser
+Last: 2026-12-25 · WRITE P16 · englang.world (8053 words), englang.world.varieties (8613); widget lang-circles (probe clean, press test data/lang-circles-test.js). Reviewer: several facts seen only as search summaries (OED pages do not fetch), listed in packages/P16.md; accent/dialect/standard English now defined here (P19 recalls).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -20,7 +20,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P13: reviewed 2026-12-25
 - P14: reviewed 2026-12-25
 - P15: reviewed 2026-12-25
-- P16: writing 2026-12-25
+- P16: written 2026-12-25
 - P17: writing 2026-12-25
 - P18: open
 - P19: open
