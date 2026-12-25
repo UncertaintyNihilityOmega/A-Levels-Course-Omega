@@ -31,3 +31,27 @@ Assumed: englang.f.words to englang.f.pragmatics; "connective", "filler", "omw" 
 ## englang.skills
 Taught: close reading, analysis versus summary and opinion; what each paper asks of close reading; three readings; four questions (form, audience, purpose, context); working out unknown words; annotation code and cutting notes to a plan; evidence (short, exact, rich; word, phrase, pattern, absence); embedded quotation and its rules; analytical verbs, honest hedging, present tense, so-what test; paragraph shapes (idea-evidence-zoom-pattern; expectation-choice-effect), PEE and its limit, linking; overview and conclusion; register, tone, voice and overall style; levels on one point; the timed drill.
 Assumed: englang.f.words to englang.f.discourse; "deadpan", "wry", "anticlimax" (never explained: filed).
+
+## englang.analysis
+Taught: Paper 1 Question 2 (25 marks, AO1 5, AO3 20); form, structure, language; the four questions (what, who for, purpose, where/when); convention and the form sentence frame; structure as movement (frame, alternation, turn, shift, cyclical structure); three layers of language; analysis chain (feature, evidence, effect, reason); hypophora; overview and organising by ideas; timing; Levels 2 to 5 on one point; script as a form (persona of a presenter, trailer: used in answers).
+Assumed: englang.f.words to englang.skills; "standfirst", "triad", "tag question", "aphorism", "persona" (used, never explained: filed).
+
+## englang.voice
+Taught: voice, persona, tone versus register; forty tone words and near neighbours; proving a tone (word, target, evidence); actual, intended and implied audience, how a text builds its reader, synthetic personalisation, double audience, open letter; first, second (three kinds) and third person, unreliable narrator, direct, indirect and free indirect style, distance; rhetoric, ethos, pathos, logos; anaphora, epistrophe, tricolon, antithesis, chiasmus, rhetorical question, hypophora, direct address, inclusive "we", anecdote, statistics, appeal to authority, concession, understatement, anticlimax (bathos); signals and four-step proof of irony; shifts of tone and the hinge; speech with stage directions.
+Assumed: englang.f.words to englang.analysis; "callback" (never explained: filed).
+
+## englang.text.persuade
+Taught: need or fear and reader resistance; offer, proof, push; hard sell and soft sell; presupposition triggers in adverts; kinds of imperative; brand voice; small print; conventions, audience and resistance of advertisement, public information advert, brochure, leaflet, scripted speech (signposts, breath length), editorial or leader (versus opinion column and news story), persuasive letter or email (sign-offs); standfirst (line under the headline); first comparison of two texts; full analysis of a leaflet.
+Assumed: englang.f.words to englang.voice; "body copy", "byline", "evaluative" (used, never explained: filed).
+
+## englang.text.inform
+Taught: select, order, name; fact, attributed claim, inference, evaluation; attribution and reporting verbs, unnamed sources, order of quoted voices; passive and nominalisation for agency; loaded language, bias; news story (lead, inverted pyramid, headline grammar, noun stack), investigative journalism (right of reply, careful modals), feature article (angle; scene, zoom out, return), review (evaluative lexis, critic's persona), essay (digression), blog, podcast (host persona, signposts, sponsor break); full analysis of an investigative article.
+Assumed: englang.f.words to englang.text.persuade; "idiolect", "agency", "juxtaposition" (used, never explained: filed).
+
+## englang.text.lives
+Taught: writer versus narrator; private and public voice, tenor; diary (immediacy, ellipsis, private code); letter; biography (evidence, hedged claims); autobiography and memoir (two selves, hindsight, scene and summary); travel writing (outsider, othering, stereotype, comic traveller); narrative (narrative hook, perspective, dialogue, showing and telling, pace, withheld information); description (dominant impression, pathetic fallacy, lists); reading an older text with context; full analysis of a memoir.
+Assumed: englang.f.words to englang.text.inform; nothing else.
+
+## englang.directed
+Taught: Paper 1 Question 1(a) (150 to 200 words, AO1 5, AO2 5, five levels, 22 minutes); the five things in a task (form, role, reader, purpose, length); reshaping versus lifting (compress, change viewpoint, turn a fact into a reason); keeping the source's certainty and roles; three signals of a form; salutation and valediction; register for a director, polite pressure; changed viewpoint; four-move plan; cutting a draft; accuracy checks; eight task types; style imitation; Levels 2 to 5 on one email.
+Assumed: englang.f.words to englang.text.lives (part (b), comparison, is left to englang.compare); nothing else.
