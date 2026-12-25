@@ -232,7 +232,7 @@ Austin separated three things that happen when you speak. The figure shows them 
 | **Illocutionary act** | what you do **in** saying them | requesting that the window be shut |
 | **Perlocutionary act** | what you bring about **by** saying them | the friend gets up and shuts it |
 
-The middle layer is often called the **force** of an utterance. The last layer is not under the speaker's control: you can issue a warning and fail to frighten anyone.
+The middle layer is often called the **force** of an utterance (anything said, long or short). The last layer is not under the speaker's control: you can issue a warning and fail to frighten anyone.
 
 John Searle developed the theory in *Speech Acts* (1969) and later sorted speech acts into five broad types.
 
@@ -294,7 +294,7 @@ An act that endangers either wish is a **face-threatening act**. A criticism thr
 | Strategy | What it does | Example |
 |---|---|---|
 | **Bald on record** | says it directly, with no softening | *Lend me some money.* |
-| **Positive politeness** | builds closeness: praise, nicknames, *we* | *You're a lifesaver, you know that? Spot me lunch?* |
+| **Positive politeness** | builds closeness: praise, nicknames, *we* | *You're a lifesaver, you know that? Spot me lunch?* (*spot me*: pay for my lunch) |
 | **Negative politeness** | respects freedom: hedges, apologies, a way out | *Sorry to ask, and do say no, but could you possibly lend me a little?* |
 | **Off record** | hints, so that the request can be denied | *Oh no. I've left my money at home.* |
 | **Say nothing** | gives up the act altogether | (You go without lunch.) |
@@ -307,7 +307,7 @@ You met [hedging](#englang.f.verbs) as a way of sounding less sure. Here a **hed
 In this theory, politeness means any language that manages face. A teasing insult between friends can be positive politeness, because it shows that the two are close enough to survive it. A very formal *please* said slowly to a brother can be hostile, because it pushes him to a distance.
 :::
 
-**The problem with the theory.** The title claims universals. Researchers working on Japanese, among other languages, have argued that it puts too much weight on the individual's freedom. In many settings speakers choose polite forms because their position requires them, and not to protect anyone's wish to be left alone. Use the idea of face as a tool, and check it against the people actually in your data.
+**The problem with the theory.** The title claims that these patterns are found in all languages. Researchers working on Japanese, among other languages, have argued that it puts too much weight on the individual's freedom. In many settings speakers choose polite forms because their position requires them, and not to protect anyone's wish to be left alone. Use the idea of face as a tool, and check it against the people actually in your data.
 
 :::eg Three refusals
 **Question.** A friend invites you to a concert that you do not want to attend. Analyse the three replies.
@@ -439,7 +439,7 @@ Not everyone at a table has the same right to speak. You can often work out who 
 *Lin: Yes, Mrs Delgado, I think so, I did it when I*
 *Manager: Good. Boxes first, then tills.*
 
-**Answer.** The manager uses a first name and receives a title. She speaks in minor sentences and imperative ideas with no hedges, she asks the only question, and she interrupts the answer once she has what she needs. Lin's *I think so* and unfinished explanation show someone managing the manager's judgement. The manager also controls the topic: *Good* closes the subject of signing in.
+**Answer.** The manager uses a first name and receives a title. She speaks in minor sentences that work as orders, with no hedges, she asks the only question, and she interrupts the answer once she has what she needs. Lin's *I think so* and unfinished explanation show someone managing the manager's judgement. The manager also controls the topic: *Good* closes the subject of signing in.
 :::
 
 Be careful: power is not the same as volume or number of words. Someone who says one quiet sentence and is obeyed has more of it than someone who talks for a minute and is ignored.
@@ -499,7 +499,7 @@ The second kind of written pragmatics is the exchange where each message answers
 
 **Cooling (3 and 4).** ‘quick one’ and ‘did the key make it back’ are careful: the key is the subject of the verb, so Meera is not accused. Her reply answers and then deflects with ‘Perhaps someone else has it?’ The *x* and the smiley have gone.
 
-**Icy (5).** The greeting shrinks to a name. ‘as you were the last person to sign for it’ presupposes a signature. ‘The committee meets on Thursday’ looks like a plain fact and flouts relation, unless it is understood as a warning. It is a threat that could be denied.
+**Icy (5).** The greeting shrinks to a name. ‘as you were the last person to sign for it’ presupposes a signature. ‘The committee meets on Thursday’ seems to have nothing to do with the key (it flouts relation), so Meera has to read it as a warning. It is a threat that could be denied.
 
 **Frozen (6).** The language is now extremely polite, and that is the insult. ‘Dear Sam’ and ‘Kind regards’ with a full name create distance. ‘there is no sign-out sheet’ rejects Sam's presupposition. ‘I am sure you will be glad’ is irony: a flout of quality that accuses Sam of bad organisation while appearing to help.
 :::
@@ -632,7 +632,7 @@ A: The first line is a question whose force is complaint or request, so there is
 ? *Could you possibly spare a moment?* mainly attends to the listener's
 + negative face.
 - positive face.
-- idiolect.
+- deixis.
 - turn.
 > The hedges respect the listener's freedom not to be imposed on.
 

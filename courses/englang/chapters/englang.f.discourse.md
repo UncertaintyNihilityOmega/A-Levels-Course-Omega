@@ -172,7 +172,7 @@ A text can be full of links and still make no sense.
 
 Each sentence picks up a word from the one before. Cohesion is perfect. But there is no subject, no purpose and no line of thought. The opposite can happen too.
 
-*Doorbell! My hands are covered in dough. Fine.*
+*A: Doorbell! B: My hands are covered in dough. A: Fine.*
 
 There is not a single cohesive word here, yet you understand it: someone is asking the other to answer the door, the other cannot, and the first agrees to go. You supplied the sense.
 
@@ -414,7 +414,7 @@ It is easy to think of speech and writing as two boxes. They are better seen as 
 | Planning | on the spot | drafted and revised |
 | Permanence | gone as it is said | can be re-read |
 | Context | shared: *this*, *here* | must be stated |
-| Grammar | ellipsis, fragments, fillers | full sentences |
+| Grammar | ellipsis, fragments, fillers (*um*, *er*) | full sentences |
 | Response | immediate | delayed or none |
 
 :::html
@@ -507,7 +507,7 @@ A: **S, P, T, Q, R.** S opens: ‘a drill’ is new (indefinite article) and not
 :::steps
 1. Find the paragraph that could stand first: nothing in it points back.
 2. Look for pointing words (*it, this, such, each*) and *the* with a noun; find what they need.
-3. Look for connectives (*so far, however, then*) and see what they can follow.
+3. Look for linking words (*so far, however, then*) and see what they can follow.
 4. Name the overall pattern and check that your order fits it.
 :::
 
@@ -555,7 +555,7 @@ A: Problem–solution, ending in a call to action.
 Q: In *Only a fool would buy this, and I bought two*, where is the end focus and why does it work?
 A: On *two*. The reader expects a warning, and the last word turns it into a joke against the speaker.
 
-Q: Is a text message that reads *omw 5 mins x* closer to speech or writing? Give two features.
+Q: Is a text message that reads *omw 5 mins x* (*omw*: on my way) closer to speech or writing? Give two features.
 A: Closer to speech: it assumes shared context (where the writer is going), uses ellipsis and expects a quick reply. The abbreviation and *x* are written features.
 :::
 
@@ -585,7 +585,7 @@ A: The opening reaches a large subject through one small, particular scene, whic
 :::try Stretch for A*
 Q: [6 marks] "A text without cohesive devices cannot be coherent, and a text with many must be." Test both halves of this claim.
 H: Use the bicycle and doorbell examples, then find a third of your own.
-A: Both halves fail. The first is false: *Doorbell! My hands are covered in dough. Fine.* has no cohesive tie and is clear, because the reader supplies the situation. The second is false too: the bicycle passage repeats a word at every join and goes nowhere. A better claim is that cohesion is a resource that helps a reader follow a line of thought which must exist first. A third example of your own could be a set of road signs, coherent through place alone, or a student essay with *however* before two statements that do not conflict, which shows that a connective can even damage coherence.
+A: Both halves fail. The first is false: *A: Doorbell! B: My hands are covered in dough. A: Fine.* has no cohesive tie and is clear, because the reader supplies the situation. The second is false too: the bicycle passage repeats a word at every join and goes nowhere. A better claim is that cohesion is a resource that helps a reader follow a line of thought which must exist first. A third example of your own could be a set of road signs, coherent through place alone, or a student essay with *however* before two statements that do not conflict, which shows that a linking word can even damage coherence.
 
 Q: [6 marks] The voice message and a printed recipe can both be called instructional discourse. Argue which of them is the better set of instructions.
 H: Better for whom, and when?

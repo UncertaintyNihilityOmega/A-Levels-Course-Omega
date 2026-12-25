@@ -124,6 +124,8 @@ This column was written for this course. It appeared, we imagine, in the weekend
 **5** Last week she was at a sleepover. I had the whole room: the window, the silence, all the fingers I wanted. I opened the window as far as it went. I sang. I put my socks on her side. Around midnight I caught myself saying goodnight to a jar of teeth, and I closed the window to two.
 :::
 
+The mug is a joke. It is a twist on a “best sister” mug: this one only says that the sister is “all right”.
+
 :::eg First reading and the four questions
 **Sense:** an older sister complains about her younger sister's rules, has the room to herself for one night, and finds that she misses her.
 
@@ -185,7 +187,7 @@ A first pass through Text A might produce this pile of notes. A star marks the e
 | 4 | ‘renewing it ever since’: effort, persistence | |
 | 5 | short sentences *Her side… My side…*: fairness, or a list | |
 | 6 | ‘I was not consulted’: formal complaint language | ★ |
-| 7 | ‘I was asleep’: comic anticlimax | |
+| 7 | ‘I was asleep’: comic anticlimax (a let-down after building up) | |
 | 8 | semicolon | |
 | 9 | ‘Noor and she is nine’ | |
 | 10 | ‘old enough … too young’: balanced pair | |
@@ -199,7 +201,7 @@ A first pass through Text A might produce this pile of notes. A star marks the e
 | 18 | ‘The rules are hers too’ | |
 | 19 | *No … No … No*: repetition, sign language | |
 | 20 | brackets for the aside | |
-| 21 | ‘it was extraordinary’: deadpan | |
+| 21 | ‘it was extraordinary’: deadpan (saying something funny with a serious face) | |
 | 22 | ‘two fingers’: child's measurement | |
 | 23 | ‘the alarm is Noor’: personification reversed | |
 | 24 | aunt's simile with ‘umbrella’: advice as weather forecast | ★ |
@@ -419,7 +421,7 @@ As well as single choices, you are expected to say something about the **style**
 | Ask about | Useful words | Instance in Text A |
 |---|---|---|
 | **Register**: how formal? | *formal, informal, mixed* | the formal ‘not consulted’ beside the everyday ‘socks’ |
-| **Tone**: what attitude? | *wry, affectionate, indignant, solemn* | the deadpan ‘it was extraordinary’ |
+| **Tone**: what attitude? | *wry* (drily amused), *affectionate, indignant, solemn* | the deadpan ‘it was extraordinary’ |
 | **Voice**: what kind of speaker? | *confiding, authoritative, self-mocking* | ‘which I have taken personally’ |
 
 :::def Tone
@@ -481,7 +483,7 @@ A word is examined, and the point links to what follows.
 
 **Level 5, sophisticated**
 
-> The simile lets the column carry an adult truth in a form the narrator can safely refuse. A reminder to take an umbrella is both routine and, often, correct, so the comparison quietly allows that the aunt may be right while sounding dismissive of her. The writer's reply, ‘nothing at all’, is an absolute that a reader is likely to distrust, and the fifth paragraph is where the rain arrives. What begins as a sister's joke about an aunt becomes the hinge of the whole structure.
+> The simile lets the column carry an adult truth in a form the narrator can safely refuse. A reminder to take an umbrella is both routine and, often, correct, so the comparison quietly allows that the aunt may be right while sounding dismissive of her. The writer's reply, ‘nothing at all’, is an absolute that a reader is likely to distrust, and the fifth paragraph is where the aunt's prediction comes true. What begins as a sister's joke about an aunt becomes the hinge of the whole structure.
 
 The answer has an idea about the whole text, and it proves it with a small phrase.
 :::
@@ -507,7 +509,7 @@ Level 2 to 3: an effect on attitude. Level 3 to 4: single words and a link. Leve
 > The rules appear as two clipped minor sentences, ‘No phone after nine. No singing.’, which mimic a sign on a wall. The writer reports them without comment, so the reader supplies the absurdity that a nine-year-old issues them, and the deadpan repetition builds towards the third rule, which nobody could possibly keep.
 :::
 
-## The timed drill: 100 words in 12 minutes
+## The timed drill: a short extract in 12 minutes
 
 In the exam you must do this quickly. Practise on short extracts until the steps are automatic.
 

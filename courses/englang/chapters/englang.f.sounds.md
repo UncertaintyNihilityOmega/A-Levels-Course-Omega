@@ -50,7 +50,7 @@ Because /pɪn/ and /bɪn/ are different words, /p/ and /b/ must be two separate 
 :::eg How many sounds are in *knight*, *thick* and *taxi*?
 **Say each word slowly and count the sounds you hear, not the letters.**
 
-1. *knight*: /naɪt/. The *k* is silent, and *igh* is one vowel sound, a glide. **Three sounds**, six letters.
+1. *knight*: /naɪt/. The *k* is silent, and *igh* is one moving vowel (a diphthong: see below). **Three sounds**, six letters.
 2. *thick*: /θɪk/. The letters *th* make one sound and *ck* makes one sound. **Three sounds**, five letters.
 3. *taxi*: /tæksɪ/. The letter *x* makes two sounds, /k/ and /s/. **Five sounds**, four letters.
 :::
@@ -412,7 +412,7 @@ The adding or keeping of a sound so that one word flows into the next, such as t
 | Coalescence | *did you* /dɪdʒuː/ | /d/ and /j/ merge into /dʒ/ |
 | Linking /r/ | *far away* /fɑːr əweɪ/ | the written *r* returns before a vowel |
 | Intrusive /r/ | *law and order* /lɔːr ən ɔːdə/ | an /r/ appears with no *r* in the spelling |
-| Linking /j/ | *I am* /aɪjæm/ | a glide bridges two vowels |
+| Linking /j/ | *I am* /aɪjæm/ | a /j/ sound bridges the two vowels |
 | Weak form | *fish and chips* /fɪʃ ən tʃɪps/ | *and* shrinks to /ən/ |
 
 Look at *ten boys*: /n/ is alveolar, but the lips are already closing for the bilabial /b/, so the /n/ turns into the bilabial nasal /m/. Assimilation saves effort, and the table of places shows exactly why it happens.
@@ -578,7 +578,7 @@ In the child language part of Paper 3 you read a **transcript**: speech written 
 | /wɪv/ | phonemic representation of speech sounds |
 :::
 
-Transcripts have **no capital letters, no apostrophes and no punctuation**, so *it's* is written *its*. This is a choice by the person who wrote the transcript, not a sign that the speaker does not know about full stops.
+Transcripts have **no capital letters to begin sentences or names, no apostrophes and no punctuation** (capitals only show loud speech), so *it's* is written *its*. This is a choice by the person who wrote the transcript, not a sign that the speaker does not know about full stops.
 
 :::text Text B: a short transcript, written for this course: leila (aged two) and her mum at home
 | Line | Speaker | Words |

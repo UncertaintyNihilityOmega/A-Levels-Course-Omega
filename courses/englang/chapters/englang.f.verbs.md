@@ -34,7 +34,7 @@ The test, not the meaning, finds a verb. It can follow *will* or *to*: *will kno
 A **main verb** carries the meaning. An **auxiliary verb** helps it. In *She has been practising*, *practising* is the main verb and *has been* are auxiliaries.
 
 - The three **primary auxiliaries** are *be*, *have* and *do*. *She is waiting. She has waited. Did she wait?* All three can also be main verbs: *She is a chef. She has a van. She did the washing.*
-- The **modal auxiliaries** are *can, could, may, might, will, would, shall, should, must*. They express possibility, permission, duty and the like, and they never take *-s*. We say *she can*, not *she cans*.
+- The **modal auxiliaries** are *can, could, may, might, will, would, shall, should, must* and *ought to*. They express possibility, permission, duty and the like, and they never take *-s*. We say *she can*, not *she cans*.
 
 ### Dynamic and stative
 
@@ -104,6 +104,16 @@ A change in the verb's form that places a situation in time. English verbs have 
 :::
 
 This may surprise you. *She walks* and *She walked* are different forms of the verb. There is no special ending on the verb for the future. To talk about the future, English uses other tools.
+
+:::key Simple, progressive, perfect
+These three words describe how a verb form is built. They are used from here on.
+
+- **Simple**: the verb with no helper: *walks, walked*.
+- **Progressive**: *be* + the *-ing* form: *is walking, was walking*.
+- **Perfect**: *have* + the past participle: *has walked, had walked*.
+
+**Present** or **past** in front comes from the first verb: *is walking* is the present progressive, *had walked* is the past perfect. The section "Aspect" below shows what progressive and perfect add to the meaning.
+:::
 
 | Way to talk about the future | Example | What it often suggests |
 |---|---|---|
@@ -517,11 +527,11 @@ A: To soften a rule by leaving out who asks, so that it sounds like a custom of 
 Q: A government statement says *It is expected that services will have been restored by Monday.* Explain how tense, aspect, voice and modality work together to protect the writer.
 H: Who expects?
 H: Look at *will have been restored*.
-A: *It is expected* is an agentless passive: nobody is named as expecting. *will have been restored* is a future perfect passive: *will* + *have been* + participle. It talks about a state complete before Monday, but again with no doer, so no named person has promised to restore anything. *Expected* is a hedge. The sentence sounds precise and commits nobody.
+A: *It is expected* is an agentless passive: nobody is named as expecting. *will have been restored* is a future perfect passive: *will* + *have been* + participle (*will* + *have*: finished before a time still to come). It talks about a state complete before Monday, but again with no doer, so no named person has promised to restore anything. *Expected* is a hedge. The sentence sounds precise and commits nobody.
 
 Q: In Text F, the commentator says ‘Obi was written off in August. She had barely trained all summer.’ Explain why two different past forms are used.
 H: Which event came first?
-A: *Was written off* (past simple passive) places the judgement in August. *Had barely trained* (past perfect) steps back further to the summer before it, giving a reason for the doubt. The order of forms tells the listener the order of events, although the sentences are told in the reverse order. Both make the goal in the ninety-first minute a reversal.
+A: *Was written off* (past simple passive) places the judgement in August. *Had barely trained* (past perfect) steps back further to the summer before it, giving a reason for the doubt. The later event is told first, but *had* shows that the lack of training came before it. Both make the goal in the ninety-first minute a reversal.
 :::
 
 :::quiz Check yourself

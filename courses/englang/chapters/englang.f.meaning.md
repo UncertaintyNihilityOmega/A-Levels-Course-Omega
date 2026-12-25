@@ -187,7 +187,7 @@ English took words from several layers. The oldest core came with the Germanic s
 | *help* | *aid* | *assist* |
 | *holy* | *sacred* | *consecrated* |
 
-The second and third columns are close relatives. *Royal* and *regal* both go back to the Latin *regalis*: French wore the first down, and the second kept its Latin shape. Some words in the third column, such as *assist*, also passed through French on the way to English. What you hear as formal is the Latin shape.
+The second and third columns are close relatives. *Royal* and *regal* both go back to the Latin *regalis*: long use in French changed the shape of the first, and the second kept its Latin shape. Some words in the third column, such as *assist*, also passed through French on the way to English. What you hear as formal is the Latin shape.
 
 This is a **tendency, not a rule**. Some plain words come from other sources (*sky* is from Old Norse), and some French words are now completely everyday (*table*, *chair*). And many words do not fit any neat column. Use etymology as one clue: a run of long Latinate words often gives a text a distant, official voice, and a run of short Germanic words often gives a direct, physical one. To see more Latin roots, read [Latin roots in English](#lat.f.words).
 
@@ -270,7 +270,7 @@ Third-floor unit comprising two rooms, kitchen and bathroom, accessed by stairwa
 :::eg What the word choices show
 **The agent** chooses words with warm connotations and vague size. *Compact* is a **euphemism** for *small*, and *original features* turns old fittings into an asset. The adjectives (*bright, characterful, vibrant*) pile up in the register of advertising, and *discerning tenants* flatters the reader.
 
-**The friend** uses colloquialisms (*honestly*, *basically*), contractions, a personification (*your legs will hate you*) and hyperbole (*torture*). The tenor is close: this writer cares what happens to the reader, so faults and pleasures are both named.
+**The friend** uses colloquialisms (*honestly*, *basically*), contractions, a personification (giving a thing a human action: *your legs will hate you*) and hyperbole (deliberate exaggeration: *torture*). The tenor is close: this writer cares what happens to the reader, so faults and pleasures are both named.
 
 **The inspector** uses Latinate, technical and neutral words (*comprising*, *approximately*, *remedial*), no adjectives of praise, measurements instead of adjectives, and passive verbs. The purpose is to record, not to persuade, so the writer leaves no feeling behind.
 
@@ -289,7 +289,7 @@ A phrase that has been used so often that it has lost its freshness, such as *at
 A fixed phrase whose meaning cannot be worked out from the words separately, such as *spill the beans* (reveal a secret).
 :::
 
-An idiom is not automatically a cliché, and a cliché is not always an idiom. Idioms can be difficult for people learning English, since *break a leg* wishes good luck. A writer may use an idiom to sound friendly, or twist it (*Missing the boat* about a real ferry) so that both the figurative and the literal meanings come alive at once.
+An idiom is not automatically a cliché, and a cliché is not always an idiom. Idioms can be difficult for people learning English, since *break a leg* wishes good luck. A writer may use an idiom to sound friendly, or twist it (*Missing the boat*, which means losing your chance, said about a real ferry) so that both the figurative and the literal meanings come alive at once.
 
 When you meet a cliché, ask why it is there before you blame the writer. A speaker may use *at the end of the day* to buy a moment's thinking time. A politician may use *hard-working families* because it is safe and asks for no detail. A comic writer may pile up clichés to mock a kind of talk. If you simply write *the writer uses a cliché*, you have said little; say what the worn phrase saves the writer from having to say, or what it shows about the voice.
 
@@ -590,7 +590,7 @@ A: Text A turns the bathroom into ‘original features’ offering ‘scope to p
 :::try Stretch for A*
 Q: A charity writes: *Hunger stalks the valley, and every empty bowl is a door closing on a child's future.* Analyse how figurative language works here, and say what a different charity might lose by writing *Many children in the valley do not have enough food*.
 H: Three images, one claim. Name them.
-A: *Hunger stalks* is **personification** that makes hunger a predator, so the danger is active and near. *Every empty bowl* is a **synecdoche**: the bowl stands for a family's lack of food, giving something small to picture. *A door closing on a child's future* is a **metaphor** that carries across the idea of lost chance, and leaves out the possibility of the door being reopened, which pushes the reader to act now. The plain version states the facts clearly and may be more trustworthy to readers who dislike drama, but it loses urgency and the sense that something is being taken. A top answer weighs both: the figurative version moves, the plain one informs, and the right choice depends on audience and purpose.
+A: *Hunger stalks* is **personification** that makes hunger a predator, so the danger is active and near. *Every empty bowl* is **metonymy**: a bowl is linked with meals, so an empty one stands for a family's lack of food, giving something small to picture. *A door closing on a child's future* is a **metaphor** that carries across the idea of lost chance, and leaves out the possibility of the door being reopened, which pushes the reader to act now. The plain version states the facts clearly and may be more trustworthy to readers who dislike drama, but it loses urgency and the sense that something is being taken. A top answer weighs both: the figurative version moves, the plain one informs, and the right choice depends on audience and purpose.
 
 Q: Find a conceptual metaphor in *Our team's defence collapsed, so we were on the back foot all afternoon*, and explain what it shows about how we talk about sport.
 H: What kind of struggle is sport being talked about as?

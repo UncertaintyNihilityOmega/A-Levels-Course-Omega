@@ -133,7 +133,7 @@ can u light the stove?? gas bottle's under the bench, the light one not the heav
 ## Nouns
 
 :::def Noun
-A word that can be the head of a phrase naming a person, place, thing or idea: it can follow *the*, usually has a plural, and takes adjectives.
+A word that can be the head (the main word, which the other words belong to) of a phrase naming a person, place, thing or idea: it can follow *the*, usually has a plural, and takes adjectives.
 :::
 
 Nouns come in four useful pairs and groups.
@@ -267,19 +267,19 @@ English pronouns change shape for **person**, **number** and **case**.
 
 These are the **personal** and **possessive** pronouns. There are five other kinds, and later chapters use their names.
 
-| Kind | Examples | In a sentence |
-|---|---|---|
-| **Reflexive** | *myself, herself, themselves* | *She taught **herself**.* |
-| **Demonstrative** | *this, that, these, those* | ***That** is mine.* |
-| **Indefinite** | *someone, nobody, everything* | ***Nobody** answered.* |
-| **Interrogative** | *who, what, which* | ***Who** called?* |
-| **Relative** | *who, which, that, whose* | *the baker **who** called* |
+| Kind | What it does | Examples | In a sentence |
+|---|---|---|---|
+| **Reflexive** | points back to the subject | *myself, herself, themselves* | *She taught **herself**.* |
+| **Demonstrative** | points at something | *this, that, these, those* | ***That** is mine.* |
+| **Indefinite** | means no particular person or thing | *someone, nobody, everything* | ***Nobody** answered.* |
+| **Interrogative** | asks a question | *who, what, which* | ***Who** called?* |
+| **Relative** | joins a describing clause to a noun | *who, which, that, whose* | *the baker **who** called* |
 
 A **relative pronoun** does two jobs at once: it stands for the noun before it (*the baker*) and joins a clause that describes that noun.
 
 ### Three pronoun choices worth noticing
 
-**Inclusive and exclusive *we*.** *We* can include the listener (*We can fix this together*) or leave the listener out (*We have decided your fees will rise*). The word is the same. A politician who moves from the first *we* to the second without warning carries the listener's agreement across a line.
+**Inclusive and exclusive *we*.** *We* can include the listener (*We can fix this together*) or leave the listener out (*We have decided your fees will rise*). The word is the same. A politician who moves from the first *we* to the second without warning uses the listener's agreement with the first to get agreement for the second.
 
 **Generic *you*.** *You* can mean one person in front of you, or it can mean people in general: *You never forget your first day.* The generic *you* makes a private experience sound shared, and invites the reader to agree without being asked.
 
@@ -316,7 +316,7 @@ Look at what follows. In *This is unfair*, *this* stands alone, in place of a no
 The van was still there on Friday. He had been told not to look, so you can guess what he did.
 :::
 
-**So what?** ‘The van’ acts as if we have already seen it, and ‘He’ has no name, so the reader is dropped into the middle of something and must work to find out what. Then ‘you’ turns towards the reader and recruits them: of course he looked. In two short sentences, a determiner and two pronouns have created curiosity and complicity.
+**So what?** ‘The van’ acts as if we have already seen it, and ‘He’ has no name, so the reader is dropped into the middle of something and must work to find out what. Then ‘you’ turns towards the reader and recruits them: of course he looked. In two short sentences, a determiner and two pronouns have created curiosity and complicity (a feeling of being in on it).
 
 ## Prepositions, conjunctions, interjections and auxiliaries
 
@@ -376,7 +376,7 @@ Watch a word grow in the figure. Each step adds one piece, and each step is a re
 <figure class="fig small"><svg viewBox="0 0 320 250" role="img" aria-label="A tree for the word unhelpfulness. The top box, unhelpfulness, splits into unhelpful and the suffix -ness. Unhelpful splits into the prefix un- and helpful. Helpful splits into the root help and the suffix -ful."><line class="ln" x1="150" y1="44" x2="100" y2="82"/><line class="ln" x1="170" y1="44" x2="262" y2="82"/><line class="ln" x1="84" y1="108" x2="40" y2="150"/><line class="ln" x1="112" y1="108" x2="160" y2="150"/><line class="ln" x1="146" y1="176" x2="112" y2="212"/><line class="ln" x1="176" y1="176" x2="212" y2="212"/><rect class="f1 s-acc sw2" x="90" y="18" width="140" height="26" rx="5"/><rect class="fm s-acc sw2" x="46" y="82" width="104" height="26" rx="5"/><rect class="fp ln" x="232" y="82" width="60" height="26" rx="5"/><rect class="fp ln" x="14" y="150" width="52" height="26" rx="5"/><rect class="fm s-acc sw2" x="122" y="150" width="80" height="26" rx="5"/><rect class="fm s-acc sw2" x="80" y="212" width="64" height="26" rx="5"/><rect class="fp ln" x="184" y="212" width="56" height="26" rx="5"/><g text-anchor="middle"><text class="tl" x="160" y="36">unhelpfulness</text><text class="tl" x="98" y="100">unhelpful</text><text class="tl" x="262" y="100">-ness</text><text class="tl" x="40" y="168">un-</text><text class="tl" x="162" y="168">helpful</text><text class="tl" x="112" y="230">help</text><text class="tl" x="212" y="230">-ful</text></g></svg><figcaption>Unhelpfulness is built in three steps: help + -ful, then un- in front, then -ness on the end. The root is help; the other three are affixes.</figcaption></figure>
 :::
 
-The order is not random. The *un-* that means *not* attaches to adjectives (*unkind, unfair*), so it must join *helpful* and not *help*: *unhelp* is not an ordinary word.
+The order is not random. The *un-* that means *not* attaches to adjectives (*unkind, unfair*), so it must join *helpful* and not *help*: *unhelp* is not an ordinary word. There is also a second *un-*, which goes on verbs and reverses an action: *unlock, undo*.
 
 ### Two jobs for affixes
 
@@ -402,6 +402,8 @@ English has only **eight** inflectional endings. It is worth learning them.
 | *-ing* | present participle | *is **running*** |
 | *-er* | comparative | ***taller*** |
 | *-est* | superlative | ***tallest*** |
+
+A **participle** is the verb form used after *have* or *be* (*has taken*, *is running*).
 
 Some words inflect irregularly: *mouse, mice*; *go, went, gone*. They are still the same word wearing different clothes.
 
@@ -444,7 +446,7 @@ Test *it's* by saying *it is* in its place. *It is tail* is nonsense, so write *
 Unfriendable: the app that makes rudeness impossible to undo
 :::
 
-**So what?** ‘Unfriendable’ is not in most dictionaries, but you can read it at once, because you know *un-*, *friend* and *-able*. It could mean that you cannot be made a friend, or that you can be unfriended. The headline gains its joke from that double reading, which is a double reading of the order of the morphemes.
+**So what?** ‘Unfriendable’ is not in most dictionaries, but you can read it at once, because you know *un-*, *friend* and *-able*. It could mean that you cannot be made a friend, or that you can be unfriended. The headline gains its joke from that double reading. The two meanings come from two orders of joining: *un-* + *friendable*, or *unfriend* + *-able*.
 
 ## Reading with word classes
 

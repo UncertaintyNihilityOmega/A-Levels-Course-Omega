@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P24 · englang.exam.2029 and englang.overview written; no widgets; check and phone ok; reviewer notes (differences from FACTS, sources) in packages/P24.md
+Last: 2026-12-25 · FIX · All 27 reader items englang.f.words to englang.skills closed: missing glosses and definitions, pronoun function column, simple/progressive/perfect box, ought to in modals, empty bowl now metonymy, plainer English; check and phone pass on the 8 chapters
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

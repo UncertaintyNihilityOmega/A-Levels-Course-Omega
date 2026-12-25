@@ -77,7 +77,7 @@ Start with the head and add one layer at a time.
 A rare, sun-filled, two-bedroom flat with original floorboards and a view that will not last.
 :::
 
-**So what?** There is no verb in the main sentence: the whole listing is one noun phrase. Its head is *flat*, and everything round it sells. The adjectives ‘rare’ and ‘sun-filled’ go in front, so that praise arrives before the thing itself. The relative clause ‘that will not last’ comes last and works as a warning: act now.
+**So what?** There is no main verb: the only verb, ‘will not last’, is inside the relative clause, so the whole listing is one noun phrase. Its head is *flat*, and everything round it sells. The adjectives ‘rare’ and ‘sun-filled’ go in front, so that praise arrives before the thing itself. The relative clause ‘that will not last’ comes last and works as a warning: act now.
 
 ## Clause elements: S, V, O, C, A
 
@@ -94,6 +94,8 @@ A unit built around one verb phrase, usually with a subject, that may stand alon
 | **O**bject | what the verb acts on | ask verb + *whom or what*: *she kicked **the ball*** |
 | **C**omplement | renames or describes the subject or the object | the verb means roughly *equals* or *seems*: *she is **a doctor*** |
 | **A**dverbial | adds when, where, how or why | you can often remove it or move it: *she left **at dawn*** |
+
+Do not mix up **adverb** and **adverbial**. An adverb is a class of word. An adverbial is a job in a clause, which may be done by an adverb (*she left **early***), a prepositional phrase (*at dawn*), a noun phrase (*every Friday*) or a whole clause (*because it was late*).
 
 Find the **verb first**. Everything else is measured against it. Then ask *who or what* did it. Then ask what it was done to.
 
@@ -165,6 +167,8 @@ A **non-finite clause** has a verb that shows no tense: an *-ing* form, an *-ed*
 - *-ing*: ***Leaving the house**, she checked the lock twice.*
 - *-ed*: ***Exhausted by the heat**, the runners stopped.*
 - *to*: ***To reach the island**, take the morning ferry.*
+
+The *-ed* form here is the past participle (the form after *have*: *has exhausted*), not the past tense. An irregular verb shows the difference: ***Taken by surprise**, the runners stopped* uses *taken*, not the past tense *took*.
 
 These clauses borrow their subject from the main clause. That is why they are compact and elegant, and why they can go wrong.
 
@@ -295,7 +299,7 @@ Two principles run the whole system.
 | Asyndeton | a list with no conjunctions | *Keys, phone, wallet.* |
 | Polysyndeton | many conjunctions in a list | *Keys and phone and wallet.* |
 
-**Parallelism** repeats a shape so that the ideas line up and can be compared: *Easy to say. Hard to do.* Or *To the young, a chance; to the old, a warning.* Because the reader expects the pattern, a break in it stands out. In *We came, we saw, we paid*, the first two echo a famous victory and the third deflates it, and the parallel shape makes the joke.
+**Parallelism** repeats a shape so that the ideas line up and can be compared: *Easy to say. Hard to do.* Or *To the young, a chance; to the old, a warning.* Because the reader expects the pattern, a break in it stands out. In *We came, we saw, we paid*, the first two echo Julius Caesar's report of a victory, *I came, I saw, I conquered*, and the third deflates it, and the parallel shape makes the joke.
 
 A list with *and* between the last two items (the ordinary pattern) is called **syndetic**. A list with no *and* is **asyndetic**: it sounds hurried, or as though the items could go on for ever. Many *and*s (polysyndeton) slow a list and make each item feel like an extra burden.
 
