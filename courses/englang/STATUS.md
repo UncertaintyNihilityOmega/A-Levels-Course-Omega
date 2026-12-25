@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · REVIEW P9, P10, P11, P12 · 0 open items: facts, loan dates, quotation cuts and invented-data wording fixed in 7 chapters; dead buttons in lang-timeline and answer order in lang-markit fixed; every control pressed in the browser; 1 request (phone label size of n-gram graphs)
+Last: 2026-12-25 · WRITE P14 · englang.cla.grammar + englang.cla.interaction (about 8,000 words each, check and phone ok); lang-mlu built and tested; lang-transcript set shop added; reviewer: MLU rules are simplified, sources mostly abstracts or search summaries, see packages/P14.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -18,7 +18,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P11: reviewed 2026-12-25
 - P12: reviewed 2026-12-25
 - P13: written 2026-12-25
-- P14: writing 2026-12-25
+- P14: written 2026-12-25
 - P15: writing 2026-12-25
 - P16: open
 - P17: open
