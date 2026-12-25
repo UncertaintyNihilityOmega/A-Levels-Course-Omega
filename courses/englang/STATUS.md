@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · REVIEW P20, P21, P22 · 0 open items; exam facts of the four guides and both mocks confirmed against the June 2024 papers and report; about 20 corrections; c.1810 forms sourced; both mocks tried in the browser
+Last: 2026-12-25 · WRITE P23 · englang.mock.p3 (Markham 1631 genuine extract, invented collocates/n-gram, 48-line den transcript) and englang.mock.p4 (song-language and family-nickname articles); no widgets; checks and phone ok; reviewer notes in packages/P23.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -27,7 +27,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P20: reviewed 2026-12-25
 - P21: reviewed 2026-12-25
 - P22: reviewed 2026-12-25
-- P23: writing 2026-12-25
+- P23: written 2026-12-25
 - P24: open
 - READER: open
 - FINAL: open
