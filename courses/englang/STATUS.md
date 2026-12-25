@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P16 · englang.world (8053 words), englang.world.varieties (8613); widget lang-circles (probe clean, press test data/lang-circles-test.js). Reviewer: several facts seen only as search summaries (OED pages do not fetch), listed in packages/P16.md; accent/dialect/standard English now defined here (P19 recalls).
+Last: 2026-12-25 · WRITE P17 · englang.world.ethics, .future, .essay written (check and phone pass); set lang-markit world1 probed and every button pressed; sources in packages/P17.md, many seen only as search summaries (spot check); two extra cases Iceland and Rakuten
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -21,8 +21,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P14: reviewed 2026-12-25
 - P15: reviewed 2026-12-25
 - P16: written 2026-12-25
-- P17: writing 2026-12-25
-- P18: open
+- P17: written 2026-12-25
+- P18: writing 2026-12-25
 - P19: open
 - P20: open
 - P21: open
