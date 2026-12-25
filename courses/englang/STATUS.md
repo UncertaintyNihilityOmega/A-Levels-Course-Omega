@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-24 · FIX · 6 items closed: pronoun-kinds question and checklist; quiz names sentences; blame row confirmed (kept); cohesion column comma; directed type 1 now bus-company email; compare has a full 404-word Level 5 diary answer
+Last: 2026-12-25 · WRITE P11 · englang.change.grammar, englang.change.theory; no widget; check and phone pass; notes in packages/P11.md (check def clashes with P10)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -14,8 +14,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P7: reviewed 2026-12-24
 - P8: reviewed 2026-12-24
 - P9: written 2026-12-24
-- P10: open
-- P11: open
+- P10: writing 2026-12-25
+- P11: written 2026-12-25
 - P12: open
 - P13: open
 - P14: open
