@@ -8,6 +8,8 @@
 #       x=(1750, 2000), xstep=50, ymax=100, unit=0.00001,                          # value * unit = percentage on the axis
 #       caption="N-gram graph for <i>shall</i> and <i>will</i>, 1750 to 2000 (invented data).",
 #       wobble=2, seed=3))
+# small=True (use it in every new chapter): drawn 345 wide, so the labels keep their size on a phone. Then at most six year
+# labels (choose xstep) and series names of nine letters or fewer. The default, 560 wide, is unreadable at 375 px.
 # Two or three series at most: solid, dashed, dotted. Labels sit at the right-hand end of each line (kept 16 px apart).
 import random, html
 
@@ -22,8 +24,8 @@ def interp(pts, x):
     return pts[-1][1]
 
 
-def figure(series, x, xstep, ymax, unit, caption, wobble=0, seed=1, ysteps=4, step=5):
-    W, H, L, R, T, B = 560, 270, 74, 92, 14, 34
+def figure(series, x, xstep, ymax, unit, caption, wobble=0, seed=1, ysteps=4, step=5, small=False):
+    W, H, L, R, T, B = (345, 250, 60, 66, 14, 34) if small else (560, 270, 74, 92, 14, 34)
     r = random.Random(seed)
     X = lambda v: L + (v - x[0]) / (x[1] - x[0]) * (W - L - R)
     Y = lambda v: H - B - max(0, min(ymax, v)) / ymax * (H - T - B)
@@ -50,5 +52,5 @@ def figure(series, x, xstep, ymax, unit, caption, wobble=0, seed=1, ysteps=4, st
     for y, name in ends:
         out.append(f'<text class="tl" x="{W - R + 6}" y="{y + 4:.1f}">{html.escape(name)}</text>')
     label = html.escape(f"Line graph of invented data, {x[0]} to {x[1]}. " + "; ".join(desc) + ".", quote=True)
-    return (f'<figure class="fig"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{label}">' + "".join(out)
+    return (f'<figure class="{"fig small" if small else "fig"}"><svg viewBox="0 0 {W} {H}" role="img" aria-label="{label}">' + "".join(out)
             + f"</svg><figcaption>{caption}</figcaption></figure>")

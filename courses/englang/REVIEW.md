@@ -13,3 +13,9 @@ While any `- [ ]` line is open, `status` says FIX.
 ## Review of P5, P6, P7, P8 (24 December 2026)
 - [x] englang.directed: "Eight task types", type 1 (email to a company) repeats the main worked task (same reader, same evidence, same four moves). Keep the heading and the bullet pattern, but change the task to an email to the city's bus company, urging it to restore a late bus: new reader, first line and trap; evidence only from paragraphs 5 to 8 of Text A.
 - [x] englang.compare: the full model is about 570 words and the tip now says that 400 to 450 is realistic in 22 minutes, but no complete answer of that length is shown. In "A second comparison, in short form", turn the two paragraphs on the diary into one complete Level 5 answer of 400 to 450 words (overview, four topic paragraphs, one-sentence close) with one Margin line per paragraph and a mark; prove the length in the check.
+
+## Review of P9, P10, P11, P12 (25 December 2026)
+No open items: the reviewer fixed everything found. For later Writers:
+- Fixed in the chapters: the Great Bible, *thou* in the King James Bible, 1870 and 1880, loan dates, the long s before *k* and *b*, black letter, the Vineyard follow-ups; the unmarked cut in Johnson's letter; "Table B" for Text B; sentences that treated invented figures as real.
+- Fixed in the widgets: `lang-timeline` left dead buttons on its score page; `lang-markit` always listed the best improvement first (the engine now rotates the list, so a set may keep the best one first).
+- Left as they are: the two invented graphs of *wireless* (peak about 1920 in englang.change.words, about 1930 in englang.change.data); both are labelled invented.

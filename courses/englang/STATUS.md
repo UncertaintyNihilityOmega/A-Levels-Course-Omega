@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P13 · englang.acquisition (7936 words), englang.cla.sounds (7027 words); widget lang-transcript + set bath (probe clean, every control pressed by script). Reviewer: see Writer's notes in packages/P13.md (fis, Nelson, Bloom rest on secondary sources).
+Last: 2026-12-25 · REVIEW P9, P10, P11, P12 · 0 open items: facts, loan dates, quotation cuts and invented-data wording fixed in 7 chapters; dead buttons in lang-timeline and answer order in lang-markit fixed; every control pressed in the browser; 1 request (phone label size of n-gram graphs)
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -13,13 +13,13 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P6: reviewed 2026-12-24
 - P7: reviewed 2026-12-24
 - P8: reviewed 2026-12-24
-- P9: written 2026-12-24
-- P10: written 2026-12-25
-- P11: written 2026-12-25
-- P12: written 2026-12-25
+- P9: reviewed 2026-12-25
+- P10: reviewed 2026-12-25
+- P11: reviewed 2026-12-25
+- P12: reviewed 2026-12-25
 - P13: written 2026-12-25
 - P14: writing 2026-12-25
-- P15: open
+- P15: writing 2026-12-25
 - P16: open
 - P17: open
 - P18: open

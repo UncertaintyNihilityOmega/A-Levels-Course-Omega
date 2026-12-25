@@ -136,7 +136,7 @@ The influence that a group's earlier or native language leaves on the new langua
 :::
 
 :::def Superstratum
-The influence of the language of a dominant group on the language of the people they rule or outnumber in prestige, without replacing it. It is also the name for that dominant language.
+The influence of the language of a dominant group on the language of people with less power or prestige, without replacing it. It is also the name for that dominant language.
 :::
 
 **Claim.** A shifting group carries habits of its old language into the new one (substratum). A powerful group pushes words and forms into the language below it (superstratum).
@@ -189,7 +189,7 @@ For example, a speaker who carefully avoids saying *innit* in a job interview is
 
 **Covert prestige.** Not every attraction is towards the standard. In his Norwich study, Peter Trudgill found that many men claimed to use fewer standard forms than they really did. Local, non-standard forms carried a hidden prestige, linked to toughness and belonging. So a form that schools discourage can still spread, because some speakers value it.
 
-**Problem.** Identity explains the Vineyard well, but it is one island and one study, and later research found the pattern there had changed. Social meaning can fade or reverse.
+**Problem.** Identity explains the Vineyard well, but it is one island and one study. Two teams went back about forty years later and did not agree: one (Blake and Josey, 2003) no longer found the link with island identity, while the other (Pope, Meyerhoff and Ladd, 2007) found the change still going on. Social meaning can fade, and results can depend on who is asked and how.
 
 **Use on Text A.** *Lowkey* is associated with young speakers. When the newsletter writer quotes the teenagers (*they tell me it is lowkey the best seat in the house*), the word carries their voice into an adult text, and the writer's mild puzzlement marks the writer as outside the group.
 

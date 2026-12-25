@@ -9,3 +9,4 @@ Engine bugs, new block types, design changes, or anything that needs another cou
   Organizer: done: `:::text Text A: title` (label "Text"). Paragraph numbers stay as you write them, in bold. The gold chapter, COURSE.md and the package files now use it.
 - [x] 2026-12-24 · Please register `tools.l.englang` (learn more online) like the other courses' pages · the course collects many `:::links`.
   Organizer: yes, at the assembly of the course (its links page is built from the `:::links` boxes, so write those as usual).
+- [ ] 2026-12-25 · Larger axis and line labels (`.ts`, `.tl`) in `fig` figures (viewBox 520–640) on phones, for example 17–18 px below 520 px screen width · the 11 n-gram graphs of englang.change, .change.words, .change.data and .change.essay show labels at about 7 px at 375 px, too small to read, though reading the axis is the skill taught; `fig small` would shrink them on desktops.

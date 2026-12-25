@@ -169,7 +169,7 @@ Notice also what a table can hint at about **grammar**. *Sown broadcast* uses *b
 | *to* | 7% | 14% |
 | *than* | 1% | 8% |
 
-Here the function word is the whole story. *Different from* is still the commonest choice in the 2000s, but its share has dropped by 14 points. *Than* has grown from 1 per cent to 8 per cent, eight times its old share, and *to* has doubled from 7 to 14 per cent. Some people call *different than* wrong. The table shows variation that is real and growing, which is a descriptive statement, not a judgement. It belongs in an answer about grammar, beside the complaint tradition if someone in Text A is complaining.
+Here the function word is the whole story. *Different from* is still the commonest choice in the 2000s, but its share has dropped by 14 points. *Than* has grown from 1 per cent to 8 per cent, eight times its old share, and *to* has doubled from 7 to 14 per cent. Some people call *different than* wrong. A linguist reading these invented figures would say only that the variation grows from one column to the next, which is a descriptive statement, not a judgement. It belongs in an answer about grammar, beside the complaint tradition if someone in Text A is complaining.
 
 ### Culture: what people talk about
 
@@ -211,7 +211,7 @@ The syllabus also mentions lists of synonyms. These show which words competed fo
 | *merry* | 55 | 12 |
 | *gay* | 70 | 35 |
 
-*Happy* holds its place while the others fall. *Glad* falls furthest, by 115 per million. Now the warning that matters most: **a count cannot see meaning**. Much of the 2000s figure for *gay* is a different sense, 'homosexual', which was not what most 1850s writers meant, who used it for 'cheerful'. The count of 35 does not show how often anyone still uses it to mean cheerful. To know that, you would need a concordance, and you would have to read the lines.
+*Happy* holds its place while the others fall. *Glad* falls furthest, by 115 per million. Now the warning that matters most: **a count cannot see meaning**. In any real count of modern texts, much of the figure for *gay* would be a different sense, 'homosexual', which was not what most 1850s writers meant, who used it for 'cheerful'. The count of 35 does not show how often anyone still uses it to mean cheerful. To know that, you would need a concordance, and you would have to read the lines.
 
 :::key Reading a word table in four moves
 1. **Label it.** What collection, what date, what kind of language, before or after the node?

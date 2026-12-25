@@ -118,11 +118,12 @@ A form of the lower-case letter *s*, written *ſ*, used in handwriting and print
 - round *s* at the end: *Trees*, *Dominions*, *Skins*.
 - a capital *S* is always round: *Spring*, *Stone*.
 - with a double *s*, you may see the pair *ſs*: *poſsibly*.
+- in the 1600s and early 1700s, most printers also used round *s* before *k* and *b*: *skin*, *ask*, *husband*. From about 1750 they usually printed *ſkin* and *aſk*.
 :::
 
 It is not an *f*. Look closely and you will see that a printed *ſ* has at most a half crossbar, on one side. Reading it as *f* turns *ſold* into *fold*. It is not random either: it follows the rule above. Printers in Britain gave it up quickly at the end of the 1700s. *The Times* dropped it in 1803, and it is rare in good London printing after 1800. So a long *s* is a strong dating clue: a text that has it was very probably printed before about 1800.
 
-Text A also shows that the rule was not followed with complete care: *skin* in paragraph 4 is printed with a round *s*.
+Text A shows the last line of the rule too: *skin* in paragraph 4 has a round *s* because a *k* follows. What looks like a printer's slip is a pattern, which is a good reason to be slow to write "mistake".
 
 ### Thorn and *ye*
 
@@ -187,7 +188,7 @@ Most people who write *u* to a friend write *you* to a teacher. That is a choice
 A family of dense, angular typefaces, also called **gothic**, used in early European printing, including much English printing of the 1500s and early 1600s. The upright, rounded type we use now is called **roman**.
 :::
 
-In England, black letter stayed in use for Bibles, laws and some popular ballads after roman type had taken over most books. A Text A from the 1500s may be printed in it, with italic or roman for names. The exam cannot reproduce every old typeface faithfully: comment on what you can actually see.
+In England, roman type had taken over most books by about 1600, but black letter stayed in use for some Bibles, for laws and, until about 1700, for popular ballads. A Text A from the 1500s may be printed in it, with italic or roman for names. The exam cannot reproduce every old typeface faithfully: comment on what you can actually see.
 
 :::def Ligature
 Two or more letters joined into one piece of type, such as *ct* or *st* with a small loop, or *fi* with the dot of the *i* absorbed.
@@ -226,7 +227,7 @@ Older punctuation was often guided by how a passage would be read aloud: where t
 A slanting stroke, /, used in early printing and manuscripts to mark a pause, where modern writing would often use a comma.
 :::
 
-In 1490 Caxton wrote of his own time: *For we englysshe men / ben borne vnder the domynacyon of the mone*. He meant that English, like the moon, was never still. The sentence shows the virgule, *u* for *v* and *v* for *u* by position (*vnder*), *y* where we write *i* (*domynacyon*), and a verb *ben* (*are*) that has since gone.
+In 1490 Caxton wrote of his own time: *For we englysshe men / ben borne vnder the domynacyon of the mone*. He meant that English, like the moon, was never still. The sentence shows the virgule, *v* for *u* at the start of a word (*vnder*), *y* where we write *i* (*domynacyon*), and a verb *ben* (*are*) that has since gone.
 
 ## Morphology: word endings
 
@@ -282,7 +283,7 @@ The pattern of change: *do* gradually became required where no other auxiliary i
 The use of more than one negative word in a clause to express one negative meaning, often adding emphasis, as in *nobody never said nothing*.
 :::
 
-In *Twelfth Night*, Viola says that no woman *has, nor neuer none* will be mistress of her heart. Three negatives (*no*, *nor neuer*, *none*) make the refusal stronger. They do not cancel each other out. Multiple negation is found in many dialects of English today, and it has never stopped being logical to its speakers. What changed is that the written standard came to disapprove of it, especially during the grammar-writing of the 1700s.
+In *Twelfth Night*, Viola says that no woman *has, nor neuer none* will be mistress of her heart. The pile of negatives (*no*, *nor*, *neuer*, *none*) makes the refusal stronger. They do not cancel each other out. Multiple negation is found in many dialects of English today, and it has never stopped being logical to its speakers. What changed is that the written standard came to disapprove of it, especially during the grammar-writing of the 1700s.
 
 ### Be-perfect
 
@@ -496,9 +497,9 @@ Now the features are explained by rules and linked to a cause. The next step is 
 
 **Level 5, sophisticated**
 
-> The handbill's spelling is unsettled rather than careless. *Dropſy* and *Dropſie*, one paragraph apart, show that *-y* and *-ie* were still interchangeable, while the long *s* follows a strict positional rule (*ſold*, *Deſerts*, but *Trees*) that the compositor mostly, though not always, observed (*skin*). The pattern suggests that standardisation was uneven: conventions of letter shape were already firm in printing houses before the spelling of individual words was. That fits a period before Johnson's *Dictionary* gave printers one authority to consult, and it warns us against reading any single spelling as a guide to how the word was pronounced.
+> The handbill's spelling is unsettled rather than careless. *Dropſy* and *Dropſie*, one paragraph apart, show that *-y* and *-ie* were still interchangeable, while the long *s* follows a strict rule of position (*ſold*, *Deſerts*, but *Trees*); even the round *s* of *skin*, which looks like a slip, fits the habit of the time before *k*. The pattern suggests that standardisation was uneven: conventions of letter shape were already firm in printing houses before the spelling of individual words was. That fits a period before Johnson's *Dictionary* gave printers one authority to consult, and it warns us against reading any single spelling as a guide to how the word was pronounced.
 
-The level 5 paragraph makes a **claim**, proves it with two contrasting features and notes an exception, and draws a careful conclusion.
+The level 5 paragraph makes a **claim**, proves it with two contrasting features, explains an apparent exception, and draws a careful conclusion.
 :::
 
 :::tip What moved it up?

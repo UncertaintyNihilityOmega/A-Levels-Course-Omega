@@ -173,7 +173,7 @@ English from about 1500 to about 1700, the period of early printing, when gramma
 
 **Printing.** Caxton set up the first English printing press at Westminster in about 1476. Within a few decades, books and pamphlets reached far more readers than hand copying ever could. Printers, most of them in London, had to choose spellings, and the forms they chose spread.
 
-**Religion.** The Reformation put the Bible into English. William Tyndale's New Testament was printed in 1526 and smuggled into England; in 1539 the Great Bible was ordered into churches. The **King James Bible** of **1611** was read aloud in churches for centuries, so its rhythms and phrases settled into everyday English.
+**Religion.** The Reformation put the Bible into English. William Tyndale's New Testament was printed in 1526 and smuggled into England; the Great Bible of 1539 was the first one authorised to be read aloud in church services. The **King James Bible** of **1611** was read aloud in churches for centuries, so its rhythms and phrases settled into everyday English.
 
 **Learning.** Scholars of the Renaissance, the revival of classical learning, read Latin and Greek and wanted English to say what those languages could say. They borrowed thousands of words.
 
@@ -218,7 +218,7 @@ Intreate mee not to leaue thee, or to returne from following after thee: for whi
 
 **Morphology.** ‘goest’ and ‘lodgest’ carry the *-est* that goes with *thou*.
 
-**Pragmatics.** Ruth uses *thou* to Naomi: this is the intimate, loving form, not rudeness.
+**Pragmatics: a trap.** Do not read *thou* here as a sign of closeness. English Bible translators from Tyndale onwards used *thou* for **every** single person and *ye* for more than one, whatever their rank, because Hebrew and Greek mark that difference. In a play or a letter of the time the choice of pronoun can show affection or contempt; in the 1611 Bible it shows only **number**. The love is in the promises, not in the pronoun.
 
 **So what?** The verse shows the sound of the period, and the slow, balanced sentence that made this translation memorable.
 :::
@@ -243,7 +243,7 @@ Writers disagreed about all these new Latin words. An **inkhorn** was a small po
 A learned word borrowed from Latin or Greek, or modelled on them, that critics in the sixteenth century mocked as showing off.
 :::
 
-One critic was Thomas Wilson, whose handbook on persuasive speaking appeared in 1553. Here is the passage. The original uses shorthand, such as a stroke over a vowel for a missing *n* or *m*; we have written those words out in full. The transcription we used prints long s as s, so we have not guessed where ſ stood.
+One critic was Thomas Wilson, whose handbook on persuasive speaking appeared in 1553. Here is the passage. The original uses shorthand, such as a stroke over a vowel for a missing *n* or *m*; we have written those words out in full, and supplied one letter in ‘ynkehorne’ and one in ‘fine’ that cannot be read in the copy. The transcription we used prints long s as s, so we have not guessed where ſ stood.
 
 :::text Text A: from Thomas Wilson, The Arte of Rhetorique (London, 1553), the opening of his advice on plain speaking
 **1** EMong al other lessons, this should first be learned, that we neuer affect any straunge ynkehorne termes, but so speake as is commonly receiued: neither sekyng to be ouer fine, nor yet liuyng ouer carelesse, vsyng our speache as most men do … Some seke so farre for outlandishe Englishe, that thei forget altogether their mothers language. And I dare swere this, if some of their mothers were aliue, thei were not able to tell, what thei say, & yet these fine Englishe clerkes, will saie thei speake in their mother tongue, if a man should charge them for counterfeityng the kynges English. Some farre iorneid ientlemen at their returne home, like as thei loue to go in forrein apparell, so thei wil pouder their talke with ouersea language. He that cometh lately out of France, wil talke French English, & neuer blushe at the matter.
@@ -252,11 +252,11 @@ One critic was Thomas Wilson, whose handbook on persuasive speaking appeared in 
 :::eg Reading Text A at every level
 **What it says.** Use ordinary words. Some people show off with foreign ones so much that their own mothers would not understand them, and travellers come home sprinkling French into their English.
 
-**Orthography.** Spelling varies even inside one passage: ‘straunge’, ‘speake’ and ‘speache’ show extra vowels and final *-e*; ‘vsyng’ uses *v* at the start of a word and *y* where we write *i*; ‘thei’ is our *they*.
+**Orthography.** Spelling varies even inside one passage: the same word is ‘Englishe’ and ‘English’, ‘will’ and ‘wil’. ‘straunge’ has an extra vowel, and ‘speake’ and ‘speache’ have a final *-e*; ‘vsyng’ uses *v* at the start of a word and *y* where we write *i*; ‘thei’ is our *they*.
 
 **Morphology.** ‘cometh’ has the *-eth* ending, where we would say *comes*.
 
-**Syntax.** ‘neuer blushe’ puts *never* before the verb without *do*. Long sentences are chained with commas and ‘&’.
+**Syntax.** ‘if some of their mothers were aliue, thei were not able to tell’ uses plain *were* in the second half, where we need *would*: *they would not be able to tell*. Long sentences are chained with commas and ‘&’.
 
 **Lexis and semantics.** ‘clerkes’ means scholars, not office workers. ‘affect’ means *take up for show*. ‘apparell’ (clothing) is a French borrowing that Wilson uses himself while complaining about foreign talk.
 
@@ -289,11 +289,11 @@ English from about 1700 to about 1900, when printed spelling and grammar became 
 
 **Print changes its look.** In the mid-1790s new type began to drop the long s, and *The Times* stopped using it in 1803. After about 1800 it is rare in good London printing, though people went on writing it by hand for some time.
 
-**Empire.** Trade and conquest, including British rule in Bengal after 1757 and settlement in Australia from 1788, brought English into contact with hundreds of languages. It borrowed words such as *bungalow*, *shampoo*, *jungle* and *pyjamas* from South Asia. These contacts were unequal, and many peoples were pressed to learn English; say so plainly when a text calls for it. [English in the world](#englang.world) takes the story further.
+**Empire.** Trade and conquest, including British rule in Bengal after 1757 and settlement in Australia from 1788, brought English into contact with hundreds of languages. It borrowed words such as *shampoo* (1762), *jungle* and *pyjamas* (about 1800) from South Asia, where trade had already brought in *bungalow* in the 1670s. These contacts were unequal, and many peoples were pressed to learn English; say so plainly when a text calls for it. [English in the world](#englang.world) takes the story further.
 
 **Industry, science and the novel.** Factories, railways and laboratories needed names. The word *scientist* itself was invented in 1833. Science mostly built its new words from Latin and Greek parts, so *photograph* ('light' plus 'drawing') and *telephone* ('far' plus 'sound') could be understood by scholars in many countries. The novel grew into the favourite reading of the middle class. Novelists often printed regional and working-class speech with altered spelling (*'ouse* for *house*, *gettin'* for *getting*), while the narrator wrote in the standard. On the page, the standard looked neutral and every other voice looked marked, which is an attitude, not a fact about the voices.
 
-**Schools, post and class.** The Education Act of 1870 started to bring elementary schooling to every child in England and Wales, and attendance became compulsory a few years later. Cheap postage (the Penny Post of 1840) put more ordinary people in the habit of writing. Schools taught one standard written form and often discouraged local words and accents. As education spread, the way you spoke became a mark of class: a **dialect** is a variety with its own words and grammar, an **accent** is only how it sounds, and a standard is one dialect that has gained prestige. Accent and dialect are studied with [sounds](#englang.f.sounds) and in the Paper 4 chapters.
+**Schools, post and class.** The Education Act of 1870 started to bring elementary schooling to every child in England and Wales, and attendance became compulsory everywhere in 1880. Cheap postage (the Penny Post of 1840) put more ordinary people in the habit of writing. Schools taught one standard written form and often discouraged local words and accents. As education spread, the way you spoke became a mark of class: a **dialect** is a variety with its own words and grammar, an **accent** is only how it sounds, and a standard is one dialect that has gained prestige. Accent and dialect are studied with [sounds](#englang.f.sounds) and in the Paper 4 chapters.
 
 **What the rule-makers argued about.** Eighteenth-century grammars often told readers to avoid two negatives together (*I don't know nothing*) on the logical ground that they cancel, and to avoid double comparatives such as Shakespeare's *most unkindest*. Many people went on speaking as before, which is why a rule in a book is evidence of an **attitude**, and not proof of how anyone talked.
 
@@ -637,7 +637,7 @@ A: Any two, for example: *thou* forms with *-est* (‘goest’, ‘lodgest’); 
 Q: [4 marks] ★★ Explain how printing affected English spelling.
 H: Think about who chose the spellings and how far a printed page travelled.
 H: Did printing fix spelling at once?
-A: Printers had to choose spellings and their pages reached many readers, so their habits spread, especially those of London. But spelling stayed variable for a long time: Wilson's ‘speake’ and ‘speache’ show that printed books of 1553 were not yet consistent. Printing made standardisation possible; dictionaries, grammars and schools helped finish it.
+A: Printers had to choose spellings and their pages reached many readers, so their habits spread, especially those of London. But spelling stayed variable for a long time: Wilson's page of 1553 prints both ‘Englishe’ and ‘English’, so even one printed book was not yet consistent. Printing made standardisation possible; dictionaries, grammars and schools helped finish it.
 
 Q: [4 marks] ★★ Choose two words from Text A and Text C and say what they show about borrowing.
 A: ‘apparell’ (A) is a French borrowing used by a writer complaining about foreign words; ‘acquirements’ (C) is a formal Latinate noun in a Victorian lecture. Together they show that borrowed words became part of ordinary formal English, and that formality still attached to the Latin and French layers of the vocabulary.

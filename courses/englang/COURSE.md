@@ -55,7 +55,8 @@ tone, blocks and marking pattern. Your package file has everything else.
 - `langcheck.py` relies on this: every ‘…’ outside a text must be found in a text of the chapter, or be in the script's `allow` set.
 - Transcripts: a table `| Line | Speaker | Words |`, no capitals, apostrophes or punctuation, the printed key's symbols only: `(.)` `(1)` `//` `<u>stress</u>`
   `[*laughs*]` `*&lt;shakes the dice&gt;*` `LOUD` `°quiet°` ↗ ↘ /wɪv/. Put `//` at the start and end of the overlapping words of both speakers.
-- N-gram graphs: `data/ngram.py` (read its header); keep the call in `data/<chapter-id>.py`. Collocate tables: Markdown, five rows, two columns.
+- Invented tables and graphs: say "invented data" in the title, and never write a sentence that uses their numbers as evidence about real English ("in these invented figures …").
+- N-gram graphs: `data/ngram.py` (read its header; use `small=True` for new graphs, so that labels can be read on a phone); keep the call in `data/<chapter-id>.py`. Collocate tables: Markdown, five rows, two columns.
 - A task that prints a transcript also prints the key (in exam chapters and mocks, the IPA table too).
 
 ## Marking pattern (levels, not points)

@@ -118,7 +118,9 @@
         }));
         const why = h('p', { 'aria-live': 'polite', style: { margin: '4px 0 8px', minHeight: '1.4em' } });
         const lid = W.uid('li');
-        const lifts = p.lifts.map(function (o) {
+        // sets list the best lift first: turn the list so that its place changes from paragraph to paragraph
+        const cut = p.lifts.length - (at + 1) % p.lifts.length;
+        const lifts = p.lifts.slice(cut).concat(p.lifts.slice(0, cut)).map(function (o) {
           const b = choice(o[0]);
           b.addEventListener('click', function () {
             b.setAttribute('aria-pressed', 'true');

@@ -27,7 +27,7 @@
   const EVENTS = [
     [1476, 'print', 'Caxton sets up a printing press', 'William Caxton began printing in Westminster in about 1476. His books could reach many more readers than hand copying ever had.', 'Printers had to choose spellings and forms, and the choices of London printers began to spread.'],
     [1526, 'print', 'Tyndale\'s New Testament is printed', 'William Tyndale\'s English New Testament was printed abroad in 1526. Copies were smuggled into England.', 'It put the Bible into everyday English and shaped the phrasing of later versions.'],
-    [1539, 'people', 'The Great Bible is ordered into churches', 'Henry VIII authorised an English Bible to be read aloud in church services. The first copies were begun in Paris in 1539.', 'One English text began to be heard across the country.'],
+    [1539, 'people', 'The Great Bible is read in churches', 'Henry VIII authorised an English Bible to be read aloud in church services. It was printed partly in Paris and finished in London in 1539.', 'One English text began to be heard across the country.'],
     [1553, 'words', 'Wilson attacks inkhorn terms', 'Thomas Wilson\'s handbook on persuasive speaking told readers to avoid strange learned words. He wrote a mock letter full of them.', 'It shows that borrowing from Latin and Greek was already controversial.'],
     [1604, 'words', 'Cawdrey\'s list of hard words', 'Robert Cawdrey\'s A Table Alphabeticall is usually called the first English dictionary. It explained 2,543 hard words, mostly borrowed ones.', 'English vocabulary had grown so fast that readers needed help.'],
     [1607, 'people', 'Jamestown is settled in Virginia', 'English settlers began a lasting colony at Jamestown. English now had a second home across an ocean.', 'American and British English began to change along different paths.'],
@@ -43,7 +43,7 @@
     [1803, 'print', 'The Times drops the long s', 'New type had begun to drop the long s in the mid-1790s, and The Times changed on 10 September 1803. Handwriting kept it longer.', 'A printed text with long s is probably from before about 1800.'],
     [1828, 'words', 'Webster\'s American Dictionary', 'Noah Webster published An American Dictionary of the English Language. He favoured simpler American spellings.', 'It helped to make American spelling distinct.'],
     [1840, 'print', 'The Penny Post', 'Cheap postage meant that many more people could send letters. Writing became part of ordinary life.', 'Letter styles, polite formulas and spelling spread more widely.'],
-    [1870, 'people', 'Education Act (England and Wales)', 'The Act began to bring elementary schooling within reach of every child. Attendance became compulsory a few years later.', 'Schools spread one written standard and often discouraged local speech.'],
+    [1870, 'people', 'Education Act (England and Wales)', 'The Act began to bring elementary schooling within reach of every child. Attendance became compulsory everywhere in 1880.', 'Schools spread one written standard and often discouraged local speech.'],
     [1876, 'print', 'The telephone', 'Alexander Graham Bell applied for a patent on the telephone. Voices could now travel by wire.', 'New words and new habits of talking at a distance followed.'],
     [1884, 'words', 'First part of the Oxford English Dictionary', 'A historical dictionary began to appear in parts, showing how words had changed. The full work was finished in 1928.', 'It gave scholars dated evidence for the history of words.'],
     [1914, 'people', 'The First World War', 'Soldiers from many regions and countries served together. A second world war followed in 1939.', 'War mixed accents and brought words such as tank and blitz into daily use.'],
@@ -317,6 +317,8 @@
       const it = QUIZ[q];
       bandBtns.forEach(([b, btn]) => btn.setAttribute('aria-pressed', String(!done && b === picked)));
       qOut.textContent = '';
+      // on the score page the bands and Previous have nothing to do: hide them
+      [qAsk, qBands, qBack].forEach(x => { x.style.display = done ? 'none' : ''; });
       if (done) {
         qHead.textContent = 'Finished';
         qLine.textContent = 'You answered ' + rightFirst() + ' of ' + QUIZ.length + ' with a right or defensible band at the first try.';

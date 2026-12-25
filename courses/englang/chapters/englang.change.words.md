@@ -47,7 +47,7 @@ English has borrowed throughout its history. A borrowed word often arrives with 
 | Greek (often through Latin or French) | *democracy*; new coinages from Greek parts such as *photograph* | ideas and science |
 | Italian | *balcony*, *piano*, *volcano* | architecture, music, geography |
 | Dutch | *yacht* | sailing and trade |
-| Spanish, from Nahuatl | *chocolate*, *mosquito* (Spanish) | contact with the Americas |
+| Spanish | *mosquito* ('little fly'); *chocolate*, which Spanish took from Nahuatl, a language of Mexico | contact with the Americas |
 | Hindi and Urdu | *bungalow*, *shampoo*, *jungle*, *pyjamas* | contact with South Asia |
 | Arabic (often through other languages) | *algebra*, *alcohol*, *coffee* | science and trade |
 | Yoruba | *agbada*, *akara*, *danfo* | West African dress, food and city life |
@@ -63,9 +63,9 @@ Borrowing comes in waves, and each wave tells you who was in contact with whom. 
 |---|---|---|---|
 | before 1100 | Latin (through the Church), Old Norse | *sky*, *egg*, *they* (Norse) | conversion to Christianity; Scandinavian settlement |
 | 1066–1500 | French, Latin | *government*, *court*, *judge* | a French-speaking ruling class |
-| 1500–1700 | Latin, Greek, Italian, Spanish, Dutch | *piano*, *volcano*, *yacht*, *chocolate* | Renaissance learning, trade and travel |
-| 1700–1900 | South Asian, African and Australian languages; scientific Latin and Greek | *shampoo*, *bungalow*, *photograph* | empire and science |
-| 1900 to now | Japanese, many others, American English | *tsunami*, *karaoke*, *emoji* | global travel, media and the internet |
+| 1500–1700 | Latin, Greek, Italian, Spanish, Dutch | *balcony*, *volcano*, *yacht*, *chocolate* | Renaissance learning, trade and travel |
+| 1700–1900 | South Asian, African and Australian languages; scientific Latin and Greek; Italian for music | *shampoo*, *pyjamas*, *photograph*, *piano* | empire, science and the arts |
+| 1900 to now | Japanese, many others, American English | *karaoke*, *emoji*, *danfo* | global travel, media and the internet |
 
 #### How a borrowed word settles in
 
@@ -105,7 +105,7 @@ Borrowing the idea and the structure of a foreign word by translating its parts 
 :::
 
 :::warn "English borrowed it because English had no word"
-Sometimes true: there was no English word for a tsunami. Often not: English had *ask* and still borrowed *question* and *interrogate*. Borrowed words also arrive for **prestige**, for a shade of meaning or because a group of speakers use them together.
+Sometimes true: there was no English word for karaoke. Often not: English had *tidal wave* and still borrowed *tsunami*; it had *ask* and still borrowed *question* and *interrogate*. Borrowed words also arrive for **prestige**, for a shade of meaning or because a group of speakers use them together.
 :::
 
 ### Compounding
@@ -202,7 +202,7 @@ Blends are popular in journalism and advertising because they pack two ideas int
 Making a shorter word by removing something that looks like an affix from a longer word that existed first.
 :::
 
-The verb *edit* was formed from *editor*, *burgle* from *burglar* (in the nineteenth century), *televise* from *television*, *babysit* from *babysitter* and *donate* from *donation*. It looks like ordinary derivation running backwards: speakers assume that *editor* must be *edit* + *-or*, and so they invent *edit*.
+The verb *edit* was probably formed from *editor*, *burgle* from *burglar* (in the nineteenth century), *televise* from *television*, *babysit* from *babysitter* and *donate* from *donation*. It looks like ordinary derivation running backwards: speakers assume that *editor* must be *edit* + *-or*, and so they invent *edit*.
 
 :::eg Is it a backformation or a derivation?
 **Question.** *Teacher* from *teach*; *babysit* from *babysitter*. Which is which?
@@ -734,7 +734,7 @@ A: Compare neighbours of a word like *awful* at two dates. If the older column h
 
 Q: [6 marks] ★★★ "Borrowed words are a sign of weakness in a language." Discuss using two borrowings.
 H: What did each borrowing add?
-A: A strong answer disagrees with evidence: *bungalow* and *tsunami* added names for things met through contact, and borrowing has happened in every period. Loanwords adapt to English grammar (*bungalows*), which shows that the language takes them in. Mention that attitudes to borrowing vary, as in Wilson's attack on inkhorn terms, and that complaint is an attitude, not evidence of decline.
+A: A strong answer disagrees with evidence: *bungalow* and *karaoke* added names for things met through contact, and borrowing has happened in every period. Loanwords adapt to English grammar (*bungalows*), which shows that the language takes them in. Mention that attitudes to borrowing vary, as in Wilson's attack on inkhorn terms, and that complaint is an attitude, not evidence of decline.
 :::
 
 :::try Stretch for A*

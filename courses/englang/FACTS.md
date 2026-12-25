@@ -228,6 +228,22 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
   (few books). It counts printed books, not speech. Graphs and data may be reused freely.
 - British National Corpus: named on the June 2024 paper as 1980s–1993. EEBO and a current-English corpus (2020–2022) appear on the 2029 specimen.
 
+**Added by the review of P9–P12 (25 Dec 2026)** (WP = English Wikipedia; Ety = Etymonline, read through search results because the pages refuse automatic reading):
+- **Long s, detail:** English printers of about 1600 to the 1740s used round *s* before *k* and *b* (*ask*, *husband*); from about 1750 long s there too (Andrew West, babelstone.co.uk, "Rules for long s").
+- **Thou:** in Tyndale and the King James Bible it marks singular number, not intimacy or rank; gone from most southern speech by about 1650 (WP Thou). *Ye* for *the* is a thorn, never said with /j/ (WP Thorn).
+- **Black letter:** roman dominant from the 1590s; black letter kept for some Bibles, laws and ballads until about 1700 (WP Blackletter; UC Santa Barbara ballad archive).
+- **Great Bible 1539:** printed partly in Paris, finished in London; the first authorised to be read aloud in church (WP). **Education:** Act of 1870 covers England and Wales; attendance compulsory everywhere from 1880 (WP).
+- **Passive progressive** (*is being built*) replaced *is building* from the late 1700s; 19th-century grammarians objected (WP Passival). **Lowth's grammar: 1762** (Project Gutenberg 72554).
+- **Dates (WP):** London Gazette 7 Nov 1665 (as Oxford Gazette); Murray 1795; Webster's Third Sept 1961; OED 1884–1928; BBC spoken English committee 1926–39; radio licence 1923–1971; British National Corpus 1991–94;
+  Ms. preview Dec 1971, first issue July 1972; Web open to the internet Aug 1991; first text message 3 Dec 1992.
+- **Meanings (Ety):** *nice* agreeable 1769; *silly* foolish 1570s; *awful* very bad 1809; *girl* either sex c.1300; *bird* young bird until c.1400; *hound* narrowed 12th c.; *decimate* loose sense 1660s.
+- **First dates (Ety):** mosquito 1580s; chocolate, coffee c.1600; balcony 1610s; bungalow 1670s; shampoo 1762 (hair 1860); pianoforte 1767; pyjamas 1800; donate 1819; cardigan 1868; burgle 1869; brunch, tsunami 1896; motel 1925;
+  televise 1927; nylon 1938; karaoke 1979. *Napron*, *nadder* became *apron*, *adder*. *Edit* 1791, only "perhaps" from *editor*.
+- **Martha's Vineyard, later studies:** Blake and Josey 2003 no longer found the island vowel; Pope, Meyerhoff and Ladd 2007 found the change continuing (WP Real-time sociolinguistics).
+- **Postal 1968, p. 283** (fins on cars): the quotation agrees in two independent secondary sources; the book was not opened.
+- **Wilson 1553:** both extracts checked word for word (EEBO-TCP A15530); two unreadable letters supplied. **Johnson to Chesterfield, 7 Feb 1755:** checked word for word (Gutenberg 8918; two cuts; 400 words).
+  Johnson's *patron*, "Commonly a wretch who supports with insolence, and is paid with flattery": Dartmouth Rauner Library and samueljohnson.com agree; the 1755 page was not opened. No chapter quotes it yet.
+
 ## Facts for child language acquisition
 - Skinner, *Verbal Behavior* (**1957**): operant conditioning, imitation, reinforcement. Chomsky's review (**1959**) rejected it. LAD: Chomsky (1965).
   Poverty of the stimulus: Chomsky 1968, 1980 (Stanford Encyclopedia of Philosophy, SEP).
@@ -290,8 +306,8 @@ Checked (source in brackets; WP = English Wikipedia article on the subject, read
 - Real historical extracts (out of copyright): give author, title, date and place, and check the wording against a scan or a scholarly edition before use.
 
 ## Not verified (check against a good source before using more than the name and the idea; if you cannot, leave it out)
-Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
-Lowth's grammar (1762 is usual; one source says 1761) · the "fis" phenomenon (Berko and Brown 1960) · Saks 62% (the other two figures and the sample
+*Danfo* in the OED update of January 2020 · origins and dates of *quiz*, *holiday*, *sparrowgrass*, *algebra*, *jungle*, *government*, *court*, *judge* (one source only) · Hockett's date (1958 is usual) · Crystal's "tide" metaphor · Goodman's informalisation (1996) · Halliday's functional theory of change (use "functional theory", no date) ·
+the "fis" phenomenon (Berko and Brown 1960) · Saks 62% (the other two figures and the sample
 were confirmed) · Milroy's Clonard finding · Hyde (2005) gender similarities · Loftus and Palmer (1974) · Eckert (1989) · Cheshire, Reading (1982) ·
 Tajfel and Turner (1979) · Butler (1990) · Achebe on English (1965) · Krauss (1992) ·
 Skutnabb-Kangas (2000) · Fishman's scale (1991) · Pennycook, Seidlhofer dates beyond those above · any exact words by a named person.

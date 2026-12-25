@@ -445,7 +445,7 @@ Here is a different student's answer to the same brief. It does the task. Compar
 >
 > He smiled at me but the smile was strange. He hung the coat up and went into the kitchen to make some tea. I stared at the coat for a long time. I was very worried. Why would Dad lie to me about a coat?
 
-**Margin · AO2:** clear and chronological, with a setting, correct speech punctuation and a question in the narrator's head. Three weaknesses: the feelings are named (‘very worried’), ‘Dad always wears his blue anorak, he has had it for years’ is a comma splice, and the tense of ‘always wears’ clashes with the past-tense story.
+**Margin · AO2:** clear and chronological, with a setting, correct speech punctuation and a question in the narrator's head. Two weaknesses: the feelings are named (‘very worried’), and ‘Dad always wears his blue anorak, he has had it for years’ is a comma splice. (The present tense there is fine, because it states a habit that is still true, like ‘Dad cannot stand peppermint’ in the Level 5 text.)
 
 > When he was busy I put my hand in the pocket. Inside there was some peppermints and a childs red mitten. Dad hates peppermints so this was very weird. My heart was beating fast. Then I find a library card with a different name on it. Whose coat was this? And why did Dad have it?
 >
@@ -686,7 +686,7 @@ A: **Unpack it.** A diary, private, for yourself. Show excitement and fear throu
 >
 > Passport on the pillow. Checked it four times. It has not gone anywhere, which I suppose is its job.
 >
-> Mum has labelled the boxes. KITCHEN. WINTER. BOOKS (HERS). There is one labelled MISC in her capitals, and she has taped it so firmly that I am not to open it until we arrive. It rattles. I have decided it is spoons, because I do not want it to be anything else.
+> Mum has labelled the boxes. KITCHEN. WINTER. BOOKS (HERS). There is one labelled MISC in her capitals, and she has taped it so firmly that I am clearly not meant to open it until we arrive. It rattles. I have decided it is spoons, because I do not want it to be anything else.
 >
 > At supper Mrs Adeyemi came round with a plate under a tea towel and said she would not come in, then came in and stayed two hours. She asked whether I was excited. I said yes, very, and heard how loud it came out. Then she asked about the school and I did an imitation of a confident person for almost five minutes. Well done, me.
 >

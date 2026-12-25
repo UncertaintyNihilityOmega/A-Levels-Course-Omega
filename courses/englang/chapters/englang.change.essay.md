@@ -132,14 +132,14 @@ Here is a genuine letter. Read it once for sense, then again with a pencil.
 
 **2** When, upon some slight encouragement, I first visited your Lordship, I was overpowered, like the rest of mankind, by the enchantment of your address; and could not forbear to wish that I might boast myself *Le vainqueur du vainqueur de la terre*;—that I might obtain that regard for which I saw the world contending; but I found my attendance so little encouraged, that neither pride nor modesty would suffer me to continue it. …
 
-**3** Seven years, my Lord, have now past, since I waited in your outward rooms, or was repulsed from your door; during which time I have been pushing on my work through difficulties, of which it is useless to complain, and have brought it, at last, to the verge of publication, without one act of assistance, one word of encouragement, or one smile of favour. Such treatment I did not expect, for I never had a Patron before.
+**3** Seven years, my Lord, have now past, since I waited in your outward rooms, or was repulsed from your door; during which time I have been pushing on my work through difficulties, of which it is useless to complain, and have brought it, at last, to the verge of publication, without one act of assistance, one word of encouragement, or one smile of favour. Such treatment I did not expect, for I never had a Patron before. …
 
 **4** Is not a Patron, my Lord, one who looks with unconcern on a man struggling for life in the water, and, when he has reached ground, encumbers him with help? The notice which you have been pleased to take of my labours, had it been early, had been kind; but it has been delayed till I am indifferent, and cannot enjoy it; till I am solitary, and cannot impart it; till I am known, and do not want it. I hope it is no very cynical asperity not to confess obligations where no benefit has been received, or to be unwilling that the Publick should consider me as owing that to a Patron, which Providence has enabled me to do for myself.
 
 **5** Having carried on my work thus far with so little obligation to any favourer of learning, I shall not be disappointed though I should conclude it, if less be possible, with less; for I have been long wakened from that dream of hope, in which I once boasted myself with so much exultation. My Lord, Your Lordship's most humble, Most obedient servant, SAM. JOHNSON.
 :::
 
-*World* is a weekly magazine; *Le vainqueur du vainqueur de la terre* is French for 'the conqueror of the conqueror of the earth'; *asperity* means harshness; a *patron* was a rich person who supported a writer or artist. The paragraph numbers are ours; the real paper prints line numbers instead.
+*World* is a weekly magazine; *Le vainqueur du vainqueur de la terre* is French for 'the conqueror of the conqueror of the earth'; *asperity* means harshness; a *patron* was a rich person who supported a writer or artist. The paragraph numbers are ours; the real paper prints line numbers instead. Two short passages are cut, and the line that names the earl is left out. This edition of 1887 keeps spellings such as *publick* but prints a modern *s* for the long *s* of 1755, so say nothing about the long *s* here. Texts B and C were made up for practice, so treat them as evidence only inside this exercise; in the real paper the table comes from a real corpus and the graph from real books.
 
 :::text Text B: the five words most often found immediately before patron and notice in an invented collection of British English from 2000 to 2019 (invented data)
 | *patron* | *notice* |
@@ -164,7 +164,7 @@ In Text C the solid line, labelled *know not*, is the phrase *I know not*; the d
 - So the examiner is asking about **meaning** (two words whose company has changed), **grammar** (negation without *do*) and, through both, about the world the letter comes from: patronage, deference and a standard English still being made.
 
 :::warn What the table is and is not
-Table B counts modern writing only. It shows how *patron* and *notice* behave **now**; the letter shows how Johnson used them **then**. The change is in the gap between the two, and you must say so. A table of 2000–2019 cannot show what either word meant in 1755.
+Text B counts modern writing only. It shows how *patron* and *notice* behave **now**; the letter shows how Johnson used them **then**. The change is in the gap between the two, and you must say so. A table of 2000–2019 cannot show what either word meant in 1755.
 :::
 
 ### The quick audit of Text A
@@ -457,7 +457,7 @@ No model answer is the only answer. An essay that leaves out negation altogether
 **What is wrong, line by line**
 
 1. Paragraph 1 lists three observations with no explanation of any of them, and *old words* is vague.
-2. Paragraph 2 copies Table B and says nothing about Text A. It is pure description.
+2. Paragraph 2 copies Text B and says nothing about Text A. It is pure description.
 3. Paragraph 3 reads the graph but gives no dates or figures, offers a cause that could explain anything, and never connects it to ‘I know not’.
 4. The conclusion is empty.
 
