@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P10 · englang.change (8.7k words), englang.change.words (8.3k), widget lang-timeline (probe clean, all buttons pressed by scratch/p10_press.js), checks+phone ok; word dates from Etymonline/Wikipedia/Wiktionary, not OED (listed in packages/P10.md: spot-check)
+Last: 2026-12-25 · WRITE P12 · englang.change.data, englang.change.essay; widgets lang-ngram, lang-concord; check+phone pass. Reviewer: Set 1 is a genuine Johnson letter (cuts marked); press tests in data/; notes in packages/P12.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -16,8 +16,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P9: written 2026-12-24
 - P10: written 2026-12-25
 - P11: written 2026-12-25
-- P12: writing 2026-12-25
-- P13: open
+- P12: written 2026-12-25
+- P13: writing 2026-12-25
 - P14: open
 - P15: open
 - P16: open
