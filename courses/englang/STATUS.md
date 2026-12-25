@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P12 · englang.change.data, englang.change.essay; widgets lang-ngram, lang-concord; check+phone pass. Reviewer: Set 1 is a genuine Johnson letter (cuts marked); press tests in data/; notes in packages/P12.md
+Last: 2026-12-25 · WRITE P13 · englang.acquisition (7936 words), englang.cla.sounds (7027 words); widget lang-transcript + set bath (probe clean, every control pressed by script). Reviewer: see Writer's notes in packages/P13.md (fis, Nelson, Bloom rest on secondary sources).
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -17,8 +17,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P10: written 2026-12-25
 - P11: written 2026-12-25
 - P12: written 2026-12-25
-- P13: writing 2026-12-25
-- P14: open
+- P13: written 2026-12-25
+- P14: writing 2026-12-25
 - P15: open
 - P16: open
 - P17: open
