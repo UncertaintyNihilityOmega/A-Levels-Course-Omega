@@ -5,10 +5,10 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P9 written Dec 24 (foundations, Paper 1, Paper 2; 22 chapters).
-  P1–P8 reviewed and fixed, no open items. **Next: Writers on P10 and P11** (A Level theory starts), then P12, then the review
-  of P9–P12 (P9: judge the models, level paragraphs, marks and widget set `commentary1`; Tab through its two writing desks).
-- Run of Dec 25 (started 07:36 on this PC): P10 and P11 being written. The user is here: the preview server may be used, and the
+  `englang.analysis`; the 2029 syllabus has its own chapter): P1–P13 written (foundations, Papers 1 and 2, language change,
+  child language stages and sounds; 30 chapters). P1–P12 reviewed, no open items. **P14 and P15 being written (claimed Dec 25);
+  next: P16, then the review of P13–P16** (P13: three studies rest on secondary sources, see packages/P13.md).
+- Run of Dec 25 (started 07:36 on this PC). The user is here: the preview server may be used, and the
   usage gate does not hold agents back in this run (the user resets the limits when they are near 100%).
 - English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
   use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
