@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P17 · englang.world.ethics, .future, .essay written (check and phone pass); set lang-markit world1 probed and every button pressed; sources in packages/P17.md, many seen only as search summaries (spot check); two extra cases Iceland and Rakuten
+Last: 2026-12-25 · WRITE P18 · englang.self (8961 w), englang.self.thought (8984 w); no widget; checks and phone pass; reviewer: cousin fact is Hawaiian (hoahanau exists, text says so), several originals read only via secondary sources, see packages/P18.md notes
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -22,8 +22,8 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P15: reviewed 2026-12-25
 - P16: written 2026-12-25
 - P17: written 2026-12-25
-- P18: writing 2026-12-25
-- P19: open
+- P18: written 2026-12-25
+- P19: writing 2026-12-25
 - P20: open
 - P21: open
 - P22: open
