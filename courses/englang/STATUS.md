@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-25 · WRITE P22 · englang.mock.p1 and englang.mock.p2 written (full mark schemes, level tables, Level 5 and Level 3 models, how to mark yourself); checks and phone pass; no widgets; reviewer: judge model levels, look at both pages in the preview (notes in packages/P22.md)
+Last: 2026-12-25 · WRITE P21 · exam.p3, exam.p4, mixed.a2 written; no widget; check and phone pass; reviewer: check the c.1810 forms in mixed.a2 Text A and the notes in packages/P21.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -25,9 +25,9 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P18: reviewed 2026-12-25
 - P19: reviewed 2026-12-25
 - P20: written 2026-12-25
-- P21: writing 2026-12-25
+- P21: written 2026-12-25
 - P22: written 2026-12-25
-- P23: open
+- P23: writing 2026-12-25
 - P24: open
 - READER: open
 - FINAL: open
