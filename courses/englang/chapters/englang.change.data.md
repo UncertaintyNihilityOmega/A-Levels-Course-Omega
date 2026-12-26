@@ -413,7 +413,7 @@ The exam asks for a whole essay. Here we practise one paragraph. Extract D is th
 **3** Upon our return we found Papa had been waiting dinner this half hour. He declared that if I will go gadding about in public conveyances, he shall not be held answerable for the consequences. I said nothing, which I find is the safest course.
 :::
 
-*Merino* is a fine wool cloth; *to have it made up* means to have it sewn into a garment; *to wait dinner* means to delay the meal.
+*Merino* is a fine wool cloth; *to have it made up* means to have it sewn into a garment; *to wait dinner* means to delay the meal; *to gad about* means to go around looking for amusement; a *public conveyance* is public transport.
 
 :::note The task
 Using Extract D and Graphs 1 and 2, analyse one way in which the grammar of the diary reflects the English of its time.

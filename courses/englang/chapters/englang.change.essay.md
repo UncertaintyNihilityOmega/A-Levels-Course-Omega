@@ -234,7 +234,7 @@ The framework plan is safe and clear; examiners praise it. The theme plan makes 
 | Patron | ‘I never had a Patron before’, capital P | B: *regular, royal, wealthy* | broadening; end of patronage |
 | Notice | ‘The notice which you have been pleased to take’ | B: *take* beside *short, written* | polysemy; old sense in a fixed phrase |
 | Negation | ‘I know not’, ‘did not expect’, ‘do not want’ | C: crossing about 1830 | do-support, gradual change |
-| Spelling | ‘publick’, ‘have now past’ | (C's note on variation) | standardisation |
+| Spelling | ‘publick’, ‘have now past’ | — | standardisation |
 | Address | ‘My Lord’, ‘most obedient servant’ | — | pragmatics, social change |
 :::
 
@@ -386,7 +386,7 @@ The feature is named and the graph is read at a date. The paragraph stops at *ha
 
 **Level 4, detailed**
 
-> The letter's negatives show a grammar in transition. ‘I know not’ places *not* straight after the lexical verb, a pattern that do-support has since replaced, and Text C confirms that it was still usual in 1755: *I know not* runs at about 0.0026 per cent, more than twice the figure for *I do not know*. Yet Johnson also writes ‘I did not expect’ and ‘do not want it’, so he already had do-support. The change was gradual, and the verb *know* seems to have held out longer.
+> The letter's negatives show a grammar in transition. ‘I know not’ places *not* straight after the main verb, a pattern that do-support has since replaced, and Text C confirms that it was still usual in 1755: *I know not* runs at about 0.0026 per cent, more than twice the figure for *I do not know*. Yet Johnson also writes ‘I did not expect’ and ‘do not want it’, so he already had do-support. The change was gradual, and the verb *know* seems to have held out longer.
 
 Exact quotations, a dated reading of the graph and a second piece of evidence that complicates the picture.
 
@@ -418,7 +418,7 @@ The task is the whole of Question 1 for Set 1. The model below is about 800 word
 
 **Margin · AO5:** data used with a hedge; an old sense found inside the modern table. **AO4:** polysemy; limit of evidence.
 
-> Grammar was in motion too. ‘I know not well how to receive’ negates the lexical verb directly, without do-support. Text C shows that this was the ordinary form at the time: in 1750 *I know not* stands at about 0.0026 per cent against about 0.0011 per cent for *I do not know*, and the two lines cross only about 1830. But the letter also has ‘I did not expect’ and ‘do not want it’. Johnson therefore already used do-support and kept the older order with *know*, as if the common phrase had not yet moved. The change looks gradual, verb by verb, rather than a single event. Elsewhere the word order is deliberate: ‘Such treatment I did not expect’ fronts the object for emphasis, and ‘had it been early, had been kind’ uses inversion and a form of *had been* where we would now say *would have been*.
+> Grammar was in motion too. ‘I know not well how to receive’ negates the main verb directly, without do-support. Text C shows that this was the ordinary form at the time: in 1750 *I know not* stands at about 0.0026 per cent against about 0.0011 per cent for *I do not know*, and the two lines cross only about 1830. But the letter also has ‘I did not expect’ and ‘do not want it’. Johnson therefore already used do-support and kept the older order with *know*, as if the common phrase had not yet moved. The change looks gradual, verb by verb, rather than a single event. Elsewhere the word order is deliberate: ‘Such treatment I did not expect’ fronts the object for emphasis, and ‘had it been early, had been kind’ uses inversion and a form of *had been* where we would now say *would have been*.
 
 **Margin · AO5:** graph dated to the text, two text features set against it. **AO4:** do-support and gradual change; fronting and inversion.
 
@@ -482,7 +482,7 @@ Try this set against the clock: about 67 minutes. Then use the notes.
 **4** I am to have my likeness taken by daguerreotype on Saturday, if the weather is bright. You shall have it by the next post, unless it makes me look like a frog, in which case I shall keep it. Do write and tell me how the new curate goes on, and whether Jane's cough is any better. Pray give my love to all at home, and tell Nurse I have not forgot her thimble. Your affectionate sister, Harriet.
 :::
 
-*A daguerreotype* is an early kind of photograph on a silvered plate, named after its inventor Louis Daguerre. *The Exhibition* is the Great Exhibition of 1851 in Hyde Park, London.
+*A daguerreotype* is an early kind of photograph on a silvered plate, named after its inventor Louis Daguerre. *The Exhibition* is the Great Exhibition of 1851 in Hyde Park, London. *A shilling day* was a day when entry to the Exhibition cost one shilling (an old coin).
 
 :::text Text B: the five words most often found immediately before luncheon and lunch in an invented collection of British English from 2000 to 2019 (invented data)
 | *luncheon* | *lunch* |
@@ -537,6 +537,8 @@ Change did not stop in 1900. Texts from the twentieth century can look modern at
 
 **5** Marwood's. For the smart set, on a modest income. Telephone: Central 214.
 :::
+
+*A charabanc* was an open motor coach used for outings.
 
 :::text Text B: the five words most often found immediately after smart in invented collections of British English from the 1930s and the 2010s (invented data)
 | *smart* in the 1930s | *smart* in the 2010s |

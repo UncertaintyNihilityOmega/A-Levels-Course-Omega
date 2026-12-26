@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · FIX · Closed the 26 reader items for englang.compare to englang.write.commentary: glosses and plainer wording for second-language readers, survey working added in write.discursive (with check), Wrong Coat commentary kept at 349 words; check and phone pass for all 8 chapters
+Last: 2026-12-26 · FIX · 19 reader items englang.change to englang.cla.sounds closed (glosses, sound-alikes, one hint and two question wordings); check and phone pass on all eight chapters
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

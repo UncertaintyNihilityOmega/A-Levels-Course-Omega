@@ -106,7 +106,7 @@ And bathed every veyne in swich licour,
 Of which vertu engendred is the flour;
 :::
 
-Read it aloud slowly and you can follow much of it: April's sweet showers pierce the dryness of March to the root. You can see the two layers side by side. ‘shoures’, ‘rote’ and ‘droghte’ are native English words. ‘licour’, ‘vertu’ and ‘engendred’ came from French. ‘hath’ is the old third-person ending that will matter again.
+Read it aloud slowly and you can follow much of it: April's sweet showers pierce the dryness of March to the root, and bathed every vein in such liquid that its power brings forth the flower. You can see the two layers side by side. ‘shoures’, ‘rote’ and ‘droghte’ are native English words. ‘licour’, ‘vertu’ and ‘engendred’ came from French. ‘hath’ is the old third-person ending that will matter again.
 
 :::warn Old English is not Shakespeare
 Students often call anything with *thou* "Old English". Shakespeare is **Early Modern English**, five hundred years after Old English. Old English looks like a foreign language: you could not read it without study.
@@ -187,7 +187,7 @@ English from about 1500 to about 1700, the period of early printing, when gramma
 
 | Level | What you may see | What to say about it |
 |---|---|---|
-| Graphology | long s (ſ); black letter in many books, such as the 1611 Bible | the long s is a **letter shape**, not an f |
+| Graphology | long s (ſ); black letter (a heavy, angular gothic type) in many books, such as the 1611 Bible | the long s is a **letter shape**, not an f |
 | Orthography | *u* and *v*, *i* and *j* chosen by position (*vpon*, *loue*); final *-e* (*speake*); one word spelt two ways | spelling was **variable**, not wrong; modern *u/v* and *i/j* settled from the 1630s |
 | Lexis | borrowings from Latin and Greek; new compounds | the vocabulary grew very fast |
 | Morphology | *-eth* and *-es* side by side; *-est* with *thou* | *-s* gradually won, spreading from northern English |
@@ -365,7 +365,7 @@ English from about 1900 to now, shaped by broadcasting, global travel and migrat
 
 **Broadcasting and film.** The BBC was founded in 1922, and from 1926 to 1939 an advisory committee helped announcers to agree on pronunciations. Films with recorded speech arrived in 1927. For the first time millions heard the same voices.
 
-**War.** Two world wars mixed people from many places and brought words such as *tank* and *blitz* into daily use. *Radar* began as an acronym in the 1940s.
+**War.** Two world wars mixed people from many places and brought words such as *tank* and *blitz* into daily use. *Radar* began as an acronym (a word made from first letters and said as one word) in the 1940s.
 
 **Migration.** People came to Britain from the Caribbean, South Asia, Africa and elsewhere, many after the Empire Windrush arrived in 1948. Their languages and varieties of English fed into British city speech.
 
@@ -383,7 +383,7 @@ English from about 1900 to now, shaped by broadcasting, global travel and migrat
 |---|---|
 | Graphology | adverts and screens: large display fonts, images, emoji, hashtags |
 | Orthography | standard spelling in formal writing; deliberate shortcuts online (*pls*, *u*) |
-| Lexis | blends and clippings (*podcast*, *app*); words from many languages |
+| Lexis | blends (two words joined, as in *podcast*) and clippings (shortened words, as in *app*); words from many languages |
 | Semantics | new meanings for old words (*mouse*, *cloud*, *stream*) |
 | Syntax | short sentences and fragments; fewer stiff formulas |
 | Pragmatics | first names, friendly tone even from companies; inclusive wording |
@@ -403,7 +403,7 @@ English from about 1900 to now, shaped by broadcasting, global travel and migrat
 :::eg Reading Text D
 **Graphology.** Emoji at the start and end frame the post. Capitals (‘SOUP SWAP’, ‘a LOT’) stand in for stress in speech.
 
-**Orthography.** ‘pls’ (please) is a deliberate shortening, and ‘lol’ is an initialism used here as a light signal that the writer is joking.
+**Orthography.** ‘pls’ (please) is a deliberate shortening, and ‘lol’ is an initialism (a short form made from first letters) used here as a light signal that the writer is joking.
 
 **Lexis.** Food words from several cultures (‘dal’, ‘borscht’, ‘jollof’) appear without explanation, as if everyone already knows them. ‘DM’ is now a verb: *DM me*.
 
@@ -620,7 +620,7 @@ Q: In Extract 2, is ‘Uſe’ a different word from *Use*? Explain.
 A: No. It is the same word, spelt with a long s after the capital. The long s was a letter shape, never a different sound or meaning.
 
 Q: Give a date band for Extract 3 and explain why one word is stronger evidence than the style.
-H: Which word names a technology?
+H: Which word names a technology? Public telegrams date from the middle of the 1800s.
 A: About 1850 to 1914. ‘telegram’ is a technology word that cannot be earlier than the telegraph age. Phrases such as ‘begs to inform’ are formal and old-fashioned, but formal writers could use them at many dates, so style is weaker evidence than the named technology.
 
 Q: Extract 4 has no capital at the start and writes ‘2nite’. Is that enough to date it? What else helps?
@@ -639,7 +639,7 @@ H: Think about who chose the spellings and how far a printed page travelled.
 H: Did printing fix spelling at once?
 A: Printers had to choose spellings and their pages reached many readers, so their habits spread, especially those of London. But spelling stayed variable for a long time: Wilson's page of 1553 prints both ‘Englishe’ and ‘English’, so even one printed book was not yet consistent. Printing made standardisation possible; dictionaries, grammars and schools helped finish it.
 
-Q: [4 marks] ★★ Choose two words from Text A and Text C and say what they show about borrowing.
+Q: [4 marks] ★★ Choose one word from Text A and one from Text C and say what they show about borrowing.
 A: ‘apparell’ (A) is a French borrowing used by a writer complaining about foreign words; ‘acquirements’ (C) is a formal Latinate noun in a Victorian lecture. Together they show that borrowed words became part of ordinary formal English, and that formality still attached to the Latin and French layers of the vocabulary.
 
 Q: [6 marks] ★★ Compare the ways Text B and Text D address their readers.

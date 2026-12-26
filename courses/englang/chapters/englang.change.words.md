@@ -471,7 +471,7 @@ to you it shall be for meat: And to euery beast of the earth, and to euery foule
 
 **The meaning.** *Meat* means food.
 
-**So what?** This is **narrowing**: the word once covered food of all kinds and now covers flesh. It survives in *sweetmeats* and in the saying *one man's meat is another man's poison*.
+**So what?** This is **narrowing**: the word once covered food of all kinds and now covers flesh. It survives in *sweetmeats* (old-fashioned word for sweets and candied fruit) and in the saying *one man's meat is another man's poison*.
 :::
 
 :::eg Girls and young people
@@ -691,7 +691,7 @@ A: ‘mouse’ (the computer device) is a metaphor based on the animal. ‘babys
 Q: Paragraph 6 has two more backformations. Find them.
 A: ‘edit’ (from *editor*) and ‘donate’ (from *donation*).
 
-Q: Why does the writer put two loanwords, *karaoke* and *tsunami*, so near each other? Give an honest answer.
+Q: Why might one short newsletter use two Japanese loanwords, *karaoke* and *tsunami*? Give an honest answer.
 H: Do they make the same point?
 A: Probably not by design. Both are Japanese borrowings, but one is literal (‘karaoke disasters’) and one figurative (‘a tsunami of washing’, a hyperbole). Say that the borrowing has become ordinary enough to be used for comedy, and do not claim the writer chose them because of their origin.
 
