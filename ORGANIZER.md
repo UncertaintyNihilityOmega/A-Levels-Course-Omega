@@ -70,12 +70,10 @@ There is no CLAUDE.md at the root: course sessions would load it. Start every Or
   (macOS: python3, python) and sets PYTHONUTF8 (the console code page cannot print − or ²).
 - The engine and kit also run on macOS (Python and browser paths; see engine/README.md).
 - Edit LaTeX-heavy text with Write/Edit, never shell heredocs or sed (they eat backslashes).
-- Preview servers are headless by default (`kit/zta.js shot`, `widget --probe`): start the "site" launch config
-  (port 5100) or `<c>-preview` (5101–5120) only when the user says in the session that they are here or that the
-  server may be used (the app asks to approve each server in every new session). Once allowed, start it at once,
-  even if no step needs it yet (the user may not be there for the approval later; a running server costs no tokens,
-  only looking at pages does). The browser pane cannot open
-  `file://` pages, and it cannot draw when the app window is hidden.
+- Preview servers: standing permission from the user (Dec 26 2026) for every run. Start `<c>-preview` (5101–5120) at the
+  start of a run, and "site" (port 5100) when the whole site must be looked at; no need to ask. If the app refuses or
+  leaves the start waiting, work headless (`kit/zta.js shot`, `widget --probe`) and note it in ROADMAP.md. The browser pane
+  cannot open `file://` pages, and it cannot draw when the app window is hidden (then use `shot`).
 - git: local user.name/email, `core.autocrlf false`. Remote `origin` is the public GitHub repository.
 
 Engine reference: [engine/README.md](engine/README.md).
