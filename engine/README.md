@@ -29,7 +29,8 @@
   `mathFontFace`, `writeSite`.
 
 - `serve-all.js` (started by the user with `start-previews.cmd`) serves `site/` and every `courses/<c>/preview/` on the ports of
-  `.claude/launch.json`, on this computer only; `--list` says which ports answer. Ports in use are left alone.
+  `.claude/launch.json`, on this computer only; `--list` says which ports answer. A port in use is tried again every
+  20 seconds. `.run/more-previews.json` (git-ignored) can name more folders.
 
 ## Installable web app (`pwa.js`, full site only; kit previews do not get it)
 - `build.js` adds `manifest.webmanifest`, the icons (192, 512, maskable 512, apple-touch 180, favicon 32 + svg) and

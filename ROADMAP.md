@@ -5,7 +5,8 @@
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
-  then Literature in English (`englit`, 9695; no plan yet: LEAD first).
+  then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 is under way (state in that file).
+- Waiting for the reset at 13:10 on this PC (10:10 UTC), Dec 26: 5-hour limit at 93%, weekly at 25%, no agent running.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
