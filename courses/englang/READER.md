@@ -87,3 +87,35 @@ Assumed: englang.f.words to englang.write.review; nothing else.
 ## englang.write.commentary
 Taught: reflective commentary (10 marks, AO3, about 23 minutes, 250 to 350 words); choice, evidence, effect, link to the brief; four or five features at three scales; quoting yourself; evaluation (what works, what it risks, what was rejected); first person for decisions; cliffhanger and exact use of terms.
 Assumed: englang.f.words to englang.write.short; "diction" (filed).
+
+## englang.change
+Taught: language change (describe, do not call it decay); causes (contact, technology, ideas and institutions, society, the language itself); levels of change; Old, Middle, Early Modern, Late Modern and Present-day English with rough dates and events (printing 1476, KJV 1611, Cawdrey 1604, Johnson 1755, Lowth 1762); long s, u/v by position, -eth/-s, thou/you, do optional; Great Vowel Shift (in brief); inkhorn term; standardisation and prescriptivism (in brief); dialect versus accent; corpus, n-gram, collocate (in brief); dating a text (earliest and latest date, ranked clues, band and confidence, archaism).
+Assumed: englang.f.words to englang.write.commentary; "black letter", "acronym", "initialism", "clipping" (used before the next chapters teach them: filed).
+
+## englang.change.words
+Taught: lexical change; borrowing and loanwords (waves, adaptation), loan translation (calque), compounding (open, hyphenated, solid), derivation and productive affixes, conversion, blending (portmanteau), backformation, clipping, acronym, initialism, eponym, coinage, coalescence, telescoping, obsolete word, archaism; semantic change: broadening, narrowing, amelioration, pejoration, weakening (bleaching), metaphor; euphemism treadmill; lexical replacement; reading a word in its own time; collocate tables; etymological fallacy, folk etymology.
+Assumed: englang.f.words to englang.change; nothing else.
+
+## englang.change.grammar
+Taught: orthography versus graphology; variable spelling, final e, -ick, u/v and i/j, long s, thorn and "ye", -our/-or, apostrophes, capitals on nouns; black letter, roman, ligature, catchword; heavy pointing, virgule; -eth and -est, strong and weak verbs, old plurals, double comparatives, adverbs without -ly; do-support, multiple negation, be-perfect, passival, subjunctive, which/whom, shall/will, long sentences, prepositions; Great Vowel Shift chart, rhyme evidence; glottal stop, TH-fronting, uptalk; thou/you as manners, titles, informalisation; name it, date it, explain the pattern.
+Assumed: englang.f.words to englang.change.words; "First Folio" (never explained: filed).
+
+## englang.change.theory
+Taught: claim, evidence, problem, use; functional theory, lexical gap, technology, random fluctuation (Hockett), substratum and superstratum, after-perfect, cultural transmission, social factors (Labov: Martha's Vineyard, New York), change from above and below, covert prestige (Trudgill); tree, wave, gravity and S-curve models; prescriptivism, descriptivism, complaint tradition, Aitchison's three images (which she rejects), inclusive language, standardisation (Haugen's four parts); hedging a theory.
+Assumed: englang.f.words to englang.change.grammar; "cognate", "intensifier", "Indo-European" (never explained: filed).
+
+## englang.change.data
+Taught: Paper 3 Question 1 (AO2 5, AO4 5, AO5 15); corpus (size, balance, date, register); frequency per million, percentage to per million; collocate, node, span, concordance; function and content words; word tables (meaning, grammar, culture, synonyms); n-gram graphs (tagging, smoothing; start, peak, trough, plateau, crossing); five steps (describe, compare, date, explain, doubt); limits of data; writing a data paragraph.
+Assumed: englang.f.words to englang.change.theory; nothing else.
+
+## englang.change.essay
+Taught: the whole Question 1 essay (about 67 minutes: read, plan, write, check); Levels 1 to 5 for AO5, synthesis of data; finding the thread; framework or theme plan; opening; weaving (point, Text A, data, link, idea); attaching AO4 ideas; no translating, listing or history lessons; full model essay.
+Assumed: englang.f.words to englang.change.data; "lexical verb" (never explained: filed).
+
+## englang.acquisition
+Taught: Paper 3 Question 2 (AO1 5, AO4 15, AO5 5); child language acquisition; ages as years;months; receptive and productive language; prenatal studies (DeCasper and Fifer, Kisilevsky), Werker and Tees; cooing, babbling (reduplicated, variegated), turn-taking, pointing, joint attention, protoword; holophrastic (Nelson, vocabulary spurt), two-word (meaning relations), telegraphic (content and function words), post-telegraphic (overgeneralisation), five to eight (passives, narrative, jokes, metalinguistic awareness); judging a stage from evidence, "consistent with"; Halliday's functions are not stages (in brief).
+Assumed: englang.f.words to englang.change.essay; nothing else.
+
+## englang.cla.sounds
+Taught: transcript, unscripted speech, the printed transcription key, no punctuation; paralinguistic features; non-fluency features; cooperative and competitive overlap; name, place, explain, link; early and late consonants; the fis phenomenon (Berko and Brown); phonological processes: weak-syllable deletion, final-consonant deletion, cluster reduction, reduplication, addition, fronting, stopping, gliding, voicing and devoicing, consonant harmony; usual ages; prosody in child talk; writing about a child's sounds.
+Assumed: englang.f.words to englang.acquisition; nothing else.
