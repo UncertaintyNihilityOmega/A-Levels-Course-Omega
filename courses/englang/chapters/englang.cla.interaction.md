@@ -207,7 +207,7 @@ Read the last column with care. These are things a feature **may** do. You canno
 | **Sounds and prosody** | higher and wider pitch, slower speed, clear pronunciation, longer pauses, exaggerated intonation, stress on key words | hold attention; help the child hear where words begin and end; mark what matters |
 | **Words and meaning** | concrete everyday words, labels (*look, a **ladybird***), pet forms or diminutives (*tummy*, *doggie*), names instead of pronouns (*Daddy's coming*), *we* for *you* (*shall we put our coat on?*) | link a word to a thing; sound warm; soften a demand |
 | **Grammar** | short, well-formed sentences, many questions, tag questions (*it's cold, isn't it?*), simple imperatives | model structures; invite a reply; check understanding |
-| **Talk** | repetition, expansion, recasting, praise, routines, talk about the here and now, waiting for a reply | give the adult form back; keep the conversation going; give the child a turn |
+| **Talk** | repetition, expansion and recasting (both explained below), praise, routines, talk about the here and now, waiting for a reply | give the adult form back; keep the conversation going; give the child a turn |
 
 The **we** that means *you* is worth noticing. *Shall we wash our hands?* asks the child to do something while making it sound shared.
 
@@ -217,11 +217,11 @@ The **we** that means *you* is worth noticing. *Shall we wash our hands?* asks t
 | What you can quote | Feature | What it may do |
 |---|---|---|
 | *look* | a short attention word | get the child to look, so that both share the object |
-| *a ladybird ... a little red ladybird* | label, then repetition with an expansion | give the word twice, the second time with more information |
+| *a ladybird ... a little red ladybird* | label, then repetition with more detail added | give the word twice, the second time with more information |
 | *shall we count her spots* | *we*, a question form | invite the child in; make the activity shared |
 | *one (.) two* | slow counting with pauses | leave room for the child to join |
 
-**The written comment.** *The father's short, repeated utterances and his expansion of ladybird to a little red ladybird are typical child-directed speech, giving the label twice in a moment when both are looking at the insect.* Note what it leaves out: whether the boy learns *ladybird* from this.
+**The written comment.** *The father's short, repeated utterances, and his repetition of ladybird with more detail added (a little red ladybird), are typical child-directed speech, giving the label twice in a moment when both are looking at the insect.* Note what it leaves out: whether the boy learns *ladybird* from this.
 :::
 
 ### Expansion, recast and extension

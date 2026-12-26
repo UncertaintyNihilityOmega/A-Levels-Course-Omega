@@ -83,7 +83,7 @@ Read it twice before you go on. Ask yourself why Yusuf says ‘i digged it’ in
 The oldest common-sense answer is that children copy the people around them and are rewarded when they get it right.
 
 :::def Imitation and reinforcement theory
-The account of language learning, associated with behaviourism, in which children learn language by copying what they hear and by having some of their attempts rewarded, so that rewarded forms are used again.
+The account of language learning, associated with behaviourism (the school of psychology that explains behaviour by what can be observed and by what follows it), in which children learn language by copying what they hear and by having some of their attempts rewarded, so that rewarded forms are used again.
 :::
 
 :::def Reinforcement
@@ -196,7 +196,7 @@ A case often quoted is that of **Genie**, the name researchers gave to protect t
 
 :::warn Two costly slips
 - *The LAD proves that Yusuf is born knowing English.* The device is for language in general, not for English, and nothing in a transcript proves it.
-- *Chomsky's LASS.* The LASS is Bruner's, and it is made of people.
+- *Chomsky's LASS.* The LASS (the language acquisition support system, explained below) is Bruner's, and it is made of people.
 :::
 
 ## Cognitive development: thought first, then words
@@ -236,7 +236,7 @@ Some links between thinking and talking are easy to see. A child cannot use *big
 
 But there are problems.
 
-- **Babies may know more than they show.** Piaget judged by whether an infant **searched**. Renée Baillargeon (1987) used a different measure: how long babies looked at an event. Infants of three and a half to four and a half months looked longer when a solid object seemed to be passed through, which suggests that they already expected a hidden thing to be there. Her reading of the looking times has been debated too.
+- **Babies may know more than they show.** Piaget judged by whether an infant **searched**. Renée Baillargeon (1987) used a different measure: how long babies looked at an event. Infants of three and a half to four and a half months watched a screen swing backwards and forwards like a drawbridge. Then a box was hidden behind the screen, and the screen seemed to swing right through the space where the box stood. The infants looked longer at this than when the screen stopped against the box, which suggests that they already expected the hidden box to be there. Her reading of the looking times has been debated too.
 - **Language and reasoning can come apart.** Some people with Williams syndrome talk fluently and use a rich vocabulary while finding other kinds of reasoning, such as judging space, very hard. Their language is not untouched by the condition, but it is stronger than their other skills would lead us to expect.
 - **And the reverse.** Some children find language very hard, with no known cause such as hearing loss, and many of them solve puzzles without words as well as other children. Difficulties of this kind are now called *developmental language disorder*.
 
@@ -411,6 +411,31 @@ So the same line can carry different weight. Hana's ‘you <u>dug</u> a big hole
 - Infants have been found to **prefer** it (Anne Fernald, 1985). Preferring something is not the same as needing it.
 - It is **not universal**. Where adults do not use it, children still learn to talk. So it may help, but no account can safely call it necessary.
 :::
+
+Here is a new transcript, Text C. Read it now: the next example, the section after it and the exam practice all use it.
+
+:::text Text C: a transcript written for this course: niko (2;8) and his dad washing the family car
+| Line | Speaker | Words |
+|---|---|---|
+| 1 | dad | ready to wash the car ↗ |
+| 2 | niko | me wash |
+| 3 | dad | you wash the wheels (.) ill do the top |
+| 4 | niko | wheres sponge ↗ |
+| 5 | dad | in the bucket (.) what colour is it ↗ |
+| 6 | niko | /leləʊ/ |
+| 7 | dad | yellow (.) yes |
+| 8 | niko | *&lt;squeezes the sponge&gt;* water comed out |
+| 9 | dad | it came out (.) it came out all over your shoes |
+| 10 | niko | [*laughs*] shoes gone wet |
+| 11 | dad | hold it like this (.) round and round |
+| 12 | niko | °round and round (.) round and round° |
+| 13 | dad | thats it (.) now the wheel is ↗ |
+| 14 | niko | clean |
+| 15 | dad | clean (.) good helper |
+| 16 | niko | me do mummy car ↗ |
+:::
+
+The key is the one given with Text A.
 
 :::eg Spot it and weigh it: line 5 of Text C
 **The line.** ‘in the bucket (.) what colour is it ↗’
@@ -595,28 +620,7 @@ AQA's A Level English Language (7702) asks for a discussion of a statement about
 
 ## Practice
 
-:::text Text C: a transcript written for this course: niko (2;8) and his dad washing the family car
-| Line | Speaker | Words |
-|---|---|---|
-| 1 | dad | ready to wash the car ↗ |
-| 2 | niko | me wash |
-| 3 | dad | you wash the wheels (.) ill do the top |
-| 4 | niko | wheres sponge ↗ |
-| 5 | dad | in the bucket (.) what colour is it ↗ |
-| 6 | niko | /leləʊ/ |
-| 7 | dad | yellow (.) yes |
-| 8 | niko | *&lt;squeezes the sponge&gt;* water comed out |
-| 9 | dad | it came out (.) it came out all over your shoes |
-| 10 | niko | [*laughs*] shoes gone wet |
-| 11 | dad | hold it like this (.) round and round |
-| 12 | niko | °round and round (.) round and round° |
-| 13 | dad | thats it (.) now the wheel is ↗ |
-| 14 | niko | clean |
-| 15 | dad | clean (.) good helper |
-| 16 | niko | me do mummy car ↗ |
-:::
-
-The key is the one given with Text A.
+The six exam practice questions below are about **Text C**, the car-washing transcript printed above, just after the two facts about child-directed speech.
 
 :::try Exam practice ★ to ★★★
 Q: [2 marks] ★ (#englang.cla.theory) Which account explains line 8 better than simple imitation, and why?

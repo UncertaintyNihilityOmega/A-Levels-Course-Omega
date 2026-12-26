@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · FIX · 19 reader items englang.change to englang.cla.sounds closed (glosses, sound-alikes, one hint and two question wordings); check and phone pass on all eight chapters
+Last: 2026-12-26 · FIX · Closed 15 reader items, englang.cla.grammar to englang.world.future: glosses at first use; Text C (cla.theory) now printed before its first use; Text A theorist example (cla.essay) moved after the transcript; needed facts given where Texts B and C are used early. All 8 check and phone pass.
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

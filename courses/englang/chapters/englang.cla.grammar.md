@@ -505,7 +505,7 @@ Two examples, a name for the pattern, a reason it is evidence of learning, and t
 
 **Level 5, sophisticated**
 
-> Lines 6 and 8 show over-regularisation (‘gived’, ‘holded’), but the same turn that contains ‘holded’ also contains ‘drank’, so Tomas is not without irregular past forms. Some are learned as whole words while the rule spreads to others, which is what the U-shaped pattern predicts and what Berko's wug test suggests: children apply rules to words, including ones they have not heard so formed. His father's ‘she gave us’ recasts ‘gived’ in passing, offering the form without a correction. Whether Tomas notices it cannot be read from these lines. [L5]
+> Lines 6 and 8 show over-regularisation (‘gived’, ‘holded’), but the same turn that contains ‘holded’ also contains ‘drank’, so Tomas is not without irregular past forms. Some are learned as whole words while the rule spreads to others, which is what the U-shaped pattern predicts and what Berko's wug test suggests: children apply rules to words, including ones they have not heard so formed. His father's ‘she gave us’ repeats ‘gived’ in passing as the adult form ‘gave’, offering the form without a correction. Whether Tomas notices it cannot be read from these lines. [L5]
 
 The last paragraph holds two facts together, connects them to research that is exactly relevant and is honest about the limits.
 :::
@@ -590,7 +590,7 @@ A: That he never over-regularises them. *Saw* and *mice* are two forms in one ut
 :::
 
 :::try Exam practice ★ to ★★★
-Q: [4 marks] ★ Name the kind of meaning change in each: (a) *ball* for a melon; (b) *dog* used only for the family's own dog; (c) *flower* for a picture of a butterfly on a flowery curtain.
+Q: [4 marks] ★ Say whether each is an overextension, an underextension or a mismatch: (a) *ball* for a melon; (b) *dog* used only for the family's own dog; (c) *flower* for a picture of a butterfly on a flowery curtain.
 A: (a) Overextension by shape. (b) Underextension. (c) Probably overextension by association (flowers and butterflies appear together), or a mismatch if the child never applies *flower* to flowers. Say which and why.
 
 Q: [4 marks] ★ Using Text A, explain Aitchison's difference between labelling and packaging.

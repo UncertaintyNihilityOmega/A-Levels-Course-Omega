@@ -177,7 +177,7 @@ It is a claim about structure used to explain an event caused by history. Replac
 
 Most people who use English also use something else. That is why the syllabus puts **multilingualism** beside colonialism and culture: English rarely replaces a person's whole repertoire. It takes over **some parts of life**.
 
-Linguists call these parts of life **domains**: home, friendship, school, work, law, religion, trade. A single speaker in Nairobi might use one language with grandparents, Swahili with a shopkeeper, English in a lecture and a mixture of them with friends. Ask, of any text, **which domain** English is entering, and who is pushed out if it does.
+Linguists call these parts of life **domains**: home, friendship, school, work, law, religion, trade. When a language stops being used for an area of life, this is **domain loss**. A single speaker in Nairobi might use one language with grandparents, Swahili with a shopkeeper, English in a lecture and a mixture of them with friends. Ask, of any text, **which domain** English is entering, and who is pushed out if it does.
 
 | Domain | A typical change | The issue it raises |
 |---|---|---|

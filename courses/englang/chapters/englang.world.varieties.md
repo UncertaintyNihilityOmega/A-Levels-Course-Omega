@@ -113,7 +113,7 @@ English came with settlers from many parts of Britain and Ireland from the early
 | Grammar | simple past where British English often uses the present perfect | *Were you ever in London?* |
 | Discourse | *like* to introduce speech | *And she was like 'What do you mean?'* |
 | Words | *sidewalk* | British *pavement* |
-| Sound | **rhotic**: the /r/ is heard in *car* and *card*; /t/ between vowels is often a tap, so *latter* and *ladder* sound alike | /ˈlædər/ for both |
+| Sound | **rhotic**: the /r/ is heard in *car* and *card*; /t/ between vowels is often a tap (one very quick flick of the tongue, much like a quick /d/), so *latter* and *ladder* sound alike | /ˈlædər/ for both |
 
 The last of these explains why the words can confuse visitors: a sound that is a clear /t/ in RP is heard as something like a /d/. (Sources: grammar, eWAVE, which marks all three features as very common in Colloquial American English; it prints no recorded American sentence for them, so *Were you ever in London?* and *And she was like…* are its general illustrations of the pattern. Sound, the *Oxford English Dictionary*'s United States model.)
 
@@ -357,7 +357,7 @@ Attitudes have changed. In colonial times Tok Pisin was often ridiculed, especia
 Linguists give three kinds of explanation, and most think several are involved.
 
 1. **From the lexifier.** Many patterns, and most words, come from the English dialects the speakers heard. A great deal of Jamaican vocabulary comes from south-western English and Scots.
-2. **From the speakers' first languages (substratum).** African languages for Jamaican, Pacific languages for Tok Pisin: *unu* from Igbo and the two kinds of *we* in Tok Pisin are examples.
+2. **From the speakers' first languages (substratum).** African languages for Jamaican, Pacific languages for Tok Pisin: *unu* ('you', more than one) from Igbo and the two kinds of *we* in Tok Pisin are examples.
 3. **From the way humans build languages.** When a new language is made under pressure, speakers may develop structures, such as small markers before the verb, that do not come straight from either side.
 
 Each explanation can be tested against data, and none covers everything. It is enough, in an essay, to say that creoles have **rule-governed grammars with several sources**.

@@ -115,7 +115,7 @@ The better version names an institution, a mechanism and a choice. Each can be c
 
 The phrase *killer language* is popular, and examiners in June 2024 saw it often. It is too quick on its own.
 
-Very often the language that replaces a small one is not English but a **regional giant**: Spanish in much of Latin America, Mandarin in much of China, Swahili in parts of East Africa. Sometimes the giant is itself a small language to the rest of the world. Hale describes Karawala, a town of about 800 people on the Atlantic coast of Nicaragua. Its Ulwa language is giving way not to English or even mainly to Spanish, but to **Miskitu**, an indigenous language used across the region. In a school census of **1989**, only **2 of 58** pupils in the first year said they spoke Ulwa. Hale warned that such figures were hard to read: the older classes showed a larger share of speakers, and nobody yet knew why. He also found adults in their twenties who spoke Ulwa very well, and speakers who had wanted a programme to support it and were running one from 1988.
+Very often the language that replaces a small one is not English but a **regional giant**: Spanish in much of Latin America, Mandarin in much of China, Swahili in parts of East Africa. Sometimes the giant is itself a small language to the rest of the world. Hale describes Karawala, a town of about 800 people on the Atlantic coast of Nicaragua. Its Ulwa language is giving way not to English or even mainly to Spanish, but to **Miskitu**, an indigenous language used across the region. In a school census of **1989**, only **2 of 58** pupils in the first year said they spoke Ulwa. Hale warned that such figures were hard to read: the older classes showed a larger share of speakers, and nobody yet knew why. He also found adults in their twenties who spoke Ulwa very well, and speakers who had wanted a programme to support it and were running one from 1988. Some people who were not counted as Ulwa speakers, among them a young girl, still understood it well.
 
 So the fair claim is narrower and stronger. English is one of a few powerful languages, the one with the widest reach, and in some places it is the direct pressure: in Hale's account of the Lardil, for example, or in much of North America and Australia. Elsewhere it sits further off, as the language of the exam, the university or the job abroad, while something nearer takes the home.
 
@@ -156,7 +156,7 @@ When nobody speaks a language, what goes with it? Give a real example. *Culture 
 
 **Art.** Some songs and poems depend on the sounds and grammar of one language. Translate them and the thing that made them art may not survive.
 
-**Science of language.** Each language shows one way the human mind can organise meaning. Hale pointed out that Hopi has singular, dual and plural forms, and that from English alone nobody could guess the range of what is possible.
+**Science of language.** Each language shows one way the human mind can organise meaning. Hale pointed out that Hopi has singular, dual (a form for exactly two) and plural forms, and that from English alone nobody could guess the range of what is possible.
 
 **Identity and relationship.** A grandmother who cannot tell a grandchild a story in her own words loses something no archive can hold. Many people describe grief at not speaking their parents' language.
 

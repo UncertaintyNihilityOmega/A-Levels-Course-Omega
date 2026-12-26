@@ -152,13 +152,13 @@ To turn a feature into an idea, ask one question of it: **what is this doing, fo
 | Jonah says ‘its only pretend’ | who needs to be told? | he keeps track of what his listener may think |
 
 :::try Feature or idea?
-Q: *Priya's mum uses rising intonation.* Turn this into an idea.
+Q: In a transcript you will meet in Set 2, a mother is feeding ducks with her daughter Priya (2;4), who says very little. *The mother uses rising intonation.* Turn this into an idea.
 A: For example: *the mother keeps inviting a child of few words to take a turn*, with her questions and rising tones as evidence.
 
-Q: *Mei joins many clauses with* and*.* Turn this into an idea.
+Q: In Set 3, Mei (5;6) tells her nan on the phone about a calf she saw being born: ‘it tried and it falled and it tried and it falled’. *Mei joins many clauses with* and*.* Turn this into an idea.
 A: For example: *Mei is building a story that holds her listener*, with the chain of clauses and the repeated ‘it tried and it falled’ as evidence.
 
-Q: *Arun says* /dʌ/ /dʌk/. Turn this into an idea.
+Q: In Set 2, Priya's brother Arun (6;0) tells her to say *duck* and then breaks the word up for her. She answers ‘NO (.) /gʌk/’. *Arun says* /dʌ/ /dʌk/. Turn this into an idea.
 A: For example: *the older child takes the role of teacher, with a method the younger one rejects*.
 :::
 
@@ -176,15 +176,7 @@ Choose **after** you have read the talk. Three or four used well will reach the 
 | talk to self while acting | Vygotsky; Piaget | private speech; egocentric speech |
 | adapted adult speech | Fernald; Schieffelin and Ochs | child-directed speech: preferred, but not universal |
 
-:::eg Choosing for Text A, and what to leave out
-**Keep.** Vygotsky, for the new word *spar* and the help with the tape. Halliday, for the argument about the scissors, where two uses of language meet. Chomsky and Tomasello together, for ‘breaked’ and ‘goed’, because they disagree usefully. Wood, Bruner and Ross, for the shared-out task.
-
-**Perhaps.** Piaget, for the pretending and for line 32. Use him only if you can say what the line does to his claim.
-
-**Leave.** Lenneberg's critical period: nothing in the talk bears on it. Skinner: there is little imitation or reward to explain beyond line 10, so a sentence at most. Kuhl's work on sounds in infancy: Jonah is four.
-
-**Why leaving out is a skill.** Each name left out saves a minute, and a name that explains nothing can lower the reader's opinion of the ones that do.
-:::
+A worked choice for one conversation, with the names to leave out, comes in Set 1 below, once you have read the transcript.
 
 ### Tentative language
 
@@ -215,7 +207,7 @@ Ages are guides. If the talk seems older or younger than the age in the heading,
 Judge the stage on the **longest and most varied** utterances, then comment on what is still developing. [The stages chapter](#englang.acquisition) sets out how.
 
 :::eg An age and a short reply that seem to clash
-**The line.** In Text B, Priya at 2;4 answers her mother's question with one word: ‘no’.
+**The line.** In Text B, a transcript you will meet in Set 2, Priya (2;4), her mother and her older brother are feeding ducks at a pond. Priya's word for *duck* is ‘/gʌk/’. She points at a big bird across the pond, which is a swan, and her mother asks ‘is that a <u>duck</u> ↗’. After a two-second pause Priya answers with one word: ‘no’.
 
 **A weak reading.** *Priya is still in the holophrastic stage, so she is behind for her age.*
 
@@ -355,7 +347,17 @@ This is what the colouring looks like when it is written out. In the exam you do
 
 Notice that the right-hand column is made of **questions**. An idea for a paragraph is often the answer to one of them.
 
-For overlaps, keep the question you learned in [transcripts and children's sounds](#englang.cla.sounds): is it cooperative, joining in, or competitive, a bid for the turn? At lines 17 and 18 Jonah raises his voice over a refusal: competitive. In Text C, Mei and her nan overlap as Nan shows interest: cooperative.
+For overlaps, keep the question you learned in [transcripts and children's sounds](#englang.cla.sounds): is it cooperative, joining in, or competitive, a bid for the turn? At lines 17 and 18 Jonah raises his voice over a refusal: competitive. In Text C, which you will meet in Set 3, Mei (5;6) is telling her nan on the phone about a calf being born. Her nan says ‘really ↗’ at the same moment as Mei carries on with ‘and the baby’. The overlap shows Nan's interest and Mei keeps her story going: cooperative.
+
+:::eg Choosing for Text A, and what to leave out
+**Keep.** Vygotsky, for the new word *spar* and the help with the tape. Halliday, for the argument about the scissors, where two uses of language meet. Chomsky and Tomasello together, for ‘breaked’ and ‘goed’, because they disagree usefully. Wood, Bruner and Ross, for the shared-out task.
+
+**Perhaps.** Piaget, for the pretending and for line 32. Use him only if you can say what the line does to his claim.
+
+**Leave.** Lenneberg's critical period: nothing in the talk bears on it. Skinner: there is little imitation or reward to explain beyond line 10, so a sentence at most. Kuhl's work on sounds in infancy: Jonah is four.
+
+**Why leaving out is a skill.** Each name left out saves a minute, and a name that explains nothing can lower the reader's opinion of the ones that do.
+:::
 
 ## The task and the plan
 

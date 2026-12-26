@@ -219,7 +219,7 @@ Jennifer Jenkins's proposed list of the pronunciation features that matter most 
 | Kept in the core (matter for understanding) | Left out (less important) |
 |---|---|
 | Most consonant sounds | /θ/ and /ð/, as in *thin* and *this* |
-| The difference between long and short vowels | The dark *l* |
+| The difference between long and short vowels | The dark *l* (the l at the end of *full* or *milk*, with the back of the tongue raised) |
 | Stress on the most important word of a group (nuclear stress) | Weak forms such as *to* /tə/ |
 | | Stress placement inside words |
 
@@ -513,7 +513,7 @@ A: It is useful because it shows that a language spread over many places can bec
 ? Which is in Jenkins's Lingua Franca Core?
 - Weak forms
 + Stress on the key word of a group
-- The dark *l*
+- The dark *l*, as at the end of *full*
 - Pronouncing /θ/ exactly
 > Nuclear stress helps listeners follow the point; the others are left out.
 
