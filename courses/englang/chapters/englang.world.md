@@ -348,7 +348,7 @@ H: Think about who learned English from ‘textbooks and television’, and who 
 A: Speakers who learned English from textbooks would usually come from Expanding-circle (or Outer-circle) countries, but the text does not say which. [AO1] The model would call Inner-circle speakers norm-providing, yet on this team the newcomer from London is ‘politely ignored’ and the group's own usage wins. [AO4] The norms of a workplace can be made by the people in it, which a model of nations cannot show.
 
 Q: Paragraph 4 raises an issue that the model does not deal with at all. Name it and explain it.
-A: The writer fears that teaching science in English will weaken the home language in technical subjects, so that its words ‘for voltage and torque’ fall out of use. [AO1] This is a question of **domain loss**, where a language stops being used for some areas of life, and it leads on to the study of language shift. [AO4]
+A: The writer fears that teaching science in English will weaken the home language in technical subjects, so that its words ‘for voltage and torque’ fall out of use. [AO1] This is a question of **domain loss**, and it leads on to the study of language shift. [AO4]
 :::
 
 ## One paragraph through the levels

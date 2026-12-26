@@ -106,7 +106,10 @@
     let openKey = null, lastWidth = -1;
 
     if (set.intro) body.append(h('p', { style: { margin: '0 0 8px' }, text: set.intro }));
-    const toggles = LAYERS.map(function (l) {
+    // only the layers that this transcript has: a switch for an absent layer would do nothing
+    const toggles = LAYERS.filter(function (l) {
+      return lines.some(function (x) { return x.tokens.some(function (tk) { return l[2].indexOf(tk.kind) >= 0; }); });
+    }).map(function (l) {
       const b = h('button', { type: 'button', class: 'btn btn-sec btn-sm', 'aria-pressed': 'true', text: '✓ ' + l[1] });
       b.addEventListener('click', function () {
         on[l[0]] = !on[l[0]];

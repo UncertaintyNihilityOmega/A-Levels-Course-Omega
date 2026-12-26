@@ -412,9 +412,9 @@ So the same line can carry different weight. Hana's ‘you <u>dug</u> a big hole
 - It is **not universal**. Where adults do not use it, children still learn to talk. So it may help, but no account can safely call it necessary.
 :::
 
-Here is a new transcript, Text C. Read it now: the next example, the section after it and the exam practice all use it.
+Here is a new transcript, Text B. Read it now: the next example, the section after it and the exam practice all use it.
 
-:::text Text C: a transcript written for this course: niko (2;8) and his dad washing the family car
+:::text Text B: a transcript written for this course: niko (2;8) and his dad washing the family car
 | Line | Speaker | Words |
 |---|---|---|
 | 1 | dad | ready to wash the car ↗ |
@@ -437,7 +437,7 @@ Here is a new transcript, Text C. Read it now: the next example, the section aft
 
 The key is the one given with Text A.
 
-:::eg Spot it and weigh it: line 5 of Text C
+:::eg Spot it and weigh it: line 5 of Text B
 **The line.** ‘in the bucket (.) what colour is it ↗’
 
 **What it is.** A short answer followed at once by a simple question with one right answer, typical of talk aimed at a young child.
@@ -449,7 +449,7 @@ The key is the one given with Text A.
 
 ## Planning the theory for a whole transcript
 
-In the exam you meet the transcript first and choose the theory second. Here is that order on Text C.
+In the exam you meet the transcript first and choose the theory second. Here is that order on Text B.
 
 :::steps
 1. Read the whole conversation and say what the two are doing: washing a car together, with the dad sharing out the job.
@@ -467,7 +467,7 @@ Leaving a theory out is a choice that shows understanding. A critical period exp
 
 The twelve lines below come from invented children. For each, name the account it fits most easily, then ask the harder question: **could another account explain it?**
 
-:::text Text B: twelve single lines from invented children, written for this course
+:::text Text C: twelve single lines from invented children, written for this course
 | Line | Speaker | Words |
 |---|---|---|
 | 1 | ari (1;1) | *&lt;holds both arms up to his dad&gt;* up |
@@ -620,7 +620,7 @@ AQA's A Level English Language (7702) asks for a discussion of a statement about
 
 ## Practice
 
-The six exam practice questions below are about **Text C**, the car-washing transcript printed above, just after the two facts about child-directed speech.
+The six exam practice questions below are about **Text B**, the car-washing transcript printed above, just after the two facts about child-directed speech.
 
 :::try Exam practice ★ to ★★★
 Q: [2 marks] ★ (#englang.cla.theory) Which account explains line 8 better than simple imitation, and why?
@@ -648,7 +648,7 @@ A: A full answer quotes the line, gives each theory's claim correctly, says what
 :::
 
 :::try Stretch for A*
-Q: [8 marks] ★★★ *Children learn language because adults teach it to them.* Use Texts A and C to weigh this claim.
+Q: [8 marks] ★★★ *Children learn language because adults teach it to them.* Use Texts A and B to weigh this claim.
 H: What do adults in these texts teach on purpose, and what do the children do that nobody taught?
 H: Separate *teaching* from *supporting*.
 A: Adults openly teach some things: Hana prompts a politeness word (‘what do we say ↗’). Much more often they support without teaching: they narrow tasks, ask questions, repeat and recast (‘it came out’). The children produce forms no one taught (‘digged’, ‘comed’), and they keep them after hearing the adult form. So adults supply words, reasons to talk and models, while the child builds the patterns. A top answer separates words and manners from grammar, uses Skinner, Bruner and either Chomsky or Tomasello accurately, quotes both children and says what two short transcripts cannot show.

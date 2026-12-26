@@ -106,7 +106,7 @@ And bathed every veyne in swich licour,
 Of which vertu engendred is the flour;
 :::
 
-Read it aloud slowly and you can follow much of it: April's sweet showers pierce the dryness of March to the root, and bathed every vein in such liquid that its power brings forth the flower. You can see the two layers side by side. ‘shoures’, ‘rote’ and ‘droghte’ are native English words. ‘licour’, ‘vertu’ and ‘engendred’ came from French. ‘hath’ is the old third-person ending that will matter again.
+Read it aloud slowly and you can follow much of it: April, with its sweet showers, has pierced the dryness of March to the root and bathed every vein in such liquid that its power brings forth the flower. You can see the two layers side by side. ‘shoures’, ‘rote’ and ‘droghte’ are native English words. ‘licour’, ‘vertu’ and ‘engendred’ came from French. ‘hath’ is the old third-person ending that will matter again.
 
 :::warn Old English is not Shakespeare
 Students often call anything with *thou* "Old English". Shakespeare is **Early Modern English**, five hundred years after Old English. Old English looks like a foreign language: you could not read it without study.

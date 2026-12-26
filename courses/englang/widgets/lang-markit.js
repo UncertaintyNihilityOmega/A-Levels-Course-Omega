@@ -87,9 +87,11 @@
         return { n: n, b: b };
       });
       const group = h('div', { role: 'group', 'aria-labelledby': id }, h('p', { id: id, class: 'w-lab', style: { margin: '0 0 6px' }, text: 'Which level is it?' }), buttons.map(function (x) { return x.b; }));
+      const already = h('p', { 'aria-live': 'polite', style: { margin: '0' } });
+      group.append(already);
 
       function mark(n) {
-        if (marked) return;
+        if (marked) { already.textContent = 'You have marked this paragraph: Level ' + said[at] + '. Read the reasons below, then go to the next one.'; return; }
         marked = true;
         said[at] = n;
         buttons.forEach(function (x) {

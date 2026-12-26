@@ -287,8 +287,8 @@ The report also saw essays on the second question that were often shorter than t
 
 | If this is your trouble | Go to |
 |---|---|
-| The spread of English, Kachru, Schneider | [How English became a global language](#englang.world) |
-| Varieties, standards and creoles | [Varieties, standards and creoles](#englang.world.varieties) |
+| The spread of English, Kachru | [How English became a global language](#englang.world) |
+| Varieties, standards and creoles, Schneider | [Varieties, standards and creoles](#englang.world.varieties) |
 | Power, opportunity, language death | [Power, opportunity and language death](#englang.world.ethics) |
 | Policies, attitudes, the future | [Attitudes, policies and the future](#englang.world.future) |
 | Question 1 as a whole essay | [English in the world (5): the discursive essay](#englang.world.essay) |

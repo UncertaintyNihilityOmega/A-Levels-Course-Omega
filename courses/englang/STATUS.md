@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · FIX · Closed the 13 reader items (world.essay to overview, exam.p1 to exam.2029): glosses and pointers added; mixed.a2 Kettleby 40 to 60 km with pulls 17/11/8 million in the answer and check, pidgin facts now given in the question
+Last: 2026-12-26 · REVIEW FINAL · All 56 chapters pass check and phone; about 60 closed reader items, the Next chain, mock and guide times and marks, 38 external links and all 13 widgets (light and dark) checked; fixed the Chaucer gloss, text letters in cla.theory, a Schneider pointer, a double gloss and three widgets with silent buttons; nothing open
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -30,4 +30,4 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P23: reviewed 2026-12-26
 - P24: reviewed 2026-12-26
 - READER: done 2026-12-26
-- FINAL: open
+- FINAL: done 2026-12-26

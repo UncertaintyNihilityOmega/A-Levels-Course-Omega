@@ -42,13 +42,14 @@ set.lines.forEach((l, i) => Object.keys(l.notes).forEach(k => {
   if (Array.isArray(l.notes[k])) assert.equal(l.notes[k].length, here, 'line ' + (i + 1) + ' ' + k);
 }));
 
-// layers
-for (const name of ['Pauses', 'Overlap', 'Stress and pitch', 'Sounds', 'Actions']) {
+// layers: this transcript has no phonemic symbols, so no Sounds switch is offered
+assert.equal(root.find(e => e.tag === 'button' && /Sounds/.test(e.textContent)).length, 0);
+for (const name of ['Pauses', 'Overlap', 'Stress and pitch', 'Actions']) {
   const before = symbols().length;
   const b = root.find(e => e.tag === 'button' && e.textContent === '✓ ' + name)[0];
   b.click();
   assert.equal(b.attrs['aria-pressed'], 'false');
-  if (name !== 'Sounds') assert(symbols().length < before, name);
+  assert(symbols().length < before, name);
   b.click();
   assert.equal(symbols().length, before);
 }

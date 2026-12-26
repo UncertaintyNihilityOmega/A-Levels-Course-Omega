@@ -113,13 +113,13 @@
         const b = h('button', { type: 'button', class: 'btn btn-sec', 'aria-pressed': 'false', style: { display: 'block', width: '100%', textAlign: 'left', whiteSpace: 'normal', margin: '0 0 6px' } });
         b.textContent = o[0];
         b.addEventListener('click', function () {
-          if (solved) return;
-          tries++;
+          // after the right answer the others still say why they are wrong, without changing the score
+          if (!solved) tries++;
           b.setAttribute('aria-pressed', 'true');
           b.textContent = (o[1] ? '✓ ' : '✗ ') + o[0];
           b.style.borderColor = o[1] ? 'var(--ok)' : 'var(--red)';
           out.textContent = (o[1] ? 'Right. ' : 'Not this one. ') + o[2];
-          if (o[1]) {
+          if (o[1] && !solved) {
             solved = true;
             if (!done[key][stage]) { done[key][stage] = true; if (tries === 1) done[key].first++; }
             tally();

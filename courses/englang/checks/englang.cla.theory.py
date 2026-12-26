@@ -17,7 +17,7 @@ def rows(title):
     return out
 
 A, B, C = rows("Text A:"), rows("Text B:"), rows("Text C:")
-assert (len(A), len(B), len(C)) == (28, 12, 16), (len(A), len(B), len(C))
+assert (len(A), len(B), len(C)) == (28, 16, 12), (len(A), len(B), len(C))
 
 # printed key only: lower case (or a loud word), no punctuation; // twice on a line and on two neighbouring lines
 for r in (A, B, C):
@@ -64,10 +64,10 @@ for n, q in [(4, "/fæŋk/ you"), (5, "good boy"), (6, "i digged it"), (7, "dug"
 for n, q in [(3, "you wash the wheels (.) ill do the top"), (5, "what colour is it ↗"), (8, "water comed out"),
              (9, "it came out"), (11, "hold it like this"), (12, "round and round"), (13, "now the wheel is ↗"),
              (14, "clean"), (15, "good helper"), (16, "me do mummy car ↗")]:
-    assert q in line(C, n), (n, q)
+    assert q in line(B, n), (n, q)
 for n, q in [(1, "up"), (2, "doggy gone"), (3, "i goed to nans"), (4, "dont fall off"), (5, "ta"), (6, "two blicks"),
              (7, "/bɪkɪ/ ↗"), (8, "wheres teddy"), (9, "me no want peas"), (11, "i falled over"), (12, "i done it")]:
-    assert q in line(B, n), (n, q)
+    assert q in line(C, n), (n, q)  # the twelve single lines
 assert "twelve lines" in c.src.lower() and "six things" in c.src
 assert len(re.findall(r"^Q: Line \d+,", c.src, flags=re.M)) == 12
 c.done()
