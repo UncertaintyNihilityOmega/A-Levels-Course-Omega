@@ -6,7 +6,7 @@
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
   then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 is under way (state in that file).
-- Waiting for the reset at 23:20 on this PC (20:20 UTC), Dec 26: 5-hour limit at 96%, weekly at 50%, no agent running.
+- Waiting for the reset at 04:40 on this PC (01:40 UTC), Dec 27: 5-hour limit at 94%, weekly at 62%, no agent running.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
@@ -81,6 +81,8 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
   is taught (25 items), reviewed and published.
 - 19, first half: English Language (`englang`, Cambridge 9093, 56 chapters) complete and published (Dec 26): 24 packages reviewed,
   121 beginner's notes fixed, final review, links page.
+- Quizzes, whole site (Dec 26): the options come in a new order each time (the right answer was almost always the first one in Italian and
+  Biology); about 100 questions whose explanation names an option by its place keep their order.
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
