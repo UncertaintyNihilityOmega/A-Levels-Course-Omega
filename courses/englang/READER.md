@@ -55,3 +55,35 @@ Assumed: englang.f.words to englang.text.inform; nothing else.
 ## englang.directed
 Taught: Paper 1 Question 1(a) (150 to 200 words, AO1 5, AO2 5, five levels, 22 minutes); the five things in a task (form, role, reader, purpose, length); reshaping versus lifting (compress, change viewpoint, turn a fact into a reason); keeping the source's certainty and roles; three signals of a form; salutation and valediction; register for a director, polite pressure; changed viewpoint; four-move plan; cutting a draft; accuracy checks; eight task types; style imitation; Levels 2 to 5 on one email.
 Assumed: englang.f.words to englang.text.lives (part (b), comparison, is left to englang.compare); nothing else.
+
+## englang.compare
+Taught: Paper 1 Question 1(b) (15 marks, AO1 5, AO3 10, about 30 minutes); comparative analysis (both texts in every paragraph, not a commentary); comparison grid and choosing five rows; text-by-text versus topic-by-topic; the comparative paragraph; link words for similarity, difference, degree, cause; reasons from audience and purpose; quoting your own words without inventing features; planning part (a) with (b) in mind; surprising similarities; comparing two unseen texts (from 2029).
+Assumed: englang.f.words to englang.directed; "brief" (filed).
+
+## englang.write.craft
+Taught: Paper 2 timing and marks (AO2: expression and content/organisation, five levels); word count by pages; sentence boundaries (comma splice, run-on/fused sentence, fragment, chosen minor sentence) and their repairs; commas, semicolon, colon, dash and hyphen, apostrophes, direct-speech punctuation; agreement (concord); one main tense; dangling participle; articles and prepositions; paragraphing and linking; sentence shapes for effect; precise verbs and nouns; cutting; cliché; one-page plan and the Section B hour; proofreading in three passes.
+Assumed: englang.f.words to englang.compare; "discursive" (filed).
+
+## englang.imaginative
+Taught: the two story tasks (opening, whole story); one place, one or two people, one change; reading a title; Freytag's pyramid (exposition, rising action, climax, falling action, ending); starting in the middle (in medias res); openings; suspense versus surprise; perspective and narrative distance; head-hopping; showing through action; setting in three strokes; subtext; withholding and release plan; dramatic irony in fiction; pace; objects with meaning; endings (turn, echo, action, open); tense in stories.
+Assumed: englang.f.words to englang.write.craft; nothing else.
+
+## englang.write.descriptive
+Taught: description versus story; frame (time passing, far to near, one thing crossing, before and after, circuit); dominant impression and a turn of mood; the named senses (light, sound, movement); exact nouns and verbs; sentence shapes including participle openings; restraint with imagery and lists; the used list and deliberate repetition; people seen from outside; tense; openings and endings.
+Assumed: englang.f.words to englang.imaginative; nothing else.
+
+## englang.write.discursive
+Taught: discursive versus argumentative writing; claim and unpicking it; six lenses; thesis and three tests; dialectical structure (thesis, antithesis, synthesis), block, weave, concession first; the paragraph of argument; discourse markers for argument; honest evidence; three kinds of concession; logical slips (false choice, slippery slope, hasty generalisation, straw man, attacking the person, circular); forms (article, essay, speech, letter/email to editor, editorial); 2029 three-source essay.
+Assumed: englang.f.words to englang.write.descriptive; nothing else.
+
+## englang.write.review
+Taught: review versus log; the reader's four questions; criterion/criteria; five facts for an invented subject; shape (introduction with angle, description by selection, evaluation with reasons, comparison, verdict); evaluative lexis and its scale; balance and persona; spoiler; critical review.
+Assumed: englang.f.words to englang.write.discursive; nothing else.
+
+## englang.write.short
+Taught: Paper 2 Question 1(a) (400 words, 15 marks, AO2) and Section A timing; brief; named effect; preamble; six questions to unpack a brief; planning three features for the commentary; signposting; call to action; skeletons of story opening, descriptive opening, speech, leaflet, blog, diary, letter or email, article, advert or brochure, review, podcast introduction, biography entry; callback.
+Assumed: englang.f.words to englang.write.review; nothing else.
+
+## englang.write.commentary
+Taught: reflective commentary (10 marks, AO3, about 23 minutes, 250 to 350 words); choice, evidence, effect, link to the brief; four or five features at three scales; quoting yourself; evaluation (what works, what it risks, what was rejected); first person for decisions; cliffhanger and exact use of terms.
+Assumed: englang.f.words to englang.write.short; "diction" (filed).
