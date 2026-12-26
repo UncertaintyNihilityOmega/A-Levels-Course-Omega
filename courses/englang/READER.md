@@ -119,3 +119,35 @@ Assumed: englang.f.words to englang.change.essay; nothing else.
 ## englang.cla.sounds
 Taught: transcript, unscripted speech, the printed transcription key, no punctuation; paralinguistic features; non-fluency features; cooperative and competitive overlap; name, place, explain, link; early and late consonants; the fis phenomenon (Berko and Brown); phonological processes: weak-syllable deletion, final-consonant deletion, cluster reduction, reduplication, addition, fronting, stopping, gliding, voicing and devoicing, consonant harmony; usual ages; prosody in child talk; writing about a child's sounds.
 Assumed: englang.f.words to englang.acquisition; nothing else.
+
+## englang.cla.grammar
+Taught: lexicon, vocabulary spurt, fast mapping; overextension, underextension, mismatch; Aitchison (labelling, packaging, network building); Brown's fourteen grammatical morphemes; Berko's wug test; overgeneralisation (over-regularisation), virtuous error, U-shaped development; two-word relationships; utterance, MLU and counting rules; stages of questions and negatives; child pronoun forms; later sentences (conjunctions, relative clauses, passives, noun phrase growth, tag questions); quote, name, explain, connect, limit.
+Assumed: englang.f.words to englang.cla.sounds; "recast" (filed).
+
+## englang.cla.interaction
+Taught: function of language, Halliday's seven functions (not stages); initiation, response, follow-up; repair, persuasion, pragmatic failure, monologue; child-directed speech (other names, features, universality: Kaluli, Fernald); expansion, recast, extension; Brown and Hanlon, Hirsh-Pasek, Cazden; Berko Gleason, Rowe, Shatz and Gelman; scaffolding; analysing both speakers.
+Assumed: englang.f.words to englang.cla.grammar; nothing else.
+
+## englang.cla.theory
+Taught: theory moves (claim, evidence, problem, use); imitation and reinforcement (Skinner, shaping), Chomsky's review; nativism, LAD, Universal Grammar, poverty of the stimulus, critical period (Lenneberg, Genie, Newport); Piaget (four stages of thought, object permanence, egocentric speech); Bruner (LASS, formats), Wood, Bruner and Ross's six tutor actions; Vygotsky (zone of proximal development, more knowledgeable other, private and inner speech); Tomasello (usage-based, intention reading, pattern finding); tested-theory paragraph.
+Assumed: englang.f.words to englang.cla.interaction; "behaviourism" (filed).
+
+## englang.cla.essay
+Taught: Paper 3 Question 2 (25 marks: AO1 5, AO4 15, AO5 5, about 67 minutes); 12-minute reading; quoting a transcript; plan by ideas about the interaction; choosing three or four theorists; tentative language; judging a stage when age and talk disagree; opening and ending; the printed key and phonemic symbols.
+Assumed: englang.f.words to englang.cla.theory; nothing else.
+
+## englang.world
+Taught: Paper 4 Question 1 (AO1 10, AO2 5, AO4 10); first, second and foreign language, multilingualism, official language, lingua franca (ELF), colonialism, settler colony, colony of rule and trade, slave trade and plantations; Macaulay's Minute; why English stayed; American influence; domains; cultural imperialism; speaker numbers; Kachru's three circles and norms, strengths and limits; McArthur, Modiano, Schneider in a line; history in one sentence.
+Assumed: englang.f.words to englang.cla.essay; "domain loss" (filed).
+
+## englang.world.varieties
+Taught: variety, dialect, accent, sociolect (in brief); Standard English (Trudgill), codification, non-standard versus substandard; six varieties with features, rhotic and non-rhotic, retroflex, syllable-timed; causes of difference; New Englishes and Schneider's five phases; code-switching (Poplack), Hinglish, Konglish, Spanglish; pidgin, creole, lexifier, creolisation, Tok Pisin, Jamaican Creole; creole continuum (acrolect, mesolect, basilect), decreolisation; ownership of English (Widdowson), native speaker.
+Assumed: englang.f.words to englang.world; "tap", "unu" (filed).
+
+## englang.world.ethics
+Taught: fact, explanation and judgement; language shift, domain, intergenerational transmission, endangered language, language death, heritage language; Fishman; causes of shift; estimates of loss; what is lost (Damin); linguistic imperialism (Phillipson), Skutnabb-Kangas, critics, appropriation; Achebe and Ngũgĩ; gatekeeping; cooperation and its costs; Māori and Welsh revival; arguing both sides and a conditional judgement.
+Assumed: englang.f.words to englang.world.varieties; "dual" (filed).
+
+## englang.world.future
+Taught: language attitude (complaint, pride, prestige, shame), official and unofficial; language policy (promote, restrict, balance) and the five-question frame; Singapore, France, Rwanda, Philippines, Iceland, Rakuten; dictionaries and recognition; ELF, Lingua Franca Core, VOICE, let it pass; teaching models; possible futures; writing predictions with strength, reason and condition.
+Assumed: englang.f.words to englang.world.ethics; "dark l" (filed).
