@@ -57,7 +57,9 @@
 ## Queue
 **Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
 students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
-Order of work (user, Dec 24): 19, then 12, 18, 13, 14, 15, 16.
+Order of work (user, Dec 24 and 26): English Language (19), then 20, Literature in English (19), 12, 18, 13, 14, 15, 16.
+20. **Private local course** (user, Dec 26): not part of this repository; plan in `.run/private-queue.md` (git-ignored). Nothing about
+   its content goes into a tracked file or a commit message.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other A Levels at a glance** (`other`; a guide section, not a course): 15 short summaries, including Psychology
