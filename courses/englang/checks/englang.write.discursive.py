@@ -68,6 +68,9 @@ assert sum(share.values()) == 100
 assert max(share, key=share.get) == "Walk" and visits["Walk"] == 3 * visits["Car"]
 car = share["Car"] * visits["Car"] / sum(share[k] * visits[k] for k in share)
 assert round(1 / car) == 7, f"drivers make 1 visit in {1 / car:.1f}"
+for k in share:                             # the working shown under the table
+    assert f"{k.lower()} {share[k]} × {visits[k]} = {share[k] * visits[k]}" in c.src, k
+assert f"{share['Car'] * visits['Car']} out of {sum(share[k] * visits[k] for k in share)}" in c.src
 
 # marks and time
 assert 3 + 8 + 42 + 7 == 60 and 10 + 15 == 25

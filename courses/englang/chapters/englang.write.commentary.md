@@ -217,7 +217,7 @@ Go through your text with three colours, or three letters, and mark what you mea
 | Form | a story opening begins inside a situation; a first-person child narrator | 1, 2 |
 | Structure | clues grow harder to explain: coat, hook, card, mugs, sleeves | 1 to 12 |
 | Structure | two short statements in a paragraph alone | 7 |
-| Language | boosters that protest too much; repeated *People* | 8 |
+| Language | boosters that insist so strongly that they sound doubtful; repeated *People* | 8 |
 | Language | the last sentence turns the title | 12 |
 
 **The plan** (3 minutes): overview, *unease from an ordinary object*; form and narrator; the order of clues with paragraph 7; the self-reassurance; the ending with a risk.
@@ -257,7 +257,7 @@ It reads the grammar (tense), explains what the reader must do, links it to the 
 
 **Margin · AO3:** the overview names the brief's effect and the method together.
 
-> A story opening has to start inside a situation, so the first sentence puts the routine first, ‘as he always did’, and holds the disturbance back to its end, ‘a coat I had never seen’. The narrator is Dad's child and tells the story in the past tense, as someone who was there. This limits the reader to what a member of the household can see and check, which is why the clues are domestic: a zip, a hook, three mugs.
+> A story opening has to start inside a situation, so the first sentence puts the routine first, ‘as he always did’, and holds the disturbance back to its end, ‘a coat I had never seen’. The narrator is Dad's child and tells the story in the past tense, as someone who was there. This limits the reader to what someone in the household can see and check, which is why the clues are domestic: a zip, a hook, three mugs.
 
 **Margin · AO3:** a convention of the form, the delayed disturbance and the effect of the narrator's limited view. It links form to audience.
 
@@ -265,11 +265,11 @@ It reads the grammar (tense), explains what the reader must do, links it to the 
 
 **Margin · AO3:** structure as a rising pattern, then one detail read closely for tense and layout.
 
-> The next paragraph lets the narrator reassure themselves, and the language gives the game away. The boosters ‘bound to be’ and ‘perfectly possible’ protest too much, and the repeated ‘People’ turns an odd event into a general rule. The invented stranger ends up with ‘a small, cold child’, which is meant to be comic and alarming at once, since the mitten is still in the pocket.
+> The next paragraph lets the narrator reassure themselves, and the language shows what the narrator really fears. The boosters ‘bound to be’ and ‘perfectly possible’ insist so strongly that they sound doubtful, and the repeated ‘People’ turns an odd event into a general rule. The invented stranger ends up with ‘a small, cold child’, which is comic and alarming at once, since the mitten is still in the pocket.
 
 **Margin · AO3:** language analysed as a sign of the narrator's state, with an effect the reader can feel.
 
-> The ending turns the title round. Dad does not argue; he shows his sleeves, and ‘These ended exactly where they should’ suggests that the coat which looks wrong is the one that fits. I chose not to have him threaten or explain, which would have turned unease into horror. The risk is that the quiet ending is missed, or that the library card seems a little too neat. I kept both, because a fuller explanation would have ended the unease.
+> The ending turns the title round. Dad does not argue; he shows his sleeves, and ‘These ended exactly where they should’ suggests that the coat which looks wrong is the one that fits. I chose not to have him threaten or explain, which would have turned unease into horror. The risk is that the quiet ending is missed, or that the library card seems too neat. I kept both, because a fuller explanation would have ended the unease.
 
 **Margin · AO3:** the ending is linked to the title, and the evaluation weighs two risks against the brief.
 
@@ -416,7 +416,7 @@ This is near Level 1 or 2: a few terms, no evidence, little analysis.
 
 **Repaired, with four of the same choices**
 
-> To build unease I let small things go wrong in order. The father's casual ‘Had it ages’ drops its subject, as speech does, which makes the lie sound ordinary. Sentences such as ‘Dad cannot stand peppermint’ state what the narrator knows, so the reader measures the coat against the man. The explanations in paragraph 8 then sound like a child talking themselves round, because ‘bound to be’ protests too much. The ending, ‘These ended exactly where they should’, gives no explanation, so the unease continues after the last word.
+> To build unease I let small things go wrong in order. The father's casual ‘Had it ages’ drops its subject, as speech does, which makes the lie sound ordinary. Sentences such as ‘Dad cannot stand peppermint’ state what the narrator knows, so the reader measures the coat against the man. The explanations in paragraph 8 then sound like a child talking themselves round, because ‘bound to be’ insists so strongly that it sounds doubtful. The ending, ‘These ended exactly where they should’, gives no explanation, so the unease continues after the last word.
 
 The repair names what is really there, quotes it and says what it does to the reader.
 :::
@@ -491,6 +491,8 @@ So on Monday evenings I now stand in the shallow end with four adults and a man 
 
 Everyone had. Trevor clapped.
 :::
+
+For Practice C and D: a *launderette* is a shop with coin-operated washing machines, and a *cockerel* is a male chicken, which crows at dawn.
 
 :::text Practice C: a descriptive opening, written for the brief: describe a launderette late at night and create a sense of calm
 At half past ten the launderette on Carver Street is the only lit thing on the block. Inside, six machines are working and one is pretending to. The air is warm and smells of soap and wet coats.
@@ -581,7 +583,7 @@ A: **Possible points.** *Form:* description, present tense, third person, no plo
 Q: [10 marks] ★★★ Write a reflective commentary on Practice D, the email about the cockerel.
 H: What does the writer need from Mr Nowak, and what could go wrong?
 H: Look at the order: thanks, problem, evidence, request, offer.
-A: **Possible points.** *Form:* subject line, greeting, sign-off; polite email between neighbours. *Structure:* thanks first, problem, facts with times, request, offer to talk. *Language:* formal diction used comically (‘professional duty’, ‘ambitious’); specific times; hedged request (‘I wonder whether’); closing with a joke. *Evaluation:* the joke about earplugs might sound sarcastic; the hedged advice keeps the writer from claiming certainty. **A model answer.**
+A: **Possible points.** *Form:* subject line, greeting, sign-off; polite email between neighbours. *Structure:* thanks first, problem, facts with times, request, offer to talk. *Language:* formal word choice (lexis) used as a joke (‘professional duty’, ‘ambitious’); specific times; hedged request (‘I wonder whether’); closing with a joke. *Evaluation:* the joke about earplugs might sound sarcastic; the hedged advice keeps the writer from claiming certainty. **A model answer.**
 
 > My email has to get a change from a neighbour who can simply refuse, and whom I must go on living beside. So it is polite first, factual second and comic throughout.
 >
@@ -589,7 +591,7 @@ A: **Possible points.** *Form:* subject line, greeting, sign-off; polite email b
 >
 > The order matters most. Thanks for the tomatoes come before the complaint, to remind him that we are on good terms. Then come the times, then the two people affected, then a suggestion and an offer to talk. By the time of the request, the case has been made without one angry word.
 >
-> The diction is mock-formal: crowing is ‘a professional duty’ and the bird's hours are ‘ambitious’. Naming him makes the complaint about a character and not about his owner. The request is hedged twice, with ‘I wonder whether’ and ‘I gather it is not guaranteed’, so that Mr Nowak can agree without feeling ordered, and I promise no more than I know.
+> The word choice (lexis) is formal as a joke: crowing is ‘a professional duty’ and the bird's hours are ‘ambitious’. Naming him makes the complaint about a character and not about his owner. The request is hedged twice, with ‘I wonder whether’ and ‘I gather it is not guaranteed’, so that Mr Nowak can agree without feeling ordered, and I promise no more than I know.
 >
 > The risk is sarcasm. I answered it with the offer to ‘bring the kettle’, which shows that I want a conversation and not a quarrel.
 

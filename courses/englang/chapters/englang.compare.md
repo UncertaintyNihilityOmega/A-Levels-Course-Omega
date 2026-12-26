@@ -41,7 +41,7 @@ Three rules follow from the wording and from how it is marked.
 
 1. **Both texts have equal status.** The article is not the answer key and your email is not the homework. Treat both as texts written by writers with reasons. In June 2024 the examiner noted that weak answers talked more, sometimes entirely, about the article than about the candidate's own writing.
 2. **Compare throughout.** Every paragraph should hold both texts.
-3. **It is not a reflective commentary.** Paper 2 asks you to explain how you met a brief. Part (b) asks you to compare two texts.
+3. **It is not a reflective commentary.** Paper 2 asks you to explain how you met a brief (the instructions for a piece of writing). Part (b) asks you to compare two texts.
 
 | Reflective commentary (Paper 2) | Comparison (Paper 1, part (b)) |
 |---|---|
@@ -117,7 +117,7 @@ Do not start writing. Start by putting the two texts side by side in a grid. Nin
 | Form conventions | headline, standfirst, quotations | subject line, greeting, sign-off |
 | Structure | a night from 2.40 to 5 o'clock; problem, response, company, fixes | request first, two problems, three asks, meeting |
 | Person and address | *I* watches; *you* is any reader | *I* asks; *you* is the company |
-| Sentences | long descriptions, short turns, a list with no main verbs | polite questions, short statements |
+| Sentences | long descriptions, short lines of speech, a list with no main verbs | polite questions, short statements |
 | Lexis | sensory and figurative: ‘meadow’, ‘pampered’ | plain and formal: ‘modest’, ‘welfare’ |
 | Tone | wry, sympathetic, quietly angry | courteous, firm |
 | Evidence | exact figures, named voices | two figures, the writer's own position |
@@ -575,7 +575,7 @@ A: **Possible points.** *Form:* a notice with a heading, dates and formal closin
 
 **Model paragraph (Level 5):**
 
-> The notice and the post describe one decision from opposite ends of the power it holds. In the notice, the agent of the decision nearly disappears: ‘gates will be locked’ and ‘Comments may be sent’ use passives that sound settled and impersonal. The post restores a person on every side, ‘I walk through Holly Gardens’ and ‘It just moves me’, and replaces the passive with blunt imperatives, ‘Fix the two lights’. The difference follows from purpose: the council must announce without inviting argument, while the resident wants readers to argue back, and the post's ‘let's make them hard to ignore’ turns the council's promise to read every comment into a reason to write.
+> The notice and the post describe one decision: one is written by the side with power over the decision, the other by someone without it. In the notice, the agent of the decision nearly disappears: ‘gates will be locked’ and ‘Comments may be sent’ use passives that sound settled and impersonal. The post shows who is doing and feeling things, ‘I walk through Holly Gardens’ and ‘It just moves me’, and replaces the passive with blunt imperatives, ‘Fix the two lights’. The difference follows from purpose: the council must announce without inviting argument, while the resident wants readers to argue back, and the post's ‘let's make them hard to ignore’ turns the council's promise to read every comment into a reason to write.
 
 **How to mark yourself.** AO1: do you know who each text speaks for? AO3: are the passives quoted exactly and their effect explained?
 :::

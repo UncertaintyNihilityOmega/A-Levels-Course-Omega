@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · REVIEW P23, P24 · 0 items filed; fixed: mock.p3 crossing date (around 1650), mock.p4 mark note and a repeated image, 2029 guide (how-to-use table, dead self-link, wrong label verbless, leaflet plan lengths, links), overview resit step, wrong Paper 4 sentence in exam.p4; FACTS 2029 updated; Markham extract matches EEBO-TCP
+Last: 2026-12-26 · FIX · Closed the 26 reader items for englang.compare to englang.write.commentary: glosses and plainer wording for second-language readers, survey working added in write.discursive (with check), Wrong Coat commentary kept at 349 words; check and phone pass for all 8 chapters
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

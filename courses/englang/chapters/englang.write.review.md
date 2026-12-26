@@ -49,7 +49,7 @@ A review contains description, but description is its servant. Every detail is t
 :::
 :::
 
-The log answers *what happened to you?* The review answers *what should I do?* Notice that the second account still has a window's worth of detail, but each detail carries a judgement.
+The log answers *what happened to you?* The review answers *what should I do?* Notice that the second account still gives plenty of detail, but each detail carries a judgement.
 
 :::key The reader's four questions
 1. **What is it?** (and where, and what does it cost?)
@@ -124,7 +124,7 @@ The exam often asks you to review something you have not experienced: a museum, 
 1. *The Peg House*, a museum of clothes pegs in an old laundry on Dock Street, Brindlemouth, opened in April.
 2. Three rooms and a yard: a wall of pegs sorted by material; recordings of women who worked in the laundry; a film about pegs in art; washing lines outside.
 3. Open Wednesday to Sunday; adults £5, students £3, under-sevens free.
-4. Strength: the recorded voices, and a volunteer, Mr Dacosta, who whittles pegs and lets visitors try.
+4. Strength: the recorded voices, and a volunteer, Mr Dacosta, who whittles pegs (shapes them from wood with a small knife) and lets visitors try.
 5. Weakness: long, faint labels, and a thin nine-minute film.
 
 Everything in the reviews later in this chapter grows from these facts.
@@ -147,7 +147,7 @@ The order is a guide, not a rule. A sharp review may open with its verdict. What
 
 ### The introduction: thing, place, angle
 
-An **angle** is the particular way you come at a subject ([Texts that inform and judge](#englang.text.inform)). *A museum review* has no angle; *a sceptic visits a museum of pegs* has one. Four openings that work:
+An **angle** is the particular way you come at a subject ([Texts that inform and judge](#englang.text.inform)). *A museum review* has no angle; *a sceptic visits a museum of pegs* has one (a *sceptic* is a person who doubts). Four openings that work:
 
 | Opening | Example |
 |---|---|
@@ -383,6 +383,8 @@ The verdict rests on a criterion the writer states and argues. The structure is 
 **Margin · AO2 content:** a further reason why it works, about setting, not a repeat of the exhibits.
 
 > Not everything works. The labels are printed in pale grey on white card and written in the voice of someone who has just discovered the word *vernacular*. Several visitors, not all of them elderly, were bending almost double to read them. The third room is thinner still: a film about pegs in modern art, playing to two empty benches. It lasts nine minutes and contains about ninety seconds of ideas. I would happily swap it for another room of voices.
+
+*Vernacular* means the everyday language or style of a place.
 
 **Margin · AO2 content:** honest balance with specific, fair faults and a suggestion. **AO2 expression:** wit that criticises the work, not the people; precise timings used as judgement.
 

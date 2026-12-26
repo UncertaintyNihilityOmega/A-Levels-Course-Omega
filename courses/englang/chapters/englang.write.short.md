@@ -18,7 +18,7 @@ A: It is a comma splice: two main clauses joined only by a comma. Use a full sto
 Q: What does it mean to start a story in the middle? (#englang.imaginative)
 A: To open after something has already begun to happen, so that the reader meets a situation and not an introduction.
 
-Q: *We will clean the bank. We will clear the bridge. We will not give up on the brook.* Name the repeated opening. (#englang.voice)
+Q: *We will clean the bank. We will clear the bridge. We will not give up on the brook.* (A *brook* is a small stream.) Name the repeated opening. (#englang.voice)
 A: Anaphora: the same words begin successive sentences.
 :::
 
@@ -518,6 +518,8 @@ Both have the coat, the pockets and the mugs. The Level 5 text never says *weird
 >
 > So welcome. We are glad you are here. If you find yourself in the wrong room this morning, stay if you like. I am still on Mr Ferreira's register, and he says my attendance is becoming a serious concern.
 
+Here *register* means the teacher's list of who attends, not a level of formality.
+
 **Margin · AO2:** the advice ends on a gentle, concrete image (a saved seat). The list of mistakes is exaggerated but harmless, and the confession about ‘Mum’ keeps the speaker on the listeners' level. The final joke returns to the wrong lesson and closes the speech with a smile.
 
 **The mark.** AO2 14/15: a confident, accurate, consistent voice; a clear shape; warmth and comedy that serve the listeners. One point is held back: the soup joke is slightly longer than it needs to be, and in performance it might drag. It is 390 words.
@@ -586,6 +588,8 @@ A later return to a joke, image or detail from earlier in a text or speech, whic
 > Rain does not cancel it. You were going to get wet.
 >
 > **Bring a friend. Bring two. There is a third trolley, and last time it won.**
+
+A *brook* is a small stream, a *moorhen* is a water bird and *waders* are long waterproof boots.
 
 **Margin · AO2:** rewards are honest and mixed, a practical one, a comic one and a sensory one. The call to action has a place, a time and a deadline. The last line turns the trolley into an opponent and returns to the opening list.
 

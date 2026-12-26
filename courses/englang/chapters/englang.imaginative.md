@@ -260,6 +260,8 @@ A: For example:
 *“There's soup, I suppose, from yesterday.”*
 
 *“He was very careful, Ines. He did it letter by letter.”*
+
+A *slipway* is a ramp where boats go into the water, and *painting out a name* means painting over it.
 :::
 
 ## Withholding information
@@ -288,7 +290,7 @@ Before writing, list the two or three facts that matter. For each one, decide **
 | He is there every day at three | first sentence | stated |
 | No children come out | middle | seen: he counts pigeons |
 | The school is closed | late | a notice on the gate, which he has stopped reading |
-| Why he still comes | never stated | guessed from the one cone he makes and holds until it runs |
+| Why he still comes | never stated | guessed from the one cone he makes and holds until it melts and runs down his hand |
 
 **Why it works.** The reader spends the story one step behind him, and the last fact is one they supply themselves. A reader who has to complete a story remembers it.
 :::
@@ -388,6 +390,8 @@ Release plan: the key in the first line; the separation by hints, never named; t
 :::eg Level 4: effective
 > The key was waiting on the table when I arrived, tied to a brown luggage label with my name on it in careful capitals. I sat on the only chair and did not look at it. My father stood at the cooker with his back to me, explaining that the boiler was temperamental and the bus stop very handy. Behind him, the butter in the pan began to spit. Mum's never spits. “It's just a spare,” he said, without turning round. “In case I get locked out.” In all the years I had known him he had not once been locked out.
 
+*Temperamental* means often going wrong; *handy* means usefully near.
+
 **What lifts it, and what holds it back.** The feeling is now shown (*did not look at it*), the small talk carries subtext, and *Mum's never spits* brings the absent mother into the room in three words. The last sentence explains a point the reader could have reached alone, and the voice is more correct than particular.
 :::
 
@@ -444,6 +448,8 @@ Release plan: the key in the first line; the separation by hints, never named; t
 >
 > I had stood beside her holding the tea towel since I was six.
 
+*Dunno* means *I don't know*, and *Haven't a clue* means *I have no idea*.
+
 **Margin · AO2:** controlled shift of time to the doorstep and back; dialogue where the mother's words and her actions disagree; the list of what *we said* shows what is never said. The narrator's lie is exposed by one plain sentence, placed last.
 
 > He nodded and turned the flame up, to help it along.
@@ -498,6 +504,8 @@ The second model answers a short Section A kind of task: **[15 marks, AO2]**
 > Write the opening of a story called *Closing Time*, in which someone finds that they are not alone. In your writing, create a sense of drama and suspense. Use no more than 400 words.
 
 It uses third person limited, so that the reader stands just behind one person and can see no further than she can.
+
+Before you read: the Regal is a small cinema. *Cashed up* means counted the day's money, the *house lights* are the main lights, and *H9* is seat 9 in row H.
 
 :::eg Closing Time, a Level 5 opening
 > Tendai counted thirteen people out of the late showing. She held the door for each of them and said goodnight thirteen times, and by twenty to midnight her manager, Ray, had cashed up, wished her luck with the floor and driven home. The Regal was hers: one screen, a hundred and eighty red seats and a smell of warm sugar that got into her hair.
@@ -612,7 +620,7 @@ A clear yes to the first three, with occasional errors, points to Level 3 or abo
 Q: [25 marks] ★★★ Write a story called *The Last Bus*. Write between 600 and 900 words.
 H: Who is waiting, and for whom? Who else could be at the stop?
 H: What object is being carried?
-A: **A possible plan.** A grandmother waits for the last bus with a tin on her knees; her grandson, sent to fetch her home, waits too. Rising: the minutes pass, he argues, she will not leave. Climax: the bus comes and she does not get on: the person she meant to give the tin to is not on it. Falling: she lets him carry it. Ending: it is very light. **A model opening.**
+A: **A possible plan.** A grandmother waits for the last bus with a tin on her knees; her grandson, sent to fetch her home, waits too. Rising: the minutes pass, he argues, she will not leave. Climax: the bus comes and she does not get on: the person she meant to give the tin to is not on it. Falling: she lets him carry it. Ending: the tin weighs almost nothing. **A model opening.**
 
 > The last bus to Ashgrove leaves at ten fifty and does not wait for anyone, which is why my grandmother has been sitting at the stop since nine. She has her funeral shoes on, though nobody has died. On her knees is a tin that used to hold shortbread and now holds something that does not rattle. I asked about it once, at supper, and she moved it to the other side of her cup.
 

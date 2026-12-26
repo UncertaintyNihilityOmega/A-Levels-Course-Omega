@@ -381,6 +381,8 @@ Notice the job each opening does. The article finds a comic object, the essay a 
 
 **Overview:** keep a uniform, lose the price. The article is right about the cost and wrong about the cure. That position concedes and still wins.
 
+In this email a *blazer* is a school jacket, and a *non-uniform day* is a day when pupils may wear their own clothes.
+
 | Para | Job | Evidence |
 |---|---|---|
 | 1 | name the article; say who I am; give my view | my morning |
@@ -419,6 +421,8 @@ The argument now moves: it grants, turns and ends on a cause. The example is con
 **Level 5, sophisticated**
 
 > Abolish uniform, and the bill does not vanish. It moves. It moves from one painful visit to the school shop, a cost a parent can at least see coming, to a hundred small arguments on the stairs at half past seven, about whether these trainers will do and why everyone else has the other kind. Your writer is angry about what uniform costs, and where one shop holds the only right to sell it, the anger is fair. But the cure for an overpriced uniform is a cheap one, not a dearer, unofficial one enforced daily by twelve-year-olds on one another.
+
+*Dearer* means more expensive.
 
 One idea, that the bill moves, is developed all the way. Two short sentences set it up, a long one carries it, and the last turns the article's complaint into the writer's own solution. The language is wide and exact, and nothing is wasted.
 :::
@@ -505,6 +509,8 @@ Not the sentences: the moves. Grant something real. Find the cause under the com
 
 > The case for specialising is strong, and it begins with how difficult real skill is. Playing the violin well, reading an X-ray and laying a floor that stays flat are not things one picks up over a free weekend. They take years of doing the same thing badly, then less badly, until hand and eye notice what a beginner cannot see. A person who spreads those years across ten activities may never reach the point at which any one of them becomes more than a hobby. Specialists also earn something that dabblers rarely do, which is trust. We let a surgeon operate because surgery is what she does, not one of several things she is rather keen on.
 
+*Dabblers* are people who try things without getting good at them.
+
 **Margin · AO2 content:** the thesis side is given real strength: reason, examples, consequence, then a second reason. **AO2 expression:** ‘badly, then less badly’ is precise and funny.
 
 > Yet the specialist's strength is also a limit. Someone who has looked at one thing for a long time learns to see the world in its shape. Mrs Eze, to be fair to her, also told us about the damp behind the cupboard, which was not a boiler problem at all; a narrower worker would have mended the valve and left, and we would have had a warm, mouldy flat. Many of the difficulties that matter do not arrive labelled with a subject. Keeping a school garden alive involves soil, but it also involves money, rotas, weather and a caretaker who does not want hoses across the path. The person who can talk to all of these may not be the best gardener in the room. She is the reason the garden still exists in August.
@@ -516,6 +522,8 @@ Not the sentences: the moves. Grant something real. Find the cause under the com
 **Margin · AO2 content:** a fresh reason, about a whole life, so the case for breadth is not a repeat. **AO2 expression:** a comic list of three with a surprising third item.
 
 > The old insult, jack of all trades and master of none, assumes that these are the only two people on offer. I doubt it. The most useful people I know are deep in one thing and curious about many. My aunt is a nurse first; she is also the person who can read a tenancy contract, mend a hem and calm a frightened dog. Her breadth does not weaken her nursing. If anything it improves it, because a patient who is worried about rent does not stop worrying just because someone is changing a dressing.
+
+A *jack of all trades and master of none* (someone who can do many things but none of them well) is the insult the writer is answering.
 
 **Margin · AO2 content:** the synthesis begins by rejecting the choice the title offers, with an example that proves the point. **AO2 expression:** ‘If anything’ keeps the claim honest.
 
@@ -611,7 +619,7 @@ Every Saturday I take my two children into town, and every Saturday I hold their
 
 **Task:** *Express your view on whether cars should be kept out of the town centre during the day.*
 
-**Read the data with care.** Walkers are the largest group and come most often, three times as often as drivers. Drivers are 29% of those asked but, counting visits, make only about one visit in seven. The table does **not** say how much anyone spends, so it cannot prove that shops would lose nothing. Saying what data cannot show is a sign of a strong writer.
+**Read the data with care.** Walkers are the largest group and come most often, three times as often as drivers. Drivers are 29% of those asked but, counting visits, make only about one visit in seven. To check this, multiply each share by its visits: walk 38 × 12 = 456, bus 27 × 7 = 189, car 29 × 4 = 116, cycle 6 × 9 = 54. So car visits are 116 out of 815, about 1 in 7. The table does **not** say how much anyone spends, so it cannot prove that shops would lose nothing. Saying what data cannot show is a sign of a strong writer.
 
 **Plan.** *Yes, keep cars out from ten to five, with exceptions.* 1 The fear for trade (A). 2 Who actually visits (C). 3 What walking there is like (B). 4 A closure with exceptions that answers A.
 
@@ -663,7 +671,7 @@ A: **What a strong answer may include.** A greeting and a voice for a room; the 
 >
 > So when the proposal reaches the student council, I am asking you to vote against compulsion and for the afternoon. Not because we should give less. Because what we give should be ours to give. Thank you.
 
-**Mark yourself.** This is Level 5 because it has a voice made for a room (a show of hands, an imagined heckle), a generous concession, a problem the other side missed (who has twenty spare hours), a real alternative and an ending that turns the proposal's own idea around. Check your speech: is there a moment that works only aloud? Is the other side's best reason stated? Does every paragraph add something?
+**Mark yourself.** This is Level 5 because it has a voice made for a room (a show of hands, an imagined heckle, or shout from the audience), a generous concession, a problem the other side missed (who has twenty spare hours), a real alternative and an ending that turns the proposal's own idea around. Check your speech: is there a moment that works only aloud? Is the other side's best reason stated? Does every paragraph add something?
 
 Q: [25 marks] ★★★ Your town council plans to switch off street lights between midnight and five in the morning to save money. Write an editorial for a local newspaper giving the paper's view. Write between 600 and 900 words.
 H: An editorial speaks as *we*. Take one position, but give the council its strongest reason.
@@ -689,6 +697,8 @@ A: **What a strong answer may include.** A headline that signals the view; the c
 > That last condition matters most. Money is short, and residents are not children. They can accept a darker street if they are shown what it buys. What they should not accept is a decision taken from a spreadsheet by people who will be asleep when it takes effect.
 >
 > The committee meets next month. We urge it to send the proposal back and ask for a map. Before anyone votes, councillors should be able to put a finger on the hospital gate and trace, lamp by lamp, the way a nurse walks home. If they cannot, they are not yet ready to turn the lights off.
+
+A *cul-de-sac* is a road closed at one end.
 
 **Mark yourself.** The paper's *we* holds a clear position while granting the case for saving. Each paragraph moves the argument on, and the closing image of the map turns the proposal into a test the reader can apply. Check yours: is it in the paper's voice and not one person's? Is there a call to somebody who can act?
 

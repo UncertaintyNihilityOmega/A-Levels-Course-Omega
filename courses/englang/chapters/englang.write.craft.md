@@ -157,7 +157,7 @@ A comma has four main jobs.
 1. **After an opening clause or phrase:** *When the music stopped, nobody moved.*
 2. **In a pair, round extra information:** *My sister, who never cries, was crying.* Take out the words between the commas and the sentence still works. That is the test, and it is why you need **both** commas.
 3. **Between items in a list:** *We packed bread, figs, a torch and two blankets.*
-4. **Before a tag or a name in speech:** *“You're early, Tomás,” she said.*
+4. **Before a name in speech, or before reporting words such as *she said* (a speech tag):** *“You're early, Tomás,” she said.*
 
 The pair of commas can change the meaning. *My brother who lives in Lagos is a nurse* suggests that you have more than one brother and are saying which. *My brother, who lives in Lagos, is a nurse* suggests one brother, with a fact added about him.
 
@@ -203,7 +203,7 @@ Speech punctuation is one of the places where the June 2024 examiners saw troubl
 :::key Punctuating direct speech
 - Put the spoken words inside inverted commas, single or double, and stay with your choice.
 - The punctuation that belongs to the speech goes **inside** them.
-- Before a tag such as *she said*, use a comma, not a full stop: *“I'm not going,” she said.* A question mark or exclamation mark can take the comma's place: *“Going where?” he asked.*
+- Before a speech tag such as *she said*, use a comma, not a full stop: *“I'm not going,” she said.* A question mark or exclamation mark can take the comma's place: *“Going where?” he asked.*
 - The tag begins with a small letter unless it starts with a name.
 - **A new speaker starts a new line.**
 :::
@@ -327,7 +327,7 @@ A topic sentence in an argument states a claim: *A later start would help the st
 | *this* or *that* + a summing noun | names the previous idea as you move on | *That silence cost us a year.* |
 | answer the reader's objection | the objection becomes the hinge | *You could say the buses already do this. They do, until six o'clock.* |
 | move in time or place | natural in stories and description | *By noon the queue had reached the pharmacy.* |
-| a connective with meaning | states the relationship | *even so, which is why, meanwhile, for the same reason* |
+| a linking word with meaning | states the relationship | *even so, which is why, meanwhile, for the same reason* |
 
 :::warn This needs a noun
 *This shows that it is important* leaves the reader asking: what does? Write *This delay shows …* or *This habit of waiting shows …*.
@@ -409,7 +409,7 @@ Eight minutes of planning are not eight minutes lost from writing. They are what
 
 ### Choosing the question
 
-In Section B you choose one of three: one imaginative or descriptive task, one discursive or argumentative task and one review or critical task, in any order. Do not choose by topic alone.
+In Section B you choose one of three: one imaginative or descriptive task, one discursive (discussing a question from more than one side) or argumentative task and one review or critical task, in any order. Do not choose by topic alone.
 
 :::steps
 1. **Underline** the form, the audience, the purpose and any focus words (*focus on colour, sound and movement*).
@@ -479,7 +479,7 @@ Here is one paragraph written four times. The **content is the same** each time:
 :::eg Level 2: limited
 > The waiting room is very quiet and very boring, there is a radio playing but you cant hear it good. A man is looking at the screen, he look at his ticket and then he look at the screen again. He do this many times. There is a child with a red balloon who is playing with the balloon and it make a noise. The receptionist eating a apple. The window is wet because is raining outside. Everybody are waiting for the door to open and when it open they all look at it but then they pretend they are not looking.
 
-**What holds it back.** The meaning is clear, but errors are frequent: two comma splices, a missing apostrophe, *good* for *well*, verbs without their *-s*, a sentence with half a verb, *a apple*, a missing *it*. Words repeat (*very*, *looking*, *balloon*) and the sentences are joined mostly with *and* and *but*.
+**What holds it back.** The meaning is clear, but errors are frequent: two comma splices, a missing apostrophe, *good* for *well*, verbs without their *-s*, *eating* without *is*, *a apple*, a missing *it*. Words repeat (*very*, *looking*, *balloon*) and the sentences are joined mostly with *and* and *but*.
 :::
 
 :::eg Level 3: clear

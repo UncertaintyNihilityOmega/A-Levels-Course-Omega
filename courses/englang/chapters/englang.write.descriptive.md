@@ -139,7 +139,7 @@ A: For example: *a bass line that rattles the teaspoons*; *the leaves turned the
 | *goes* | *surges, files, mills* | *slides, gurgles, sheets* | *spills, creeps, stripes* |
 | *is* | *jams, lines, clots* | *stands, pools, beads* | *glares, sags, pricks* |
 
-Name things. *A man selling food* is a sketch. *A man frying plantain in a pan with no handle* is a person in a place. A technical or local word, used once and correctly, gives authority: *the awning*, *the buffers*, *the tannoy*.
+Name things. *A man selling food* is a sketch. *A man frying plantain in a pan with no handle* is a person in a place. A technical or local word, used once and correctly, gives authority: *the awning* (a cloth roof over a stall or window), *the buffers* (the barriers at the end of a railway track), *the tannoy* (a loudspeaker system).
 
 ## Sentences that see
 
@@ -175,7 +175,7 @@ A simile or a metaphor earns its place when it tells the reader something that t
 :::
 :::
 
-The first three are comparisons that anyone could make about anything, and they pull in three directions. The second says something new: the crowd is **moving**, **unbothered** and **automatic**.
+The three in the first column are comparisons that anyone could make about anything, and they pull in three directions. The image in the second column says something new: the crowd is **moving**, **unbothered** and **automatic**.
 
 :::key Three questions for every image
 1. Does it **show** something (a shape, a sound, a movement) better than plain words?
@@ -205,7 +205,7 @@ Keep a **used list** in the margin of your plan. Each time you spend an image or
 |---|---|
 | **Cut it**: the reader already has it | a second *the waves crashed* |
 | **Change what it does**: let the thing alter | first *the tide creeps up the steps*; later *the tide has taken the bottom step* |
-| **Repeat it on purpose**: a refrain that measures change | *The shop bell rings.* in the first paragraph, and once more when the shelves are bare |
+| **Repeat it on purpose**: a refrain (a line that keeps coming back, as in a song) that measures change | *The shop bell rings.* in the first paragraph, and once more when the shelves are bare |
 
 A deliberate repetition is exact, placed where it can be noticed and followed by a difference. An accidental one is just the second-best word turning up again. In the model answer below, *straight lines* and *at speed* come back on purpose, at the two ends of the frame.
 
@@ -325,6 +325,8 @@ The moment the lights go out, written four times.
 **Margin · AO2:** people seen from outside, by what they do; the impression deepens from strangeness to company; a developed idea (six years without names) in one sentence.
 
 > At six thirty-one, with no warning of any kind, everything comes back. White light drops on to the concourse like a lid. The board rattles, the milk screams, the escalator sets off with nobody on it, and the roof, which has been waiting thirty-nine minutes, finishes its sentence: “… four is delayed.” The old man is left winding a lamp that no one can see. The woman in the yellow coat still has two squares of chocolate on her open palm. She looks at them, and then at the man beside her, who was telling her a moment ago about his sister, and who is now studying the board with enormous concentration. She eats both squares herself. Then everyone sets off again, at speed, in straight lines.
+
+A *concourse* is the large open hall of a station.
 
 **Margin · AO2:** the frame closes: the same sounds, a finished sentence, the same straight lines; the two squares of chocolate carry the loss without any comment; the final sentence echoes the first paragraph.
 
