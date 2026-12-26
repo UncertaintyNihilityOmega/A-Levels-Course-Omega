@@ -151,3 +151,31 @@ Assumed: englang.f.words to englang.world.varieties; "dual" (filed).
 ## englang.world.future
 Taught: language attitude (complaint, pride, prestige, shame), official and unofficial; language policy (promote, restrict, balance) and the five-question frame; Singapore, France, Rwanda, Philippines, Iceland, Rakuten; dictionaries and recognition; ELF, Lingua Franca Core, VOICE, let it pass; teaching models; possible futures; writing predictions with strength, reason and condition.
 Assumed: englang.f.words to englang.world.ethics; "dark l" (filed).
+
+## englang.world.essay
+Taught: Paper 4 Question 1 (25 marks: AO1 10, AO2 5, AO4 10, about 67 minutes); named aspect; issue versus detail; choosing and ranking four or five issues; four moves (issue, meaning, study, judgement); theory to support, complicate or challenge; which ideas fit which aspect; openings, endings, weaving a quotation; a bank of twenty facts; full model essay.
+Assumed: englang.f.words to englang.world.future; "accommodation" (filed).
+
+## englang.self
+Taught: Paper 4 Question 2 (AO1 10, AO2 5, AO4 10); the self; reflect versus shape; claim, argument, evidence, objection, hidden assumption; empiricism (Locke, blank slate), innatism (Plato's Meno, recollection), behaviourism (Skinner), nativism, poverty of the stimulus; critical period, Nicaraguan Sign Language, home sign, universality, statistical learning and transitional probability; usage-based middle ground; idiolect; testing a theory in a paragraph.
+Assumed: englang.f.words to englang.world.essay; nothing else.
+
+## englang.self.thought
+Taught: thought (noticing, sorting, remembering, judging); language makes, shapes, expresses thought or is separate; linguistic determinism, relativity (versus relativism); Boas, Sapir, Whorf, Boas–Jakobson "must convey"; Hopi and Malotki; snow-words story; colour (Berlin and Kay, Russian blues); space (Guugu Yimithirr); grammatical gender; thinking for speaking (Slobin); Pirahã numbers; universalism; language of thought, mentalese; inner speech; bilingual selves; reflectionism, framing (Loftus and Palmer).
+Assumed: englang.f.words to englang.self; nothing else.
+
+## englang.self.identity
+Taught: idiolect, sociolect, speech community; variation, linguistic variable and variant; overt and covert prestige; Labov (Martha's Vineyard, New York stores), hypercorrection, linguistic insecurity; Trudgill's self-report study; Milroy's networks (dense, multiplex), vernacular; accommodation (convergence, divergence), style-shifting, audience design, stylisation; RP, Estuary English, MLE; Accent Bias in Britain; Standard English at school.
+Assumed: englang.f.words to englang.self.thought; "crossing" as a term (filed).
+
+## englang.self.groups
+Taught: in-group, out-group, in-group code; address terms, T and V forms; names, labels, person-first and identity-first, reclaiming; inclusive, exclusive, misdirected "we"; pronouns and rank; singular "they"; genderlect; deficit, dominance, difference, dynamic approaches; muted group theory; powerless language (O'Barr and Atkins); Cameron, Hyde, Mehl; performativity; social identity theory; community of practice; age-grading; context collapse; family codes; testing whether a theory fits.
+Assumed: englang.f.words to englang.self.identity; nothing else.
+
+## englang.self.essay
+Taught: the whole Paper 4 Question 2 essay (25 marks, about 67 minutes); reading the task verbs; making abstract ideas concrete; three strands; choosing ideas by fit; contested words; map of the self block; twenty facts; full model essay.
+Assumed: englang.f.words to englang.self.groups; nothing else.
+
+## englang.overview
+Taught: what the subject is; the four papers, AS and A Level routes; course map; assessment objectives AO1 to AO5; marking by five levels; study plans; what top answers do.
+Assumed: "series", "named aspect" (filed).
