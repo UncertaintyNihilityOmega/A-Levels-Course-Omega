@@ -85,16 +85,6 @@ The last row is the one that students miss. A task that asks you to urge action 
 After you have written, read the task once more and ask of each sentence: *does this help urge this reader to improve conditions?* If not, cut it.
 :::
 
-Try it on two other tasks. Which five things can you find?
-
-:::try
-Q: *Write a diary entry, as one of the stallholders in the article, on the evening the canteen was closed.* Name the form, role, reader, purpose and one limit on content.
-A: A diary entry; you are a stallholder; the reader is yourself (and, for the examiner, someone who should learn who you are); the purpose is to record and reflect. The limit: your entry is written on an evening in October, so you cannot mention anything later, such as the company's statement to the journalist. The bus was cut in April, so that has already happened and you may mention it.
-
-Q: *Write a leaflet section for shoppers at the flower market, explaining how they can help.* What would a student lose by writing an email?
-A: The form is wrong: a leaflet section has a heading, short blocks and direct address to many readers, not a greeting and a sign-off. AO2 suffers because the writing no longer fits its purpose and audience.
-:::
-
 ## The text for this chapter
 
 The article below was written for this course. Read it after the task above. Paragraph numbers are ours, so that we can point to them; the exam prints line numbers instead.
@@ -121,6 +111,18 @@ The article below was written for this course. Read it after the task above. Par
 **8** The fixes are not grand. A room with a heater, a kettle and six chairs. Lamps that work on the road to the station. A bus, or a van, that waits for the shift to end instead of waiting for the city to wake. None of this would ruin anybody, and some of it would cost less than the screen that guards the roses.
 
 **9** By five o'clock the hall is nearly empty and swept. Amina pulls on a second jumper and checks the time. Outside it is still dark, and a florist is loading her boot with anemones that will be on somebody's kitchen table by noon. “Tell them to keep them in water,” Amina says. “Somebody went to a lot of trouble.”
+:::
+
+Two phrases to know: a *tea urn* is a large metal container that keeps water hot for tea, and in *loading her boot* the boot is the luggage space of her car, not a shoe.
+
+Now try reading the task first on two other tasks about this article. Which five things can you find?
+
+:::try
+Q: *Write a diary entry, as one of the stallholders in the article, on the evening the canteen was closed.* Name the form, role, reader, purpose and one limit on content.
+A: A diary entry; you are a stallholder; the reader is yourself (and, for the examiner, someone who should learn who you are); the purpose is to record and reflect. The limit: your entry is written on an evening in October, so you cannot mention anything later, such as the company's statement to the journalist. The bus was cut in April, so that has already happened and you may mention it.
+
+Q: *Write a leaflet section for shoppers at the flower market, explaining how they can help.* What would a student lose by writing an email?
+A: The form is wrong: a leaflet section has a heading, short blocks and direct address to many readers, not a greeting and a sign-off. AO2 suffers because the writing no longer fits its purpose and audience.
 :::
 
 ## Using the source: select, reshape, never lift
@@ -747,6 +749,8 @@ There was good news. A heron watched the whole operation from the weir with deep
 Our next session is the second Saturday of next month, again at the footbridge at nine. All tools are provided. Wear shoes you do not love. Under-sixteens must bring an adult. We especially need people who can lift, people who can count and people who can make tea.
 :::
 
+Words to know: a *weir* is a low wall across a river, and a *silt bank* is a ridge of mud. *More bin bags than was strictly optimistic* is a joke: there were so many bags that the group seemed to expect a great deal of rubbish.
+
 :::try Practice task 1
 Q: [10 marks] ★★★ Read Text B. You are a student on the school council. Write the opening of your speech to the council, arguing that the phone-free lunch should continue with one change. Use 150–200 words.
 H: Your listeners are students and staff who know the rule. Do not explain it at length.
@@ -767,7 +771,7 @@ A: **Possible points.** *Form:* greeting, a hook, spoken rhythm, a clear positio
 :::
 
 :::try Practice task 2
-Q: [10 marks] ★★★ Read Text B. Write a diary entry by Mrs Dhillon on the evening after she sees the card trick. Use 150–200 words.
+Q: [10 marks] ★★★ Read Text B. Write a diary entry by Mrs Dhillon on the evening of the day she sees the card trick. Use 150–200 words.
 H: She sees the canteen and hears students. Which facts would she know from her own day?
 H: Her voice is practical and a little dry. Avoid speeches.
 A: **Possible points.** *Voice:* first person, plain, dry, tired. *Knows:* noise, queue, earplugs, pouches, the boy and the card trick. *Does not say:* exam results, what the head said to the reporter, or that the boy asked for the trick again: that happens the next day.
@@ -785,6 +789,8 @@ A: **Possible points.** *Voice:* first person, plain, dry, tired. *Knows:* noise
 > Would it have happened anyway? Could be. I am not going to claim a miracle over a deck of cards.
 >
 > Still, I hope he asks them again tomorrow. I will be watching from the hatch.
+
+Two idioms in this diary: *it has had a good go* means that it tried hard (the noise very nearly did kill her), and *I had to go and find a cloth* means that she was moved to tears and needed something to wipe her eyes.
 
 **How to mark yourself.** AO1: did she know only what she could know? AO2: is there a clear voice, natural fragments and a real shape (arrival, complaint, moment, thought)?
 :::
@@ -931,7 +937,7 @@ A: AO1 rewards understanding, shown by choosing well. Listing that Teo has carri
 - [ ] I can read the task first and name the form, role, reader, purpose and length.
 - [ ] I can select from a source what serves the task and leave the rest.
 - [ ] I can reshape facts and ideas in my own words and a new voice.
-- [ ] I can use the signals of a form without writing a costume.
+- [ ] I can use the signals of a form without just dressing a summary up as that form.
 - [ ] I can choose a register, hold it, and be firm without threatening.
 - [ ] I can write from a new viewpoint using only what that person knows.
 - [ ] I can plan 200 words in four moves and cut a draft that is too long.

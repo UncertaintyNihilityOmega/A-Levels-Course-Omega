@@ -112,8 +112,8 @@ A feature that readers expect because texts of that kind usually have it, such a
 
 | Convention of travel articles | Where it is in Text A | What this writer does with it |
 |---|---|---|
-| A playful headline and an introductory line | ‘Missing the boat’ | The idiom means losing a chance, and here it is also literally true |
-| A first-person narrator who went there | ‘On the morning I travel’ | The narrator is the butt of the jokes, not the hero |
+| A playful headline and an introductory line (the standfirst) | ‘Missing the boat’ | The idiom means losing a chance, and here it is also literal: the article really is about a boat that you might miss |
+| A first-person narrator who went there | ‘On the morning I travel’ | The jokes are against the narrator, who is not the hero |
 | Second person, to put the reader in the scene | ‘You smell the place before you see it’ | It tests the reader too: ‘usually by people holding a phone’ |
 | Description of the senses | ‘First salt, then peat smoke’ | Smell comes before sight, so the arrival is slow |
 | Local voices | ‘“From what?” she says.’ | The local person wins the argument |
@@ -307,7 +307,7 @@ The answer is in the indented passages. The notes after each show what an examin
 
 **Margin · AO1:** genre, audience, two purposes and context in three sentences. **AO3:** an overview that the rest of the answer can prove.
 
-> The conventions of travel writing are all here, and most are teased. The headline ‘Missing the boat’ is an idiom for a lost opportunity which the first paragraph makes literal. Beneath it, the introductory line offers a triad, ‘no airport, no bridge and no hurry’, in which absences are listed as though they were facilities. The third item slides from transport to temperament, and the imperative ‘Go before somebody fixes that’ completes the irony, since ‘fixes’ takes the point of view of a developer whom the article disagrees with. Even the closing fact box, which does its informative job in clipped noun phrases such as ‘Return fare £14’, ends on ‘boots, a waterproof and time’, repeating the trick of the standfirst. The practical reader is served, but not without being told what is really required.
+> The conventions of travel writing are all here, and most are teased. The headline ‘Missing the boat’ is an idiom for a lost opportunity which is also literal here: the article really is about a boat that you might miss. Beneath it, the introductory line (the standfirst) offers a triad (a group of three), ‘no airport, no bridge and no hurry’, in which absences are listed as though they were facilities. The third item slides from transport to temperament, and the imperative ‘Go before somebody fixes that’ completes the irony, since ‘fixes’ takes the point of view of a developer whom the article disagrees with. Even the closing fact box, which does its informative job in clipped noun phrases such as ‘Return fare £14’, ends on ‘boots, a waterproof and time’, repeating the trick of the standfirst. The practical reader is served, but not without being told what is really required.
 
 **Margin · AO1:** four conventions recognised and tied to their readers. **AO3:** form is analysed through language (*fixes*, the odd third item), and the beginning is linked to the end.
 
@@ -319,11 +319,11 @@ The answer is in the indented passages. The notes after each show what an examin
 
 **Margin · AO3:** language, dialogue and layout brought together under one idea. The point about what the question takes for granted is pragmatics, used rather than announced.
 
-> The natural world is given the same dry authority. The Atlantic, personified as a performer who ‘has had two thousand miles to practise’, breaks ‘with a sound like furniture being moved in heaven’, a simile that shrinks the sublime to something domestic and slightly irritating. It is an unusual way to praise a cliff, but it suits an article suspicious of superlatives: having allowed itself ‘magnificent’, it immediately becomes funny. The seals, with their ‘patient, whiskered disappointment’, go further and judge the visitor. Second person matters here. It is ‘you’ who are watched, so the reader is no longer smiling at the narrator's discomfort but sharing it.
+> The natural world is given the same dry authority. The Atlantic, personified as a performer who ‘has had two thousand miles to practise’, breaks ‘with a sound like furniture being moved in heaven’, a simile that shrinks something huge and awe-inspiring to an everyday household noise, and a slightly irritating one. It is an unusual way to praise a cliff, but it suits an article suspicious of big words of praise: having allowed itself ‘magnificent’, it immediately becomes funny. The seals, with their ‘patient, whiskered disappointment’, go further and judge the visitor. Second person matters here. It is ‘you’ who are watched, so the reader is no longer smiling at the narrator's discomfort but sharing it.
 
 **Margin · AO3:** two images analysed for tone as well as picture, and the shift in who is being laughed at is noticed.
 
-> That shared discomfort earns the article the right to give orders. Paragraph 8 opens with a concession, ‘Of course, it would be easy to be sentimental’, and the comic voice gives way to bare declaratives: ‘The school has seven pupils.’ The facts are unsoftened, and Una's wit is itself qualified: her question is ‘easier to ask when the freezer is full’. Only after admitting the cost of island life does the writer turn to imperatives, and the antithesis ‘as a guest and not as a collector’ gives them their moral shape. A collector takes things away; a guest is there by permission. The verbs that follow, ‘stay’, ‘buy’, ‘pay’ and ‘take’, are plain and practical, and the last of them asks the visitor to remove only ‘your rubbish’.
+> That shared discomfort earns the article the right to give orders. Paragraph 8 opens with a concession (admitting a point against the writer's own case), ‘Of course, it would be easy to be sentimental’, and the comic voice gives way to bare declaratives: ‘The school has seven pupils.’ The facts are unsoftened, and Una's wit is itself qualified: her question is ‘easier to ask when the freezer is full’. Only after admitting the cost of island life does the writer turn to imperatives, and the antithesis ‘as a guest and not as a collector’ gives them their moral shape. A collector takes things away; a guest is there by permission. The verbs that follow, ‘stay’, ‘buy’, ‘pay’ and ‘take’, are plain and practical, and the last of them asks the visitor to remove only ‘your rubbish’.
 
 **Margin · AO1:** understands that the tone and purpose change. **AO3:** explains why the shift is placed here, then unpacks a contrast instead of just naming it.
 
@@ -331,7 +331,7 @@ The answer is in the indented passages. The notes after each show what an examin
 
 **Margin · AO3:** a conclusion that adds a final thought about the effect of the whole and does not repeat the paragraphs.
 
-**The mark.** AO1 5/5: insightful understanding of audience, context and the features of the form. AO3 20/20: selection is sharp, every quotation is short and explained, form, structure and language are all present, and the answer is one argument from start to finish. It is about 760 words long. A shorter answer with the same precision would also reach the top level.
+**The mark.** AO1 5/5: insightful understanding of audience, context and the features of the form. AO3 20/20: selection is sharp, every quotation is short and explained, form, structure and language are all present, and the answer is one argument from start to finish. It is about 800 words long. A shorter answer with the same precision would also reach the top level.
 :::
 
 :::exam What the examiner does not need
@@ -424,14 +424,14 @@ A: The subject *I* is missing from the first sentences (‘Did not open it’), 
 
 :::try Exam practice ★ to ★★★
 Q: [2 marks] ★ Text B is a script. Find two pieces of evidence that it was written to be heard.
-A: Any two, for example: it speaks directly to a listener in fragments (‘Go on, admit it’); it uses contractions and spoken discourse markers such as ‘Now’ and ‘well’; it has a tag question (‘is it?’); it greets the audience (‘Hello, and welcome’) and holds them through an advert break (‘Don't go anywhere’).
+A: Any two, for example: it speaks directly to a listener in fragments (‘Go on, admit it’); it uses contractions and spoken discourse markers such as ‘Now’ and ‘well’; it has a tag question, a small question added to a statement (‘..., is it?’); it greets the audience (‘Hello, and welcome’) and holds them through an advert break (‘Don't go anywhere’).
 
 Q: [4 marks] ★★ Analyse the effect of the opening paragraph of Text B.
 H: What does ‘one’ refer to, and when do we find out?
 A: The opening starts in the middle of a conversation with the imperatives ‘Go on, admit it’, as if the listener had already denied something. ‘one’ has nothing to refer back to, so the listener has to keep listening to learn what is meant, and guesses while the details narrow (‘Second drawer down, maybe third’). The answer comes in the last words, ‘the drawer of broken things’. The delay makes listeners picture their own drawer first, so that the topic belongs to them before it is named.
 
 Q: [4 marks] ★★ Compare the metaphors ‘Hers was a hospital’ and ‘a waiting room where nobody is ever called’. What do they achieve together?
-A: They belong to one extended metaphor of medical care. In the first, objects are patients who come out ‘cured’, so mending is seen as care and skill. The second keeps the same building but takes away the doctor: the objects wait and nothing happens. Because the images match, the listener can measure the distance between two generations. The speaker's joke is at his own expense, which lets him criticise a habit that the listener shares.
+A: They belong to one extended metaphor of medical care. In the first, objects are patients who come out ‘cured’, so mending is seen as care and skill. The second keeps the same building but takes away the doctor: the objects wait and nothing happens. Because the images match, the listener can measure the distance between two generations. The joke is at the presenter's own expense, which lets the presenter criticise a habit that the listener shares.
 
 Q: [4 marks] ★★ How does paragraph 6 of Text B use sentence structure to build its argument?
 H: Follow the last words of each condition into the next.
@@ -443,16 +443,16 @@ H: Look at where the torch appears.
 A: Paragraphs 1 to 4 amuse with recognition and family memory. Paragraph 5 turns with a direct question, ‘So what happened?’, and finds a cause that is not the listener's fault, the sealed case. That removes guilt before paragraph 7 makes a request, and the request is small and timed (‘ten minutes’). The torch links the parts: it is a joke in the list in paragraph 2, a puzzle in paragraph 5 and a success in paragraph 9, so the listener hears proof that the advice works. The trailer in paragraph 10 then keeps them listening. A strong answer explains why the order matters: if the request came first, it would sound like a lecture.
 
 Q: [25 marks] ★★★ Text B is the opening of a podcast script from a series about everyday objects. Analyse the text, focusing on form, structure and language.
-H: Begin with an overview. What does the script want its listeners to feel about throwing things away, and why is the presenter so hard on himself?
+H: Begin with an overview. What does the script want its listeners to feel about throwing things away, and why is the presenter so self-critical?
 H: Plan four or five ideas. Possible ones: talk that sounds unplanned but is not; the extended medical metaphor; the story of the torch; the argument about ownership; the small request.
 H: Make sure at least one paragraph is about structure.
 A: **What a strong answer may include.** Any well-supported points can be rewarded.
 
-**Form.** A script written for speech, with a presenter's persona, a greeting, a guest voice and a trailer. The informal register suits listeners who may be doing something else. The purposes combine: to entertain, to make people think about waste, and to keep them for the next part.
+**Form.** A script written for speech, with a presenter's persona (the character the speaker or writer presents), a greeting, a guest voice and a trailer. The informal register suits listeners who may be doing something else. The purposes combine: to entertain, to make people think about waste, and to keep them for the next part.
 
 **Structure.** The topic is delayed, then named. Two drawers are contrasted. The torch returns three times. Humour comes before the argument, and the argument before the request. Short paragraphs such as paragraph 4 work like pauses.
 
-**Language.** Direct address and imperatives; comic precision (‘Eleven keys. Eleven!’); the hospital metaphor; aphorism (‘It isn't broken. It's waiting.’); the passive ‘made to be replaced’, which hides who decided; the conditional chain; the odd superlative ‘the ugliest torch I have ever owned’.
+**Language.** Direct address and imperatives; comic precision (‘Eleven keys. Eleven!’); the hospital metaphor; aphorism, a short, memorable saying that sounds like a general truth (‘It isn't broken. It's waiting.’); the passive ‘made to be replaced’, which hides who decided; the conditional chain; the odd superlative ‘the ugliest torch I have ever owned’.
 
 **A model paragraph at Level 5.**
 
@@ -462,7 +462,7 @@ A: **What a strong answer may include.** Any well-supported points can be reward
 :::
 
 :::try Stretch for A*
-Q: [6 marks] Texts A and B both use a narrator who is laughed at. Explain how each writer uses this persona, and why it suits the purpose of each text.
+Q: [6 marks] Texts A and B both use a narrator who is laughed at. Explain how each writer uses this persona (the character the speaker or writer presents), and why it suits the purpose of each text.
 H: What does each narrator learn, and from whom?
 H: Who is asked to do something at the end, and would you accept it from a narrator who was always right?
 A: In Text A the joke is on the outsider: the narrator is corrected by a woman with ‘seedlings’, silenced by Una and shrunk to ‘the small grey visitor’. In Text B the joke is on the owner of ‘Eleven keys’ who lives ‘in a flat with one door’ and whose attempt at repair left ‘a small scar and a large bill’. Both learn from someone calm and practical. The persona has two uses. It entertains, and it earns permission: each text contains instructions (‘come as a guest’, ‘open the drawer’) that would sound superior from an expert. There is a difference too. Text A's narrator changes, and the frame shows it. Text B's narrator stays unskilled and simply finds the right person, which suits a script whose request must feel possible for every listener.

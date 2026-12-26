@@ -276,7 +276,7 @@ It is at these times you realise the blessing of a good thick skirt. Had I paid 
 
 Source: text of the abridged edition, [Project Gutenberg eBook 5891, gutenberg.org/ebooks/5891](https://www.gutenberg.org/ebooks/5891).
 
-**Old words.** A *game pit* is a trap dug to catch animals. *Meet with* means 'come across'. *Lustily* means 'loudly and with energy'. *Fulness* is an older spelling of *fullness*.
+**Old words.** A *game pit* is a trap dug to catch animals. *Meet with* means 'come across'. *Lustily* means 'loudly and with energy'. *Fulness* is an older spelling of *fullness*. In plain words: if I had listened to people in England and worn men's clothes, the spikes would have gone right through me and I would have died. *Save for* means 'except for'.
 
 **Notes.** The first paragraph is calm and exact, with a dry joke (‘by keeping my eye on it I could see it’), and the fall arrives in a plain phrase, ‘the next news was’. The second turns from story to a general claim in the second person (‘you realise’), as if falling on spikes were an everyday nuisance. ‘in comparative comfort’ is understatement. The comedy also argues: a woman explorer defends her skirt against advice from people at home who, she says, did not follow it themselves.
 
@@ -352,7 +352,7 @@ Something the narrator or a character knows that the reader is not yet told, so 
 | Convention | What to look for | Question to ask |
 |---|---|---|
 | **Form** | narrator, characters, setting, past or present tense, dialogue | Who tells, and how much do they know? |
-| **Structure** | hook, complication, turning point; an ending or a cliff edge | When is each piece of information released? |
+| **Structure** | hook, complication, turning point; an ending or a cliffhanger (a break at a moment of danger or surprise) | When is each piece of information released? |
 | **Language** | showing, dialogue, sensory detail, sentence length | Where does the pace slow or quicken? |
 
 :::text Narrative: the opening of an invented short story, written for this course

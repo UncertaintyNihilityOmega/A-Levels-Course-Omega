@@ -78,7 +78,7 @@ Attribution protects the writer: the claim is now someone else's. It also lets t
 |---|---|
 | *said* | neutral: these were the words |
 | *added* | continuing, often something minor or unexpected |
-| *claimed* | the writer does not vouch for it |
+| *claimed* | the writer does not say that it is true |
 | *insisted* | it was said against doubt or pressure |
 | *admitted* | it was said unwillingly and counts against the speaker |
 | *confirmed* | it was already suspected and is now accepted |
@@ -186,7 +186,7 @@ Headlines have their own grammar, because space is short.
 - **Articles and *be* are dropped:** *Pool roof collapses*, *School bus delayed*.
 - **The simple present reports past events:** *Fire destroys barn* (it destroyed it last night).
 - ***To* + verb points to what is coming:** *Mayor to resign*.
-- **Short, punchy words replace long ones:** *axe*, *row*, *bid*, *slam*, *probe*.
+- **Short, punchy words replace long ones:** *axe* (cut), *row* (quarrel), *bid* (attempt), *slam* (criticise strongly), *probe* (investigation).
 - **Nouns are stacked** in front of one another.
 :::
 
@@ -211,6 +211,8 @@ Pupils at the nearby primary school have been collecting conkers for a charity c
 
 The book drop was installed in 2019 at a cost of £2,300.
 :::
+
+*Conkers* are the hard brown seeds of the horse chestnut tree.
 
 **Notes.** The headline has no article, a present verb (‘jams’) and a noun stack (‘library book drop’). The lead gives who, what, where and when, and saves the joke, ‘not a single book’, for its last words. The one quotation adds a voice and a picture. ‘insisted’ is slyly chosen: it suggests that somebody had raised a suspicion. The final fact is pure background and could be cut.
 
@@ -495,6 +497,8 @@ The article below was written for this course. The town, the company, the people
 *If you have information about collections in your street, write to our reporting team in confidence.*
 :::
 
+In paragraph 3, *refuse lorries* are rubbish lorries: *refuse* here is a noun.
+
 ### The task
 
 Paper 1, Question 2 (25 marks: AO1 5, AO3 20). *Text A is an investigative article from a local newspaper's website. Analyse the text, focusing on form, structure and language.*
@@ -557,17 +561,17 @@ This version has a single idea, follows it across the whole article and links it
 
 > A resident comes next, before any official. Mrs Achterberg's age and former job, ‘retired school cook’, make her an ordinary and careful witness, and her own words are domestic: ‘I rinse my yoghurt pots. I take the little lids off.’ The matching short sentences suggest someone who follows rules patiently, which makes the company's failure to follow them look worse. Her ‘calendar from the butcher's’ with ‘eight crosses’ is homely evidence, and it prompts the paper's plain four-word answer, ‘We decided to check.’ The article thus presents its investigation as a service to a neighbour.
 
-**Margin · AO3:** order of voices, idiolect and a turning sentence interpreted.
+**Margin · AO3:** order of voices, idiolect (her own way of speaking) and a turning sentence interpreted.
 
 > The central sections are structured as a ladder of proof: first what reporters saw, then where the lorry went, then what the contract requires, then what a former driver was told. The figures are precise, ‘14 of the 18 collections’ and ‘£1.1 million a year’, and the sources are stated. Careful qualifications run alongside: the lorry is undivided ‘according to its maker's published description’, the driver ‘says’, and the paper has not found the instruction ‘in writing’. The fronted clause in ‘What happened to the loads inside the gates we do not know’ makes the gap in knowledge impossible to miss. Such admissions make the firm statements more credible, and the hardest of them, ‘The council's records show no such report this year’, needs no adjective at all.
 
 **Margin · AO1:** the conventions of investigation understood. **AO3:** sequence of evidence, hedging and syntax analysed together.
 
-> Those accused are given a right of reply, and their language is left to speak for itself. The spokesperson's ‘operational pressures have required collections to be consolidated’ makes ‘pressures’ the subject and ends in a passive infinitive, ‘to be consolidated’, so that no person seems to have decided anything, and the Latinate verb avoids the plain word *mixed*. ‘Material is recovered at a later stage’ is an agentless passive which the writer immediately tests with two practical questions, followed by the flat ‘the company did not reply’. The councillor fares little better. The reporting verb ‘admitted’ presents her words as a concession, ‘a handful’ plays down the number, and ‘We were assured’ moves responsibility to someone unnamed, whom she cannot identify.
+> Those accused are given a right of reply, and their language is left to speak for itself. The spokesperson's ‘operational pressures have required collections to be consolidated’ makes ‘pressures’ the subject and ends in a passive infinitive (*to be* + past participle), ‘to be consolidated’, so that no person seems to have decided anything, and the Latinate verb avoids the plain word *mixed*. ‘Material is recovered at a later stage’ is an agentless passive which the writer immediately tests with two practical questions, followed by the flat ‘the company did not reply’. The councillor fares little better. The reporting verb ‘admitted’ presents her words as a concession, ‘a handful’ plays down the number, and ‘We were assured’ moves responsibility to someone unnamed, whom she cannot identify.
 
-**Margin · AO3:** attribution, register and agency analysed; the writer's response to each quotation noticed.
+**Margin · AO3:** attribution, register and agency (who is shown doing the action) analysed; the writer's response to each quotation noticed.
 
-> The ninth section draws the conclusion with great restraint. ‘None of this proves’ concedes the strongest objection, and ‘It does suggest’ answers it, the stress of ‘does’ making a cautious verb firm. The paired ‘did not notice or did not say’ leaves two explanations, neither of which flatters the officials. Then, without comment, comes the council's leaflet praising the town. The juxtaposition is the article's sharpest irony, and the reader is left to feel it.
+> The ninth section draws the conclusion with great restraint. ‘None of this proves’ concedes the strongest objection, and ‘It does suggest’ answers it, the stress of ‘does’ making a cautious verb firm. The paired ‘did not notice or did not say’ leaves two explanations, neither of which flatters the officials. Then, without comment, comes the council's leaflet praising the town. The juxtaposition (placing two things side by side) is the article's sharpest irony, and the reader is left to feel it.
 
 **Margin · AO3:** concession, modality and juxtaposition.
 
@@ -636,6 +640,8 @@ If you cannot use the tool: take one phrase each from the headline and sections 
 
 **Verdict:** ★★★★☆ Clever, kind and faintly damp. One star withheld for the drawer.
 :::
+
+Words to know: a *marrow* is a very large green vegetable (the whole joke rests on it), an *allotment* is a rented plot for growing food, to *cast on* is to start a piece of knitting, *rooting for you* means wanting you to succeed, and *the Brownies* are a club for young girls (not the cakes).
 
 :::try Exam practice ★ to ★★★
 Q: [2 marks] ★ Name two conventions of a review found in Text B.

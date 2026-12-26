@@ -295,7 +295,7 @@ There is a third way of giving thoughts, between quoting a character and reporti
 In the third version the tense and person still belong to a narrator (*she was*), but the questions, the *No* and the *Not likely* belong to Nia. There is no *she thought*.
 
 :::def Free indirect style
-Third-person narration that takes on a character's own words and manner of thinking without quotation marks or a tag such as *she thought*. It is also called free indirect discourse.
+Third-person narration that takes on a character's own words and manner of thinking without quotation marks or reporting words such as *she thought*. It is also called free indirect discourse.
 :::
 
 It lets a writer do two things at once: we feel Nia's defiance from inside, while the narrator's *hung the blue dress back* lets us see from outside that she had taken it down, and so had half meant to go.
@@ -563,6 +563,8 @@ The speech below was written for this course. The paragraphs are numbered so tha
 **12** Right. That's me. Look after each other. Mind the step.
 :::
 
+Three idioms to understand. In paragraph 8, *he pretended that he didn't* means that he hid the fact that he had an umbrella of his own, so that he could share hers. In paragraph 10, *had a fair crack at it* means tried hard, and *pulled through* means survived.
+
 ## A voice question, from start to finish
 
 ### The task
@@ -639,7 +641,7 @@ From 2 to 3, the hinge was quoted. From 3 to 4, the tone got an exact name and t
 
 > The speaker refuses to turn this into a lesson too quickly. ‘There's half a page on wardrobes’ brings back the earlier joke at exactly the point where sentiment might become heavy, and it mocks the rule book for having no page on loneliness. The long sentence that follows, joined by repeated ‘and’, moves like the bus, lap after lap, and ends on a small comedy of courtship, ‘he pretended that he didn't’. Only then does the voice become openly reflective: ‘That's the job, I think.’ The antithesis between ‘the timetable’ and somebody's ‘worst week’ redefines the work, while ‘I think’ and ‘about four seconds’ keep the claim modest enough for a canteen.
 
-**Margin · AO1:** understands that the purpose has widened. **AO3:** callback, syntax and hedging analysed as choices about tone.
+**Margin · AO1:** understands that the purpose has widened. **AO3:** callback (a later return to an earlier joke), syntax and hedging analysed as choices about tone.
 
 > Paragraph 11 then turns from the passengers to the colleagues. A tricolon of favours, ‘You've covered my shifts, you've eaten my cake, you sat in a hospital car park with me at one in the morning’, repeats ‘you’ and grows steadily more serious: a work duty, a small joke, then a night that is never explained. The words ‘never once mentioned it afterwards’ praise a loyalty that does not make speeches. Calling them ‘a family’ is immediately apologised for as ‘a dreadful thing to say at a party’, so the warmest claim arrives already guarded by a joke.
 
@@ -824,7 +826,7 @@ A: A persona is a selection, not necessarily a falsehood. The driver may often b
 - indirect speech
 + free indirect style
 - second-person narration
-> The question and the *No* are Tom's, the pronoun and tense are the narrator's, and there is no tag.
+> The question and the *No* are Tom's, the pronoun and tense are the narrator's, and there are no reporting words.
 
 ? *I came for the food and stayed for the food.* Which pattern is most clearly present?
 - anaphora
@@ -865,7 +867,7 @@ A: A persona is a selection, not necessarily a falsehood. The driver may often b
 - **Register** fits the situation; **tone** is an attitude towards a subject or audience.
 - Prove a tone: word, target, evidence.
 - Audiences: actual, intended, implied. Mass texts may use synthetic personalisation (Fairclough, 1989).
-- Free indirect style: the character's manner inside third-person narration, with no tag.
+- Free indirect style: the character's manner inside third-person narration, with no reporting words.
 - Ethos, pathos, logos: why believe, what to feel, what reasons.
 - No device has a fixed effect. Say what it does **here**.
 - Irony needs a signal. A shift needs two tone words, a hinge and a reason.

@@ -11,10 +11,10 @@ na, nb = c.length(a, 550, 750), c.length(b, 550, 750)
 # every quotation is really in one of the texts
 c.quotes([a, b, *extracts])
 
-# the model answer's length is as stated (about 760 words)
+# the model answer's length is as stated (about 800 words)
 answer = c.block("Analyse Text A, focusing")
 n = len([w for w in plain("\n".join(l[1:] for l in answer.splitlines() if l.startswith(">"))).split() if re.search(r"\w", w)])
-assert abs(n - 760) <= 25, f"model answer is {n} words"
+assert abs(n - 800) <= 25, f"model answer is {n} words"
 
 # marks and time: AO1 5 + AO3 20 = 25, half of 50; 25/50 of 135 minutes is about 67; the four steps add up to 67
 assert 5 + 20 == 25 == 50 / 2

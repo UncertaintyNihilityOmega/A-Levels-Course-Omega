@@ -134,9 +134,9 @@ A: It has imperative form but cannot really be obeyed or disobeyed like an order
 
 | Convention | What to look for | Question to ask |
 |---|---|---|
-| **Form** | headline, image, body copy, slogan, logo, small print | What is meant to be seen first and last? |
+| **Form** | headline, image, body copy (the main block of text), slogan, logo, small print | What is meant to be seen first and last? |
 | **Structure** | hook, then offer and proof, then a push and a sign-off | Where is the product first named? |
-| **Language** | short and minor sentences, *you*, imperatives, puns, evaluative adjectives | What voice does the brand put on? |
+| **Language** | short and minor sentences, *you*, imperatives, puns, evaluative adjectives (adjectives that pass a judgement, such as *superb*) | What voice does the brand put on? |
 
 :::text Advertisement: a magazine advertisement for walking boots, written for this course
 **Your feet have opinions.**
@@ -293,7 +293,7 @@ A reporter tells what happened. Third person, facts first, views only as quotati
 
 | Convention | What to look for | Question to ask |
 |---|---|---|
-| **Form** | heading that states the issue or the view, *we*, no byline | Whom does *we* include? |
+| **Form** | heading that states the issue or the view, *we*, no byline (the line naming the writer) | Whom does *we* include? |
 | **Structure** | the issue, the position, reasons, concession, a call | Where is the other side given room? |
 | **Language** | formal or semi-formal, evaluative words, modals such as *should* and *must* | How sure is the voice, and of what? |
 
@@ -458,6 +458,8 @@ Never held a chisel yourself? Good. Our beginners' bench was built for you. It w
 *Please do not leave items outside when we are closed. Donations cannot be returned. Power tools that fail testing are recycled.*
 :::
 
+Three words for things: a *plane* here is a hand tool for smoothing wood (not an aircraft), *secateurs* are small garden cutters, and a *mallet* is a wooden hammer.
+
 ### The task
 
 Paper 1, Question 2 (25 marks: AO1 5, AO3 20). *Text A is a leaflet from a charity that collects old tools. Analyse the text, focusing on form, structure and language.*
@@ -598,6 +600,8 @@ If you cannot use the tool: take one phrase each from sections 1, 2, 4, 6 and 10
 **9** Six months is not long: just one spring and one summer of it. The street has been waiting longer than that.
 :::
 
+In paragraph 6, *Blue-badge holders* are drivers with a disabled parking permit, *footfall and takings* means how many people pass and how much money the shops take, and a *bollard* is a short post that stops cars.
+
 :::try Exam practice ★ to ★★★
 Q: [2 marks] ★ How can you tell that Text B is an editorial and not a news story?
 A: It states the paper's own position (‘This newspaper believes’), speaks as *we*, argues and ends with calls to act. A news story would report the vote and the views of others in the third person.
@@ -631,7 +635,7 @@ A: **What a strong answer may include.** Any well-supported points can be reward
 
 **A model paragraph at Level 5.**
 
-> The editorial's boldest move is to change what counts as the risk. A trial is usually heard as an experiment that might go wrong, and the paper answers with two plain statements: ‘a trial is, by its nature, a thing that can be undone’ and ‘Posts can be lifted out as easily as they are put in’. The physical picture of lifting a post makes reversal sound like a morning's work. It then turns the same verb on the status quo: ‘What cannot be undone is another five years of shutters.’ The metonym *shutters*, standing for closed shops, is something readers can see on their own walk into town. The permanent danger has moved from the plan to the delay, and a cautious reader is invited to vote for change out of caution.
+> The editorial's boldest move is to change what counts as the risk. A trial is usually heard as an experiment that might go wrong, and the paper answers with two plain statements: ‘a trial is, by its nature, a thing that can be undone’ and ‘Posts can be lifted out as easily as they are put in’. The physical picture of lifting a post makes reversal sound like a morning's work. It then turns the same verb on the status quo (things as they are now): ‘What cannot be undone is another five years of shutters.’ The metonym *shutters*, standing for closed shops, is something readers can see on their own walk into town. The permanent danger has moved from the plan to the delay, and a cautious reader is invited to vote for change out of caution.
 
 **Mark yourself.** AO1 out of 5: did you show the paper's position, its readers and why it concedes? AO3 out of 20: did you explain structure as a line of argument, and analyse words and not just name devices?
 :::
@@ -675,7 +679,7 @@ A: Some features do steer readers past judgement: the large ‘FREE’ above a s
 > The gap between the two is evidence.
 
 ? Which feature of a speech answers the problem that listeners cannot reread?
-- a byline
+- a byline (the line naming the writer)
 - footnotes
 + repetition of a key phrase
 - long sentences with many clauses
