@@ -179,3 +179,31 @@ Assumed: englang.f.words to englang.self.groups; nothing else.
 ## englang.overview
 Taught: what the subject is; the four papers, AS and A Level routes; course map; assessment objectives AO1 to AO5; marking by five levels; study plans; what top answers do.
 Assumed: "series", "named aspect" (filed).
+
+## englang.exam.p1
+Taught: Paper 1 at a glance (135 minutes, 50 marks, objectives per question); minute plan 67 and 68; recovering a plan; order of questions; the task wordings decoded; level descriptions and mark bands; twelve losses; reading diary and four-week plan; using a real paper; self-marking.
+Assumed: englang.f.words to englang.overview; nothing else.
+
+## englang.exam.p2
+Taught: Paper 2 at a glance (two hours, 15 + 10 + 25 marks, word limits); one hour per section; choosing a Section B task; planning on one page; commentary checklist; habits and first and last lines by form; twelve losses; four-week plan; the real paper.
+Assumed: englang.f.words to englang.exam.p1; nothing else.
+
+## englang.mixed.as
+Taught: command word, best fit; choosing a method from the wording; full AS practice with models (drills, tone and structure paragraphs, speech, comparison grid and paragraph, full analysis, story, letter, two commentaries, descriptive piece, marking others' paragraphs).
+Assumed: englang.f.words to englang.exam.p2; nothing else.
+
+## englang.exam.p3
+Taught: Paper 3 at a glance (135 minutes; Question 1 AO2 5, AO4 5, AO5 15; Question 2 AO1 5, AO4 15, AO5 5); minute plan; finding the link between Texts A, B and C; checklists for old texts and transcripts; theorists in ten words; level bands; twelve losses; four-week plan.
+Assumed: englang.f.words to englang.mixed.as; "Bailey" (S-curve: filed).
+
+## englang.exam.p4
+Taught: Paper 4 at a glance (AO1 10, AO2 5, AO4 10 per question); minute plan; reading the named aspect; issue plan; using a study to support, complicate or challenge; fact files by issue; evidence table for both topics; register; twelve losses; four-week plan.
+Assumed: englang.f.words to englang.exam.p3; nothing else.
+
+## englang.mixed.a2
+Taught: diachronic and synchronic study, counter-evidence; linking two topics; full A Level practice with models (data drills, synthesis, theory and issue paragraphs, both Paper 3 questions, both Paper 4 questions, choosing theory, marking).
+Assumed: englang.f.words to englang.exam.p4; Bickerton's argument about creoles and Siegel's reply (filed).
+
+## englang.exam.2029
+Taught: the 2029 to 2031 papers, marks and four objectives; who sits which version; writing and analysing your own text; comparing two unseen texts; multimodal; the three-source argumentative essay; Section B at 700 words; Paper 3 new marking; constructivism, PIDC model.
+Assumed: englang.f.words to englang.mixed.a2; nothing else.

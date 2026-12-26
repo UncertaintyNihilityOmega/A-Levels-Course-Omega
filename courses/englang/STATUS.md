@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · FIX · Closed 15 reader items, englang.cla.grammar to englang.world.future: glosses at first use; Text C (cla.theory) now printed before its first use; Text A theorist example (cla.essay) moved after the transcript; needed facts given where Texts B and C are used early. All 8 check and phone pass.
+Last: 2026-12-26 · READER · 121 reader items in all (13 still open); last batch exam.p1 to exam.2029: 5 items
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -29,5 +29,5 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P22: reviewed 2026-12-25
 - P23: reviewed 2026-12-26
 - P24: reviewed 2026-12-26
-- READER: open
+- READER: done 2026-12-26
 - FINAL: open
