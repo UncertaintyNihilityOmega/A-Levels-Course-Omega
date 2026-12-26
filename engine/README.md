@@ -59,7 +59,8 @@
 - Live text: the toast is `aria-hidden`; `#announce` (status) reads its message. Quiz results, mock steps and search
   counts are read the same way. Widgets: `W.stat`/`W.readout` are live, `W.say` for canvas results.
 - Keyboard: the phone drawer is hidden (`visibility`) when closed, takes focus when opened, closes on Escape or when focus
-  leaves; search is a combobox (arrows, Enter, Escape; Tab leaves and closes); answered quiz options stay focusable
+  leaves; search is a combobox (arrows, Enter, Escape; Tab leaves and closes); quiz options come in a new order each time, except
+  where the explanation names one by its place (`BY_PLACE` in lib.js); answered quiz options stay focusable
   (`aria-disabled`); wide tables and equations that scroll sideways get `tabindex="0"` (`markScrollers`).
 - Contrast: every token pair passes AA in light and dark (text 4.5:1, focus ring and input borders `--rule-ui` 3:1).
   Change a token only after measuring it in both themes.

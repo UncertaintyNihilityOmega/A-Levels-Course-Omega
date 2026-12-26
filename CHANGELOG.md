@@ -18,6 +18,8 @@ Planned snapshots:
   with widgets for annotating texts, transcripts, the sounds of English and language data, and an "English Language:
   learn more online" page in the Toolbox.
 - Home page: the names of the six steps no longer run into each other at medium window widths.
+- Quizzes: the options now come in a new order each time (in Italian and Biology the right answer was almost always the first one).
+  Questions whose explanation mentions "the first option" or "the last option" keep their order, also on the practice page.
 
 ## 0.7.0 (2026-12-24)
 - Engineering complete: 53 chapters, from A Level Maths and Physics to first-year degree level (structures and

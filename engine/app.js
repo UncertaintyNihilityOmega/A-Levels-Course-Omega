@@ -327,7 +327,8 @@
       const qid = W.uid('qz');
       box.append(W.h('div', { class: 'qz-q', id: qid, html: `<span class="qz-n">${opts.numbered === false ? '' : (n + 1) + '.'}</span>${q.q}` }));
       const opt = W.h('div', { class: 'qz-o', role: 'group', 'aria-labelledby': qid });
-      const order = opts.shuffle ? W.shuffle(q.o.map((_, i) => i)) : q.o.map((_, i) => i);
+      const inOrder = q.o.map((_, i) => i);
+      const order = q.f ? inOrder : W.shuffle(inOrder);   // q.f: the explanation names an option by its place
       const btns = [];
       order.forEach((oi, k) => {
         const b = W.h('button', { class: 'qz-btn', type: 'button', html: `<span class="qz-k">${'ABCDEF'[k]}</span><span>${q.o[oi]}</span>` });
@@ -807,7 +808,7 @@
       const review = W.h('div', {});
       area.append(score, qbox, review);
       renderQuizInto(qbox, pick, {
-        shuffle: true, onAnswer: (ok, qi) => {
+        onAnswer: (ok, qi) => {
           answered++; if (ok) right++; else wrongCh.set(QUIZ[qi].c, (wrongCh.get(QUIZ[qi].c) || 0) + 1);
           score.textContent = `${right} / ${pick.length}` + (answered === pick.length ? ` — ${Math.round(100 * right / pick.length)}%` : '');
           if (answered === pick.length) {
@@ -923,7 +924,7 @@
           const qbox = W.h('div', { class: 'quiz-wrap' }), res = W.h('p', { class: 'rt-res', 'aria-live': 'polite' });
           area.append(qbox, res);
           renderQuizInto(qbox, pick, {
-            shuffle: true, onAnswer: (ok) => {
+            onAnswer: (ok) => {
               answered++; if (ok) right++;
               if (answered < pick.length) return;
               // this re-test is behind the reader, and so is every later one whose day has already passed

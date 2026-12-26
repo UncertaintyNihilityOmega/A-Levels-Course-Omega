@@ -378,6 +378,12 @@ function createRenderer(opts = {}) {
     return `<div class="checklist"><div class="cl-h"><span class="cl-l">Checklist</span><span class="cl-t">${title ? mdInline(title) : 'Tick what you can do without your notes'}</span><span class="cl-n" data-clp="${items.map(i => i.k).join(',')}"></span></div><ul class="cl-list">${items.map(i => `<li><label><input type="checkbox" data-ck="${i.k}"><span>${i.html}</span></label></li>`).join('')}</ul></div>`;
   }
 
+  // An explanation that names an option by its place ("the last option", "the first is …, the third has …") needs the
+  // options in the written order; every other question is shown in a new order each time (app.js renderQuizInto).
+  const ORD = '(?:first|second|third|fourth|last)';
+  const BY_PLACE = new RegExp(`\\b${ORD}(?: (?:two|three))?(?: wrong)? (?:options?|answers?|statements?|rows?|pairs?|matrix|mixture|one|two|three)\\b`
+    + `|\\b[Tt]he ${ORD}(?:,| and | (?:is|are|has|have|was|were|still|only|describes?|forgets?|swaps?|uses?|names?|shows?|gives?|says?|leaves?|inverts?|multipl(?:y|ies)|requires?)\\b)`
+    + `|\\b[Oo]nly the ${ORD}\\b|\\b[Oo]ption [A-E]\\b`);
   function renderQuiz(body) {
     const qs = [];
     let cur = null;
@@ -398,7 +404,7 @@ function createRenderer(opts = {}) {
       if (q.a.length !== 1) err(`quiz question needs exactly one "+ " correct option (has ${q.a.length}): ${q.q.slice(0, 60)}`);
       if (q.o.length < 3) err(`quiz question needs at least 3 options: ${q.q.slice(0, 60)}`);
       if (!q.e) warn(`quiz question has no "> " explanation: ${q.q.slice(0, 60)}`);
-      st.QUIZ.push({ c: st.chapter, s: st.subject, q: subMath(mdInline(q.q)), o: q.o.map(o => subMath(mdInline(o))), a: q.a[0] ?? 0, e: subMath(mdInline(q.e || '')) });
+      st.QUIZ.push({ c: st.chapter, s: st.subject, q: subMath(mdInline(q.q)), o: q.o.map(o => subMath(mdInline(o))), a: q.a[0] ?? 0, e: subMath(mdInline(q.e || '')), ...(BY_PLACE.test(q.e || '') ? { f: 1 } : {}) });
       ids.push(st.QUIZ.length - 1);
     }
     return `<div class="quiz" data-qs="${ids.join(',')}"></div>`;

@@ -46,7 +46,8 @@ from course.json. Start with these lines, one per line, then a blank line:
    `:::try Exam practice ★ to ★★★`: 6–8 original exam-style questions, `Q: [n marks] ★★ …` (★ one method,
    ★★ two steps, ★★★ multi-part or synoptic, with 2–3 `H:` hints), answers marked line by line. Then
    `:::try Stretch for A*`: 1–2 problems in an unfamiliar context, with hints and full solutions.
-8. `:::quiz`: multiple-choice questions whose wrong options are real misconceptions.
+8. `:::quiz`: multiple-choice questions whose wrong options are real misconceptions. The page shows the options in a new
+   order each time: name an option in the explanation by what it says, never by its place ("the last option").
 9. `:::checklist What you can now do`: 5–10 `- [ ] I can …` lines, one per learning outcome in FACTS.md.
 10. `:::recap`: the facts a student must remember. Then `:::links` "Learn more online" (**every topic chapter**:
    students review on other sites and apps, so send them to the best ones): 3–6 links for this chapter's topic,

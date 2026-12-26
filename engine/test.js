@@ -116,6 +116,13 @@ ok(res.warnings.some(w => /tst-missing/.test(w)), 'unregistered widget is a warn
 ok(!/<script>[^]*<\/script>[^]*\u2028/.test(index), 'no raw line separators in the data');
 const q = Object.values(JSON.parse((chunk.match(/"quiz":(\{.*\}),"gloss"/) || [0, '{}'])[1]))[0] || {};
 ok(q.a === 1 && q.o && q.o.length === 3 && q.c === 'tst.one', 'quiz answer index and chapter are right');
+{
+  // the options of a quiz are shuffled on the page, except where the explanation names an option by its place
+  const { createRenderer } = require('./lib');
+  const kept = (e) => { const r = createRenderer(); r.renderFile(`@chapter t.q\n@title T\n@level as\n\n:::quiz\n? Q\n- a\n+ b\n- c\n> ${e}\n:::\n`, 't', 't.q.md'); return r.st.QUIZ[0].f === 1; };
+  ok(['The last option is a volume.', 'The first two are passive and the third is natural.', 'Only the third compares.', 'Option B is reversed.'].every(kept), 'quiz options keep their order when the explanation names one by its place');
+  ok(!['The first festival ran in 1951.', 'The other three protect species.', 'The second law is about disorder.'].some(kept), 'other quiz options are shuffled');
+}
 const L = lintChapter(one, ONE, { course: 'tst', hasCheck: true });
 ok(L.errors.length === 0, 'good chapter lints clean: ' + L.errors.join(' | '));
 ok(/"tst\.one":\{[^}]*"q":1/.test(index) && !/"tst\.two":\{[^}]*"q":/.test(index), 'navigation data counts each chapter\'s quiz questions (spaced re-testing)');
