@@ -321,7 +321,7 @@ A: A Level 5 commentary on the model story above.
 > I release facts one at a time. The chip ‘shaped like a fingernail’ is followed by ‘I had made it, with my teeth’, so the reader learns of the link before anything dramatic is said. The photograph arrives in fragments, door, bottle holder, cat, because a shocked person sees objects before meaning. The comparison of the mother's voice with the way people say ‘the bus was late’ suggests a secret kept by sounding casual, which makes her as mysterious as the tin.
 > The ending moves the mystery from the object to the narrator. The note uses a name that the reader has not heard, after Mr Demir has called the narrator ‘Ellie’, and ‘Nobody has called me Noor since I was five’ explains only enough to open a larger question. I chose not to say why the name changed, since the task asks for an opening. One risk is that Mr Demir is thin once the tin appears; in a longer piece I would give him one more habit.
 
-**The mark: 9/10.** Choices are quoted, explained and linked to the brief, at all three levels. The last sentence evaluates honestly. A tenth mark would need a little more on form: why the opening of a story should work this way. It is about 300 words.
+**The mark: 9/10.** Choices are quoted, explained and linked to the brief, on form, structure and language. The last sentence evaluates honestly. A tenth mark would need a little more on form: why the opening of a story should work this way. It is about 300 words.
 
 Q: [15 marks] (#englang.write.short) 32 minutes. A family from another country has just moved in next door. Write a letter welcoming them and explaining how your street works. Create a friendly tone. Use no more than 400 words.
 H: What would you have wanted to know in your first week?

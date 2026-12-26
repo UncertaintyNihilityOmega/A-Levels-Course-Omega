@@ -58,7 +58,7 @@ All four are written exams. There is no coursework and no spoken test, and dicti
 
 | Route | What you sit |
 |---|---|
-| AS only | Papers 1 and 2 in one series |
+| AS only | Papers 1 and 2 in one series (a series is one round of exams, such as June or November) |
 | Staged A Level | Papers 1 and 2 first; Papers 3 and 4 in a later series, with your AS marks carried forward |
 | Linear A Level | all four papers in one series |
 
@@ -284,7 +284,7 @@ If you record or write down real talk, ask permission and change the names.
 A* is an A Level grade, so it asks for strength across all four papers. No list guarantees it, but these habits mark out the best answers.
 
 :::key What top answers do
-1. **Answer the task in front of them,** with its form, reader, purpose and named aspect.
+1. **Answer the task in front of them,** with its form, reader, purpose and named aspect (the part of the topic that a Paper 4 question tells you to focus on).
 2. **Build one line of thought,** and do not march through features.
 3. **Quote a few exact words** and say what those words do, to which reader.
 4. **Choose ideas that fit the evidence,** and say where the fit is weak.

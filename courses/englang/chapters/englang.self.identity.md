@@ -283,7 +283,7 @@ Sometimes people put a voice on, and everyone knows it: the mock-posh tone for *
 Putting on a way of speaking that is deliberately heard as not quite your own, for an effect such as humour, mockery or playing a part.
 :::
 
-Ben Rampton's study *Crossing* (1995) looked at teenagers in the English Midlands who used features of languages and varieties that were not their own family's: Punjabi words used by teenagers of Caribbean or English background, Creole used by some with Punjabi or English backgrounds, and a performed *Asian English* accent. It could make friendships or cross a line, depending on who did it, to whom and when. A voice is not only something you have. It is also something you can **do**.
+Ben Rampton's study *Crossing* (1995) looked at teenagers in the English Midlands who used features of languages and varieties that were not their own family's: Punjabi words used by teenagers of Caribbean or English background, Creole used by some with Punjabi or English backgrounds, and a performed *Asian English* accent. Rampton called this **crossing**: using features of a language or variety that is not thought of as your own. It could make friendships or cross a line, depending on who did it, to whom and when. A voice is not only something you have. It is also something you can **do**.
 
 ## Accents in Britain today
 

@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · READER · 121 reader items in all (13 still open); last batch exam.p1 to exam.2029: 5 items
+Last: 2026-12-26 · FIX · Closed the 13 reader items (world.essay to overview, exam.p1 to exam.2029): glosses and pointers added; mixed.a2 Kettleby 40 to 60 km with pulls 17/11/8 million in the answer and check, pidgin facts now given in the question
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.

@@ -135,6 +135,8 @@ Each body paragraph does four things.
 | Study | *Phillipson would explain this as… / Against this, Bisong…* |
 | Judgement | *On balance… / This holds where… but not where…* |
 
+The two examples below, one here and one under **Balance text and theory**, both use **Text A**: an article about a call centre in the city of Veradi, where workers learn an accent that callers cannot place. It is printed further down this page, under **Set 1: the call centre**. Read it there first, then come back.
+
 :::eg One paragraph, four moves marked
 > The claim that workers must sound as if ‘nobody can place you’ raises the question of who gets to define normal speech. [AO1] It assumes that there is an accent without a place, which Jennifer Jenkins's work on lingua franca pronunciation would question, since what matters for understanding is a small set of features, not the absence of origin. [AO4] An accent that hides its origin is still a choice, usually one close to the speech of the richer customers. [AO4] So the company may be right that clarity matters and wrong to call one way of speaking neutral. [AO1] [AO4] [L5]
 :::
@@ -335,7 +337,7 @@ Five issues are enough. **Neutral** (with power) is central. **Choice and pay** 
 | Order | Issue from the text | Study that helps | Judgement |
 |---|---|---|---|
 | 1 | What is ‘neutral’? | Jenkins's core; Kachru's norm-providing circle | clarity is possible without one accent |
-| 2 | Who must adapt? | Phillipson; lingua franca accommodation | one-way adaptation shows power |
+| 2 | Who must adapt? | Phillipson; lingua franca speakers adapting to each other | one-way adaptation shows power |
 | 3 | Choice and reward | Bisong's argument; gatekeeping | choice is real but shaped |
 | 4 | Names, voice and home | Ngũgĩ and Achebe; multiple identities | switching can be a skill, or a cost |
 | 5 | Software and the future | language change; diversity | technology may hide variety rather than end pressure |

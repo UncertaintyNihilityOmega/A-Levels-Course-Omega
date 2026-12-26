@@ -52,6 +52,10 @@ pop = [int(p.replace(",", "")) for _, p, _, _ in t3]
 year = [int(y) for _, _, _, y in t3]
 assert pop == sorted(pop, reverse=True) and year == sorted(year)
 assert t3[-1][2] == "10" and year[2] - year[1] == 2 and year[3] - year[1] == 5
+dist = [int(d) for _, _, d, _ in t3]
+pull = [pop[0] * p / d ** 2 for p, d in zip(pop[1:], dist[1:])]
+assert [round(x / 1e6) for x in pull] == [17, 11, 8] and pull == sorted(pull, reverse=True), pull
+assert "about 17 million for Castle Reach, 11 million for Kettleby and 8 million for Oddny" in s
 
 # questions: 26, each with a chapter; marks per group match the score table
 names = ["Quick data", "Paragraphs", "Question A", "Question B", "Question C", "Question D", "Which theory, if any?", "Be the examiner"]

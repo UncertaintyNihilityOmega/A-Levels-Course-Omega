@@ -124,7 +124,7 @@ An abstract idea on its own says nothing. Tie each one to something you can see:
 :::eg From abstract to concrete
 **Too abstract.** *Language is important to identity, and identity is shaped by language in many ways.*
 
-**Concrete.** *When the writer finds that he no longer says ‘bell you’, he notices that a way of speaking and a way of seeing himself changed together.*
+**Concrete.** *When the writer finds that he no longer says ‘bell you’, he notices that a way of speaking and a way of seeing himself changed together.* (Text A, below; *bell you* means *phone you*)
 
 The second sentence has a word from the text, a person and a change that a reader can picture.
 :::

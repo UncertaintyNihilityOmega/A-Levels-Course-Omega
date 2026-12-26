@@ -70,7 +70,7 @@ You are not asked to analyse the writer's style, and you are not asked for a his
 
 This part of the course is partly philosophy, and philosophy can feel slippery. It becomes much easier if you sort every passage you read into four things.
 
-You already know two of them from [discursive and argumentative writing](#englang.write.discursive): a **claim** is a statement that someone puts forward as true, and **evidence** is what is offered in its support. Here are the other two, with a fourth that hides between them.
+You already know two of them from [discursive and argumentative writing](#englang.write.discursive): a **claim** is a statement that someone puts forward as true, and **evidence** is what is offered in its support. Here are the other two, with a fifth thing that hides between them.
 
 :::def Argument (reasons for a claim)
 A set of reasons that are meant to lead to a conclusion: *this is so, and this is so, therefore that follows*.

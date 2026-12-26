@@ -485,7 +485,7 @@ A: Yes: belonging is gained through shared activity and its words. It fits well 
 Q: **3.** A text is a recipe with the sentence *add the eggs, then whisk*, written by a woman. Does Lakoff's deficit approach fit?
 A: **No.** Nothing in the text raises how gender affects speech. The writer's sex alone gives the theory nothing to explain.
 
-Q: **4.** A transcript shows a manager cutting off a junior colleague, male and female, three times. Does the dominance approach fit?
+Q: **4.** A transcript shows a male manager cutting off a junior female colleague three times. Does the dominance approach fit?
 A: Partly. Interruption and control fit, but the text's detail is **rank**. Ask whether the manager does it to everyone. O'Barr and Atkins's idea of power may fit better than gender.
 
 Q: **5.** A text says pupils in one school use a new word that older people find confusing. Does Tannen's difference approach fit?

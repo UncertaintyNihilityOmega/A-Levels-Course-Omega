@@ -158,7 +158,7 @@ Be not so fond, daughter, as to beleeve every pedlar that commeth to the doore, 
 |---|---|---|---|
 | Port Almer (city) | 900,000 | 0 km | 2012 |
 | Castle Reach (town) | 120,000 | 80 km | 2014 |
-| Kettleby (town) | 45,000 | 40 km | 2016 |
+| Kettleby (town) | 45,000 | 60 km | 2016 |
 | Oddny (village) | 900 | 10 km | 2019 |
 :::
 
@@ -176,12 +176,12 @@ Q: [5 marks] (#englang.cla.theory) **Theory tested.** Does Table 2 support the n
 H: What did Berko find? What would a usage-based account say about Dara's ‘/glæŋ/’?
 A: Ivo's ‘/tɪgz/’, ‘/mɪps/’ and ‘/spəʊd/’ are forms of words he cannot have heard, so he is using something general and not copying: this is what Berko's wug test showed. His unchanged ‘/næz/’ fits her finding that the /ɪz/ plural was hardest. A nativist may take the pattern as evidence of a mind built to find rules. It is not proof, however. A usage-based account, such as Tomasello's, holds that children draw patterns from the many words they have heard, and Dara's ‘/glæŋ/’, shaped like *sing, sang*, suggests exactly such a pattern. The table shows that children generalise; it cannot show whether the ability is specially for language or part of general learning.
 
-Q: [5 marks] (#englang.world.varieties) **Theory tested.** A student writes: *Children who grow up with a pidgin turn it into a full language. This proves that grammar is inborn.* Assess the claim.
-H: Which scholar argued for this link, and what have critics said about the children's input?
+Q: [5 marks] (#englang.world.varieties) **Theory tested.** A student writes: *Children who grow up with a pidgin turn it into a full language. This proves that grammar is inborn.* Some facts to use: Derek Bickerton argued, in the 1980s, that creoles show a built-in program for language, because children who hear only an unstructured pidgin supply grammar that it lacks. Critics such as Siegel (2007) reply that in Hawaii the children heard an expanded pidgin, not a bare one, that other languages on the islands supplied features, and that the change took two generations. Use these facts to assess the claim.
+H: Judge the two sentences of the claim one at a time. What did the children in Hawaii really hear, according to each side?
 A: The first sentence has good support: when a contact language becomes a first language it expands to serve every purpose (creolisation), and children who grow up with a creole get a complete language. Derek Bickerton argued, in the 1980s, that creoles show a built-in program for language, since children exposed to an unstructured pidgin supply grammar it lacks. The second sentence goes much too far. Critics such as Siegel (2007) argue that in Hawaii the children heard an expanded pidgin, not a bare one, that other languages on the islands supplied features, and that the change took two generations. The sign language that grew up among deaf children in Nicaragua shows that children add structure, but adding structure does not show that the structure itself is inborn. *Proves* should be *is one reason some linguists argue*.
 
 Q: [5 marks] (#englang.change.theory) **Theory tested.** Does Table 3 fit the gravity model, the wave model, or both?
-A: A wave model expects a form to spread outwards from its source, reaching near places first: Oddny, only 10 km from Port Almer, should be early. It is last. The gravity model expects a jump to large places before small ones, weaker with distance, and this fits: Castle Reach, large although 80 km away, has *zaff* first recorded in 2014, two years before Kettleby and five before Oddny. So these invented figures sit better with gravity. They are only four places and one word, and a year of first record is not the year people began to say it.
+A: A wave model expects a form to spread outwards from its source, reaching near places first: Oddny, only 10 km from Port Almer, should be early. It is last. The gravity model expects a jump to large places before small ones, weaker with distance. Multiply the two populations and divide by the distance squared: the pull from Port Almer is about 17 million for Castle Reach, 11 million for Kettleby and 8 million for Oddny. That is the order of the dates: Castle Reach, large although 80 km away, has *zaff* first recorded in 2014, two years before Kettleby and five before Oddny. So these invented figures sit better with gravity. They are only four places and one word, and a year of first record is not the year people began to say it.
 
 Q: [5 marks] (#englang.self.identity) **Issue discussed.** *A school tells pupils to use Standard English in all lessons.* Discuss, linking standardisation and prestige.
 A: A rule of this kind rests on the fact that one variety became the accepted norm for writing and public use, through printers, dictionaries, grammars and schools. That history explains its prestige but does not make it better as language. There is a case for the rule: exams and many employers expect the standard, and a pupil who cannot use it has fewer choices. The difficulty is in *all lessons*. If home speech is treated as wrong, pupils may hear that their families speak badly, and Trudgill's Norwich work is a reminder that local forms can carry a covert prestige that speakers may not wish to give up. A better rule names the occasions where the standard is needed and teaches pupils to move between the two. The question is not which variety is correct but who must be able to use which, and when.
@@ -195,7 +195,7 @@ A: Recording is urgent, cheap beside a school programme, and lasts even if nobod
 
 ## Group 3: two full Paper 3 questions
 
-Do each in about 67 minutes: for Question 17, read 12, plan 10, write 40, check 5; for Question 18, read 12, plan 6, write 45, check 4.
+Do each in about 67 minutes: for Question A, read 12, plan 10, write 40, check 5; for Question B, read 12, plan 6, write 45, check 4.
 
 :::text Text A: a letter from a young man in a country town to his sister, written for this course in the style of about 1810
 **1** Wednesday evening. My dear Harriet, I am afraid you will not forgive me for being absent on your birth-day, but I must shew you that I had a reason, and you shall judge of it yourself. Mr. Lowe's intelligence was perfectly correct: an aeronaut was to ascend on Monday from the Bowling Green, and every body in the county seemed determined to see him do it.

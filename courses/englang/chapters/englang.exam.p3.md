@@ -234,7 +234,7 @@ One page to learn. Each entry is a claim short enough to say from memory; in an 
 | Labov, 1963 | Island vowels marked who felt they belonged there. |
 | Postal, 1968 | Some sound change is as unpredictable as fashion. |
 | Hockett | Random fluctuation: chance errors and variation can spread. |
-| Chen, 1972 (also Bailey, 1973) | S-curve: change starts slowly, speeds up, then slows. |
+| Chen, 1972 | S-curve: change starts slowly, speeds up, then slows. |
 | Trudgill, 1974 | Change jumps between cities, by size and distance. |
 | Fairclough, 1989 | Synthetic personalisation: mass audiences addressed as individuals. |
 | Aitchison, 1996 | Rejects damp-spoon, crumbling-castle and infectious-disease complaints. |
