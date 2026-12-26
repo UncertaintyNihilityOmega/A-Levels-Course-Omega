@@ -4,23 +4,17 @@
 - Automatic runs: **the schedule is off** (seen disabled in the app on Dec 24, 06:50 UTC; that day's run was started by hand).
   Runs start only when the user presses "Run now" or switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: queue item 19, English Language (`englang`, Cambridge 9093, exams 2027–2028; 56 chapters, 24 packages, gold chapter
-  `englang.analysis`; the 2029 syllabus has its own chapter): **all 24 packages written**, P1–P22 reviewed.
-  Read as a beginner so far: the first 15 chapters, `englang.f.words` to `englang.directed`; the foundations' 27 items are fixed.
-  **Next, in this order:** (1) FIX the 21 open reader items (`englang.analysis` to `englang.directed`); (2) REVIEW P23 and P24 (mocks 3
-  and 4; 2029 exams and course map: is the 10,200-word 2029 guide too long? packages/P24.md lists where the 2029 documents go beyond
-  FACTS.md); (3) Reader batch 3 from `englang.compare`, then on in course order, each batch with its FIX; (4) REVIEW FINAL; (5) assembly
-  (register `tools.l.englang`, see its REQUESTS.md). FACTS.md marks each fact as seen on a page or only in a search.
-- Waiting for the reset at 13:50 on this PC (10:50 UTC), Dec 25: 5-hour limit at 92%, weekly at 13%, no agent running.
-- English Language Writers: the prompt is the shared brief `courses/englang/scratch/WRITER-BRIEF.md` (git-ignored; if missing,
-  use the templates of AGENT-RUN.md) plus a few notes on the package. They check theory facts at a good source first
-  (FACTS.md "Not verified", and any date there without a source). After this course: Literature in English (`englit`).
+- Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
+  then Literature in English (`englit`, 9695; no plan yet: LEAD first).
+- Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
+  AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
   every "Cover", "Pitfalls" and "Examples" point before `done`: keep that paragraph in the Writer prompts.
 - Writers see widgets borrowed from other courses only as placeholders: after each package the Organizer tries them on the
   full site.
-- A review with the preview server found dead or wrong controls that every headless probe had passed (P10–P14: a Play button
-  that did nothing). When the user allows the server, use it for reviews; else have every button pressed by script.
+- Preview servers: the user keeps them open with `start-previews.cmd`; every run checks them first and stops if they are
+  closed (ORGANIZER.md "Environment"). Reviews press every widget button on the page: that found silent buttons that headless
+  probes had passed (three more in the final review of English Language).
 - The kit allows 8 packages past the last review: a Writer launched beyond that stops at `claim`.
 - Usage gate: AGENT-RUN.md "Usage gate" (points per kind of agent); user rule, confirmed Dec 24 for all runs: keep launching
   agents as long as the run does not hit the 100% wall (5-hour and weekly); do not leave the week's usage unused.
@@ -57,20 +51,21 @@
 ## Queue
 **Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
 students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
-Order of work (user, Dec 24 and 26): English Language (19), then 20, Literature in English (19), 12, 18, 13, 14, 15, 16.
+Order of work (user, Dec 24 and 26): 20, then 19, 12, 18, 13, 14, 15, 16.
 20. **Private local course** (user, Dec 26): not part of this repository; plan in `.run/private-queue.md` (git-ignored). Nothing about
    its content goes into a tracked file or a commit message.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other A Levels at a glance** (`other`; a guide section, not a course): 15 short summaries, including Psychology
    (`other.psychology`).
-14. Final assembly: whole-site check, link check of every `:::links` URL, phone pass.
+14. Final assembly: whole-site check, link check of every `:::links` URL, phone pass; the first lines of the home page name
+   only some of the subjects: bring them up to date.
 15. **Dated facts for 2028 entry** (Organizer, core pages): when UCAS and the test providers publish the 2028-entry
    dates (spring 2027), renew the deadlines and test sittings that `node engine/status.js` lists as past, in
    FACTS.md and the core pages.
 18. **Information Technology** (`it`, 9626), then **Marine Science** (`marine`, 9693), **Physical Education** (`pe`, 9396) and
    **Environmental Management** (`envm`, 8291, AS only): four separate courses.
-19. **English Language** (`englang`, 9093), then **Literature in English** (`englit`, 9695): two separate courses.
+19. **Literature in English** (`englit`, 9695). (Its other half, English Language, is done.)
 16. **Fact-check upgrades** (Organizer, engine; from the Nov 15 look at the system):
    - each course's paper facts (time, marks, number of questions) in `course.json` `papers`, and a check that every
      mock's `@time` and `@total` match them (now compared by hand at REVIEW FINAL);
@@ -83,6 +78,8 @@ Order of work (user, Dec 24 and 26): English Language (19), then 20, Literature 
 Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions behind it.
 - Engineering, second round (Dec 24): checked against the Eduqas Electronics and OCR H404 specifications; every missing point
   is taught (25 items), reviewed and published.
+- 19, first half: English Language (`englang`, Cambridge 9093, 56 chapters) complete and published (Dec 26): 24 packages reviewed,
+  121 beginner's notes fixed, final review, links page.
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.

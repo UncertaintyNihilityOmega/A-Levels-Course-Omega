@@ -32,7 +32,7 @@ interactive widgets, paper guides and full mock papers, plus a study roadmap and
 | Economics | Cambridge International 9708 | planned |
 | Accounting | Cambridge International 9706 | planned |
 | History | Cambridge International 9489 | complete |
-| English Language | Cambridge International 9093 | planned |
+| English Language | Cambridge International 9093 | complete |
 | Literature in English | Cambridge International 9695 | planned |
 | Italian Language and Literature | Pearson Edexcel 9IN0 | complete |
 | Latin Language and Literature | OCR H443 | complete |

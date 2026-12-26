@@ -1,7 +1,7 @@
 @chapter road.resources
 @title The best resources by subject
 @level ref
-@paper All boards · Mathematics, sciences, Engineering, History, Italian, Latin, Business and Economics
+@paper All boards · Mathematics, sciences, Engineering, History, English Language, Italian, Latin, Business and Economics
 @time 20 minutes to read; come back when you need material
 @summary Where to find trustworthy study material: the official documents every candidate needs, then well-known free and paid websites, videos and books for each subject, and how to judge whether a resource is any good.
 
@@ -141,6 +141,20 @@ In Italian a little every day beats one long session a week: ten minutes of list
 | **Hexameter** | Scansion practice on real lines, marked at once | Free |
 
 In Latin, accuracy comes from small daily practice: a few forms, ten words, and four or five lines translated in full and then checked against the grammar. Learn your set texts in Latin, not from a translation. Every Latin chapter in this guide ends with a short "Learn more online" list picked for that topic. [Latin: learn more online](#tools.l.lat) gathers all of them on one page, grouped by topic and by kind.
+
+## English Language
+
+| Resource | Best for | Cost |
+|---|---|---|
+| **Cambridge International 9093 page** | The syllabus, past papers, mark schemes and examiner reports | Free (the newest papers are for teachers only) |
+| **Google Books Ngram Viewer** | Graphs of how often words and phrases were printed, for language change | Free |
+| **eWAVE** | A research atlas of the grammar of Englishes around the world | Free |
+| **Speech Accent Archive** | The same short text read aloud in many accents of English | Free |
+| **Language Log** | Linguists writing about real examples of language, old and new | Free |
+| **EngLangBlog** | A teacher's blog with language stories in the news, for A Level | Free |
+| **Purdue OWL** | Clear pages on grammar, paragraphs and argument in your own writing | Free |
+
+In English Language, the habit that matters is to notice: collect one real text or one language story a week and write three sentences on how it works. Practise under time, because every paper asks for a lot of careful writing. Every English Language topic chapter in this guide ends with a short "Learn more online" list picked for that topic. [English Language: learn more online](#tools.l.englang) gathers all of them on one page, grouped by topic and by kind.
 
 ## Business and Economics
 

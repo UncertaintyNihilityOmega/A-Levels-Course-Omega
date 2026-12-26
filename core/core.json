@@ -401,6 +401,12 @@
           "group": "Learn more online"
         },
         {
+          "id": "tools.l.englang",
+          "title": "English Language: learn more online",
+          "level": "ref",
+          "group": "Learn more online"
+        },
+        {
           "id": "tools.l.eng",
           "title": "Engineering: learn more online",
           "level": "ref",
@@ -483,6 +489,9 @@
     ],
     "tools.l.lat": [
       "lat"
+    ],
+    "tools.l.englang": [
+      "englang"
     ],
     "tools.l.eng": [
       "eng"

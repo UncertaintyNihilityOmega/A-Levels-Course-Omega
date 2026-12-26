@@ -12,6 +12,12 @@ Planned snapshots:
 - Engineering: new sections so that every point of the Eduqas Electronics and OCR Design Engineering (H404) specifications is
   taught: safety law, feasibility studies, system design, designers and movements, projectiles, design for manufacture,
   eco-materials, testing products, multiplexers, tone controls, phase control and more.
+- English Language (Cambridge International 9093, exams 2027–2028) complete: 56 chapters (how English works, from word classes to
+  discourse; analysing texts; directed and creative writing; language change; child language acquisition; English in the world;
+  language and the self; a guide per paper, mixed practice, four mock papers, and a guide to the new papers from 2029),
+  with widgets for annotating texts, transcripts, the sounds of English and language data, and an "English Language:
+  learn more online" page in the Toolbox.
+- Home page: the names of the six steps no longer run into each other at medium window widths.
 
 ## 0.7.0 (2026-12-24)
 - Engineering complete: 53 chapters, from A Level Maths and Physics to first-year degree level (structures and
