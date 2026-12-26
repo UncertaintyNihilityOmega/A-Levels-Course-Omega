@@ -24,7 +24,7 @@ awake (Windows: Sleep "Never" when plugged in).
   An owner waiting for its background agents can show as not `running`: if a file under `courses/<c>` changed in the
   last 15 minutes, its agents are still working and the lock is live. Stale: take over. Live: stop at once.
 - Each run:
-  1. Lock check (above). Write the lock.
+  1. Lock check (above). Preview server check (Start, step 3): closed = ask and stop. Write the lock.
   2. `git status`; `check` every changed chapter; commit a checkpoint and push.
   3. The current course is ROADMAP "Now". Guard on that course. Read `status`; started-but-unfinished packages
      (`writing`) get resume agents; an interrupted review is re-run whole.
@@ -71,10 +71,9 @@ awake (Windows: Sleep "Never" when plugged in).
 2. Guard on: write the course id into `.run/guard-course.txt`. The PreToolUse hook in `.claude/settings.json`
    then blocks any subagent file access or command outside `courses/<c>` (and `..` and git). The Organizer's own
    calls are not checked.
-3. Preview: use the servers the user started with `start-previews.cmd` (ORGANIZER.md "Environment"): if
-   `node engine/serve-all.js --list` says the course's port answers, open its address and use the "With the preview server"
-   template. If not, start `<c>-preview` by name only when the user is here (the app asks); else use the headless template.
-   Never stop the user's servers.
+3. Preview: the servers the user started with `start-previews.cmd` (rule and check: ORGANIZER.md "Environment"). If they are
+   closed at the start of a run, ask the user to open them and stop. Open pages by address, never start a server by name,
+   never stop the user's servers.
 4. Manual runs only: a CronCreate check, hourly, off the hour (if agents run, do nothing; if a usage limit stopped
    them, checkpoint and resume with SendMessage; if none runs, continue the loop). It lives only in this session.
 5. Launch agents with the templates below: `subagent_type` general-purpose, `model` opus (Specialist) or sonnet

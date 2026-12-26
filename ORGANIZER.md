@@ -73,11 +73,11 @@ There is no CLAUDE.md at the root: course sessions would load it. Start every Or
 - Preview servers: the user wants them used in every run (Dec 26 2026). The app asks "Allow Claude to start the … server?" in
   every new session when Claude starts one by name, whatever the permission rules say (app bug report 118945), so the user
   starts them: `start-previews.cmd` serves the site (5100) and every course preview (5101–5120) from one window.
-  - Each run: `node engine/serve-all.js --list`. If the port answers, open `http://localhost:<port>/` with preview_start `url`
-    (or navigate): this starts nothing. Tried Dec 26: site, lat and phys opened and gave screenshots. A page shows the last
-    build: run `node engine/build.js` (site) or `kit/zta.js preview` (course) first.
-  - If it does not answer: start `<c>-preview` by name only when the user is here to click Allow; else work headless
-    (`kit/zta.js shot`, `widget --probe`).
+  - Each run starts with `node engine/serve-all.js --list`, before the lock is written (user rule, Dec 26 2026). If any port is
+    not running: ask the user to double-click `start-previews.cmd` and press "Run now", and stop; do no other work.
+  - If they answer: open `http://localhost:<port>/` with preview_start `url` (or navigate): this starts nothing, and the app's
+    sidebar does not list these servers. Never start one by name. A page shows the last build: run `node engine/build.js`
+    (site) or `kit/zta.js preview` (course) first. If the servers stop in mid-run, finish the step headless.
   - The browser pane cannot open `file://` pages, and it cannot draw when the app window is hidden (then use `shot`).
 - git: local user.name/email, `core.autocrlf false`. Remote `origin` is the public GitHub repository.
 
