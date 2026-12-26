@@ -9,7 +9,7 @@
 You cannot know what Paper 4's two texts will be about. One may be on a song lyric, the other on a family's habit of speech. What you can prepare is what you will say about the issues underneath, and how you will say it in 67 minutes. This guide is about that preparation and about the paper itself.
 :::
 
-This guide describes the papers of 2027 and 2028. From 2029 Paper 4 keeps its topics, time and marks but is marked on fewer objectives: see [Exams from 2029](#englang.exam.2029). It teaches no new skill. Each section sends you to the chapter that does.
+This guide describes the papers of 2027 and 2028. From 2029 Paper 4 keeps its topics, time and marks, and even its marks for each objective: see [Exams from 2029](#englang.exam.2029). It teaches no new skill. Each section sends you to the chapter that does.
 
 ## The paper on one page
 

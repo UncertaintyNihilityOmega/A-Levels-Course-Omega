@@ -261,7 +261,7 @@ You can retake AS and A Level. Do not start again from page one.
 
 1. Sit a mock paper cold, under time, for the paper you are retaking.
 2. Mark it by level, or ask someone to. Name your weakest objective.
-3. Use the "where to mend" table in the guide for that paper and study only those chapters.
+3. Use the "Where to mend each weak point" table in the guide for that paper (for Paper 2, the table of twelve ways to lose marks) and study only what it points to.
 4. Write one timed answer a week, and redo your worst paragraph each time.
 5. In the last month, sit a second paper: a real one from the board's site if you have used the mock.
 

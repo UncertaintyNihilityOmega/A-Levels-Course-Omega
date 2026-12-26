@@ -1,6 +1,6 @@
 # STATUS: English Language
 
-Last: 2026-12-26 · FIX · Closed the 21 reader items for englang.analysis, voice, text.persuade, text.inform, text.lives, directed: glosses for terms and idioms, plainer wording, directed warm-up questions moved below Text A; analysis model answer now about 800 words (chapter and check updated)
+Last: 2026-12-26 · REVIEW P23, P24 · 0 items filed; fixed: mock.p3 crossing date (around 1650), mock.p4 mark note and a repeated image, 2029 guide (how-to-use table, dead self-link, wrong label verbless, leaflet plan lengths, links), overview resit step, wrong Paper 4 sentence in exam.p4; FACTS 2029 updated; Markham extract matches EEBO-TCP
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -27,7 +27,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P20: reviewed 2026-12-25
 - P21: reviewed 2026-12-25
 - P22: reviewed 2026-12-25
-- P23: written 2026-12-25
-- P24: written 2026-12-25
+- P23: reviewed 2026-12-26
+- P24: reviewed 2026-12-26
 - READER: open
 - FINAL: open

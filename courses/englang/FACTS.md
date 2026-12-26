@@ -70,6 +70,14 @@ descriptive writing. (An email is treated as a kind of letter: it was set in Jun
 - Four objectives instead of five: AO5 is folded into AO3. A Level weights: AO1 15, AO2 30, AO3 35, AO4 20. AS: 10, 50, 40, 0.
 - Text types: podcasts, travel writing and editorials go; emails and novels are added. (The specimen still prints an extract from a travel
   book, as a book.)
+- **More, checked in REVIEW P23–P24 (26 Dec 2026) in the 2029–2031 syllabus and specimen papers:** brochures, investigative journalism and essays are also absent
+  from the new lists (the change summary does not mention them). Line numbers go from the texts of **all** papers. Section B tasks may use any listed form: no
+  "one of each kind" any more (specimen: a story, a leaflet, a blog). P2 Q1 must acknowledge the opposing view and say why the writer's own is stronger.
+- P3 specimen Q1 asks how **Texts A, B and C** show change (2027–2028: how Text A does); AO3 Levels 4–5 need all three texts, Level 3 at least two; its transcript has two children (5 and 8)
+  and their mother. The mark scheme names Aitchison's **PIDC** model: potential, implementation, diffusion, codification (stages from revision sites, search; book not opened).
+  P4 specimen drops "what you feel are the most important"; P4 marks per objective do not change (AO1 10, AO2 5, AO4 10).
+- Carry-forward to 2029: only **2028** AS marks are named. Guided hours 180 (AS) and 360 (A Level); IGCSE or O Level English recommended; private candidates may enter; retakes allowed (2027–2028 syllabus).
+- AQA 7702 coursework is worth 20% (AQA "specification at a glance", opened by the P24 Writer).
 
 ## Objectives (2027–2028)
 - **AO1** read and show understanding of a wide variety of texts. **AO2** write effectively, creatively, accurately and

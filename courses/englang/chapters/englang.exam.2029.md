@@ -11,6 +11,17 @@ The syllabus changes for exams in 2029, 2030 and 2031. Much of what you learn ca
 
 This chapter describes the Cambridge 2029–2031 syllabus (version 2, published October 2026) and the specimen papers and mark schemes that go with it. They are free on the board's site (links at the end). All texts, sources and answers below were written for this course. If your exams are in 2027 or 2028 and you will finish then, you can skip this chapter.
 
+It is a long chapter, and you are not meant to read it in one sitting. Read as far as "What stays the same" when you plan your course. Then come back for each practice section when you have finished the chapters it builds on:
+
+| Practice section | Study it after |
+|---|---|
+| Paper 1 Question 1 | [The reflective commentary](#englang.write.commentary) |
+| Paper 1 Question 2 | [Comparing texts](#englang.compare) |
+| Paper 2 Question 1 and Section B | [Discursive and argumentative writing](#englang.write.discursive) and the other Paper 2 chapters |
+| Papers 3 and 4 | the topic chapters for those papers |
+
+You need only the sections for papers that you will sit in 2029 or later.
+
 ## Who sits which version
 
 :::key The rule
@@ -35,7 +46,7 @@ The third row is the one that confuses people. The new syllabus says that AS mar
 
 **Step 2: check the carry-forward.** Her AS marks are from 2028, which is the case the syllabus names. She should still ask her exams officer to confirm the entry, because the time limits and regulations are in the Cambridge Handbook.
 
-**Step 3: plan the second year.** The topics of Papers 3 and 4 are the same as before. She studies the same chapters, then changes how she marks her Paper 3 practice ([below](#englang.exam.2029)).
+**Step 3: plan the second year.** The topics of Papers 3 and 4 are the same as before. She studies the same chapters, then changes how she marks her Paper 3 practice (see "Papers 3 and 4: same essays, new marking", near the end of this chapter).
 
 **Step 4: think about resits.** If she wants to improve her AS result by sitting Papers 1 or 2 again in 2029, she will sit the **new** Papers 1 and 2. That means learning the new tasks in this chapter.
 :::
@@ -218,7 +229,7 @@ It explains the order, single words and the effect on this audience.
 :::
 
 :::eg Model answer to part (b) (15 marks)
-> My speech is written for councillors and neighbours who have come to decide something, and many of whom may think that a planetarium is a luxury. It has to be heard once and followed at once, and it has to sound honest. It opens with the conventions of a public speech, a greeting and a self-introduction, but the third item in that list, ‘I have come to ask you for a dome’, turns a formal opening into a small surprise. Asking for an object, not for money, sounds modest and makes the listeners wonder which dome.
+> My speech is written for councillors and neighbours who have come to decide something, and many of whom may think that a planetarium is a luxury. It has to be heard once and followed at once, and it has to sound honest. It opens with the conventions of a public speech, a greeting and a self-introduction, but the last clause of that introduction, ‘I have come to ask you for a dome’, turns a formal opening into a small surprise. Asking for an object, not for money, sounds modest and makes the listeners wonder which dome.
 
 **Margin · AO3:** audience and purpose first, then a convention and what the speech does with it.
 
@@ -289,7 +300,7 @@ You read **two texts of about 350–400 words each**, then **analyse and compare
 | 2 limited | some attempt at comparison; partial explanation | 6–10 |
 | 1 basic | mostly description; hardly any comparison | 1–5 |
 
-The method is the grid from [Comparing texts](#englang.compare). The one new step is that both texts are strange to you, so give each a full first reading (form, audience, purpose, situation) before you compare anything.
+The method is the grid from [Comparing texts](#englang.compare), whose last section has a shorter pair of texts to warm up on. The one new step is that both texts are strange to you, so give each a full first reading (form, audience, purpose, situation) before you compare anything.
 
 ### The two texts
 
@@ -366,7 +377,7 @@ Both texts are quoted, grammar and image are used, and the reason is developed.
 
 **Level 5, sophisticated**
 
-> Both writers hold feeling back, but the holding back does different work. The verbless ‘Toast. Don't ask.’ lets the friend supply the scene herself, which is how friends talk, and its comedy earns the writer the right to admit later that something is ‘the hard part’. The novel refuses comedy and explanation alike: a ‘clean rectangle, darker than the paint around it’ and ‘one line for each birthday’ give measurable facts, from which the reader builds a loss that no sentence names. In one text restraint protects a friendship; in the other it creates sympathy between strangers.
+> Both writers hold feeling back, but the holding back does different work. The clipped ‘Toast. Don't ask.’ lets the friend supply the scene herself, which is how friends talk, and its comedy earns the writer the right to admit later that something is ‘the hard part’. The novel refuses comedy and explanation alike: a ‘clean rectangle, darker than the paint around it’ and ‘one line for each birthday’ give measurable facts, from which the reader builds a loss that no sentence names. In one text restraint protects a friendship; in the other it creates sympathy between strangers.
 
 One idea about both texts, proved with precise evidence from each.
 :::
@@ -585,7 +596,7 @@ Plan five or six paragraphs of about 120 to 140 words, decide your last line, an
 Q: [25 marks] Choose one and plan it in eight minutes. (1) Write a story that begins: *Imre did not know the number, but he answered it anyway.* Create suspense. (2) Write the text of a leaflet persuading people of your age to help look after a community orchard. (3) Write the first entry of a blog about learning to make pots. Focus on the difficulties and the pleasure so far. Write about 700 words.
 H: For each: who reads it, what must they feel or do, and what is your last line?
 A: **Plan 1, story.** The call (120 words): a voice that knows his name. Why he cannot hang up (120). A detail only one person could know (140). The room around him changes meaning (140). He goes to the door (120). Last line: an ordinary object, seen differently (60).
-**Plan 2, leaflet.** Heading that offers something (20); what happens on a Saturday (150); what you gain, including what you can take home (150); answers to *I know nothing* and *I have no time* (180); how to start, with a place and a time (120); last line with one clear action (30).
+**Plan 2, leaflet.** Heading that offers something (10); what happens on a Saturday (170); what you gain, including what you can take home (170); answers to *I know nothing* and *I have no time* (190); how to start, with a place and a time (130); last line with one clear action (30).
 **Plan 3, blog.** A first pot that collapsed (130); why I signed up (100); the wheel, described through hands (170); the teacher's one piece of advice (120); a small success (130); what next week holds (50).
 
 **Mark yourself** by level: is the form clear, is every paragraph doing a new job, and are sentence boundaries secure?
@@ -641,7 +652,7 @@ The view that children build knowledge, language included, through their own act
 | constructivism | see the card above | [Theories and the evidence](#englang.cla.theory) |
 | More Knowledgeable Other | the person who knows more and helps a learner | [Theories and the evidence](#englang.cla.theory) |
 | continuing development | growth after the post-telegraphic stage is under way, into the school years | [The stages from 0 to 8](#englang.acquisition) |
-| filled and timed pauses, false starts | features of unplanned talk and their notation | [Transcripts and children's sounds](#englang.cla.sounds) |
+| filled and timed pauses, false starts | features of unplanned talk and how they are written down: fillers such as *um*, a pause shown in seconds, a sentence begun again | [Transcripts and children's sounds](#englang.cla.sounds) |
 | implied meaning, audience positioning | what a text suggests, and the role it gives its reader | [Pragmatics](#englang.f.pragmatics), [Audience, voice and rhetoric](#englang.voice) |
 
 The specimen mark scheme for Paper 3 also mentions Aitchison's **PIDC** model as one thing a candidate might use. It describes a change in four stages: **potential** (a need or opening for it exists), **implementation** (some people begin to use it), **diffusion** (it spreads) and **codification** (it is written into dictionaries and grammars). Use it as you would any model: say which stage your evidence shows, and no more.

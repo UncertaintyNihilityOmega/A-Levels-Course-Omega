@@ -98,7 +98,7 @@ This is **Level 3** (about AO1 5, AO4 5, AO2 3). The text is understood and Phil
 
 **1** My sister was sworn in as a district judge in April. In our family she has been Sprout since she was three days old, when our father looked into the cot and said that she resembled one. Thirty-seven years, two degrees and one set of robes later, our mother has abolished the name.
 
-**2** “A judge cannot be Sprout,” Mum announced at lunch, in the voice she uses for the bank. She did not stop there. My own nickname, Biscuit, has also been retired, on the grounds that it would look odd if only one of us were promoted. Our father, who invented both, was not consulted and has been caught twice.
+**2** “A judge cannot be Sprout,” Mum announced at lunch, in the voice she keeps for parking officials. She did not stop there. My own nickname, Biscuit, has also been retired, on the grounds that it would look odd if only one of us were promoted. Our father, who invented both, was not consulted and has been caught twice.
 
 **3** Mum's case is not silly. Beatriz now decides whether people keep their homes. At work the lawyers call her Judge and stand up when she comes in. A cousin who posted an old photograph captioned SPROUT took it down within the hour. A name, Mum says, carries a picture of a person, and it is time the family hung up a new one.
 
@@ -151,7 +151,7 @@ A: **How the 25 marks divide:** AO1 10 (understanding of the text and reference 
 >
 > Overall, the article shows that language both shows and shapes identity, but not equally in every case. Judge reflects a fact about her job; Mum's new voice goes further and remakes a relationship. What matters most is that the person named should have some say, since a word that cost nothing to give may cost a great deal to lose.
 
-**Why it is Level 5 (24/25).** The issues are chosen from across the text, ordered as an argument and tied to ideas that explain them, with doubts stated: AO1 10, AO4 9, AO2 5. The mark held back is for the fourth paragraph, where *several ways of speaking* is a sound point but is not linked to a named idea. A full 25 is possible if each paragraph has its own test from study.
+**Why it is Level 5 (24/25).** The issues are chosen from across the text, ordered as an argument and tied to ideas that explain them, with doubts stated: AO1 10, AO4 9, AO2 5. The mark held back is for the paragraph on the fourth issue: that people carry several ways of speaking is a sound point, but it is not linked to a named idea. A full 25 is possible if each paragraph has its own test from study.
 
 **A Level 3 paragraph, and why**
 
