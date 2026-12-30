@@ -5,8 +5,6 @@
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
   then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 is under way (state in that file).
-- **Waiting for the weekly reset, Dec 29, 23:00 UTC** (Dec 30, 02:00 on this PC): weekly limit at 97% on Dec 27, 13:35 UTC; no agent running.
-  A run before then: read the meter first (`get_usage`); if the weekly % is over 94, delete the lock and stop, reading nothing else.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
@@ -86,10 +84,6 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
-- **Optional: pause the runs until the weekly reset.** No agent can start before Dec 30, 02:00 on this PC, and every run that only looks and stops
-  still uses a little of the last 3% of the week.
-  1. In the app open Scheduled tasks → `zta-agent-run` and switch it off.
-  2. After Dec 30, 02:00 switch it on again (it should show the next run within 2 hours).
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.
