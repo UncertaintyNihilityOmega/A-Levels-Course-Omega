@@ -1,0 +1,1262 @@
+# Chaucer, The Wife of Bath's Prologue and Tale, ed. W. W. Skeat, Works vol. 4 (1900), group D line numbers (the same numbering as the Riverside, fragment III); Project Gutenberg eBook 22120; opened 31 December 2026
+## The prologe of the Wyves Tale of Bathe
+1	WIFE	‘Experience, though noon auctoritee
+2	WIFE	Were in this world, were right y-nough to me
+3	WIFE	To speke of wo that is in mariage;
+4	WIFE	For, lordinges, sith I twelf yeer was of age,
+5	WIFE	Thonked be god that is eterne on lyve,
+6	WIFE	Housbondes at chirche-dore I have had fyve;
+7	WIFE	For I so ofte have y-wedded be;
+8	WIFE	And alle were worthy men in hir degree.
+9	WIFE	But me was told certeyn, nat longe agon is,
+10	WIFE	That sith that Crist ne wente never but onis
+11	WIFE	To wedding in the Cane of Galilee,
+12	WIFE	That by the same ensample taughte he me
+13	WIFE	That I ne sholde wedded be but ones.
+14	WIFE	Herke eek, lo! which a sharp word for the nones
+15	WIFE	Besyde a welle Iesus, god and man,
+16	WIFE	Spak in repreve of the Samaritan:
+17	WIFE	“Thou hast y-had fyve housbondes,” quod he,
+18	WIFE	“And thilke man, the which that hath now thee,
+19	WIFE	Is noght thyn housbond;” thus seyde he certeyn;
+20	WIFE	What that he mente ther-by, I can nat seyn;
+21	WIFE	But that I axe, why that the fifthe man
+22	WIFE	Was noon housbond to the Samaritan?
+23	WIFE	How manye mighte she have in mariage?
+24	WIFE	Yet herde I never tellen in myn age
+25	WIFE	Upon this nombre diffinicioun;
+26	WIFE	Men may devyne and glosen up and doun.
+27	WIFE	But wel I woot expres, with-oute lye,
+28	WIFE	God bad us for to wexe and multiplye;
+29	WIFE	That gentil text can I wel understonde.
+30	WIFE	Eek wel I woot he seyde, myn housbonde
+31	WIFE	Sholde lete fader and moder, and take me;
+32	WIFE	But of no nombre mencioun made he,
+33	WIFE	Of bigamye or of octogamye;
+34	WIFE	Why sholde men speke of it vileinye?
+35	WIFE	Lo, here the wyse king, dan Salomon;
+36	WIFE	I trowe he hadde wyves mo than oon;
+37	WIFE	As, wolde god, it leveful were to me
+38	WIFE	To be refresshed half so ofte as he!
+39	WIFE	Which yifte of god hadde he for alle his wyvis!
+40	WIFE	No man hath swich, that in this world alyve is.
+41	WIFE	God woot, this noble king, as to my wit,
+42	WIFE	The firste night had many a mery fit
+43	WIFE	With ech of hem, so wel was him on lyve!
+44	WIFE	Blessed be god that I have wedded fyve!
+45	WIFE	Welcome the sixte, whan that ever he shal.
+46	WIFE	For sothe, I wol nat kepe me chast in al;
+47	WIFE	Whan myn housbond is fro the world y-gon,
+48	WIFE	Som Cristen man shal wedde me anon;
+49	WIFE	For thanne thapostle seith, that I am free
+50	WIFE	To wedde, a goddes half, wher it lyketh me.
+51	WIFE	He seith that to be wedded is no sinne;
+52	WIFE	Bet is to be wedded than to brinne.
+53	WIFE	What rekketh me, thogh folk seye vileinye
+54	WIFE	Of shrewed Lameth and his bigamye?
+55	WIFE	I woot wel Abraham was an holy man,
+56	WIFE	And Iacob eek, as ferforth as I can;
+57	WIFE	And ech of hem hadde wyves mo than two;
+58	WIFE	And many another holy man also.
+59	WIFE	Whan saugh ye ever, in any maner age,
+60	WIFE	That hye god defended mariage
+61	WIFE	By expres word? I pray you, telleth me;
+62	WIFE	Or wher comanded he virginitee?
+63	WIFE	I woot as wel as ye, it is no drede,
+64	WIFE	Thapostel, whan he speketh of maydenhede;
+65	WIFE	He seyde, that precept ther-of hadde he noon.
+66	WIFE	Men may conseille a womman to been oon,
+67	WIFE	But conseilling is no comandement;
+68	WIFE	He putte it in our owene Iugement.
+69	WIFE	For hadde god comanded maydenhede,
+70	WIFE	Thanne hadde he dampned wedding with the dede;
+71	WIFE	And certes, if ther were no seed y-sowe,
+72	WIFE	Virginitee, wher-of than sholde it growe?
+73	WIFE	Poul dorste nat comanden atte leste
+74	WIFE	A thing of which his maister yaf noon heste.
+75	WIFE	The dart is set up for virginitee;
+76	WIFE	Cacche who so may, who renneth best lat see.
+77	WIFE	But this word is nat take of every wight,
+78	WIFE	But ther as god list give it of his might.
+79	WIFE	I woot wel, that thapostel was a mayde;
+80	WIFE	But natheless, thogh that he wroot and sayde,
+81	WIFE	He wolde that every wight were swich as he,
+82	WIFE	Al nis but conseil to virginitee;
+83	WIFE	And for to been a wyf, he yaf me leve
+84	WIFE	Of indulgence; so it is no repreve
+85	WIFE	To wedde me, if that my make dye,
+86	WIFE	With-oute excepcioun of bigamye.
+87	WIFE	Al were it good no womman for to touche,
+88	WIFE	He mente as in his bed or in his couche;
+89	WIFE	For peril is bothe fyr and tow tassemble;
+90	WIFE	Ye knowe what this ensample may resemble.
+91	WIFE	This is al and som, he heeld virginitee
+92	WIFE	More parfit than wedding in freletee.
+93	WIFE	Freeltee clepe I, but-if that he and she
+94	WIFE	Wolde leden al hir lyf in chastitee.
+95	WIFE	I graunte it wel, I have noon envye,
+96	WIFE	Thogh maydenhede preferre bigamye;
+97	WIFE	Hem lyketh to be clene, body and goost,
+98	WIFE	Of myn estaat I nil nat make no boost.
+99	WIFE	For wel ye knowe, a lord in his houshold,
+100	WIFE	He hath nat every vessel al of gold;
+101	WIFE	Somme been of tree, and doon hir lord servyse.
+102	WIFE	God clepeth folk to him in sondry wyse,
+103	WIFE	And everich hath of god a propre yifte,
+104	WIFE	Som this, som that,—as him lyketh shifte.
+105	WIFE	Virginitee is greet perfeccioun,
+106	WIFE	And continence eek with devocioun.
+107	WIFE	But Crist, that of perfeccioun is welle,
+108	WIFE	Bad nat every wight he shold go selle
+109	WIFE	All that he hadde, and give it to the pore,
+110	WIFE	And in swich wyse folwe hime and his fore.
+111	WIFE	He spak to hem that wolde live parfitly;
+112	WIFE	And lordinges, by your leve, that am nat I.
+113	WIFE	I wol bistowe the flour of al myn age
+114	WIFE	In the actes and in fruit of mariage.
+115	WIFE	Telle me also, to what conclusioun
+116	WIFE	Were membres maad of generacioun,
+117	WIFE	And for what profit was a wight y-wroght?
+118	WIFE	Trusteth right wel, they wer nat maad for noght.
+119	WIFE	Glose who-so wole, and seye bothe up and doun,
+120	WIFE	That they were maked for purgacioun
+121	WIFE	Of urine, and our bothe thinges smale
+122	WIFE	Were eek to knowe a femele from a male,
+123	WIFE	And for noone other cause: sey ye no?
+124	WIFE	The experience woot wel it is noght so;
+125	WIFE	So that the clerkes be nat with me wrothe,
+126	WIFE	I sey this, that they maked been for bothe,
+127	WIFE	This is to seye, for office, and for ese
+128	WIFE	Of engendrure, ther we nat god displese.
+129	WIFE	Why sholde men elles in hir bokes sette,
+130	WIFE	That man shal yelde to his wyf hir dette?
+131	WIFE	Now wher-with sholde he make his payement,
+132	WIFE	If he ne used his sely instrument?
+133	WIFE	Than were they maad up-on a creature,
+134	WIFE	To purge uryne, and eek for engendrure.
+135	WIFE	But I seye noght that every wight is holde,
+136	WIFE	That hath swich harneys as I to yow tolde,
+137	WIFE	To goon and usen hem in engendrure;
+138	WIFE	Than sholde men take of chastitee no cure.
+139	WIFE	Crist was a mayde, and shapen as a man,
+140	WIFE	And many a seint, sith that the world bigan,
+141	WIFE	Yet lived they ever in parfit chastitee.
+142	WIFE	I nil envye no virginitee;
+143	WIFE	Lat hem be breed of pured whete-seed,
+144	WIFE	And lat us wyves hoten barly-breed;
+145	WIFE	And yet with barly-breed, Mark telle can,
+146	WIFE	Our lord Iesu refresshed many a man.
+147	WIFE	In swich estaat as god hath cleped us
+148	WIFE	I wol persevere, I nam nat precious.
+149	WIFE	In wyfhode I wol use myn instrument
+150	WIFE	As frely as my maker hath it sent.
+151	WIFE	If I be daungerous, god yeve me sorwe!
+152	WIFE	Myn housbond shal it have bothe eve and morwe,
+153	WIFE	Whan that him list com forth and paye his dette.
+154	WIFE	An housbonde I wol have, I nil nat lette,
+155	WIFE	Which shal be bothe my dettour and my thral,
+156	WIFE	And have his tribulacioun with-al
+157	WIFE	Up-on his flessh, whyl that I am his wyf.
+158	WIFE	I have the power duringe al my lyf
+159	WIFE	Up-on his propre body, and noght he.
+160	WIFE	Right thus the apostel tolde it un-to me;
+161	WIFE	And bad our housbondes for to love us weel.
+162	WIFE	Al this sentence me lyketh every-deel’—
+163	WIFE	Up sterte the Pardoner, and that anon,
+164	WIFE	‘Now dame,’ quod he, ‘by god and by seint Iohn,
+165	WIFE	Ye been a noble prechour in this cas!
+166	WIFE	I was aboute to wedde a wyf; allas!
+167	WIFE	What sholde I bye it on my flesh so dere?
+168	WIFE	Yet hadde I lever wedde no wyf to-yere!’
+169	WIFE	‘Abyde!’ quod she, ‘my tale is nat bigonne;
+170	WIFE	Nay, thou shalt drinken of another tonne
+171	WIFE	Er that I go, shal savoure wors than ale.
+172	WIFE	And whan that I have told thee forth my tale
+173	WIFE	Of tribulacioun in mariage,
+174	WIFE	Of which I am expert in al myn age,
+175	WIFE	This to seyn, my-self have been the whippe;—
+176	WIFE	Than maystow chese whether thou wolt sippe
+177	WIFE	Of thilke tonne that I shal abroche.
+178	WIFE	Be war of it, er thou to ny approche;
+179	WIFE	For I shal telle ensamples mo than ten.
+180	WIFE	Who-so that nil be war by othere men,
+181	WIFE	By him shul othere men corrected be.
+182	WIFE	The same wordes wryteth Ptholomee;
+183	WIFE	Rede in his Almageste, and take it there.’
+184	WIFE	‘Dame, I wolde praye yow, if your wil it were,’
+185	WIFE	Seyde this Pardoner, ‘as ye bigan,
+186	WIFE	Telle forth your tale, spareth for no man,
+187	WIFE	And teche us yonge men of your praktike.’
+188	WIFE	‘Gladly,’ quod she, ‘sith it may yow lyke.
+189	WIFE	But yet I praye to al this companye,
+190	WIFE	If that I speke after my fantasye,
+191	WIFE	As taketh not a-grief of that I seye;
+192	WIFE	For myn entente nis but for to pleye.
+193	WIFE	Now sires, now wol I telle forth my tale.—
+194	WIFE	As ever mote I drinken wyn or ale,
+195	WIFE	I shal seye sooth, tho housbondes that I hadde,
+196	WIFE	As three of hem were gode and two were badde.
+197	WIFE	The three men were gode, and riche, and olde;
+198	WIFE	Unnethe mighte they the statut holde
+199	WIFE	In which that they were bounden un-to me.
+200	WIFE	Ye woot wel what I mene of this, pardee!
+201	WIFE	As help me god, I laughe whan I thinke
+202	WIFE	How pitously a-night I made hem swinke;
+203	WIFE	And by my fey, I tolde of it no stoor.
+204	WIFE	They had me yeven hir gold and hir tresoor;
+205	WIFE	Me neded nat do lenger diligence
+206	WIFE	To winne hir love, or doon hem reverence.
+207	WIFE	They loved me so wel, by god above,
+208	WIFE	That I ne tolde no deyntee of hir love!
+209	WIFE	A wys womman wol sette hir ever in oon
+210	WIFE	To gete hir love, ther as she hath noon.
+211	WIFE	But sith I hadde hem hoolly in myn hond,
+212	WIFE	And sith they hadde me yeven all hir lond,
+213	WIFE	What sholde I taken hede hem for to plese,
+214	WIFE	But it were for my profit and myn ese?
+215	WIFE	I sette hem so a-werke, by my fey,
+216	WIFE	That many a night they songen “weilawey!”
+217	WIFE	The bacoun was nat fet for hem, I trowe,
+218	WIFE	That som men han in Essex at Dunmowe.
+219	WIFE	I governed hem so wel, after my lawe,
+220	WIFE	That ech of hem ful blisful was and fawe
+221	WIFE	To bringe me gaye thinges fro the fayre.
+222	WIFE	They were ful glad whan I spak to hem fayre;
+223	WIFE	For god it woot, I chidde hem spitously.
+224	WIFE	Now herkneth, how I bar me proprely,
+225	WIFE	Ye wyse wyves, that can understonde.
+226	WIFE	Thus shul ye speke and bere hem wrong on honde;
+227	WIFE	For half so boldely can ther no man
+228	WIFE	Swere and lyen as a womman can.
+229	WIFE	I sey nat this by wyves that ben wyse,
+230	WIFE	But-if it be whan they hem misavyse.
+231	WIFE	A wys wyf, if that she can hir good,
+232	WIFE	Shal beren him on hond the cow is wood,
+233	WIFE	And take witnesse of hir owene mayde
+234	WIFE	Of hir assent; but herkneth how I sayde.
+235	WIFE	‘Sir olde kaynard, is this thyn array?
+236	WIFE	Why is my neighebores wyf so gay?
+237	WIFE	She is honoured over-al ther she goth;
+238	WIFE	I sitte at hoom, I have no thrifty cloth.
+239	WIFE	What dostow at my neighebores hous?
+240	WIFE	Is she so fair? artow so amorous?
+241	WIFE	What rowne ye with our mayde? _benedicite_!
+242	WIFE	Sir olde lechour, lat thy Iapes be!
+243	WIFE	And if I have a gossib or a freend,
+244	WIFE	With-outen gilt, thou chydest as a feend,
+245	WIFE	If that I walke or pleye un-to his hous!
+246	WIFE	Thou comest hoom as dronken as a mous,
+247	WIFE	And prechest on thy bench, with yvel preef!
+248	WIFE	Thou seist to me, it is a greet meschief
+249	WIFE	To wedde a povre womman, for costage;
+250	WIFE	And if that she be riche, of heigh parage,
+251	WIFE	Than seistow that it is a tormentrye
+252	WIFE	To suffre hir pryde and hir malencolye.
+253	WIFE	And if that she be fair, thou verray knave,
+254	WIFE	Thou seyst that every holour wol hir have;
+255	WIFE	She may no whyle in chastitee abyde,
+256	WIFE	That is assailled up-on ech a syde.
+257	WIFE	Thou seyst, som folk desyre us for richesse,
+258	WIFE	Somme for our shap, and somme for our fairnesse;
+259	WIFE	And som, for she can outher singe or daunce,
+260	WIFE	And som, for gentillesse and daliaunce;
+261	WIFE	Som, for hir handes and hir armes smale;
+262	WIFE	Thus goth al to the devel by thy tale.
+263	WIFE	Thou seyst, men may nat kepe a castel-wal;
+264	WIFE	It may so longe assailled been over-al.
+265	WIFE	And if that she be foul, thou seist that she
+266	WIFE	Coveiteth every man that she may se;
+267	WIFE	For as a spaynel she wol on him lepe,
+268	WIFE	Til that she finde som man hir to chepe;
+269	WIFE	Ne noon so grey goos goth ther in the lake,
+270	WIFE	As, seistow, that wol been with-oute make.
+271	WIFE	And seyst, it is an hard thing for to welde
+272	WIFE	A thing that no man wol, his thankes, helde.
+273	WIFE	Thus seistow, lorel, whan thow goost to bedde;
+274	WIFE	And that no wys man nedeth for to wedde,
+275	WIFE	Ne no man that entendeth un-to hevene.
+276	WIFE	With wilde thonder-dint and firy levene
+277	WIFE	Mote thy welked nekke be to-broke!
+278	WIFE	Thow seyst that dropping houses, and eek smoke,
+279	WIFE	And chyding wyves, maken men to flee
+280	WIFE	Out of hir owene hous; a! _benedicite_!
+281	WIFE	What eyleth swich an old man for to chyde?
+282	WIFE	Thow seyst, we wyves wol our vyces hyde
+283	WIFE	Til we be fast, and than we wol hem shewe;
+284	WIFE	Wel may that be a proverbe of a shrewe!
+285	WIFE	Thou seist, that oxen, asses, hors, and houndes,
+286	WIFE	They been assayed at diverse stoundes;
+287	WIFE	Bacins, lavours, er that men hem bye,
+288	WIFE	Spones and stoles, and al swich housbondrye,
+289	WIFE	And so been pottes, clothes, and array;
+290	WIFE	But folk of wyves maken noon assay
+291	WIFE	Til they be wedded; olde dotard shrewe!
+292	WIFE	And than, seistow, we wol oure vices shewe.
+293	WIFE	Thou seist also, that it displeseth me
+294	WIFE	But-if that thou wolt preyse my beautee,
+295	WIFE	And but thou poure alwey up-on my face,
+296	WIFE	And clepe me “faire dame” in every place;
+297	WIFE	And but thou make a feste on thilke day
+298	WIFE	That I was born, and make me fresh and gay,
+299	WIFE	And but thou do to my norice honour,
+300	WIFE	And to my chamberere with-inne my bour,
+301	WIFE	And to my fadres folk and his allyes;—
+302	WIFE	Thus seistow, olde barel ful of lyes!
+303	WIFE	And yet of our apprentice Ianekyn,
+304	WIFE	For his crisp heer, shyninge as gold so fyn,
+305	WIFE	And for he squiereth me bothe up and doun,
+306	WIFE	Yet hastow caught a fals suspecioun;
+307	WIFE	I wol hym noght, thogh thou were deed to-morwe.
+308	WIFE	But tel me this, why hydestow, with sorwe,
+309	WIFE	The keyes of thy cheste awey fro me?
+310	WIFE	It is my good as wel as thyn, pardee.
+311	WIFE	What wenestow make an idiot of our dame?
+312	WIFE	Now by that lord, that called is seint Iame,
+313	WIFE	Thou shalt nat bothe, thogh that thou were wood,
+314	WIFE	Be maister of my body and of my good;
+315	WIFE	That oon thou shalt forgo, maugree thyne yën;
+316	WIFE	What nedeth thee of me to enquere or spyën?
+317	WIFE	I trowe, thou woldest loke me in thy chiste!
+318	WIFE	Thou sholdest seye, “wyf, go wher thee liste,
+319	WIFE	Tak your disport, I wol nat leve no talis;
+320	WIFE	I knowe yow for a trewe wyf, dame Alis.”
+321	WIFE	We love no man that taketh kepe or charge
+322	WIFE	Wher that we goon, we wol ben at our large.
+323	WIFE	Of alle men y-blessed moot he be,
+324	WIFE	The wyse astrologien Dan Ptholome,
+325	WIFE	That seith this proverbe in his Almageste,
+326	WIFE	“Of alle men his wisdom is the hyeste,
+327	WIFE	That rekketh never who hath the world in honde.”
+328	WIFE	By this proverbe thou shalt understonde,
+329	WIFE	Have thou y-nogh, what thar thee recche or care
+330	WIFE	How merily that othere folkes fare?
+331	WIFE	For certeyn, olde dotard, by your leve,
+332	WIFE	Ye shul have queynte right y-nough at eve.
+333	WIFE	He is to greet a nigard that wol werne
+334	WIFE	A man to lighte his candle at his lanterne;
+335	WIFE	He shal have never the lasse light, pardee;
+336	WIFE	Have thou y-nough, thee thar nat pleyne thee.
+337	WIFE	Thou seyst also, that if we make us gay
+338	WIFE	With clothing and with precious array,
+339	WIFE	That it is peril of our chastitee;
+340	WIFE	And yet, with sorwe, thou most enforce thee,
+341	WIFE	And seye thise wordes in the apostles name,
+342	WIFE	“In habit, maad with chastitee and shame,
+343	WIFE	Ye wommen shul apparaille yow,” quod he,
+344	WIFE	“And noght in tressed heer and gay perree,
+345	WIFE	As perles, ne with gold, ne clothes riche;”
+346	WIFE	After thy text, ne after thy rubriche
+347	WIFE	I wol nat wirche as muchel as a gnat.
+348	WIFE	Thou seydest this, that I was lyk a cat;
+349	WIFE	For who-so wolde senge a cattes skin,
+350	WIFE	Thanne wolde the cat wel dwellen in his in;
+351	WIFE	And if the cattes skin be slyk and gay,
+352	WIFE	She wol nat dwelle in house half a day,
+353	WIFE	But forth she wole, er any day be dawed,
+354	WIFE	To shewe hir skin, and goon a-caterwawed;
+355	WIFE	This is to seye, if I be gay, sir shrewe,
+356	WIFE	I wol renne out, my borel for to shewe.
+357	WIFE	Sire olde fool, what eyleth thee to spyën?
+358	WIFE	Thogh thou preye Argus, with his hundred yën,
+359	WIFE	To be my warde-cors, as he can best,
+360	WIFE	In feith, he shal nat kepe me but me lest;
+361	WIFE	Yet coude I make his berd, so moot I thee.
+362	WIFE	Thou seydest eek, that ther ben thinges three,
+363	WIFE	The whiche thinges troublen al this erthe,
+364	WIFE	And that no wight ne may endure the ferthe;
+365	WIFE	O leve sir shrewe, Iesu shorte thy lyf!
+366	WIFE	Yet prechestow, and seyst, an hateful wyf
+367	WIFE	Y-rekened is for oon of thise meschances.
+368	WIFE	Been ther none othere maner resemblances
+369	WIFE	That ye may lykne your parables to,
+370	WIFE	But-if a sely wyf be oon of tho?
+371	WIFE	Thou lykenest wommanes love to helle,
+372	WIFE	To bareyne lond, ther water may not dwelle.
+373	WIFE	Thou lyknest it also to wilde fyr;
+374	WIFE	The more it brenneth, the more it hath desyr
+375	WIFE	To consume every thing that brent wol be.
+376	WIFE	Thou seyst, that right as wormes shende a tree,
+377	WIFE	Right so a wyf destroyeth hir housbonde;
+378	WIFE	This knowe they that been to wyves bonde.’
+379	WIFE	Lordinges, right thus, as ye have understonde,
+380	WIFE	Bar I stifly myne olde housbondes on honde,
+381	WIFE	That thus they seyden in hir dronkenesse;
+382	WIFE	And al was fals, but that I took witnesse
+383	WIFE	On Ianekin and on my nece also.
+384	WIFE	O lord, the peyne I dide hem and the wo,
+385	WIFE	Ful giltelees, by goddes swete pyne!
+386	WIFE	For as an hors I coude byte and whyne.
+387	WIFE	I coude pleyne, thogh I were in the gilt,
+388	WIFE	Or elles often tyme hadde I ben spilt.
+389	WIFE	Who-so that first to mille comth, first grint;
+390	WIFE	I pleyned first, so was our werre y-stint.
+391	WIFE	They were ful glad to excusen hem ful blyve
+392	WIFE	Of thing of which they never agilte hir lyve.
+393	WIFE	Of wenches wolde I beren him on honde,
+394	WIFE	Whan that for syk unnethes mighte he stonde.
+395	WIFE	Yet tikled it his herte, for that he
+396	WIFE	Wende that I hadde of him so greet chiertee.
+397	WIFE	I swoor that al my walkinge out by nighte
+398	WIFE	Was for tespye wenches that he dighte;
+399	WIFE	Under that colour hadde I many a mirthe.
+400	WIFE	For al swich wit is yeven us in our birthe;
+401	WIFE	Deceite, weping, spinning god hath yive
+402	WIFE	To wommen kindely, whyl they may live.
+403	WIFE	And thus of o thing I avaunte me,
+404	WIFE	Atte ende I hadde the bettre in ech degree,
+405	WIFE	By sleighte, or force, or by som maner thing,
+406	WIFE	As by continuel murmur or grucching;
+407	WIFE	Namely a bedde hadden they meschaunce,
+408	WIFE	Ther wolde I chyde and do hem no plesaunce;
+409	WIFE	I wolde no lenger in the bed abyde,
+410	WIFE	If that I felte his arm over my syde,
+411	WIFE	Til he had maad his raunson un-to me;
+412	WIFE	Than wolde I suffre him do his nycetee.
+413	WIFE	And ther-fore every man this tale I telle,
+414	WIFE	Winne who-so may, for al is for to selle.
+415	WIFE	With empty hand men may none haukes lure;
+416	WIFE	For winning wolde I al his lust endure,
+417	WIFE	And make me a feyned appetyt;
+418	WIFE	And yet in bacon hadde I never delyt;
+419	WIFE	That made me that ever I wolde hem chyde.
+420	WIFE	For thogh the pope had seten hem biside,
+421	WIFE	I wolde nat spare hem at hir owene bord.
+422	WIFE	For by my trouthe, I quitte hem word for word.
+423	WIFE	As help me verray god omnipotent,
+424	WIFE	Thogh I right now sholde make my testament,
+425	WIFE	I ne owe hem nat a word that it nis quit.
+426	WIFE	I broghte it so aboute by my wit,
+427	WIFE	That they moste yeve it up, as for the beste;
+428	WIFE	Or elles hadde we never been in reste.
+429	WIFE	For thogh he loked as a wood leoun,
+430	WIFE	Yet sholde he faille of his conclusioun.
+431	WIFE	Thanne wolde I seye, ‘gode lief, tak keep
+432	WIFE	How mekely loketh Wilkin oure sheep;
+433	WIFE	Com neer, my spouse, lat me ba thy cheke!
+434	WIFE	Ye sholde been al pacient and meke,
+435	WIFE	And han a swete spyced conscience,
+436	WIFE	Sith ye so preche of Iobes pacience.
+437	WIFE	Suffreth alwey, sin ye so wel can preche;
+438	WIFE	And but ye do, certain we shal yow teche
+439	WIFE	That it is fair to have a wyf in pees.
+440	WIFE	Oon of us two moste bowen, doutelees;
+441	WIFE	And sith a man is more resonable
+442	WIFE	Than womman is, ye moste been suffrable.
+443	WIFE	What eyleth yow to grucche thus and grone?
+444	WIFE	Is it for ye wolde have my queynte allone?
+445	WIFE	Why taak it al, lo, have it every-deel;
+446	WIFE	Peter! I shrewe yow but ye love it weel!
+447	WIFE	For if I wolde selle my _bele chose,_
+448	WIFE	I coude walke as fresh as is a rose;
+449	WIFE	But I wol kepe it for your owene tooth.
+450	WIFE	Ye be to blame, by god, I sey yow sooth.’
+451	WIFE	Swiche maner wordes hadde we on honde.
+452	WIFE	Now wol I speken of my fourthe housbonde.
+453	WIFE	My fourthe housbonde was a revelour,
+454	WIFE	This is to seyn, he hadde a paramour;
+455	WIFE	And I was yong and ful of ragerye,
+456	WIFE	Stiborn and strong, and Ioly as a pye.
+457	WIFE	Wel coude I daunce to an harpe smale,
+458	WIFE	And singe, y-wis, as any nightingale,
+459	WIFE	Whan I had dronke a draughte of swete wyn.
+460	WIFE	Metellius, the foule cherl, the swyn,
+461	WIFE	That with a staf birafte his wyf hir lyf,
+462	WIFE	For she drank wyn, thogh I hadde been his wyf,
+463	WIFE	He sholde nat han daunted me fro drinke;
+464	WIFE	And, after wyn, on Venus moste I thinke:
+465	WIFE	For al so siker as cold engendreth hayl,
+466	WIFE	A likerous mouth moste han a likerous tayl.
+467	WIFE	In womman vinolent is no defence,
+468	WIFE	This knowen lechours by experience.
+469	WIFE	But, lord Crist! whan that it remembreth me
+470	WIFE	Up-on my yowthe, and on my Iolitee,
+471	WIFE	It tikleth me aboute myn herte rote.
+472	WIFE	Unto this day it dooth myn herte bote
+473	WIFE	That I have had my world as in my tyme.
+474	WIFE	But age, allas! that al wol envenyme,
+475	WIFE	Hath me biraft my beautee and my pith;
+476	WIFE	Lat go, fare-wel, the devel go therwith!
+477	WIFE	The flour is goon, ther is na-more to telle,
+478	WIFE	The bren, as I best can, now moste I selle;
+479	WIFE	But yet to be right mery wol I fonde.
+480	WIFE	Now wol I tellen of my fourthe housbonde.
+481	WIFE	I seye, I hadde in herte greet despyt
+482	WIFE	That he of any other had delyt.
+483	WIFE	But he was quit, by god and by seint Ioce!
+484	WIFE	I made him of the same wode a croce;
+485	WIFE	Nat of my body in no foul manere,
+486	WIFE	But certeinly, I made folk swich chere,
+487	WIFE	That in his owene grece I made him frye
+488	WIFE	For angre, and for verray Ialousye.
+489	WIFE	By god, in erthe I was his purgatorie,
+490	WIFE	For which I hope his soule be in glorie.
+491	WIFE	For god it woot, he sat ful ofte and song
+492	WIFE	Whan that his shoo ful bitterly him wrong.
+493	WIFE	Ther was no wight, save god and he, that wiste,
+494	WIFE	In many wyse, how sore I him twiste.
+495	WIFE	He deyde whan I cam fro Ierusalem,
+496	WIFE	And lyth y-grave under the rode-beem,
+497	WIFE	Al is his tombe noght so curious
+498	WIFE	As was the sepulcre of him, Darius,
+499	WIFE	Which that Appelles wroghte subtilly;
+500	WIFE	It nis but wast to burie him preciously.
+501	WIFE	Lat him fare-wel, god yeve his soule reste,
+502	WIFE	He is now in the grave and in his cheste.
+503	WIFE	Now of my fifthe housbond wol I telle.
+504	WIFE	God lete his soule never come in helle!
+505	WIFE	And yet was he to me the moste shrewe;
+506	WIFE	That fele I on my ribbes al by rewe,
+507	WIFE	And ever shal, un-to myn ending-day.
+508	WIFE	But in our bed he was so fresh and gay,
+509	WIFE	And ther-with-al so wel coude he me glose,
+510	WIFE	Whan that he wolde han my _bele chose,_
+511	WIFE	That thogh he hadde me bet on every boon,
+512	WIFE	He coude winne agayn my love anoon.
+513	WIFE	I trowe I loved him beste, for that he
+514	WIFE	Was of his love daungerous to me.
+515	WIFE	We wommen han, if that I shal nat lye,
+516	WIFE	In this matere a queynte fantasye;
+517	WIFE	Wayte what thing we may nat lightly have,
+518	WIFE	Ther-after wol we crye al-day and crave.
+519	WIFE	Forbede us thing, and that desyren we;
+520	WIFE	Prees on us faste, and thanne wol we flee.
+521	WIFE	With daunger oute we al our chaffare;
+522	WIFE	Greet prees at market maketh dere ware,
+523	WIFE	And to greet cheep is holde at litel prys;
+524	WIFE	This knoweth every womman that is wys.
+525	WIFE	My fifthe housbonde, god his soule blesse!
+526	WIFE	Which that I took for love and no richesse,
+527	WIFE	He som-tyme was a clerk of Oxenford,
+528	WIFE	And had left scole, and wente at hoom to bord
+529	WIFE	With my gossib, dwellinge in oure toun,
+530	WIFE	God have hir soule! hir name was Alisoun.
+531	WIFE	She knew myn herte and eek my privetee
+532	WIFE	Bet than our parisshe-preest, so moot I thee!
+533	WIFE	To hir biwreyed I my conseil al.
+534	WIFE	For had myn housbonde pissed on a wal,
+535	WIFE	Or doon a thing that sholde han cost his lyf,
+536	WIFE	To hir, and to another worthy wyf,
+537	WIFE	And to my nece, which that I loved weel,
+538	WIFE	I wolde han told his conseil every-deel.
+539	WIFE	And so I dide ful often, god it woot,
+540	WIFE	That made his face ful often reed and hoot
+541	WIFE	For verray shame, and blamed him-self for he
+542	WIFE	Had told to me so greet a privetee.
+543	WIFE	And so bifel that ones, in a Lente,
+544	WIFE	(So often tymes I to my gossib wente,
+545	WIFE	For ever yet I lovede to be gay,
+546	WIFE	And for to walke, in March, Averille, and May,
+547	WIFE	Fro hous to hous, to here sondry talis),
+548	WIFE	That Iankin clerk, and my gossib dame Alis,
+549	WIFE	And I my-self, in-to the feldes wente.
+550	WIFE	Myn housbond was at London al that Lente;
+551	WIFE	I hadde the bettre leyser for to pleye,
+552	WIFE	And for to see, and eek for to be seye
+553	WIFE	Of lusty folk; what wiste I wher my grace
+554	WIFE	Was shapen for to be, or in what place?
+555	WIFE	Therefore I made my visitaciouns,
+556	WIFE	To vigilies and to processiouns,
+557	WIFE	To preching eek and to thise pilgrimages,
+558	WIFE	To pleyes of miracles and mariages,
+559	WIFE	And wered upon my gaye scarlet gytes.
+560	WIFE	Thise wormes, ne thise motthes, ne thise mytes,
+561	WIFE	Upon my peril, frete hem never a deel;
+562	WIFE	And wostow why? for they were used weel.
+563	WIFE	Now wol I tellen forth what happed me.
+564	WIFE	I seye, that in the feeldes walked we,
+565	WIFE	Til trewely we hadde swich daliance,
+566	WIFE	This clerk and I, that of my purveyance
+567	WIFE	I spak to him, and seyde him, how that he,
+568	WIFE	If I were widwe, sholde wedde me.
+569	WIFE	For certeinly, I sey for no bobance,
+570	WIFE	Yet was I never with-outen purveyance
+571	WIFE	Of mariage, nof othere thinges eek.
+572	WIFE	I holde a mouses herte nat worth a leek,
+573	WIFE	That hath but oon hole for to sterte to,
+574	WIFE	And if that faille, thanne is al y-do.
+575	WIFE	I bar him on honde, he hadde enchanted me;
+576	WIFE	My dame taughte me that soutiltee.
+577	WIFE	And eek I seyde, I mette of him al night;
+578	WIFE	He wolde han slayn me as I lay up-right,
+579	WIFE	And al my bed was ful of verray blood,
+580	WIFE	But yet I hope that he shal do me good;
+581	WIFE	For blood bitokeneth gold, as me was taught.
+582	WIFE	And al was fals, I dremed of it right naught,
+583	WIFE	But as I folwed ay my dames lore,
+584	WIFE	As wel of this as of other thinges more.
+585	WIFE	But now sir, lat me see, what I shal seyn?
+586	WIFE	A! ha! by god, I have my tale ageyn.
+587	WIFE	Whan that my fourthe housbond was on bere,
+588	WIFE	I weep algate, and made sory chere,
+589	WIFE	As wyves moten, for it is usage,
+590	WIFE	And with my coverchief covered my visage;
+591	WIFE	But for that I was purveyed of a make,
+592	WIFE	I weep but smal, and that I undertake.
+593	WIFE	To chirche was myn housbond born a-morwe
+594	WIFE	With neighebores, that for him maden sorwe;
+595	WIFE	And Iankin oure clerk was oon of tho.
+596	WIFE	As help me god, whan that I saugh him go
+597	WIFE	After the bere, me thoughte he hadde a paire
+598	WIFE	Of legges and of feet so clene and faire,
+599	WIFE	That al myn herte I yaf un-to his hold.
+600	WIFE	He was, I trowe, a twenty winter old,
+601	WIFE	And I was fourty, if I shal seye sooth;
+602	WIFE	But yet I hadde alwey a coltes tooth.
+603	WIFE	Gat-tothed I was, and that bicam me weel;
+604	WIFE	I hadde the prente of sëynt Venus seel.
+605	WIFE	As help me god, I was a lusty oon,
+606	WIFE	And faire and riche, and yong, and wel bigoon;
+607	WIFE	And trewely, as myne housbondes tolde me,
+608	WIFE	I had the beste _quoniam_ mighte be.
+609	WIFE	For certes, I am al Venerien
+610	WIFE	In felinge, and myn herte is Marcien.
+611	WIFE	Venus me yaf my lust, my likerousnesse,
+612	WIFE	And Mars yaf me my sturdy hardinesse.
+613	WIFE	Myn ascendent was Taur, and Mars ther-inne.
+614	WIFE	Allas! allas! that ever love was sinne!
+615	WIFE	I folwed ay myn inclinacioun
+616	WIFE	By vertu of my constellacioun;
+617	WIFE	That made me I coude noght withdrawe
+618	WIFE	My chambre of Venus from a good felawe.
+619	WIFE	Yet have I Martes mark up-on my face,
+620	WIFE	And also in another privee place.
+621	WIFE	For, god so wis be my savacioun,
+622	WIFE	I ne loved never by no discrecioun,
+623	WIFE	But ever folwede myn appetyt,
+624	WIFE	Al were he short or long, or blak or whyt;
+625	WIFE	I took no kepe, so that he lyked me,
+626	WIFE	How pore he was, ne eek of what degree.
+627	WIFE	What sholde I seye, but, at the monthes ende,
+628	WIFE	This Ioly clerk Iankin, that was so hende,
+629	WIFE	Hath wedded me with greet solempnitee,
+630	WIFE	And to him yaf I al the lond and fee
+631	WIFE	That ever was me yeven ther-bifore;
+632	WIFE	But afterward repented me ful sore.
+633	WIFE	He nolde suffre nothing of my list.
+634	WIFE	By god, he smoot me ones on the list,
+635	WIFE	For that I rente out of his book a leef,
+636	WIFE	That of the strook myn ere wex al deef.
+637	WIFE	Stiborn I was as is a leonesse,
+638	WIFE	And of my tonge a verray Iangleresse,
+639	WIFE	And walke I wolde, as I had doon biforn,
+640	WIFE	From hous to hous, al-though he had it sworn.
+641	WIFE	For which he often tymes wolde preche,
+642	WIFE	And me of olde Romayn gestes teche,
+643	WIFE	How he, Simplicius Gallus, lefte his wyf,
+644	WIFE	And hir forsook for terme of al his lyf,
+645	WIFE	Noght but for open-heeded he hir say
+646	WIFE	Lokinge out at his dore upon a day.
+647	WIFE	Another Romayn tolde he me by name,
+648	WIFE	That, for his wyf was at a someres game
+649	WIFE	With-oute his witing, he forsook hir eke.
+650	WIFE	And than wolde he up-on his Bible seke
+651	WIFE	That ilke proverbe of Ecclesiaste,
+652	WIFE	Wher he comandeth and forbedeth faste,
+653	WIFE	Man shal nat suffre his wyf go roule aboute;
+654	WIFE	Than wolde he seye right thus, with-outen doute,
+655	WIFE	But al for noght, I sette noght an hawe
+660	WIFE	Of his proverbes nof his olde sawe,
+661	WIFE	Ne I wolde nat of him corrected be.
+662	WIFE	I hate him that my vices telleth me,
+663	WIFE	And so do mo, god woot! of us than I.
+664	WIFE	This made him with me wood al outrely;
+665	WIFE	I nolde noght forbere him in no cas.
+666	WIFE	Now wol I seye yow sooth, by seint Thomas,
+667	WIFE	Why that I rente out of his book a leef,
+668	WIFE	For which he smoot me so that I was deef.
+669	WIFE	He hadde a book that gladly, night and day,
+670	WIFE	For his desport he wolde rede alway.
+671	WIFE	He cleped it Valerie and Theofraste,
+672	WIFE	At whiche book he lough alwey ful faste.
+673	WIFE	And eek ther was som-tyme a clerk at Rome,
+674	WIFE	A cardinal, that highte Seint Ierome,
+675	WIFE	That made a book agayn Iovinian;
+676	WIFE	In whiche book eek ther was Tertulan,
+677	WIFE	Crisippus, Trotula, and Helowys,
+678	WIFE	That was abbesse nat fer fro Parys;
+679	WIFE	And eek the Parables of Salomon,
+680	WIFE	Ovydes Art, and bokes many on,
+681	WIFE	And alle thise wer bounden in o volume.
+682	WIFE	And every night and day was his custume,
+683	WIFE	Whan he had leyser and vacacioun
+684	WIFE	From other worldly occupacioun,
+685	WIFE	To reden on this book of wikked wyves.
+686	WIFE	He knew of hem mo legendes and lyves
+687	WIFE	Than been of gode wyves in the Bible.
+688	WIFE	For trusteth wel, it is an impossible
+689	WIFE	That any clerk wol speke good of wyves,
+690	WIFE	But-if it be of holy seintes lyves,
+691	WIFE	Ne of noon other womman never the mo.
+692	WIFE	Who peyntede the leoun, tel me who?
+693	WIFE	By god, if wommen hadde writen stories,
+694	WIFE	As clerkes han with-inne hir oratories,
+695	WIFE	They wolde han writen of men more wikkednesse
+696	WIFE	Than all the mark of Adam may redresse.
+697	WIFE	The children of Mercurie and of Venus
+698	WIFE	Been in hir wirking ful contrarious;
+699	WIFE	Mercurie loveth wisdom and science,
+700	WIFE	And Venus loveth ryot and dispence.
+701	WIFE	And, for hir diverse disposicioun,
+702	WIFE	Ech falleth in otheres exaltacioun;
+703	WIFE	And thus, god woot! Mercurie is desolat
+704	WIFE	In Pisces, wher Venus is exaltat;
+705	WIFE	And Venus falleth ther Mercurie is reysed;
+706	WIFE	Therfore no womman of no clerk is preysed.
+707	WIFE	The clerk, whan he is old, and may noght do
+708	WIFE	Of Venus werkes worth his olde sho,
+709	WIFE	Than sit he doun, and writ in his dotage
+710	WIFE	That wommen can nat kepe hir mariage!
+711	WIFE	But now to purpos, why I tolde thee
+712	WIFE	That I was beten for a book, pardee.
+713	WIFE	Up-on a night Iankin, that was our syre,
+714	WIFE	Redde on his book, as he sat by the fyre,
+715	WIFE	Of Eva first, that, for hir wikkednesse,
+716	WIFE	Was al mankinde broght to wrecchednesse,
+717	WIFE	For which that Iesu Crist him-self was slayn,
+718	WIFE	That boghte us with his herte-blood agayn.
+719	WIFE	Lo, here expres of womman may ye finde,
+720	WIFE	That womman was the los of al mankinde.
+721	WIFE	Tho redde he me how Sampson loste his heres,
+722	WIFE	Slepinge, his lemman kitte hem with hir sheres;
+723	WIFE	Thurgh whiche tresoun loste he bothe his yën.
+724	WIFE	Tho redde he me, if that I shal nat lyen,
+725	WIFE	Of Hercules and of his Dianyre,
+726	WIFE	That caused him to sette himself a-fyre.
+727	WIFE	No-thing forgat he the penaunce and wo
+728	WIFE	That Socrates had with hise wyves two;
+729	WIFE	How Xantippa caste pisse up-on his heed;
+730	WIFE	This sely man sat stille, as he were deed;
+731	WIFE	He wyped his heed, namore dorste he seyn
+732	WIFE	But “er that thonder stinte, comth a reyn.”
+733	WIFE	Of Phasipha, that was the quene of Crete,
+734	WIFE	For shrewednesse, him thoughte the tale swete;
+735	WIFE	Fy! spek na-more—it is a grisly thing—
+736	WIFE	Of hir horrible lust and hir lyking.
+737	WIFE	Of Clitemistra, for hir lecherye,
+738	WIFE	That falsly made hir housbond for to dye,
+739	WIFE	He redde it with ful good devocioun.
+740	WIFE	He tolde me eek for what occasioun
+741	WIFE	Amphiorax at Thebes loste his lyf;
+742	WIFE	Myn housbond hadde a legende of his wyf,
+743	WIFE	Eriphilem, that for an ouche of gold
+744	WIFE	Hath prively un-to the Grekes told
+745	WIFE	Wher that hir housbonde hidde him in a place,
+746	WIFE	For which he hadde at Thebes sory grace.
+747	WIFE	Of Lyma tolde he me, and of Lucye,
+748	WIFE	They bothe made hir housbondes for to dye;
+749	WIFE	That oon for love, that other was for hate;
+750	WIFE	Lyma hir housbond, on an even late,
+751	WIFE	Empoysoned hath, for that she was his fo.
+752	WIFE	Lucya, likerous, loved hir housbond so,
+753	WIFE	That, for he sholde alwey up-on hir thinke,
+754	WIFE	She yaf him swich a maner love-drinke,
+755	WIFE	That he was deed, er it were by the morwe;
+756	WIFE	And thus algates housbondes han sorwe.
+757	WIFE	Than tolde he me, how oon Latumius
+758	WIFE	Compleyned to his felawe Arrius,
+759	WIFE	That in his gardin growed swich a tree,
+760	WIFE	On which, he seyde, how that his wyves three
+761	WIFE	Hanged hem-self for herte despitous.
+762	WIFE	“O leve brother,” quod this Arrius,
+763	WIFE	“Yif me a plante of thilke blissed tree,
+764	WIFE	And in my gardin planted shal it be!”
+765	WIFE	Of latter date, of wyves hath he red,
+766	WIFE	That somme han slayn hir housbondes in hir bed,
+767	WIFE	And lete hir lechour dighte hir al the night
+768	WIFE	Whyl that the corps lay in the floor up-right.
+769	WIFE	And somme han drive nayles in hir brayn
+770	WIFE	Whyl that they slepte, and thus they han hem slayn.
+771	WIFE	Somme han hem yeve poysoun in hir drinke.
+772	WIFE	He spak more harm than herte may bithinke.
+773	WIFE	And ther-with-al, he knew of mo proverbes
+774	WIFE	Than in this world ther growen gras or herbes.
+775	WIFE	“Bet is,” quod he, “thyn habitacioun
+776	WIFE	Be with a leoun or a foul dragoun,
+777	WIFE	Than with a womman usinge for to chyde.
+778	WIFE	Bet is,” quod he, “hye in the roof abyde
+779	WIFE	Than with an angry wyf doun in the hous;
+780	WIFE	They been so wikked and contrarious;
+781	WIFE	They haten that hir housbondes loveth ay.”
+782	WIFE	He seyde, “a womman cast hir shame away,
+783	WIFE	Whan she cast of hir smok;” and forther-mo,
+784	WIFE	“A fair womman, but she be chaast also,
+785	WIFE	Is lyk a gold ring in a sowes nose.”
+786	WIFE	Who wolde wenen, or who wolde suppose
+787	WIFE	The wo that in myn herte was, and pyne?
+788	WIFE	And whan I saugh he wolde never fyne
+789	WIFE	To reden on this cursed book al night,
+790	WIFE	Al sodeynly three leves have I plight
+791	WIFE	Out of his book, right as he radde, and eke,
+792	WIFE	I with my fist so took him on the cheke,
+793	WIFE	That in our fyr he fil bakward adoun.
+794	WIFE	And he up-stirte as dooth a wood leoun,
+795	WIFE	And with his fist he smoot me on the heed,
+796	WIFE	That in the floor I lay as I were deed.
+797	WIFE	And when he saugh how stille that I lay,
+798	WIFE	He was agast, and wolde han fled his way,
+799	WIFE	Til atte laste out of my swogh I breyde:
+800	WIFE	“O! hastow slayn me, false theef?” I seyde,
+801	WIFE	“And for my land thus hastow mordred me?
+802	WIFE	Er I be deed, yet wol I kisse thee.”
+803	WIFE	And neer he cam, and kneled faire adoun,
+804	WIFE	And seyde, “dere suster Alisoun,
+805	WIFE	As help me god, I shal thee never smyte;
+806	WIFE	That I have doon, it is thy-self to wyte.
+807	WIFE	Foryeve it me, and that I thee biseke”—
+808	WIFE	And yet eft-sones I hitte him on the cheke,
+809	WIFE	And seyde, “theef, thus muchel am I wreke;
+810	WIFE	Now wol I dye, I may no lenger speke.”
+811	WIFE	But atte laste, with muchel care and wo,
+812	WIFE	We fille acorded, by us selven two.
+813	WIFE	He yaf me al the brydel in myn hond
+814	WIFE	To han the governance of hous and lond,
+815	WIFE	And of his tonge and of his hond also,
+816	WIFE	And made him brenne his book anon right tho.
+817	WIFE	And whan that I hadde geten un-to me,
+818	WIFE	By maistrie, al the soveraynetee,
+819	WIFE	And that he seyde, “myn owene trewe wyf,
+820	WIFE	Do as thee lust the terme of al thy lyf,
+821	WIFE	Keep thyn honour, and keep eek myn estaat”—
+822	WIFE	After that day we hadden never debaat.
+823	WIFE	God help me so, I was to him as kinde
+824	WIFE	As any wyf from Denmark un-to Inde,
+825	WIFE	And also trewe, and so was he to me.
+826	WIFE	I prey to god that sit in magestee,
+827	WIFE	So blesse his soule, for his mercy dere!
+828	WIFE	Now wol I seye my tale, if ye wol here.’
+## Biholde the wordes bitween the Somonour and the Frere
+829	WIFE	The Frere lough, whan he hadde herd al this,
+830	WIFE	‘Now, dame,’ quod he, ‘so have I Ioye or blis,
+831	WIFE	This is a long preamble of a tale!’
+832	WIFE	And whan the Somnour herde the Frere gale,
+833	WIFE	‘Lo!’ quod the Somnour, ‘goddes armes two!
+834	WIFE	A frere wol entremette him ever-mo.
+835	WIFE	Lo, gode men, a flye and eek a frere
+836	WIFE	Wol falle in every dish and eek matere.
+837	WIFE	What spekestow of preambulacioun?
+838	WIFE	What! amble, or trotte, or pees, or go sit doun;
+839	WIFE	Thou lettest our disport in this manere.’
+840	WIFE	‘Ye, woltow so, sir Somnour?’ quod the Frere,
+841	WIFE	‘Now, by my feith, I shal, er that I go,
+842	WIFE	Telle of a Somnour swich a tale or two,
+843	WIFE	That alle the folk shal laughen in this place.’
+844	WIFE	‘Now elles, Frere, I bishrewe thy face,’
+845	WIFE	Quod this Somnour, ‘and I bishrewe me,
+846	WIFE	But if I telle tales two or thre
+847	WIFE	Of freres er I come to Sidingborne,
+848	WIFE	That I shal make thyn herte for to morne;
+849	WIFE	For wel I wool thy patience is goon.’
+850	WIFE	Our hoste cryde ‘pees! and that anoon!’
+851	WIFE	And seyde, ‘lat the womman telle hir tale.
+852	WIFE	Ye fare as folk that dronken been of ale.
+853	WIFE	Do, dame, tel forth your tale, and that is best.’
+854	WIFE	‘Al redy, sir,’ quod she, ‘right as yow lest,
+855	WIFE	If I have licence of this worthy Frere.’
+## Here endeth the Wyf of Bathe hir Prologe
+## Here biginneth the Tale of the Wyf of Bathe
+856	WIFE	In tholde dayes of the king Arthour,
+857	WIFE	Of which that Britons speken greet honour,
+858	WIFE	All was this land fulfild of fayerye.
+860	WIFE	The elf-queen, with hir Ioly companye,
+861	WIFE	Daunced ful ofte in many a grene mede;
+862	WIFE	This was the olde opinion, as I rede,
+863	WIFE	I speke of manye hundred yeres ago;
+864	WIFE	But now can no man see none elves mo.
+865	WIFE	For now the grete charitee and prayeres
+866	WIFE	Of limitours and othere holy freres,
+867	WIFE	That serchen every lond and every streem,
+868	WIFE	As thikke as motes in the sonne-beem,
+869	WIFE	Blessinge halles, chambres, kichenes, boures,
+870	WIFE	Citees, burghes, castels, hye toures,
+871	WIFE	Thropes, bernes, shipnes, dayeryes,
+872	WIFE	This maketh that ther been no fayeryes.
+873	WIFE	For ther as wont to walken was an elf,
+874	WIFE	Ther walketh now the limitour him-self
+875	WIFE	In undermeles and in morweninges,
+876	WIFE	And seyth his matins and his holy thinges
+877	WIFE	As he goth in his limitacioun.
+878	WIFE	Wommen may go saufly up and doun,
+879	WIFE	In every bush, or under every tree;
+880	WIFE	Ther is noon other incubus but he,
+881	WIFE	And he ne wol doon hem but dishonour.
+882	WIFE	And so bifel it, that this king Arthour
+883	WIFE	Hadde in his hous a lusty bacheler,
+884	WIFE	That on a day cam rydinge fro river;
+885	WIFE	And happed that, allone as she was born,
+886	WIFE	He saugh a mayde walkinge him biforn,
+887	WIFE	Of whiche mayde anon, maugree hir heed,
+888	WIFE	By verray force he rafte hir maydenheed;
+889	WIFE	For which oppressioun was swich clamour
+890	WIFE	And swich pursute un-to the king Arthour,
+891	WIFE	That dampned was this knight for to be deed
+892	WIFE	By cours of lawe, and sholde han lost his heed
+893	WIFE	Paraventure, swich was the statut tho;
+894	WIFE	But that the quene and othere ladies mo
+895	WIFE	So longe preyeden the king of grace,
+896	WIFE	Til he his lyf him graunted in the place,
+897	WIFE	And yaf him to the quene al at hir wille,
+898	WIFE	To chese, whether she wolde him save or spille.
+899	WIFE	The quene thanketh the king with al hir might,
+900	WIFE	And after this thus spak she to the knight,
+901	WIFE	Whan that she saugh hir tyme, up-on a day:
+902	WIFE	‘Thou standest yet,’ quod she, ‘in swich array,
+903	WIFE	That of thy lyf yet hastow no suretee.
+904	WIFE	I grante thee lyf, if thou canst tellen me
+905	WIFE	What thing is it that wommen most desyren?
+906	WIFE	Be war, and keep thy nekke-boon from yren.
+907	WIFE	And if thou canst nat tellen it anon,
+908	WIFE	Yet wol I yeve thee leve for to gon
+909	WIFE	A twelf-month and a day, to seche and lere
+910	WIFE	An answere suffisant in this matere.
+911	WIFE	And suretee wol I han, er that thou pace,
+912	WIFE	Thy body for to yelden in this place.’
+913	WIFE	Wo was this knight and sorwefully he syketh;
+914	WIFE	But what! he may nat do al as him lyketh.
+915	WIFE	And at the laste, he chees him for to wende,
+916	WIFE	And come agayn, right at the yeres ende,
+917	WIFE	With swich answere as god wolde him purveye;
+918	WIFE	And taketh his leve, and wendeth forth his weye.
+919	WIFE	He seketh every hous and every place,
+920	WIFE	Wher-as he hopeth for to finde grace,
+921	WIFE	To lerne, what thing wommen loven most;
+922	WIFE	But he ne coude arryven in no cost,
+923	WIFE	Wher-as he mighte finde in this matere
+924	WIFE	Two creatures accordinge in-fere.
+925	WIFE	Somme seyde, wommen loven best richesse,
+926	WIFE	Somme seyde, honour, somme seyde, Iolynesse;
+927	WIFE	Somme, riche array, somme seyden, lust abedde,
+928	WIFE	And ofte tyme to be widwe and wedde.
+929	WIFE	Somme seyde, that our hertes been most esed,
+930	WIFE	Whan that we been y-flatered and y-plesed.
+931	WIFE	He gooth ful ny the sothe, I wol nat lye;
+932	WIFE	A man shal winne us best with flaterye;
+933	WIFE	And with attendance, and with bisinesse,
+934	WIFE	Been we y-lymed, bothe more and lesse.
+935	WIFE	And somme seyn, how that we loven best
+936	WIFE	For to be free, and do right as us lest,
+937	WIFE	And that no man repreve us of our vyce,
+938	WIFE	But seye that we be wyse, and no-thing nyce.
+939	WIFE	For trewely, ther is noon of us alle,
+940	WIFE	If any wight wol clawe us on the galle,
+941	WIFE	That we nil kike, for he seith us sooth;
+942	WIFE	Assay, and he shal finde it that so dooth.
+943	WIFE	For be we never so vicious with-inne,
+944	WIFE	We wol been holden wyse, and clene of sinne.
+945	WIFE	And somme seyn, that greet delyt han we
+946	WIFE	For to ben holden stable and eek secree,
+947	WIFE	And in o purpos stedefastly to dwelle,
+948	WIFE	And nat biwreye thing that men us telle.
+949	WIFE	But that tale is nat worth a rake-stele;
+950	WIFE	Pardee, we wommen conne no-thing hele;
+951	WIFE	Witnesse on Myda; wol ye here the tale?
+952	WIFE	Ovyde, amonges othere thinges smale,
+953	WIFE	Seyde, Myda hadde, under his longe heres,
+954	WIFE	Growinge up-on his heed two asses eres,
+955	WIFE	The which vyce he hidde, as he best mighte,
+956	WIFE	Ful subtilly from every mannes sighte,
+957	WIFE	That, save his wyf, ther wiste of it na-mo.
+958	WIFE	He loved hir most, and trusted hir also;
+959	WIFE	He preyede hir, that to no creature
+960	WIFE	She sholde tellen of his disfigure.
+961	WIFE	She swoor him ‘nay, for al this world to winne,
+962	WIFE	She nolde do that vileinye or sinne,
+963	WIFE	To make hir housbond han so foul a name;
+964	WIFE	She nolde nat telle it for hir owene shame.’
+965	WIFE	But nathelees, hir thoughte that she dyde,
+966	WIFE	That she so longe sholde a conseil hyde;
+967	WIFE	Hir thoughte it swal so sore aboute hir herte,
+968	WIFE	That nedely som word hir moste asterte;
+969	WIFE	And sith she dorste telle it to no man,
+970	WIFE	Doun to a mareys faste by she ran;
+971	WIFE	Til she came there, hir herte was a-fyre,
+972	WIFE	And, as a bitore bombleth in the myre,
+973	WIFE	She leyde hir mouth un-to the water doun:
+974	WIFE	‘Biwreye me nat, thou water, with thy soun,’
+975	WIFE	Quod she, ‘to thee I telle it, and namo;
+976	WIFE	Myn housbond hath longe asses eres two!
+977	WIFE	Now is myn herte all hool, now is it oute;
+978	WIFE	I mighte no lenger kepe it, out of doute,’
+979	WIFE	Heer may ye se, thogh we a tyme abyde,
+980	WIFE	Yet out it moot, we can no conseil hyde;
+981	WIFE	The remenant of the tale if ye wol here,
+982	WIFE	Redeth Ovyde, and ther ye may it lere.
+983	WIFE	This knight, of which my tale is specially,
+984	WIFE	Whan that he saugh he mighte nat come therby,
+985	WIFE	This is to seye, what wommen loven moost,
+986	WIFE	With-inne his brest ful sorweful was the goost;
+987	WIFE	But hoom he gooth, he mighte nat soiourne.
+988	WIFE	The day was come, that hoomward moste he tourne,
+989	WIFE	And in his wey it happed him to ryde,
+990	WIFE	In al this care, under a forest-syde,
+991	WIFE	Wher-as he saugh up-on a daunce go
+992	WIFE	Of ladies foure and twenty, and yet mo;
+993	WIFE	Toward the whiche daunce he drow ful yerne,
+994	WIFE	In hope that som wisdom sholde he lerne.
+995	WIFE	But certeinly, er he came fully there,
+996	WIFE	Vanisshed was this daunce, he niste where.
+997	WIFE	No creature saugh he that bar lyf,
+998	WIFE	Save on the grene he saugh sittinge a wyf;
+999	WIFE	A fouler wight ther may no man devyse.
+1000	WIFE	Agayn the knight this olde wyf gan ryse,
+1001	WIFE	And seyde, ‘sir knight, heer-forth ne lyth no wey.
+1002	WIFE	Tel me, what that ye seken, by your fey?
+1003	WIFE	Paraventure it may the bettre be;
+1004	WIFE	Thise olde folk can muchel thing,’ quod she.
+1005	WIFE	‘My leve mooder,’ quod this knight certeyn,
+1006	WIFE	‘I nam but deed, but-if that I can seyn
+1007	WIFE	What thing it is that wommen most desyre;
+1008	WIFE	Coude ye me wisse, I wolde wel quyte your hyre.’
+1009	WIFE	‘Plighte me thy trouthe, heer in myn hand,’ quod she,
+1010	WIFE	‘The nexte thing that I requere thee,
+1011	WIFE	Thou shalt it do, if it lye in thy might;
+1012	WIFE	And I wol telle it yow er it be night.’
+1013	WIFE	‘Have heer my trouthe,’ quod the knight, ‘I grante.’
+1014	WIFE	‘Thanne,’ quod she, ‘I dar me wel avante,
+1015	WIFE	Thy lyf is sauf, for I wol stonde therby,
+1016	WIFE	Up-on my lyf, the queen wol seye as I.
+1017	WIFE	Lat see which is the proudeste of hem alle,
+1018	WIFE	That wereth on a coverchief or a calle,
+1019	WIFE	That dar seye nay, of that I shal thee teche;
+1020	WIFE	Lat us go forth with-outen lenger speche.’
+1021	WIFE	Tho rouned she a pistel in his ere,
+1022	WIFE	And bad him to be glad, and have no fere.
+1023	WIFE	Whan they be comen to the court, this knight
+1024	WIFE	Seyde, ‘he had holde his day, as he hadde hight,
+1025	WIFE	And redy was his answere,’ as he sayde.
+1026	WIFE	Ful many a noble wyf, and many a mayde,
+1027	WIFE	And many a widwe, for that they ben wyse,
+1028	WIFE	The quene hir-self sittinge as a Iustyse,
+1029	WIFE	Assembled been, his answere for to here;
+1030	WIFE	And afterward this knight was bode appere.
+1031	WIFE	To every wight comanded was silence,
+1032	WIFE	And that the knight sholde telle in audience,
+1033	WIFE	What thing that worldly wommen loven best.
+1034	WIFE	This knight ne stood nat stille as doth a best,
+1035	WIFE	But to his questioun anon answerde
+1036	WIFE	With manly voys, that al the court it herde:
+1037	WIFE	‘My lige lady, generally,’ quod he,
+1038	WIFE	‘Wommen desyren to have sovereyntee
+1039	WIFE	As wel over hir housbond as hir love,
+1040	WIFE	And for to been in maistrie him above;
+1041	WIFE	This is your moste desyr, thogh ye me kille,
+1042	WIFE	Doth as yow list, I am heer at your wille.’
+1043	WIFE	In al the court ne was ther wyf ne mayde,
+1044	WIFE	Ne widwe, that contraried that he sayde,
+1045	WIFE	But seyden, ‘he was worthy han his lyf.’
+1046	WIFE	And with that word up stirte the olde wyf,
+1047	WIFE	Which that the knight saugh sittinge in the grene:
+1048	WIFE	‘Mercy,’ quod she, ‘my sovereyn lady quene!
+1049	WIFE	Er that your court departe, do me right.
+1050	WIFE	I taughte this answere un-to the knight;
+1051	WIFE	For which he plighte me his trouthe there,
+1052	WIFE	The firste thing I wolde of him requere,
+1053	WIFE	He wolde it do, if it lay in his might.
+1054	WIFE	Bifore the court than preye I thee, sir knight,’
+1055	WIFE	Quod she, ‘that thou me take un-to thy wyf;
+1056	WIFE	For wel thou wost that I have kept thy lyf.
+1057	WIFE	If I sey fals, sey nay, up-on thy fey!’
+1058	WIFE	This knight answerde, ‘allas! and weylawey!
+1059	WIFE	I woot right wel that swich was my biheste.
+1060	WIFE	For goddes love, as chees a newe requeste;
+1061	WIFE	Tak al my good, and lat my body go.’
+1062	WIFE	‘Nay than,’ quod she, ‘I shrewe us bothe two!
+1063	WIFE	For thogh that I be foul, and old, and pore,
+1064	WIFE	I nolde for al the metal, ne for ore,
+1065	WIFE	That under erthe is grave, or lyth above,
+1066	WIFE	But-if thy wyf I were, and eek thy love.’
+1067	WIFE	‘My love?’ quod he; ‘nay, my dampnacioun!
+1068	WIFE	Allas! that any of my nacioun
+1069	WIFE	Sholde ever so foule disparaged be!’
+1070	WIFE	But al for noght, the ende is this, that he
+1071	WIFE	Constreyned was, he nedes moste hir wedde;
+1072	WIFE	And taketh his olde wyf, and gooth to bedde.
+1073	WIFE	Now wolden som men seye, paraventure,
+1074	WIFE	That, for my necligence, I do no cure
+1075	WIFE	To tellen yow the Ioye and al tharray
+1076	WIFE	That at the feste was that ilke day.
+1077	WIFE	To whiche thing shortly answere I shal;
+1078	WIFE	I seye, ther nas no Ioye ne feste at al,
+1079	WIFE	Ther nas but hevinesse and muche sorwe;
+1080	WIFE	For prively he wedded hir on a morwe,
+1081	WIFE	And al day after hidde him as an oule;
+1082	WIFE	So wo was him, his wyf looked so foule.
+1083	WIFE	Greet was the wo the knight hadde in his thoght,
+1084	WIFE	Whan he was with his wyf a-bedde y-broght;
+1085	WIFE	He walweth, and he turneth to and fro.
+1086	WIFE	His olde wyf lay smylinge evermo,
+1087	WIFE	And seyde, ‘o dere housbond, _benedicite_!
+1088	WIFE	Fareth every knight thus with his wyf as ye?
+1089	WIFE	Is this the lawe of king Arthures hous?
+1090	WIFE	Is every knight of his so dangerous?
+1091	WIFE	I am your owene love and eek your wyf;
+1092	WIFE	I am she, which that saved hath your lyf;
+1093	WIFE	And certes, yet dide I yow never unright;
+1094	WIFE	Why fare ye thus with me this firste night?
+1095	WIFE	Ye faren lyk a man had lost his wit;
+1096	WIFE	What is my gilt? for goddes love, tel me it,
+1097	WIFE	And it shal been amended, if I may.’
+1098	WIFE	‘Amended?’ quod this knight, ‘allas! nay, nay!
+1099	WIFE	It wol nat been amended never mo!
+1100	WIFE	Thou art so loothly, and so old also,
+1101	WIFE	And ther-to comen of so lowe a kinde,
+1102	WIFE	That litel wonder is, thogh I walwe and winde.
+1103	WIFE	So wolde god myn herte wolde breste!’
+1104	WIFE	‘Now, sire,’ quod she, ‘I coude amende al this,
+1105	WIFE	If that me liste, er it were dayes three,
+1106	WIFE	So wel ye mighte here yow un-to me.
+1107	WIFE	But for ye speken of swich gentillesse
+1110	WIFE	As is descended out of old richesse,
+1111	WIFE	That therfore sholden ye be gentil men,
+1112	WIFE	Swich arrogance is nat worth an hen.
+1113	WIFE	Loke who that is most vertuous alway,
+1114	WIFE	Privee and apert, and most entendeth ay
+1115	WIFE	To do the gentil dedes that he can,
+1116	WIFE	And tak him for the grettest gentil man.
+1117	WIFE	Crist wol, we clayme of him our gentillesse,
+1118	WIFE	Nat of our eldres for hir old richesse.
+1119	WIFE	For thogh they yeve us al hir heritage,
+1120	WIFE	For which we clayme to been of heigh parage,
+1121	WIFE	Yet may they nat biquethe, for no-thing,
+1122	WIFE	To noon of us hir vertuous living,
+1123	WIFE	That made hem gentil men y-called be;
+1124	WIFE	And bad us folwen hem in swich degree.
+1125	WIFE	Wel can the wyse poete of Florence,
+1126	WIFE	That highte Dant, speken in this sentence;
+1127	WIFE	Lo in swich maner rym is Dantes tale:
+1128	WIFE	“Ful selde up ryseth by his branches smale
+1129	WIFE	Prowesse of man, for god, of his goodnesse,
+1130	WIFE	Wol that of him we clayme our gentillesse;”
+1131	WIFE	For of our eldres may we no-thing clayme
+1132	WIFE	But temporel thing, that man may hurte and mayme.
+1133	WIFE	Eek every wight wot this as wel as I,
+1134	WIFE	If gentillesse were planted naturelly
+1135	WIFE	Un-to a certeyn linage, doun the lyne,
+1136	WIFE	Privee ne apert, than wolde they never fyne
+1137	WIFE	To doon of gentillesse the faire offyce;
+1138	WIFE	They mighte do no vileinye or vyce.
+1139	WIFE	Tak fyr, and ber it in the derkeste hous
+1140	WIFE	Bitwix this and the mount of Caucasus,
+1141	WIFE	And lat men shette the dores and go thenne;
+1142	WIFE	Yet wol the fyr as faire lye and brenne,
+1143	WIFE	As twenty thousand men mighte it biholde;
+1144	WIFE	His office naturel ay wol it holde,
+1145	WIFE	Up peril of my lyf, til that it dye.
+1146	WIFE	Heer may ye see wel, how that genterye
+1147	WIFE	Is nat annexed to possessioun,
+1148	WIFE	Sith folk ne doon hir operacioun
+1149	WIFE	Alwey, as dooth the fyr, lo! in his kinde.
+1150	WIFE	For, god it woot, men may wel often finde
+1151	WIFE	A lordes sone do shame and vileinye;
+1152	WIFE	And he that wol han prys of his gentrye
+1153	WIFE	For he was boren of a gentil hous,
+1154	WIFE	And hadde hise eldres noble and vertuous,
+1155	WIFE	And nil him-selven do no gentil dedis,
+1156	WIFE	Ne folwe his gentil auncestre that deed is,
+1157	WIFE	He nis nat gentil, be he duk or erl;
+1158	WIFE	For vileyns sinful dedes make a cherl.
+1159	WIFE	For gentillesse nis but renomee
+1160	WIFE	Of thyne auncestres, for hir heigh bountee,
+1161	WIFE	Which is a strange thing to thy persone.
+1162	WIFE	Thy gentillesse cometh fro god allone;
+1163	WIFE	Than comth our verray gentillesse of grace,
+1164	WIFE	It was no-thing biquethe us with our place.
+1165	WIFE	Thenketh how noble, as seith Valerius,
+1166	WIFE	Was thilke Tullius Hostilius,
+1167	WIFE	That out of povert roos to heigh noblesse.
+1168	WIFE	Redeth Senek, and redeth eek Boëce,
+1169	WIFE	Ther shul ye seen expres that it no drede is,
+1170	WIFE	That he is gentil that doth gentil dedis;
+1171	WIFE	And therfore, leve housbond, I thus conclude,
+1172	WIFE	Al were it that myne auncestres were rude,
+1173	WIFE	Yet may the hye god, and so hope I,
+1174	WIFE	Grante me grace to liven vertuously.
+1175	WIFE	Thanne am I gentil, whan that I biginne
+1176	WIFE	To liven vertuously and weyve sinne.
+1177	WIFE	And ther-as ye of povert me repreve,
+1178	WIFE	The hye god, on whom that we bileve,
+1179	WIFE	In wilful povert chees to live his lyf.
+1180	WIFE	And certes every man, mayden, or wyf,
+1181	WIFE	May understonde that Iesus, hevene king,
+1182	WIFE	Ne wolde nat chese a vicious living.
+1183	WIFE	Glad povert is an honest thing, certeyn;
+1184	WIFE	This wol Senek and othere clerkes seyn.
+1185	WIFE	Who-so that halt him payd of his poverte,
+1186	WIFE	I holde him riche, al hadde he nat a sherte.
+1187	WIFE	He that coveyteth is a povre wight,
+1188	WIFE	For he wolde han that is nat in his might.
+1189	WIFE	But he that noght hath, ne coveyteth have,
+1190	WIFE	Is riche, al-though ye holde him but a knave.
+1191	WIFE	Verray povert, it singeth proprely;
+1192	WIFE	Iuvenal seith of povert merily:
+1193	WIFE	“The povre man, whan he goth by the weye,
+1194	WIFE	Bifore the theves he may singe and pleye.”
+1195	WIFE	Povert is hateful good, and, as I gesse,
+1196	WIFE	A ful greet bringer out of bisinesse;
+1197	WIFE	A greet amender eek of sapience
+1198	WIFE	To him that taketh it in pacience.
+1199	WIFE	Povert is this, al-though it seme elenge:
+1200	WIFE	Possessioun, that no wight wol chalenge.
+1201	WIFE	Povert ful ofte, whan a man is lowe,
+1202	WIFE	Maketh his god and eek him-self to knowe.
+1203	WIFE	Povert a spectacle is, as thinketh me,
+1204	WIFE	Thurgh which he may his verray frendes see.
+1205	WIFE	And therfore, sire, sin that I noght yow greve,
+1206	WIFE	Of my povert na-more ye me repreve.
+1207	WIFE	Now, sire, of elde ye repreve me;
+1208	WIFE	And certes, sire, thogh noon auctoritee
+1209	WIFE	Were in no book, ye gentils of honour
+1210	WIFE	Seyn that men sholde an old wight doon favour,
+1211	WIFE	And clepe him fader, for your gentillesse;
+1212	WIFE	And auctours shal I finden, as I gesse.
+1213	WIFE	Now ther ye seye, that I am foul and old,
+1214	WIFE	Than drede you noght to been a cokewold;
+1215	WIFE	For filthe and elde, al-so moot I thee,
+1216	WIFE	Been grete wardeyns up-on chastitee.
+1217	WIFE	But nathelees, sin I knowe your delyt,
+1218	WIFE	I shal fulfille your worldly appetyt.
+1219	WIFE	Chese now,’ quod she, ‘oon of thise thinges tweye,
+1220	WIFE	To han me foul and old til that I deye,
+1221	WIFE	And be to yow a trewe humble wyf,
+1222	WIFE	And never yow displese in al my lyf,
+1223	WIFE	Or elles ye wol han me yong and fair,
+1224	WIFE	And take your aventure of the repair
+1225	WIFE	That shal be to your hous, by-cause of me,
+1226	WIFE	Or in som other place, may wel be.
+1227	WIFE	Now chese your-selven, whether that yow lyketh.’
+1228	WIFE	This knight avyseth him and sore syketh,
+1229	WIFE	But atte laste he seyde in this manere,
+1230	WIFE	‘My lady and my love, and wyf so dere,
+1231	WIFE	I put me in your wyse governance;
+1232	WIFE	Cheseth your-self, which may be most plesance,
+1233	WIFE	And most honour to yow and me also.
+1234	WIFE	I do no fors the whether of the two;
+1235	WIFE	For as yow lyketh, it suffiseth me.’
+1236	WIFE	‘Thanne have I gete of yow maistrye,’ quod she,
+1237	WIFE	‘Sin I may chese, and governe as me lest?’
+1238	WIFE	‘Kis me,’ quod she, ‘we be no lenger wrothe;
+1240	WIFE	For, by my trouthe, I wol be to yow bothe,
+1241	WIFE	This is to seyn, ye, bothe fair and good.
+1242	WIFE	I prey to god that I mot sterven wood,
+1243	WIFE	But I to yow be al-so good and trewe
+1244	WIFE	As ever was wyf, sin that the world was newe.
+1245	WIFE	And, but I be to-morn as fair to sene
+1246	WIFE	As any lady, emperyce, or quene,
+1247	WIFE	That is bitwixe the est and eke the west,
+1248	WIFE	Doth with my lyf and deeth right as yow lest.
+1249	WIFE	Cast up the curtin, loke how that it is.’
+1250	WIFE	And whan the knight saugh verraily al this,
+1251	WIFE	That she so fair was, and so yong ther-to,
+1252	WIFE	For Ioye he hente hir in his armes two,
+1253	WIFE	His herte bathed in a bath of blisse;
+1254	WIFE	A thousand tyme a-rewe he gan hir kisse.
+1255	WIFE	And she obeyed him in every thing
+1256	WIFE	That mighte doon him plesance or lyking.
+1257	WIFE	And thus they live, un-to hir lyves ende,
+1258	WIFE	In parfit Ioye; and Iesu Crist us sende
+1259	WIFE	Housbondes meke, yonge, and fresshe a-bedde,
+1260	WIFE	And grace toverbyde hem that we wedde.
+1261	WIFE	And eek I preye Iesu shorte hir lyves
+1262	WIFE	That wol nat be governed by hir wyves;
+1263	WIFE	And olde and angry nigardes of dispence,
+1264	WIFE	God sende hem sone verray pestilence.
+## Here endeth the Wyves Tale of Bathe

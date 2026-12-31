@@ -1,0 +1,2904 @@
+# Shakespeare, The Taming of the Shrew; Globe edition, ed. W. G. Clark and W. Aldis Wright, from the Perseus Digital Library (perseus.tufts.edu); Globe line numbers; opened 31 December 2026
+0.0.1		Persons in the Induction. A Lord CHRISTOPHER SLY a tinker Hostess Page Players Huntsmen Messenger Servant First Servant Second Servant Third Servant BAPTISTA a rich gentleman of Padua VINCENTIO an old gentleman of Pisa LUCENTIO son to Vincentio, in love with Bianca PETRUCHIO a gentleman of Verona, a suitor to Katharina suitors to Bianca. GREMIO HORTENSIO servants to Lucentio. TRANIO BIONDELLO servants to Petruchio. GRUMIO CURTIS Nathaniel Philip Joseph Nicholas A Pedant daughters to Baptista. KATHARINA the shrew BIANCA Widow minor characters All Tailor Haberdasher and Servants attending on Baptista and Petruchio
+0.0.sd		[Padua, and Petruchio's country house.]
+0.1.sd		[Before an alehouse on a heath.]
+0.1.sd		[Enter HOSTESS and SLY.]
+0.1.1	SLY	I'll pheeze you, in faith.
+0.1.2	HOST	A pair of stocks, you rogue!
+0.1.3	SLY	Ye are a baggage: the Slys are no
+0.1.4	SLY	rogues; look in the chronicles; we came in
+0.1.5	SLY	with Richard Conqueror. Therefore paucas
+0.1.6	SLY	pallabris; let the world slide: sessa!
+0.1.7	HOST	You will not pay for the glasses you
+0.1.8	HOST	have burst?
+0.1.9	SLY	No, not a denier. Go by, Jeronimy:
+0.1.10	SLY	go to thy cold bed, and warm thee.
+0.1.11	HOST	I know my remedy; I must go fetch
+0.1.12	HOST	the third-borough.
+0.1.sd		[Exit.]
+0.1.13	SLY	Third, fourth, or fifth borough, I'll
+0.1.14	SLY	answer him by law: I'll not budge an inch,
+0.1.15	SLY	boy: let him come, and kindly.
+0.1.sd		[Falls asleep.]
+0.1.sd		[Horns winded.]
+0.1.sd		[Enter a LORD from hunting, with his train.]
+0.1.16	LORD	Huntsman, I charge thee, tender well my hounds:
+0.1.17	LORD	Brach Merriman, the poor cur is emboss'd;
+0.1.18	LORD	And couple Clowder with the deep-mouth'd brach.
+0.1.19	LORD	Saw'st thou not, boy, how Silver made it good
+0.1.20	LORD	At the hedge-corner, in the coldest fault?
+0.1.21	LORD	I would not lose the dog for twenty pound.
+0.1.22	FIRST HUN	Why, Belman is as good as he, my lord;
+0.1.23	FIRST HUN	He cried upon it at the merest loss
+0.1.24	FIRST HUN	And twice to-day pick'd out the dullest scent:
+0.1.25	FIRST HUN	Trust me, I take him for the better dog.
+0.1.26	LORD	Thou art a fool: if Echo were as fleet,
+0.1.27	LORD	I would esteem him worth a dozen such.
+0.1.28	LORD	But sup them well and look unto them all:
+0.1.29	LORD	To-morrow I intend to hunt again.
+0.1.30	FIRST HUN	I will, my lord.
+0.1.31	LORD	What's here? one dead, or drunk? See, doth he breathe?
+0.1.32	SEC. HUN	He breathes, my lord. Were he not warm'd with ale,
+0.1.33	SEC. HUN	This were a bed but cold to sleep so soundly.
+0.1.34	LORD	O monstrous beast! how like a swine he lies!
+0.1.35	LORD	Grim death, how foul and loathsome is thine image!
+0.1.36	LORD	Sirs, I will practise on this drunken man.
+0.1.37	LORD	What think you, if he were convey'd to bed,
+0.1.38	LORD	Wrapp'd in sweet clothes, rings out upon his fingers,
+0.1.39	LORD	A most delicious banquet by his bed.
+0.1.40	LORD	And brave attendants near him when he wakes,
+0.1.41	LORD	Would not the beggar then forget himself?
+0.1.42	FIRST HUN	Believe me, lord, I think he cannot choose.
+0.1.43	SEC. HUN	It would seem strange unto him when he waked.
+0.1.44	LORD	Even as a flattering dream or worthless fancy.
+0.1.45	LORD	Then take him up and manage well the jest:
+0.1.46	LORD	Carry him gently to my fairest chamber
+0.1.47	LORD	And hang it round with all my wanton pictures:
+0.1.48	LORD	Balm his foul head in warm distilled waters
+0.1.49	LORD	And burn sweet wood to make the lodging sweet:
+0.1.50	LORD	Procure me music ready when he wakes,
+0.1.51	LORD	To make a dulcet and a heavenly sound;
+0.1.52	LORD	And if he chance to speak, be ready straight
+0.1.53	LORD	And with a low submissive reverence
+0.1.54	LORD	Say 'What is it your honour will command?'
+0.1.55	LORD	Let one attend him with a silver basin
+0.1.56	LORD	Full of rose-water and bestrew'd with flowers;
+0.1.57	LORD	Another bear the ewer, the third a diaper,
+0.1.58	LORD	And say 'Will't please you lordship cool your hands?'
+0.1.59	LORD	Some one be ready with a costly suit
+0.1.60	LORD	And ask him what apparel he will wear;
+0.1.61	LORD	Another tell him of his hounds and horse,
+0.1.62	LORD	And that his lady mourns at his disease:
+0.1.63	LORD	Persuade him that he hath been lunatic;
+0.1.64	LORD	And when he says he is, say that he dreams,
+0.1.65	LORD	For he is nothing but a mighty lord.
+0.1.66	LORD	This do and do it kindly, gentle sirs:
+0.1.67	LORD	It will be pastime passing excellent,
+0.1.68	LORD	If it be husbanded with modesty.
+0.1.69	FIRST HUN	My lord, I warrant you we will play our part,
+0.1.70	FIRST HUN	As he shall think by our true diligence
+0.1.71	FIRST HUN	He is no less than what we say he is.
+0.1.72	LORD	Take him up gently and to bed with him;
+0.1.73	LORD	And each one to his office when he wakes.
+0.1.sd		[Some bear out Sly. A trumpet sounds.]
+0.1.74	LORD	Sirrah, go see what trumpet 'tis that sounds:
+0.1.sd		[Exit Servingman.]
+0.1.75	LORD	Belike, some noble gentleman that means,
+0.1.76	LORD	Travelling some journey, to repose him here.
+0.1.sd		[Re-enter Servingman.]
+0.1.77	LORD	How now! who is it?
+0.1.77	SERV	An't please your honour, players
+0.1.78	SERV	That offer service to your lordship.
+0.1.78	LORD	Bid them come near.
+0.1.sd		[Enter Players.]
+0.1.79	LORD	Now, fellows, you are welcome.
+0.1.80	PLAYERS	We thank your honour.
+0.1.81	LORD	Do you intend to stay with me tonight?
+0.1.82	A PLAYER	So please your lordship to accept our duty.
+0.1.83	LORD	With all my heart. This fellow I remember,
+0.1.84	LORD	Since once he play'd a farmer's eldest son:
+0.1.85	LORD	'Twas where you woo'd the gentlewoman so well:
+0.1.86	LORD	I have forgot your name; but, sure, that part
+0.1.87	LORD	Was aptly fitted and naturally perform'd.
+0.1.88	A PLAYER	I think 'twas Soto that your honour means.
+0.1.89	LORD	'Tis very true: thou didst it excellent.
+0.1.90	LORD	Well, you are come to me in happy time;
+0.1.91	LORD	The rather for I have some sport in hand
+0.1.92	LORD	Wherein your cunning can assist me much.
+0.1.93	LORD	There is a lord will hear you play to-night:
+0.1.94	LORD	But I am doubtful of your modesties;
+0.1.95	LORD	Lest over-eyeing of his odd behaviour,--
+0.1.96	LORD	For yet his honour never heard a play--
+0.1.97	LORD	You break into some merry passion
+0.1.98	LORD	And so offend him; for I tell you, sirs,
+0.1.99	LORD	If you should smile he grows impatient.
+0.1.100	A PLAYER	Fear not, my lord: we can contain ourselves,
+0.1.101	A PLAYER	Were he the veriest antic in the world.
+0.1.102	LORD	Go, sirrah, take them to the buttery,
+0.1.103	LORD	And give them friendly welcome every one:
+0.1.104	LORD	Let them want nothing that my house affords.
+0.1.sd		[Exit one with the Players.]
+0.1.105	LORD	Sirrah, go you to Barthol'mew my page,
+0.1.106	LORD	And see him dress'd in all suits like a lady:
+0.1.107	LORD	That done, conduct him to the drunkard's chamber;
+0.1.108	LORD	And call him 'madam,' do him obeisance.
+0.1.109	LORD	Tell him from me, as he will win my love,
+0.1.110	LORD	He bear himself with honorable action,
+0.1.111	LORD	Such as he hath observed in noble ladies
+0.1.112	LORD	Unto their lords, by them accomplished:
+0.1.113	LORD	Such duty to the drunkard let him do
+0.1.114	LORD	With soft low tongue and lowly courtesy,
+0.1.115	LORD	And say 'What is't your honour will command,
+0.1.116	LORD	Wherein your lady and your humble wife
+0.1.117	LORD	May show her duty and make known her love?'
+0.1.118	LORD	And then with kind embracements, tempting kisses,
+0.1.119	LORD	And with declining head into his bosom,
+0.1.120	LORD	Bid him shed tears, as being overjoy'd
+0.1.121	LORD	To see her noble lord restored to health,
+0.1.122	LORD	Who for this seven years hath esteemed him
+0.1.123	LORD	No better than a poor and loathsome beggar:
+0.1.124	LORD	And if the boy have not a woman's gift
+0.1.125	LORD	To rain a shower of commanded tears,
+0.1.126	LORD	An onion will do well for such a shift,
+0.1.127	LORD	Which in a napkin being close convey'd
+0.1.128	LORD	Shall in despite enforce a watery eye.
+0.1.129	LORD	See this dispatch'd with all the haste thou canst:
+0.1.130	LORD	Anon I'll give thee more instructions.
+0.1.sd		[Exit a Servingman.]
+0.1.131	LORD	I know the boy will well usurp the grace,
+0.1.132	LORD	Voice, gait and action of a gentlewoman:
+0.1.133	LORD	I long to hear him call the drunkard husband,
+0.1.134	LORD	And how my men will stay themselves from laughter
+0.1.135	LORD	When they do homage to this simple peasant.
+0.1.136	LORD	I'll in to counsel them; haply my presence
+0.1.137	LORD	May well abate the over-merry spleen
+0.1.138	LORD	Which otherwise would grow into extremes.
+0.1.sd		[Exeunt.]
+0.2.sd		[A bedchamber in the LORD's house.]
+0.2.sd		[Enter aloft SLY, with Attendants; some with apparel, others with basin and ewer and other appurtenances; and Lord.]
+0.2.1	SLY	For God's sake, a pot of small ale.
+0.2.2	FIRST SERV	Will't please your lordship drink a cup of sack?
+0.2.3	SEC. SERV	Will't please your honour taste of these conserves?
+0.2.4	THIRD SERV	What raiment will your honour wear to-day?
+0.2.5	SLY	I am Christophero Sly; call not me
+0.2.6	SLY	'honor' nor 'lordship:' I ne'er drank sack in
+0.2.7	SLY	my life; and if you give me any conserves,
+0.2.8	SLY	give me conserves of beef: ne'er ask me what
+0.2.9	SLY	raiment I'll wear; for I have no more doublets
+0.2.10	SLY	than backs, no more stockings than legs, nor
+0.2.11	SLY	no more shoes than feet; nay, sometime more
+0.2.12	SLY	feet than shoes, or such shoes as my toes look
+0.2.13	SLY	through the over-leather.
+0.2.14	LORD	Heaven cease this idle humour in your honour!
+0.2.15	LORD	O, that a mighty man of such descent,
+0.2.16	LORD	Of such possessions and so high esteem,
+0.2.17	LORD	Should be infused with so foul a spirit!
+0.2.18	SLY	What, would you make me mad? Am
+0.2.19	SLY	not I Christopher Sly, old Sly's son of Burton-
+0.2.20	SLY	heath, by birth a pedlar, by education a card-
+0.2.21	SLY	maker, by transmutation a bear-herd, and now,
+0.2.22	SLY	by present profession a tinker? Ask Marian
+0.2.23	SLY	Hacket, the fat ale-wife of Wincot, if she know
+0.2.24	SLY	me not: if she say I am not fourteen pence on
+0.2.25	SLY	the score for sheer ale, score me up for the
+0.2.26	SLY	lyingest knave in Christendom. What! I am
+0.2.27	SLY	not bestraught: here's--
+0.2.28	THIRD SERV	O, this it is that makes your lady mourn!
+0.2.29	SEC. SERV	O, this is it that makes your servants droop!
+0.2.30	LORD	Hence comes it that your kindred shuns your house,
+0.2.31	LORD	As beaten hence by your strange lunacy.
+0.2.32	LORD	O noble lord, bethink thee of thy birth,
+0.2.33	LORD	Call home thy ancient thoughts from banishment
+0.2.34	LORD	And banish hence these abject lowly dreams.
+0.2.35	LORD	Look how thy servants do attend on thee,
+0.2.36	LORD	Each in his office ready at thy beck.
+0.2.37	LORD	Wilt thou have music? hark! Apollo plays,
+0.2.sd		[Music.]
+0.2.38	LORD	And twenty caged nightingales do sing:
+0.2.39	LORD	Or wilt thou sleep? we'll have thee to a couch
+0.2.40	LORD	Softer and sweeter than the lustful bed
+0.2.41	LORD	On purpose trimm'd up for Semiramis.
+0.2.42	LORD	Say thou wilt walk; we will bestrew the ground:
+0.2.43	LORD	Or wilt thou ride? thy horses shall be trapp'd,
+0.2.44	LORD	Their harness studded all with gold and pearl.
+0.2.45	LORD	Dost thou love hawking? thou hast hawks will soar
+0.2.46	LORD	Above the morning lark: or wilt thou hunt?
+0.2.47	LORD	Thy hounds shall make the welkin answer them
+0.2.48	LORD	And fetch shrill echoes from the hollow earth.
+0.2.49	FIRST SERV	Say thou wilt course; thy greyhounds are as swift
+0.2.50	FIRST SERV	As breathed stags, ay, fleeter than the roe.
+0.2.51	SEC. SERV	Dost thou love pictures? we will fetch thee straight
+0.2.52	SEC. SERV	Adonis painted by the running brook,
+0.2.53	SEC. SERV	And Cytherea all in sedges hid,
+0.2.54	SEC. SERV	Which seem to move and wanton with her breath,
+0.2.55	SEC. SERV	Even as the waving sedges play with wind.
+0.2.56	LORD	We'll show thee Io as she was a maid,
+0.2.57	LORD	And how she was beguiled and surprised,
+0.2.58	LORD	As lively painted as the deed was done.
+0.2.59	THIRD SERV	Or Daphne roaming through a thorny wood,
+0.2.60	THIRD SERV	Scratching her legs that one shall swear she bleeds,
+0.2.61	THIRD SERV	And at that sight shall sad Apollo weep,
+0.2.62	THIRD SERV	So workmanly the blood and tears are drawn.
+0.2.63	LORD	Thou art a lord and nothing but a lord:
+0.2.64	LORD	Thou hast a lady far more beautiful
+0.2.65	LORD	Than any woman in this waning age.
+0.2.66	FIRST SERV	And till the tears that she hath shed for thee
+0.2.67	FIRST SERV	Like envious floods o'er-run her lovely face,
+0.2.68	FIRST SERV	She was the fairest creature in the world;
+0.2.69	FIRST SERV	And yet she is inferior to none.
+0.2.70	SLY	Am I a lord? and have I such a lady?
+0.2.71	SLY	Or do I dream? or have I dream'd till now?
+0.2.72	SLY	I do not sleep: I see, I hear, I speak;
+0.2.73	SLY	I smell sweet savours and I feel soft things:
+0.2.74	SLY	Upon my life, I am a lord indeed
+0.2.75	SLY	And not a tinker nor Christophero Sly.
+0.2.76	SLY	Well, bring our lady hither to our sight;
+0.2.77	SLY	And once again, a pot o' the smallest ale.
+0.2.78	SEC. SERV	Will't please your mightiness to wash your hands?
+0.2.79	SEC. SERV	O, how we joy to see your wit restored!
+0.2.80	SEC. SERV	O, that once more you knew but what you are!
+0.2.81	SEC. SERV	These fifteen years you have been in a dream;
+0.2.82	SEC. SERV	Or when you waked, so waked as if you slept.
+0.2.83	SLY	These fifteen years! by my fay, a goodly nap.
+0.2.84	SLY	But did I never speak of all that time?
+0.2.85	FIRST SERV	O, yes, my lord, but very idle words:
+0.2.86	FIRST SERV	For though you lay here in this goodly chamber,
+0.2.87	FIRST SERV	Yet would you say ye were beaten out of door;
+0.2.88	FIRST SERV	And rail upon the hostess of the house;
+0.2.89	FIRST SERV	And say you would present her at the leet,
+0.2.90	FIRST SERV	Because she brought stone jugs and no seal'd quarts:
+0.2.91	FIRST SERV	Sometimes you would call out for Cicely Hacket.
+0.2.92	SLY	Ay, the woman's maid of the house.
+0.2.93	THIRD SERV	Why, sir, you know no house nor no such maid,
+0.2.94	THIRD SERV	Nor no such men as you have reckon'd up,
+0.2.95	THIRD SERV	As Stephen Sly and old John Naps of Greece
+0.2.96	THIRD SERV	And Peer Turph and Henry Pimpernell
+0.2.97	THIRD SERV	And twenty more such names and men as these
+0.2.98	THIRD SERV	Which never were nor no man ever saw.
+0.2.99	SLY	Now Lord be thanked for my good amends!
+0.2.100	ALL	Amen.
+0.2.101	SLY	I thank thee: thou shalt not lose by it.
+0.2.sd		[Enter the Page as a lady, with attendants.]
+0.2.102	PAGE	How fares my noble lord?
+0.2.103	SLY	Marry, I fare well; for here is cheer enough.
+0.2.104	SLY	Where is my wife?
+0.2.105	PAGE	Here, noble lord: what is thy will with her?
+0.2.106	SLY	Are you my wife and will not call me husband?
+0.2.107	SLY	My men should call me 'lord:' I am your good-man.
+0.2.108	PAGE	My husband and my lord, my lord and husband;
+0.2.109	PAGE	I am your wife in all obedience.
+0.2.110	SLY	I know it well. What must I call her?
+0.2.111	LORD	Madam.
+0.2.112	SLY	Al'ce madam, or Joan madam?
+0.2.113	LORD	'Madam,' and nothing else: so lords call ladies.
+0.2.114	SLY	Madam wife, they say that I have dream'd
+0.2.115	SLY	And slept above some fifteen year or more.
+0.2.116	PAGE	Ay, and the time seems thirty unto me,
+0.2.117	PAGE	Being all this time abandon'd from your bed.
+0.2.118	SLY	'Tis much. Servants, leave me and her alone.
+0.2.119	SLY	Madam, undress you and come now to bed.
+0.2.120	PAGE	Thrice-noble lord, let me entreat of you
+0.2.121	PAGE	To pardon me yet for a night or two,
+0.2.122	PAGE	Or, if not so, until the sun be set:
+0.2.123	PAGE	For your physicians have expressly charged,
+0.2.124	PAGE	In peril to incur your former malady,
+0.2.125	PAGE	That I should yet absent me from your bed:
+0.2.126	PAGE	I hope this reason stands for my excuse.
+0.2.127	SLY	Ay, it stands so that I may hardly
+0.2.128	SLY	tarry so long. But I would be loath to fall into
+0.2.129	SLY	my dreams again: I will therefore tarry in despite
+0.2.130	SLY	of the flesh and the blood.
+0.2.sd		[Enter a Messenger.]
+0.2.131	MESS	Your honour's players, hearing your amendment,
+0.2.132	MESS	Are come to play a pleasant comedy;
+0.2.133	MESS	For so your doctors hold it very meet,
+0.2.134	MESS	Seeing too much sadness hath congeal'd your blood,
+0.2.135	MESS	And melancholy is the nurse of frenzy:
+0.2.136	MESS	Therefore they thought it good you hear a play
+0.2.137	MESS	And frame your mind to mirth and merriment,
+0.2.138	MESS	Which bars a thousand harms and lengthens life.
+0.2.139	SLY	Marry, I will, let them play it. Is not a
+0.2.140	SLY	comonty a Christmas gambold or a tumbling--
+0.2.141	SLY	trick?
+0.2.141	PAGE	No, my good lord; it is more pleasing stuff.
+0.2.142	SLY	What, household stuff?
+0.2.143	PAGE	It is a kind of history.
+0.2.144	SLY	Well, we'll see't. Come, madam wife,
+0.2.145	SLY	sit by my side and let the world slip: we shall
+0.2.146	SLY	ne'er be younger.
+0.2.sd		[Flourish.]
+
+## Act 1, Scene 1
+1.1.sd		[Padua. A public place.]
+1.1.sd		[Enter LUCENTIO and his man TRANIO.]
+1.1.1	LUC	Tranio, since for the great desire I had
+1.1.2	LUC	To see fair Padua, nursery of arts,
+1.1.3	LUC	I am arrived for fruitful Lombardy,
+1.1.4	LUC	The pleasant garden of great Italy;
+1.1.5	LUC	And by my father's love and leave am arm'd
+1.1.6	LUC	With his good will and thy good company,
+1.1.7	LUC	My trusty servant, well approved in all,
+1.1.8	LUC	Here let us breathe and haply institute
+1.1.9	LUC	A course of learning and ingenious studies.
+1.1.10	LUC	Pisa renown'd for grave citizens
+1.1.11	LUC	Gave me my being and my father first,
+1.1.12	LUC	A merchant of great traffic through the world.
+1.1.13	LUC	Vincentio, come of the Bentivolii.
+1.1.14	LUC	Vincentio's son brought up in Florence
+1.1.15	LUC	It shall become to serve all hopes conceived,
+1.1.16	LUC	To deck his fortune with his virtuous deeds:
+1.1.17	LUC	And therefore, Tranio, for the time I study,
+1.1.18	LUC	Virtue and that part of philosophy
+1.1.19	LUC	Will I apply that treats of happiness
+1.1.20	LUC	By virtue specially to be achieved.
+1.1.21	LUC	Tell me thy mind; for I have Pisa left
+1.1.22	LUC	And am to Padua come, as he that leaves
+1.1.23	LUC	A shallow plash to plunge him in the deep
+1.1.24	LUC	And with satiety seeks to quench his thirst.
+1.1.25	TRA	Mi perdonato, gentle master mine,
+1.1.26	TRA	I am in all affected as yourself;
+1.1.27	TRA	Glad that you thus continue your resolve
+1.1.28	TRA	To suck the sweets of sweet philosophy.
+1.1.29	TRA	Only, good master, while we do admire
+1.1.30	TRA	This virtue and this moral discipline,
+1.1.31	TRA	Let's be no stoics nor no stocks, I pray;
+1.1.32	TRA	Or so devote to Aristotle's checks
+1.1.33	TRA	As Ovid be an outcast quite abjured:
+1.1.34	TRA	Balk logic with acquaintance that you have
+1.1.35	TRA	And practise rhetoric in your common talk;
+1.1.36	TRA	Music and poesy use to quicken you;
+1.1.37	TRA	The mathematics and the metaphysics,
+1.1.38	TRA	Fall to them as you find your stomach serves you;
+1.1.39	TRA	No profit grows where is no pleasure ta'en:
+1.1.40	TRA	In brief, sir, study what you most affect.
+1.1.41	LUC	Gramercies, Tranio, well dost thou advise.
+1.1.42	LUC	If, Biondello, thou wert come ashore,
+1.1.43	LUC	We could at once put us in readiness,
+1.1.44	LUC	And take a lodging fit to entertain
+1.1.45	LUC	Such friends as time in Padua shall beget.
+1.1.46	LUC	But stay a while: what company is this?
+1.1.47	TRA	Master, some show to welcome us to town.
+1.1.sd		[Enter BAPTISTA, KATHARINA, BIANCA, GREMIO, and HORTENSIO. LUCENTIO and TRANIO stand by.]
+1.1.48	BAP	Gentlemen, importune me no farther,
+1.1.49	BAP	For how I firmly am resolved you know:
+1.1.50	BAP	That is, not to bestow my youngest daughter
+1.1.51	BAP	Before I have a husband for the elder:
+1.1.52	BAP	If either of you both love Katharina,
+1.1.53	BAP	Leave shall you have to court her at your pleasure.
+1.1.sd		[Aside]
+1.1.54	GRE	To cart her rather: she's too rough for me.
+1.1.55	GRE	There, there, Hortensio, will you any wife?
+1.1.56	KATH	I pray you, sir, is it your will
+1.1.57	KATH	To make a stale of me amongst these mates?
+1.1.58	HOR	Mates, maid! how mean you that? no mates for you,
+1.1.60	HOR	Unless you were of gentler, milder mould.
+1.1.61	KATH	I' faith, sir, you shall never need to fear:
+1.1.62	KATH	I wis it is not half way to her heart;
+1.1.63	KATH	But if it were, doubt not her care should be
+1.1.64	KATH	To comb your noddle with a three-legg'd stool
+1.1.65	KATH	And paint your face and use you like a fool.
+1.1.66	HOR	From all such devils, good Lord deliver us!
+1.1.67	GRE	And me too, good Lord!
+1.1.68	TRA	Hush, master! here's some good pastime toward:
+1.1.69	TRA	That wench is stark mad or wonderful froward.
+1.1.70	LUC	But in the other's silence do I see
+1.1.71	LUC	Maid's mild behaviour and sobriety.
+1.1.72	LUC	Peace, Tranio!
+1.1.73	TRA	Well said, master; mum! and gaze your fill.
+1.1.74	BAP	Gentlemen, that I may soon make good
+1.1.75	BAP	What I have said, Bianca, get you in
+1.1.76	BAP	And let it not displease thee, good Bianca,
+1.1.77	BAP	For I will love thee ne'er the less, my girl.
+1.1.78	KATH	A pretty peat! it is best
+1.1.79	KATH	Put finger in the eye, an she knew why.
+1.1.80	BIAN	Sister, content you in my discontent.
+1.1.81	BIAN	Sir, to your pleasure humbly I subscribe:
+1.1.82	BIAN	My books and instruments shall be my company,
+1.1.83	BIAN	On them to look and practise by myself.
+1.1.84	LUC	Hark, Tranio! thou may'st hear Minerva speak.
+1.1.85	HOR	Signior Baptista, will you be so strange?
+1.1.86	HOR	Sorry am I that our good will effects
+1.1.87	HOR	Bianca's grief.
+1.1.87	GRE	Why will you mew her up,
+1.1.88	GRE	Signior Baptista, for this fiend of hell,
+1.1.89	GRE	And make her bear the penance of her tongue?
+1.1.90	BAP	Gentlemen, content ye; I am resolved:
+1.1.91	BAP	Go in, Bianca:
+1.1.sd		[Exit Bianca.]
+1.1.92	BAP	And for I know she taketh most delight
+1.1.93	BAP	In music, instruments and poetry,
+1.1.94	BAP	Schoolmasters will I keep within my house,
+1.1.95	BAP	Fit to instruct her youth. If you, Hortensio,
+1.1.96	BAP	Or Signior Gremio, you, know any such,
+1.1.97	BAP	Prefer them hither; for to cunning men
+1.1.98	BAP	I will be very kind, and liberal
+1.1.99	BAP	To mine own children in good bringing up:
+1.1.100	BAP	And so farewell. Katharina, you may stay;
+1.1.101	BAP	For I have more to commune with Bianca.
+1.1.sd		[Exit.]
+1.1.102	KATH	Why, and I trust I may go too, may
+1.1.103	KATH	I not? What, shall I be appointed hours; as
+1.1.104	KATH	though, belike, I knew not what to take, and
+1.1.105	KATH	what to leave, ha?
+1.1.sd		[Exit.]
+1.1.106	GRE	You may go to the devil's dam: your
+1.1.107	GRE	gifts are so good, here's none will hold you.
+1.1.108	GRE	Their love is not so great, Hortensio, but we
+1.1.109	GRE	may blow our nails together, and fast it fairly
+1.1.110	GRE	out: our cake's dough on both sides. Farewell:
+1.1.111	GRE	yet, for the love I bear my sweet Bianca,
+1.1.112	GRE	if I can by any means light on a fit man to
+1.1.113	GRE	teach her that wherein she delights, I will wish
+1.1.114	GRE	him to her father.
+1.1.115	HOR	So will I, Signior Gremio; but a
+1.1.116	HOR	word, I pray. Though the nature of our quarrel
+1.1.117	HOR	yet never brooked parle, know now, upon
+1.1.118	HOR	advice, it toucheth us both, that we may yet
+1.1.119	HOR	again have access to our fair mistress and be
+1.1.120	HOR	happy rivals in Bianca's love, to labour and effect one thing specially.
+1.1.121	GRE	What's that, I pray?
+1.1.122	HOR	Marry, sir, to get a husband for her sister.
+1.1.123	GRE	A husband! a devil.
+1.1.124	HOR	I say, a husband.
+1.1.125	GRE	I say, a devil. Thinkest thou, Hortensio,
+1.1.126	GRE	though her father be very rich, any man
+1.1.127	GRE	is so very a fool to be married to hell?
+1.1.128	HOR	Tush, Gremio, though it pass your
+1.1.129	HOR	patience and mine to endure her loud alarums,
+1.1.130	HOR	why, man, there be good fellows in the world,
+1.1.131	HOR	an a man could light on them, would take her
+1.1.132	HOR	with all her faults, and money enough.
+1.1.133	GRE	I cannot tell; but I had as lief take
+1.1.134	GRE	her dowry with this condition, to be whipped
+1.1.135	GRE	at the high cross every morning.
+1.1.136	HOR	Faith, as you say, there's small choice
+1.1.137	HOR	in rotten apples. But come; since this bar in
+1.1.138	HOR	law makes us friends, it shall be so far forth
+1.1.139	HOR	friendly maintained till by helping Baptista's
+1.1.140	HOR	eldest daughter to a husband we set his youngest
+1.1.141	HOR	free for a husband, and then have to 't
+1.1.142	HOR	afresh. Sweet Bianca! Happy man be his dole!
+1.1.143	HOR	He that runs fastest gets the ring. How say you,
+1.1.144	HOR	Signior Gremio?
+1.1.145	GRE	I am agreed; and would have given
+1.1.146	GRE	him the best horse in Padua to begin his wooing
+1.1.147	GRE	that would thoroughly woo her, wed her
+1.1.148	GRE	and bed her and rid the house of her. Come
+1.1.150	GRE	on.
+1.1.sd		[Exeunt Gremio and Hortensio.]
+1.1.151	TRA	I pray, sir, tell me, is it possible
+1.1.152	TRA	That love should of a sudden take such hold?
+1.1.153	LUC	O Tranio, till I found it to be true,
+1.1.154	LUC	I never thought it possible or likely;
+1.1.155	LUC	But see, while idly I stood looking on,
+1.1.156	LUC	I found the effect of love in idleness:
+1.1.157	LUC	And now in plainness do confess to thee,
+1.1.158	LUC	That art to me as secret and as dear
+1.1.159	LUC	As Anna to the queen of Carthage was,
+1.1.160	LUC	Tranio, I burn, I pine, I perish, Tranio,
+1.1.161	LUC	If I achieve not this young modest girl.
+1.1.162	LUC	Counsel me, Tranio, for I know thou canst;
+1.1.163	LUC	Assist me, Tranio, for I know thou wilt.
+1.1.164	TRA	Master, it is no time to chide you now;
+1.1.165	TRA	Affection is not rated from the heart:
+1.1.166	TRA	If love have touch'd you, nought remains but so,
+1.1.167	TRA	'Redime te captum quam queas minimo.'
+1.1.168	LUC	Gramercies, lad, go forward; this contents:
+1.1.169	LUC	The rest will comfort, for thy counsel's sound.
+1.1.170	TRA	Master you look'd so longly on the maid,
+1.1.171	TRA	Perhaps you mark'd not what's the pith of all.
+1.1.172	LUC	O yes, I saw sweet beauty in her face,
+1.1.173	LUC	Such as the daughter of Agenor had,
+1.1.174	LUC	That made great Jove to humble him to her hand,
+1.1.175	LUC	When with his knees he kiss'd the Cretan strand.
+1.1.176	TRA	Saw you no more? mark'd you not how her sister
+1.1.177	TRA	Began to scold and raise up such a storm
+1.1.178	TRA	That mortal ears might hardly endure the din?
+1.1.179	LUC	Tranio, I saw her coral lips move
+1.1.180	LUC	And with her breath she did perfume the air:
+1.1.181	LUC	Sacred and sweet was all I saw in her.
+1.1.182	TRA	Nay, then, 'tis time to stir him from his trance.
+1.1.183	TRA	I pray, awake, sir: if you love the maid.
+1.1.184	TRA	Bend thoughts and wits to achieve her. Thus it stands:
+1.1.185	TRA	Her elder sister is so curst and shrewd
+1.1.186	TRA	That till the father rid his hands of her,
+1.1.187	TRA	Master, your love must live a maid at home;
+1.1.188	TRA	And therefore has he closely mew'd her up,
+1.1.189	TRA	Because she will not be annoy'd with suitors.
+1.1.190	LUC	Ah, Tranio, what a cruel father's he!
+1.1.191	LUC	But art thou not advised, he took some care
+1.1.192	LUC	To get her cunning schoolmasters to instruct her?
+1.1.193	TRA	Ay, marry, am I, sir; and now 'tis plotted.
+1.1.194	LUC	I have it, Tranio.
+1.1.194	TRA	Master, for my hand,
+1.1.195	TRA	Both our inventions meet and jump in one.
+1.1.196	LUC	Tell me thine first.
+1.1.196	TRA	You will be schoolmaster
+1.1.197	TRA	And undertake the teaching of the maid:
+1.1.198	TRA	That's your device.
+1.1.198	LUC	It is: may it be done?
+1.1.199	TRA	Not possible; for who shall bear your part,
+1.1.200	TRA	And be in Padua here Vincentio's son,
+1.1.201	TRA	Keep house and ply his book, welcome his friends,
+1.1.202	TRA	Visit his countrymen and banquet them?
+1.1.203	LUC	Basta; content thee, for I have it full.
+1.1.204	LUC	We have not yet been seen in any house,
+1.1.205	LUC	Nor can we be distinguish'd by our faces
+1.1.206	LUC	For man or master; then it follows thus;
+1.1.207	LUC	Thou shalt be master, Tranio, in my stead,
+1.1.208	LUC	Keep house and port and servants,as I should:
+1.1.209	LUC	I will some other be, some Florentine,
+1.1.210	LUC	Some Neapolitan, or meaner man of Pisa.
+1.1.211	LUC	'Tis hatched and shall be so: Tranio, at once
+1.1.212	LUC	Uncase thee; take my colour'd hat and cloak:
+1.1.213	LUC	When Biondello comes, he waits on thee;
+1.1.214	LUC	But I will charm him first to keep his tongue.
+1.1.214	TRA	So had you need.
+1.1.215	TRA	In brief, sir, sith it your pleasure is,
+1.1.216	TRA	And I am tied to be obedient;
+1.1.217	TRA	Because so well I love Lucentio.
+1.1.218	TRA	For so your father charged me at our parting,
+1.1.219	TRA	'Be serviceable to my son,' quoth he,
+1.1.220	TRA	Although I think 'twas in another sense;
+1.1.221	TRA	I am content to be Lucentio.
+1.1.222	TRA	Because so well I love Lucentio.
+1.1.223	LUC	Tranio, be so, because Lucentio loves.
+1.1.224	LUC	And let me be a slave, to achieve that maid
+1.1.225	LUC	Whose sudden sight hath thrall'd my wounded eye.
+1.1.226	LUC	Here comes the rogue.
+1.1.sd		[Enter BIONDELLO.]
+1.1.227	LUC	Sirrah, where have you been?
+1.1.227	BION	Where have I been! Nay, how now!
+1.1.228	BION	where are you Master, has my fellow Tranio
+1.1.229	BION	stolen your clothes? Or stolen you his? or
+1.1.230	BION	both? pray, what's the news?
+1.1.230	LUC	Sirrah, come hither: 'tis no time to jest,
+1.1.231	LUC	And therefore frame your manners to the time.
+1.1.232	LUC	Your fellow Tranio here, to save my life,
+1.1.233	LUC	Puts my apparel and my countenance on,
+1.1.234	LUC	And I for my escape have put on his;
+1.1.235	LUC	For in a quarrel since I came ashore
+1.1.236	LUC	I kill'd a man and fear I was descried:
+1.1.237	LUC	Wait you on him, I charge you, as becomes,
+1.1.238	LUC	While I make way from hence to save my life:
+1.1.239	LUC	You understand me?
+1.1.239	BION	I, sir! ne'er a whit.
+1.1.240	LUC	And not a jot of Tranio in your mouth:
+1.1.241	LUC	Tranio is changed into Lucentio.
+1.1.242	BION	The better for him: would I were so too!
+1.1.243	TRA	So could I, faith, boy, to have the next wish after,
+1.1.244	TRA	That Lucentio indeed had Baptista's youngest daughter.
+1.1.245	TRA	But, sirrah, not for my sake, but your master's,
+1.1.246	TRA	I advise
+1.1.247	TRA	You use your manners discreetly in all kind of companies:
+1.1.248	TRA	When I am alone, why, then I am Tranio;
+1.1.249	TRA	But in all places else your master Lucentio.
+1.1.250	LUC	Tranio, let's go: one thing more rests,
+1.1.251	LUC	that thyself execute, to make one among these
+1.1.252	LUC	wooers: if thou ask me why, sufficeth, my reasons
+1.1.253	LUC	are both good and weighty.
+1.1.sd		[Exeunt.]
+1.1.sd		[The presenters above speak.]
+1.1.254	FIRST SERV	My lord, you nod; you do not mind the play.
+1.1.255	SLY	Yes, by Saint Anne, do I. A good matter,
+1.1.256	SLY	surely: comes there any more of it?
+1.1.257	PAGE	My lord, 'tis but begun.
+1.1.258	SLY	'Tis a very excellent piece of work,
+1.1.259	SLY	madam lady: would 'twere done!
+1.1.sd		[They sit and mark.]
+
+## Act 1, Scene 2
+1.2.sd		[Padua. Before HORTENSIO'S house.]
+1.2.sd		[Enter PETRUCHIO and his man GRUMIO.]
+1.2.1	PET	Verona, for a while I take my leave,
+1.2.2	PET	To see my friends in Padua, but of all
+1.2.3	PET	My best beloved and approved friend,
+1.2.4	PET	Hortensio; and I trow this is his house.
+1.2.5	PET	Here, sirrah Grumio; knock, I say.
+1.2.5	GRU	Knock, sir! whom should I knock?
+1.2.6	GRU	is there any man has rebused your worship?
+1.2.7	PET	Villain, I say, knock me here soundly.
+1.2.8	GRU	Knock you here, sir! why, sir, what
+1.2.9	GRU	am I, sir, that I should knock you here, sir?
+1.2.10	PET	Villain, I say, knock me at this gate
+1.2.11	PET	And rap me well, or I'll knock your knave's pate.
+1.2.12	GRU	My master is grown quarrelsome. I should knock you first,
+1.2.13	GRU	And then I know after who comes by the worst.
+1.2.14	PET	Will it not be?
+1.2.15	PET	Faith, sirrah, an you'll not knock, I'll ring it;
+1.2.16	PET	I'll try how you can sol, fa, and sing it.
+1.2.sd		[He wrings him by the ears.]
+1.2.17	GRU	Help, masters, help! my master is mad.
+1.2.18	PET	Now, knock when I bid you, sirrah villain!
+1.2.sd		[Enter HORTENSIO.]
+1.2.19	HOR	How now! what's the matter? My
+1.2.20	HOR	old friend Grumio! and my good friend
+1.2.21	HOR	Petruchio!
+1.2.22	HOR	How do you all at Verona?
+1.2.23	PET	Signior Hortensio, come you to part the fray?
+1.2.24	PET	'Con tutto il cuore, ben trovato,' may I say.
+1.2.25	HOR	'Alla nostra casa ben venuto, molto
+1.2.26	HOR	honorato signor mio Petruchio.'
+1.2.27	HOR	Rise, Grumio, rise: we will compound this quarrel.
+1.2.28	GRU	Nay, 'tis no matter, sir, what he 'leges
+1.2.29	GRU	in Latin. If this be not a lawful cause for me
+1.2.30	GRU	to leave his service, look you, sir, he bid me
+1.2.31	GRU	knock him and rap him soundly, sir: well, was
+1.2.32	GRU	it fit for a servant to use his master so, being
+1.2.33	GRU	perhaps, for aught I see, two and thirty, a pip out?
+1.2.34	GRU	Whom would to God I had well knock'd at first,
+1.2.35	GRU	Then had not Grumio come by the worst.
+1.2.36	PET	A senseless villain. Good Hortensio,
+1.2.37	PET	I bade the rascal knock upon your gate
+1.2.38	PET	And could not get him for my heart to do it.
+1.2.39	GRU	Knock at the gate! O heavens
+1.2.40	GRU	Spake you not these words plain, 'Sirrah,
+1.2.41	GRU	knock me here, rap me here, knock me well,
+1.2.42	GRU	and knock me soundly'? And come you now
+1.2.43	GRU	with, 'knocking at the gate'?
+1.2.44	PET	Sirrah, be gone, or talk not, I advise you.
+1.2.45	HOR	Petruchio, patience; I am Grumio's pledge:
+1.2.46	HOR	Why, this's a heavy chance 'twixt him and you,
+1.2.47	HOR	Your ancient, trusty, pleasant servant Grumio.
+1.2.48	HOR	And tell me now, sweet friend, what happy gale
+1.2.49	HOR	Blows you to Padua here from old Verona?
+1.2.50	PET	Such wind as scatters young men through the world
+1.2.51	PET	To seek their fortunes further than at home
+1.2.52	PET	Where small experience grows. But in a few,
+1.2.53	PET	Signior Hortensio, thus stands it with me:
+1.2.54	PET	Antonio, my father, is deceased;
+1.2.55	PET	And I have thrust myself into this maze,
+1.2.56	PET	Haply to wive and thrive as best I may:
+1.2.57	PET	Crowns in my purse I have and goods at home,
+1.2.58	PET	And so am come abroad to see the world.
+1.2.59	HOR	Petruchio, shall I then come roundly to thee
+1.2.60	HOR	And wish thee to a shrewd ill-favour'd wife?
+1.2.61	HOR	Thou 'ldst thank me but a little for my counsel:
+1.2.62	HOR	And yet I'll promise thee she shall be rich
+1.2.63	HOR	And very rich: but thou't too much my friend,
+1.2.64	HOR	And I'll not wish thee to her.
+1.2.65	PET	Signior Hortensio, 'twixt such friends as we
+1.2.66	PET	Few words suffice; and therefore, if thou know
+1.2.67	PET	One rich enough to be Petruchio's wife,
+1.2.68	PET	As wealth is burden of my wooing dance,
+1.2.69	PET	Be she as foul as was Florentius' love,
+1.2.70	PET	As old as Sibyl and as curst and shrewd
+1.2.71	PET	As Socrates' Xanthippe, or a worse,
+1.2.72	PET	She moves me not, or not removes, at least,
+1.2.73	PET	Affection's edge in me, were she as rough
+1.2.74	PET	As are the swelling Adriatic seas:
+1.2.75	PET	I come to wive it wealthily in Padua;
+1.2.76	PET	If wealthily, then happily in Padua.
+1.2.77	GRU	Nay, look you, sir, he tells you flatly
+1.2.78	GRU	what his mind is: why, give him gold enough
+1.2.79	GRU	and marry him to a puppet or an aglet-baby;
+1.2.80	GRU	or an old trot with ne'er a tooth in her head.
+1.2.81	GRU	though she have as many diseases as two and
+1.2.82	GRU	fifty horses: why, nothing comes amiss, so
+1.2.83	GRU	money comes withal.
+1.2.83	HOR	Petruchio, since we are stepp'd thus far in,
+1.2.84	HOR	I will continue that I broach'd in jest.
+1.2.85	HOR	I can, Petruchio, help thee to a wife
+1.2.86	HOR	With wealth enough and young and beauteous,
+1.2.87	HOR	Brought up as best becomes a gentlewoman:
+1.2.88	HOR	Her only fault, and that is faults enough,
+1.2.89	HOR	Is that she is intolerable curst
+1.2.90	HOR	And shrewd and froward, so beyond all measure
+1.2.91	HOR	That, were my state far worser than it is,
+1.2.92	HOR	I would not wed her for a mine of gold.
+1.2.93	PET	Hortensio, peace! thou know'st not gold's effect:
+1.2.94	PET	Tell me her father's name and 'tis enough;
+1.2.95	PET	For I will board her, though she chide as loud
+1.2.96	PET	As thunder when the clouds in autumn crack.
+1.2.97	HOR	Her father is Baptista Minola,
+1.2.98	HOR	An affable and courteous gentleman:
+1.2.99	HOR	Her name is Katharina Minola,
+1.2.100	HOR	Renown'd in Padua for her scolding tongue.
+1.2.101	PET	I know her father, though I know not her;
+1.2.102	PET	And he knew my deceased father well.
+1.2.103	PET	I will not sleep, Hortensio, till I see her;
+1.2.104	PET	And therefore let me be thus bold with you
+1.2.105	PET	To give you over at this first encounter,
+1.2.106	PET	Unless you will accompany me thither.
+1.2.107	GRU	I pray you, sir, let him go while the
+1.2.108	GRU	humour lasts. O' my word, an she knew him as
+1.2.109	GRU	well as I do, she would think scolding would
+1.2.110	GRU	do little good upon him: she may perhaps call
+1.2.111	GRU	him half a score of knaves or so: why, that's
+1.2.112	GRU	nothing; an he begin once, he'll rail in his
+1.2.113	GRU	rope-tricks. I'll tell you what, sir, an she stand
+1.2.114	GRU	him but a little, he will throw a figure in her
+1.2.115	GRU	face and so disfigure her with it that she shall
+1.2.116	GRU	have no more eyes to see withal than a cat.
+1.2.117	GRU	You know him not, sir.
+1.2.117	HOR	Tarry, Petruchio, I must go with thee,
+1.2.118	HOR	For in Baptista's keep my treasure is:
+1.2.119	HOR	He hath the jewel of my life in hold,
+1.2.120	HOR	His youngest daughter, beautiful Bianca,
+1.2.121	HOR	And her withholds from me and other more,
+1.2.122	HOR	Suitors to her and rivals in my love,
+1.2.123	HOR	Supposing it a thing impossible,
+1.2.124	HOR	For those defects I have before rehearsed,
+1.2.125	HOR	That ever Katharina will be woo'd;
+1.2.126	HOR	Therefore this order hath Baptista ta'en,
+1.2.127	HOR	That none shall have access unto Bianca
+1.2.128	HOR	Till Katharine the curst have got a husband.
+1.2.129	GRU	Katharine the curst!
+1.2.130	GRU	A title for a maid of all titles the worst.
+1.2.131	HOR	Now shall my friend Petruchio do me grace,
+1.2.132	HOR	And offer me disguised in sober robes
+1.2.133	HOR	To old Baptista as a schoolmaster
+1.2.134	HOR	Well seen in music, to instruct Bianca;
+1.2.135	HOR	That so I may, by this device, at least
+1.2.136	HOR	Have leave and leisure to make love to her
+1.2.137	HOR	And unsuspected court her by herself.
+1.2.138	GRU	Here's no knavery! See, to beguile
+1.2.139	GRU	the old folks, how the young folks lay their
+1.2.140	GRU	heads together!
+1.2.sd		[Enter GREMIO, and LUCENTIO disguised.]
+1.2.141	GRU	Master, master, look about you: who goes there, ha?
+1.2.142	HOR	Peace, Grumio! it is the rival of my love.
+1.2.143	HOR	Petruchio, stand by a while.
+1.2.144	GRU	A proper stripling and an amorous!
+1.2.145	GRE	O, very well; I have perused the note.
+1.2.146	GRE	Hark you, sir; I'll have them very fairly bound:
+1.2.147	GRE	All books of love, see that at any hand;
+1.2.148	GRE	And see you read no other lectures to her:
+1.2.149	GRE	You understand me: over and beside
+1.2.150	GRE	Signior Baptista's liberality,
+1.2.151	GRE	I'll mend it with a largess. Take your paper too,
+1.2.152	GRE	And let me have them very well perfumed:
+1.2.153	GRE	For she is sweeter than perfume itself
+1.2.154	GRE	To whom they go to. What will you read to her?
+1.2.155	LUC	Wate'er I read to her, I'll plead for you
+1.2.156	LUC	As for my patron, stand you so assured,
+1.2.157	LUC	As firmly as yourself were still in place:
+1.2.158	LUC	Yea, and perhaps with more successful words
+1.2.159	LUC	Than you, unless you were a scholar, sir.
+1.2.160	GRE	O this learning, what a thing it is
+1.2.161	GRU	O this woodcock, what an ass it is!
+1.2.162	PET	Peace, sirrah!
+1.2.163	HOR	Grumio, mum! God save you, Signior Gremio.
+1.2.164	GRE	And you are well met, Signior Hortensio.
+1.2.165	GRE	Trow you whither I am going? To Baptista Minola.
+1.2.166	GRE	I promised to inquire carefully
+1.2.167	GRE	About a schoolmaster for the fair Bianca:
+1.2.168	GRE	And by good fortune I have lighted well
+1.2.169	GRE	On this young man, for learning and behaviour
+1.2.170	GRE	Fit for her turn, well read in poetry
+1.2.171	GRE	And other books, good ones, I warrant ye.
+1.2.172	HOR	'Tis well; and I have met a gentleman
+1.2.173	HOR	Hath promised me to help me to another,
+1.2.174	HOR	A fine musician to instruct our mistress;
+1.2.175	HOR	So shall I no whit be behind in duty
+1.2.176	HOR	To fair Bianca, so beloved of me.
+1.2.177	GRE	Beloved of me; and that my deeds shall prove.
+1.2.178	GRU	And that his bags shall prove.
+1.2.179	HOR	Gremio, 'tis now no time to vent our love:
+1.2.180	HOR	Listen to me, and if you speak me fair,
+1.2.181	HOR	I'll tell you news indifferent good for either.
+1.2.182	HOR	Here is a gentleman whom by chance I met,
+1.2.183	HOR	Upon agreement from us to his liking,
+1.2.184	HOR	Will undertake to woo curst Katharine,
+1.2.185	HOR	Yea, and to marry her, if her dowry please.
+1.2.186	GRE	So said, so done, is well.
+1.2.187	GRE	Hortensio, have you told him all her faults?
+1.2.188	PET	I know she is an irksome brawling scold:
+1.2.189	PET	If that be all, masters, I hear no harm.
+1.2.190	GRE	No, say'st me so, friend? What countryman?
+1.2.191	PET	Born in Verona, old Antonio's son:
+1.2.192	PET	My father dead, my fortune lives for me;
+1.2.193	PET	And I do hope good days and long to see.
+1.2.194	GRE	O sir, such a life, with such a wife, were strange!
+1.2.195	GRE	But if you have a stomach, to't i' God's name:
+1.2.196	GRE	You shall have me assisting you in all.
+1.2.197	GRE	But will you woo this wild-cat?
+1.2.197	PET	Will I live?
+1.2.198	GRU	Will he woo her? ay, or I'll hang her.
+1.2.199	PET	Why came I hither but to that intent?
+1.2.200	PET	Think you a little din can daunt mine ears?
+1.2.201	PET	Have I not in my time heard lions roar?
+1.2.202	PET	Have I not heard the sea puff'd up with winds
+1.2.203	PET	Rage like an angry boar chafed with sweat?
+1.2.204	PET	Have I not heard great ordnance in the field,
+1.2.205	PET	And heaven's artillery thunder in the skies?
+1.2.206	PET	Have I not in a pitched battle heard
+1.2.207	PET	Loud 'larums, neighing steeds, and trumpets' clang?
+1.2.208	PET	And do you tell me of a woman's tongue,
+1.2.209	PET	That gives not half so great a blow to hear
+1.2.210	PET	As will a chestnut in a farmer's fire?
+1.2.211	PET	Tush, tush! fear boys with bugs.
+1.2.211	GRU	For he fears none.
+1.2.212	GRE	Hortensio, hark:
+1.2.213	GRE	This gentleman is happily arrived,
+1.2.214	GRE	My mind presumes, for his own good and ours.
+1.2.215	HOR	I promised we would be contributors
+1.2.216	HOR	And bear his charge of wooing, whatsoe'er.
+1.2.217	GRE	And so we will, provided that he win her.
+1.2.218	GRU	I would I were as sure of a good dinner.
+1.2.sd		[Enter TRANIO brave, and BIONDELLO.]
+1.2.219	TRA	Gentlemen, God save you. If I may be bold,
+1.2.220	TRA	Tell me, I beseech you, which is the readiest way
+1.2.221	TRA	To the house of Signior Baptisa Minola?
+1.2.222	BION	He that has the two fair daughters:
+1.2.223	BION	is' t he you mean?
+1.2.224	TRA	Even he, Biondello.
+1.2.225	GRE	Hark you, sir: you mean not her to--
+1.2.226	TRA	Perhaps, him and her, sir: what have you to do?
+1.2.227	PET	Not her that chides, sir, at any hand, I pray.
+1.2.228	TRA	I love no chiders, sir. Biondello, let's away.
+1.2.229	LUC	Well begun, Tranio.
+1.2.229	HOR	Sir, a word ere you go;
+1.2.230	HOR	Are you a suitor to the maid you talk of, yea or no?
+1.2.231	TRA	And if I be, sir, is it any offence?
+1.2.232	GRE	No; if without more words you will get you hence.
+1.2.233	TRA	Why, sir, I pray, are not the streets as free
+1.2.234	TRA	For me as for you?
+1.2.234	GRE	But so is not she.
+1.2.234	TRA	For what reason, I beseech you?
+1.2.235	GRE	For this reason, if you'll know,
+1.2.236	GRE	That she's the choice love of Signior Gremio.
+1.2.237	HOR	That she's the chosen of Signior Hortensio.
+1.2.238	TRA	Softly, my masters! if you be gentlemen,
+1.2.239	TRA	Do me this right; hear me with patience.
+1.2.240	TRA	Baptista is a noble gentleman,
+1.2.241	TRA	To whom my father is not all unknown;
+1.2.242	TRA	And were his daughter fairer than she is,
+1.2.243	TRA	She may more suitors have and me for one.
+1.2.244	TRA	Fair Leda's daughter had a thousand wooers;
+1.2.245	TRA	Then well one more may fair Bianca have:
+1.2.246	TRA	And so she shall; Lucentio shall make one,
+1.2.247	TRA	Though Paris came in hope to speed alone.
+1.2.248	GRE	What this gentleman will out-talk us all.
+1.2.249	LUC	Sir, give him head: I know he'll prove a jade.
+1.2.250	PET	Hortensio, to what end are all these words?
+1.2.251	HOR	Sir, let me be so bold as ask you,
+1.2.252	HOR	Did you yet ever see Baptista's daughter?
+1.2.253	TRA	No, sir; but hear I do that he hath two,
+1.2.254	TRA	The one as famous for a scolding tongue
+1.2.255	TRA	As is the other for beauteous modesty.
+1.2.256	PET	Sir, sir, the first's for me; let her go by.
+1.2.257	GRE	Yea, leave that labour to great Hercules;
+1.2.258	GRE	And let it be more than Alcides' twelve.
+1.2.259	PET	Sir, understand you this of me in sooth:
+1.2.260	PET	The youngest daughter whom you hearken for
+1.2.261	PET	Her father keeps from all access of suitors,
+1.2.262	PET	And will not promise her to any man
+1.2.263	PET	Until the elder sister first be wed:
+1.2.264	PET	The younger then is free and not before.
+1.2.265	TRA	If it be so, sir, that you are the man
+1.2.266	TRA	Must stead us all and me amongst the rest,
+1.2.267	TRA	And if you break the ice and do this feat,
+1.2.268	TRA	Achieve the elder, set the younger free
+1.2.269	TRA	For our access, whose hap shall be to have her
+1.2.270	TRA	Will not so graceless be to be ingrate.
+1.2.271	HOR	Sir, you say well and well do you conceive;
+1.2.272	HOR	And since you do profess to be a suitor,
+1.2.273	HOR	You must, as we do, gratify this gentleman,
+1.2.274	HOR	To whom we all rest generally beholding.
+1.2.275	TRA	Sir, I shall not be slack: in sign whereof,
+1.2.276	TRA	Please ye we may contrive this afternoon,
+1.2.277	TRA	And quaff carouses to our mistress' health,
+1.2.278	TRA	And do as adversaries do in law,
+1.2.279	TRA	Strive mightily, but eat and drink as friends.
+1.2.280	GRU	(with Bion.) O excellent motion! Fellows, let's be gone.
+1.2.281	HOR	The motion's good indeed and be it so,
+1.2.282	HOR	Petruchio, I shall be your ben venuto.
+1.2.sd		[Exeunt.]
+
+## Act 2, Scene 1
+2.1.sd		[Padua. A room in BAPTISTA'S house.]
+2.1.sd		[Enter KATHARINA and BIANCA.]
+2.1.1	BIAN	Good sister, wrong me not, nor wrong yourself,
+2.1.2	BIAN	To make a bondmaid and a slave of me;
+2.1.3	BIAN	That I disdain: but for these other gawds,
+2.1.4	BIAN	Unbind my hands, I'll pull them off myself,
+2.1.5	BIAN	Yea, all my raiment, to my petticoat;
+2.1.6	BIAN	Or what you will command me will I do,
+2.1.7	BIAN	So well I know my duty to my elders.
+2.1.8	KATH	Of all thy suitors, here I charge thee, tell
+2.1.9	KATH	Whom thou lovest best: see thou dissemble not.
+2.1.10	BIAN	Believe, me, sister, of all the men alive
+2.1.11	BIAN	I never yet beheld that special face
+2.1.12	BIAN	Which I could fancy more than any other.
+2.1.13	KATH	Minion, thou liest. Is't not Hortensio?
+2.1.14	BIAN	If you affect him, sister, here I swear
+2.1.15	BIAN	I'll plead for you myself, but you shall have him.
+2.1.16	KATH	O then, belike, you fancy riches more:
+2.1.17	KATH	You will have Gremio to keep you fair.
+2.1.18	BIAN	Is it for him you do envy me so?
+2.1.19	BIAN	Nay then you jest, and now I well perceive
+2.1.20	BIAN	You have but jested with me all this while:
+2.1.21	BIAN	I prithee, sister Kate, untie my hands.
+2.1.22	KATH	If that be jest, then all the rest was so.
+2.1.sd		[Strikes her.]
+2.1.sd		[Enter BAPTISTA.]
+2.1.23	BAP	Why, how now, dame! whence grows this insolence?
+2.1.24	BAP	Bianca, stand aside. Poor girl! she weeps.
+2.1.25	BAP	Go ply thy needle; meddle not with her.
+2.1.26	BAP	For shame, thou hilding of a devilish spirit,
+2.1.27	BAP	Why dost thou wrong her that did ne'er wrong thee?
+2.1.28	BAP	When did she cross thee with a bitter word?
+2.1.29	KATH	Her silence flouts me, and I'll be revenged.
+2.1.sd		[Flies after Bianca.]
+2.1.30	BAP	What, in my sight? Bianca, get thee in.
+2.1.sd		[Exit Bianca.]
+2.1.31	KATH	What, will you not suffer me? Nay, now I see
+2.1.32	KATH	She is your treasure, she must have a husband;
+2.1.33	KATH	I must dance bare-foot on her wedding day
+2.1.34	KATH	And for your love to her lead apes in hell.
+2.1.35	KATH	Talk not to me: I will go sit and weep
+2.1.36	KATH	Till I can find occasion of revenge.
+2.1.sd		[Exit.]
+2.1.37	BAP	Was ever gentleman thus grieved asI?
+2.1.38	BAP	But who comes here?
+2.1.sd		[Enter GREMIO, LUCENTIO in the habit of a mean man; PETRUCHIO, with HORTENSIO as a musician; and TRANIO, with BIONDELLO bearing a lute and books.]
+2.1.39	GRE	Good morrow, neighbour Baptista.
+2.1.40	BAP	Good morrow, neighbour Gremio. God save you, gentlemen!
+2.1.41	PET	And you, good sir! Pray, have you not a daughter
+2.1.42	PET	Call'd Katharina, fair and virtuous?
+2.1.43	BAP	I have a daughter, sir, called Katharina.
+2.1.44	GRE	You are too blunt: go to it orderly.
+2.1.45	PET	You wrong me, Signior Gremio: give me leave.
+2.1.46	PET	I am a gentleman of Verona, sir,
+2.1.47	PET	That, hearing of her beauty and her wit,
+2.1.48	PET	Her affability and bashful modesty,
+2.1.50	PET	Her wondrous qualities and mild behaviour,
+2.1.51	PET	Am bold to show myself a forward guest
+2.1.52	PET	Within your house, to make mine eye the witness
+2.1.53	PET	Of that report which I so oft have heard.
+2.1.54	PET	And, for an entrance to my entertainment,
+2.1.55	PET	I do present you with a man of mine,
+2.1.sd		[Presenting Hortensio.]
+2.1.56	PET	Cunning in music and the mathematics,
+2.1.57	PET	To instruct her fully in those sciences,
+2.1.58	PET	Whereof I know she is not ignorant:
+2.1.59	PET	Accept of him, or else you do me wrong:
+2.1.60	PET	His name is Licio, born in Mantua.
+2.1.61	BAP	You're welcome, sir; and he, for your good sake.
+2.1.62	BAP	But for my daughter, Katharine, this I know,
+2.1.63	BAP	She is not for your turn, the more my grief.
+2.1.64	PET	I see you do not mean to part with her,
+2.1.65	PET	Or else you like not of my company.
+2.1.66	BAP	Mistake me not; I speak but as I find.
+2.1.67	BAP	Whence are you, sir? what may I call your name?
+2.1.68	PET	Petruchio is my name; Antonio's son,
+2.1.69	PET	A man well known throughout all Italy.
+2.1.70	BAP	I know him well: you are welcome for his sake.
+2.1.71	GRE	Saving your tale, Petruchio, I pray,
+2.1.72	GRE	Let us, that are poor petitioners, speak too:
+2.1.73	GRE	Beccare! you are marvellous forward.
+2.1.74	PET	O, pardon me, Signior Gremio; I would fain be doing.
+2.1.75	GRE	I doubt it not, sir; but you will curse your wooing.
+2.1.76	GRE	Neighbour, this is a gift very grateful, I am
+2.1.77	GRE	sure of it. To express the like kindness, myself,
+2.1.78	GRE	that have been more kindly beholding to you
+2.1.79	GRE	than any, freely give unto you this young
+2.1.80	GRE	scholar that hath been
+2.1.sd		[presenting Lucentio]
+2.1.81	GRE	long studying at Rheims; as cunning in Greek,
+2.1.82	GRE	Latin, and other languages, as the other in
+2.1.83	GRE	music and mathematics: his name is Cambio;
+2.1.84	GRE	pray, accept his service.
+2.1.85	BAP	A thousand thanks, Signior Gremio.
+2.1.86	BAP	Welcome, good Cambio. But,
+2.1.sd		[To Tranio]
+2.1.87	BAP	gentle sir, methinks you walk like a stranger:
+2.1.88	BAP	may I be so bold to know the cause of your
+2.1.89	BAP	coming?
+2.1.89	TRA	Pardon me, sir, the boldness is mine own,
+2.1.90	TRA	That being a stranger in this city here.
+2.1.91	TRA	Do make myself a suitor to your daughter,
+2.1.92	TRA	Unto Bianca, fair and virtuous.
+2.1.93	TRA	Nor is your firm resolve unknown to me,
+2.1.94	TRA	In the preferment of the eldest sister.
+2.1.95	TRA	This liberty is all that I request,
+2.1.96	TRA	That, upon knowledge of my parentage,
+2.1.97	TRA	I may have welcome 'mongst the rest that woo
+2.1.98	TRA	And free access and favour as the rest:
+2.1.99	TRA	And, toward the education of your daughters,
+2.1.100	TRA	I here bestow a simple instrument,
+2.1.101	TRA	And this small packet of Greek and Latin books:
+2.1.102	TRA	If you accept them, then their worth is great.
+2.1.103	BAP	Lucentio is your name; of whence, I pray?
+2.1.103	TRA	Of Pisa, sir; son to Vincentio.
+2.1.104	BAP	A mighty man of Pisa; by report
+2.1.105	BAP	I know him well: you are very welcome, sir.
+2.1.106	BAP	Take you the lute, and you the set of books;
+2.1.107	BAP	You shall go see your pupils presently.
+2.1.108	BAP	Holla, within!
+2.1.sd		[Enter a Servant.]
+2.1.109	BAP	Sirrah, lead these gentlemen
+2.1.110	BAP	To my daughters; and tell them both,
+2.1.111	BAP	These are their tutors: bid them use them well.
+2.1.sd		[Exit Servant, with Lucentio and Hortensio,Biondello following]
+2.1.112	BAP	We will go walk a little in the orchard,
+2.1.113	BAP	And then to dinner. You are passing welcome,
+2.1.114	BAP	And so I pray you all to think yourselves.
+2.1.115	PET	Signior Baptista, my business asketh haste,
+2.1.116	PET	And every day I cannot come to woo.
+2.1.117	PET	You knew my father well, and in him me,
+2.1.118	PET	Left solely heir to all his lands and goods,
+2.1.119	PET	Which I have better'd rather than decreased:
+2.1.120	PET	Then tell me, if I get your daughter's love,
+2.1.121	PET	What dowry shall I have with her to wife?
+2.1.122	BAP	After my death the one half of my lands,
+2.1.123	BAP	And in possession twenty thousand crowns.
+2.1.124	PET	And, for that dowry, I'll assure her of
+2.1.125	PET	Her widowhood, be it that she survive me,
+2.1.126	PET	In all my lands and leases whatsoever:
+2.1.127	PET	Let specialties be therefore drawn between us,
+2.1.128	PET	That convenants may be kept on either hand.
+2.1.129	BAP	Ay, when the special thing is well obtain'd,
+2.1.130	BAP	That is, her love; for that is all in all.
+2.1.131	PET	Why, that is nothing; for I tell you, father,
+2.1.132	PET	I am as peremptory as she proud-minded;
+2.1.133	PET	And where two raging fires meet together
+2.1.134	PET	They do consume the thing that feeds their fury:
+2.1.135	PET	Though little fire grows great with little wind,
+2.1.136	PET	Yet extreme gusts will blow out fire and all:
+2.1.137	PET	So I to her and so she yields to me;
+2.1.138	PET	For I am rough and woo not like a babe.
+2.1.139	BAP	Well mayst thou woo, and happy be thy speed
+2.1.140	BAP	But be thou arm'd for some unhappy words.
+2.1.141	PET	Ay, to the proof; as mountains are for winds,
+2.1.142	PET	That shake not, though they blow perpetually.
+2.1.sd		[Re-enter HORTENSIO, with his head broke.]
+2.1.143	BAP	How now, my friend! why dost thou look so pale?
+2.1.144	HOR	For fear, I promise you, if I look pale.
+2.1.145	BAP	What, will my daughter prove a good musician?
+2.1.146	HOR	I think she'll sooner prove a soldier:
+2.1.147	HOR	Iron may hold with her, but never lutes.
+2.1.148	BAP	Why, then thou canst not break her to the lute?
+2.1.149	HOR	Why, no; for she hath broke the lute to me.
+2.1.150	HOR	I did but tell her she mistook her frets,
+2.1.151	HOR	And bow'd her hand to teach her fingering;
+2.1.152	HOR	When, with a most impatient devilish spirit,
+2.1.153	HOR	'Frets, call you these?' quoth she; 'I'll fume with them:'
+2.1.154	HOR	And, with that word, she struck me on the head,
+2.1.155	HOR	And through the instrument my pate made way;
+2.1.156	HOR	And there I stood amazed for a while,
+2.1.157	HOR	As on a pillory, looking through the lute;
+2.1.158	HOR	While she did call me rascal fiddler
+2.1.159	HOR	And twangling Jack; with twenty such vile terms,
+2.1.160	HOR	As had she studied to misuse me so.
+2.1.161	PET	Now, by the world, it is a lusty wench;
+2.1.162	PET	I love her ten times more than e'er I did:
+2.1.163	PET	O, how I long to have some chat with her
+2.1.164	BAP	Well, go with me and be not so discomfited:
+2.1.165	BAP	Proceed in practice with my younger daughter;
+2.1.166	BAP	She's apt to learn and thankful for good turns.
+2.1.167	BAP	Signior Petruchio, will you go with us,
+2.1.168	BAP	Or shall I send my daughter Kate to you?
+2.1.168	PET	I pray you do.
+2.1.sd		[Exeunt all but Petruchio.]
+2.1.169	PET	I will attend her here,
+2.1.170	PET	And woo her with some spirit when she comes.
+2.1.171	PET	Say that she rail; why then I'll tell her plain
+2.1.172	PET	She sings as sweetly as a nightingale:
+2.1.173	PET	Say that she frown; I'll say she looks as clear
+2.1.174	PET	As morning roses newly wash'd with dew:
+2.1.175	PET	Say she be mute and will not speak a word;
+2.1.176	PET	Then I'll commend her volubility,
+2.1.177	PET	And say she uttereth piercing eloquence:
+2.1.178	PET	If she do bid me pack, I'll give her thanks,
+2.1.179	PET	As though she bid me stay by her a week:
+2.1.180	PET	If she deny to wed, I'll crave the day
+2.1.181	PET	When I shall ask the banns and when be married.
+2.1.182	PET	But here she comes; and now, Petruchio, speak.
+2.1.sd		[Enter KATHARINA.]
+2.1.183	PET	Good morrow, Kate; for that's your name, I hear.
+2.1.184	KATH	Well have you heard, but something hard of hearing:
+2.1.185	KATH	They call my Katharine that do talk of me.
+2.1.186	PET	You lie, in faith; for you are call'd plain Kate,
+2.1.187	PET	And bonny Kate and sometimes Kate the curst;
+2.1.188	PET	But Kate, the prettiest Kate in Christendom,
+2.1.189	PET	Kate of Kate Hall, my super-dainty Kate,
+2.1.190	PET	For daintiest are all Kates, and therefore, Kate.
+2.1.191	PET	Take this of me, Kate of my consolation;
+2.1.192	PET	Hearing thy mildness praised in every town,
+2.1.193	PET	Thy virtues spoke of, and thy beauty sounded,
+2.1.194	PET	Yet not so deeply as to thee belongs,
+2.1.195	PET	Myself am moved to woo thee for my wife.
+2.1.196	KATH	Moved! in good time: let him that moved you hither
+2.1.197	KATH	Remove you hence: I knew you at the first
+2.1.198	KATH	You were a moveable.
+2.1.198	PET	Why, what's a moveable?
+2.1.199	KATH	A join'd-stool.
+2.1.199	PET	Thou hast hit it: come, sit on me.
+2.1.200	KATH	Asses are made to bear, and so are you.
+2.1.201	PET	Women are made to bear, and so are you.
+2.1.202	KATH	No such jade as you, if me you mean.
+2.1.203	PET	Alas! good Kate, I will not burden thee;
+2.1.204	PET	For, knowing thee to be but young and light--
+2.1.205	KATH	Too light for such a swain as you to catch;
+2.1.206	KATH	And yet as heavy as my weight should be.
+2.1.207	PET	Should be! should--buzz!
+2.1.207	KATH	Well ta'en, and like a buzzard.
+2.1.208	PET	O slow-wing'd turtle! shall a buzzard take thee?
+2.1.209	KATH	Ay, for a turtle, as he takes a buzzard.
+2.1.210	PET	Come, come, you wasp; i' faith, you are too angry.
+2.1.211	KATH	If I be waspish, best beware my sting.
+2.1.212	PET	My remedy is then, to pluck it out.
+2.1.213	KATH	Ay, if the fool could find it where it lies.
+2.1.214	PET	Who knows not where a wasp does wear his sting? In his tail.
+2.1.215	KATH	In his tongue.
+2.1.216	PET	Whose tongue?
+2.1.217	KATH	Yours, if you talk of tails: and so farewell.
+2.1.218	PET	What, with my tongue in your tail? nay, come again,
+2.1.219	PET	Good Kate; I am a gentleman.
+2.1.220	KATH	That I'll try.
+2.1.sd		[She strikes him.]
+2.1.221	PET	I swear I'll cuff you, if you strike again.
+2.1.222	KATH	So may you lose your arms:
+2.1.223	KATH	If you strike me, you are no gentleman;
+2.1.224	KATH	And if no gentleman, why then no arms.
+2.1.225	PET	A herald, Kate? O, put me in thy books.
+2.1.226	KATH	What is your crest? a coxcomb?
+2.1.227	PET	A combless cock, so Kate will be my hen.
+2.1.228	KATH	No cock of mine; you crow too like a craven.
+2.1.229	PET	Nay, come, Kate, come; you must not look so sour.
+2.1.230	KATH	It is my fashion, when I see a crab.
+2.1.231	PET	Why, here's no crab; and therefore look not sour.
+2.1.232	KATH	There is, there is.
+2.1.233	PET	Then show it me.
+2.1.234	KATH	Had I a glass, I would.
+2.1.235	PET	What, you mean my face?
+2.1.236	KATH	Well aim'd of such a young one.
+2.1.237	PET	Now, by Saint George, I am too young for you.
+2.1.238	KATH	Yet you are wither'd.
+2.1.240	PET	'Tis with cares.
+2.1.241	KATH	I care not.
+2.1.242	PET	Nay, hear you, Kate: in sooth you scape not so.
+2.1.243	KATH	I chafe you, if I tarry: let me go.
+2.1.244	PET	No, not a whit: I find you passing gentle.
+2.1.245	PET	'Twas told me you were rough and coy and sullen,
+2.1.246	PET	And now I find report a very liar;
+2.1.247	PET	For thou art pleasant, gamesome, passing courteous,
+2.1.248	PET	But slow in speech, yet sweet as spring-time flowers:
+2.1.249	PET	Thou canst not frown, thou canst not look askance,
+2.1.250	PET	Nor bite the lip, as angry wenches will,
+2.1.251	PET	Nor hast thou pleasure to be cross in talk,
+2.1.252	PET	But thou with mildness entertain'st thy wooers,
+2.1.253	PET	With gentle conference, soft and affable.
+2.1.254	PET	Why does the world report that Kate doth limp?
+2.1.255	PET	O slanderous world! Kate like the hazel-twig
+2.1.256	PET	Is straight and slender and as brown in hue
+2.1.257	PET	As hazel nuts and sweeter than the kernels.
+2.1.258	PET	O, let me see thee walk: thou dost not halt.
+2.1.259	KATH	Go, fool, and whom thou keep'st command.
+2.1.260	PET	Did ever Dian so become a grove
+2.1.261	PET	As Kate this chamber with her princely gait?
+2.1.262	PET	O, be thou Dian, and let her be Kate;
+2.1.263	PET	And then let Kate be chaste and Dian sportful!
+2.1.264	KATH	Where did you study all this goodly speech?
+2.1.265	PET	It is extempore, from my mother-wit.
+2.1.266	KATH	A witty mother! witless else her son.
+2.1.267	PET	Am I not wise?
+2.1.268	KATH	Yes; keep you warm.
+2.1.269	PET	Marry, so I mean, sweet Katharine, in thy bed:
+2.1.270	PET	And therefore, setting all this chat aside,
+2.1.271	PET	Thus in plain terms: your father hath consented
+2.1.272	PET	That you shall be my wife; your dowry 'greed on;
+2.1.273	PET	And, will you, nill you, I will marry you.
+2.1.274	PET	Now, Kate, I am a husband for your turn;
+2.1.275	PET	For, by this light, whereby I see thy beauty,
+2.1.276	PET	Thy beauty, that doth make me like thee well,
+2.1.277	PET	Thou must be married to no man but me;
+2.1.278	PET	For I am he am born to tame you, Kate,
+2.1.279	PET	And bring you from a wild Kate to a Kate
+2.1.280	PET	Conformable as other household Kates.
+2.1.281	PET	Here comes your father: never make denial;
+2.1.282	PET	I must and will have Katharine to my wife.
+2.1.sd		[Re-enter BAPTISTA, GREMIO, and TRANIO.]
+2.1.283	BAP	Now, Signior Petruchio, how speed you with my daughter?
+2.1.284	PET	How but well, sir? how but well?
+2.1.285	PET	It were impossible I should speed amiss.
+2.1.286	BAP	Why, how now, daughter Katharine! in your dumps?
+2.1.287	KATH	Call you me daughter? now, I promise you,
+2.1.288	KATH	You have show'd a tender fatherly regard,
+2.1.289	KATH	To wish me wed to one half lunatic;
+2.1.290	KATH	A mad-cap ruffian and a swearing Jack,
+2.1.291	KATH	That thinks with oaths to face the matter out.
+2.1.292	PET	Father, 'tis thus: yourself and all the world,
+2.1.293	PET	That talk'd of her, have talk'd amiss of her:
+2.1.294	PET	If she be curst, it is for policy,
+2.1.295	PET	For she's not froward, but modest as the dove;
+2.1.296	PET	She is not hot, but temperate as the morn;
+2.1.297	PET	For patience she will prove a second Grissel,
+2.1.298	PET	And Roman Lucrece for her chastity:
+2.1.299	PET	And to conclude, we have 'greed so well together,
+2.1.300	PET	That upon Sunday is the wedding-day.
+2.1.301	KATH	I'll see thee hang'd on Sunday first.
+2.1.302	GRE	Hark, Petruchio; she says she'll see thee hang'd first.
+2.1.303	TRA	Is this your speeding? nay, then, good night our part!
+2.1.304	PET	Be patient, gentlemen; I choose her for myself:
+2.1.305	PET	If she and I be pleased, what's that to you?
+2.1.306	PET	'Tis bargain'd 'twixt us twain, being alone,
+2.1.307	PET	That she shall still be curst in company.
+2.1.308	PET	I tell you, 'tis incredible to believe
+2.1.309	PET	How much she loves me: O, the kindest Kate!
+2.1.310	PET	She hung about my neck; and kiss on kiss
+2.1.311	PET	She vied so fast, protesting oath on oath,
+2.1.312	PET	That in a twink she won me to her love.
+2.1.313	PET	O, you are novices! 'tis a world to see,
+2.1.314	PET	How tame, when men and women are alone,
+2.1.315	PET	A meacock wretch can make the curstest shrew.
+2.1.316	PET	Give me thy hand, Kate: I will unto Venice,
+2.1.317	PET	To buy apparel 'gainst the wedding-day.
+2.1.318	PET	Provide the feast, father, and bid the guests;
+2.1.319	PET	I will be sure my Katharine shall be fine.
+2.1.320	BAP	I know not what to say: but give me your hands;
+2.1.321	BAP	God send you joy, Petruchio! 'tis a match.
+2.1.322	GRE	(with Tra.) Amen, say we: we will be witnesses.
+2.1.323	PET	Father, and wife, and gentlemen, adieu;
+2.1.324	PET	I will to Venice; Sunday comes apace:
+2.1.325	PET	We will have rings and things and fine array;
+2.1.326	PET	And kiss me, Kate, we will be married o' Sunday.
+2.1.sd		[Exeunt Petruchio and Katharina severally.]
+2.1.327	GRE	Was ever match clapp'd up so suddenly?
+2.1.328	BAP	Faith, gentlemen, now I play a merchant's part,
+2.1.329	BAP	And venture madly on a desperate mart.
+2.1.330	TRA	'Twas a commodity lay fretting by you:
+2.1.331	TRA	'Twill bring you gain, or perish on the seas.
+2.1.332	BAP	The gain I seek is, quiet in the match.
+2.1.333	GRE	No doubt but he hath got a quiet catch.
+2.1.334	GRE	But now, Baptista, to your younger daughter:
+2.1.335	GRE	Now is the day we long have looked for:
+2.1.336	GRE	I am your neighbour, and was suitor first.
+2.1.337	TRA	And I am one that love Bianca more
+2.1.338	TRA	Than words can witness, or your thoughts can guess.
+2.1.339	GRE	Youngling, thou canst not love so dear as I.
+2.1.340	TRA	Greybeard, thy love doth freeze.
+2.1.340	GRE	But thine doth fry.
+2.1.341	GRE	Skipper, stand back: 'tis age that nourisheth.
+2.1.342	TRA	But youth in ladies' eyes that flourisheth.
+2.1.343	BAP	Content you, gentlemen: I will compound this strife:
+2.1.344	BAP	'Tis deeds must win the prize; and he of both
+2.1.345	BAP	That can assure my daughter greatest dower
+2.1.346	BAP	Shall have my Bianca's love.
+2.1.347	BAP	Say, Signior Gremio, what can you assure her?
+2.1.348	GRE	First, as you know, my house within the city
+2.1.349	GRE	Is richly furnished with plate and gold;
+2.1.350	GRE	Basins and ewers to lave her dainty hands:
+2.1.351	GRE	My hangings all of Tyrian tapestry;
+2.1.352	GRE	In ivory coffers I have stuff'd my crowns;
+2.1.353	GRE	In cypress chests my arras counterpoints,
+2.1.354	GRE	Costly apparel, tents, and canopies,
+2.1.355	GRE	Fine linen, Turkey cushions boss'd with pearl,
+2.1.356	GRE	Valance of Venice gold in needlework,
+2.1.357	GRE	Pewter and brass and all things that belong
+2.1.358	GRE	To house or housekeeping: then, at my farm
+2.1.359	GRE	I have a hundred milch-kine to the pail,
+2.1.360	GRE	Sixscore fat oxen standing in my stalls,
+2.1.361	GRE	And all things answerable to this portion.
+2.1.362	GRE	Myself am struck in years, I must confess;
+2.1.363	GRE	And if I die to-morrow, this is hers,
+2.1.364	GRE	If whilst I live she will be only mine.
+2.1.365	TRA	That 'only' came well in. Sir, list to me:
+2.1.366	TRA	I am my father's heir and only son:
+2.1.367	TRA	If I may have your daughter to my wife,
+2.1.368	TRA	I'll leave her houses three or four as good.
+2.1.369	TRA	Within rich Pisa walls, as any one
+2.1.370	TRA	Old Signior Gremio has in Padua;
+2.1.371	TRA	Besides two thousand ducats by the year
+2.1.372	TRA	Of fruitful land, all which shall be her jointure.
+2.1.373	TRA	What, have I pinch'd you, Signior Gremio?
+2.1.374	GRE	Two thousand ducats by the year of land!
+2.1.375	GRE	My land amounts not to so much in all:
+2.1.376	GRE	That she shall have; besides an argosy
+2.1.377	GRE	That now is lying in Marseilles road.
+2.1.378	GRE	What, have I choked you with an argosy?
+2.1.379	TRA	Gremio, 'tis known my father hath no less
+2.1.380	TRA	Than three great argosies; besides two galliases,
+2.1.381	TRA	And twelve tight galleys: these will I assure her,
+2.1.382	TRA	And twice as much, whate'er thou offer'st next.
+2.1.383	GRE	Nay, I have offer'd all, I have no more;
+2.1.384	GRE	And she can have no more than all I have:
+2.1.385	GRE	If you like me, she shall have me and mine.
+2.1.386	TRA	Why, then the maid is mine from all the world,
+2.1.387	TRA	By your firm promise: Gremio is out-vied.
+2.1.388	BAP	I must confess your offer is the best;
+2.1.389	BAP	And, let your father make her the assurance,
+2.1.390	BAP	She is your own; else, you must pardon me,
+2.1.391	BAP	If you should die before him, where's her dower?
+2.1.392	TRA	That's but a cavil: he is old, I young.
+2.1.393	GRE	And may not young men die, as well as old?
+2.1.393	BAP	Well, gentlemen,
+2.1.394	BAP	I am thus resolved: on Sunday next you know
+2.1.395	BAP	My daughter Katharine is to be married:
+2.1.396	BAP	Now, on the Sunday following, shall Bianca
+2.1.397	BAP	Be bride to you, if you make this assurance;
+2.1.398	BAP	If not, to Signior Gremio:
+2.1.399	BAP	And so, I take my leave, and thank you both.
+2.1.400	GRE	Adieu, good neighbour.
+2.1.sd		[Exit Baptista.]
+2.1.401	GRE	Now I fear thee not:
+2.1.402	GRE	Sirrah young gamester, your father were a fool
+2.1.403	GRE	To give thee all, and in his waning age
+2.1.404	GRE	Set foot under thy table: tut, a toy!
+2.1.405	GRE	An old Italian fox is not so kind, my boy.
+2.1.sd		[Exit.]
+2.1.406	TRA	A vengeance on your crafty wither'd hide!
+2.1.407	TRA	Yet I have faced it with a card of ten.
+2.1.408	TRA	'Tis in my head to do my master good:
+2.1.409	TRA	I see no reason but supposed Lucentio
+2.1.410	TRA	Must get a father, call'd 'supposed Vincentio;'
+2.1.411	TRA	And that's a wonder: fathers commonly
+2.1.412	TRA	Do get their children; but in this case of wooing,
+2.1.413	TRA	A child shall get a sire, if I fail not of my cunning.
+2.1.sd		[Exit.]
+
+## Act 3, Scene 1
+3.1.sd		[Padua. BAPTISTA'S house.]
+3.1.sd		[Enter LUCENTIO, HORTENSIO, and BIANCA.]
+3.1.1	LUC	Fiddler, forbear; you grow too forward, sir:
+3.1.2	LUC	Have you so soon forgot the entertainment
+3.1.3	LUC	Her sister Katharine welcomed you withal?
+3.1.4	HOR	But, wrangling pedant, this is
+3.1.5	HOR	The patroness of heavenly harmony:
+3.1.6	HOR	Then give me leave to have prerogative;
+3.1.7	HOR	And when in music we have spent an hour,
+3.1.8	HOR	Your lecture shall have leisure for as much.
+3.1.9	LUC	Preposterous ass, that never read so far
+3.1.10	LUC	To know the cause why music was ordain'd!
+3.1.11	LUC	Was it not to refresh the mind of man
+3.1.12	LUC	After his studies or his unusual pain?
+3.1.13	LUC	Then give me leave to read philosophy,
+3.1.14	LUC	And while I pause, serve in your harmony.
+3.1.15	HOR	Sirrah, I will not bear these braves of thine.
+3.1.16	BIAN	Why, gentlemen, you do me double wrong,
+3.1.17	BIAN	To strive for that which resteth in my choice:
+3.1.18	BIAN	I am no breeching scholar in the schools;
+3.1.19	BIAN	I'll not be tied to hours nor 'pointed times,
+3.1.20	BIAN	But learn my lessons as I please myself.
+3.1.21	BIAN	And, to cut off all strife, here sit we down:
+3.1.22	BIAN	Take you your instrument, play you the whiles;
+3.1.23	BIAN	His lecture will be done ere you have tuned.
+3.1.24	HOR	You'll leave his lecture when I am in tune?
+3.1.25	LUC	That will be never: tune your instrument.
+3.1.26	BIAN	Where left we last?
+3.1.27	LUC	Here, madam: 'Hic ibat Simois; hic est Sigeia tellus;
+3.1.28	LUC	Hic steterat Priami regia celsa senis.'
+3.1.30	BIAN	Construe them.
+3.1.31	LUC	'Hic ibat,' as I told you before,' Simois,'
+3.1.32	LUC	I am Lucentio, 'hic est,' son unto Vincentio
+3.1.33	LUC	of Pisa, 'Sigeia tellus,' disguised thus
+3.1.34	LUC	to get your love; 'Hic steterat,' and that
+3.1.35	LUC	Lucentio that comes a-wooing, 'Priami,' is my
+3.1.36	LUC	man Tranio, 'regia,' bearing my port, 'celsa
+3.1.37	LUC	senis,' that we might beguile the old pantaloon.
+3.1.38	HOR	Madam, my instrument's in tune.
+3.1.39	BIAN	Let's hear. O fie! the treble jars.
+3.1.40	LUC	Spit in the hole, man, and tune again.
+3.1.41	BIAN	Now let me see if I can construe it:
+3.1.42	BIAN	'Hic ibat Simois,' I know you not, 'hic est
+3.1.43	BIAN	Sigeia tellus,' I trust you not; 'Hic steterat
+3.1.44	BIAN	Priami,' take heed he hear us not, 'regia,'
+3.1.45	BIAN	presume not, 'celsa senis,' despair not.
+3.1.46	HOR	Madam, 'tis now in tune.
+3.1.46	LUC	All but the base.
+3.1.47	HOR	The base is right; 'tis the base knave that jars.
+3.1.sd		[Aside]
+3.1.48	HOR	How fiery and forward our pedant is!
+3.1.49	HOR	Now, for my life, the knave doth court my love:
+3.1.50	HOR	Pedascule, I'll watch you better yet.
+3.1.51	BIAN	In time I may believe, yet I mistrust.
+3.1.52	LUC	Mistrust it not; for, sure, AEacides
+3.1.53	LUC	Was Ajax, call'd so from his grandfather.
+3.1.54	BIAN	I must believe my master; else, I promise you,
+3.1.55	BIAN	I should be arguing still upon that doubt:
+3.1.56	BIAN	But let it rest. Now, Licio, to you:
+3.1.57	BIAN	Good masters, take it not unkindly, pray,
+3.1.58	BIAN	That I have been thus pleasant with you both.
+3.1.59	HOR	You may go walk, and give me leave a while:
+3.1.60	HOR	My lessons make no music in three parts.
+3.1.61	LUC	Are you so formal, sir? well, I must wait,
+3.1.sd		[Aside]
+3.1.62	LUC	And watch withal; for, but I be deceived,
+3.1.63	LUC	Our fine musician groweth amorous.
+3.1.64	HOR	Madam, before you touch the instrument,
+3.1.65	HOR	To learn the order of my fingering,
+3.1.66	HOR	I must begin with rudiments of art;
+3.1.67	HOR	To teach you gamut in a briefer sort,
+3.1.68	HOR	More pleasant, pithy and effectual,
+3.1.69	HOR	Than hath been taught by any of my trade:
+3.1.70	HOR	And there it is in writing, fairly drawn.
+3.1.71	BIAN	Why, I am past my gamut long ago.
+3.1.72	HOR	Yet read the gamut of Hortensio.
+3.1.sd		[Reads]
+3.1.73	BIAN	"'Gamut' I am, the ground of all accord,
+3.1.74	BIAN	'A re,' to plead Hortensio's passion;
+3.1.75	BIAN	'B mi,' Bianca, take him for thy lord,
+3.1.76	BIAN	'C fa ut,' that loves with all affection:
+3.1.77	BIAN	'D sol re,' one clef, two notes have I:
+3.1.78	BIAN	'E la mi,' show pity, or I die."
+3.1.79	BIAN	Call you this gamut? tut, I like it not:
+3.1.80	BIAN	Old fashions please me best; I am not so nice,
+3.1.81	BIAN	To change true rules for old inventions.
+3.1.sd		[Enter a Servant.]
+3.1.82	SERV	Mistress, your father prays you leave your books
+3.1.83	SERV	And help to dress your sister's chamber up:
+3.1.84	SERV	You know to-morrow is the wedding-day.
+3.1.85	BIAN	Farewell, sweet masters both; I must be gone.
+3.1.sd		[Exeunt Bianca and Servant.]
+3.1.86	LUC	Faith, mistress, then I have no cause to stay.
+3.1.sd		[Exit.]
+3.1.87	HOR	But I have cause to pry into this pedant:
+3.1.88	HOR	Methinks he looks as though he were in love:
+3.1.89	HOR	Yet if thy thoughts, Bianca, be so humble
+3.1.90	HOR	To cast thy wandering eyes on every stale,
+3.1.91	HOR	Seize thee that list: if once I find thee ranging,
+3.1.92	HOR	Hortensio will be quit with thee by changing.
+3.1.sd		[Exit.]
+
+## Act 3, Scene 2
+3.2.sd		[Padua. Before BAPTISTA'S house.]
+3.2.sd		[Enter BAPTISTA, GREMIO, TRANIO, KATHARINA, BIANCA, LUCENTIO, and others, attendants.]
+3.2.sd		[To Tranio]
+3.2.1	BAP	Signior Lucentio, this is the 'pointed day
+3.2.2	BAP	That Katharine and Petruchio should be married,
+3.2.3	BAP	And yet we hear not of our son-in-law.
+3.2.4	BAP	What will be said? what mockery will it be,
+3.2.5	BAP	To want the bridegroom when the priest attends
+3.2.6	BAP	To speak the ceremonial rites of marriage!
+3.2.7	BAP	What says Lucentio to this shame of ours?
+3.2.8	KATH	No shame but mine: I must, forsooth, be forced
+3.2.9	KATH	To give my hand opposed against my heart
+3.2.10	KATH	Unto a mad-brain rudesby full of spleen;
+3.2.11	KATH	Who woo'd in haste and means to wed at leisure.
+3.2.12	KATH	I told you, I, he was a frantic fool,
+3.2.13	KATH	Hiding his bitter jests in blunt behaviour:
+3.2.14	KATH	And, to be noted for a merry man,
+3.2.15	KATH	He'll woo a thousand, 'point the day of marriage,
+3.2.16	KATH	Make feasts, invite friends, and proclaim the banns;
+3.2.17	KATH	Yet never means to wed where he hath woo'd.
+3.2.18	KATH	Now must the world point at poor Katharine,
+3.2.19	KATH	And say, 'Lo, there is mad Petruchio's wife,
+3.2.20	KATH	If it would please him come and marry her!'
+3.2.21	TRA	Patience, good Katharine, and Baptista too.
+3.2.22	TRA	Upon my life, Petruchio means but well,
+3.2.23	TRA	Whatever fortune stays him from his word:
+3.2.24	TRA	Though he be blunt, I know him passing wise;
+3.2.25	TRA	Though he be merry, yet withal he's honest.
+3.2.26	KATH	Would Katharine had never seen him though!
+3.2.sd		[Exit weeping, followed by Bianca and others.]
+3.2.27	BAP	Go, girl; I cannot blame thee now to weep;
+3.2.28	BAP	For such an injury would vex a very saint,
+3.2.29	BAP	Much more a shrew of thy impatient humour.
+3.2.sd		[Enter BIONDELLO.]
+3.2.30	BION	Master, master! news, old news, and
+3.2.31	BION	such news as you never heard of!
+3.2.32	BAP	Is it new and old too? how may that
+3.2.33	BAP	be?
+3.2.34	BION	Why, is it not news, to hear of Petruchio's
+3.2.35	BION	coming?
+3.2.36	BAP	Is he come?
+3.2.37	BION	Why, no, sir.
+3.2.38	BAP	What then?
+3.2.39	BION	He is coming.
+3.2.40	BAP	When will he be here?
+3.2.41	BION	When he stands where I am and sees you there.
+3.2.42	TRA	But say, what to thine old news?
+3.2.43	BION	Why, Petruchio is coming in a new
+3.2.44	BION	hat and an old jerkin, a pair of old breeches
+3.2.45	BION	thrice turned, a pair of boots that have been
+3.2.46	BION	candle-cases, one buckled, another laced, an
+3.2.47	BION	old rusty sword ta'en out of the town-armory,
+3.2.48	BION	with a broken hilt, and chapeless; with two
+3.2.49	BION	broken points: his horse hipped with an old
+3.2.50	BION	mothy saddle and stirrups of no kindred; besides,
+3.2.51	BION	possessed with the glanders and like to
+3.2.52	BION	mose in the chine; troubled with the lampass,
+3.2.53	BION	infected with the fashions, full of windgalls,
+3.2.54	BION	sped with spavins, rayed with the yellows, past
+3.2.55	BION	cure of the fives, stark spoiled with the staggers,
+3.2.56	BION	begnawn with the bots, swayed in the
+3.2.57	BION	back and shoulder-shotten; near-legged before
+3.2.58	BION	and with a half-checked bit and a head-stall
+3.2.59	BION	of sheep's leather which, being restrained to
+3.2.60	BION	keep him from stumbling, hath been often
+3.2.61	BION	burst and now repaired with knots; one girth
+3.2.62	BION	six times pieced and a woman's crupper of
+3.2.63	BION	velure, which hath two letters for her name
+3.2.64	BION	fairly set down in studs, and here and there
+3.2.65	BION	pieced with packthread.
+3.2.65	BAP	Who comes with him?
+3.2.66	BION	O, sir, his lackey, for all the world
+3.2.67	BION	caparisoned like the horse; with a linen stock
+3.2.68	BION	on one leg and a kersey boot-hose on the
+3.2.69	BION	other, gartered with a red and blue list; an old
+3.2.70	BION	hat and 'the humour of forty fancies' pricked
+3.2.71	BION	in't for a feather: a monster, a very monster
+3.2.72	BION	in apparel, and not like a Christian footboy or
+3.2.73	BION	a gentleman's lackey.
+3.2.74	TRA	'Tis some odd humour pricks him to this fashion;
+3.2.75	TRA	Yet oftentimes he goes but mean-apparell'd.
+3.2.76	BAP	I am glad he's come, howsoe'er he comes.
+3.2.77	BION	Why, sir, he comes not.
+3.2.78	BAP	Didst thou not say he comes?
+3.2.79	BION	Who? that Petruchio came?
+3.2.80	BAP	Ay, that Petruchio came.
+3.2.81	BION	No, sir; I say his horse comes, with him on his back.
+3.2.82	BAP	Why, that's all one.
+3.2.83	BION	Nay, by Saint Jamy,
+3.2.84	BION	I hold you a penny,
+3.2.85	BION	A horse and a man
+3.2.86	BION	Is more than one,
+3.2.87	BION	And yet not many.
+3.2.sd		[Enter PETRUCHIO and GRUMIO.]
+3.2.89	PET	Come, where be these gallants? who's at home?
+3.2.90	BAP	You are welcome, sir.
+3.2.90	PET	And yet I come not well.
+3.2.90	BAP	And yet you halt not.
+3.2.91	TRA	Not so well apparell'd
+3.2.92	TRA	As I wish you were.
+3.2.93	PET	Were it better, I should rush in thus.
+3.2.94	PET	But where is Kate? where is my lovely bride?
+3.2.95	PET	How does my father? Gentles, methinks you frown:
+3.2.96	PET	And wherefore gaze this goodly company,
+3.2.97	PET	As if they saw some wondrous monument,
+3.2.98	PET	Some comet or unusual prodigy?
+3.2.99	BAP	Why, sir, you know this is your wedding-day:
+3.2.100	BAP	First we were sad, fearing you would not come:
+3.2.101	BAP	Now sadder, that you come so unprovided.
+3.2.102	BAP	Fie, doff this habit, shame to your estate,
+3.2.103	BAP	An eye-sore to our solemn festival!
+3.2.104	TRA	And tells us, what occasion of import
+3.2.105	TRA	Hath all so long detain'd you from your wife,
+3.2.106	TRA	And sent you hither so unlike yourself?
+3.2.107	PET	Tedious it were to tell, and harsh to hear:
+3.2.108	PET	Sufficeth, I am come to keep my word,
+3.2.109	PET	Though in some part enforced to digress;
+3.2.110	PET	Which, at more leisure, I will so excuse
+3.2.111	PET	As you shall well be satisfied withal.
+3.2.112	PET	But where is Kate? I stay too long from her:
+3.2.113	PET	The morning wears, 'tis time we were at church.
+3.2.114	TRA	See not your bride in these unreverent robes:
+3.2.115	TRA	Go to my chamber; put on clothes of mine.
+3.2.116	PET	Not I, believe me: thus I'll visit her.
+3.2.117	BAP	But thus, I trust, you will not marry her.
+3.2.118	PET	Good sooth, even thus; therefore ha' done with words:
+3.2.119	PET	To me she's married, not unto my clothes:
+3.2.120	PET	Could I repair what she will wear in me,
+3.2.121	PET	As I can change these poor accoutrements,
+3.2.122	PET	'Twere well for Kate and better for myself.
+3.2.123	PET	But what a fool am I to chat with you,
+3.2.124	PET	When I should bid good morrow to my bride,.
+3.2.125	PET	And seal the title with a lovely kissl
+3.2.sd		[Exeunt Petruchio and Grumio.]
+3.2.126	TRA	He hath some meaning in his mad attire:
+3.2.127	TRA	We will persuade him, be it possible,
+3.2.128	TRA	To put on better ere he go to church.
+3.2.129	BAP	I'll after him, and see the event of this.
+3.2.sd		[Exeunt Baptista, Gremio, and attendants,]
+3.2.130	TRA	But to her love concerneth us to add
+3.2.131	TRA	Her father's liking: which to bring to pass
+3.2.132	TRA	As I before imparted to your worship,
+3.2.133	TRA	I am to get a man,--whate'er he be,
+3.2.134	TRA	It skills not much, we'll fit him to our turn,--
+3.2.135	TRA	And he shall be Vincentio of Pisa;
+3.2.136	TRA	And make assurance here in Padua
+3.2.137	TRA	Of greater sums than I have promised.
+3.2.138	TRA	So shall you quietly enjoy your hope,
+3.2.139	TRA	And marry sweet Bianca with consent.
+3.2.140	LUC	Were it not that my fellow-schoolmaster
+3.2.141	LUC	Doth watch Bianca's steps so narrowly,
+3.2.142	LUC	'Twere good, methinks, to steal our marriage;
+3.2.143	LUC	Which once perform'd, let all the world say no,
+3.2.144	LUC	I'll keep mine own, despite of all the world.
+3.2.145	TRA	That by degrees we mean to look into,
+3.2.146	TRA	And watch our vantage in this business:
+3.2.147	TRA	We'll over-reach the greybeard, Gremio,
+3.2.148	TRA	The narrow-prying father, Minola,
+3.2.149	TRA	The quaint musician, amorous Licio;
+3.2.150	TRA	All for my master's sake, Lucentio.
+3.2.sd		[Re-enter GREMIO.]
+3.2.151	TRA	Signior Gremio, came you from the church?
+3.2.152	GRE	As willingly as e'er I came from school.
+3.2.153	TRA	And is the bride and bridegroom coming home?
+3.2.154	GRE	A bridegroom say you? 'tis a groom indeed,
+3.2.155	GRE	A grumbling groom, and that the girl shall find.
+3.2.156	TRA	Curster than she? why, 'tis impossible.
+3.2.157	GRE	Why he's a devil, a devil, a very fiend.
+3.2.158	TRA	Why, she's a devil, a devil, the devil's dam.
+3.2.159	GRE	Tut, she's a lamb, a dove, a fool to him!
+3.2.160	GRE	I'll tell you, Sir Lucentio: when the priest
+3.2.161	GRE	Should ask, if Katharine should be his wife,
+3.2.162	GRE	'Ay, by gogs-wouns,' quoth he; and swore so loud,
+3.2.163	GRE	That, all-amazed, the priest let fall the book;
+3.2.164	GRE	And, as he stoop'd again to take it up,
+3.2.165	GRE	The mad-brain'd bridegroom took him such a cuff
+3.2.166	GRE	That down fell priest and book and book and priest:
+3.2.167	GRE	'Now take them up,' quoth he, 'if any list.'
+3.2.168	TRA	What said the wench when he rose again?
+3.2.169	GRE	Trembled and shook; for why, he stamp'd and swore,
+3.2.170	GRE	As if the vicar meant to cozen him.
+3.2.171	GRE	But after many ceremonies done,
+3.2.172	GRE	He calls for wine: 'A health!' quoth he, as if
+3.2.173	GRE	He had been aboard, carousing to his mates
+3.2.174	GRE	After a storm; quaff'd off the muscadel
+3.2.175	GRE	And threw the sops all in the sexton's face;
+3.2.176	GRE	Having no other reason
+3.2.177	GRE	But that his beard grew thin and hungerly
+3.2.178	GRE	And seem'd to ask him sops as he was drinking.
+3.2.179	GRE	This done, he took the bride about the neck
+3.2.180	GRE	And kiss'd her lips with such a clamorous smack
+3.2.181	GRE	That at the parting all the church did echo:
+3.2.182	GRE	And I seeing this came thence for very shame;
+3.2.183	GRE	And after me, I know, the rout is coming.
+3.2.184	GRE	Such a mad marriage never was before:
+3.2.185	GRE	Hark, hark! I hear the minstrels play.
+3.2.sd		[Music.]
+3.2.sd		[Re-enter PETRUCHIO, KATHARINA, BIANCA, BAPTISTA, HORTENSIO, GRUMIO, and Train.]
+3.2.186	PET	Gentlemen and friends, I thank you for your pains:
+3.2.187	PET	I know you think to dine with me to-day,
+3.2.188	PET	And have prepared great store of wedding cheer;
+3.2.189	PET	But so it is, my haste doth call me hence,
+3.2.190	PET	And therefore here I mean to take my leave.
+3.2.191	BAP	Is't possible you will away to-night?
+3.2.192	PET	I must away to-day, before night come:
+3.2.193	PET	Make it no wonder; if you knew my business,
+3.2.194	PET	You would entreat me rather go than stay.
+3.2.195	PET	And, honest company, I thank you all,
+3.2.196	PET	That have beheld me give away myself
+3.2.197	PET	To this most patient, sweet and virtuous wife:
+3.2.198	PET	Dine with my father, drink a health to me;
+3.2.199	PET	For I must hence; and farewell to you all.
+3.2.200	TRA	Let us entreat you stay till after dinner.
+3.2.201	PET	It may not be.
+3.2.202	GRE	Let me entreat you.
+3.2.203	PET	It cannot be.
+3.2.204	KATH	Let me entreat you.
+3.2.204	PET	I am content.
+3.2.204	KATH	Are you content to stay?
+3.2.205	PET	I am content you shall entreat me stay;
+3.2.206	PET	But yet not stay, entreat me how you can.
+3.2.207	KATH	Now, if you love me, stay.
+3.2.207	PET	Grumio, my horse.
+3.2.207	GRU	Ay, sir, they be ready: the oats have
+3.2.208	GRU	eaten the horses.
+3.2.209	KATH	Nay, then,
+3.2.210	KATH	Do what thou canst, I will not go to-day;
+3.2.211	KATH	No, nor to-morrow, not till I please myself.
+3.2.212	KATH	The door is open, sir; there lies your way;
+3.2.213	KATH	You may be jogging whiles your boots are green;
+3.2.214	KATH	For me, I'll not be gone till I please myself:
+3.2.215	KATH	'Tis like you'll prove a jolly surly groom,
+3.2.216	KATH	That take it on you at the first so roundly.
+3.2.217	PET	O Kate, content thee; prithee, be not angry.
+3.2.218	KATH	I will be angry: what hast thou to do?
+3.2.219	KATH	Father, be quiet: he shall stay my leisure.
+3.2.220	GRE	Ay, marry, sir, now it begins to work.
+3.2.221	KATH	Gentlemen, forward to the bridal dinner:
+3.2.222	KATH	I see a woman may be made a fool,
+3.2.223	KATH	If she had not a spirit to resist.
+3.2.224	PET	They shall go forward, Kate, at thy command.
+3.2.225	PET	Obey the bride, you that attend on her;
+3.2.226	PET	Go to the feast, revel and domineer,
+3.2.227	PET	Carouse full measure to her maidenhead,
+3.2.228	PET	Be mad and merry, or go hang yourselves:
+3.2.229	PET	But for my bonny Kate, she must with me.
+3.2.230	PET	Nay, look not big, nor stamp, nor stare, nor fret;
+3.2.231	PET	I will be master of what is mine own:
+3.2.232	PET	She is my goods, my chattels; she is my house,
+3.2.233	PET	My household stuff, my field, my barn,
+3.2.234	PET	My horse, my ox, my ass, my any thing;
+3.2.235	PET	And here she stands, touch her whoever dare;
+3.2.236	PET	I'll bring mine action on the proudest he
+3.2.237	PET	That stops my way in Padua. Grumio,
+3.2.238	PET	Draw forth thy weapon, we are beset with thieves;
+3.2.239	PET	Rescue thy mistress, if thou be a man,
+3.2.240	PET	Fear not, sweet wench, they shall not touch thee, Kate:
+3.2.241	PET	I'll buckler thee against a million.
+3.2.sd		[Exeunt Petruchio, Katharina, and Grumio.]
+3.2.242	BAP	Nay, let them go, a couple of quiet ones.
+3.2.243	GRE	Went they not quickly, I should die with laughing.
+3.2.244	TRA	Of all mad matches never was the like.
+3.2.245	LUC	Mistress, what's your opinion of your sister?
+3.2.246	BIAN	That, being mad herself, she's madly mated.
+3.2.247	GRE	I warrant him, Petruchio is Kated.
+3.2.248	BAP	Neighbours and friends, though bride and bridegroom wants
+3.2.249	BAP	For to supply the places at the table,
+3.2.250	BAP	You know there wants no junkets at the feast.
+3.2.251	BAP	Lucentio, you shall supply the bridegroom's place;
+3.2.252	BAP	And let Bianca take her sister's room.
+3.2.253	TRA	Shall sweet Bianca practise how to bride it?
+3.2.254	BAP	She shall, Lucentio. Come, gentlemen, let's go.
+3.2.sd		[Exeunt.]
+
+## Act 4, Scene 1
+4.1.sd		[PETRUCHIO'S country house.]
+4.1.sd		[Enter GRUMIO.]
+4.1.1	GRU	Fie, fie on all tired jades, on all mad
+4.1.2	GRU	masters, and all foul ways! Was ever man so
+4.1.3	GRU	beaten? was ever man so raved? was ever
+4.1.4	GRU	man so weary? I am sent before to make a
+4.1.5	GRU	fire, and they are coming after to warm them.
+4.1.6	GRU	Now, were not I a little pot and soon hot, my
+4.1.7	GRU	very lips might freeze to my teeth, my tongue
+4.1.8	GRU	to the roof of my mouth, my heart in my belly,
+4.1.9	GRU	ere I should come by a fire to thaw me: but
+4.1.10	GRU	I, with blowing the fire, shall warm myself;
+4.1.11	GRU	for, considering the weather, a taller man than
+4.1.12	GRU	I will take cold. Holla, ho! Curtis.
+4.1.sd		[Enter CURTIS.]
+4.1.13	CURT	Who is that calls so coldly?
+4.1.14	GRU	A piece of ice: if thou doubt it, thou
+4.1.15	GRU	mayst slide from my shoulder to my heel with
+4.1.16	GRU	no greater a run but my head and my neck. A
+4.1.17	GRU	fire, good Curtis.
+4.1.18	CURT	Is my master and his wife coming,
+4.1.19	CURT	Grumio?
+4.1.20	GRU	O, ay, Curtis, ay: and therefore fire,
+4.1.21	GRU	fire; cast on no water.
+4.1.22	CURT	Is she so hot a shrew as she's reported?
+4.1.23	GRU	She was, good Curtis, before this
+4.1.24	GRU	frost: but, thou knowest, winter tames man,
+4.1.25	GRU	woman and beast; for it hath tamed my old
+4.1.26	GRU	master and my new mistress and myself, fellow
+4.1.27	GRU	Curtis.
+4.1.28	CURT	Away, you three-inch fool! I am no beast.
+4.1.29	GRU	Am I but three inches? why, thy
+4.1.30	GRU	horn is a foot; and so long am I at the least.
+4.1.31	GRU	But wilt thou make a fire, or shall I complain
+4.1.32	GRU	on thee to our mistress, whose hand, she being
+4.1.33	GRU	now at hand, thou shalt soon feel, to thy cold
+4.1.34	GRU	comfort, for being slow in thy hot office?
+4.1.35	CURT	I prithee, good Grumio, tell me, how
+4.1.36	CURT	goes the world?
+4.1.37	GRU	A cold world, Curtis, in every office
+4.1.38	GRU	but thine; and therefore fire: do thy duty,
+4.1.39	GRU	and have thy duty; for my master and mistress
+4.1.40	GRU	are almost frozen to death.
+4.1.41	CURT	There's fire ready; and therefore,
+4.1.42	CURT	good Grumio, the news.
+4.1.43	GRU	Why, 'Jack, boy! ho! boy!' and as
+4.1.44	GRU	much news as will thaw.
+4.1.45	CURT	Come, you are so full of cony-catching!
+4.1.46	GRU	Why, therefore fire; for I have
+4.1.47	GRU	caught extreme cold. Where's the cook? is
+4.1.48	GRU	supper ready, the house trimmed, rushes
+4.1.49	GRU	strewed, cobwebs swept; the serving-men in
+4.1.50	GRU	their new fusttian, their white stockings, and
+4.1.51	GRU	every officer his wedding-garment on? Be the
+4.1.52	GRU	jacks fair within, the jills fair without, the carpets
+4.1.53	GRU	laid, and every thing in order?
+4.1.54	CURT	All ready; and therefore, I pray thee, news.
+4.1.55	GRU	First, know, my horse is tired; my
+4.1.56	GRU	master and mistress fallen out.
+4.1.57	CURT	How?
+4.1.58	GRU	Out of their saddles into the dirt;
+4.1.60	GRU	and thereby hangs a tale.
+4.1.61	CURT	Let's ha't, good Grumio.
+4.1.62	GRU	Lend thine ear.
+4.1.63	CURT	Here.
+4.1.64	GRU	There.
+4.1.sd		[Strikes him.]
+4.1.65	CURT	This is to feel a tale, not to hear a tale.
+4.1.66	GRU	And therefore 'tis called a sensible
+4.1.67	GRU	tale: and this cuff was but to knock at your
+4.1.68	GRU	ear, and beseech listening. Now I begin: Imprimis,
+4.1.69	GRU	we came down a foul hill, my master
+4.1.70	GRU	riding behind my mistress,--
+4.1.71	CURT	Both of one horse?
+4.1.72	GRU	What's that to thee?
+4.1.73	CURT	Why, a horse.
+4.1.73	GRU	Tell thou the tale: but hadst thou not
+4.1.74	GRU	crossed me, thou shouldst have heard how her
+4.1.75	GRU	horse fell and she under her horse; thou
+4.1.76	GRU	shouldst have heard in how miry a place, how
+4.1.77	GRU	she was bemoiled, how he left her with the
+4.1.78	GRU	horse upon her, how he beat me because her
+4.1.79	GRU	horse stumbled, how she waded through the
+4.1.80	GRU	dirt to pluck him off me, how he swore, how
+4.1.81	GRU	she prayed, that never prayed before, how I
+4.1.82	GRU	cried, how the horses ran away, how her bridle
+4.1.83	GRU	was burst, how I lost my crupper, with many
+4.1.84	GRU	things of worthy memory, which now shall die
+4.1.85	GRU	in oblivion and thou return unexpe rienced to
+4.1.86	GRU	thy grave.
+4.1.87	CURT	By this reckoning he is more shrew than she.
+4.1.88	GRU	Ay; and that thou and the proudest
+4.1.89	GRU	of you all shall find when he comes home. But
+4.1.90	GRU	what talk I of this? Call forth Nathaniiel, Joseph,
+4.1.91	GRU	Nicholas, Philip, Walter, Suga sop and
+4.1.92	GRU	the rest: let their heads be sleekly combed,
+4.1.93	GRU	their blue coats brushed and their garters of
+4.1.94	GRU	an indifferent knit: let them curtsy with their
+4.1.95	GRU	left legs and not presume to touch a hair of
+4.1.96	GRU	my master's horse-tail till they kiss their hands.
+4.1.97	GRU	Are they all ready?
+4.1.98	CURT	They are.
+4.1.99	GRU	Call them forth.
+4.1.100	CURT	Do you hear, ho? you must meet my
+4.1.101	CURT	master to countenance my mistress.
+4.1.102	GRU	Why, she hath a face of her own.
+4.1.103	CURT	Who knows not that?
+4.1.104	GRU	Thou, it seems, that calls for company
+4.1.105	GRU	to countenance her.
+4.1.106	CURT	I call them forth to credit her.
+4.1.107	GRU	Why, she comes to borrow nothing of them.
+4.1.sd		[Enter four or five Serving-men.]
+4.1.108	NATH	Welcome home, Grumio!
+4.1.110	PHIL	How now, Grumio!
+4.1.111	JOS	What, Grumio!
+4.1.112	NICH	Fellow Grumio!
+4.1.113	NATH	How now, old lad?
+4.1.114	GRU	Welcome, you;--how now, you;--
+4.1.115	GRU	what, you;--fellow, you;--and thus much for
+4.1.116	GRU	greeting. Now, my spruce companions, is all
+4.1.117	GRU	ready, and all things neat?
+4.1.119	NATH	All things is ready. How near is our master?
+4.1.120	GRU	E'en at hand, alighted by this; and
+4.1.121	GRU	therefore be not--Cock's passion, silence! I
+4.1.122	GRU	hear my master.
+4.1.sd		[Enter PETRUCHIO and KATHARINA.]
+4.1.123	PET	Where be these knaves? What, no man at door
+4.1.124	PET	To hold my stirrup nor to take my horse!
+4.1.125	PET	Where is Nathaniel, Gregory, Philip?
+4.1.126	ALL SERV	Here, here, sir; here, sir.
+4.1.127	PET	Here, sir! here, sir! here, sir! here, sir!
+4.1.128	PET	You logger-headed and unpolish'd grooms!
+4.1.129	PET	What, no attendance? no regard? no duty?
+4.1.130	PET	Where is the foolish knave I sent before?
+4.1.131	GRU	Here, sir; as foolish as I was before.
+4.1.132	PET	You peasant swain! you whoreson malt-horse drudge!
+4.1.133	PET	Did I not bid thee meet me in the park,
+4.1.134	PET	And bring along these rascal knaves with thee?
+4.1.135	GRU	Nathaniel's coat, sir, was not fully made,
+4.1.136	GRU	And Gabriel's pumps were all unpink'd i' the heel;
+4.1.137	GRU	There was no link to colour Peter's hat,
+4.1.138	GRU	And Walter's dagger was not come from sheathing:
+4.1.139	GRU	There were none fine but Adam, Ralph, and Gregory;
+4.1.140	GRU	The rest were ragged, old, and beggarly;
+4.1.141	GRU	Yet, as they are, here are they come to meet you.
+4.1.142	PET	Go, rascals, go, and fetch my supper in.
+4.1.sd		[Exeunt Servants.]
+4.1.sd		[Singing]
+4.1.143	PET	Where is the life that late I led--
+4.1.144	PET	Where are those--Sit down, Kate, and welcome.--
+4.1.145	PET	Soud, soud, soud, soud!
+4.1.sd		[Re-enter Servants with supper.]
+4.1.146	PET	Why, when, I say? Nay, good sweet Kate, be merry.
+4.1.147	PET	Off with my boots, you rogues! you villains, when?
+4.1.sd		[Sings]
+4.1.148	PET	It was the friar of orders grey,
+4.1.149	PET	As he forth walked on his way:--
+4.1.150	PET	Out, you rogue! you pluck my foot awry:
+4.1.151	PET	Take that, and mend the plucking off the other.
+4.1.sd		[Strikes him.]
+4.1.152	PET	Be merry, Kate. Some water, here; what, ho!
+4.1.153	PET	Where's my spaniel Troilus? Sirrah, get you hence,
+4.1.154	PET	And bid my cousin Ferdinand come hither:
+4.1.155	PET	One, Kate, that you must kiss, and be acqainted with.
+4.1.156	PET	Where are my slippers? Shall I have some water?
+4.1.sd		[Enter one with water.]
+4.1.157	PET	Come, Kate, and wash, and welcome heartily.
+4.1.158	PET	You whoreson villain! will you let it fall?
+4.1.sd		[Strikes him.]
+4.1.159	KATH	Patience, I pray you; 'twas a fault unwilling.
+4.1.160	PET	A whoreson beetle-headed, flap-ear'd knave!
+4.1.161	PET	Come, Kate, sit down; I know you have a stomach.
+4.1.162	PET	Will you give thanks, sweet Kate; or else shall I?
+4.1.163	PET	What's this? mutton?
+4.1.163	FIRST SERV	Ay.
+4.1.163	PET	Who brought it?
+4.1.164	PETER	I.
+4.1.164	PET	'Tis burnt; and so is all the meat.
+4.1.165	PET	What dogs are these! Where is the rascal cook?
+4.1.166	PET	How durst you, villains, bring it from the dresser,
+4.1.167	PET	And serve it thus to me that love it not?
+4.1.168	PET	There, take it to you, trenchers, cups, and all:
+4.1.sd		[Throws the meat, &c. about the stage.]
+4.1.169	PET	You heedless joltheads and unmanner'd slaves!
+4.1.170	PET	What, do you grumble? I'll be with you straight.
+4.1.171	KATH	I pray you, husband, be not so disquiet:
+4.1.172	KATH	The meat was well, if you were so contented.
+4.1.173	PET	I tell thee, Kate, 'twas burnt and dried away;
+4.1.174	PET	And I expressly am forbid to touch it,
+4.1.175	PET	For it engenders choler, planteth anger;
+4.1.176	PET	And better 'twere that both of us did fast,
+4.1.177	PET	Since, of ourselves, ourselves are choleric,
+4.1.178	PET	Than fed it with such over-roasted flesh.
+4.1.179	PET	Be patient; tomorrow 't shall be mended,
+4.1.180	PET	And, for this night, we'll fast for company.
+4.1.181	PET	Come, I will bring thee to thy bridal chamber.
+4.1.sd		[Exeunt.]
+4.1.sd		[Re-enter Servants severally.]
+4.1.182	NATH	Peter, didst ever see the like?
+4.1.183	PET	He kills her in her own humour,
+4.1.sd		[Re-enter CURTIS.]
+4.1.184	GRU	Where is he?
+4.1.185	CURT	In her chamber, making a sermon of continency to her;
+4.1.186	CURT	And rails, and swears, and rates, that she, poor soul,
+4.1.187	CURT	Knows not which way to stand, to look, to speak,
+4.1.188	CURT	And sits as one new-risen from a dream.
+4.1.200	CURT	Away, away! for he is coming hither.
+4.1.sd		[Exeunt.]
+4.1.sd		[Re-enter PETRUCHIO.]
+4.1.201	PET	Thus have I politicly begun my reign,
+4.1.202	PET	And 'tis my hope to end successfully.
+4.1.203	PET	My falcon now is sharp and passing empty;
+4.1.204	PET	And till she stoop she must not be full-gorged,
+4.1.205	PET	For then she never looks upon her lure.
+4.1.206	PET	Another way I have to man my haggard,
+4.1.207	PET	To make her come and know her keeper's call,
+4.1.208	PET	That is, to watch her, as we watch these kites
+4.1.209	PET	That bate and beat and will not be obedient.
+4.1.210	PET	She eat no meat to-day, nor none shall eat;
+4.1.211	PET	Last night she slept not, nor to-night she shall not;
+4.1.212	PET	As with the meat, some undeserved fault
+4.1.213	PET	I'll find about the making of the bed;
+4.1.214	PET	And here I'll fling the pillow, there the bolster,
+4.1.215	PET	This way the coverlet, another way the sheets:
+4.1.216	PET	Ay, and amid this hurly I intend
+4.1.217	PET	That all is done in reverend care of her;
+4.1.218	PET	And in conclusion she shall watch all night:
+4.1.219	PET	And if she chance to nod I'll rail and brawl
+4.1.220	PET	And with the clamour keep her still awake.
+4.1.221	PET	This is a way to kill a wife with kindness;
+4.1.222	PET	And thus I'll curb her mad and headstrong humour.
+4.1.223	PET	He that knows better how to tame a shrew,
+4.1.224	PET	Now let him speak: 'tis charity to show.
+4.1.sd		[Exit.]
+
+## Act 4, Scene 2
+4.2.sd		[Padua. Before BAPTISTA'S house.]
+4.2.sd		[Enter TRANIO and HORTENSIO.]
+4.2.1	TRA	Is't possible, friend Licio, that Mistress Bianca
+4.2.2	TRA	Doth fancy any other but Lucentio?
+4.2.3	TRA	I tell you, sir, she bears me fair in hand.
+4.2.4	HOR	Sir, to satisfy you in what I have said,
+4.2.5	HOR	Stand by and mark the manner of his teaching.
+4.2.sd		[Enter BIANCA and LUCENTIO.]
+4.2.6	LUC	Now, mistress, profit you in what you read?
+4.2.7	BIAN	What, master, read you? first resolve me that.
+4.2.8	LUC	I read that I profess, the Art to Love.
+4.2.9	BIAN	And may you prove, sir, master of your art!
+4.2.10	LUC	While you, sweet dear, prove mistress of my heart!
+4.2.11	HOR	Quick, proceeders, marry! Now, tell me, I pray,
+4.2.12	HOR	You that durst swear that your mistress Bianca
+4.2.13	HOR	Loved none in the world so well as Lucentio.
+4.2.14	TRA	O despiteful love! unconstant womankind
+4.2.15	TRA	I tell thee, Licio, this is wonderful.
+4.2.16	HOR	Mistake no more: I am not Licio,
+4.2.17	HOR	Nor a musician, as I seem to be;
+4.2.18	HOR	But one that scorn to live in this disguise,
+4.2.19	HOR	For such a one as leaves a gentleman,
+4.2.20	HOR	And makes a god of such a cullion:
+4.2.21	HOR	Know, sir, that I am call'd Hortensio.
+4.2.22	TRA	Signior Hortensio, I have often heard
+4.2.23	TRA	Of your entire affection to Bianca;
+4.2.24	TRA	And since my eyes are witness of her lightness,
+4.2.25	TRA	I will with you, if you be so contented,
+4.2.26	TRA	Forswear Bianca and her love for ever.
+4.2.27	HOR	See, how they kiss and court Signior Lucentio,
+4.2.28	HOR	Here is my hand, and here I firmly vow
+4.2.29	HOR	Never to woo her more, but do forswear her,
+4.2.30	HOR	As one unworthy all the former favours
+4.2.31	HOR	That I have fondly flatter'd her withal.
+4.2.32	TRA	And here I take the like unfeigned oath,
+4.2.33	TRA	Never to marry with her though she would entreat:
+4.2.34	TRA	Fie on her! see, how beastly she doth court him!
+4.2.35	HOR	Would all the world but he had quite forsworn!
+4.2.36	HOR	For me, that I may surely keep mine oath,
+4.2.37	HOR	I will be married to a wealthy widow,
+4.2.38	HOR	Ere three days pass, which hath as long loved me
+4.2.39	HOR	As I have loved this proud disdainful haggard.
+4.2.40	HOR	And so farewell, Signior Lucentio.
+4.2.41	HOR	Kindness in women, not their beauteous looks,
+4.2.42	HOR	Shall win my love: and so I take my leave,
+4.2.43	HOR	In resolution as I swore before.
+4.2.sd		[Exit.]
+4.2.44	TRA	Mistress Bianca, bless you with such grace
+4.2.45	TRA	As 'longeth to a lover's blessed case
+4.2.46	TRA	Nay, I have ta'en you napping, gentle love,
+4.2.47	TRA	And have forsworn you with Hortensio.
+4.2.48	BIAN	Tranio, you jest: but have you both forsworn me?
+4.2.49	TRA	Mistress, we have.
+4.2.49	LUC	Then we are rid of Licio.
+4.2.50	TRA	I' faith, he'll have a lusty widow now,
+4.2.51	TRA	That shall be woo'd and wedded in a day.
+4.2.51	BIAN	God give him joy!
+4.2.52	TRA	Ay, and he'll tame her.
+4.2.53	BIAN	He says so, Tranio.
+4.2.54	TRA	Faith, he is gone unto the tamingschool.
+4.2.55	BIAN	The taming-school! what, is there such a place?
+4.2.56	TRA	Ay, mistress, and Petruchio is the master;
+4.2.57	TRA	That teacheth tricks eleven and twenty long,
+4.2.58	TRA	To tame a shrew and charm her chattering tongue.
+4.2.sd		[Enter BIONDELLO.]
+4.2.59	BION	O master, master, I have watch'd so long
+4.2.60	BION	That I am dog-weary: but at last I spied
+4.2.61	BION	An ancient angel coming down the hill,
+4.2.62	BION	Will serve the turn.
+4.2.62	TRA	What is he, Biondello?
+4.2.63	BION	Master, a mercatante, or a pedant,
+4.2.64	BION	I know not what; but formal in apparel,
+4.2.65	BION	In gait and countenance surely like a father.
+4.2.66	LUC	And what of him, Tranio?
+4.2.67	TRA	If he be credulous and trust my tale,
+4.2.68	TRA	I'll make him glad to seem Vincentio,
+4.2.69	TRA	And give assurance to Baptista Minola,
+4.2.70	TRA	As if he were the right Vincentio.
+4.2.71	TRA	Take in your love, and then let me alone.
+4.2.sd		[Exeunt Lucentio and Bianca.]
+4.2.sd		[Enter a Pedant.]
+4.2.72	PED	God save you, sir!
+4.2.72	TRA	And you, sir! you are welcome.
+4.2.73	TRA	Travel you far on, or are you at the farthest?
+4.2.74	PED	Sir, at the farthest for a week or two:
+4.2.75	PED	But then up farther, and as far as Rome;
+4.2.76	PED	And so to Tripoli, if God lend me life.
+4.2.77	TRA	What countryman, I pray?
+4.2.77	PED	Of Mantua.
+4.2.78	TRA	Of Mantua, sir? marry, God forbid!
+4.2.79	TRA	And come to Padua, careless of your life?
+4.2.80	PED	My life, sir! how, I pray? for that goes hard.
+4.2.81	TRA	'Tis death for any one in Mantua
+4.2.82	TRA	To come to Padua. Know you not the cause?
+4.2.83	TRA	Your ships are stay'd at Venice, and the duke,
+4.2.84	TRA	For private quarrel 'twixt your duke and him,
+4.2.85	TRA	Hath publish'd and proclaim'd it openly:
+4.2.86	TRA	'Tis marvel, but that you are but newly come,
+4.2.87	TRA	You might have heard it else proclaim'd about.
+4.2.88	PED	Alas! sir, it is worse for me than so;
+4.2.89	PED	For I have bills for money by exchange
+4.2.90	PED	From Florence and must here deliver them.
+4.2.91	TRA	Well, sir, to do you courtesy,
+4.2.92	TRA	This will I do, and this I will advise you:
+4.2.93	TRA	First, tell me, have you ever been at Pisa?
+4.2.94	PED	Ay, sir, in Pisa have I often been,
+4.2.95	PED	Pisa renowned for grave citizens.
+4.2.96	TRA	Among them know you one Vincentio?
+4.2.97	PED	I know him not, but I have heard of him;
+4.2.98	PED	A merchant of incomparable wealth.
+4.2.99	TRA	He is my father, sir; and, sooth to say,
+4.2.100	TRA	In countenance somewhat doth resemble you.
+4.2.sd		[Aside]
+4.2.101	BION	As much as an apple doth an oyster, and all one.
+4.2.102	TRA	To save your life in this extremity,
+4.2.103	TRA	This favour will I do you for his sake;
+4.2.104	TRA	And think it not the worst of all your fortunes
+4.2.105	TRA	That you are like to Sir Vincentio.
+4.2.106	TRA	His name and credit shall you undertake,
+4.2.107	TRA	And in my house you shall be friendly lodged:
+4.2.108	TRA	Look that you take upon you as you should;
+4.2.109	TRA	You understand me, sir: so shall you stay
+4.2.110	TRA	Till you have done your business in the city:
+4.2.111	TRA	If this be courtesy, sir, accept of it.
+4.2.112	PED	O sir, I do: and will repute you ever
+4.2.113	PED	The patron of my life and liberty.
+4.2.114	TRA	Then go with me to make the matter good.
+4.2.115	TRA	This, by the way, I let you understand;
+4.2.116	TRA	My father is here look'd for every day,
+4.2.117	TRA	To pass assurance of a dower in marriage
+4.2.118	TRA	'Twixt me and one Baptista's daughter here:
+4.2.119	TRA	In all these circumstances I'll instruct you:
+4.2.120	TRA	Go with me to clothe you as becomes you.
+4.2.sd		[Exeunt.]
+
+## Act 4, Scene 3
+4.3.sd		[A room in PETRUCHIO'S house.]
+4.3.sd		[Enter KATHARINA and GRUMIO.]
+4.3.1	GRU	No, no, forsooth; I dare not for my life.
+4.3.2	KATH	The more my wrong, the more his spite appears:
+4.3.3	KATH	What, did he marry me to famish me?
+4.3.4	KATH	Beggars, that come unto my father's door
+4.3.5	KATH	Upon entreaty have a present alms;
+4.3.6	KATH	If not, elsewhere they meet with charity:
+4.3.7	KATH	But I, who never knew how to entreat,
+4.3.8	KATH	Nor never needed that I should entreat,
+4.3.9	KATH	Am starved for meat, giddy for lack of sleep,
+4.3.10	KATH	With oaths kept waking and with brawling fed:
+4.3.11	KATH	And that which spites me more than all these wants,
+4.3.12	KATH	He does it under name of perfect love;
+4.3.13	KATH	As who should say, if I should sleep or eat,
+4.3.14	KATH	'Twere deadly sickness or else present death.
+4.3.15	KATH	I prithee go and get me some repast;
+4.3.16	KATH	I care not what, so it be wholesome food.
+4.3.17	GRU	What say you to a neat's foot?
+4.3.18	KATH	'Tis passing good: I prithee let me have it.
+4.3.19	GRU	I fear it is too choleric a meat.
+4.3.20	GRU	How say you to a fat tripe finely broil'd?
+4.3.21	KATH	I like it well: good Grumio, fetch it me.
+4.3.22	GRU	I cannot tell; I fear 'tis choleric.
+4.3.23	GRU	What say you to a piece of beef and mustard?
+4.3.24	KATH	A dish that I do love to feed upon.
+4.3.25	GRU	Ay, but the mustard is too hot a little.
+4.3.26	KATH	Why then, the beef, and let the mustard rest.
+4.3.27	GRU	Nay then, I will not: you shall have the mustard,
+4.3.28	GRU	Or else you get no beef of Grumio.
+4.3.29	KATH	Then both, or one, or any thing thou wilt.
+4.3.30	GRU	Why then, the mustard without the beef.
+4.3.31	KATH	Go, get thee gone, thou false deluding slave,
+4.3.sd		[Beats him.]
+4.3.32	KATH	That feed'st me with the very name of meat:
+4.3.33	KATH	Sorrow on thee and all the pack of you,
+4.3.34	KATH	That triumph thus upon my misery
+4.3.35	KATH	Go, get thee gone, I say.
+4.3.sd		[Enter PETRUCHIO and HORTENSIO with meat.]
+4.3.36	PET	How fares my Kate? What, sweeting, all amort?
+4.3.37	HOR	Mistress, what cheer?
+4.3.37	KATH	Faith, as cold as can be.
+4.3.38	PET	Pluck up thy spirits; look cheerfully upon me.
+4.3.39	PET	Here, love; thou see'st how diligent I am
+4.3.40	PET	To dress thy meat myself and bring it thee:
+4.3.41	PET	I am sure, sweet Kate, this kindness merits thanks.
+4.3.42	PET	What, not a word? Nay, then thou lovest it not;
+4.3.43	PET	And all my pains is sorted to no proof.
+4.3.44	PET	Here, take away this dish.
+4.3.44	KATH	I pray you, let it stand.
+4.3.45	PET	The poorest service is repaid with thanks;
+4.3.46	PET	And so shall mine, before you touch the meat.
+4.3.47	KATH	I thank you, sir.
+4.3.48	HOR	Signior Petruchio, fie! you are to blame.
+4.3.49	HOR	Come, Mistress Kate, I'll bear you company.
+4.3.sd		[Aside]
+4.3.50	PET	Eat it up all, Hortensio, if thou lovest me.
+4.3.51	PET	Much good do it unto thy gentle heart
+4.3.52	PET	Kate, eat apace: and now, my honey love,
+4.3.53	PET	We will return unto thy father's house
+4.3.54	PET	And revel it as bravely as the best,
+4.3.55	PET	With silken coats and caps and golden rings,
+4.3.56	PET	With ruffs and cuffs and fardingales and things;
+4.3.57	PET	With scarfs and fans and double change of bravery,
+4.3.58	PET	With amber bracelets, beads and all this knavery;
+4.3.59	PET	What, hast thou dined? The tailor stays thy leisure,
+4.3.60	PET	To deck thy body with his ruffling treasure.
+4.3.sd		[Enter Tailor.]
+4.3.61	PET	Come, tailor, let us see these ornaments;
+4.3.62	PET	Lay forth the gown.
+4.3.sd		[Enter Haberdasher.]
+4.3.63	PET	What news with you, sir?
+4.3.63	HAB	Here is the cap your worship did bespeak.
+4.3.64	PET	Why, this was moulded on a porringer;
+4.3.65	PET	A velvet dish: fie, fie! 'tis lewd and filthy:
+4.3.66	PET	Why, 'tis a cockle or a walnut-shell,
+4.3.67	PET	A knack, a toy, a trick, a baby's cap:
+4.3.68	PET	Away with it! come, let me have a bigger.
+4.3.69	KATH	I'll have no bigger: this doth fit the time,
+4.3.70	KATH	And gentlewomen wear such caps as these.
+4.3.71	PET	When you are gentle, you shall have one too,
+4.3.72	PET	And not till then.
+4.3.sd		[Aside]
+4.3.72	HOR	That will not be in haste.
+4.3.73	KATH	Why, sir, I trust I may have leave to speak;
+4.3.74	KATH	And speak I will; I am no child, no babe:
+4.3.75	KATH	Your betters have endured me say my mind,
+4.3.76	KATH	And if you cannot, best you stop your ears,
+4.3.77	KATH	My tongue will tell the anger of my heart,
+4.3.78	KATH	Or else my heart concealing it will break,
+4.3.79	KATH	And rather than it shall, I will be free
+4.3.80	KATH	Even to the uttermost, as I please, in words.
+4.3.81	PET	Why, thou say'st true; it is a paltry cap,
+4.3.82	PET	A custard-coffin, a bauble, a silken pie:
+4.3.83	PET	I love thee well, in that thou likest it not.
+4.3.84	KATH	Love me or love me not, I like the cap;
+4.3.85	KATH	And it I will have, or I will have none.
+4.3.sd		[Exit Haberdasher.]
+4.3.86	PET	Thy gown? why, ay: come, tailor, let us see 't.
+4.3.87	PET	O mercy, God! what masquing stuff is here?
+4.3.88	PET	What's this? a sleeve? 'tis like a demicannon:
+4.3.89	PET	What, up and down, carved like an appletart?
+4.3.90	PET	Here's snip and nip and cut and slish and slash,
+4.3.91	PET	Like to a censer in a barber's shop:
+4.3.92	PET	Why, what i' devil's name, tailor, call'st thou this?
+4.3.sd		[Aside]
+4.3.93	HOR	I see she's like to have neither cap nor gown.
+4.3.94	TAI	You bid me make it orderly and well,
+4.3.95	TAI	According to the fashion and the time.
+4.3.96	PET	Marry, and did; but if you be remember'd,
+4.3.97	PET	I did not bid you mar it to the time.
+4.3.98	PET	Go, hop me over every kennel home,
+4.3.99	PET	For you shall hop without my custom, sir:
+4.3.100	PET	I'll none of it: hence! make your best of it.
+4.3.101	KATH	I never saw a better-fashion'd gown,
+4.3.102	KATH	More quaint, more pleasing, nor more commendable:
+4.3.103	KATH	Belike you mean to make a puppet of me.
+4.3.104	PET	Why, true; he means to make a puppet of thee.
+4.3.105	TAI	She says your worship means to make a puppet of her.
+4.3.106	PET	O monstrous arrogance! Thou liest,
+4.3.107	PET	thou thread, thou thimble,
+4.3.108	PET	Thou yard, three-quarters, half-yard, quarter, nail!
+4.3.109	PET	Thou flea, thou nit, thou winter-cricket thou!
+4.3.110	PET	Braved in mine own house with a skein of thread?
+4.3.111	PET	Away, thou rag, thou quantity, thou remnant;
+4.3.112	PET	Or I shall so be-mete thee with thy yard
+4.3.113	PET	As thou shall think on prating whilst thou livest!
+4.3.114	PET	I tell thee, I, that thou hast marr'd her gown.
+4.3.115	TAI	Your worship is deceived; the gown is made
+4.3.116	TAI	Just as my master had direction:
+4.3.117	TAI	Grumio gave order how it should be done.
+4.3.118	GRU	I gave him no order; I gave him the stuff.
+4.3.120	TAI	But how did you desire it should be made?
+4.3.121	GRU	Marry, sir, with needle and thread.
+4.3.122	TAI	But didst you not request to have it cut?
+4.3.123	GRU	Thou hast faced many things.
+4.3.124	TAI	I have.
+4.3.125	GRU	Face not me: thou hast braved many
+4.3.126	GRU	men; brave not me; I will neither be faced
+4.3.127	GRU	nor braved. I say unto thee, I bid thy master
+4.3.128	GRU	cut out the gown; but I did not bid him cut it
+4.3.129	GRU	to pieces: ergo, thou liest.
+4.3.131	TAI	Why, here is the note of the fashion to testify.
+4.3.132	PET	Read it.
+4.3.133	GRU	The note lies in's throat, if he say I said so.
+4.3.sd		[Reads]
+4.3.134	TAI	'Imprimis, a loose-bodied gown:'
+4.3.135	GRU	Master, if ever I said loose-bodied
+4.3.136	GRU	gown, sew me in the skirts of it, and beat me
+4.3.137	GRU	to death with a bottom of brown thread: I
+4.3.138	GRU	said a gown.
+4.3.139	PET	Proceed.
+4.3.sd		[Reads]
+4.3.140	TAI	'With a small compassed cape:'
+4.3.141	GRU	I confess the cape.
+4.3.sd		[Reads]
+4.3.142	TAI	'With a trunk sleeve:'
+4.3.143	GRU	I confess two sleeves.
+4.3.sd		[Reads]
+4.3.144	TAI	'The sleeves curiously cut.'
+4.3.145	PET	Ay, there's the villany.
+4.3.146	GRU	Error i' the bill, sir; error i' the bill.
+4.3.147	GRU	I commanded the sleeves should be cut out and
+4.3.148	GRU	sewed up again; and that I'll prove upon thee,
+4.3.149	GRU	though thy little finger be armed in a thimble.
+4.3.150	TAI	This is true that I say: an I had thee
+4.3.151	TAI	in place where, thou shouldst know it.
+4.3.152	GRU	I am for thee straight: take thou the
+4.3.153	GRU	bill, give me thy mete-yard, and spare not me.
+4.3.154	HOR	God-a-mercy, Grumio! then he shall have no odds.
+4.3.155	PET	Well, sir, in brief, the gown is not for me.
+4.3.156	GRU	You are i' the right, sir; 'tis for my mistress.
+4.3.157	PET	Go, take it up unto thy master's use.
+4.3.160	GRU	Villain, not for thy life: take up my
+4.3.161	GRU	mistress' gown for thy master's use!
+4.3.162	PET	Why, sir, what's your conceit in that?
+4.3.163	GRU	O, sir, the conceit is deeper than you think for:
+4.3.164	GRU	Take up my mistress' gown to his master's use!
+4.3.165	GRU	O, fie, fie, fie!
+4.3.sd		[Aside]
+4.3.166	PET	Hortensio, say thou wilt see the tailor paid.
+4.3.167	PET	Go take it hence; be gone, and say no more.
+4.3.168	HOR	Tailor, I'll pay thee for thy gown tomorrow:
+4.3.169	HOR	Take no unkindness of his hasty words:
+4.3.170	HOR	Away! I say; commend me to thy master.
+4.3.sd		[Exit Tailor.]
+4.3.171	PET	Well, come, my Kate; we will unto your father's
+4.3.172	PET	Even in these honest mean habiliments:
+4.3.173	PET	Our purses shall be proud, our garments poor;
+4.3.174	PET	For 'tis the mind that makes the body rich;
+4.3.175	PET	And as the sun breaks through the darkest clouds,
+4.3.176	PET	So honour peereth in the meanest habit.
+4.3.177	PET	What is the jay more precious than the lark,
+4.3.178	PET	Because his feathers are more beautiful?
+4.3.179	PET	Or is the adder better than the eel,
+4.3.180	PET	Because his painted skin contents the eye?
+4.3.181	PET	O, no, good Kate; neither art thou the worse
+4.3.182	PET	For this poor furniture and mean array,
+4.3.183	PET	If thou account'st it shame, lay it on me;
+4.3.184	PET	And therefore frolic: we will hence forthwith,
+4.3.185	PET	To feast and sport us at thy father's house.
+4.3.186	PET	Go, call my men, and let us straight to him;
+4.3.187	PET	And bring our horses unto Long-lane end;
+4.3.188	PET	There will we mount, and thither walk on foot.
+4.3.189	PET	Let's see; I think 'tis now some seven o'clock,
+4.3.190	PET	And well we may come there by dinner-time.
+4.3.191	KATH	I dare assure you, sir, 'tis almost two;
+4.3.192	KATH	And 'twill be supper-time ere you come there.
+4.3.193	PET	It shall be seven ere I go to horse:
+4.3.194	PET	Look, what I speak, or do, or think to do,
+4.3.195	PET	You are still crossing it. Sirs, let't alone:
+4.3.196	PET	I will not go to-day; and ere I do,
+4.3.197	PET	It shall be what o'clock I say it is.
+4.3.sd		[Aside]
+4.3.198	HOR	Why, so this gallant will command the sun.
+4.3.sd		[Exeunt.]
+
+## Act 4, Scene 4
+4.4.sd		[Padua. Before BAPTISTA'S house.]
+4.4.sd		[Enter TRANIO, and the Pedant dressed like VINCENTIO.]
+4.4.1	TRA	Sir, this is the house: please it you that I call?
+4.4.2	PED	Ay, what else? and but I be deceived
+4.4.3	PED	Signior Baptista may remember me,
+4.4.4	PED	Near twenty years ago, in Genoa,
+4.4.5	PED	Where we were lodgers at the Pegasus.
+4.4.6	TRA	'Tis well; and hold your own, in any case,
+4.4.7	TRA	With such austerity as 'longeth to a father.
+4.4.8	PED	I warrant you.
+4.4.sd		[Enter BIONDELLO.]
+4.4.9	PED	But, sir, here comes your boy;
+4.4.10	PED	'Twere good he were school'd.
+4.4.11	TRA	Fear you not him. Sirrah Biondello,
+4.4.12	TRA	Now do your duty thoroughly, I advise you:
+4.4.13	TRA	Imagine 'twere the right Vincentio.
+4.4.13	BION	Tut, fear not me.
+4.4.14	TRA	But hast thou done thy errand to Baptista?
+4.4.15	BION	I told him that your father was at Venice,
+4.4.16	BION	And that you look'd for him this day in Padua.
+4.4.17	TRA	Thou'rt a tall fellow: hold thee that to drink.
+4.4.18	TRA	Here comes Baptista: set your countenance, sir.
+4.4.sd		[Enter BAPTISTA and LUCENTIO.]
+4.4.19	TRA	Signior Baptista, you are happily met.
+4.4.sd		[To the Pedant]
+4.4.20	TRA	Sir, this is the gentleman I told you of:
+4.4.21	TRA	I pray you, stand good father to me now,
+4.4.22	TRA	Give me Bianca for my patrimony.
+4.4.23	PED	Soft, son!
+4.4.24	PED	Sir, by your leave: having come to Padua
+4.4.25	PED	To gather in some debts, my son Lucentio
+4.4.26	PED	Made me acquainted with a weighty cause
+4.4.27	PED	Of love between your daughter and himself:
+4.4.28	PED	And, for the good report I hear of you
+4.4.29	PED	And for the love he beareth to your daughter
+4.4.30	PED	And she to him, to stay him not too long,
+4.4.31	PED	I am content, in a good father's care,
+4.4.32	PED	To have him match'd; and if you please to like
+4.4.33	PED	No worse than I, upon some agreement
+4.4.34	PED	Me shall you find ready and willing
+4.4.35	PED	With one consent to have her so bestow'd;
+4.4.36	PED	For curious I cannot be with you,
+4.4.37	PED	Signior Baptista, of whom I hear so well.
+4.4.38	BAP	Sir, pardon me in what I have to say:
+4.4.39	BAP	Your plainness and your shortness please me well.
+4.4.40	BAP	Right true it is, your son Lucentio here
+4.4.41	BAP	Doth love my daughter and she loveth him,
+4.4.42	BAP	Or both dissemble deeply their affections:
+4.4.43	BAP	And therefore, if you say no more than this,
+4.4.44	BAP	That like a father you will deal with him
+4.4.45	BAP	And pass my daughter a sufficient dower,
+4.4.46	BAP	The match is made, and all is done:
+4.4.47	BAP	Your son shall have my daughter with consent.
+4.4.48	TRA	I thank you, sir. Where then do you know best
+4.4.49	TRA	We be affied and such assurance ta'en
+4.4.50	TRA	And shall with either part's agreement stand?
+4.4.51	BAP	Not in my house, Lucentio; for, you know,
+4.4.52	BAP	Pitchers have ears, and I have many servants:
+4.4.53	BAP	Besides, old Gremio is hearkening still;
+4.4.54	BAP	And happily we might be interrupted.
+4.4.55	TRA	Then at my lodging, an it like you:
+4.4.56	TRA	There doth my father lie; and there, this night,
+4.4.57	TRA	We'll pass the business privately and well.
+4.4.58	TRA	Send for your daughter by your servant here;
+4.4.59	TRA	My boy shall fetch the scrivener presently.
+4.4.60	TRA	The worst is this, that, at so slender warning,
+4.4.61	TRA	You are like to have a thin and slender pittance.
+4.4.62	BAP	It likes me well. Biondello, hie you home,
+4.4.63	BAP	And bid Bianca make her ready straight:
+4.4.64	BAP	And, if you will, tell what hath happened,
+4.4.65	BAP	Lucentio's father is arrived in Padua,
+4.4.66	BAP	And how she's like to be Lucentio's wife.
+4.4.67	BION	I pray the gods she may with all my heart!
+4.4.68	TRA	Dally not with the gods, but get thee gone.
+4.4.sd		[>Exit Bion.]
+4.4.69	TRA	Signior Baptista, shall I lead the way?
+4.4.70	TRA	Welcome! one mess is like to be your cheer:
+4.4.71	TRA	Come, sir; we will better it in Pisa.
+4.4.72	BAP	I follow you.
+4.4.sd		[Exeunt Tranio, Pedant, and Baptista.]
+4.4.sd		[Re-enter BIONDELLO.]
+4.4.73	BION	Cambio!
+4.4.74	LUC	What sayest thou, Biondello?
+4.4.75	BION	You saw my master wink and laugh upon you?
+4.4.76	LUC	Biondello, what of that?
+4.4.77	BION	Faith, nothing; but he has left me
+4.4.78	BION	here behind, to expound the meaning or moral
+4.4.79	BION	of his signs and tokens.
+4.4.80	LUC	I pray thee, moralize them.
+4.4.81	BION	Then thus. Baptista is safe, talking
+4.4.82	BION	with the deceiving father of a deceitful son.
+4.4.83	LUC	And what of him?
+4.4.84	BION	His daughter is to be brought by you
+4.4.85	BION	to the supper.
+4.4.86	LUC	And then?
+4.4.87	BION	The old priest of Saint Luke's
+4.4.88	BION	church is at your command at all hours.
+4.4.90	LUC	And what of all this?
+4.4.91	BION	I cannot tell; expect they are busied
+4.4.92	BION	about a counterfeit assurance: take you assurance
+4.4.93	BION	of her, 'cum privilegio ad imprimendum
+4.4.94	BION	solum:' to the church; take the priest,
+4.4.95	BION	clerk, and some sufficient honest witnesses:
+4.4.96	BION	If this be not that you look for, I have no more to say,
+4.4.97	BION	But bid Bianca farewell for ever and a day.
+4.4.98	LUC	Hearest thou, Biondello?
+4.4.99	BION	I cannot tarry: I knew a wench
+4.4.100	BION	married in an afternoon as she went to the garden
+4.4.101	BION	for parsley to stuff a rabbit; and so may
+4.4.102	BION	you, sir: and so, adieu, sir. My master hath
+4.4.103	BION	appointed me to go to Saint Luke's, to bid the
+4.4.104	BION	priest be ready to come against you come with
+4.4.105	BION	your appendix.
+4.4.sd		[Exit.]
+4.4.106	LUC	I may, and will, if she be so contented:
+4.4.107	LUC	She will be pleased; then wherefore should I doubt?
+4.4.108	LUC	Hap what hap may, I'll roundly go about her:
+4.4.109	LUC	It shall go hard if Cambio go without her.
+4.4.sd		[Exit.]
+
+## Act 4, Scene 5
+4.5.sd		[A public road.]
+4.5.sd		[Enter PETRUCHIO, KATHARINA, HORTENSIO, and Servants.]
+4.5.1	PET	Come on, i' God's name; once more toward our father's.
+4.5.2	PET	Good Lord, how bright and goodly shines the moon!
+4.5.3	KATH	The moon! the sun: it is not moonlight now.
+4.5.4	PET	I say it is the moon that shines so bright.
+4.5.5	KATH	I know it is the sun that shines so bright.
+4.5.6	PET	Now, by my mother's son, and that's myself,
+4.5.7	PET	It shall be moon, or star, or what I list,
+4.5.8	PET	Or ere I journey to your father's house.
+4.5.9	PET	Go on, and fetch our horses back again.
+4.5.10	PET	Evermore cross'd and cross'd; nothing but cross'd!
+4.5.11	HOR	Say as he says, or we shall never go.
+4.5.12	KATH	Forward, I pray, since we have come so far,
+4.5.13	KATH	And be it moon, or sun, or what you please:
+4.5.14	KATH	And if you please to call it a rush-candle,
+4.5.15	KATH	Henceforth I vow it shall be so for me.
+4.5.16	PET	I say it is the moon.
+4.5.16	KATH	I know it is the moon.
+4.5.17	PET	Nay, then you lie: it is the blessed sun.
+4.5.18	KATH	Then, God be bless'd, it is the blessed sun:
+4.5.19	KATH	But sun it is not, when you say it is not;
+4.5.20	KATH	And the moon changes even as your mind.
+4.5.21	KATH	What you will have it named, even that it is;
+4.5.22	KATH	And so it shall be so for Katharine.
+4.5.23	HOR	Petruchio, go thy ways; the field is won.
+4.5.24	PET	Well, forward, forward! thus the bowl should run,
+4.5.25	PET	And not unluckily against the bias.
+4.5.26	PET	But, soft! company is coming here.
+4.5.sd		[Enter VINCENTIO.]
+4.5.sd		[To Vincentio]
+4.5.27	PET	Good morrow, gentle mistress: where away?
+4.5.28	PET	Tell me, sweet Kate, and tell me truly too,
+4.5.29	PET	Hast thou beheld a fresher gentlewoman?
+4.5.30	PET	Such war of white and red within her cheeks!
+4.5.31	PET	What stars do spangle heaven with such beauty,
+4.5.32	PET	As those two eyes become that heavenly face?
+4.5.33	PET	Fair lovely maid, once more good day to thee.
+4.5.34	PET	Sweet Kate, embrace her for her beauty's sake.
+4.5.35	HOR	A' will make the man mad, to make a woman of him.
+4.5.36	KATH	Young budding virgin, fair and fresh and sweet,
+4.5.37	KATH	Whither away, or where is thy abode?
+4.5.38	KATH	Happy the parents of so fair a child;
+4.5.40	KATH	Happier the man, whom favourable stars
+4.5.41	KATH	Allot thee for his lovely bed-fellow!
+4.5.42	PET	Why, how now, Kate! I hope thou art not mad:
+4.5.43	PET	This is a man, old, wrinkled, faded, wither'd,
+4.5.44	PET	And not a maiden, as thou say'st he is.
+4.5.45	KATH	Pardon, old father, my mistaking eyes,
+4.5.46	KATH	That have been so bedazzled with the sun
+4.5.47	KATH	That everything I look on seemeth green:
+4.5.48	KATH	Now I perceive thou art a reverend father;
+4.5.49	KATH	Pardon, I pray thee, for my mad mistaking.
+4.5.50	PET	Do, good old grandsire; and withal make known
+4.5.51	PET	Which way thou travellest: if along with us,
+4.5.52	PET	We shall be joyful of thy company.
+4.5.53	VIN	Fair sir, and you my merry mistress,
+4.5.54	VIN	That with your strange encounter much amazed me,
+4.5.55	VIN	My name is call'd Vincentio; my dwelling Pisa;
+4.5.56	VIN	And bound I am to Padua; there to visit
+4.5.57	VIN	A son of mine, which long I have not seen.
+4.5.58	PET	What is his name?
+4.5.58	VIN	Lucentio, gentle sir.
+4.5.59	PET	Happily met; the happier for thy son.
+4.5.60	PET	And now by law, as well as reverend age,
+4.5.61	PET	I may entitle thee my loving father:
+4.5.62	PET	The sister to my wife, this gentlewoman,
+4.5.63	PET	Thy son by this hath married. Wonder not,
+4.5.64	PET	Nor be not grieved: she is of good esteem,
+4.5.65	PET	Her dowry wealthy, and of worthy birth;
+4.5.66	PET	Beside, so qualified as may beseem
+4.5.67	PET	The spouse of any noble gentleman.
+4.5.68	PET	Let me embrace with old Vincentio,
+4.5.69	PET	And wander we to see thy honest son,
+4.5.70	PET	Who will of thy arrival be full joyous.
+4.5.71	VIN	But is this true? or is it else your pleasure,
+4.5.72	VIN	Like pleasant travellers, to break a jest
+4.5.73	VIN	Upon the company you overtake?
+4.5.74	HOR	I do assure thee, father, so it is.
+4.5.75	PET	Come, go along, and see the truth hereof;
+4.5.76	PET	For our first merriment hath made thee jealous.
+4.5.sd		[Exeunt all but Hortensio.]
+4.5.77	HOR	Well, Petruchio, this has put me in heart.
+4.5.78	HOR	Have to my widow! and if she be froward,
+4.5.79	HOR	Then hast thou taught Hortensio to be untoward.
+4.5.sd		[Exit.]
+
+## Act 5, Scene 1
+5.1.sd		[Padua. Before LUCENTIO's house.]
+5.1.sd		[GREMIO discovered. Enter behind BIONDELLO, LUCENTIO, and BIANCA.]
+5.1.1	BION	Softly and swiftly, sir; for the priest is ready.
+5.1.2	LUC	I fly, Biondello: but they may chance
+5.1.3	LUC	to need thee at home; therefore leave us.
+5.1.4	BION	Nay, faith, I'll see the church o'your
+5.1.5	BION	back; and then come back to my master's as
+5.1.6	BION	soon as I can.
+5.1.sd		[Exeunt Lucentio, Bianca, and Biondello.]
+5.1.7	GRE	I marvel Cambio comes not all this while.
+5.1.sd		[Enter PETRUCHIO, KATHARINA, VINCENTIO, GRUMIO, with Attendants.]
+5.1.8	PET	Sir, here 's the door, this is Lucentio's house:
+5.1.10	PET	My father's bears more toward the marketplace;
+5.1.11	PET	Thither must I, and here I leave you, sir.
+5.1.12	VIN	You shall not choose but drink before you go:
+5.1.13	VIN	I think I shall command your welcome here,
+5.1.14	VIN	And, by all likelihood, some cheer is toward.
+5.1.sd		[Knocks.]
+5.1.15	GRE	They're busy within; you were best knock louder.
+5.1.sd		[Pedant looks out of the window.]
+5.1.16	PED	What's he that knocks as he would
+5.1.17	PED	beat down the gate?
+5.1.18	VIN	Is Signior Lucentio within, sir?
+5.1.19	PED	He's within, sir, but not to be spoken withal.
+5.1.20	VIN	What if a man bring him a hundred
+5.1.21	VIN	pound or two, to make merry withal?
+5.1.22	PED	Keep your hundred pounds to yourself:
+5.1.23	PED	he shall need none, so long as I live.
+5.1.24	PET	Nay, I told you your son was well beloved
+5.1.25	PET	in Padua. Do you hear, sir? To leave
+5.1.26	PET	frivolous circumstances, I pray you, tell Signior
+5.1.27	PET	Lucentio that his father is come from
+5.1.28	PET	Pisa and is here at the door to speak with
+5.1.29	PET	him.
+5.1.31	PED	Thou liest: his father is come from
+5.1.32	PED	Padua and here looking out at the window.
+5.1.33	VIN	Art thou his father?
+5.1.34	PED	Ay, sir; so his mother says, if I may
+5.1.35	PED	believe her.
+5.1.sd		[To Vincentio]
+5.1.36	PET	Why, how now, gentleman!
+5.1.37	PET	why, this is flat knavery, to take upon
+5.1.38	PET	you another man's name.
+5.1.39	PED	Lay hands on the villain: I believe a'
+5.1.40	PED	means to cozen somebody in this city under
+5.1.41	PED	my countenance.
+5.1.sd		[Re-enter BIONDELLO.]
+5.1.42	BION	I have seen them in the church together:
+5.1.43	BION	God send 'em good shipping! But who
+5.1.44	BION	is here? mine old master Vincentio! now we
+5.1.45	BION	are undone and brought to nothing.
+5.1.sd		[Seeing Biondello]
+5.1.46	VIN	Come hither,
+5.1.47	VIN	crack-hemp.
+5.1.48	BION	I hope I may choose, sir.
+5.1.49	VIN	Come hither, you rogue. What, have
+5.1.50	VIN	you forgot me?
+5.1.51	BION	Forgot you! no, sir: I could not forget
+5.1.52	BION	you, for I never saw you before in all my
+5.1.53	BION	life.
+5.1.54	VIN	What, you notorious villain, didst
+5.1.55	VIN	thou never see thy master's father, Vincentio?
+5.1.56	BION	What, my old worshipful master?
+5.1.57	BION	yes, marry, sir: see where he looks out of
+5.1.58	BION	the window.
+5.1.59	VIN	Is't so, indeed?
+5.1.sd		[Beats Biondello.]
+5.1.61	BION	Help, help, help! here's a madman
+5.1.62	BION	will murder me.
+5.1.sd		[Exit.]
+5.1.63	PED	Help, son! help, Signior Baptista!
+5.1.sd		[Exit from above.]
+5.1.64	PET	Prithee, Kate, let's stand aside and see
+5.1.65	PET	the end of this controversy.
+5.1.sd		[They retire.]
+5.1.sd		[Re-enter Pedant below; TRANIO, BAPTISTA, and Servants.]
+5.1.66	TRA	Sir, what are you that offer to beat my servant?
+5.1.67	VIN	What am I, sir! nay, what are you,
+5.1.68	VIN	sir? O immortal gods! O fine villain! A silken
+5.1.69	VIN	doublet! a velvet hose! a scarlet cloak! and a
+5.1.70	VIN	copatain hat! O, I am undone! I am undone!
+5.1.71	VIN	while I play the good husband at home, my
+5.1.72	VIN	son and my servant spend all at the university.
+5.1.73	TRA	How now! what's the matter?
+5.1.74	BAP	What, is the man lunatic?
+5.1.75	TRA	Sir, you seem a sober ancient gentleman
+5.1.76	TRA	by your habit, but your words show you
+5.1.77	TRA	a madman. Why, sir, what 'cerns it you if I
+5.1.78	TRA	wear pearl and gold? I thank my good father,
+5.1.79	TRA	I am able to maintain it.
+5.1.80	VIN	Thy father! O villain! he is a sailmaker
+5.1.81	VIN	in Bergamo.
+5.1.82	BAP	You mistake, sir, you mistake, sir.
+5.1.83	BAP	Pray, what do you think is his name?
+5.1.84	VIN	His name! as if I knew not his name:
+5.1.85	VIN	I have brought him up ever since he was three
+5.1.86	VIN	years old, and his name is Tranio.
+5.1.87	PED	Away, away, mad ass! his name is
+5.1.88	PED	Lucentio; and he is mine only son, and heir to
+5.1.89	PED	the lands of me, Signior Vincentio.
+5.1.90	VIN	Lucentio! O, he hath murdered his
+5.1.91	VIN	master! Lay hold on him, I charge you, in
+5.1.92	VIN	the duke's name. O, my son, my son! Tell me
+5.1.93	VIN	thou villain, where is my son Lucentio?
+5.1.94	TRA	Call forth an officer. Carry this mad knave to the gaol. Father Baptista,
+5.1.sd		[Enter one with an Officer.]
+5.1.95	TRA	I charge you see that he be forthcoming.
+5.1.96	VIN	Carry me to the gaol!
+5.1.97	GRE	Stay, officer: he shall not go to prison.
+5.1.98	BAP	Talk not, Signior Gremio: I say he
+5.1.100	BAP	shall go to prison.
+5.1.101	GRE	Take heed, Signior Baptista, lest you
+5.1.102	GRE	be cony-catched in this business: I dare swear
+5.1.103	GRE	this is the right Vincentio.
+5.1.104	PED	Swear, if thou darest.
+5.1.105	GRE	Nay, I dare not swear it.
+5.1.106	TRA	Then thou wert best say that I am not
+5.1.107	TRA	Lucentio.
+5.1.108	GRE	Yes, I know thee to be Signior Lucentio.
+5.1.109	BAP	Away with the dotard! to the gaol
+5.1.110	BAP	with him!
+5.1.111	VIN	Thus strangers may be haled and
+5.1.112	VIN	abused: O monstrous villain!
+5.1.sd		[Re-enter BIONDELLO, with LUCENTIO and BIANCA.]
+5.1.113	BION	O! we are spoiled and--yonder he
+5.1.114	BION	is: deny him, forswear him, or else we are all
+5.1.115	BION	undone.
+5.1.sd		[Kneeling]
+5.1.116	LUC	Pardon, sweet father.
+5.1.116	VIN	Lives my sweet son?
+5.1.sd		[Exeunt Biondello, Tranio, and Pedant, as fast as may be.]
+5.1.116	BIAN	Pardon, dear father.
+5.1.116	BAP	How hast thou offended?
+5.1.117	BAP	Where is Lucentio?
+5.1.118	LUC	Here's Lucentio,
+5.1.119	LUC	Right son to the right Vincentio;
+5.1.120	LUC	That have by marriage made thy daughter mine,
+5.1.121	LUC	While counterfeit supposes blear'd thine eyne.
+5.1.122	GRE	Here's packing, with a witness, to deceive us all!
+5.1.123	VIN	Where is that damned villain Tranio,
+5.1.124	VIN	That faced and braved me in this matter so?
+5.1.125	BAP	Why, tell me, is not this my Cambio?
+5.1.126	BIAN	Cambio is changed into Lucentio.
+5.1.127	LUC	Love wrought these miracles. Bianca's love
+5.1.128	LUC	Made me exchange my state with Tranio,
+5.1.129	LUC	While he did bear my countenance in the town;
+5.1.130	LUC	And happily I have arrived at the last
+5.1.131	LUC	Unto the wished haven of my bliss.
+5.1.132	LUC	What Tranio did, myself enforced him to;
+5.1.133	LUC	Then pardon him, sweet father, for my sake.
+5.1.134	VIN	I'll slit the villain's nose, that would
+5.1.135	VIN	have sent me to the gaol.
+5.1.136	BAP	But do you hear, sir? have you married
+5.1.137	BAP	my daughter without asking my good
+5.1.138	BAP	will?
+5.1.138	VIN	Fear not, Baptista; we will content
+5.1.139	VIN	you, go to: but I will in, to be revenged for
+5.1.140	VIN	this villany.
+5.1.sd		[Exit.]
+5.1.141	BAP	And I, to sound the depth of this knavery.
+5.1.sd		[Exit.]
+5.1.142	LUC	Look not pale, Bianca; thy father will not frown.
+5.1.sd		[Exeunt Lucentio and Bianca.]
+5.1.143	GRE	My cake is dough; but I'll be among the rest,
+5.1.144	GRE	Out of hope of all, but my share of the feast.
+5.1.sd		[Exit.]
+5.1.145	KATH	Husband, let's follow, to see the end of this ado.
+5.1.146	PET	First kiss me, Kate, and we will.
+5.1.147	KATH	What, in the midst of the street?
+5.1.150	PET	What, art thou ashamed of me?
+5.1.151	KATH	No, sir, God forbid; but ashamed to kiss.
+5.1.152	PET	Why, then, let's home again. Come, sirrah, let's away.
+5.1.153	KATH	Nay, I will give thee a kiss: now pray thee, love, stay.
+5.1.154	PET	Is not this well? Come, my sweet Kate:
+5.1.155	PET	Better once than never, for never too late.
+5.1.sd		[Exeunt,]
+
+## Act 5, Scene 2
+5.2.sd		[Padua. LUCENTIO'S house.]
+5.2.sd		[Enter BAPTISTA, VINCENTIO, GREMIO, the Pedant, LUCENTIO, BIANCA, PETRUCHIO, KATHARINA, HORTENSIO, and Widow, TRANIO, BIONDELLO, and GRUMIO: the Serving-men with Tranio bringing in a banquet.]
+5.2.1	LUC	At last, though long, our jarring notes agree:
+5.2.2	LUC	And time it is, when raging war is done,
+5.2.3	LUC	To smile at scapes and perils overblown.
+5.2.4	LUC	My fair Bianca, bid my father welcome,
+5.2.5	LUC	While I with self-same kindness welcome thine.
+5.2.6	LUC	Brother Petruchio, sister Katharina,
+5.2.7	LUC	And thou, Hortensio, with thy loving widow,
+5.2.8	LUC	Feast with the best, and welcome to my house:
+5.2.9	LUC	My banquet is to close our stomachs up,
+5.2.10	LUC	After our great good cheer. Pray you, sit down;
+5.2.11	LUC	For now we sit to chat as well as eat.
+5.2.12	PET	Nothing but sit and sit, and eat and eat!
+5.2.13	BAP	Padua affords this kindness, son Petruchio.
+5.2.14	PET	Padua affords nothing but what is kind.
+5.2.15	HOR	For both our sakes, I would that word were true.
+5.2.16	PET	Now, for my life, Hortensio fears his widow.
+5.2.17	WID	Then never trust me, if I be afeard.
+5.2.18	PET	You are very sensible, and yet you miss my sense:
+5.2.19	PET	I mean, Hortensio is afeard of you.
+5.2.20	WID	He that is giddy thinks the world turns round.
+5.2.21	PET	Roundly replied.
+5.2.21	KATH	Mistress, how mean you that?
+5.2.22	WID	Thus I conceive by him.
+5.2.23	PET	Conceives by me! How likes Hortensio that?
+5.2.24	HOR	My widow says, thus she conceives her tale.
+5.2.25	PET	Very well mended. Kiss him for that, good widow.
+5.2.26	KATH	'He that is giddy thinks the world turns round:'
+5.2.27	KATH	I pray you, tell me what you meant by that.
+5.2.28	WID	Your husband, being troubled with a shrew,
+5.2.29	WID	Measures my husband's sorrow by his woe:
+5.2.30	WID	And now you know my meaning.
+5.2.31	KATH	A very mean meaning.
+5.2.31	WID	Right, I mean you.
+5.2.32	KATH	And I am mean indeed, respecting you.
+5.2.33	PET	To her, Kate!
+5.2.34	HOR	To her, widow!
+5.2.35	PET	A hundred marks, my Kate does put her down.
+5.2.36	HOR	That's my office.
+5.2.37	PET	Spoke like an officer: ha' to thee, lad!
+5.2.sd		[Drinks to Hortensio.]
+5.2.38	BAP	How like Gremio these quick-witted folks?
+5.2.39	GRE	Believe me. sir, they butt together well.
+5.2.40	BIAN	Head, and butt! an hasty-witted body
+5.2.41	BIAN	Would say your head and butt were head and horn.
+5.2.42	VIN	Ay, mistress bride, hath that awaken'd you?
+5.2.43	BION	Ay, but not frighted me; therefore I'll sleep again.
+5.2.44	PET	Nay, that you shall not: since you have begun,
+5.2.45	PET	Have at you for a bitter jest or two!
+5.2.46	BIAN	Am I your bird? I mean to shift my bush;
+5.2.47	BIAN	And then pursue me as you draw your bow.
+5.2.48	BIAN	You are welcome all.
+5.2.sd		[Exeunt Bianca, Katharina, and Widow.]
+5.2.49	PET	She hath prevented me. Here, Signior Tranio,
+5.2.50	PET	This bird you aim'd at, though you hit her not;
+5.2.51	PET	Therefore a health to all that shot and miss'd.
+5.2.52	TRA	O, sir, Lucentio slipp'd me like his greyhound,
+5.2.53	TRA	Which runs himself and catches for his master.
+5.2.54	PET	A good swift simile, but something currish.
+5.2.55	TRA	'Tis well, sir, that you hunted for yourself:
+5.2.56	TRA	'Tis thought your deer does hold you at a bay.
+5.2.57	BAP	O ho, Petruchio! Tranio hits you now.
+5.2.58	LUC	I thank thee for that gird, good Tranio.
+5.2.59	HOR	Confess, confess, hath he not hit you here?
+5.2.60	PET	A' has a little gall'd me, I confess;
+5.2.61	PET	And, as the jest did glance away from me,
+5.2.62	PET	'Tis ten to one it maim'd you two outright.
+5.2.63	BAP	Now, in good sadness, son Petruchio,
+5.2.64	BAP	I think thou hast the veriest shrew of all.
+5.2.65	PET	Well, I say no: and therefore for assurance
+5.2.66	PET	Let's each one send unto his wife;
+5.2.67	PET	And he whose wife is most obedient
+5.2.68	PET	To come at first when he doth send for her,
+5.2.69	PET	Shall win the wager which we will propose.
+5.2.69	HOR	Content. What is the wager?
+5.2.70	LUC	Twenty crowns.
+5.2.71	PET	Twenty crowns!
+5.2.72	PET	I'll venture so much of my hawk or hound,
+5.2.73	PET	But twenty times so much upon my wife.
+5.2.74	LUC	A hundred then.
+5.2.75	HOR	Content.
+5.2.76	PET	A match! 'tis done.
+5.2.76	HOR	Who shall begin?
+5.2.76	LUC	That will I.
+5.2.77	LUC	Go. Biondello, bid your mistress come to me.
+5.2.77	BION	I go.
+5.2.sd		[Exit.]
+5.2.77	BAP	Son, I'll be your half. Bianca comes.
+5.2.78	LUC	I'll have no halves; I'll bear it all myself.
+5.2.sd		[Re-enter BIONDELLO.]
+5.2.79	LUC	How now! what news?
+5.2.79	BION	Sir, my mistress sends you word
+5.2.80	BION	That she is busy and she cannot come.
+5.2.81	PET	How! she is busy and she cannot come!
+5.2.82	PET	Is that an answer?
+5.2.82	GRE	Ay, and a kind one too:
+5.2.83	GRE	Pray God, sir, your wife send you not a worse.
+5.2.84	PET	I hope, better.
+5.2.85	HOR	Sirrah Biondello, go and entreat my wife
+5.2.86	HOR	To come to me forthwith.
+5.2.sd		[Exit Bion.]
+5.2.86	PET	O, ho! entreat her!
+5.2.87	PET	Nay, then she must needs come.
+5.2.87	HOR	I am afraid, sir,
+5.2.88	HOR	Do what you can,
+5.2.89	HOR	yours will not be entreated.
+5.2.sd		[Re-enter BIONDELLO.]
+5.2.90	HOR	Now, where's my wife?
+5.2.91	BION	She says you have some goodly jest in hand:
+5.2.92	BION	She will not come; she bids you come to her.
+5.2.93	PET	Worse and worse; she will not come! O vile,
+5.2.94	PET	Intolerable, not to be endured!
+5.2.95	PET	Sirrah Grumio, go to your mistress;
+5.2.96	PET	Say, I command her come to me.
+5.2.sd		[Exit Grumio.]
+5.2.96	HOR	I know her answer.
+5.2.97	PET	What?
+5.2.98	HOR	She will not.
+5.2.98	PET	The fouler fortune mine, and there an end.
+5.2.99	BAP	Now, by my holidame, here comes Katharina!
+5.2.sd		[Re-enter KATHARINA.]
+5.2.100	KATH	What is your will, sir, that you send for me?
+5.2.101	PET	Where is your sister, and Hortensio's wife?
+5.2.102	KATH	They sit conferring by the parlour fire.
+5.2.103	PET	Go, fetch them hither: if they deny to come,
+5.2.104	PET	Swinge me them soundly forth unto their husbands:
+5.2.105	PET	Away, I say, and bring them hither straight.
+5.2.sd		[Exit Katharina.]
+5.2.106	LUC	Here is a wonder, if you talk of a wonder.
+5.2.107	HOR	And so it is: I wonder what it bodes.
+5.2.108	PET	Marry, peace it bodes, and love and quiet life:
+5.2.109	PET	And awful rule and right supremacy;
+5.2.110	PET	And, to be short, what not, that's sweet and happy?
+5.2.111	BAP	Now, fair befal thee, good Petruchio!
+5.2.112	BAP	The wager thou hast won; and I will add
+5.2.113	BAP	Unto their losses twenty thousand crowns;
+5.2.114	BAP	Another dowry to another daughter,
+5.2.115	BAP	For she is changed, as she had never been.
+5.2.116	PET	Nay, I will win my wager better yet
+5.2.117	PET	And show more sign of her obedience,
+5.2.118	PET	Her new-built virtue and obedience.
+5.2.119	PET	See where she comes and brings your froward wives
+5.2.120	PET	As prisoners to her womanly persuasion.
+5.2.sd		[Re-enter KATHARINA, with BIANCA and Widow]
+5.2.121	PET	Katharina, that cap of yours becomes you not:
+5.2.122	PET	Off with that bauble, throw it under-foot.
+5.2.123	WID	Lord, let me never have a cause to sigh,
+5.2.124	WID	Till I be brought to such a silly pass!
+5.2.125	BIAN	Fie! what a foolish duty call you this?
+5.2.126	LUC	I would your duty were as foolish too:
+5.2.127	LUC	The wisdom of your duty, fair Bianca,
+5.2.128	LUC	Hath cost me an hundred crowns since supper-time.
+5.2.129	BIAN	The more fool you, for laying on my duty.
+5.2.130	PET	Katharine, I charge thee, tell these headstrong women
+5.2.131	PET	What duty they do owe their lords and husbands.
+5.2.132	WID	Come, come, you're mocking: we will have no telling.
+5.2.133	PET	Come on, I say; and first begin with her.
+5.2.134	WID	She shall not.
+5.2.135	PET	I say she shall: and first begin with her.
+5.2.136	KATH	Fie, fie! unknit that threatening unkind brow,
+5.2.137	KATH	And dart not scornful glances from those eyes,
+5.2.138	KATH	To wound thy lord, thy king, thy governor:
+5.2.139	KATH	It blots thy beauty as frosts do bite the meads,
+5.2.140	KATH	Confounds thy fame as whirlwinds shake fair buds,
+5.2.141	KATH	And in no sense is meet or amiable.
+5.2.142	KATH	A woman moved is like a fountain troubled,
+5.2.143	KATH	Muddy, ill-seeming, thick, bereft of beauty;
+5.2.144	KATH	And while it is so, none so dry or thirsty
+5.2.145	KATH	Will deign to sip or touch one drop of it.
+5.2.146	KATH	Thy husband is thy lord, thy life, thy keeper,
+5.2.147	KATH	Thy head, they sovereign; one that cares for thee,
+5.2.148	KATH	And for thy maintenance commits his body
+5.2.149	KATH	To painful labour both by sea and land,
+5.2.150	KATH	To watch the night in storms, the day in cold,
+5.2.151	KATH	Whilst thou liest warm at home, secure and safe;
+5.2.152	KATH	And craves no other tribute at thy hands
+5.2.153	KATH	But love, fair looks and true obedience;
+5.2.154	KATH	Too little payment for so great a debt.
+5.2.155	KATH	Such duty as the subject owes the prince
+5.2.156	KATH	Even such a woman oweth to her husband;
+5.2.157	KATH	And when she is froward, peevish, sullen, sour,
+5.2.158	KATH	And not obedient to his honest will,
+5.2.159	KATH	What is she but a foul contending rebel
+5.2.160	KATH	And graceless traitor to her loving lord?
+5.2.161	KATH	I am ashamed that women are so simple
+5.2.162	KATH	To offer war where they should kneel for peace,
+5.2.163	KATH	Or seek for rule, supremacy and sway,
+5.2.164	KATH	When they are bound to serve, love and obey.
+5.2.165	KATH	Why are our bodies soft and weak and smooth,
+5.2.166	KATH	Unapt to toil and trouble in the world,
+5.2.167	KATH	But that our soft conditions and our hearts
+5.2.168	KATH	Should well agree with our external parts?
+5.2.169	KATH	Come, come, you froward and unable worms
+5.2.170	KATH	My mind hath been as big as one of yours,
+5.2.171	KATH	My heart as great, my reason haply more,
+5.2.172	KATH	To bandy word for word and frown for frown;
+5.2.173	KATH	But now I see our lances are but straws,
+5.2.174	KATH	Our strength as weak, our weakness past compare,
+5.2.175	KATH	That seeming to be most which we indeed least are.
+5.2.176	KATH	Then vail your stomachs, for it is no boot,
+5.2.177	KATH	And place your hands below your husband's foot:
+5.2.178	KATH	In token of which duty, if he please,
+5.2.179	KATH	My hand is ready; may it do him ease.
+5.2.180	PET	Why, there's a wench! Come on, and kiss me, Kate.
+5.2.181	LUC	Well, go thy ways, old lad; for thou shalt ha't.
+5.2.182	VIN	'Tis a good hearing when children are toward.
+5.2.183	LUC	But a harsh hearing when women are froward.
+5.2.184	PET	Come, Kate, we'll to bed.
+5.2.185	PET	We three are married, but you two are sped.
+5.2.sd		[To Luc.]
+5.2.186	PET	'Twas I won the wager, though you hit the white;
+5.2.187	PET	And, being a winner, God give you good night!
+5.2.sd		[Exeunt Petruchio and Katharina.]
+5.2.188	HOR	Now, go thy ways; thou hast tamed a curst shrew.
+5.2.189	LUC	'Tis a wonder, by your leave, she will be tamed so.
+5.2.sd		[Exeunt.]

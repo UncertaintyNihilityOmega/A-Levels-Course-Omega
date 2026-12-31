@@ -4,7 +4,8 @@
   "short": "English Literature",
   "code": "9695",
   "board": "Cambridge International AS & A Level Literature in English (9695)",
-  "syllabus": "",
+  "syllabus": "https://www.cambridgeinternational.org/Images/721410-2027-2028-syllabus.pdf",
+  "years": "2027–2028",
   "desc": "The close reading of poetry, prose and drama, and the essays that follow",
   "lead": true,
   "chapters": [
@@ -15,53 +16,762 @@
       "group": "Start here"
     },
     {
+      "id": "englit.f.reading",
+      "title": "From reading to writing: your first literature paragraph",
+      "level": "pre",
+      "group": "Foundations: how literature works"
+    },
+    {
       "id": "englit.poetry",
-      "title": "Reading poetry",
-      "level": "as",
-      "group": "Topics"
+      "title": "Reading a poem: voice, situation and feeling",
+      "level": "pre",
+      "group": "Foundations: how literature works"
+    },
+    {
+      "id": "englit.f.imagery",
+      "title": "Diction and imagery: the words a writer chooses",
+      "level": "pre",
+      "group": "Foundations: how literature works"
+    },
+    {
+      "id": "englit.f.metre",
+      "title": "Metre, rhythm and sound",
+      "level": "pre",
+      "group": "Foundations: how literature works"
+    },
+    {
+      "id": "englit.f.form",
+      "title": "Poetic form and structure",
+      "level": "pre",
+      "group": "Foundations: how literature works"
     },
     {
       "id": "englit.prose",
-      "title": "Reading prose",
-      "level": "as",
-      "group": "Topics"
+      "title": "Reading prose: narrators, viewpoint and voice",
+      "level": "pre",
+      "group": "Foundations: how literature works"
+    },
+    {
+      "id": "englit.f.character",
+      "title": "Prose (2): character, dialogue, place and time",
+      "level": "pre",
+      "group": "Foundations: how literature works"
     },
     {
       "id": "englit.drama",
-      "title": "Reading drama",
-      "level": "as",
-      "group": "Topics"
+      "title": "Reading drama: the play on the stage",
+      "level": "pre",
+      "group": "Foundations: how literature works"
     },
     {
-      "id": "englit.unseen",
-      "title": "The unseen: critical commentary",
-      "level": "as",
-      "group": "Topics"
+      "id": "englit.f.genre",
+      "title": "Genre: tragedy, comedy and the plays between",
+      "level": "pre",
+      "group": "Foundations: how literature works"
     },
     {
       "id": "englit.shakespeare",
-      "title": "Shakespeare",
+      "title": "Shakespeare's theatre, verse and language",
       "level": "as",
-      "group": "Topics"
+      "group": "Foundations: how literature works"
     },
     {
-      "id": "englit.pre1900",
-      "title": "Pre- and post-1900 poetry and prose",
+      "id": "englit.context",
+      "title": "Context: a map of literary periods and how to use it",
       "level": "as",
-      "group": "Topics"
+      "group": "Skills: passages, essays and the unseen"
     },
     {
-      "id": "englit.settexts",
-      "title": "The set texts: a guide to each",
-      "level": "guide",
-      "group": "Topics"
+      "id": "englit.passage",
+      "title": "Commenting closely on a passage or poem",
+      "level": "as",
+      "group": "Skills: passages, essays and the unseen"
     },
     {
-      "id": "englit.exam",
-      "title": "Literature in English: paper guides and mocks",
+      "id": "englit.essay.as",
+      "title": "The essay on a whole text (AS)",
+      "level": "as",
+      "group": "Skills: passages, essays and the unseen"
+    },
+    {
+      "id": "englit.unseen",
+      "title": "The unseen (1): the method, with prose",
+      "level": "as",
+      "group": "Skills: passages, essays and the unseen"
+    },
+    {
+      "id": "englit.unseen.poetry",
+      "title": "The unseen (2): poetry",
+      "level": "as",
+      "group": "Skills: passages, essays and the unseen"
+    },
+    {
+      "id": "englit.unseen.drama",
+      "title": "The unseen (3): drama",
+      "level": "as",
+      "group": "Skills: passages, essays and the unseen"
+    },
+    {
+      "id": "englit.tempest",
+      "title": "Shakespeare: The Tempest",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.rover",
+      "title": "Aphra Behn: The Rover",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.albee",
+      "title": "Edward Albee: Who's Afraid of Virginia Woolf?",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.barbershop",
+      "title": "Inua Ellams: Barber Shop Chronicles",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.rossetti.1",
+      "title": "Christina Rossetti (1): love, loss and refusal",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.rossetti.2",
+      "title": "Christina Rossetti (2): faith, art and the essays",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.songs.1",
+      "title": "Songs of Ourselves 2 (1): love, time and the self",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.songs.2",
+      "title": "Songs of Ourselves 2 (2): nature, society, war and the essays",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.plath",
+      "title": "Sylvia Plath: Ariel",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.kunial",
+      "title": "Zaffar Kunial: England's Green",
+      "level": "as",
+      "group": "Paper 1: drama and poetry texts"
+    },
+    {
+      "id": "englit.stories.1",
+      "title": "Stories of Ourselves 3 (1): fear, obsession and the unreliable teller",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.stories.2",
+      "title": "Stories of Ourselves 3 (2): longing, music and disappointment",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.stories.3",
+      "title": "Stories of Ourselves 3 (3): modern stories and the comparison essay",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.yield",
+      "title": "Tara June Winch: The Yield",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.prose.2027",
+      "title": "Set for 2027: A Handful of Dust and The Underground Railroad",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.prose.2028",
+      "title": "Set for 2028: GraceLand and The Grapes of Wrath",
+      "level": "as",
+      "group": "Paper 2: prose texts"
+    },
+    {
+      "id": "englit.interp",
+      "title": "Other readers: critics, productions and interpretations",
+      "level": "a2",
+      "group": "Skills: A Level"
+    },
+    {
+      "id": "englit.essay.a2",
+      "title": "The A Level essay: argument, passage and whole text",
+      "level": "a2",
+      "group": "Skills: A Level"
+    },
+    {
+      "id": "englit.henry4",
+      "title": "Shakespeare: Henry IV, Part 1",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.shrew",
+      "title": "Shakespeare: The Taming of the Shrew (2027)",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.winter",
+      "title": "Shakespeare: The Winter's Tale (2028)",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.goodcountry",
+      "title": "Timberlake Wertenbaker: Our Country's Good",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.drama.2027",
+      "title": "Set for 2027: Sweat and Kongi's Harvest",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.drama.2028",
+      "title": "Set for 2028: Dunsinane and August: Osage County",
+      "level": "a2",
+      "group": "Paper 3: Shakespeare and drama texts"
+    },
+    {
+      "id": "englit.sonnets.1",
+      "title": "Shakespeare's sonnets (1): time, beauty and the friend",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.sonnets.2",
+      "title": "Shakespeare's sonnets (2): love, truth and desire",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.chaucer.1",
+      "title": "Chaucer (1): Middle English and the Wife of Bath's Prologue",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.chaucer.2",
+      "title": "Chaucer (2): the Wife of Bath's Tale and the essays",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.byron",
+      "title": "Lord Byron: selected poems",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.jude",
+      "title": "Thomas Hardy: Jude the Obscure",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.mansfieldpark",
+      "title": "Jane Austen: Mansfield Park",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.victorian",
+      "title": "Middlemarch (2027) and A Tale of Two Cities (2028)",
+      "level": "a2",
+      "group": "Paper 4: pre-1900 texts"
+    },
+    {
+      "id": "englit.kmansfield.1",
+      "title": "Katherine Mansfield (1): the method, and the early stories",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.kmansfield.2",
+      "title": "Katherine Mansfield (2): the later stories and the essays",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.bishop",
+      "title": "Elizabeth Bishop: selected poems",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.vuong",
+      "title": "Ocean Vuong: Night Sky with Exit Wounds",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.nigeria",
+      "title": "Gabriel Okara (2027) and Chinua Achebe (2028): selected poems",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.coetzee",
+      "title": "J M Coetzee: Waiting for the Barbarians",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.overstory",
+      "title": "Richard Powers: The Overstory",
+      "level": "a2",
+      "group": "Paper 4: post-1900 texts"
+    },
+    {
+      "id": "englit.exam.p1",
+      "title": "Paper 1 guide: Drama and Poetry",
       "level": "guide",
       "group": "Exam preparation"
+    },
+    {
+      "id": "englit.exam.p2",
+      "title": "Paper 2 guide: Prose and Unseen",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englit.mixed.as",
+      "title": "Mixed practice: AS Level",
+      "level": "as",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englit.exam.p3",
+      "title": "Paper 3 guide: Shakespeare and Drama",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englit.exam.p4",
+      "title": "Paper 4 guide: Pre- and Post-1900 Poetry and Prose",
+      "level": "guide",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englit.mixed.a2",
+      "title": "Mixed practice: A Level",
+      "level": "a2",
+      "group": "Exam preparation"
+    },
+    {
+      "id": "englit.mock.p1",
+      "title": "Mock Paper 1: Drama and Poetry",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englit.mock.p2",
+      "title": "Mock Paper 2: Prose and Unseen",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englit.mock.p3",
+      "title": "Mock Paper 3: Shakespeare and Drama",
+      "level": "mock",
+      "group": "Mock papers"
+    },
+    {
+      "id": "englit.mock.p4",
+      "title": "Mock Paper 4: Pre- and Post-1900 Poetry and Prose",
+      "level": "mock",
+      "group": "Mock papers"
     }
   ],
-  "aliases": {}
+  "aliases": {
+    "englit.pre1900": "englit.context",
+    "englit.settexts": "englit.overview",
+    "englit.exam": "englit.exam.p1"
+  },
+  "packages": [
+    {
+      "id": "P1",
+      "title": "First paragraph, poems and imagery",
+      "chapters": [
+        "englit.f.reading",
+        "englit.poetry",
+        "englit.f.imagery"
+      ],
+      "widgets": [
+        "lit-annotate"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Metre and poetic form",
+      "chapters": [
+        "englit.f.metre",
+        "englit.f.form"
+      ],
+      "widgets": [
+        "lit-scan"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Reading prose",
+      "chapters": [
+        "englit.prose",
+        "englit.f.character"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P4",
+      "title": "Drama, genre and Shakespeare's theatre",
+      "chapters": [
+        "englit.drama",
+        "englit.f.genre",
+        "englit.shakespeare"
+      ],
+      "widgets": [
+        "lit-stage"
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "Context, the passage and the AS essay",
+      "chapters": [
+        "englit.context",
+        "englit.passage",
+        "englit.essay.as"
+      ],
+      "widgets": [
+        "lit-timeline"
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "The unseen",
+      "chapters": [
+        "englit.unseen",
+        "englit.unseen.poetry",
+        "englit.unseen.drama"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P7",
+      "title": "The Tempest (gold chapter done) and The Rover",
+      "chapters": [
+        "englit.tempest",
+        "englit.rover"
+      ],
+      "widgets": [
+        "lit-scenes"
+      ]
+    },
+    {
+      "id": "P8",
+      "title": "Albee and Ellams",
+      "chapters": [
+        "englit.albee",
+        "englit.barbershop"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P9",
+      "title": "Christina Rossetti",
+      "chapters": [
+        "englit.rossetti.1",
+        "englit.rossetti.2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P10",
+      "title": "Songs of Ourselves, Volume 2",
+      "chapters": [
+        "englit.songs.1",
+        "englit.songs.2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P11",
+      "title": "Plath and Kunial",
+      "chapters": [
+        "englit.plath",
+        "englit.kunial"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P12",
+      "title": "Stories of Ourselves, Volume 3",
+      "chapters": [
+        "englit.stories.1",
+        "englit.stories.2",
+        "englit.stories.3"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P13",
+      "title": "The Yield; the prose set for one year",
+      "chapters": [
+        "englit.yield",
+        "englit.prose.2027",
+        "englit.prose.2028"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P14",
+      "title": "A Level skills: interpretations and the essay",
+      "chapters": [
+        "englit.interp",
+        "englit.essay.a2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P15",
+      "title": "Henry IV, Part 1 and The Taming of the Shrew",
+      "chapters": [
+        "englit.henry4",
+        "englit.shrew"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P16",
+      "title": "The Winter's Tale and Our Country's Good",
+      "chapters": [
+        "englit.winter",
+        "englit.goodcountry"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P17",
+      "title": "Modern plays set for one year",
+      "chapters": [
+        "englit.drama.2027",
+        "englit.drama.2028"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P18",
+      "title": "Shakespeare's sonnets",
+      "chapters": [
+        "englit.sonnets.1",
+        "englit.sonnets.2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P19",
+      "title": "Chaucer",
+      "chapters": [
+        "englit.chaucer.1",
+        "englit.chaucer.2"
+      ],
+      "widgets": [
+        "lit-chaucer"
+      ]
+    },
+    {
+      "id": "P20",
+      "title": "Byron and Jude the Obscure",
+      "chapters": [
+        "englit.byron",
+        "englit.jude"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P21",
+      "title": "Mansfield Park, Middlemarch and A Tale of Two Cities",
+      "chapters": [
+        "englit.mansfieldpark",
+        "englit.victorian"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P22",
+      "title": "Katherine Mansfield",
+      "chapters": [
+        "englit.kmansfield.1",
+        "englit.kmansfield.2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P23",
+      "title": "Bishop, Vuong, Okara and Achebe",
+      "chapters": [
+        "englit.bishop",
+        "englit.vuong",
+        "englit.nigeria"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P24",
+      "title": "Coetzee and Powers",
+      "chapters": [
+        "englit.coetzee",
+        "englit.overstory"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P25",
+      "title": "AS exam readiness",
+      "chapters": [
+        "englit.exam.p1",
+        "englit.exam.p2",
+        "englit.mixed.as"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P26",
+      "title": "A Level exam readiness",
+      "chapters": [
+        "englit.exam.p3",
+        "englit.exam.p4",
+        "englit.mixed.a2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P27",
+      "title": "Mocks: Papers 1 and 2",
+      "chapters": [
+        "englit.mock.p1",
+        "englit.mock.p2"
+      ],
+      "widgets": []
+    },
+    {
+      "id": "P28",
+      "title": "Mocks: Papers 3 and 4; the course map",
+      "chapters": [
+        "englit.overview",
+        "englit.mock.p3",
+        "englit.mock.p4"
+      ],
+      "widgets": []
+    }
+  ],
+  "papers": [
+    {
+      "id": "P1",
+      "title": "Paper 1: Drama and Poetry",
+      "chapters": [
+        "englit.f.reading",
+        "englit.poetry",
+        "englit.f.imagery",
+        "englit.f.metre",
+        "englit.f.form",
+        "englit.prose",
+        "englit.f.character",
+        "englit.drama",
+        "englit.f.genre",
+        "englit.shakespeare",
+        "englit.context",
+        "englit.passage",
+        "englit.essay.as",
+        "englit.tempest",
+        "englit.rover",
+        "englit.albee",
+        "englit.barbershop",
+        "englit.rossetti.1",
+        "englit.rossetti.2",
+        "englit.songs.1",
+        "englit.songs.2",
+        "englit.plath",
+        "englit.kunial",
+        "englit.exam.p1"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Paper 2: Prose and Unseen",
+      "chapters": [
+        "englit.unseen",
+        "englit.unseen.poetry",
+        "englit.unseen.drama",
+        "englit.stories.1",
+        "englit.stories.2",
+        "englit.stories.3",
+        "englit.yield",
+        "englit.prose.2027",
+        "englit.prose.2028",
+        "englit.exam.p2",
+        "englit.mixed.as"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Paper 3: Shakespeare and Drama",
+      "chapters": [
+        "englit.interp",
+        "englit.essay.a2",
+        "englit.henry4",
+        "englit.shrew",
+        "englit.winter",
+        "englit.goodcountry",
+        "englit.drama.2027",
+        "englit.drama.2028",
+        "englit.exam.p3"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Paper 4: Pre- and Post-1900 Poetry and Prose",
+      "chapters": [
+        "englit.sonnets.1",
+        "englit.sonnets.2",
+        "englit.chaucer.1",
+        "englit.chaucer.2",
+        "englit.byron",
+        "englit.jude",
+        "englit.mansfieldpark",
+        "englit.victorian",
+        "englit.kmansfield.1",
+        "englit.kmansfield.2",
+        "englit.bishop",
+        "englit.vuong",
+        "englit.nigeria",
+        "englit.coetzee",
+        "englit.overstory",
+        "englit.exam.p4",
+        "englit.mixed.a2"
+      ]
+    }
+  ]
 }

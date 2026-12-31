@@ -3,8 +3,9 @@
 ## Now
 - Automatic runs: the schedule is on (seen enabled in the app on Dec 26, 23:35 UTC). App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- **Under way (Dec 31, 19:33 UTC), more agents than usual in this run (user):** the LEAD of Literature in English (`englit`, item 19) and the
-  LEAD of Business (`bus`, item 12), then their Writers. Two courses at once: the guard is off, each prompt names its folder.
+- **Under way (Dec 31, 20:10 UTC), more agents than usual in this run (user):** Literature in English (`englit`, 9695, 66 chapters, 28 packages): plan and gold
+  chapter done, four Writers at once on P1–P4. Business (`bus`, 9609, 67 chapters, 28 packages): plan and gold chapter done, Writers
+  start after `englit` (or beside it when the usage allows): P1 and P2 first. The guard is off, each prompt names its folder.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and

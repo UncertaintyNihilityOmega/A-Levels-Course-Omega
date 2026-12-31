@@ -5,6 +5,7 @@
 @time 2 h
 @total 75
 @answer 3
+@choice 1 2 | 3 4 5 | 6 7 8
 @summary A full mock of the verse literature paper: two passage questions on Group 3, three on Group 4 and an essay title for each Group 4 text, with full mark schemes, two model answers and the marking grids.
 
 :::exam Instructions

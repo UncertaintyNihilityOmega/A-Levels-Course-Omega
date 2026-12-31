@@ -152,7 +152,9 @@ revise. The header shows the total marks: it must match the real paper exactly.
 A paper with a **choice of questions** ("answer two questions"): write every question, then add `@total` (the real
 paper's total, e.g. `@total 60`) and `@answer` (how many questions the reader answers, e.g. `@answer 2`) under
 `@time`. The header then shows the real total and "Answer 2 questions", and the self-marking counts only the
-questions the reader marks (the best `@answer` of them). Put the paper's own rule (sections, "one question from one
+questions the reader marks (the best `@answer` of them). When the choice is only between certain questions, add
+`@choice` with their numbers: `@choice 5 6` (everything else and one of 5 and 6), `@choice 1 2 | 3 4` (one of 1 and 2, one of
+3 and 4): only the best mark of each group counts. Put the paper's own rule (sections, "one question from one
 section only") in the `:::exam` instructions box.
 Multiple-choice options: one paragraph each, with a blank line between them and a bold letter (`**A** …`).
 Lines are not kept as line breaks, so options written on consecutive lines run together into one line.

@@ -5,6 +5,7 @@
 @time 2 h
 @total 50
 @answer 2
+@choice 2 3 4
 @summary A full Paper 2: a short radio talk with a reflective commentary, then one of three longer pieces, timed, with mark schemes, level tables, complete model answers and help with marking yourself.
 
 :::exam Instructions

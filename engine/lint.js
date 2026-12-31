@@ -136,6 +136,11 @@ function lintChapter(ch, text, ctx = {}) {
     if (unmarked.length) notes.push(`${unmarked.length} mock question(s) without "[n marks]" after Q:`);
     if (m.total !== undefined && !(+m.total > 0)) notes.push('@total must be the real paper\'s total marks, a number (e.g. "@total 60")');
     if (m.answer !== undefined && !(+m.answer > 0 && +m.answer < qs.length)) notes.push(`@answer must be a number of questions smaller than the ${qs.length} on the paper (a paper with a choice)`);
+    if (m.choice !== undefined) {
+      const gs = String(m.choice).split('|').map(g => (g.match(/\d+/g) || []).map(Number)), all = gs.flat();
+      if (gs.some(g => g.length < 2) || new Set(all).size !== all.length || all.some(n => n < 1 || n > qs.length)) notes.push(`@choice lists groups of question numbers from 1 to ${qs.length}, one of each group to be answered (e.g. "@choice 5 6" or "@choice 1 2 | 3 4")`);
+      else if (+m.answer !== qs.length - all.length + gs.length) notes.push(`@answer must be ${qs.length - all.length + gs.length} with this @choice (every question outside the groups and one of each group)`);
+    }
     if ((m.total === undefined) !== (m.answer === undefined)) notes.push('a paper with a choice of questions needs both @total (real total) and @answer (questions answered)');
     if (ctx.hasCheck === false) notes.push(`no checks/${ch.id}.py (assert the marks total and recompute every answer)`);  } else if (levels.includes('guide') && !blocks(text, 'recap').length) notes.push('guide chapters usually end with a :::recap box');
   return { errors, notes };

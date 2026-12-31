@@ -33,7 +33,8 @@ Verified 31 December 2026 by the Specialist. Grep the topic you need. Sources ar
 - Originally written in English. **Author and date are not given**; literary or historical background is not expected. Difficult words are glossed in footnotes.
 - The question names a focus ("the presentation of the life of a servant") and adds a line naming what to consider: for prose, language, detail and narrative
   methods; for poetry, language, imagery and poetic methods; the specimen paper names language, dialogue and narrative methods.
-- Prose passages about 500–700 words; June 2024 poem 23 lines. Lines are numbered every five.
+- Length: the specimen prose passage is about 700 words (30–60 printed lines); the June 2024 poem has 23 lines. Lines are numbered every five.
+- Set-text (b) passages in June 2024: drama 40–75 printed lines, novels 35–60 printed lines (450–650 words), poems whole or an extract (15–60 lines). Lines numbered every five; the act and scene or chapter is named under the passage.
 
 ### How the questions are worded (patterns, in our own words; from the 2024 papers) [Q]
 | Paper | (a) whole text | (b) passage or poem |
@@ -113,6 +114,11 @@ Texts set in **both** years: no mark. PD = out of copyright (see COURSE.md "Copy
 ## From 2029 (only for the course map; never teach it elsewhere) [N]
 Four objectives instead of five (AO1 includes communication; AO3 Interpretation; AO4 Connections); P1 and P2 (b) answers must refer to the wider text; **P3: one (a) and one (b)**; no line numbers on extracts;
 P3 Section B offers four plays. Times and marks unchanged. New text lists for 2029, 2030, 2031.
+
+## Checked facts on The Tempest (for later chapters that use it)
+RSC pages "Dates and sources" and "Stage history", opened 31 Dec 2026 (rsc.org.uk/the-tempest/about-the-play/…): first recorded performance 1 Nov 1611 at court; again in 1613 for the wedding of Princess Elizabeth; Strachey's letter (wreck of Sir George Somers, Bermuda) reached
+England by Sept 1610, printed 1625 in most accounts (the RSC page says 1623: do not give a date); Montaigne "Of the Cannibals", tr. Florio 1603; Ovid's Medea (tr. Golding 1567) behind 5.1.33–57; Beerbohm Tree as Caliban, 1904, ends alone on a rock; Jonathan Miller, Mermaid Theatre 1970, Norman Beaton (Ariel) and
+Rudolph Walker (Caliban), Ariel picks up the broken staff; Gregory Doran, RSC 2016, Simon Russell Beale, digital Ariel (Mark Quartley) made with Intel. Aimé Césaire, *Une Tempête*, 1969. "Abhorred slave" (1.2.351) is Miranda's in the Folio (Internet Shakespeare Editions, F1 transcription); the Globe text gives it to Prospero.
 
 ## Not verified
 - The 2025 and 2026 papers (not on the public page when checked): style taken from June 2024 and the specimen papers. Grade thresholds vary by series: never give one.

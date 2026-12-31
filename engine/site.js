@@ -272,7 +272,7 @@ function buildSite(sources, opts) {
 <div class="pn">${prev ? `<a class="pn-prev" href="#${prev.id}"><small>Previous</small><span>${stripTags(titleOf(prev))}</span></a>` : '<span></span>'}${next ? `<a class="pn-next" href="#${next.id}"><small>Next</small><span>${stripTags(titleOf(next))}</span></a>` : '<span></span>'}</div>${report}</footer>`;
     const k = c.chunk || '';
     const lv = (c.meta.level || '').split(/[ ,]+/)[0].toLowerCase();
-    const mockAttrs = lv === 'mock' ? ` data-level="mock" data-min="${parseMinutes(c.meta.time)}" data-marks="${+c.meta.total || c.marks}"${+c.meta.answer ? ` data-answer="${+c.meta.answer}"` : ''}` : '';
+    const mockAttrs = lv === 'mock' ? ` data-level="mock" data-min="${parseMinutes(c.meta.time)}" data-marks="${+c.meta.total || c.marks}"${+c.meta.answer ? ` data-answer="${+c.meta.answer}"` : ''}${c.meta.choice ? ` data-choice="${escapeHtml(c.meta.choice)}"` : ''}` : '';
     const art = `<article class="chapter s-${c.subject}" id="c-${c.id}" data-id="${c.id}" data-subject="${c.subject}"${mockAttrs} hidden>${header(c)}<div class="prose">${c.html}</div>${foot}</article>\n`;
     if (k) pages[c.id] = art; else articles[''] = (articles[''] || '') + art;
   });

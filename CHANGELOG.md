@@ -20,6 +20,8 @@ Planned snapshots:
 - Home page: the names of the six steps no longer run into each other at medium window widths.
 - Quizzes: the options now come in a new order each time (in Italian and Biology the right answer was almost always the first one).
   Questions whose explanation mentions "the first option" or "the last option" keep their order, also on the practice page.
+- Mock papers with a choice between certain questions (English Language Paper 2, Latin Papers 3 and 4): the self-marking now counts only
+  the best answer of each choice, as the real paper does.
 
 ## 0.7.0 (2026-12-24)
 - Engineering complete: 53 chapters, from A Level Maths and Physics to first-year degree level (structures and

@@ -153,6 +153,8 @@
   function initMock(art) {
     const id = art.getAttribute('data-id'), total = +art.getAttribute('data-marks') || 0, mins = +art.getAttribute('data-min') || 0;
     const answer = +art.getAttribute('data-answer') || 0;   // a paper with a choice: the reader answers this many questions
+    // @choice 5 6 | 7 8: groups of question numbers of which the reader answers one; only the best mark of a group counts
+    const groups = (art.getAttribute('data-choice') || '').split('|').map(g => (g.match(/\d+/g) || []).map(n => +n - 1)).filter(g => g.length > 1);
     const key = 'mock:' + id;
     let S = store.get(key, null) || { start: 0, spent: 0, done: false, marks: {} };
     const save = () => store.set(key, S);
@@ -203,8 +205,11 @@
     }
     function summary() {
       // with a choice of questions, the best `answer` marks count (a reader who marks extra questions cannot pass the total)
-      const got = Object.values(S.marks).sort((a, b) => b - a).slice(0, answer || Infinity).reduce((a, b) => a + b, 0);
-      const marked = Object.keys(S.marks).length;
+      const free = Object.keys(S.marks).filter(i => !groups.some(g => g.includes(+i))).map(i => S.marks[i]);
+      const picked = groups.map(g => g.map(i => S.marks[i]).filter(m => m != null)).filter(g => g.length).map(g => Math.max(...g));
+      const counted = [...free, ...picked];
+      const got = counted.sort((a, b) => b - a).slice(0, answer || Infinity).reduce((a, b) => a + b, 0);
+      const marked = counted.length;
       score.textContent = S.done ? `${got} / ${total}${total ? ` · ${Math.round(100 * got / total)}%` : ''}` : '';
       const weak = qs.map((li, i) => ({ li, i, n: +li.getAttribute('data-marks') || 0, m: S.marks[i] })).filter(q => q.m != null && q.m < q.n / 2);
       rev.innerHTML = '';

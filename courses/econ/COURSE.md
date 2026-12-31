@@ -42,9 +42,9 @@ the owner course's REVIEW FINAL checks that they work.
 | Market structures, competition policy | econ.firms, econ.efficiency | bus.external links |
 | Inflation, unemployment, interest and exchange rates, the business cycle | econ.inflation, econ.unemployment, econ.money, econ.exchange | bus.external: the effect on firms |
 | Labour markets and wages | econ.labour | bus.hrm, bus.motivation link |
-| Costs, contribution, break-even | bus.costs (`breakeven`) | acc.marginal: CVP in accounting layout, embeds `breakeven`; econ.costs: cost theory |
+| Costs, contribution, break-even | bus.costs; bus.breakeven (`breakeven`) | acc.marginal: CVP in accounting layout, embeds `breakeven`; econ.costs: cost theory |
 | Investment appraisal (payback, ARR, NPV) | bus.investment (`npv`) | acc.investment: the full accounting treatment (and any extra methods 9706 lists), embeds `npv` |
-| Ratio analysis | bus.ratios (`ratios`) | acc.analysis, acc.analysis2: accounting depth, embed `ratios` |
+| Ratio analysis | bus.ratios; bus.ratios2 for gearing and investment ratios (`ratios`) | acc.analysis, acc.analysis2: accounting depth, embed `ratios` |
 | Financial statements | acc.statements, acc.companies | bus.accounts: reading them for decisions, links |
 | Budgets and variances | acc.budgets, acc.standard | bus.budgets: the AS business angle |
 
