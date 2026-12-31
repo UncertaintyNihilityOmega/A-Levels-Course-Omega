@@ -1,273 +1,834 @@
 {
-  "id": "bus",
-  "title": "Business",
-  "short": "Business",
-  "code": "9609",
-  "board": "Cambridge International AS & A Level Business (9609)",
-  "syllabus": "https://www.cambridgeinternational.org/Images/697371-2026-2028-syllabus.pdf",
-  "years": "2026–2028",
-  "desc": "How organisations are run, marketed, staffed and financed",
-  "lead": true,
-  "chapters": [
-    {
-      "id": "bus.overview",
-      "title": "Business: the course map",
-      "level": "guide",
-      "group": "Start here"
-    },
-    {
-      "id": "bus.f.basics",
-      "title": "Business from zero",
-      "level": "pre",
-      "group": "Start here"
-    },
-    {
-      "id": "bus.casestudy",
-      "title": "Case studies: reading, numbers and evaluation",
-      "level": "guide",
-      "group": "Start here"
-    },
-    {
-      "id": "bus.enterprise",
-      "title": "Enterprise",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.structure",
-      "title": "Business structure",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.size",
-      "title": "Size of business",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.objectives",
-      "title": "Business objectives and stakeholders",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.hrm",
-      "title": "Human resource management",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.motivation",
-      "title": "Motivation",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.management",
-      "title": "Management",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.marketing",
-      "title": "The nature of marketing",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.research",
-      "title": "Market research",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.mix",
-      "title": "The marketing mix",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.operations",
-      "title": "Operations management",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.inventory",
-      "title": "Inventory, capacity and outsourcing",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.capacity",
-      "title": "Capacity utilisation and outsourcing",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.finance",
-      "title": "Business finance and sources of finance",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.cashflow",
-      "title": "Cash flow forecasting",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.costs",
-      "title": "Costs and break-even analysis",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.budgets",
-      "title": "Budgets and variances",
-      "level": "as",
-      "group": "AS Level"
-    },
-    {
-      "id": "bus.external",
-      "title": "External influences on business",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.strategy",
-      "title": "Strategic management and strategic analysis",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.choice",
-      "title": "Strategic choice",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.implementation",
-      "title": "Strategic implementation",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.org",
-      "title": "Organisational structure and communication",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.leadership",
-      "title": "Leadership and HRM strategy",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.marketing2",
-      "title": "Marketing analysis and strategy",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.location",
-      "title": "Location, scale and quality",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.opsstrategy",
-      "title": "Operations strategy and critical path analysis",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.lean",
-      "title": "Lean production and quality",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.projects",
-      "title": "Project management and critical path analysis",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.accounts",
-      "title": "Financial statements",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.ratios",
-      "title": "Ratio analysis",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.investment",
-      "title": "Investment appraisal",
-      "level": "a2",
-      "group": "A Level (A2)"
-    },
-    {
-      "id": "bus.writing",
-      "title": "Writing top-band business answers",
-      "level": "guide",
-      "group": "Skills"
-    },
-    {
-      "id": "bus.exam.p12",
-      "title": "Papers 1 and 2: short answers, essays and data response",
-      "level": "guide",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.exam.p34",
-      "title": "Papers 3 and 4: case studies",
-      "level": "guide",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mixed.as",
-      "title": "Mixed practice: AS",
-      "level": "guide",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mixed.a2",
-      "title": "Mixed practice: A Level",
-      "level": "guide",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mock.p1",
-      "title": "Mock Paper 1",
-      "level": "mock",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mock.p2",
-      "title": "Mock Paper 2",
-      "level": "mock",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mock.p3",
-      "title": "Mock Paper 3",
-      "level": "mock",
-      "group": "Exam readiness"
-    },
-    {
-      "id": "bus.mock.p4",
-      "title": "Mock Paper 4",
-      "level": "mock",
-      "group": "Exam readiness"
-    }
-  ],
-  "aliases": {},
-  "packages": []
+ "id": "bus",
+ "title": "Business",
+ "short": "Business",
+ "code": "9609",
+ "board": "Cambridge International AS & A Level Business (9609)",
+ "syllabus": "https://www.cambridgeinternational.org/Images/697371-2026-2028-syllabus.pdf",
+ "years": "2026–2028",
+ "desc": "How organisations are run, marketed, staffed and financed",
+ "lead": true,
+ "chapters": [
+  {
+   "id": "bus.overview",
+   "title": "Business: the course map",
+   "level": "guide",
+   "group": "Start here"
+  },
+  {
+   "id": "bus.f.basics",
+   "title": "Business from zero",
+   "level": "pre",
+   "group": "Start here"
+  },
+  {
+   "id": "bus.f.numbers",
+   "title": "Numbers for business from zero",
+   "level": "pre",
+   "group": "Start here"
+  },
+  {
+   "id": "bus.writing",
+   "title": "How business answers earn marks",
+   "level": "guide",
+   "group": "Start here"
+  },
+  {
+   "id": "bus.activity",
+   "title": "Business activity and adding value",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.enterprise",
+   "title": "Entrepreneurs, intrapreneurs and business plans",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.structure",
+   "title": "Economic sectors and business ownership",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.size",
+   "title": "Measuring business size and small businesses",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.growth",
+   "title": "Business growth: organic growth, mergers and takeovers",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.objectives",
+   "title": "Business objectives",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.stakeholders",
+   "title": "Stakeholders",
+   "level": "as",
+   "group": "AS: business and its environment"
+  },
+  {
+   "id": "bus.hrm",
+   "title": "Human resource management: planning, recruitment and dismissal",
+   "level": "as",
+   "group": "AS: human resource management"
+  },
+  {
+   "id": "bus.workforce",
+   "title": "Morale, training and workforce relations",
+   "level": "as",
+   "group": "AS: human resource management"
+  },
+  {
+   "id": "bus.motivation",
+   "title": "Motivation: needs and theories",
+   "level": "as",
+   "group": "AS: human resource management"
+  },
+  {
+   "id": "bus.motivators",
+   "title": "Motivation in practice: pay and non-financial motivators",
+   "level": "as",
+   "group": "AS: human resource management"
+  },
+  {
+   "id": "bus.management",
+   "title": "Management and managers",
+   "level": "as",
+   "group": "AS: human resource management"
+  },
+  {
+   "id": "bus.marketing",
+   "title": "The nature of marketing: objectives, demand and markets",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.segments",
+   "title": "Mass, niche and segmented markets, and customer relationships",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.research",
+   "title": "Market research",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.mix",
+   "title": "The marketing mix: product and portfolio",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.price",
+   "title": "Pricing methods",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.promotion",
+   "title": "Promotion and place",
+   "level": "as",
+   "group": "AS: marketing"
+  },
+  {
+   "id": "bus.operations",
+   "title": "The nature of operations and production methods",
+   "level": "as",
+   "group": "AS: operations management"
+  },
+  {
+   "id": "bus.inventory",
+   "title": "Inventory management",
+   "level": "as",
+   "group": "AS: operations management"
+  },
+  {
+   "id": "bus.capacity",
+   "title": "Capacity utilisation and outsourcing",
+   "level": "as",
+   "group": "AS: operations management"
+  },
+  {
+   "id": "bus.finance",
+   "title": "The need for finance and working capital",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.sources",
+   "title": "Sources of finance",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.cashflow",
+   "title": "Cash flow forecasting",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.costs",
+   "title": "Costs and costing methods",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.breakeven",
+   "title": "Break-even analysis",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.budgets",
+   "title": "Budgets and variances",
+   "level": "as",
+   "group": "AS: finance and accounting"
+  },
+  {
+   "id": "bus.casestudy",
+   "title": "Case studies: reading, numbers and strategy essays",
+   "level": "guide",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.political",
+   "title": "Political and legal influences",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.economy",
+   "title": "The economy and business",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.external",
+   "title": "Social, technological, competitive and environmental influences",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.global",
+   "title": "International trade and multinationals",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.strategy",
+   "title": "Business strategy and strategic analysis",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.choice",
+   "title": "Strategic choice and decision trees",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.implementation",
+   "title": "Corporate planning, culture and transformational leadership",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.change",
+   "title": "Managing strategic change, contingency and crisis",
+   "level": "a2",
+   "group": "A Level: business and its environment"
+  },
+  {
+   "id": "bus.org",
+   "title": "Organisational structure",
+   "level": "a2",
+   "group": "A Level: human resource management"
+  },
+  {
+   "id": "bus.communication",
+   "title": "Business communication",
+   "level": "a2",
+   "group": "A Level: human resource management"
+  },
+  {
+   "id": "bus.leadership",
+   "title": "Leadership",
+   "level": "a2",
+   "group": "A Level: human resource management"
+  },
+  {
+   "id": "bus.hrmstrategy",
+   "title": "Human resource management strategy",
+   "level": "a2",
+   "group": "A Level: human resource management"
+  },
+  {
+   "id": "bus.elasticity",
+   "title": "Elasticity of demand",
+   "level": "a2",
+   "group": "A Level: marketing"
+  },
+  {
+   "id": "bus.forecasting",
+   "title": "Product development and sales forecasting",
+   "level": "a2",
+   "group": "A Level: marketing"
+  },
+  {
+   "id": "bus.marketing2",
+   "title": "Marketing planning and strategy",
+   "level": "a2",
+   "group": "A Level: marketing"
+  },
+  {
+   "id": "bus.intlmarketing",
+   "title": "International marketing",
+   "level": "a2",
+   "group": "A Level: marketing"
+  },
+  {
+   "id": "bus.location",
+   "title": "Location and scale",
+   "level": "a2",
+   "group": "A Level: operations management"
+  },
+  {
+   "id": "bus.quality",
+   "title": "Quality management",
+   "level": "a2",
+   "group": "A Level: operations management"
+  },
+  {
+   "id": "bus.opsstrategy",
+   "title": "Operations strategy: flexibility, innovation and ERP",
+   "level": "a2",
+   "group": "A Level: operations management"
+  },
+  {
+   "id": "bus.lean",
+   "title": "Lean production",
+   "level": "a2",
+   "group": "A Level: operations management"
+  },
+  {
+   "id": "bus.projects",
+   "title": "Critical path analysis",
+   "level": "a2",
+   "group": "A Level: operations management"
+  },
+  {
+   "id": "bus.accounts",
+   "title": "Financial statements",
+   "level": "a2",
+   "group": "A Level: finance and accounting"
+  },
+  {
+   "id": "bus.ratios",
+   "title": "Ratio analysis: liquidity, profitability and efficiency",
+   "level": "a2",
+   "group": "A Level: finance and accounting"
+  },
+  {
+   "id": "bus.ratios2",
+   "title": "Gearing and investment ratios",
+   "level": "a2",
+   "group": "A Level: finance and accounting"
+  },
+  {
+   "id": "bus.investment",
+   "title": "Investment appraisal",
+   "level": "a2",
+   "group": "A Level: finance and accounting"
+  },
+  {
+   "id": "bus.finstrategy",
+   "title": "Finance and accounting strategy",
+   "level": "a2",
+   "group": "A Level: finance and accounting"
+  },
+  {
+   "id": "bus.calcs",
+   "title": "Every calculation in one place",
+   "level": "guide",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.exam.p12",
+   "title": "Papers 1 and 2: short answers, essays and data response",
+   "level": "guide",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.exam.p34",
+   "title": "Papers 3 and 4: case studies",
+   "level": "guide",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mixed.as",
+   "title": "Mixed practice: AS",
+   "level": "guide",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mixed.a2",
+   "title": "Mixed practice: A Level",
+   "level": "guide",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mock.p1",
+   "title": "Mock Paper 1",
+   "level": "mock",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mock.p2",
+   "title": "Mock Paper 2",
+   "level": "mock",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mock.p3",
+   "title": "Mock Paper 3",
+   "level": "mock",
+   "group": "Exam readiness"
+  },
+  {
+   "id": "bus.mock.p4",
+   "title": "Mock Paper 4",
+   "level": "mock",
+   "group": "Exam readiness"
+  }
+ ],
+ "aliases": {},
+ "packages": [
+  {
+   "id": "P1",
+   "title": "Start here",
+   "chapters": [
+    "bus.overview",
+    "bus.f.basics",
+    "bus.f.numbers"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P2",
+   "title": "Skills: how answers earn marks",
+   "chapters": [
+    "bus.writing",
+    "bus.casestudy"
+   ],
+   "widgets": [
+    "bus-marker"
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Business activity, enterprise, ownership",
+   "chapters": [
+    "bus.activity",
+    "bus.enterprise",
+    "bus.structure"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P4",
+   "title": "Size and growth",
+   "chapters": [
+    "bus.size",
+    "bus.growth"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P5",
+   "title": "Objectives and stakeholders",
+   "chapters": [
+    "bus.objectives",
+    "bus.stakeholders"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P6",
+   "title": "Human resource management",
+   "chapters": [
+    "bus.hrm",
+    "bus.workforce"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P7",
+   "title": "Motivation and management",
+   "chapters": [
+    "bus.motivation",
+    "bus.motivators",
+    "bus.management"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P8",
+   "title": "Marketing and market research",
+   "chapters": [
+    "bus.marketing",
+    "bus.segments",
+    "bus.research"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P9",
+   "title": "The marketing mix",
+   "chapters": [
+    "bus.mix",
+    "bus.price",
+    "bus.promotion"
+   ],
+   "widgets": [
+    "bus-boston"
+   ]
+  },
+  {
+   "id": "P10",
+   "title": "Operations, inventory, capacity",
+   "chapters": [
+    "bus.operations",
+    "bus.inventory",
+    "bus.capacity"
+   ],
+   "widgets": [
+    "bus-inventory"
+   ]
+  },
+  {
+   "id": "P11",
+   "title": "Finance, sources, cash flow",
+   "chapters": [
+    "bus.finance",
+    "bus.sources",
+    "bus.cashflow"
+   ],
+   "widgets": [
+    "bus-cashflow"
+   ]
+  },
+  {
+   "id": "P12",
+   "title": "Costs, break-even (gold), budgets",
+   "chapters": [
+    "bus.costs",
+    "bus.breakeven",
+    "bus.budgets"
+   ],
+   "widgets": [
+    "breakeven"
+   ]
+  },
+  {
+   "id": "P13",
+   "title": "Politics, law and the economy",
+   "chapters": [
+    "bus.political",
+    "bus.economy"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P14",
+   "title": "Other external influences, international trade",
+   "chapters": [
+    "bus.external",
+    "bus.global"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P15",
+   "title": "Strategy: analysis and choice",
+   "chapters": [
+    "bus.strategy",
+    "bus.choice"
+   ],
+   "widgets": [
+    "bus-tree"
+   ]
+  },
+  {
+   "id": "P16",
+   "title": "Strategy: planning, culture, change",
+   "chapters": [
+    "bus.implementation",
+    "bus.change"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P17",
+   "title": "Organisation and communication",
+   "chapters": [
+    "bus.org",
+    "bus.communication"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P18",
+   "title": "Leadership and HRM strategy",
+   "chapters": [
+    "bus.leadership",
+    "bus.hrmstrategy"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P19",
+   "title": "Elasticity and forecasting",
+   "chapters": [
+    "bus.elasticity",
+    "bus.forecasting"
+   ],
+   "widgets": [
+    "bus-elasticity",
+    "bus-forecast"
+   ]
+  },
+  {
+   "id": "P20",
+   "title": "Marketing strategy, international marketing",
+   "chapters": [
+    "bus.marketing2",
+    "bus.intlmarketing"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P21",
+   "title": "Location, scale, quality",
+   "chapters": [
+    "bus.location",
+    "bus.quality"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P22",
+   "title": "Operations strategy, lean, critical path analysis",
+   "chapters": [
+    "bus.opsstrategy",
+    "bus.lean",
+    "bus.projects"
+   ],
+   "widgets": [
+    "bus-cpa"
+   ]
+  },
+  {
+   "id": "P23",
+   "title": "Accounts and ratios",
+   "chapters": [
+    "bus.accounts",
+    "bus.ratios",
+    "bus.ratios2"
+   ],
+   "widgets": [
+    "ratios"
+   ]
+  },
+  {
+   "id": "P24",
+   "title": "Investment appraisal, finance strategy",
+   "chapters": [
+    "bus.investment",
+    "bus.finstrategy"
+   ],
+   "widgets": [
+    "npv"
+   ]
+  },
+  {
+   "id": "P25",
+   "title": "Paper guides",
+   "chapters": [
+    "bus.exam.p12",
+    "bus.exam.p34"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P26",
+   "title": "Calculations and mixed practice",
+   "chapters": [
+    "bus.calcs",
+    "bus.mixed.as",
+    "bus.mixed.a2"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P27",
+   "title": "Mocks 1 and 2",
+   "chapters": [
+    "bus.mock.p1",
+    "bus.mock.p2"
+   ],
+   "widgets": []
+  },
+  {
+   "id": "P28",
+   "title": "Mocks 3 and 4",
+   "chapters": [
+    "bus.mock.p3",
+    "bus.mock.p4"
+   ],
+   "widgets": []
+  }
+ ],
+ "papers": [
+  {
+   "id": "P1",
+   "title": "Paper 1: Business Concepts 1",
+   "chapters": [
+    "bus.activity",
+    "bus.enterprise",
+    "bus.structure",
+    "bus.size",
+    "bus.growth",
+    "bus.objectives",
+    "bus.stakeholders",
+    "bus.hrm",
+    "bus.workforce",
+    "bus.motivation",
+    "bus.motivators",
+    "bus.management",
+    "bus.marketing",
+    "bus.segments",
+    "bus.research",
+    "bus.mix",
+    "bus.price",
+    "bus.promotion",
+    "bus.operations",
+    "bus.inventory",
+    "bus.capacity",
+    "bus.finance",
+    "bus.sources",
+    "bus.cashflow",
+    "bus.costs",
+    "bus.breakeven",
+    "bus.budgets"
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Paper 2: Business Concepts 2",
+   "chapters": [
+    "bus.activity",
+    "bus.enterprise",
+    "bus.structure",
+    "bus.size",
+    "bus.growth",
+    "bus.objectives",
+    "bus.stakeholders",
+    "bus.hrm",
+    "bus.workforce",
+    "bus.motivation",
+    "bus.motivators",
+    "bus.management",
+    "bus.marketing",
+    "bus.segments",
+    "bus.research",
+    "bus.mix",
+    "bus.price",
+    "bus.promotion",
+    "bus.operations",
+    "bus.inventory",
+    "bus.capacity",
+    "bus.finance",
+    "bus.sources",
+    "bus.cashflow",
+    "bus.costs",
+    "bus.breakeven",
+    "bus.budgets"
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Paper 3: Business Decision-Making",
+   "chapters": [
+    "bus.political",
+    "bus.economy",
+    "bus.external",
+    "bus.global",
+    "bus.strategy",
+    "bus.choice",
+    "bus.implementation",
+    "bus.change",
+    "bus.org",
+    "bus.communication",
+    "bus.leadership",
+    "bus.hrmstrategy",
+    "bus.elasticity",
+    "bus.forecasting",
+    "bus.marketing2",
+    "bus.intlmarketing",
+    "bus.location",
+    "bus.quality",
+    "bus.opsstrategy",
+    "bus.lean",
+    "bus.projects",
+    "bus.accounts",
+    "bus.ratios",
+    "bus.ratios2",
+    "bus.investment",
+    "bus.finstrategy"
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "Paper 4: Business Strategy",
+   "chapters": [
+    "bus.political",
+    "bus.economy",
+    "bus.external",
+    "bus.global",
+    "bus.strategy",
+    "bus.choice",
+    "bus.implementation",
+    "bus.change",
+    "bus.org",
+    "bus.communication",
+    "bus.leadership",
+    "bus.hrmstrategy",
+    "bus.elasticity",
+    "bus.forecasting",
+    "bus.marketing2",
+    "bus.intlmarketing",
+    "bus.location",
+    "bus.quality",
+    "bus.opsstrategy",
+    "bus.lean",
+    "bus.projects",
+    "bus.accounts",
+    "bus.ratios",
+    "bus.ratios2",
+    "bus.investment",
+    "bus.finstrategy"
+   ]
+  }
+ ]
 }

@@ -3,10 +3,8 @@
 ## Now
 - Automatic runs: the schedule is on (seen enabled in the app on Dec 26, 23:35 UTC). App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
-  then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 has only its final review left (state in that file).
-- **Under way (Dec 31, 19:12 UTC), more agents than usual in this run (user):** the final review of item 20 in three parts, the LEAD of
-  `englit` and the LEAD of `bus`. Two courses at once: the guard is off, each prompt names its folder.
+- **Under way (Dec 31, 19:33 UTC), more agents than usual in this run (user):** the LEAD of Literature in English (`englit`, item 19) and the
+  LEAD of Business (`bus`, item 12), then their Writers. Two courses at once: the guard is off, each prompt names its folder.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
@@ -52,9 +50,7 @@
 ## Queue
 **Course rule (user, Dec 24): every course is one A Level of its own; a subject with no A Level gets a course that prepares
 students for the real exams closest to it (Engineering: H404, Eduqas Electronics, ESAT).** Not one A Level = split it.
-Order of work (user, Dec 24 and 26): 20, then 19, 12, 18, 13, 14, 15, 16.
-20. **Private local course** (user, Dec 26): not part of this repository; plan in `.run/private-queue.md` (git-ignored). Nothing about
-   its content goes into a tracked file or a commit message.
+Order of work (user, Dec 24 and 26): 19, 12, 18, 13, 14, 15, 16.
 12. **Business** (`bus`), then **Economics** (`econ`), then **Accounting** (`acc`): shared-topic owners in their COURSE.md
    (Business pages that use an Economics widget or link show a placeholder or plain text until Economics is written).
 13. **Other A Levels at a glance** (`other`; a guide section, not a course): 15 short summaries, including Psychology
@@ -81,6 +77,7 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
   is taught (25 items), reviewed and published.
 - 19, first half: English Language (`englang`, Cambridge 9093, 56 chapters) complete and published (Dec 26): 24 packages reviewed,
   121 beginner's notes fixed, final review, links page.
+- 20, private local course (not part of this repository): complete (Dec 31).
 - Quizzes, whole site (Dec 26): the options come in a new order each time (the right answer was almost always the first one in Italian and
   Biology); about 100 questions whose explanation names an option by its place keep their order.
 
