@@ -1,4 +1,4 @@
-# Short extracts for englit drama chapters. Project Gutenberg, opened 31 December 2026: Wilde, The Importance of Being Earnest (gutenberg.org/ebooks/844); Synge, Riders to the Sea (ebooks/994); Ibsen, A Doll's House, translated by R. Farquharson Sharp (ebooks/2542); Aristotle, Poetics, translated by S. H. Butcher (ebooks/1974).
+# Short extracts for englit drama chapters. Project Gutenberg, opened 31 December 2026: Wilde, The Importance of Being Earnest (gutenberg.org/ebooks/844); Synge, Riders to the Sea (ebooks/994); Ibsen, A Doll's House, translated by R. Farquharson Sharp (ebooks/2542); Aristotle, Poetics, translated by S. H. Butcher (ebooks/1974); Fletcher, The Faithful Shepherdess, the preface (ebooks/12222).
 
 ## Earnest: the tea scene
 
@@ -240,3 +240,10 @@ from bad to good, but, reversely, from good to bad. It should come about
 as the result not of vice, but of some great error or frailty, in a
 character either such as we have described, or better rather than
 worse. The practice of the stage bears out our view. At first the poets
+
+## Fletcher: tragicomedy
+
+the owners of flockes and not hyerlings. A tragie-comedie is not so called
+in respect of mirth and killing, but in respect it wants deaths, which is
+inough to make it no tragedie, yet brings some neere it, which is inough
+to make it no comedie: which must be a representation of familiar people,
