@@ -1,7 +1,7 @@
 # ROADMAP: build queue and current state
 
 ## Now
-- Automatic runs: the schedule is on (seen enabled in the app on Dec 26, 23:35 UTC). App scheduled task `zta-agent-run` (every 2 hours, Auto
+- Automatic runs: the schedule is **off** in the app (seen on Dec 31, 21:05 UTC): a run starts only with "Run now" until the user switches it on. App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - **Waiting for the reset at 00:10 UTC, Jan 1** (5-hour limit at 92%, weekly 65%). No agent is running.
 - **Literature in English** (`englit`, 9695, 66 chapters, 28 packages): plan, gold chapter and P1–P5 and P9 written (16 chapters), all pass
@@ -90,6 +90,9 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
+- **The schedule of the automatic runs is switched off.** If you did not mean that:
+  1. In the Claude app open "Scheduled" in the sidebar and choose "Zero to A* Omega".
+  2. Switch it on. It should then show "every 2 hours" and a time for the next run. To do one run only, press "Run now" instead.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.
