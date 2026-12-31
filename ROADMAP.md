@@ -3,9 +3,15 @@
 ## Now
 - Automatic runs: the schedule is on (seen enabled in the app on Dec 26, 23:35 UTC). App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
-- **Under way (Dec 31, 20:10 UTC), more agents than usual in this run (user):** Literature in English (`englit`, 9695, 66 chapters, 28 packages): plan and gold
-  chapter done, four Writers at once on P1–P4. Business (`bus`, 9609, 67 chapters, 28 packages): plan and gold chapter done, Writers
-  start after `englit` (or beside it when the usage allows): P1 and P2 first. The guard is off, each prompt names its folder.
+- **Waiting for the reset at 00:10 UTC, Jan 1** (5-hour limit at 92%, weekly 65%). No agent is running.
+- **Literature in English** (`englit`, 9695, 66 chapters, 28 packages): plan, gold chapter and P1–P5 and P9 written (16 chapters), all pass
+  `check` and `phone`, none reviewed yet. **Next: REVIEW of P1–P5 and P9 first** (every later chapter builds on these foundations); it can be split
+  in two Specialists (P1–P3; P4, P5, P9), only one of them with the browser. Beside it WRITE P6, P7, P8, P10 (P14 before P15–P24, P25–P27 after
+  the texts, P28 last). The Writers' doubts are at the end of each package file.
+- **Business** (`bus`, 9609, 67 chapters, 28 packages): plan and gold chapter done, no request open. Writers after `englit`, or beside it when
+  the usage allows: P1 and P2 first, then P3–P12.
+- Two courses at once: keep the guard off (it knows one course) and name the folder in each prompt. On Dec 31 the user allowed more
+  agents than usual for that run: four Writers at once went well (about 7 points of the 5-hour window each).
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
