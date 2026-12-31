@@ -1,6 +1,6 @@
 # STATUS: Literature in English
 
-Last: 2026-12-31 · WRITE P4 · englit.drama, f.genre, shakespeare written with checks; widget lit-stage; check and phone pass; notes in packages/P4.md
+Last: 2026-12-31 · WRITE P9 · englit.rossetti.1 10745w, englit.rossetti.2 9175w; checks and phone pass; lit-annotate set antique; new data/texts/rossetti-sources.txt; critics reported at second hand, notes in packages/P9.md
 
 ## Steps
 The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them by hand.
@@ -13,7 +13,7 @@ The kit writes these lines (`node kit/zta.js claim` and `done`). Never edit them
 - P6: open
 - P7: open
 - P8: open
-- P9: open
+- P9: written 2026-12-31
 - P10: open
 - P11: open
 - P12: open
