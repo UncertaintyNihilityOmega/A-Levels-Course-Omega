@@ -1,0 +1,211 @@
+# Extract of the CMU Pronouncing Dictionary (only the words scanned in this course); 1 = main stress, 2 = secondary, 0 = none; https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict ; opened 31 December 2026 ; fruitfulness and swerving added by hand from fruitful (10) and swerve (1)
+a	0	1
+about	01
+admit	01
+advantage	010
+again	01
+all	1
+alpine	12
+am	1	11
+an	1	0
+and	0	1
+angel	10
+are	1	0
+art	1
+as	1
+assyrian	0100
+at	1
+away	01
+back	1
+banana	010
+be	1	0
+beauty	10
+because	01	00
+become	01
+begin	01
+being	10
+beneath	01
+between	01
+blast	1
+brave	1
+bubble	10
+buds	1
+burn	1
+came	1
+cannon	10
+cauldron	10
+climes	1
+clock	1
+close	1
+cloudless	10
+cohorts	10
+counsel	10
+count	1
+crag	1
+crawls	1
+crooked	10
+darling	10
+day	1
+dear	1
+death	1
+desert	10	01
+deserving	010
+determinate	0102
+distorted	010
+do	1
+door	1
+double	10
+down	1
+dressed	1
+estimate	100	102
+every	100	10
+excelsior	0100
+falling	10
+falls	1
+farewell	21
+fast	1
+fire	10	1
+flatter	10
+flower	10
+fold	1
+for	1	0
+garden	10
+giraffe	01
+gleaming	10
+gold	1
+gone	1
+granting	10
+grieving	10
+growing	10
+half	1
+hands	1
+he	1
+heartbreak	12
+heaven	10
+herd	1
+hideous	100
+him	1	0
+his	1	0
+hundred	10
+i	1
+impediments	2100
+in	0	1
+into	10	01	00
+is	1	0
+it	1	0
+knowing	10
+lands	1
+late	1
+laugh	1
+laughed	1
+lay	1
+lea	1
+league	1
+left	1
+let	1
+like	1
+lonely	10
+look	1
+looked	1
+love	1
+lowing	10
+making	10
+margaret	100	10
+marriage	10
+mars	1
+matter	10
+may	1
+me	1
+mellow	10
+minds	1
+mistaking	010
+mists	1
+my	1
+nature	10
+night	1
+nor	1
+not	1
+object	10	01
+of	1
+on	1
+only	10
+onward	10
+or	1	0
+over	10
+pale	1
+passed	1
+patent	10
+perfect	01	12
+permit	01	12
+possessing	010
+power	10
+pray	1
+present	10	01
+purple	10
+quick	1
+record	01	10
+releasing	010
+remember	010
+rider	10
+right	1
+rode	1
+rough	1
+sea	1
+season	10
+see	1
+shades	1
+shake	1
+shall	1
+she	1
+shut	1
+silence	10
+six	1
+skies	1
+slowly	10
+so	1
+spread	1
+starry	12
+stars	1
+sun	1
+sunk	1
+sword	1
+telephone	102
+tells	1
+that	1	0
+the	0	1
+them	1	0
+then	1
+there	1
+thou	1
+through	1
+thunderbolt	102
+time	1
+to	1	0
+toil	1
+tonight	01
+too	1
+trouble	10
+true	1
+understand	201
+up	1
+valley	10
+village	10
+walks	1
+wanting	10
+war's	1
+was	1	0
+were	1
+when	1
+will	1	0
+window	10
+winds	1
+wings	1
+wit	1
+with	1	0
+wolf	1
+wooden	10
+wrinkled	10
+yesterday	102	100
+you	1
+fruitfulness	100
+swerving	10
