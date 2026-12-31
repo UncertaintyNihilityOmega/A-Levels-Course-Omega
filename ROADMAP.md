@@ -4,7 +4,8 @@
 - Automatic runs: the schedule is on (seen enabled in the app on Dec 26, 23:35 UTC). App scheduled task `zta-agent-run` (every 2 hours, Auto
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
-  then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 is under way (state in that file).
+  then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 has only its final review left (state in that file).
+- **Waiting for the reset at 08:10 UTC, Dec 31** (5-hour limit at 86%, weekly 48%): the final review of item 20 needs 85% or less.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
@@ -84,6 +85,8 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
+- **Item 20: one answer.** The Organizer asked on Dec 31 how the finished private course should be handed over (the two choices are in
+  `.run/private-queue.md`). Answer in any Organizer chat.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.

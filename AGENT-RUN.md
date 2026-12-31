@@ -83,11 +83,12 @@ awake (Windows: Sleep "Never" when plugged in).
 - No plan yet → Specialist LEAD alone; then answer its REQUESTS.md lines, sync, commit.
 - Keep 2 Writers busy, one named package each, in `status` order. A fresh agent per package.
 - When 4 packages are written (or the last ones), start the Specialist REVIEW for exactly those, while Writers go on
-  (the kit allows 8 packages past the last review; at WAIT, wait).
+  (the kit allows 8 packages past the last review; at WAIT, wait). Wait for the fourth package even when the Specialist is free (user, Dec 31
+  2026): every review reads the course rules again (reviews of 2 took about 183k tokens a package, one of 3 about 142k).
 - After a review: the next Writer does **FIX + WRITE Pn** (one FIX at a time; give FIX Writers disjoint chapters).
 - Each time an agent reports: `check` its chapters, commit only its files (`git add` named paths), push, answer
   REQUESTS.md (engine fixes are the Organizer's), re-sync after engine changes.
-- READER: batches of 7–9 chapters in course order, one Reader at a time. Early batches may start while late packages
+- READER: batches of 7–9 chapters in course order, one Reader at a time. A Reader costs about the same for 5 chapters as for 9: wait for a full batch. Early batches may start while late packages
   are still in review (their chapters are final). Give the Reader items to a FIX Writer every ~25 items, on chapters
   no other agent is editing.
 - End: Specialist **REVIEW FINAL** (targeted: check/phone all, spot-check the FIX rounds, Next chain, mock totals,
