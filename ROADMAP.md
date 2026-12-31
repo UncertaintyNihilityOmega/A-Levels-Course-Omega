@@ -5,7 +5,8 @@
   mode; prompt in `~/.claude/scheduled-tasks/zta-agent-run/SKILL.md`), fresh Organizer session per run, lock `.run/run.lock`.
 - Now: English Language is finished and published (Dec 26). **Next: item 20** (private local course: read `.run/private-queue.md`),
   then Literature in English (`englit`, 9695; no plan yet: LEAD first). Item 20 has only its final review left (state in that file).
-- **Waiting for the reset at 08:10 UTC, Dec 31** (5-hour limit at 86%, weekly 48%): the final review of item 20 needs 85% or less.
+- **Under way (Dec 31, 18:57 UTC):** the final review of item 20, in three parts at the same time. The user allows more agents than usual in this
+  run: item 20 first, then `englit`.
 - Writer prompts: a shared brief in `courses/<c>/scratch/WRITER-BRIEF.md` (git-ignored; if missing, use the templates of
   AGENT-RUN.md) plus a few notes on the package. Writers check theory facts at a good source first.
 - Writers came out 15–25% under the package's word estimate until the prompt asked them to go through every outcome and
