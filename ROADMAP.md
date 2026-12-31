@@ -86,8 +86,6 @@ Since 0.7.0 (Dec 24 2026). Earlier work: CHANGELOG.md, and git for the decisions
 
 ## For the user
 Things only you can do. None of them stops the automatic runs.
-- **Item 20: one answer.** The Organizer asked on Dec 31 how the finished private course should be handed over (the two choices are in
-  `.run/private-queue.md`). Answer in any Organizer chat.
 - **Google sitemap: wait, then look again.** The sitemap is published and valid (382 pages). "Couldn't fetch" is what
   Search Console usually shows for the first days of a new site.
   1. In 3 to 7 days open Google Search Console → Sitemaps.
